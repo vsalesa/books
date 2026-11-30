@@ -1,8 +1,8 @@
 {
   "pdf": "ediciones/V4_06_1_REV03/Cuanto_mejor_peor_V4_06_1_REV03_LECTURA_GITHUB.pdf",
-  "pages": 134,
-  "sha256": "6991b224b39ef2771b6270f2d174f65d3df78d8c4ba2e327491e5df182b11b4c",
-  "size": 5735198,
+  "pages": 135,
+  "sha256": "bd6cf8dfab1a4c74599393dc7dc49978fd3b767e5149d5aeab9f1e1305f1993b",
+  "size": 5735554,
   "illustrations": "Canva page thumbnails, low resolution",
   "prepress_approved": false,
   "chapters": {
@@ -14,13 +14,13 @@
     "Capítulo 5 — Sobre la virtud de no estorbar": 48,
     "Capítulo 6 — La tercera planta": 55,
     "Capítulo 7 — El informe que nadie pidió": 64,
-    "Capítulo 8 — Una ciencia muy poco exacta": 76,
-    "Capítulo 9 — El domingo de Rafael": 82,
-    "Capítulo 10 — La noche de los porcentajes": 94,
-    "Capítulo 11 — El noble arte de elegir un incendio": 102,
-    "Capítulo 12 — El socio 312": 113,
-    "Capítulo 13 — La última ronda": 119,
-    "Capítulo 14 — Salimos en la foto": 128,
-    "Epílogo — Volver a subir": 133
+    "Capítulo 8 — Una ciencia muy poco exacta": 77,
+    "Capítulo 9 — El domingo de Rafael": 83,
+    "Capítulo 10 — La noche de los porcentajes": 95,
+    "Capítulo 11 — El noble arte de elegir un incendio": 103,
+    "Capítulo 12 — El socio 312": 114,
+    "Capítulo 13 — La última ronda": 120,
+    "Capítulo 14 — Salimos en la foto": 129,
+    "Epílogo — Volver a subir": 134
   }
 }
