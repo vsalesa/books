@@ -1,0 +1,48 @@
+{
+  "version": "REV02.6",
+  "date": "2026-11-30",
+  "title": "Cuanto mejor, peor",
+  "author": "Víctor Salesa Sanz",
+  "canva_design_id": "DAHcY2ZPtAs",
+  "canva_edit_url": "https://www.canva.com/d/3Z8SsN8_TIEdE44",
+  "interior": {
+    "name": "CUANTO_MEJOR_PEOR_REV02_6_INTERIOR_A5_KDP_CANDIDATO.pdf",
+    "pages": 142,
+    "trim_mm": [
+      148,
+      210
+    ],
+    "size_bytes": 37425403,
+    "sha256": "63150269cce1776db758802eccd6d55616ef6b9688136b54ec36a3d0df816870",
+    "github_binary_uploaded": false
+  },
+  "cover": {
+    "name": "CUANTO_MEJOR_PEOR_REV02_6_CUBIERTA_COMPLETA_KDP_CANDIDATO.pdf",
+    "dimensions_mm": [
+      310.5224,
+      216.4
+    ],
+    "spine_mm": 8.1224,
+    "outer_bleed_mm": 3.2,
+    "size_bytes": 11607998,
+    "sha256": "c637f728245b8e1f122a8f6421f17df78e04165ff9941ba8118840d73bef8d5a",
+    "github_binary_uploaded": false
+  },
+  "artwork": {
+    "name": "PORTADA_FRONTAL_AJUSTADA_1772x2512.png",
+    "dimensions_px": [
+      1772,
+      2512
+    ],
+    "size_bytes": 4699036,
+    "sha256": "303dee490e84bf5f501039c0c79097f7caa8fb21d3cdc6e84c390759f1cae40d",
+    "github_binary_uploaded": false
+  },
+  "source_note": "Interior compiled from earlier REV02 PDF, not direct Canva REV02.6 export",
+  "ai_print_notice": "Nota de producción: Se han utilizado herramientas de inteligencia artificial en la elaboración de textos e ilustraciones, con revisión editorial del autor.",
+  "effective_dpi_below_300_images": 53,
+  "total_image_placements": 59,
+  "prepress_approved": false,
+  "published_on_kdp": false,
+  "isbn_assigned": false
+}
