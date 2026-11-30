@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Centro de campaña editorial: asistente paso a paso, checkpoints, calendario y métricas para Cuanto mejor, peor.">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Centro de campaña · Cuanto mejor, peor</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link href="https://cdn.jsdelivr.net/npm/@tabler/core@1.6.1/dist/css/tabler.min.css" rel="stylesheet">
+  <link href="./assets/style.css?v=1" rel="stylesheet">
+  <script defer src="./data.js?v=1"></script>
+  <script defer src="./assets/app.js?v=1"></script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar" aria-label="Navegación de la campaña">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"><span>CM</span><span>PP</span></span>
+        <span class="brand-text"><strong>Cuanto mejor,<br>peor</strong><small>CAMPAIGN STUDIO</small></span>
+        <button class="sidebar-close" id="closeSidebar" aria-label="Cerrar menú">×</button>
+      </div>
+      <div class="side-label">ESPACIO DE TRABAJO <span class="side-dot"></span></div>
+      <nav class="primary-nav" aria-label="Vistas">
+        <button type="button" class="nav-choice active" data-view="wizard" aria-current="page"><span class="nav-icon">◫</span> Mi siguiente paso <span class="nav-arrow">›</span></button>
+        <button type="button" class="nav-choice" data-view="overview"><span class="nav-icon">▦</span> Panel de control</button>
+        <button type="button" class="nav-choice" data-view="agenda"><span class="nav-icon">▤</span> Calendario y tareas</button>
+        <button type="button" class="nav-choice" data-view="experiments"><span class="nav-icon">◇</span> Experimentos</button>
+        <button type="button" class="nav-choice" data-view="metrics"><span class="nav-icon">↗</span> Métricas y ventas</button>
+      </nav>
+      <div class="phase-title">FASES DE LA CAMPAÑA <span id="sidePhaseCount">0/8</span></div>
+      <div id="phaseNav" class="phase-nav"></div>
+      <div class="sidebar-footer">
+        <div class="safe-mark"><span class="safe-dot"></span> Progreso guardado en tu navegador</div>
+        <span>REV02.9 · 2026</span>
+      </div>
+    </aside>
+    <div class="mobile-cover" id="mobileCover"></div>
+    <div class="main-shell">
+      <header class="topbar">
+        <div class="topbar-leading">
+          <button type="button" class="menu-btn" id="openSidebar" aria-label="Abrir menú">☰</button>
+          <div class="crumb"><span>EDITORIAL / LIBROS</span><span class="crumb-slash">/</span><strong>Centro de campaña</strong></div>
+        </div>
+        <div class="topbar-actions">
+          <div class="edition-pill"><span class="edition-led"></span> REV02.9</div>
+          <button type="button" class="small-action" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">◐</button>
+          <button type="button" class="small-action" id="importButton" title="Restaurar progreso desde JSON">Importar</button>
+          <button type="button" class="small-action accent" id="exportButton" title="Descargar copia de tus avances">↓ Exportar progreso</button>
+          <input type="file" id="importFile" accept="application/json,.json" hidden>
+        </div>
+      </header>
+      <main class="content" id="content" tabindex="-1">
+        <section class="hero" aria-label="Estado del proyecto">
+          <div class="hero-pattern" aria-hidden="true"></div>
+          <div class="hero-top"><span class="eyebrow"><span class="live-pulse"></span> PLAN MAESTRO DE LANZAMIENTO</span><span class="hero-edition">01 / EDICIÓN</span></div>
+          <div class="hero-copy"><div><h1>Tu libro. Tu lanzamiento.<br><em>Un paso cada vez.</em></h1><p>Una campaña organizada para que solo tengas que completar la tarea que toca y continuar.</p></div><div class="hero-seal" aria-hidden="true"><span>CM</span><small>P / P</small></div></div>
+          <div class="hero-bottom"><div class="hero-progress-title"><span>Progreso global</span><strong id="heroProgressText">0 de 28 pasos</strong></div><div class="hero-progress-track" role="progressbar" aria-label="Progreso de campaña" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="heroProgress"><div id="heroProgressFill"></div></div></div>
+        </section>
+        <section class="stats" aria-label="Indicadores">
+          <div class="stat"><span class="stat-icon amber">✓</span><div><small>PASOS TERMINADOS</small><strong id="statDone">0 <span>/28</span></strong></div></div>
+          <div class="stat"><span class="stat-icon blue">◷</span><div><small>HORAS PENDIENTES</small><strong id="statHours">—</strong></div></div>
+          <div class="stat"><span class="stat-icon green">↗</span><div><small>FASES COMPLETADAS</small><strong id="statPhases">0 <span>/8</span></strong></div></div>
+          <div class="stat"><span class="stat-icon red">!</span><div><small>CONTROL DE SALIDA</small><strong id="statGate" class="small-value">No aprobado</strong></div></div>
+        </section>
+        <div id="viewContainer" aria-live="polite">
+          <section class="loading-card"><h2>Preparando tu campaña…</h2><p>El asistente mostrará aquí la primera tarea.</p></section>
+        </div>
+        <footer class="footer"><div><strong>CUANTO MEJOR, PEOR</strong> <span>· Centro de campaña v1.0</span></div><div>Diseño basado en <a href="https://github.com/tabler/tabler" target="_blank" rel="noopener noreferrer">Tabler (MIT)</a> · <a href="https://github.com/vsalesa/books/tree/main/docs" target="_blank" rel="noopener noreferrer">Código fuente</a></div></footer>
+      </main>
+    </div>
+  </div>
+  <dialog id="resetDialog" class="confirm-dialog"><h3>¿Reiniciar la campaña?</h3><p>Esto borrará los checkpoints, notas y métricas almacenados solo en este navegador. Exporta una copia si quieres conservarlos.</p><div class="dialog-actions"><button type="button" id="cancelReset" class="secondary-btn">Cancelar</button><button type="button" id="confirmReset" class="danger-btn">Sí, borrar progreso</button></div></dialog>
+  <div class="toast-region" id="toastRegion" role="status" aria-live="polite"></div>
+</body>
+</html>
