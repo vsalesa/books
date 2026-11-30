@@ -55,7 +55,7 @@ Página mínima: portada; subtítulo; descripción en 90–140 palabras; muestra
 **No crear mailing list importando contactos personales sin autorización**. Consentimiento específico y revocable conforme a AEPD:
 https://www.aepd.es/preguntas-frecuentes/2-tus-obligaciones-como-responsable-del-tratamiento/5-bases-legitimadoras-del-tratamiento/FAQ-0211-segun-el-rgpd-como-debe-solicitarse-el-consentimiento-de-los-interesados-para-tratar-sus-datos-personales
 
-## 5. Calendario de 90 días relativo a día de venta D0
+## 5. Calendario: seis semanas anteriores + noventa días posteriores al día de venta D0
 
 La fecha D0 permanece **SIN FIJAR** hasta la prueba física y el cotejo completo REV02.9. Mover toda la secuencia si ese control falla.
 
