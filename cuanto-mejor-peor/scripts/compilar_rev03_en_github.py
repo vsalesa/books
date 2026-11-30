@@ -62,8 +62,8 @@ def get_page(first,pageindex=None):
         crop=orig.crop((0,0,orig.width,int(orig.height*0.49)))
         buf=BytesIO();crop.save(buf,format="PNG")
         p.insert_image(fitz.Rect(0,0,W,291),stream=buf.getvalue())
-        # Chapter opener starts with dropcap below original banner and illustration.
-        return p,326
+        # Chapter opener: preserve extra breathing room (57 pt) between graphic block ending at y=291 and first text baseline.
+        return p,348
     return p,61.5
 def wrap(txt,indent=0):
     words=txt.split();res=[];line=[]
