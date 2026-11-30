@@ -1,0 +1,50 @@
+{
+  "edition": "REV02.5",
+  "prepared_at": "2026-11-30",
+  "author": "Víctor Salesa Sanz",
+  "canva_design_id": "DAHcYkTm_gw",
+  "interior_pages": 142,
+  "trim_mm": [
+    148,
+    210
+  ],
+  "paper": "white",
+  "interior_ink": "black",
+  "cover_print": "color",
+  "interior_bleed": false,
+  "cover_bleed_mm": 3.2,
+  "spine_mm": 8.1224,
+  "input_pdf": {
+    "name": "Cuanto_mejor_peor_V4_06_1_REV02_RECOMPUESTO.pdf",
+    "pages": 139,
+    "sha256": "46081855c75f1b0ee3f8378a002574fe300d2b5d4957c0229f4acca2b741aac9"
+  },
+  "interior_pdf": {
+    "name": "CUANTO_MEJOR_PEOR_REV02_5_INTERIOR_A5_KDP_CANDIDATO.pdf",
+    "bytes": 37425247,
+    "sha256": "fa900bca235b6293b67909ac59dad01e8854edfb82d12b6ec8098aca73da2980",
+    "github_uploaded": false
+  },
+  "cover_pdf": {
+    "name": "CUANTO_MEJOR_PEOR_REV02_5_CUBIERTA_COMPLETA_KDP_CANDIDATO.pdf",
+    "bytes": 11559238,
+    "sha256": "d2e98628501d26f01bc54e2d3c09e09a1d4738b10a19b41e1ae982265910d2c0",
+    "github_uploaded": false
+  },
+  "front_cover_png": {
+    "name": "PORTADA_FRONTAL_ORIGINAL_1772x2512.png",
+    "bytes": 4631290,
+    "sha256": "5d98367f4f7e3ef7b8cd1140f1b629ae6ea2a09896600aa7d3a6c1dbc9466e96",
+    "github_uploaded": false
+  },
+  "image_placements": 59,
+  "image_placements_below_300_dpi": 53,
+  "prepress_approved": false,
+  "caveats": [
+    "cotejo con Canva REV02.5",
+    "comparar revisión narrativa REV03",
+    "prueba de impresión",
+    "verificar imágenes 100–267 ppp",
+    "no asignado ISBN"
+  ]
+}
