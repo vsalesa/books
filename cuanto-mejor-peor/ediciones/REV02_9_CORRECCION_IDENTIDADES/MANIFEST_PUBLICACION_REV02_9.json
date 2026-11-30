@@ -1,0 +1,45 @@
+{
+  "revision": "REV02.9",
+  "date": "2026-11-30",
+  "title": "Cuanto mejor, peor",
+  "author": "Víctor Salesa Sanz",
+  "canva_design_id": "DAHcZcwaq0g",
+  "canva_url": "https://www.canva.com/d/QtizhRGHFLiadKF",
+  "canva_page_changed": 102,
+  "pdf_page_changed": 101,
+  "kindle_chapter_file": "OEBPS/Text/cap_10.xhtml",
+  "kdp_status": "candidate_not_published",
+  "old_full_name_occurrences_after_patch": 0,
+  "portrait_gallery_count": 42,
+  "interior_pages": 142,
+  "binary_files": [
+    {
+      "name": "CUANTO_MEJOR_PEOR_REV02_9_INTERIOR_A5_KDP_CANDIDATO.pdf",
+      "bytes": 39490149,
+      "sha256": "c97fd1d9a20cc0518aa9bb629725bc861489080a755afb399e95bc97fabf37f5"
+    },
+    {
+      "name": "CUANTO_MEJOR_PEOR_REV02_9_CUBIERTA_COMPLETA_KDP_CANDIDATO.pdf",
+      "bytes": 11608107,
+      "sha256": "f832804ea8c49469310064887b5c69042b04bd91e9d73709eef1eaeb03521ede"
+    },
+    {
+      "name": "CUANTO_MEJOR_PEOR_REV02_9_KINDLE_GALERIA_CORREGIDA.epub",
+      "bytes": 8962021,
+      "sha256": "8ed645a2d16e1821b99818daa617f8ad5b2e6abadc8b90c5ef1a00e755260da5"
+    },
+    {
+      "name": "PORTADA_FRONTAL_AJUSTADA_1772x2512.png",
+      "bytes": 4699036,
+      "sha256": "303dee490e84bf5f501039c0c79097f7caa8fb21d3cdc6e84c390759f1cae40d"
+    }
+  ],
+  "github_binary_uploaded": false,
+  "images_below_300ppi_previous_audit": 53,
+  "image_placements_previous_audit": 59,
+  "limitations": [
+    "La maquetación PDF procede de fuente REV02 anterior, no de exportación directa de Canva REV02.9",
+    "Requiere previsualizador KDP y Kindle",
+    "Histórico REV02.7/REV02.8 preservado, incluyendo posibles referencias anteriores"
+  ]
+}
