@@ -1,0 +1,120 @@
+schema_version: '0.1.0'
+project_id: null
+scope: planning
+workflow_version: '0.1.0'
+genre_profile: {path: null, version: null}
+author_profile: {path: null, version: null}
+editorial_contract: {path: null, version: null}
+autonomy_level: 1
+max_corrective_retries: 2
+nodes:
+  P01:
+    status: pending
+    inputs: []
+    outputs: []
+    evidence: []
+    reviewer: null
+    attempts: 0
+    approval: null
+    blocker: null
+    commit: null
+  P02:
+    status: pending
+    inputs: []
+    outputs: []
+    evidence: []
+    reviewer: null
+    attempts: 0
+    approval: null
+    blocker: null
+    commit: null
+  P03:
+    status: pending
+    inputs: []
+    outputs: []
+    evidence: []
+    reviewer: null
+    attempts: 0
+    approval: null
+    blocker: null
+    commit: null
+  P04:
+    status: pending
+    inputs: []
+    outputs: []
+    evidence: []
+    reviewer: null
+    attempts: 0
+    approval: null
+    blocker: null
+    commit: null
+  P05:
+    status: pending
+    inputs: []
+    outputs: []
+    evidence: []
+    reviewer: null
+    attempts: 0
+    approval: null
+    blocker: null
+    commit: null
+  P06:
+    status: pending
+    inputs: []
+    outputs: []
+    evidence: []
+    reviewer: null
+    attempts: 0
+    approval: null
+    blocker: null
+    commit: null
+  P07A:
+    status: pending
+    inputs: []
+    outputs: []
+    evidence: []
+    reviewer: null
+    attempts: 0
+    approval: null
+    blocker: null
+    commit: null
+  P07B:
+    status: pending
+    inputs: []
+    outputs: []
+    evidence: []
+    reviewer: null
+    attempts: 0
+    approval: null
+    blocker: null
+    commit: null
+  P08:
+    status: pending
+    inputs: []
+    outputs: []
+    evidence: []
+    reviewer: null
+    attempts: 0
+    approval: null
+    blocker: null
+    commit: null
+  P09:
+    status: pending
+    inputs: []
+    outputs: []
+    evidence: []
+    reviewer: null
+    attempts: 0
+    approval: null
+    blocker: null
+    commit: null
+  P10:
+    status: pending
+    inputs: []
+    outputs: []
+    evidence: []
+    reviewer: null
+    attempts: 0
+    approval: null
+    blocker: null
+    commit: null

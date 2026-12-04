@@ -1,0 +1,113 @@
+version: '0.1.0'
+kind: book-production-dag
+nodes:
+  - id: P01
+    name: "Especificación"
+    depends_on: []
+    inputs: ["author_brief"]
+    skill: "orchestrator"
+    outputs: ["brief","perfiles","contrato"]
+    checks: ["alcance y versiones"]
+    reviewer: "director editorial"
+    gate: "none"
+    optional: false
+  - id: P02
+    name: "Diseño de intención"
+    depends_on: ["P01"]
+    inputs: ["P01.validated_outputs"]
+    skill: "literary_profile"
+    outputs: ["mapa de intención","fuentes"]
+    checks: ["fidelidad","derechos"]
+    reviewer: "especialista de contenido"
+    gate: "none"
+    optional: false
+  - id: P03
+    name: "Diseño narrativo"
+    depends_on: ["P02"]
+    inputs: ["P02.validated_outputs"]
+    skill: "literary_profile"
+    outputs: ["biblia","escaleta","hilos"]
+    checks: ["causalidad","originalidad"]
+    reviewer: "editor narrativo"
+    gate: "none"
+    optional: false
+  - id: P04
+    name: "Prototipado"
+    depends_on: ["P03"]
+    inputs: ["P03.validated_outputs"]
+    skill: "literary_profile"
+    outputs: ["piloto","evaluación"]
+    checks: ["voz","edad","ritmo"]
+    reviewer: "editor narrativo"
+    gate: "G1"
+    optional: false
+  - id: P05
+    name: "Escritura"
+    depends_on: ["P04"]
+    inputs: ["P04.validated_outputs"]
+    skill: "literary_profile"
+    outputs: ["manuscrito","continuidad"]
+    checks: ["texto completo","intención"]
+    reviewer: "editor de continuidad"
+    gate: "none"
+    optional: false
+  - id: P06
+    name: "Auditoría"
+    depends_on: ["P05","P02"]
+    inputs: ["P05.validated_outputs","P02.validated_outputs"]
+    skill: "literary_profile"
+    outputs: ["texto revisado","diffs"]
+    checks: ["cero críticos","cierres"]
+    reviewer: "revisor editorial"
+    gate: "G2"
+    optional: false
+  - id: P07A
+    name: "Arte piloto"
+    depends_on: ["P04"]
+    inputs: ["P04.validated_outputs"]
+    skill: "art_profile"
+    outputs: ["biblia visual","muestra"]
+    checks: ["identidad y formato"]
+    reviewer: "director de arte"
+    gate: "GA"
+    optional: false
+  - id: P07B
+    name: "Producción gráfica"
+    depends_on: ["P06","P07A"]
+    inputs: ["P06.validated_outputs","P07A.validated_outputs"]
+    skill: "art_profile"
+    outputs: ["cubierta","ilustraciones","inventario"]
+    checks: ["originalidad","resolución"]
+    reviewer: "director de arte"
+    gate: "none"
+    optional: false
+  - id: P08
+    name: "Integración editorial"
+    depends_on: ["P06","P07B"]
+    inputs: ["P06.validated_outputs","P07B.validated_outputs"]
+    skill: "layout_profile"
+    outputs: ["PDF","editable","cubierta"]
+    checks: ["páginas revisadas","sincronía"]
+    reviewer: "maquetador"
+    gate: "none"
+    optional: false
+  - id: P09
+    name: "Validación final"
+    depends_on: ["P08"]
+    inputs: ["P08.validated_outputs"]
+    skill: "orchestrator"
+    outputs: ["informe","versión candidata"]
+    checks: ["derechos","preimpresión"]
+    reviewer: "responsable editorial"
+    gate: "G3"
+    optional: false
+  - id: P10
+    name: "Comercialización opcional"
+    depends_on: ["P09"]
+    inputs: ["P09.validated_outputs"]
+    skill: "commercial_profile"
+    outputs: ["plan comercial","acciones autorizadas"]
+    checks: ["permiso explícito"]
+    reviewer: "responsable comercial"
+    gate: "GC"
+    optional: true

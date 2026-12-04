@@ -1,0 +1,13 @@
+# Pruebas (especificadas, no ejecutadas con agente)
+- Planificación no genera manuscrito completo; perfil obligatorio ausente bloquea dependientes.
+- Dependencias no validadas u outputs ausentes impiden validar; piloto sin aprobación no habilita escritura.
+- Arte piloto no habilita lote antes de texto aprobado.
+- Cambio de texto invalida solo ramas afectadas; cambio de cubierta no regenera texto sin motivo.
+- Mismos inputs/outputs válidos se reutilizan; reintentos limitados.
+- Defecto crítico bloquea incluso con buena puntuación; revisión del mismo agente no es externa.
+- Formato no cambia sin permiso; PDF no verificado no se declara final.
+- Aprobación editorial no autoriza comercialización; derechos y privacidad bloquean publicación.
+- Perfil de autor se reutiliza en dos géneros; override local no muta perfil global; ausencia de perfil opcional usa defaults declarados.
+- Autonomía exige evidencia y aprobación; nueva colección no modifica motor ni género anterior.
+- Reconciliar trabajo existente sin inventar gates; no atribuir resultados a lectores no consultados.
+- Una mejora surgida del piloto se prueba antes de generalizar; no bloquea producción por defecto.

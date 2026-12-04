@@ -1,0 +1,22 @@
+---
+name: book-production-engine
+description: "Orquestar producción profesional de libros con DAG, perfiles de género y autor independientes, contratos, revisión editorial, quality gates y versionado."
+---
+# Book Production Engine v0.1.0
+Estudio editorial asistido por IA, no generador masivo. Separar creatividad de producción y preservar intención, originalidad, formato y trazabilidad. Especificación declarativa, no runner ejecutable.
+## Capas
+1. Motor común y contrato editorial: calidad, formato, derechos, dependencias y evidencias.
+2. Skill de género: finalidad y técnicas específicas.
+3. Perfil de autor: voz, sintaxis, focalización, ritmo, diálogo, simbolismo, sensibilidad y antipatrones. Intercambiable entre géneros.
+4. Proyecto: argumento, universo, lector, intención y excepciones aprobadas.
+El perfil de autor complementa el género y no puede eludir objetivos esenciales, calidad o restricciones. Resolver conflictos según references/PERFILES_DE_AUTOR.md.
+## Procedimiento
+- Cargar workflow/production-dag.yaml, references/ESTANDAR_PROFESIONAL.md, references/PERFILES_DE_AUTOR.md y references/ORQUESTACION.md.
+- Fijar alcance, versiones de género, autor (opcional), contrato editorial y proyecto. Roles lógicos no implican agentes instalados.
+- Instanciar templates/PROJECT_STATE.yaml y reconciliar archivos reales; validar DAG sin ciclos. Ejecutar nodos autorizados y listos. Planificar no equivale a escribir.
+- Producir archivos, evidencia, revisión y cambios versionados. Registrar ejecutor real; una revisión del mismo modelo no es evaluación independiente.
+- Gates humanos G1/G2/GA/G3/GC requieren aprobación de versión concreta. Bloquear descendientes si no se supera. Reintentos acotados, invalidación selectiva y reutilización.
+- Verificar entregables en destino autorizado. Conservar originales aprobados. No publicar datos privados ni contenido sin derechos. Publicación comercial requiere permiso independiente.
+- Informar de estado, bloqueos y próximos pasos. No inventar resultados, lecturas humanas, agentes ni ejecución en segundo plano.
+## Evolución conjunta
+Usar ndi-mandino-11 como piloto sin bloquear el libro por falta de un motor perfecto. Tras cada fase registrar evidencias, fricciones, reglas candidatas y pruebas. Generalizar solo patrones reutilizables; mantener decisiones del libro locales. Versionar cambios de arquitectura por separado; no invalidar trabajo aprobado salvo impacto demostrado. No cambiar perfiles ni contrato sin autorización.
