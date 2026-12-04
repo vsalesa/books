@@ -1,5 +1,15 @@
 # G1 · Dossier de dirección editorial V2
 
+## Nota vigente para dirección · después del cotejo V3
+
+- **Capítulo seleccionado:** [C01 V2A.1](../manuscrito/C01_PILOTO_V2A_1.md), commit `09929c9`. El director eligió A y concretó la condición: Daro tiene que poder preparar la carga usando las marcas sin que Elian se las explique. Las alternativas y la evaluación que motivaron esa decisión quedan abajo como historial; no se vuelven a someter a elección.
+- **Arquitectura de arranque:** [C02](C02_DISENO_Y_LOGISTICA_V1.md) y [puente C03–C04](PUENTE_C03_C04_V1.md) distinguen la prueba superada, el dato de ruta omitido y el primer revés. No se ha redactado F04.
+- **Fidelidad:** [Cotejo V3](../fuentes/COTEJO_MANDINO_V3.md), commit `d04e6b6`, compara directamente los diez apartados y documenta los ajustes de intención. El archivo facilitado no aporta datos verificables de edición o traducción. No se ha resuelto la condición documental de la edición legítima identificada.
+- **Decisión que aún hace falta:** confirmar esa edición de consulta o autorizar expresamente avanzar en escritura usando el cotejo V3 como fuente de trabajo y conservando el cotejo editorial como pendiente. Si se autoriza esa excepción, el director decide también si aprueba G1 para C01 V2A.1 y este expediente. Eso no autoriza reproducir expresión protegida ni publicar. Sin decisión explícita, no se abre F04.
+- **Recomendación editorial:** no repetir el cotejo conceptual ni reabrir el piloto; si no puede verificarse pronto la edición, permitir avance interno con la limitación anotada y exigir el cotejo de una edición identificada antes de cerrar G2. Este punto es una propuesta de excepción, no una aprobación.
+
+## Expediente original de alternativas (historial)
+
 **Estado: decisión creativa disponible; G1 sin aprobar y F04 bloqueada.** Base revisada: [piloto V0](PILOTO_EXPLORATORIO_V0.md), [piloto V1](../manuscrito/C01_PILOTO_V1.md), [revisión V1](REVISION_PILOTO_V1.md), [biblia V1](BIBLIA_NARRATIVA_V1.md) y [escaleta V1](ESCALETA_V1.md). Plan y dependencias: [plan maestro](../PLAN_MAESTRO_PRODUCCION_V1.md).
 
 ## Decisión para el director
