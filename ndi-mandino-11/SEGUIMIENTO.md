@@ -1,5 +1,13 @@
 # Seguimiento
 
+## Decisión vigente · C01 V2A.1
+
+El director elige **A con una prueba concreta**: Elian podrá viajar solo si Daro puede preparar la carga con sus marcas sin que Elian se las explique. Versión vigente para el siguiente cotejo de G1: [C01 V2A.1, commit 09929c9](https://github.com/vsalesa/books/blob/09929c9d9f3695e581077db87155d31b49cb0090/ndi-mandino-11/manuscrito/C01_PILOTO_V2A_1.md#L278-L284). V2A y V2B quedan conservadas. No se vuelve a pedir la elección A/B.
+
+**Regresión interna después de la corrección:** una sola línea sustituida; primera oportunidad condicionada, relato de la jarra, arco de Mara y última imagen intactos. «Mañana» se refiere a la jornada posterior a la última escena de C01. En la primera parte de C02, Daro debe intentar preparar la carga sin recibir instrucciones de Elian; se verá si las marcas se entienden por sus efectos, no por una explicación al lector. Esa prueba de legibilidad no reemplaza H2: la omisión de expedición debe ser posterior y de otra naturaleza. Este criterio actualiza la instrucción anterior sobre C02, sin redactar ese capítulo ni modificar la escaleta V1.
+
+**Estado:** decisión creativa registrada, G1 no aprobado y F04 no iniciado. Siguiente dependencia: cotejo íntegro de una edición legítima, revisión de la logística de C02 y consolidación del expediente. Después, someter G1 a aprobación de versión concreta.
+
 ## 2026-12-04 · Traspaso operativo G1 V2
 
 **Siguiente decisión:** Víctor elige el cierre C01 **A o B**; recomendación **A**, con oración íntima como tratamiento de referencia. Es una elección de rumbo, no la aprobación final de G1. **F04 no ha comenzado.**
