@@ -34,3 +34,6 @@ El usuario dirige; resolver tareas ordinarias internamente. Aplicar references/D
 
 ## Roles profesionales
 Consultar roles/README.md, roles/REGISTRY.yaml y roles/HANDOFF.md. Cada rol tiene SYSTEM_PROMPT.md y una skill asociada. En este chat ejecutar perfiles de forma sucesiva y registrar shared_chat; solo declarar instancia aislada si el entorno permite lanzarla realmente. No modificar system prompts del producto ni confundir cambio de rol con evaluación externa. Componer prompt base y perfil específico en futuros entornos compatibles. Activar roles por encargo y riesgo; respetar dirección humana y revisión continua.
+
+## Preflight portable y presupuesto
+Antes de cualquier pipeline o reanudación, activar children/runtime-discovery/SKILL.md. Usar runtime/PROFILE.yaml y runtime/POLICY.md. El router consume el perfil real y elige modo por tarea. Por defecto shared_chat, cero delegaciones externas o de pago sin autorización. No introducir aplicación ni RAG. Mantener requisitos, controles y prioridad del libro.

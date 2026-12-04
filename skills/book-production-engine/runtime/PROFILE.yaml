@@ -1,0 +1,28 @@
+schema_version: '0.1.0'
+platform: unknown
+execution_mode: shared_chat
+capabilities:
+  file_read: unknown
+  file_write: unknown
+  git_read: unknown
+  git_write: unknown
+  script_execution: unknown
+  web: unknown
+  image_generation: unknown
+  isolated_contexts: unknown
+  native_subagents: unknown
+  independent_system_prompts: unknown
+  external_tasks: unknown
+  usage_telemetry: unknown
+evidence: []
+budget:
+  policy: conservative
+  remaining: null
+  unit: null
+  telemetry_source: null
+  allow_paid_escalation: false
+  allow_external_tasks: false
+  allow_native_subagents: false
+  max_delegations: 0
+  authorization_ref: null
+fallback: shared_chat

@@ -1,5 +1,6 @@
 version: '0.1.0'
 default: editorial-router
+preflight: runtime-discovery
 routes:
   new_book: ["editorial-router","literary-design","author-style"]
   choose_structure: ["literary-design"]
