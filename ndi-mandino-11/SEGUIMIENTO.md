@@ -9,11 +9,15 @@
 
 **Siguiente: C11**, plantear una decisión viable hacia la feria sin dar por hecho el aviso ni la entrega del molino. Mantener el cotejo de una edición identificada antes de cerrar G2. F04 sigue abierta y no se inician arte de lote, maquetación definitiva ni publicación.
 
+## Instrucción del director · durante la noche
+
+Si un paso necesita respuesta del director o una dependencia no está disponible, se pausa **solo ese frente**. Anotar en el seguimiento la decisión pendiente y cómo retomarla. Seguir primero con los capítulos que puedan avanzar conforme a G1. Si no pueden continuar o al concluir el borrador, dedicar las ventanas que queden a trabajo independiente: revisión y trazabilidad ya autorizadas, borrador textual de juegos sobre escenas validadas, y fichas de ubicación de viñetas sin generar un lote. No aprobar G2 o GA, no saltar a maquetación definitiva ni publicar. Dar un aviso explícito de pausa total solo si no queda trabajo autorizado útil, el director pide parar o se agota el horario con trabajo pendiente.
+
 ## Programación vigente · sábado 5 de diciembre, hora peninsular (Madrid)
 
 La programación activa se verificó con **19 ventanas a intervalos de 30 minutos**, de **00:14 a 09:14**: 00:14, 00:44, 01:14, 01:44, 02:14, 02:44, 03:14, 03:44, 04:14, 04:44, 05:14, 05:44, 06:14, 06:44, 07:14, 07:44, 08:14, 08:44 y 09:14. Sustituye el horario anterior de dos horas. El bloque C05–C07 pertenece a la programación anterior, cuya primera ventana fue a las 22:14 del viernes 4.
 
-Son ventanas de arranque, no horas de entrega: hasta tres capítulos revisados por tanda. Se reanuda desde el último commit verificado; no se duplica un bloque en curso ni se sobrescribe trabajo concurrente. Las ventanas no necesarias se desactivan si termina F04, se necesita una aprobación, hay un bloqueo material o el director pide parar. En ese caso, avisar por chat con motivo y punto de reanudación.
+Son ventanas de arranque, no horas de entrega: hasta tres capítulos revisados por tanda. Se reanuda desde el último commit verificado; no se duplica un bloque en curso ni se sobrescribe trabajo concurrente. Se pausa únicamente el frente que necesite aprobación o esté bloqueado; seguir con las tareas independientes indicadas arriba. Desactivar las ventanas restantes cuando no quede trabajo útil autorizado o el director pida parar.
 
 ## Regla de archivo · siempre en GitHub
 
