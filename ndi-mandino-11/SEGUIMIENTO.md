@@ -1,4 +1,29 @@
 # Seguimiento
+
+## 2026-12-04 · Traspaso operativo G1 V2
+
+**Siguiente decisión:** Víctor elige el cierre C01 **A o B**; recomendación **A**, con oración íntima como tratamiento de referencia. Es una elección de rumbo, no la aprobación final de G1. **F04 no ha comenzado.**
+
+| Entregable | Estado | Versión GitHub verificada |
+|---|---|---|
+| Piloto V1 e informe de partida | Intactos | [C01 V1](https://github.com/vsalesa/books/blob/ef44108da2b64ae45c49dccdab1123f58354e139/ndi-mandino-11/manuscrito/C01_PILOTO_V1.md) · [Informe V1](https://github.com/vsalesa/books/blob/ef44108da2b64ae45c49dccdab1123f58354e139/ndi-mandino-11/editorial/REVISION_PILOTO_V1.md) |
+| Fuentes V2 | Diez principios contrastados a nivel conceptual; muestra legítima parcial; contexto material del piloto acotado | [890cfd6](https://github.com/vsalesa/books/blob/890cfd6c11241114d7af3b885e4d39945f5b2698/ndi-mandino-11/fuentes/COTEJO_G1_V2.md) |
+| C01 V2A | Candidato recomendado: oportunidad condicionada y ganada | [2e9b780](https://github.com/vsalesa/books/blob/2e9b780feeacb5505cc64c9fff8456af0dbccd4b/ndi-mandino-11/manuscrito/C01_PILOTO_V2A.md) |
+| C01 V2B | Candidato alternativo: el registro no se entiende y se pospone la decisión | [3fd6ac9](https://github.com/vsalesa/books/blob/3fd6ac9254abdf46230958c1255908a3d0ea2a89/ndi-mandino-11/manuscrito/C01_PILOTO_V2B.md) |
+| Dossier G1 | Revisión interna, dos cierres y dos muestras de tono; elección pendiente | [c07b617](https://github.com/vsalesa/books/blob/c07b617ae0269834a994e5850cec720758c4b5b3/ndi-mandino-11/editorial/DOSSIER_G1_V2.md) |
+
+### Cómo reanudar con otra herramienta
+
+1. Ejecuta [runtime-discovery](../skills/book-production-engine/children/runtime-discovery/SKILL.md) según el entorno y la autorización del director. Último modo: Alph/Dot, `shared_chat`, cero delegaciones y ninguna invocación a Work, Codex o APIs de pago. No inventes evaluadores independientes.
+2. Lee el [handoff base](HANDOFF_ALPH.md), el [plan maestro](PLAN_MAESTRO_PRODUCCION_V1.md) y el [dossier](editorial/DOSSIER_G1_V2.md). Esta sección prevalece sobre el estado anterior del handoff. Abre solo el candidato elegido y las referencias que enrute el motor; no cargues toda la biblioteca.
+3. **Si se elige A:** mantén en C02 la prueba del registro compartido y reserva H2 para una omisión de expedición. **Si se elige B:** adelanta la confirmación del viaje a la primera parte de C02; reserva H2 de todas formas. No repitas el episodio de la jarra agrietada. Ajusta la escaleta y la biblia solo tras resolver el rumbo. Los cambios ordinarios no se elevan.
+4. **Antes de F04:** consigue acceso legítimo a la edición íntegra sin gastar sin permiso; coteja las diez ideas y registra solo conclusiones (no el texto fuente). Comprueba logística de la carga, plazo, mapa interno y cualquier afirmación histórica específica. Después de cerrar F01 y consolidar las versiones, pide la aprobación explícita G1 del expediente con versión concreta. No inicies manuscrito, arte de lote ni publicación mientras no procedan sus gates.
+5. Cada escena, capítulo, bloque (antes entre tres capítulos o 6.000 palabras), acto, cambio de fase y corrección material pasa por la revisión registrada en el motor. El piloto V2 se revisó internamente; no vence aún una revisión de bloque o acto. Cero críticos y mayores abiertos antes de avanzar. Conservar originales y verificar cada escritura en GitHub.
+
+**Acuerdos de trabajo:** Víctor dirige; Alph coordina de forma continuada. Informar al director de cada entregable generado y verificado, además de conservar aquí ruta, versión, evaluación y siguiente paso. Solo pedirle decisiones creativas materiales o gates. El libro precede a la evolución de la arquitectura; no hay aplicación ni RAG.
+
+## Historial previo (hasta el piloto V1)
+
 F00 skill y brief: creados.
 F01 fidelidad: matriz conceptual creada, 10/10 planificados; pendiente cotejo de edición legítima.
 F02 arquitectura: biblia y escaleta V1 propuestas; pendientes investigación histórica y aprobación.
