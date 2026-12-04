@@ -1,5 +1,21 @@
 # Seguimiento
 
+## Vigente · G1 aprobado, acto I escrito y verificado
+
+**Aprobación del director:** G1 para C01 V2A.1 y el expediente de arquitectura, con el cotejo V3 como fuente provisional de escritura. No es autorización de publicación ni validación de la procedencia del PDF. Contrastar una edición editorial identificada antes de cerrar G2. No volver a abrir A/B ni la autorización para empezar F04.
+
+| Entregable | Versión GitHub verificada |
+|---|---|
+| C02, prueba de Daro y anotación incompleta | [C02 V1](https://github.com/vsalesa/books/blob/c074987f2263575f13db3e180d00f37a73ebbd5c/ndi-mandino-11/manuscrito/C02_V1.md) |
+| C03, salida y ayuda a Mara | [C03 V1](https://github.com/vsalesa/books/blob/b0f818943bc822cd373ce2d94ab6c1542b2faf9c/ndi-mandino-11/manuscrito/C03_V1.md) |
+| C04, camino roto y primera decisión de persistir | [C04 V1](https://github.com/vsalesa/books/blob/70ba55972832d9c7f9b6884030e28f5a5ec6b315/ndi-mandino-11/manuscrito/C04_V1.md) |
+| QA de escenas, capítulos, bloque y acto I | [Revisión V1](https://github.com/vsalesa/books/blob/cac087d61b846e19f0cb6a587f0d4dc68847bb3b/ndi-mandino-11/editorial/REVISION_BLOQUE_C02_C04_V1.md) |
+
+**Punto de reanudación:** empezar **C05**, no rehacer C01–C04. El registro ya contiene el molino, pero la entrega y la ruta siguen sin resolverse. En C05, el dibujo de Elian conecta indicios del terreno; Daro verifica antes de mover los animales. En C06, convertir el día perdido en acción y gratitud, no en productividad. En C07, dejar que la vergüenza desplace por un momento lo aprendido y haga creíble la ruptura con Mara. Preservar el ritmo de escaleta, no añadir moralejas. Verificar por escena y capítulo, por tres capítulos o 6.000 palabras y por acto. F04 abierta; G2, GA, G3 y GC no aprobados.
+
+**Modo:** Alph/Dot, `shared_chat`. Solo avances autónomos del libro, en GitHub. Leer primero este estado y solo las rutas necesarias; no atribuir aislamiento, lectores reales o pruebas de imprenta. Sin Work, Codex, APIs de pago ni publicación. Informar solo cuando haya que detener el trabajo, explicar por qué y dónde retomar.
+
+
 ## Vigente · Cotejo directo terminado, G1 pendiente
 
 - **PDF de consulta leído:** los diez apartados de Mandino están contrastados en el [cotejo V3 verificado](https://github.com/vsalesa/books/blob/d04e6b6971fdc609b7f08b3433859aaab602c133/ndi-mandino-11/fuentes/COTEJO_MANDINO_V3.md). El archivo no se comparte ni sube al repositorio. Tiene anuncios, errores de transcripción y no identifica con fiabilidad la edición o traducción. La validación conceptual ya no está bloqueada por falta de texto; la condición de fuente editorial identificada queda abierta.
