@@ -28,3 +28,9 @@ Arrancamos al salir del aljibe. El aviso a Iria se ha enviado, pero no sabemos s
 2. Cotejar que C08 no resuelva la pelea, que C09 no cierre la amistad por decreto y que C10 no adelante el desenlace.
 3. Guardar y verificar capítulos y revisión en GitHub. Si ya hay trabajo concurrente en esas rutas, reconciliarlo antes de escribir.
 4. Si el director da un ajuste posterior a este previo, prevalece. Si no, desarrollar la tanda conforme a G1 y a este plan. Sin Canva, trabajo pagado, lote de ilustraciones ni publicación en esta tanda.
+
+## Programación de escritura · hora peninsular (Madrid)
+
+Tandas programadas para la noche del 4 al 5 de diciembre de 2026: **viernes 4 a las 22:14** y **sábado 5 a las 00:14, 02:14, 04:14 y 06:14**. La primera produjo C05–C07. El turno nominal de las 00:14 corresponde al previo C08–C10. La siguiente hora que muestra la programación activa al anotar este calendario es **02:14**.
+
+Son ventanas de arranque, no horas de entrega: hasta tres capítulos revisados por tanda. Se parte siempre del último punto verificado. Entre tandas no hay escritura continua. Las ventanas posteriores son de reserva si sigue habiendo manuscrito autorizado: no se ejecutan si termina F04, hay un bloqueo material, toca una aprobación o el director pide parar. Ante una parada real, avisar por chat con su motivo y el punto de reanudación. El calendario es una foto de esta programación, no un horario diario permanente.

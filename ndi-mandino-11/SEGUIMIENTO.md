@@ -4,6 +4,12 @@
 
 [Plan comentado antes de redactar](editorial/PREVIO_BLOQUE_C08_C10_V1.md): C08 prueba fallida y humor; C09 disculpa sin reconciliación instantánea; C10 registro que otros pueden actualizar. El aviso, el molino y la entrega siguen abiertos. Revisar cambios posteriores del director antes de redactar.
 
+## Programación de escritura · hora peninsular (Madrid)
+
+Tandas programadas para la noche del 4 al 5 de diciembre de 2026: **viernes 4 a las 22:14** y **sábado 5 a las 00:14, 02:14, 04:14 y 06:14**. La primera produjo C05–C07. El turno nominal de las 00:14 corresponde al previo C08–C10. La siguiente hora que muestra la programación activa al anotar este calendario es **02:14**.
+
+Son ventanas de arranque, no horas de entrega: hasta tres capítulos revisados por tanda. Se parte siempre del último punto verificado. Entre tandas no hay escritura continua. Las ventanas posteriores son de reserva si sigue habiendo manuscrito autorizado: no se ejecutan si termina F04, hay un bloqueo material, toca una aprobación o el director pide parar. Ante una parada real, avisar por chat con su motivo y el punto de reanudación. El calendario es una foto de esta programación, no un horario diario permanente.
+
 ## Regla de archivo · siempre en GitHub
 
 El director confirma que todos los entregables propios de Books van a GitHub, también imágenes y vistas previas útiles. [Inventario visual](ilustraciones/INVENTARIO.md): originales, pruebas, versiones y lugar de uso. Verificar cada escritura y conservar versiones. Los adjuntos son copias de consulta; queda fuera del repositorio público todo material privado o de terceros que no deba publicarse.
