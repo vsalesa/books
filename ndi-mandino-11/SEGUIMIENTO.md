@@ -1,6 +1,16 @@
 # Seguimiento
 
-## Vigente · C08–C10 escritos y revisados
+## Vigente · C11–C13 escritos y revisados
+
+- [C11 V1](manuscrito/C11_V1.md): Elian propone comprobar la bajada al camino del molino sin mover los animales. El aviso y la entrega siguen abiertos.
+- [C12 V1](manuscrito/C12_V1.md): el grupo baja por la vereda comprobada, salva un nuevo contratiempo y vuelve a comprobar carga y destino. Se resuelve el itinerario, no la entrega.
+- [C13 V1](manuscrito/C13_V1.md): no encuentran a Iria en el molino. Elian pide a Dios valor para decir lo que pasó; salen hacia la feria con el bulto y el cuadro sin marcar.
+- [Revisión por escenas, capítulos, bloque y cierre de acto II](editorial/REVISION_BLOQUE_C11_C13_V1.md). Control editorial interno; sin validación de lectores ni cotejo de una edición identificada.
+
+**Siguiente: C14 y C15.** Entrega que se comprueba, colaboración puesta en acción y cierre original mediante un gesto, sin coda explicativa. Mantener G2 pendiente del cotejo y del director. Los preparativos independientes autorizados pueden continuar si el gate se atasca.
+
+
+## Historial · C08–C10 escritos y revisados
 
 - [C08 V1](manuscrito/C08_V1.md): la prueba con un cuenco falla; cambiar una cosa la vuelve útil sin borrar la ruptura.
 - [C09 V1](manuscrito/C09_V1.md): Elian rectifica ante los adultos; Mara acepta colaborar sin dar el conflicto por cerrado.
@@ -33,7 +43,7 @@ Las pruebas se guardan en `ilustraciones/` y se enlazan en la [lista de revisió
 
 ## Ilustraciones dentro de capítulo · primera inserción hecha
 
-El director pide descansos visuales que ayuden a imaginar la historia, además de las aperturas. [C05 ilustrado](https://github.com/vsalesa/books/blob/52764061b292ff09f3519aa24febd9147ee5e31c/ndi-mandino-11/manuscrito/C05_LECTURA_ILUSTRADA_V1.md) y [plan de viñetas](https://github.com/vsalesa/books/blob/52764061b292ff09f3519aa24febd9147ee5e31c/ndi-mandino-11/ilustraciones/PLAN_ILUSTRACIONES_INTERMEDIAS_V1.md) verificados. Grafito y aguada, viñetas integradas en el texto y no en cada capítulo. C08, C10 y C14 son emplazamientos candidatos, no arte ya generado. No modifica C05 V1 ni bloquea F04.
+El director pide descansos visuales que ayuden a imaginar la historia, además de las aperturas. [C05 ilustrado](https://github.com/vsalesa/books/blob/52764061b292ff09f3519aa24febd9147ee5e31c/ndi-mandino-11/manuscrito/C05_LECTURA_ILUSTRADA_V1.md) y [plan de viñetas](https://github.com/vsalesa/books/blob/52764061b292ff09f3519aa24febd9147ee5e31c/ndi-mandino-11/ilustraciones/PLAN_ILUSTRACIONES_INTERMEDIAS_V1.md) verificados. Grafito y aguada, viñetas integradas en el texto y no en cada capítulo. C08 ya tiene una prueba guardada pendiente de revisión; C10 y C14 siguen como emplazamientos candidatos. No modifica C05 V1 ni bloquea F04.
 
 ## Arte piloto · B elegido y prueba A5 bien recibida (no bloquea F04)
 
