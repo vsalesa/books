@@ -1,5 +1,9 @@
 # Seguimiento
 
+## Cuaderno de Elian · decisión de contenido
+
+El director pidió incorporar juegos breves para el lector de 11 años. [Plan maestro, sección 8](https://github.com/vsalesa/books/blob/f1d50db6a9a06be7140567492abfae399f8ebef1/ndi-mandino-11/PLAN_MAESTRO_PRODUCCION_V1.md#8-cuaderno-de-elian--cinco-juegos-opcionales): cinco retos después de C02, C05, C08, C11 y C14, todos juntos al final del libro. C02 y C05 ya tienen anclajes verificables; los otros tres se ajustan a sus escenas redactadas. No se han producido todavía el cuaderno ilustrado ni la maqueta. No altera capítulos aprobados ni frena F04.
+
 ## Ilustraciones dentro de capítulo · primera inserción hecha
 
 El director pide descansos visuales que ayuden a imaginar la historia, además de las aperturas. [C05 ilustrado](https://github.com/vsalesa/books/blob/52764061b292ff09f3519aa24febd9147ee5e31c/ndi-mandino-11/manuscrito/C05_LECTURA_ILUSTRADA_V1.md) y [plan de viñetas](https://github.com/vsalesa/books/blob/52764061b292ff09f3519aa24febd9147ee5e31c/ndi-mandino-11/ilustraciones/PLAN_ILUSTRACIONES_INTERMEDIAS_V1.md) verificados. Grafito y aguada, viñetas integradas en el texto y no en cada capítulo. C08, C10 y C14 son emplazamientos candidatos, no arte ya generado. No modifica C05 V1 ni bloquea F04.
