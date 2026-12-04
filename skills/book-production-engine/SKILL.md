@@ -20,3 +20,6 @@ El perfil de autor complementa el género y no puede eludir objetivos esenciales
 - Informar de estado, bloqueos y próximos pasos. No inventar resultados, lecturas humanas, agentes ni ejecución en segundo plano.
 ## Evolución conjunta
 Usar ndi-mandino-11 como piloto sin bloquear el libro por falta de un motor perfecto. Tras cada fase registrar evidencias, fricciones, reglas candidatas y pruebas. Generalizar solo patrones reutilizables; mantener decisiones del libro locales. Versionar cambios de arquitectura por separado; no invalidar trabajo aprobado salvo impacto demostrado. No cambiar perfiles ni contrato sin autorización.
+
+## Taxonomía abierta de diseño y análisis
+En P03/P04 consultar references/CATALOGO_NARRATIVO.md, templates/NARRATIVE_CONFIG.yaml y examples/APERTURAS_COMPARADAS.md. Usar perfiles multivalor, alcance local y extensiones libres; describir, no encorsetar. Evaluar rupturas deliberadas por función narrativa y no por conformidad con un canon. No cambiar contrato editorial ni objetivos esenciales. Aprobar configuración con G1.

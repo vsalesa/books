@@ -1,0 +1,50 @@
+schema_version: '0.1.0'
+project_id: null
+status: draft
+genre_profile: null
+author_profile: null
+protected: [editorial_contract, essential_intent, rights]
+dimensions:
+  composition: {primary: null, secondary: [], intensity: null, priority: flexible, rationale: null}
+  dramatic_model: {primary: null, secondary: [], intensity: null, priority: flexible, rationale: null}
+  opening: {primary: null, secondary: [], intensity: null, priority: flexible, rationale: null}
+  chronology: {primary: null, secondary: [], intensity: null, priority: flexible, rationale: null}
+  narrator: {primary: null, secondary: [], intensity: null, priority: flexible, rationale: null}
+  focalization: {primary: null, secondary: [], intensity: null, priority: flexible, rationale: null}
+  tense: {primary: null, secondary: [], intensity: null, priority: flexible, rationale: null}
+  pace: {primary: null, secondary: [], intensity: null, priority: flexible, rationale: null}
+  tension: {primary: null, secondary: [], intensity: null, priority: flexible, rationale: null}
+  description: {primary: null, secondary: [], intensity: null, priority: flexible, rationale: null}
+  exposition: {primary: null, secondary: [], intensity: null, priority: flexible, rationale: null}
+  dialogue: {primary: null, secondary: [], intensity: null, priority: flexible, rationale: null}
+  interiority: {primary: null, secondary: [], intensity: null, priority: flexible, rationale: null}
+  register: {primary: null, secondary: [], intensity: null, priority: flexible, rationale: null}
+  syntax: {primary: null, secondary: [], intensity: null, priority: flexible, rationale: null}
+  tone: {primary: null, secondary: [], intensity: null, priority: flexible, rationale: null}
+  character_arc: {primary: null, secondary: [], intensity: null, priority: flexible, rationale: null}
+  conflict: {primary: null, secondary: [], intensity: null, priority: flexible, rationale: null}
+  causality: {primary: null, secondary: [], intensity: null, priority: flexible, rationale: null}
+  symbolism: {primary: null, secondary: [], intensity: null, priority: flexible, rationale: null}
+  information: {primary: null, secondary: [], intensity: null, priority: flexible, rationale: null}
+  distance: {primary: null, secondary: [], intensity: null, priority: flexible, rationale: null}
+  theme: {primary: null, secondary: [], intensity: null, priority: flexible, rationale: null}
+  immersion: {primary: null, secondary: [], intensity: null, priority: flexible, rationale: null}
+  complexity: {primary: null, secondary: [], intensity: null, priority: flexible, rationale: null}
+  ambiguity: {primary: null, secondary: [], intensity: null, priority: flexible, rationale: null}
+  chapter_ending: {primary: null, secondary: [], intensity: null, priority: flexible, rationale: null}
+  ending: {primary: null, secondary: [], intensity: null, priority: flexible, rationale: null}
+  reader_effect: {primary: null, secondary: [], intensity: null, priority: flexible, rationale: null}
+  devices: {primary: null, secondary: [], intensity: null, priority: flexible, rationale: null}
+  space: {primary: null, secondary: [], intensity: null, priority: flexible, rationale: null}
+  narrative_levels: {primary: null, secondary: [], intensity: null, priority: flexible, rationale: null}
+  duration: {primary: null, secondary: [], intensity: null, priority: flexible, rationale: null}
+  frequency: {primary: null, secondary: [], intensity: null, priority: flexible, rationale: null}
+  reliability: {primary: null, secondary: [], intensity: null, priority: flexible, rationale: null}
+  speech: {primary: null, secondary: [], intensity: null, priority: flexible, rationale: null}
+  experimentation: {primary: null, secondary: [], intensity: null, priority: flexible, rationale: null}
+  agency: {primary: null, secondary: [], intensity: null, priority: flexible, rationale: null}
+local_overrides: []
+custom_dimensions: []
+deliberate_deviations: []
+observed_profile: {}
+evaluation: {evidence: [], approval: null}
