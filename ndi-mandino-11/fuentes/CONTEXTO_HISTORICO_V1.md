@@ -1,0 +1,7 @@
+# Contexto histórico preliminar
+2026-12-04. Objetivo: dar verosimilitud al mundo ficticio del aprendiz de mercaderes, sin reconstruir episodios de Mandino.
+- https://www.historians.org/resource/objects-of-trade-and-transport-in-the-ancient-mediterranean/ — ánforas cerámicas para alimentos y comercio mediterráneo, recipientes menores de uso cotidiano, reutilización de cerámica.
+- https://www.archaeologydataservice.ac.uk/archives/view/amphora_ahrb_2005/info_intro.cfm — arqueología de ánforas y transporte de productos agrícolas, especialmente marítimo, en época romana.
+- https://www.cambridge.org/core/journals/journal-of-roman-archaeology/article/do-shape-and-size-matter-the-distribution-of-amphore-cretoise-4-containers-1st3rd-c-ce/BDD4164B5E6E5D93AF5E12240FC0FC84 — ejemplo de estudio de distribución, transporte fluvial y terrestre de ánforas de época romana.
+- https://www.penguinrandomhouse.com/books/106912/the-greatest-salesman-in-the-world-by-og-mandino/9780307780904/ — ficha editorial de Mandino; confirma fábula y filosofía vital. No equivale al cotejo integral de una edición.
+Decisiones: taller de cerámica y mercado portuario plausibles; ciudad y personajes ficticios. Evitar afirmar que todos los recipientes o marcas seguían un patrón universal. Pendiente verificar región, fechas, nombres, organización del oficio, transporte concreto, calendario comercial, moneda y contexto religioso antes de fijarlos. No introducir datos de precisión no comprobada en el piloto.
