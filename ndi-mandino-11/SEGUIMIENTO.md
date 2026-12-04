@@ -1,14 +1,19 @@
 # Seguimiento
 
-## Próxima tanda · previo de C08–C10
+## Vigente · C08–C10 escritos y revisados
 
-[Plan comentado antes de redactar](editorial/PREVIO_BLOQUE_C08_C10_V1.md): C08 prueba fallida y humor; C09 disculpa sin reconciliación instantánea; C10 registro que otros pueden actualizar. El aviso, el molino y la entrega siguen abiertos. Revisar cambios posteriores del director antes de redactar.
+- [C08 V1](manuscrito/C08_V1.md): la prueba con un cuenco falla; cambiar una cosa la vuelve útil sin borrar la ruptura.
+- [C09 V1](manuscrito/C09_V1.md): Elian rectifica ante los adultos; Mara acepta colaborar sin dar el conflicto por cerrado.
+- [C10 V1](manuscrito/C10_V1.md): el grupo distingue bulto, destino y recepción. Daro actualiza por sí solo el registro de un traslado temporal.
+- [Previo](editorial/PREVIO_BLOQUE_C08_C10_V1.md) y [revisión interna](editorial/REVISION_BLOQUE_C08_C10_V1.md). Control por nueve escenas, tres capítulos y bloque; el juego de C08 ya tiene anclaje, no se ha producido todavía.
 
-## Programación de escritura · hora peninsular (Madrid)
+**Siguiente: C11**, plantear una decisión viable hacia la feria sin dar por hecho el aviso ni la entrega del molino. Mantener el cotejo de una edición identificada antes de cerrar G2. F04 sigue abierta y no se inician arte de lote, maquetación definitiva ni publicación.
 
-Tandas programadas para la noche del 4 al 5 de diciembre de 2026: **viernes 4 a las 22:14** y **sábado 5 a las 00:14, 02:14, 04:14 y 06:14**. La primera produjo C05–C07. El turno nominal de las 00:14 corresponde al previo C08–C10. La siguiente hora que muestra la programación activa al anotar este calendario es **02:14**.
+## Programación vigente · sábado 5 de diciembre, hora peninsular (Madrid)
 
-Son ventanas de arranque, no horas de entrega: hasta tres capítulos revisados por tanda. Se parte siempre del último punto verificado. Entre tandas no hay escritura continua. Las ventanas posteriores son de reserva si sigue habiendo manuscrito autorizado: no se ejecutan si termina F04, hay un bloqueo material, toca una aprobación o el director pide parar. Ante una parada real, avisar por chat con su motivo y el punto de reanudación. El calendario es una foto de esta programación, no un horario diario permanente.
+La programación activa se verificó con **19 ventanas a intervalos de 30 minutos**, de **00:14 a 09:14**: 00:14, 00:44, 01:14, 01:44, 02:14, 02:44, 03:14, 03:44, 04:14, 04:44, 05:14, 05:44, 06:14, 06:44, 07:14, 07:44, 08:14, 08:44 y 09:14. Sustituye el horario anterior de dos horas. El bloque C05–C07 pertenece a la programación anterior, cuya primera ventana fue a las 22:14 del viernes 4.
+
+Son ventanas de arranque, no horas de entrega: hasta tres capítulos revisados por tanda. Se reanuda desde el último commit verificado; no se duplica un bloque en curso ni se sobrescribe trabajo concurrente. Las ventanas no necesarias se desactivan si termina F04, se necesita una aprobación, hay un bloqueo material o el director pide parar. En ese caso, avisar por chat con motivo y punto de reanudación.
 
 ## Regla de archivo · siempre en GitHub
 
@@ -26,7 +31,7 @@ El director pide descansos visuales que ayuden a imaginar la historia, además d
 
 El director eligió **B, grafito y aguada**, en la [comparativa de C01](ilustraciones/GA_C01_COMPARATIVA_V1.md). [Prueba de apertura A5, texto real y ficha de QA](https://github.com/vsalesa/books/blob/89ef8fded20bb7a4ecc8d8167dd69b52a139992b/ndi-mandino-11/ilustraciones/GA_C01_APERTURA_B_V1.md), PDF verificado. La prueba es de dirección visual; usa Liberation Serif provisionalmente sin cambiar la especificación tipográfica del libro. Al director le encantó la muestra A5. Conservarla como referencia visual para proporción, aire y composición. Esta valoración no cierra por sí sola el gate técnico GA ni autoriza el lote. La escritura sigue por su propio itinerario.
 
-## Vigente · C05–C07 escritos y revisados
+## Historial · C05–C07 escritos y revisados
 
 F04 sigue abierta con G1 aprobado. Se mantiene la comprobación de edición identificada antes de cerrar G2.
 
