@@ -1,8 +1,8 @@
 # Seguimiento
 
-## Arte piloto · elección A/B pendiente (no bloquea F04)
+## Arte piloto · B elegido; prueba A5 lista (no bloquea F04)
 
-[Comparativa de C01, versión verificada](https://github.com/vsalesa/books/blob/6507ff488ff01067a34989225ed7316f1bc39192/ndi-mandino-11/ilustraciones/GA_C01_COMPARATIVA_V1.md). Misma escena y composición: **A**, tinta expresiva a la izquierda; **B**, grafito y aguada a la derecha. Recomendación A como lenguaje principal por su claridad a tamaño reducido. Cuando el director elija, preparar una página A5 de prueba para revisión GA. No producir el lote de ilustraciones aún. La escritura sigue por su propio itinerario.
+El director eligió **B, grafito y aguada**, en la [comparativa de C01](ilustraciones/GA_C01_COMPARATIVA_V1.md). [Prueba de apertura A5, texto real y ficha de QA](https://github.com/vsalesa/books/blob/89ef8fded20bb7a4ecc8d8167dd69b52a139992b/ndi-mandino-11/ilustraciones/GA_C01_APERTURA_B_V1.md), PDF verificado. La prueba es de dirección visual; usa Liberation Serif provisionalmente sin cambiar la especificación tipográfica del libro. Pendiente valoración de la apertura; no iniciar el lote. La escritura sigue por su propio itinerario.
 
 ## Vigente · C05–C07 escritos y revisados
 
