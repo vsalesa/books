@@ -31,7 +31,7 @@ En las dos muestras se conserva el mismo dilema: el comprador pide que Elian ano
 >
 > —Ayúdame a decirlo —dijo, tan bajo que el hombre le acercó el punzón.
 >
-> Elian trazó las marcas. Al llegar a diez, dejó la punta sobre la madera.
+> Elian trazó las marcas. Al llegar a diez, dejó quieta la punta del punzón.
 >
 > —Estas son las que han llegado. Si espera, voy a buscar las otras.
 >
@@ -57,7 +57,7 @@ En las dos muestras se conserva el mismo dilema: el comprador pide que Elian ano
 >
 > Mara no contestó. Esperó a que él diese el primer paso y caminó a su lado.
 >
-> Elian dejó la bolsa de fichas junto a la tablilla.
+> Elian volvió a la mesa.
 >
 > —Puedo marcar las diez o llevarme las jarras. Las doce todavía no se las puedo marcar.
 >
