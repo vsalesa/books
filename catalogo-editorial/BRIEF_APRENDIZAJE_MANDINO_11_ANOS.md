@@ -1,0 +1,33 @@
+# Brief pedagógico — primer libro NDI
+Estado: especificación inicial, no manuscrito. Lector objetivo: 11 años. Skill: ../skills/immersive-learning-fiction/SKILL.md. Mantener el contrato editorial heredado completo; no reducir formato, calidad, arte ni maquetación.
+
+## Fidelidad a la inspiración
+Conservar las ideas generales de aprendizaje de El vendedor más grande del mundo, de Og Mandino, en una novela original. No reproducir sus textos, personajes, trama, dispositivo de pergaminos ni estructura literaria distintiva. La matriz siguiente es un instrumento interno de trazabilidad y no un índice obligatorio de capítulos.
+
+| ID | Idea de origen | Objetivo adecuado a los 11 años | Evidencia narrativa o de transferencia |
+|---|---|---|---|
+| M01 | Hábitos | Construir rutinas útiles mediante práctica repetida | Elegir un hábito pequeño y retomarlo tras un olvido |
+| M02 | Amor | Tratar a otros y a uno mismo con bondad y respeto | Actuar con empatía sin renunciar a límites personales |
+| M03 | Perseverancia | Aprender del fracaso, ajustar la estrategia y continuar cuando sea razonable | Revisar un intento y decidir si persistir, pedir ayuda o cambiar de rumbo |
+| M04 | Singularidad | Reconocer capacidades propias y valor personal sin comparación constante | Identificar una fortaleza sin depender del resultado |
+| M05 | Presente | Aprovechar el día, sin ansiedad ni urgencia por la muerte | Elegir una acción significativa hoy, incluyendo descanso y juego |
+| M06 | Emociones | Reconocer emociones y regular la respuesta | Nombrar una emoción y elegir cómo actuar |
+| M07 | Humor | Relativizar éxitos y dificultades con humor amable | Reírse de una equivocación sin humillar a nadie |
+| M08 | Crecimiento y aportación | Desarrollar habilidades y contribuir, no medir dignidad por productividad | Mejorar una capacidad y utilizarla para ayudar |
+| M09 | Acción | Pasar de intención a un primer paso concreto | Empezar una tarea viable sin esperar condiciones perfectas |
+| M10 | Orientación espiritual | Buscar sabiduría, humildad y orientación | Distinguir orientación de recompensa material; reconocer cuándo pedir ayuda |
+
+M10: el original incluye oración a Dios. Conservar su dimensión espiritual; tratamiento explícitamente religioso o filosófico pendiente de decisión editorial. No eliminarlo ni imponer creencias sin definir el encargo.
+
+## Método
+El original también propone interiorizar principios mediante lectura repetida: tres lecturas diarias de cada unidad durante treinta días. Conservar la idea de práctica sostenida y transferencia, pero diseñar una experiencia nueva, voluntaria, adecuada a la edad y sin reproducir el protocolo distintivo. Retos breves y opcionales en un cuaderno independiente; recurrencia natural de ideas en diferentes escenas. Evitar moralejas y mantener cierres narrativos intactos.
+
+## Aceptación
+Cobertura interna 10/10 de objetivos; cada uno vinculado a decisiones, consecuencias o experiencias concretas y a una posible transferencia. No exigir diez capítulos ni un orden fijo. Validar que la historia interesa sin el material pedagógico. No prometer éxito inevitable por esfuerzo, ni confundir autorregulación con reprimir emociones. El valor personal no depende de rendimiento. No afirmar eficacia real sin evaluación con lectores.
+
+Referencias conceptuales:
+- https://readingraphics.com/book-summary-the-greatest-salesman-in-the-world/
+- https://thefpagroup.com/book-summaries/the-greatest-salesman-in-the-world/
+- https://www.goodreads.com/book/show/67321456-el-vendedor-mas-grande-del-mundo
+
+Pendientes: premisa, arco narrativo, tratamiento espiritual, extensión final, manuscrito, arte, pruebas y revisión de imprenta. El libro no se ha generado.
