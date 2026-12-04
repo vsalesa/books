@@ -9,3 +9,5 @@ Sin manuscrito completo, arte ni maqueta todavía. Skill y formato editorial int
 Arquitectura paralela: book-production-engine con ocho child skills y router declarativo guardados; biblioteca objetivo 350 fichas más perfiles de obras, pendiente de desarrollo por lotes. Mantener ambas líneas activas; si el trabajo arquitectónico interfiere con el libro, priorizar el libro. No migrar contenido aprobado sin análisis de impacto. Siguiente paso literario: consolidar fuentes/contexto y piloto para G1.
 
 Decisión del director: revisión continua obligatoria; correcciones ordinarias delegadas; consultar solo decisiones materiales con alternativas probadas internamente y gates acordados. Aplicar protocolo de arquitectura. Siguiente: completar piloto V1 y revisión interna comparativa antes de G1. No se ha aprobado el piloto ni generado manuscrito completo.
+
+Avance: C01 piloto V1 completo como candidato y revisión interna documentada; G1 pendiente. Handoff a coordinador disponible. No se ha comenzado F04 ni aprobado longitud, título o voz definitiva. Prioridad del libro; no ampliación de arquitectura en esta iteración.
