@@ -1,0 +1,4 @@
+# Selección conversacional
+Interpretar intención en el chat; elegir ruta declarativa y cargar children/<id>/SKILL.md. Si varias tareas, ordenar por dependencias. Consultar estado, género, perfil autoral, contrato y referencias pertinentes; no cargar toda la biblioteca. Si el usuario delega, elegir y justificar. Si queda decisión material, mostrar 2–3 alternativas con ejemplos y preguntar solo esa decisión. Registrar elección en proyecto. No repetir requisitos conocidos. Respetar gates.
+Script futuro opcional: entrada ID de ruta explícito, salida rutas existentes; sin infraestructura ni LLM adicional. El chat interpreta lenguaje natural. IDs estables para futuro RAG, no implementado.
+Ejemplo: «empieza de forma descriptiva» → choose_opening → diseño, escenas, estilo → catálogo y ejemplos → comparar muestras y guardar elección sin cambiar trama o formato.

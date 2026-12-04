@@ -23,3 +23,6 @@ Usar ndi-mandino-11 como piloto sin bloquear el libro por falta de un motor perf
 
 ## Taxonomía abierta de diseño y análisis
 En P03/P04 consultar references/CATALOGO_NARRATIVO.md, templates/NARRATIVE_CONFIG.yaml y examples/APERTURAS_COMPARADAS.md. Usar perfiles multivalor, alcance local y extensiones libres; describir, no encorsetar. Evaluar rupturas deliberadas por función narrativa y no por conformidad con un canon. No cambiar contrato editorial ni objetivos esenciales. Aprobar configuración con G1.
+
+## Jerarquía conversacional y alcance
+Entrada única: children/editorial-router/SKILL.md y routing/ROUTES.yaml. Resolver intención y cargar solo child skills y referencias necesarias, añadiendo género y perfil autoral opcional. Child skills son instrucciones locales, no agentes autónomos instalados. Consultar knowledge/INDEX.md. No aplicación, servidor, base vectorial ni RAG por ahora; script determinista de rutas opcional. No inventar fichas ausentes. Mantener dos líneas de trabajo coordinadas: producción del libro como camino crítico, biblioteca y arquitectura como backlog independiente. Solo bloquear un libro por gates, derechos, defectos críticos o dependencias reales del propio libro, nunca por completar el catálogo general. El piloto alimenta el conocimiento mediante evidencias revisables; no convertir borradores en reglas probadas.

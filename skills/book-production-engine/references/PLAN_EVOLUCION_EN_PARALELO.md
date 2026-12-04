@@ -1,0 +1,4 @@
+# Plan coordinado de producción y conocimiento
+Línea A, camino crítico: ndi-mandino-11. Contrastar fuentes y contexto, cerrar arquitectura, redactar piloto, G1, manuscrito por bloques, G2, arte, edición y G3. Mantener contrato A5 y calidad heredada.
+Línea B, arquitectura: jerarquía y router, biblioteca por lotes, perfiles de autor, pruebas. El objetivo de 350 fichas más obras no es un prerrequisito para escribir. Seleccionar primero conocimientos que solucionen necesidades reales del libro. Registrar evidencia, ampliar bibliotecas y probar reglas sin alterar aprobaciones previas.
+En cada iteración entregar un avance concreto del libro y, cuando proceda, una mejora reutilizable. Las líneas son organizativas, no promesa de ejecución simultánea en segundo plano. No crear aplicación ni RAG; herramientas locales opcionales solo si necesarias.

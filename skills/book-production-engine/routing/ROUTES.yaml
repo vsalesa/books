@@ -1,0 +1,14 @@
+version: '0.1.0'
+default: editorial-router
+routes:
+  new_book: ["editorial-router","literary-design","author-style"]
+  choose_structure: ["literary-design"]
+  choose_opening: ["literary-design","scene-construction","author-style"]
+  choose_author: ["author-style"]
+  write_scene: ["scene-construction","manuscript-production"]
+  write_chapter: ["manuscript-production","scene-construction"]
+  review: ["literary-review"]
+  illustrate: ["art-direction"]
+  layout: ["editorial-production"]
+  continue: ["editorial-router"]
+  knowledge_query: ["literary-design"]
