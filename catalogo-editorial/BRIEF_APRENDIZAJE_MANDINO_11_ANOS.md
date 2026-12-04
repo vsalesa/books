@@ -1,6 +1,9 @@
 # Brief pedagógico — primer libro NDI
 Estado: especificación inicial, no manuscrito. Lector objetivo: 11 años. Skill: ../skills/immersive-learning-fiction/SKILL.md. Mantener el contrato editorial heredado completo; no reducir formato, calidad, arte ni maquetación.
 
+## Principio rector: mínima desviación
+Conservar con máxima fidelidad las ideas generales, su orden, intención filosófica, dimensión espiritual y práctica sostenida. Mantener el marco histórico de mercaderes, aprendizaje y relación maestro-aprendiz como elementos generales. Adaptar únicamente vocabulario, sintaxis, ritmo, accesibilidad y situaciones cuando sea imprescindible para un lector de 11 años. No añadir enseñanzas ajenas que desplacen las originales. No alterar formato ni calidad editorial. Si se obtiene autorización para adaptar la obra, evaluar una adaptación fiel de personajes, trama y dispositivo narrativo; sin autorización, desarrollar una historia independiente sin reproducir esos elementos distintivos. El alcance de derechos está pendiente de aclaración. No iniciar una adaptación fiel destinada a explotación sin resolverlo.
+
 ## Fidelidad a la inspiración
 Conservar las ideas generales de aprendizaje de El vendedor más grande del mundo, de Og Mandino, en una novela original. No reproducir sus textos, personajes, trama, dispositivo de pergaminos ni estructura literaria distintiva. La matriz siguiente es un instrumento interno de trazabilidad y no un índice obligatorio de capítulos.
 
@@ -23,11 +26,11 @@ M10: el original incluye oración a Dios. Conservar su dimensión espiritual; tr
 El original también propone interiorizar principios mediante lectura repetida: tres lecturas diarias de cada unidad durante treinta días. Conservar la idea de práctica sostenida y transferencia, pero diseñar una experiencia nueva, voluntaria, adecuada a la edad y sin reproducir el protocolo distintivo. Retos breves y opcionales en un cuaderno independiente; recurrencia natural de ideas en diferentes escenas. Evitar moralejas y mantener cierres narrativos intactos.
 
 ## Aceptación
-Cobertura interna 10/10 de objetivos; cada uno vinculado a decisiones, consecuencias o experiencias concretas y a una posible transferencia. No exigir diez capítulos ni un orden fijo. Validar que la historia interesa sin el material pedagógico. No prometer éxito inevitable por esfuerzo, ni confundir autorregulación con reprimir emociones. El valor personal no depende de rendimiento. No afirmar eficacia real sin evaluación con lectores.
+Cobertura interna 10/10 de objetivos; cada uno vinculado a decisiones, consecuencias o experiencias concretas y a una posible transferencia. Conservar el orden conceptual original como preferencia del autor, sin imponer diez capítulos ni reproducir la estructura expresiva distintiva del original. Validar que la historia interesa sin el material pedagógico. No prometer éxito inevitable por esfuerzo, ni confundir autorregulación con reprimir emociones. El valor personal no depende de rendimiento. No afirmar eficacia real sin evaluación con lectores.
 
 Referencias conceptuales:
 - https://readingraphics.com/book-summary-the-greatest-salesman-in-the-world/
 - https://thefpagroup.com/book-summaries/the-greatest-salesman-in-the-world/
 - https://www.goodreads.com/book/show/67321456-el-vendedor-mas-grande-del-mundo
 
-Pendientes: premisa, arco narrativo, tratamiento espiritual, extensión final, manuscrito, arte, pruebas y revisión de imprenta. El libro no se ha generado.
+Pendientes: alcance y autorización de adaptación, premisa, arco narrativo, tratamiento espiritual, extensión final, manuscrito, arte, pruebas y revisión de imprenta. El libro no se ha generado.
