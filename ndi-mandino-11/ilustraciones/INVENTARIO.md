@@ -2,6 +2,8 @@
 
 **GitHub es la fuente de verdad de este proyecto.** Guardar en `vsalesa/books` los manuscritos y planes versionados, decisiones, originales de ilustración, pruebas, maquetas editables y PDFs. Incluir también los renders que se entreguen como referencia visual. Los adjuntos en el chat solo son copias de consulta. No subir material privado, copias de obras ajenas, credenciales ni datos de menores a este repositorio público. La copia de consulta de Mandino queda fuera; solo se guardan las conclusiones editoriales propias.
 
+[Lista para revisar imágenes de capítulos](LISTA_REVISION_IMAGENES.md): qué abrir, qué comprobar y qué sigue en cola.
+
 ## Archivos ya guardados
 
 | Uso | Archivo en GitHub | Versión o vínculo |
