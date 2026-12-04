@@ -4,3 +4,5 @@ Observación E01: separar creación de artefactos de su validación: matriz conc
 E02: voz autoral separada de intención pedagógica. Aún no hay perfil autoral aprobado. Piloto exploratorio para identificar preferencias observables, no para extraer automáticamente una identidad definitiva.
 E03: conservar arquitectura sin bloquear libro por mejoras no esenciales. Evaluar muestra antes de invertir en texto completo y arte.
 Siguiente: revisión del piloto, escaleta de escenas completa, investigación pendiente, decisión espiritual y gates G1. Ninguna mejora se declara validada por este registro.
+
+E04: el usuario define su rol como director editorial. Consultas reducidas a alternativas maduras y gates; revisión continua obligatoria por escena, capítulo, bloque y fase. Protocolo común guardado; eficacia pendiente de aplicación en piloto. No atribuir aprobación humana.
