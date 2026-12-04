@@ -11,13 +11,14 @@ Dirección elegida: **grafito y aguada**, interior monocromo en A5. Esta página
 
 La [comparativa A/B de C01](GA_C01_MUESTRA_V1.png) queda como referencia histórica, no es otra página por aprobar.
 
+| C08 · Viñeta interior | [PNG de la prueba](C08_CUENCO_PRUEBA_V1.png) · [ficha de revisión](C08_CUENCO_PRUEBA_V1.md) | Ver si la imagen aporta humor sin repetirlo y si se entiende el cuenco del revés. En el texto el cuenco ya ha salido de la manta; en la imagen aún se superpone. | **V1 generada, guardada y pendiente de aprobación.** No insertada en el manuscrito. |
+
 ## En cola · todavía sin archivo de imagen
 
 | Prioridad | Capítulo | Propuesta y lugar | Cuándo descartarla o aplazarla |
 |---|---|---|---|
-| 1 | C08 · Viñeta interior | Después de que el cuenco termine boca abajo junto a la sandalia de Elian y pase la broma. Encuadre cercano: manta, cuenco de madera, cordel flojo y las dos piedras. No mostrar el trapo del segundo ensayo. | Si duplicara el gag o dejara poco espacio al texto. El [capítulo C08](../manuscrito/C08_V1.md) ya ofrece la referencia. |
-| 2 | C10 · Viñeta interior | Tras el gesto de Daro que deja vacío el cuadro de recepción. Dos manos, tablilla y luz oblicua, sin escritura que el lector deba descifrar. | Si se lee como ficha escolar o interrumpe el cierre. La [escena C10](../manuscrito/C10_V1.md) manda. |
-| 3 | C14 · Viñeta interior | Un gesto de entrega **después** de que ocurra, si da aire al clímax sin adelantarlo. | Confirmar solo cuando se escriba y revise C14. No generar a partir de la escaleta. |
+| 1 | C10 · Viñeta interior | Tras el gesto de Daro que deja vacío el cuadro de recepción. Dos manos, tablilla y luz oblicua, sin escritura que el lector deba descifrar. | Si se lee como ficha escolar o interrumpe el cierre. La [escena C10](../manuscrito/C10_V1.md) manda. |
+| 2 | C14 · Viñeta interior | Un gesto de entrega **después** de que ocurra, si da aire al clímax sin adelantarlo. | Confirmar solo cuando se escriba y revise C14. No generar a partir de la escaleta. |
 | Después del manuscrito revisado y GA | Resto de aperturas y apoyos del cuaderno | Elegir un motivo distinto y reconocible por capítulo; conservar la apertura de C01 como referencia de composición, no repetir la misma imagen. | No iniciar lote ni maquetación definitiva antes de los controles del proyecto. |
 
 Criterio para aceptar una viñeta: a tamaño real ayuda a imaginar el lugar, la acción o una emoción; no revela lo que aún no ha pasado, ni añade una pausa donde el ritmo necesita seguir. Mantener el manuscrito como prioridad y agrupar las pruebas para revisión del director.

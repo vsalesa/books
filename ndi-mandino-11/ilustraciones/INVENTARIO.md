@@ -12,6 +12,7 @@
 | Ver composición y tamaño real | [PDF A5 de la apertura de C01](GA_C01_APERTURA_B_V1.pdf) | [Ficha y QA](GA_C01_APERTURA_B_V1.md). Es una prueba, no un interior listo para imprimir. |
 | Ver la misma página sin abrir el PDF | [PNG de la prueba A5](GA_C01_APERTURA_B_V1_VISTA.png) | Misma imagen compartida para consulta; se conserva junto al PDF. |
 | Primera ilustración intermedia | [PNG original de los dos árboles](C05_DOS_ARBOLES_V1.png) | [C05 con la viñeta en su sitio](../manuscrito/C05_LECTURA_ILUSTRADA_V1.md). |
+| Prueba de viñeta interior C08 | [PNG original](C08_CUENCO_PRUEBA_V1.png) | [Ficha](C08_CUENCO_PRUEBA_V1.md); pendiente de aprobación, no insertada. |
 | Planificar próximas imágenes | [Plan de viñetas](PLAN_ILUSTRACIONES_INTERMEDIAS_V1.md) | Distingue imágenes ya hechas de emplazamientos candidatos. |
 
 ## Cada nueva entrega

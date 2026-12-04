@@ -29,7 +29,7 @@ El director pidió incorporar juegos breves para el lector de 11 años. [Plan ma
 
 ## Ilustraciones · lista para el director
 
-Las pruebas se guardan en `ilustraciones/` y se enlazan en la [lista de revisión](ilustraciones/LISTA_REVISION_IMAGENES.md), separando archivos listos para abrir de candidatos pendientes de generación. No bloquea el manuscrito ni autoriza el lote.
+Las pruebas se guardan en `ilustraciones/` y se enlazan en la [lista de revisión](ilustraciones/LISTA_REVISION_IMAGENES.md), separando archivos listos para abrir de candidatos pendientes de generación. [C08, prueba V1](ilustraciones/C08_CUENCO_PRUEBA_V1.md) generada y guardada, pendiente de aprobación. El director indica guardar cada nueva prueba incluso si aún no puede revisarla. No bloquea el manuscrito ni autoriza el lote.
 
 ## Ilustraciones dentro de capítulo · primera inserción hecha
 
