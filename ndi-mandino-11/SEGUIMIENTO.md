@@ -1,5 +1,13 @@
 # Seguimiento
 
+## Preparación de G1 · primer revés y reanudación
+
+- [Diseño C03–C04, verificado](https://github.com/vsalesa/books/blob/6d9838a4d65e2e71ce698c7b9c6b243295ed74c1/ndi-mandino-11/editorial/PUENTE_C03_C04_V1.md): Elian ayuda a Mara aun a costa de perder el primer tramo junto a Daro; el camino cortado deja al descubierto la parada omitida y activa M03. Se conserva la separación entre los errores de C01 y H2, y ningún niño toma por su cuenta una decisión de transporte. Sin prosa de F04.
+- **Ruta adicional para F01:** edición española [Debolsillo, primera parte, ISBN 9788499083278](https://www.penguinlibros.com/es/libro-de-negocio/35768-libro-el-vendedor-mas-grande-del-mundo-i-9788499083278). La ficha oficial no da acceso al texto íntegro. Las fichas de [Open Library para Diana 1975](https://openlibrary.org/books/OL22917765M/El_vendedor_m%C3%A1s_grande_del_mundo) distinguen la primera parte (localizar) del préstamo ofrecido para **la secuela**, que no sirve al cotejo. Sin compra, reserva ni contacto externo. Si llega una copia de consulta legítima, cotejar M01–M10 por capítulo/página y marcar confirmados, matizados o no comprobados. No subir la copia al repositorio público.
+- **Comunicación vigente:** continuar sin pedir confirmación rutinaria. Solo avisar cuando se detenga el trabajo de verdad, indicando qué se cerró y qué lo reanuda. No reportar la mera ausencia de mensajes como pausa ni afirmar continuidad en segundo plano si no existe.
+- **Estado al cerrar este tramo:** F01 aún requiere acceso íntegro autorizado. No aprobar G1 ni iniciar F04. No repetir búsqueda de resúmenes ni generar más documentos sustitutivos de esa revisión. El siguiente paso material es cotejar la fuente y llevar al director la versión creativa consolidada.
+
+
 ## Preparación de G1 · diseño de C02 y acceso a Mandino
 
 - [Diseño de C02 y logística, versión verificada](https://github.com/vsalesa/books/blob/e7c5c3d7995ccbadd126b89a8b40d03c7292cda1/ndi-mandino-11/editorial/C02_DISENO_Y_LOGISTICA_V1.md): prueba de Daro sin instrucciones, permiso condicionado resuelto al superarla y H2 reservado para una parada omitida, no otra jarra. Incluye cronología, mapa ficticio y controles de continuidad. Es diseño, no texto de manuscrito.
@@ -35,7 +43,7 @@ El director elige **A con una prueba concreta**: Elian podrá viajar solo si Dar
 4. **Antes de F04:** consigue acceso legítimo a la edición íntegra sin gastar sin permiso; coteja las diez ideas y registra solo conclusiones (no el texto fuente). Comprueba logística de la carga, plazo, mapa interno y cualquier afirmación histórica específica. Después de cerrar F01 y consolidar las versiones, pide la aprobación explícita G1 del expediente con versión concreta. No inicies manuscrito, arte de lote ni publicación mientras no procedan sus gates.
 5. Cada escena, capítulo, bloque (antes entre tres capítulos o 6.000 palabras), acto, cambio de fase y corrección material pasa por la revisión registrada en el motor. El piloto V2 se revisó internamente; no vence aún una revisión de bloque o acto. Cero críticos y mayores abiertos antes de avanzar. Conservar originales y verificar cada escritura en GitHub.
 
-**Acuerdos de trabajo:** Víctor dirige; Alph coordina de forma continuada. Informar al director de cada entregable generado y verificado, además de conservar aquí ruta, versión, evaluación y siguiente paso. Solo pedirle decisiones creativas materiales o gates. El libro precede a la evolución de la arquitectura; no hay aplicación ni RAG.
+**Acuerdos de trabajo:** Víctor dirige; Alph coordina de forma continuada. Conservar aquí ruta, versión, evaluación y siguiente paso. Para los avisos aplicar la pauta más reciente al inicio del seguimiento. Solo pedirle decisiones creativas materiales o gates. El libro precede a la evolución de la arquitectura; no hay aplicación ni RAG.
 
 ## Historial previo (hasta el piloto V1)
 
