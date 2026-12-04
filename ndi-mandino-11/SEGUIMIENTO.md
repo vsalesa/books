@@ -1,5 +1,9 @@
 # Seguimiento
 
+## Regla de archivo · siempre en GitHub
+
+El director confirma que todos los entregables propios de Books van a GitHub, también imágenes y vistas previas útiles. [Inventario visual](ilustraciones/INVENTARIO.md): originales, pruebas, versiones y lugar de uso. Verificar cada escritura y conservar versiones. Los adjuntos son copias de consulta; queda fuera del repositorio público todo material privado o de terceros que no deba publicarse.
+
 ## Cuaderno de Elian · decisión de contenido
 
 El director pidió incorporar juegos breves para el lector de 11 años. [Plan maestro, sección 8](https://github.com/vsalesa/books/blob/f1d50db6a9a06be7140567492abfae399f8ebef1/ndi-mandino-11/PLAN_MAESTRO_PRODUCCION_V1.md#8-cuaderno-de-elian--cinco-juegos-opcionales): cinco retos después de C02, C05, C08, C11 y C14, todos juntos al final del libro. C02 y C05 ya tienen anclajes verificables; los otros tres se ajustan a sus escenas redactadas. No se han producido todavía el cuaderno ilustrado ni la maqueta. No altera capítulos aprobados ni frena F04.
