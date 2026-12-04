@@ -1,5 +1,11 @@
 # Seguimiento
 
+## Vigente · Cotejo directo terminado, G1 pendiente
+
+- **PDF de consulta leído:** los diez apartados de Mandino están contrastados en el [cotejo V3 verificado](https://github.com/vsalesa/books/blob/d04e6b6971fdc609b7f08b3433859aaab602c133/ndi-mandino-11/fuentes/COTEJO_MANDINO_V3.md). El archivo no se comparte ni sube al repositorio. Tiene anuncios, errores de transcripción y no identifica con fiabilidad la edición o traducción. La validación conceptual ya no está bloqueada por falta de texto; la condición de fuente editorial identificada queda abierta.
+- [Expediente G1 actualizado y verificado](https://github.com/vsalesa/books/blob/5ae8519d136ed430f4c687d2bb5f248f7bbe8ca4/ndi-mandino-11/editorial/DOSSIER_G1_V2.md): C01 V2A.1 es la versión seleccionada, con diseño de C02–C04 y ajustes filosóficos trazables. No reabrir A/B. No hay motivo para reescribir C01 con las lecciones.
+- **En pausa al cerrar este tramo:** falta decisión humana. Si aparece una edición identificada, contrastar las diferencias y presentar G1. Si el director acepta explícitamente usar V3 como fuente provisional y aprueba G1 del expediente, iniciar F04 comenzando C02 y conservar el cotejo editorial como condición de cierre de G2. No confundir estas aprobaciones con permiso de adaptación o publicación. Sin autorización expresa, F04 queda cerrado.
+
 ## Preparación de G1 · primer revés y reanudación
 
 - [Diseño C03–C04, verificado](https://github.com/vsalesa/books/blob/6d9838a4d65e2e71ce698c7b9c6b243295ed74c1/ndi-mandino-11/editorial/PUENTE_C03_C04_V1.md): Elian ayuda a Mara aun a costa de perder el primer tramo junto a Daro; el camino cortado deja al descubierto la parada omitida y activa M03. Se conserva la separación entre los errores de C01 y H2, y ningún niño toma por su cuenta una decisión de transporte. Sin prosa de F04.
