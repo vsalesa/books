@@ -1,5 +1,12 @@
 # Seguimiento
 
+## Preparación de G1 · diseño de C02 y acceso a Mandino
+
+- [Diseño de C02 y logística, versión verificada](https://github.com/vsalesa/books/blob/e7c5c3d7995ccbadd126b89a8b40d03c7292cda1/ndi-mandino-11/editorial/C02_DISENO_Y_LOGISTICA_V1.md): prueba de Daro sin instrucciones, permiso condicionado resuelto al superarla y H2 reservado para una parada omitida, no otra jarra. Incluye cronología, mapa ficticio y controles de continuidad. Es diseño, no texto de manuscrito.
+- **Acceso a la fuente:** [Diana/Planeta confirma la edición EPUB en español](https://www.planetadelibros.com.mx/libro-el-vendedor-mas-grande-del-mundo/336179?soporte=335906), ISBN 9786070779763. [Google Libros](https://books.google.com/books?hl=es&id=CKc5EAAAQBAJ) muestra ficha, índice parcial y vista previa, no el texto íntegro en el acceso comprobado. [OverDrive, red Serra](https://serra.overdrive.com/media/6446053) lista ese ISBN para préstamo, sin acceso confirmado desde la cuenta o región del director. No pude verificar disponibilidad local en eBiblio Aragón; no interpretar la ausencia de una ficha pública indexada como un negativo del catálogo. No se contrató, compró ni descargó ninguna edición. No confundir la segunda parte ni un resumen con la obra de referencia.
+- **Estado de trabajo: en pausa al cerrar esta revisión.** Falta acceso autorizado a la edición íntegra para el cotejo F01. Al reanudar, verificar M01–M10 por ubicación y propósito, registrar conclusiones sin copiar la obra al repositorio, y consolidar el dossier para aprobación G1. Mantener V2A.1 y el diseño de C02; no iniciar F04 ni reabrir A/B. Avisar explícitamente al director si la producción queda en pausa o bloqueada y por qué.
+
+
 ## Decisión vigente · C01 V2A.1
 
 El director elige **A con una prueba concreta**: Elian podrá viajar solo si Daro puede preparar la carga con sus marcas sin que Elian se las explique. Versión vigente para el siguiente cotejo de G1: [C01 V2A.1, commit 09929c9](https://github.com/vsalesa/books/blob/09929c9d9f3695e581077db87155d31b49cb0090/ndi-mandino-11/manuscrito/C01_PILOTO_V2A_1.md#L278-L284). V2A y V2B quedan conservadas. No se vuelve a pedir la elección A/B.
