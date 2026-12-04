@@ -1,5 +1,9 @@
 # Seguimiento
 
+## Arte piloto · elección A/B pendiente (no bloquea F04)
+
+[Comparativa de C01, versión verificada](https://github.com/vsalesa/books/blob/6507ff488ff01067a34989225ed7316f1bc39192/ndi-mandino-11/ilustraciones/GA_C01_COMPARATIVA_V1.md). Misma escena y composición: **A**, tinta expresiva a la izquierda; **B**, grafito y aguada a la derecha. Recomendación A como lenguaje principal por su claridad a tamaño reducido. Cuando el director elija, preparar una página A5 de prueba para revisión GA. No producir el lote de ilustraciones aún. La escritura sigue por su propio itinerario.
+
 ## Vigente · C05–C07 escritos y revisados
 
 F04 sigue abierta con G1 aprobado. Se mantiene la comprobación de edición identificada antes de cerrar G2.
