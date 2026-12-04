@@ -1,5 +1,9 @@
 # Seguimiento
 
+## Ilustraciones dentro de capítulo · primera inserción hecha
+
+El director pide descansos visuales que ayuden a imaginar la historia, además de las aperturas. [C05 ilustrado](https://github.com/vsalesa/books/blob/52764061b292ff09f3519aa24febd9147ee5e31c/ndi-mandino-11/manuscrito/C05_LECTURA_ILUSTRADA_V1.md) y [plan de viñetas](https://github.com/vsalesa/books/blob/52764061b292ff09f3519aa24febd9147ee5e31c/ndi-mandino-11/ilustraciones/PLAN_ILUSTRACIONES_INTERMEDIAS_V1.md) verificados. Grafito y aguada, viñetas integradas en el texto y no en cada capítulo. C08, C10 y C14 son emplazamientos candidatos, no arte ya generado. No modifica C05 V1 ni bloquea F04.
+
 ## Arte piloto · B elegido y prueba A5 bien recibida (no bloquea F04)
 
 El director eligió **B, grafito y aguada**, en la [comparativa de C01](ilustraciones/GA_C01_COMPARATIVA_V1.md). [Prueba de apertura A5, texto real y ficha de QA](https://github.com/vsalesa/books/blob/89ef8fded20bb7a4ecc8d8167dd69b52a139992b/ndi-mandino-11/ilustraciones/GA_C01_APERTURA_B_V1.md), PDF verificado. La prueba es de dirección visual; usa Liberation Serif provisionalmente sin cambiar la especificación tipográfica del libro. Al director le encantó la muestra A5. Conservarla como referencia visual para proporción, aire y composición. Esta valoración no cierra por sí sola el gate técnico GA ni autoriza el lote. La escritura sigue por su propio itinerario.
