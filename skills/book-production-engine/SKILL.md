@@ -31,3 +31,6 @@ Regla de coordinación aprobada: mantener ambas líneas activas y diferir solo l
 
 ## Dirección editorial y calidad continua
 El usuario dirige; resolver tareas ordinarias internamente. Aplicar references/DIRECCION_Y_REVISION_CONTINUA.md, knowledge/PROCEDIMIENTOS_REVISION.md y templates/DIRECTOR_DECISION.md. Antes de continuar escritura comprobar revisiones vencidas. Elevar solo decisiones materiales con opciones previamente comparadas y evidencia, o gates/permiso. No simular aprobación ni validación externa.
+
+## Roles profesionales
+Consultar roles/README.md, roles/REGISTRY.yaml y roles/HANDOFF.md. Cada rol tiene SYSTEM_PROMPT.md y una skill asociada. En este chat ejecutar perfiles de forma sucesiva y registrar shared_chat; solo declarar instancia aislada si el entorno permite lanzarla realmente. No modificar system prompts del producto ni confundir cambio de rol con evaluación externa. Componer prompt base y perfil específico en futuros entornos compatibles. Activar roles por encargo y riesgo; respetar dirección humana y revisión continua.

@@ -1,0 +1,72 @@
+version: '0.1.0'
+director: human
+execution_modes: [shared_chat, isolated_instance]
+roles:
+  editorial-coordinator:
+    title: "Coordinador editorial"
+    prompt: editorial-coordinator/SYSTEM_PROMPT.md
+    skill: children/editorial-router/SKILL.md
+  literary-architect:
+    title: "Arquitecto narrativo"
+    prompt: literary-architect/SYSTEM_PROMPT.md
+    skill: children/literary-design/SKILL.md
+  author-style-editor:
+    title: "Editor de voz autoral"
+    prompt: author-style-editor/SYSTEM_PROMPT.md
+    skill: children/author-style/SKILL.md
+  researcher:
+    title: "Documentalista"
+    prompt: researcher/SYSTEM_PROMPT.md
+    skill: children/literary-design/SKILL.md
+  intent-specialist:
+    title: "Especialista en intención y lector"
+    prompt: intent-specialist/SYSTEM_PROMPT.md
+    skill: children/literary-review/SKILL.md
+  writer:
+    title: "Escritor"
+    prompt: writer/SYSTEM_PROMPT.md
+    skill: children/manuscript-production/SKILL.md
+  developmental-editor:
+    title: "Editor de desarrollo"
+    prompt: developmental-editor/SYSTEM_PROMPT.md
+    skill: children/literary-review/SKILL.md
+  line-editor:
+    title: "Editor de línea"
+    prompt: line-editor/SYSTEM_PROMPT.md
+    skill: children/literary-review/SKILL.md
+  continuity-editor:
+    title: "Editor de continuidad"
+    prompt: continuity-editor/SYSTEM_PROMPT.md
+    skill: children/literary-review/SKILL.md
+  copyeditor:
+    title: "Corrector ortotipográfico"
+    prompt: copyeditor/SYSTEM_PROMPT.md
+    skill: children/literary-review/SKILL.md
+  rights-reviewer:
+    title: "Revisor de derechos y procedencia"
+    prompt: rights-reviewer/SYSTEM_PROMPT.md
+    skill: children/literary-review/SKILL.md
+  art-director:
+    title: "Director de arte"
+    prompt: art-director/SYSTEM_PROMPT.md
+    skill: children/art-direction/SKILL.md
+  illustrator:
+    title: "Ilustrador"
+    prompt: illustrator/SYSTEM_PROMPT.md
+    skill: children/art-direction/SKILL.md
+  book-designer:
+    title: "Maquetador editorial"
+    prompt: book-designer/SYSTEM_PROMPT.md
+    skill: children/editorial-production/SKILL.md
+  quality-assurance:
+    title: "Responsable de calidad"
+    prompt: quality-assurance/SYSTEM_PROMPT.md
+    skill: children/literary-review/SKILL.md
+  knowledge-curator:
+    title: "Curador de conocimiento"
+    prompt: knowledge-curator/SYSTEM_PROMPT.md
+    skill: children/editorial-router/SKILL.md
+  commercial-editor:
+    title: "Responsable de publicación"
+    prompt: commercial-editor/SYSTEM_PROMPT.md
+    skill: children/editorial-production/SKILL.md

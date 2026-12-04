@@ -1,0 +1,4 @@
+# Contrato de encargo y devolución
+Encargo: project_id, task_id, role_id, phase_id, scope, execution_mode, executor_id (real), input_refs con versión/hash, restricciones, procedimientos, criterios de aceptación.
+Devolución: task_id, role_id, executor_id, execution_mode, outputs/versiones, evidencias, hallazgos (ubicación, severidad, causa, propuesta), status, unresolved, next_role.
+Flujo de capítulo: escritor → desarrollo/continuidad/intención/línea según riesgo → escritor corrige → QA verifica regresión → coordinador integra. En el mismo chat las pasadas son sucesivas; etiquetarlas como internas. En ejecución futura aislada, congelar versión y separar contextos; las revisiones sobre misma versión pueden paralelizarse. No integrar cambios concurrentes sin reconciliación. El director conserva gates.
