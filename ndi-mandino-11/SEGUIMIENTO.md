@@ -1,6 +1,18 @@
 # Seguimiento
 
-## Vigente · G1 aprobado, acto I escrito y verificado
+## Vigente · C05–C07 escritos y revisados
+
+F04 sigue abierta con G1 aprobado. Se mantiene la comprobación de edición identificada antes de cerrar G2.
+
+- [C05 V1](https://github.com/vsalesa/books/blob/cf528629e1b86c58aed8a38b7f634c5a29116139/ndi-mandino-11/manuscrito/C05_V1.md): Elian distingue la vaguada; Daro comprueba el terreno y la expedición avanza solo un tramo.
+- [C06 V1](https://github.com/vsalesa/books/blob/64efcaee14a4e31d2f257d01ef6a339133926f96/ndi-mandino-11/manuscrito/C06_V1.md): El grupo usa lo que queda del día: agua compartida, gratitud y preparación del aviso.
+- [C07 V1](https://github.com/vsalesa/books/blob/1b6b941164d638d19651b9f36cdcd9f9da671ec4/ndi-mandino-11/manuscrito/C07_V1.md): El aviso se corrige, pero Elian culpa a Mara y el vínculo se rompe.
+- [QA C05–C07](https://github.com/vsalesa/books/blob/e31538611fcbac36c3f0a45caefe76b51adfb8b5/ndi-mandino-11/editorial/REVISION_BLOQUE_C05_C07_V1.md): capítulos y archivos verificados; revisión interna por escena, capítulo y bloque al llegar al tercer capítulo. No se cierra el acto II todavía.
+
+**Siguiente capítulo: C08.** Salen del aljibe; el aviso a Iria se ha enviado sin recepción comprobada y el molino sigue pendiente. Mara se apartó de Elian tras la acusación. Un intento de proteger la carga debe fallar bajo supervisión adulta; el humor abre paso a otro método sin borrar la ruptura. Preparar reparación en C09 y un registro que otro pueda usar en C10. Ver la revisión del bloque para el estado de hilos, logística y la advertencia de extensión. No rehacer C01–C07. Avisar únicamente si no puede seguir el trabajo según la programación o un gate exige decisión.
+
+
+## Historial · G1 aprobado y acto I escrito
 
 **Aprobación del director:** G1 para C01 V2A.1 y el expediente de arquitectura, con el cotejo V3 como fuente provisional de escritura. No es autorización de publicación ni validación de la procedencia del PDF. Contrastar una edición editorial identificada antes de cerrar G2. No volver a abrir A/B ni la autorización para empezar F04.
 
@@ -16,7 +28,7 @@
 **Modo:** Alph/Dot, `shared_chat`. Solo avances autónomos del libro, en GitHub. Leer primero este estado y solo las rutas necesarias; no atribuir aislamiento, lectores reales o pruebas de imprenta. Sin Work, Codex, APIs de pago ni publicación. Informar solo cuando haya que detener el trabajo, explicar por qué y dónde retomar.
 
 
-## Vigente · Cotejo directo terminado, G1 pendiente
+## Historial · Cotejo directo anterior a la aprobación G1
 
 - **PDF de consulta leído:** los diez apartados de Mandino están contrastados en el [cotejo V3 verificado](https://github.com/vsalesa/books/blob/d04e6b6971fdc609b7f08b3433859aaab602c133/ndi-mandino-11/fuentes/COTEJO_MANDINO_V3.md). El archivo no se comparte ni sube al repositorio. Tiene anuncios, errores de transcripción y no identifica con fiabilidad la edición o traducción. La validación conceptual ya no está bloqueada por falta de texto; la condición de fuente editorial identificada queda abierta.
 - [Expediente G1 actualizado y verificado](https://github.com/vsalesa/books/blob/5ae8519d136ed430f4c687d2bb5f248f7bbe8ca4/ndi-mandino-11/editorial/DOSSIER_G1_V2.md): C01 V2A.1 es la versión seleccionada, con diseño de C02–C04 y ajustes filosóficos trazables. No reabrir A/B. No hay motivo para reescribir C01 con las lecciones.
