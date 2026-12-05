@@ -1,3 +1,8 @@
+## Lectura V5.12: Pistas del viaje ya en el libro
+
+- [PDF verificado](lectura/LECTURA_AMPLIADA_V5_12.pdf#page=117) · [montaje, ilustraciones y controles](editorial/INTEGRACION_CUADERNO_V5_12.md). El relato y sus cinco juegos anteriores quedan como en V5.11. El cuaderno empieza en p. 117, nuevos retos pp. 118–120, pistas p. 121 y soluciones p. 122. Total: 122 páginas A5.
+- Continuidad: V5.11 es la base de prosa de esta edición. Si se edita el cuerpo, conservar el apéndice al recompilar con [el ensamblador](cuaderno/render_pistas_del_viaje_v1.py); no dar por hecho que el PDF de prosa ya incluye el nuevo cuaderno. Sigue pendiente la tanda C07–C09, sin abrir el final.
+
 ## Cuaderno de Elian: Pistas del viaje
 
 - [Tres juegos y preguntas](cuaderno/PISTAS_DEL_VIAJE_V1.md) · [soluciones aparte](cuaderno/SOLUCIONES_PISTAS_DEL_VIAJE_V1.md) · [control editorial](editorial/CONTROL_CUADERNO_PISTAS_V1.md). Los dos acertijos tienen solución comprobada; la lectura del mapa admite interpretaciones razonadas. Complemento opcional separado; no cambia el final ni se modifica el PDF de lectura.

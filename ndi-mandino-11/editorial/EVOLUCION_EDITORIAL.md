@@ -1,6 +1,6 @@
 # Evolución editorial · El pequeño gran vendedor
 
-Este registro responde a tres preguntas: qué cambió en cada versión, qué mejoró y qué falta para poder decir «Destaca». La [versión de lectura actual, V5.11](../lectura/LECTURA_AMPLIADA_V5_11.pdf), tiene 116 páginas A5. El [seguimiento operativo](../SEGUIMIENTO.md) indica qué revisar después.
+Este registro responde a tres preguntas: qué cambió en cada versión, qué mejoró y qué falta para poder decir «Destaca». La [versión de lectura actual, V5.12](../lectura/LECTURA_AMPLIADA_V5_12.pdf), tiene 122 páginas A5: 116 de lectura base y seis del cuaderno. El [seguimiento operativo](../SEGUIMIENTO.md) indica qué revisar después.
 
 ## De dónde salen los criterios
 
@@ -25,6 +25,7 @@ Este registro responde a tres preguntas: qué cambió en cada versión, qué mej
 | [V5.9](REVISION_EDITORIAL_C12_V5_9.md) | C07 → C09 → C12 | En el aljibe Elian desautorizó a Mara. Al cruzar las mulas ahora escucha su señal y la transmite aunque no ve a Daro; la duda queda en el gesto en vez de explicarse. | Voz, subtexto y transferencia emocional **3→4** en el giro; causalidad **3→3**. |
 | [V5.10](REVISION_VOZ_ARRANQUE_V5_10.md) | C01–C03; se cambia la prueba de C02 | Las manos de Elian y el hueco que Daro reserva prueban que el recuento funciona sin que se expliquen dos veces. | Voz y ritmo **3→4** en la escena; agencia y continuidad **3→3**. |
 | [V5.11](REVISION_EDITORIAL_C04_C06_V5_11.md) | C04–C06; cambia el refugio de C05 | Las manos ocupadas, la manta sin abrir y la vacilación con el pan hacen legible la renuncia de Elian sin explicarla. El cordero sigue siendo el mismo animal. | Voz y subtexto **3→4** en la escena; agencia y ritmo del bloque **3→3**. |
+| [V5.12](INTEGRACION_CUADERNO_V5_12.md) | Seis páginas después del relato | Tres retos ilustrados, pistas opcionales y soluciones; páginas 1–116 conservadas. | Integración y verificación de diseño de lectura; sin nuevas notas literarias. |
 
 ## Cotejo directo con el original
 
