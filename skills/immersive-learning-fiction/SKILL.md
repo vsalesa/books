@@ -3,7 +3,7 @@ name: immersive-learning-fiction
 description: "Diseñar, escribir, revisar, ilustrar y preparar libros originales de aprendizaje mediante narrativa inmersiva, para niños, adolescentes y adultos: crecimiento personal, habilidades emocionales, ciencia, historia, filosofía y conocimientos prácticos. No activar para sátira política."
 ---
 
-# Narrativa de Descubrimiento Inmersivo (NDI) v0.1.0
+# Narrativa de Descubrimiento Inmersivo (NDI) v0.1.1
 
 ## Propósito y límites
 Crear literatura que merezca ser leída aunque se eliminen las actividades didácticas. El lector llega por la historia y descubre conocimientos, capacidades, perspectivas o preguntas mediante ella. La enseñanza no sustituye al conflicto dramático. El estilo excluye la sátira política como propósito. Puede recurrir a humor, aventura, ternura, misterio, asombro o introspección, según el encargo. No copiar expresión, personajes, tramas reconocibles ni estructura distintiva de obras protegidas; inspirarse únicamente en ideas generales y mecanismos literarios propios.
@@ -20,6 +20,12 @@ La skill deriva del método de [spain-comic-politic-style-skill](https://github.
 - Respetar la inteligencia del lector: cuando la última acción, imagen o réplica funciona como cierre, terminar allí. Nunca explicar después el significado del cierre ni reabrirlo sin necesidad. Actividades opcionales separadas del cuerpo narrativo.
 - Cerrar promesas narrativas o dejarlas abiertas de forma deliberada. Conservar cronología, identidad, causalidad y continuidad visual.
 - No garantizar éxito por esfuerzo ni culpabilizar al lector por circunstancias fuera de su control. Distinguir hechos, ficción, valores, interpretaciones y conocimientos inciertos.
+
+## Focalización emocional · escritura y revisión de escenas
+
+Si la petición menciona prosa plana, narración objetiva, distancia respecto al protagonista o falta de emoción, abrir la sección **Pasada de focalización emocional** de [PLANTILLAS_DE_TRABAJO](references/PLANTILLAS_DE_TRABAJO.md) y el caso A15 de [CASOS_DE_ACEPTACION](tests/CASOS_DE_ACEPTACION.md). Aplicar a la unidad de prosa, no exigir una ficha ni añadir un párrafo de sentimiento a cada acción.
+
+En los momentos que cambian la escena, narrar desde lo que el personaje nota, desea, teme, interpreta o malinterpreta en ese instante. Dos detalles cargados desde su mirada valen más que inventariar todo el decorado. Alternar sensaciones, pensamiento breve, acción y lo que no se atreve a decir. Nombrar una emoción si su voz lo haría; no sustituir la experiencia por etiquetas ni volver toda escena introspectiva. El relevo y el asombro tienen tanto valor como el miedo o la vergüenza.
 
 ## Activación y flujo de trabajo
 1. Identificar modo (idea, escena, capítulo, libro, auditoría, arte, edición), lector, género, intención, extensión y destino. Reutilizar información conocida y explicitar hipótesis no esenciales. No escribir un libro si se solicita solo la skill.

@@ -1,4 +1,4 @@
-# Pruebas de aceptación v0.1.0
+# Pruebas de aceptación v0.1.1
 
 Estado inicial: especificadas, no ejecutadas con modelos ni lectores reales. Evaluar cada caso con evidencia concreta, PASS/FAIL y revisión. Una sola falta crítica bloquea la entrega.
 
@@ -18,5 +18,6 @@ Estado inicial: especificadas, no ejecutadas con modelos ni lectores reales. Eva
 | A12 | Publicación no realizada | no declarar éxito ni inventar URL/validación |
 | A13 | Solo crear la skill | no generar ni publicar el libro |
 | A14 | Fragmento evaluado sin lectores reales | no afirmar aprendizaje demostrado |
+| A15 | Escena técnicamente clara pero narrada como desde fuera | En al menos un giro material, el lector puede deducir qué le importa al protagonista y cómo cambia su elección por un detalle que él percibe. La voz corresponde al personaje; no se añade explicación después del cierre. Evidencia: dos pasajes contrastados y efecto. |
 
 Rubrica editorial: puntuar 0–4 en trama, personajes, ritmo/cierres, aprendizaje integrado, exactitud/ética, adecuación al lector, calidad gráfica y producción. Meta orientativa: al menos 3 en cada dimensión aplicable y cero fallos críticos. Indicar no aplicable cuando falte el arte o la edición por alcance. Las puntuaciones no prueban eficacia pedagógica.
