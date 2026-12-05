@@ -1,0 +1,44 @@
+{
+  "id": "C08",
+  "titulo": "La demostración del siglo",
+  "fuente_SHA256": "233a3541e8335354d8288663366d62e9270fcf56bbb9b49ad7237ec547db418e",
+  "voz": "em_santa",
+  "segundos": 479.59,
+  "palabras": 1071,
+  "locuciones": 148,
+  "Pico_dBTP": -3.8,
+  "solo_musica": [
+    [
+      "entrada",
+      0.0,
+      2.2
+    ],
+    [
+      "entre el número y el título del capítulo",
+      3.5,
+      4.6
+    ],
+    [
+      "después del título del capítulo",
+      6.41,
+      12.71
+    ],
+    [
+      "cambio de escena",
+      125.6,
+      128.9
+    ],
+    [
+      "cambio de escena",
+      284.26,
+      287.56
+    ],
+    [
+      "salida",
+      475.73,
+      479.53
+    ]
+  ],
+  "bytes": 3837060,
+  "sha256": "829cf43a875fee1129311770be6099b0b7d4a7d30c88389815d3fa8c723dec2d"
+}

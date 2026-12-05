@@ -1,0 +1,54 @@
+{
+  "id": "C04",
+  "titulo": "El camino roto",
+  "fuente_SHA256": "31ed9bf66d11b89ac7b36530d007a2be5314992843a009d66783d1a3ddb0592a",
+  "voz": "em_santa",
+  "segundos": 962.66,
+  "palabras": 2245,
+  "locuciones": 288,
+  "Pico_dBTP": -4.9,
+  "solo_musica": [
+    [
+      "entrada",
+      0.0,
+      2.2
+    ],
+    [
+      "entre el número y el título del capítulo",
+      3.52,
+      4.62
+    ],
+    [
+      "después del título del capítulo",
+      5.9,
+      12.2
+    ],
+    [
+      "cambio de escena",
+      168.88,
+      172.18
+    ],
+    [
+      "cambio de escena",
+      402.33,
+      405.63
+    ],
+    [
+      "cambio de escena",
+      625.86,
+      629.16
+    ],
+    [
+      "cambio de escena",
+      817.31,
+      820.61
+    ],
+    [
+      "salida",
+      958.8,
+      962.6
+    ]
+  ],
+  "bytes": 7701624,
+  "sha256": "d196087b54de56dabbd2de1fed36df490771b15affaa1f17e782668a861557e9"
+}
