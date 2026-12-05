@@ -1,3 +1,9 @@
+## V5.16 candidata de prosa: C10–C12
+
+- [Lectura de línea y regresión](editorial/PASADA_LINEA_C10_C12_V5_16.md). Dos recortes en C11 y C12; moneda, entrega y señal conservadas. Sin nuevos 4 locales.
+- [PNG de progreso actualizado](editorial/PROGRESO_DESTACA_V5_16.md): 17 valoraciones locales registradas; sin 4 global.
+- Próxima tanda: C13–C15. El PDF vigente es V5.15.
+
 ## V5.16 candidata de prosa: C07–C09
 
 - [Lectura de línea y regresión](editorial/PASADA_LINEA_C07_C09_V5_16.md). C07 y C08 se conservan; en C09 se ajustan la petición de ayuda y la lectura del registro. Se mantienen la disculpa, el final de capítulo y la distancia que Mara marca.
