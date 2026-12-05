@@ -1,3 +1,8 @@
+## Lectura V5.11: el refugio y el pan
+
+- [PDF verificado](lectura/LECTURA_AMPLIADA_V5_11.pdf#page=46) · [justificación del criterio y regresión](editorial/REVISION_EDITORIAL_C04_C06_V5_11.md) · [evolución](editorial/EVOLUCION_EDITORIAL.md). Revisados C04–C06; solo cambia el refugio. C05 sigue terminando con el barro en manos de Daro y C15 queda idéntico.
+- Tanda 19:05 Madrid completada. Siguientes tandas verificadas: 19:35, C07–C09; 20:05, C10–C12. No repetir bloques ni reabrir el final; distinguir lo que comprende un lector por el texto de lo que solo podrá comprobarse con una lectura real.
+
 ## Lectura V5.10: voz y ritmo del arranque
 
 - [PDF verificado, página 14](lectura/LECTURA_AMPLIADA_V5_10.pdf#page=14) · [razón del 3→4 y pruebas](editorial/REVISION_VOZ_ARRANQUE_V5_10.md) · [evolución](editorial/EVOLUCION_EDITORIAL.md). Revisados C01–C03. Solo cambia la prueba de Daro de C02: duda en las manos de Elian, comprobación en el cesto vacío. Los tres cierres se mantienen.
