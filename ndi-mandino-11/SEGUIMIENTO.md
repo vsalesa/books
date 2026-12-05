@@ -1,3 +1,7 @@
+## V5.1: consigna corregida
+
+- [Lectura V5.1](lectura/LECTURA_AMPLIADA_V5_1.pdf), p. 16, y [cuaderno V5.1](cuaderno/CUADERNO_ILUSTRADO_V5_1.pdf): eliminada la condición de mojarse en Los tres bultos. Se comprobó contra la lámina que la respuesta principal es única y que forzar el círculo de abajo a la derecha deja un solo cruce. Texto narrativo, ilustraciones y 117 páginas intactos.
+
 ## V5 verificada: cierres y deducción visual
 
 - [Lectura V5](lectura/LECTURA_AMPLIADA_V5.pdf): 117 páginas A5, 28.226 palabras, 15 capítulos. Cambios en C02, C09, C14 y C15. La retrospectiva y la imagen del mapa cierran la última página. No se ha alcanzado la meta de 180.

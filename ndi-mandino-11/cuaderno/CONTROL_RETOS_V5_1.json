@@ -1,0 +1,195 @@
+{
+  "C02": {
+    "solutions": [
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "without_unique_seals": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "without_two_crosses": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ]
+  },
+  "C05": {
+    "solutions": [
+      [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    ],
+    "without_first_swap_restriction": [
+      [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    ]
+  },
+  "C08": {
+    "formula": "J = V + A, V > A => J > 2A",
+    "two_apples_vs_cup_examples": [
+      [
+        100,
+        150
+      ],
+      [
+        100,
+        250
+      ]
+    ]
+  },
+  "C11": {
+    "solutions": [
+      [
+        [
+          "basket",
+          0,
+          2
+        ],
+        [
+          "oar",
+          1,
+          2
+        ],
+        [
+          "jug",
+          2,
+          0
+        ]
+      ]
+    ],
+    "without_locking_left_oar": [
+      [
+        [
+          "oar",
+          0,
+          2
+        ],
+        [
+          "basket",
+          1,
+          2
+        ],
+        [
+          "jug",
+          2,
+          0
+        ]
+      ],
+      [
+        [
+          "basket",
+          0,
+          2
+        ],
+        [
+          "oar",
+          1,
+          2
+        ],
+        [
+          "jug",
+          2,
+          0
+        ]
+      ]
+    ]
+  },
+  "C14": {
+    "clues": [
+      "arriba",
+      "franja pintada",
+      "extremo izquierdo de su estante"
+    ],
+    "truth_table": {
+      "olas": [
+        true,
+        true,
+        true
+      ],
+      "zigzag": [
+        true,
+        true,
+        false
+      ],
+      "un asa": [
+        true,
+        false,
+        false
+      ],
+      "sin cuerda": [
+        false,
+        false,
+        true
+      ],
+      "remendada": [
+        false,
+        false,
+        false
+      ]
+    },
+    "exactly_one_wrong": {
+      "jar": "zigzag",
+      "false_clue": "extremo izquierdo de su estante"
+    },
+    "all_true": "olas"
+  }
+}

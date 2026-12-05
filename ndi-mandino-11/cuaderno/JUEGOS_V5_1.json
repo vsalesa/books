@@ -1,0 +1,32 @@
+[
+  [
+    "C02",
+    "Los tres bultos",
+    "Mara necesita uno de cada columna, con tres sellos distintos. Dos deben tener cuerdas cruzadas, ni más ni menos. ¿Cuáles elige? Si toma el círculo de abajo a la derecha y conserva los tres sellos distintos, ¿con cuántas cuerdas cruzadas se queda?",
+    "Elige el círculo de abajo a la izquierda, la estrella de abajo en el centro y la luna de arriba a la derecha. Si toma el círculo de abajo a la derecha, el de abajo a la izquierda queda descartado. Le quedan la estrella de arriba a la izquierda y la luna de arriba en el centro. Solo la estrella lleva cuerdas cruzadas."
+  ],
+  [
+    "C05",
+    "Dos cambios de sitio",
+    "Los tres miran al centro. Elian, de espaldas en el dibujo, quiere acabar con el árbol a su derecha. Mara, del otro lado, quiere acabar con la roca delante del árbol. Se harán justo dos intercambios de sitio. Quien lleva capucha no se mueve en el primero. ¿Quién se cambia con quién, y en qué orden?",
+    "Primero se cambian Elian y Mara: el niño con capucha no se puede mover. Desde el lado opuesto, Elian ya ve el árbol a su derecha. Después se cambian Mara y el niño con capucha: ella acaba junto a la roca, mirando hacia el árbol."
+  ],
+  [
+    "C08",
+    "La trampa de la balanza",
+    "Las manzanas pesan todas lo mismo. Arriba hay equilibrio; abajo pesa más el plato que baja. ¿Pesa más la jarra o dos manzanas? ¿También puedes saber si dos manzanas pesan más que el vaso? Justifica las dos respuestas.",
+    "La jarra pesa más que dos manzanas. Quita una manzana de cada plato de arriba: la jarra pesa lo mismo que el vaso y una manzana, y el vaso pesa más que una sola manzana. Eso no dice si pesa más que dos: si cada manzana pesa 100, el vaso podría pesar 150 o 250 y los dibujos seguirían cuadrando."
+  ],
+  [
+    "C11",
+    "Tres barcas, tres traslados",
+    "Deja dos cosas distintas en cada barca. La de la derecha debe llevar una cesta y ninguna jarra; el remo de la izquierda se queda donde está. Tienes justo tres traslados: en cada uno mueves un objeto a otra barca y no puedes moverlo otra vez. ¿Qué tres objetos cambias de sitio?",
+    "Pasa la jarra de la derecha a la izquierda, la cesta de la izquierda a la derecha y el remo del centro a la derecha. La derecha tiene que recibir dos objetos y deshacerse de su jarra; ahí están los tres traslados. La jarra no puede ir al centro, que ya tiene una. Por eso la izquierda cede la cesta y conserva su remo."
+  ],
+  [
+    "C14",
+    "La vasija y los tres testigos",
+    "En la feria, tres aprendices recuerdan la vasija apartada. Alba: «Está arriba». Neri: «Lleva una franja pintada». Sira: «Es la de más a la izquierda de su estante». Dos dicen la verdad y uno se equivoca. ¿Cuál es la vasija y quién se equivoca? ¿Cuál sería si acertaran los tres?",
+    "Es la del zigzag, arriba en el centro. La de las olas cumple las tres pistas; no sirve si hay un error. La de arriba a la derecha solo cumple la de Alba. La de abajo a la izquierda solo cumple la de Sira, y la remendada no cumple ninguna. Solo la del zigzag cumple dos: Sira se equivoca. Si acertaran los tres, sería la de las olas."
+  ]
+]
