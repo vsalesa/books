@@ -1,0 +1,49 @@
+{
+  "id": "C13",
+  "titulo": "Cuando no sabes qué elegir",
+  "fuente_SHA256": "8e7ce3c9caf8b2e8d60e58179a1c4fc02d3928637dbd91c54adb1c01098969a0",
+  "voz": "em_santa",
+  "segundos": 845.38,
+  "palabras": 1983,
+  "locuciones": 233,
+  "Pico_dBTP": -5.0,
+  "solo_musica": [
+    [
+      "entrada",
+      0.0,
+      2.2
+    ],
+    [
+      "entre el número y el título del capítulo",
+      3.52,
+      4.62
+    ],
+    [
+      "después del título del capítulo",
+      6.53,
+      12.83
+    ],
+    [
+      "cambio de escena",
+      118.82,
+      122.12
+    ],
+    [
+      "cambio de escena",
+      644.89,
+      648.19
+    ],
+    [
+      "cambio de escena",
+      740.47,
+      743.77
+    ],
+    [
+      "salida",
+      841.51,
+      845.31
+    ]
+  ],
+  "bytes": 6763334,
+  "sha256": "c883ce75f8f580d1418f12f6b3cb238cc3752e42c4feed2862eab9bfb4d47164"
+}

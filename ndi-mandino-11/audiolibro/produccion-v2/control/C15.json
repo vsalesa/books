@@ -1,0 +1,44 @@
+{
+  "id": "C15",
+  "titulo": "Una mesa más grande",
+  "fuente_SHA256": "c30cad45561f85f4992c9537332c4498d813405be53b3857daa56baf1e96d792",
+  "voz": "em_santa",
+  "segundos": 782.98,
+  "palabras": 1870,
+  "locuciones": 210,
+  "Pico_dBTP": -5.2,
+  "solo_musica": [
+    [
+      "entrada",
+      0.0,
+      2.2
+    ],
+    [
+      "entre el número y el título del capítulo",
+      3.54,
+      4.64
+    ],
+    [
+      "después del título del capítulo",
+      6.31,
+      12.61
+    ],
+    [
+      "cambio de escena",
+      218.74,
+      222.04
+    ],
+    [
+      "cambio de escena",
+      634.75,
+      638.05
+    ],
+    [
+      "salida",
+      779.11,
+      782.91
+    ]
+  ],
+  "bytes": 6264127,
+  "sha256": "43998ba94bf6a76e5e7f9c56c35e0c2c2c470a3d21624f8a2bb8ba31aa2c2544"
+}
