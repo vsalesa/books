@@ -8,7 +8,7 @@ Dirección elegida: **grafito y aguada**, interior monocromo en A5. Esta página
 |---|---|---|---|
 | C01 · Apertura | [PDF A5](GA_C01_APERTURA_B_V1.pdf) · [vista PNG](GA_C01_APERTURA_B_V1_VISTA.png) · [ficha](GA_C01_APERTURA_B_V1.md) | Equilibrio de ilustración y texto, aire bajo el título y densidad de grises. El PNG y el PDF son la misma prueba. | Grafito y aguada elegido; composición bien recibida. Control técnico GA pendiente. |
 | C05 · Viñeta interior | [PNG de los dos árboles](C05_DOS_ARBOLES_V1.png) · [ver dónde entra en el capítulo](../manuscrito/C05_LECTURA_ILUSTRADA_V1.md) | Distinguir el árbol cercano del fondo sin sugerir que el camino ya está abierto. Probar primero a **110 × 51 mm**, centrada; si el tronco partido se pierde al imprimir en A5, recortar o simplificar el fondo. | Ilustración de prueba guardada; tamaño y contraste final pendientes. |
-| C08 · Viñeta interior | [PNG de la prueba](C08_CUENCO_PRUEBA_V1.png) · [ficha de revisión](C08_CUENCO_PRUEBA_V1.md) | Ver si la imagen aporta humor sin repetirlo y si se entiende el cuenco del revés. En el texto el cuenco ya ha salido de la manta; en la imagen aún se superpone. | **V1 generada, guardada y pendiente de aprobación.** No insertada en el manuscrito. |
+| C08 · Viñeta interior | [V3 recomendada](C08_CUENCO_PRUEBA_V3.png) · [comparación y control](C08_CUENCO_REVISION_V3.md) | El cuenco queda fuera de la manta y el cordel une las dos piedras al cuenco. Revisar legibilidad en A5. | Prueba guardada para revisión; no insertada ni aprobada. |
 
 La [comparativa A/B de C01](GA_C01_MUESTRA_V1.png) queda como referencia histórica, no es otra página por aprobar.
 
