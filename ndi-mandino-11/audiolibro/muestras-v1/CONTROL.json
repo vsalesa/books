@@ -1,0 +1,26 @@
+[
+  {
+    "voice": "ef_dora",
+    "name": "Dora",
+    "file": "A_Dora.mp3",
+    "seconds": 45.77,
+    "bytes": 366446,
+    "sha256": "10568291970930ecc447682b7d8f9eaa52497fab72535c48962017e8d690e7c8"
+  },
+  {
+    "voice": "em_alex",
+    "name": "Alex",
+    "file": "B_Alex.mp3",
+    "seconds": 46.37,
+    "bytes": 371246,
+    "sha256": "94316424b6649bfefc8d1f49ca9109211fb01e800a69c74dfd83334a34f097d4"
+  },
+  {
+    "voice": "em_santa",
+    "name": "Santa",
+    "file": "C_Santa.mp3",
+    "seconds": 46.8,
+    "bytes": 374703,
+    "sha256": "5fcebef5b108cc8b9d98abba8192106103d5c0b1c61325e41291f169be93e075"
+  }
+]

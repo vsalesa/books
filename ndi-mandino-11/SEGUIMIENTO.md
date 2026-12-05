@@ -1,3 +1,7 @@
+## Audiolibro: muestras antes de producir
+
+- [Tres voces con el mismo pasaje de C01](audiolibro/README.md). Pendiente la elección del director. No se ha renderizado la novela. Base V5.12; juegos y soluciones se prevén separados de los 15 capítulos.
+
 ## Lectura V5.12: Pistas del viaje ya en el libro
 
 - [PDF verificado](lectura/LECTURA_AMPLIADA_V5_12.pdf#page=117) · [montaje, ilustraciones y controles](editorial/INTEGRACION_CUADERNO_V5_12.md). El relato y sus cinco juegos anteriores quedan como en V5.11. El cuaderno empieza en p. 117, nuevos retos pp. 118–120, pistas p. 121 y soluciones p. 122. Total: 122 páginas A5.
