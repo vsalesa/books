@@ -2,6 +2,8 @@
 
 ## Vigente · El pequeño gran vendedor (título de trabajo)
 
+- Segunda pasada: [C06, la noche fuera del puerto](manuscrito/C06_NOCHE_V4.md). Antes de la disputa del aljibe, Elian admite que se arrepiente y los niños acuerdan no dejar solo al otro cuando haya que explicar el retraso. Elian no conoce aún el nombre de Iria; lo aprende en la mañana de C06. No se toca el cierre. Cambio posterior al PDF de 93 páginas.
+
 - Segunda pasada: [C04, decidir si vuelven](manuscrito/C04_DECISION_V4.md). Daro ofrece regresar; Salma fija lo que no se resuelve con volver. Elian comparte la tablilla con Mara sin pedirle que lo cubra. Se conserva el cierre y el terreno no se da por seguro. Nuevo tras el PDF de 93 páginas. Próximo paso C05–C06: que se note el coste de seguir cuando ya no llegarán ese día.
 
 - **[PDF vigente de lectura: primera pasada emocional, 93 páginas A5](lectura/LECTURA_EMOCIONAL_V1.pdf)** · 21.247 palabras de prosa, 15 capítulos, 3 nuevas aperturas, 3 viñetas y cinco juegos ilustrados autónomos. El nuevo final está en C15. [Fuentes y control de este corte](lectura/MANIFIESTO_EMOCIONAL_V1.md). No cumple aún la meta de 180 páginas ni supone G2/GA aprobadas.
