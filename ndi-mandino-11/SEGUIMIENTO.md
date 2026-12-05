@@ -14,7 +14,8 @@
 - [C07 ampliado](manuscrito/C07_AMPLIADO_V2.md): el primer aviso incompleto ya se ha reenviado. Elian no puede retirarlo; Salma hace identificar el taller y pide que se confirme el aviso completo. Control: C13 sigue sin poder confirmar la recepción y [C14 V2.2](manuscrito/C14_AMPLIADO_V2_2.md) confirma en una intervención breve el aviso incompleto y el correcto, sin borrar el coste del retraso. Mara no perdona aquí.
 - [C09 ampliado](manuscrito/C09_AMPLIADO_V2.md): la disculpa no devuelve por sí sola la confianza. Elian deja a Mara explicar qué quiere hacer en la feria y acepta encargarse de envolver jarras si Daro debe llevar la cuenta. Relectura C07–C10: el bulto sigue pendiente, Mara decide prestar la tablilla de prueba y el cierre de C09 queda intacto.
 - [C11 ampliado](manuscrito/C11_AMPLIADO_V2.md) y [C12 ampliado](manuscrito/C12_AMPLIADO_V2.md): separarse no ahorra camino si Iria no está; la feria importa a Mara aunque decida mirar la salida al molino. En la bajada, Mara ve a Daro y Elian a Salma: se necesitan para dar el aviso. Control C10–C13: el bulto vuelve al primer cesto antes de explorar, Daro conserva el manejo de las mulas y los dos cierres permanecen. +682 palabras netas.
-- Siguiente trabajo: pagar en la feria el reparto de C09 y el detalle del remiendo de C11; releer el encuentro del molino sin borrar la duda sobre Iria ni suavizar la oración de Elian.
+- [C14 V2.3](manuscrito/C14_AMPLIADO_V2_3.md): Elian se ocupa de envolver la última jarra mientras Daro lleva la cuenta, como ofreció en C09. Reconoce la balanza de Mara por el remiendo señalado en C11. +308 palabras netas; entrega de Iria, tres jarras por pedido y cierre preservados. Cambio posterior al corte ilustrado de las 11:00.
+- Siguiente trabajo: fortalecer la consecuencia de la espera en el molino y la vuelta al taller sin añadir una escena después del cierre.
 
 ## Histórico · PDF ilustrado de lectura V1
 
