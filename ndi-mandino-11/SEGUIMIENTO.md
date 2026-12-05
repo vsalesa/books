@@ -1,3 +1,8 @@
+## Primera tanda de «Destaca»: V5.6
+
+- [PDF verificado](lectura/LECTURA_AMPLIADA_V5_6.pdf) y [control editorial del giro de C04](editorial/REVISION_EDITORIAL_C04_V5_6.md). Elian propone reconocer el paso sin mover las mulas; Daro conserva autoridad y límite. Dos «Destaca» locales (agencia y causalidad); no subir notas del conjunto por una escena.
+- Siguiente a las 18:35: revisar el pacto Elian–Mara (C06/C07/C09/C14) y su consecuencia concreta, manteniendo «Tú también estabas ahí, Mara» y el mapa final. 116 páginas; el capítulo siguiente, el arte y los juegos no han cambiado.
+
 ## Pasada editorial general V5.5 y continuidad
 
 - [PDF V5.5](lectura/LECTURA_AMPLIADA_V5_5.pdf) · 116 páginas. Cambios en C10 y C11: prueba visible de la renuncia a la venta y Daro usa el registro sin ayuda. Cierres e ilustraciones verificados.
