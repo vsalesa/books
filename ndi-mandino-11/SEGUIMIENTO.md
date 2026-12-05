@@ -1,3 +1,7 @@
+## Audiolibro: elegir los espacios de la apertura
+
+- [F, G y H con Santa](audiolibro/direccion-v2/README.md). Voz y puntuación iguales; 1,1 s entre número y título del capítulo, pausa más larga antes de la primera frase. Dirección pendiente de elección. No se rehízo el audio completo.
+
 ## Lectura V5.15: balance de los quince capítulos
 
 - [PDF verificado](lectura/LECTURA_AMPLIADA_V5_15.pdf#page=95) · [balance con 15 cierres y 14 empalmes](editorial/BALANCE_EDITORIAL_MANUSCRITO_V5_15.md). Solo se quita una referencia confusa en C13. El final, 122 páginas y cuaderno siguen intactos. Se conservan las notas locales sin convertirlas en un «Destaca» global.

@@ -1,0 +1,122 @@
+[
+  {
+    "audio": "F_Apertura_contendida.mp3",
+    "nombre": "F · Apertura contenida",
+    "palabras_del_pasaje": 100,
+    "termina_titulo": 5.099,
+    "termina_titulo_capitulo": 12.929,
+    "comienza_texto": 17.129,
+    "duracion": 58.08,
+    "gaps": [
+      [
+        "entrada",
+        0,
+        3.2
+      ],
+      [
+        "después del título del libro",
+        5.099,
+        9.099
+      ],
+      [
+        "entre el número y el título del capítulo",
+        10.229,
+        11.329
+      ],
+      [
+        "después del título del capítulo",
+        12.929,
+        17.129
+      ],
+      [
+        "salida de muestra",
+        54.231,
+        58.031
+      ]
+    ],
+    "LUFS": -21.2,
+    "dBTP": -3.8,
+    "sha256": "80f19c7118dad5864b105f3ed656b6e273b42ca73b30d31dff26ec015d6fd06e",
+    "bytes": 813572
+  },
+  {
+    "audio": "G_Apertura_con_aire.mp3",
+    "nombre": "G · Apertura con aire",
+    "palabras_del_pasaje": 100,
+    "termina_titulo": 5.099,
+    "termina_titulo_capitulo": 13.429,
+    "comienza_texto": 18.429,
+    "duracion": 59.4,
+    "gaps": [
+      [
+        "entrada",
+        0,
+        3.2
+      ],
+      [
+        "después del título del libro",
+        5.099,
+        9.599
+      ],
+      [
+        "entre el número y el título del capítulo",
+        10.729,
+        11.829
+      ],
+      [
+        "después del título del capítulo",
+        13.429,
+        18.429
+      ],
+      [
+        "salida de muestra",
+        55.531,
+        59.331
+      ]
+    ],
+    "LUFS": -21.2,
+    "dBTP": -3.8,
+    "sha256": "08eadf1536cdc602b22ba8c448b3754f3aadbdd434ec0724302b6064ded92c74",
+    "bytes": 832051
+  },
+  {
+    "audio": "H_Apertura_amplia.mp3",
+    "nombre": "H · Apertura amplia",
+    "palabras_del_pasaje": 100,
+    "termina_titulo": 5.099,
+    "termina_titulo_capitulo": 14.429,
+    "comienza_texto": 20.729,
+    "duracion": 61.68,
+    "gaps": [
+      [
+        "entrada",
+        0,
+        3.2
+      ],
+      [
+        "después del título del libro",
+        5.099,
+        10.599
+      ],
+      [
+        "entre el número y el título del capítulo",
+        11.729,
+        12.829
+      ],
+      [
+        "después del título del capítulo",
+        14.429,
+        20.729
+      ],
+      [
+        "salida de muestra",
+        57.831,
+        61.631
+      ]
+    ],
+    "LUFS": -21.2,
+    "dBTP": -3.8,
+    "sha256": "09c49978b46ac8e9674615e8208e107f0a40f62f3ab658e9471e0d84ee9cd1bc",
+    "bytes": 863969
+  }
+]

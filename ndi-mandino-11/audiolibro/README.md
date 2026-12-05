@@ -1,5 +1,7 @@
 # Audiolibro de El pequeño gran vendedor
 
+[Elegir la pausa de apertura entre F, G y H](direccion-v2/README.md): las tres conservan la misma locución y separan número y título de capítulo.
+
 [Comparar las aperturas con pausas y entonación](direccion-v1/README.md), sin cambiar la edición completa.
 
 [Escuchar o descargar el audiolibro completo: 15 capítulos, juegos y soluciones](produccion-v1/ESCUCHAR.md).
