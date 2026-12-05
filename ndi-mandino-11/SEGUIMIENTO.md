@@ -1,3 +1,8 @@
+## Lectura V5.16 · PDF A5 verificado
+
+- [PDF de 122 páginas](lectura/LECTURA_AMPLIADA_V5_16.pdf), [fuentes y regeneración](lectura/MANIFIESTO_AMPLIADO_V5_16.md) y [balance por criterio](editorial/CIERRE_CORTE_V5_16.md). Quince capítulos cotejados con sus fuentes, cinco juegos de página completa y seis páginas del cuaderno idénticos a V5.15. C15 y la última imagen se conservan.
+- La pasada de línea y esta prueba de composición se cierran. No se concede 4 global y no se cambia el audio. Quedan prueba con lector, ortotipografía integral y control de imprenta y derechos.
+
 ## C01 · máster HD y copia de trabajo recuperable
 
 - [Proyecto Blender y cómo regenerar el máster](video/reels/c01-completo/master/README.md): 48 planos con 20 ilustraciones, pista Santa H, subtítulos y cinco planos con movimiento localizado. Incluye los originales, clips de animación, hoja de exposiciones y scripts.

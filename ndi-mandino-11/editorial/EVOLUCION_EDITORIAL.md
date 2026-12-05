@@ -1,6 +1,6 @@
 # Evolución editorial · El pequeño gran vendedor
 
-Este registro responde a tres preguntas: qué cambió en cada versión, qué mejoró y qué falta para poder decir «Destaca». La [versión de lectura actual, V5.15](../lectura/LECTURA_AMPLIADA_V5_15.pdf), tiene 122 páginas A5: 116 de lectura base y seis del cuaderno. El [seguimiento operativo](../SEGUIMIENTO.md) indica qué revisar después.
+Este registro responde a tres preguntas: qué cambió en cada versión, qué mejoró y qué falta para poder decir «Destaca». La [versión de lectura actual, V5.16](../lectura/LECTURA_AMPLIADA_V5_16.pdf), tiene 122 páginas A5: 116 de lectura base y seis del cuaderno. El [seguimiento operativo](../SEGUIMIENTO.md) indica qué revisar después.
 
 ## De dónde salen los criterios
 
@@ -46,6 +46,8 @@ Este registro responde a tres preguntas: qué cambió en cada versión, qué mej
 - [Molino, feria y cierre C13–C15](PASADA_LINEA_C13_C15_V5_16.md): dos escenas interiores afinadas, C15 íntegro. Pasada de línea 15/15, pendiente dictamen transversal. El gráfico del corte C01–C12 preserva el estado al que corresponde.
 
 - [Lectura corrida C11–C13](LECTURA_CORRIDA_C11_C13_V5_16.md): tres recortes con regresión; mantiene las decisiones y el 3 de conjunto.
+
+- [Lectura V5.16 compaginada y corte cerrado](CIERRE_CORTE_V5_16.md): prueba A5, 122 páginas, 29 imágenes con las mismas coordenadas y 15 fuentes cotejadas. Se conserva el 3 de conjunto, sin confundir focalización, lector real y preparación para imprenta.
 
 ## Cotejo directo con el original
 
