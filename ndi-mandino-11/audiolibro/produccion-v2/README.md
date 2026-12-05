@@ -1,6 +1,6 @@
 # Audiolibro V5.12 · segunda narración (H · Amplia)
 
-**En producción: 6 de 15 capítulos y 2 de 2 extras.** H fue la opción elegida tras comparar las tres muestras de apertura. La [primera narración completa](../produccion-v1/ESCUCHAR.md) sigue disponible y no se modifica. El texto sigue fijado a V5.12; no es una actualización editorial del manuscrito.
+**En producción: 8 de 15 capítulos y 2 de 2 extras.** H fue la opción elegida tras comparar las tres muestras de apertura. La [primera narración completa](../produccion-v1/ESCUCHAR.md) sigue disponible y no se modifica. El texto sigue fijado a V5.12; no es una actualización editorial del manuscrito.
 
 ## Dirección
 
@@ -29,8 +29,10 @@ El segundo comando acepta cualquier lista de C01–C15, Q16 y Q17. Los resultado
 - [C03 · Dos manos para un cesto](pistas/C03.mp3) (12:29).
 - [C04 · El camino roto](pistas/C04.mp3) (16:03).
 - [C05 · Lo que otros no ven](pistas/C05.mp3) (12:07).
+- [C06 · El día que nos queda](pistas/C06.mp3) (17:09).
 - [C07 · Una palabra de más](pistas/C07.mp3) (9:06).
 - [C08 · La demostración del siglo](pistas/C08.mp3) (8:00).
+- [C10 · El dibujo que todos entendían](pistas/C10.mp3) (9:37).
 
 ### Cuaderno (fuera de la reproducción automática)
 

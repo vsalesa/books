@@ -1,0 +1,49 @@
+{
+  "id": "C10",
+  "titulo": "El dibujo que todos entendían",
+  "fuente_SHA256": "33b5e4f23417e7fdf8d55c5b8d8f5c9d9ce2e2fc446f415604f28338e6edf3d4",
+  "voz": "em_santa",
+  "segundos": 577.13,
+  "palabras": 1305,
+  "locuciones": 167,
+  "Pico_dBTP": -5.2,
+  "solo_musica": [
+    [
+      "entrada",
+      0.0,
+      2.2
+    ],
+    [
+      "entre el número y el título del capítulo",
+      3.44,
+      4.54
+    ],
+    [
+      "después del título del capítulo",
+      6.63,
+      12.93
+    ],
+    [
+      "cambio de escena",
+      113.52,
+      116.82
+    ],
+    [
+      "cambio de escena",
+      136.12,
+      139.42
+    ],
+    [
+      "cambio de escena",
+      437.14,
+      440.44
+    ],
+    [
+      "salida",
+      573.27,
+      577.07
+    ]
+  ],
+  "bytes": 4617353,
+  "sha256": "737f5cb385e9cb301bd3b5a611061dd07eb9af33fbb7254e07bcd4d8ade5d85c"
+}

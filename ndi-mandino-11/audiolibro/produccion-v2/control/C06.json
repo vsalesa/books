@@ -1,0 +1,54 @@
+{
+  "id": "C06",
+  "titulo": "El día que nos queda",
+  "fuente_SHA256": "f6cc114c0dd44155276b1261b7783516bca6630f5e6504d42b01faefd6db10f6",
+  "voz": "em_santa",
+  "segundos": 1029.22,
+  "palabras": 2412,
+  "locuciones": 288,
+  "Pico_dBTP": -4.9,
+  "solo_musica": [
+    [
+      "entrada",
+      0.0,
+      2.2
+    ],
+    [
+      "entre el número y el título del capítulo",
+      3.35,
+      4.45
+    ],
+    [
+      "después del título del capítulo",
+      5.84,
+      12.14
+    ],
+    [
+      "cambio de escena",
+      223.25,
+      226.55
+    ],
+    [
+      "cambio de escena",
+      518.09,
+      521.39
+    ],
+    [
+      "cambio de escena",
+      768.17,
+      771.47
+    ],
+    [
+      "cambio de escena",
+      915.41,
+      918.71
+    ],
+    [
+      "salida",
+      1025.35,
+      1029.15
+    ]
+  ],
+  "bytes": 8234047,
+  "sha256": "e3b67b9ae9c32a202dcb0eab9e84dd7fff28d895c2d29287127cd1312d55016c"
+}
