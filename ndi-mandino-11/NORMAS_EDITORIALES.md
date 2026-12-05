@@ -30,7 +30,8 @@ Vigentes para `ndi-mandino-11`. [Seguimiento](SEGUIMIENTO.md) · [Plan maestro y
 - [x] Leer y comprobar los quince cierres con el arranque del capítulo siguiente. C08 corregido en la salida del ensanche; C11 conserva una suspensión deliberada porque el capítulo culmina al esperar la comprobación, no al inventar la salida. Proteger los cierres en cada nueva ampliación.
 - [x] Añadir una escena completa a C13: echar mano de un relevo dudoso cuesta tiempo y deja el encargo sin responsable. Revisado con C12, C14 y el final; la oración y el cuadro vacío conservados.
 - [x] Reforzar el primer roce de Elian y Mara: C01 prepara el reproche de C07 sin cambiar la condición para viajar ni el cierre.
-- [ ] Releer C02–C04 desde la ilusión de salir y la decepción de no poder cumplir. Continuar por los demás bloques con la misma pasada emocional. Medir densidad, no solo páginas; después continuar las secuencias pendientes.
+- [x] Releer C02–C04 desde Elian: cambia «me llevan» por «nos vamos»; elige volver por Mara aunque le cueste el primer cruce; tras el error del molino, teme que le quiten la tablilla y la deja a la vista. Cierres intactos.
+- [ ] Continuar la pasada emocional por C05–C07: curiosidad junto a Mara, lo que ella arriesga, y el momento en que a Elian le importa más quién lo oye que ayudar. Medir densidad, no solo páginas; después continuar las secuencias pendientes.
 - [x] Revisar las 15 aperturas y 3 viñetas. C09, C12 y C14 tienen candidatas centradas en los niños; quedan anotadas mejoras opcionales de foco en C07 y C08.
 - [x] Convertir los cinco juegos en láminas autónomas y comprobar las soluciones contra cada imagen sin usar el capítulo. La prueba A5 mantiene las soluciones separadas.
 - [ ] Solo tras nuevas secuencias y controles, montar un corte actualizado; comprobar cierres, páginas reales, lectura A5 e ilustraciones. Mantener G2 y GA sin aprobar hasta revisión del director.

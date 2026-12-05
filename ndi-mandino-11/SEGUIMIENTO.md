@@ -2,6 +2,8 @@
 
 ## Vigente · El pequeño gran vendedor (título de trabajo)
 
+- Pasada emocional C01–C04 verificada: [C02](manuscrito/C02_EMOCION_V3.md), [C03](manuscrito/C03_EMOCION_V3.md) y [C04](manuscrito/C04_EMOCION_V3.md). Alegría compartida, perder el primer cruce por volver a ayudar y dejar a la vista el error. Cierres y decisiones de trama intactos. Continuar por C05–C07.
+
 - [C01 revisión emocional](manuscrito/C01_EMOCION_V3.md): cuando Elian ofrece el trabajo de Mara para ir a la feria, ella no acepta que el pan sustituya a una disculpa. Elian reconoce por qué usó su nombre. Siembra la herida que vuelve en C07 y C09. G1 y cierre intactos; revisar ahora C02–C04 y continuar por todo el libro.
 
 - [Revisión de edad y protagonismo](ilustraciones/LISTA_REVISION_IMAGENES.md) con nuevas aperturas C09, C12 y C14, y [cinco juegos autónomos ilustrados](cuaderno/CUADERNO_ILUSTRADO_V2_PRUEBA.pdf). Pruebas guardadas por separado; todavía no incluidas en el corte de 87 páginas.
