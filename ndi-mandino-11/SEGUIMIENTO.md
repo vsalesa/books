@@ -2,6 +2,8 @@
 
 ## Vigente · revisión del borrador retomada
 
+- [Programación F05 del 5 dic.](editorial/PROGRAMACION_F05_2026-12-05.md): ocho tandas de 09:30 a 13:00, hora de Madrid, con avances verificables por tanda.
+
 - **Fuente de trabajo aceptada por el director.** La copia que facilitó y ya se leyó vale para el [cotejo de las diez enseñanzas](fuentes/COTEJO_MANDINO_V3.md). No hace falta identificar otra edición. Esta decisión no certifica el ISBN ni autoriza reproducir material de la fuente.
 - **Primera pasada F05:** [C02](manuscrito/C02_REV_F05_V1.md) y [C14](manuscrito/C14_REV_F05_V1.md) enlazan la necesidad de Iria con el coste del retraso; [C08](manuscrito/C08_REV_F05_V1.md) aclara el traslado del bulto. Son candidatos de trabajo, con los originales conservados. [Control y siguiente bloque](editorial/REVISION_F05_TRAMO_CONTINUIDAD_V1.md).
 - El primer borrador conserva sus quince capítulos. Sigue pendiente completar la lectura integral y solicitar **G2**; no se ha aprobado ni abierto producción de arte o maquetación definitiva.
