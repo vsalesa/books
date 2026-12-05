@@ -9,5 +9,8 @@ Dirección B: grafito y aguada. No son arte definitivo ni aprobación GA. Conser
 | C04 | [PNG](C04_APERTURA_V1.png) | Camino cortado, Daro y mula detenidos a distancia. El paso intacto al otro lado se ve pero no ofrece solución. |
 | C05 | [PNG](C05_APERTURA_V1.png) | Paisaje abierto: tronco recto cercano y bifurcado a la derecha, sin lectores/caminantes ni ruta trazada. No sustituye la viñeta interior. |
 | C06 | [PNG](C06_APERTURA_V1.png) | Pellejo, cuenco y cabra en primer plano. La luz cálida vira a gris en el PDF. |
+| C07 | [PNG](C07_APERTURA_V1.png) | Hombre de la cuerda en el brocal bajo. Se ven casas lejanas, pero no se identifica el molino. |
+| C08 | [PNG](C08_APERTURA_V1.png) | Mimbre, relleno y animal al llegar al ensanche. El bulto visible es utilería genérica, no se presenta como el encargo de Iria. |
+| C09 | [PNG](C09_APERTURA_V1.png) | Los niños tienden el paño cerca de una raíz, sin contacto ni reconciliación adelantada. |
 
-**Avance:** 6/15 aperturas. [Escenas e ilustraciones interiores](../LISTA_REVISION_IMAGENES.md).
+**Avance:** 9/15 aperturas. [Escenas e ilustraciones interiores](../LISTA_REVISION_IMAGENES.md).
