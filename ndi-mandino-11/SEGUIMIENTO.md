@@ -1,3 +1,8 @@
+## C01 · máster HD y copia de trabajo recuperable
+
+- [Proyecto Blender y cómo regenerar el máster](video/reels/c01-completo/master/README.md): 48 planos con 20 ilustraciones, pista Santa H, subtítulos y cinco planos con movimiento localizado. Incluye los originales, clips de animación, hoja de exposiciones y scripts.
+- [Regeneración de respaldo en GitHub Actions](https://github.com/vsalesa/books/actions/workflows/exportar-c01-master.yml). No se publica en redes ni se sustituye el MP4 ligero. Solicitud del director: mostrar C01 antes de extender el estilo.
+
 ## Serie de vídeo: A validada y máster separado
 
 - [Plan de la serie](video/reels/PLAN_SERIE_CAPITULOS.md): Víctor elige A · Marcada; ya no está pendiente decidir la cadencia. La comparación comprimida pierde textura y no se acepta como máster.

@@ -1,0 +1,454 @@
+{
+  "fps_video": 24,
+  "poses_directrices": [
+    [
+      0,
+      0,
+      0,
+      0.22,
+      0
+    ],
+    [
+      0.38,
+      0,
+      0,
+      0.24,
+      0
+    ],
+    [
+      0.71,
+      2,
+      1,
+      0.62,
+      1
+    ],
+    [
+      1.08,
+      9,
+      4,
+      0.72,
+      1
+    ],
+    [
+      1.49,
+      18,
+      8,
+      0.65,
+      1
+    ],
+    [
+      1.9,
+      27,
+      11,
+      0.81,
+      1
+    ],
+    [
+      2.25,
+      36,
+      10,
+      0.64,
+      1
+    ],
+    [
+      2.57,
+      44,
+      7,
+      0.55,
+      1
+    ],
+    [
+      2.94,
+      51,
+      10,
+      0.67,
+      1
+    ],
+    [
+      3.25,
+      59,
+      15,
+      0.58,
+      1
+    ],
+    [
+      3.55,
+      64,
+      18,
+      0.4,
+      1
+    ],
+    [
+      3.86,
+      66,
+      19,
+      0.25,
+      1
+    ],
+    [
+      4.12,
+      66,
+      18,
+      0.04,
+      0
+    ],
+    [
+      4.42,
+      67,
+      13,
+      0,
+      0
+    ],
+    [
+      5.5,
+      67,
+      13,
+      0,
+      0
+    ]
+  ],
+  "exposiciones": [
+    {
+      "archivo": "001.png",
+      "fotograma": 1,
+      "exposicion": 3,
+      "segundo": 0.0
+    },
+    {
+      "archivo": "002.png",
+      "fotograma": 4,
+      "exposicion": 3,
+      "segundo": 0.125
+    },
+    {
+      "archivo": "003.png",
+      "fotograma": 7,
+      "exposicion": 3,
+      "segundo": 0.25
+    },
+    {
+      "archivo": "004.png",
+      "fotograma": 10,
+      "exposicion": 3,
+      "segundo": 0.375
+    },
+    {
+      "archivo": "005.png",
+      "fotograma": 13,
+      "exposicion": 3,
+      "segundo": 0.5
+    },
+    {
+      "archivo": "006.png",
+      "fotograma": 16,
+      "exposicion": 3,
+      "segundo": 0.625
+    },
+    {
+      "archivo": "007.png",
+      "fotograma": 19,
+      "exposicion": 2,
+      "segundo": 0.75
+    },
+    {
+      "archivo": "008.png",
+      "fotograma": 21,
+      "exposicion": 2,
+      "segundo": 0.8333333333333334
+    },
+    {
+      "archivo": "009.png",
+      "fotograma": 23,
+      "exposicion": 2,
+      "segundo": 0.9166666666666666
+    },
+    {
+      "archivo": "010.png",
+      "fotograma": 25,
+      "exposicion": 2,
+      "segundo": 1.0
+    },
+    {
+      "archivo": "011.png",
+      "fotograma": 27,
+      "exposicion": 2,
+      "segundo": 1.0833333333333333
+    },
+    {
+      "archivo": "012.png",
+      "fotograma": 29,
+      "exposicion": 2,
+      "segundo": 1.1666666666666667
+    },
+    {
+      "archivo": "013.png",
+      "fotograma": 31,
+      "exposicion": 2,
+      "segundo": 1.25
+    },
+    {
+      "archivo": "014.png",
+      "fotograma": 33,
+      "exposicion": 2,
+      "segundo": 1.3333333333333333
+    },
+    {
+      "archivo": "015.png",
+      "fotograma": 35,
+      "exposicion": 2,
+      "segundo": 1.4166666666666667
+    },
+    {
+      "archivo": "016.png",
+      "fotograma": 37,
+      "exposicion": 2,
+      "segundo": 1.5
+    },
+    {
+      "archivo": "017.png",
+      "fotograma": 39,
+      "exposicion": 2,
+      "segundo": 1.5833333333333333
+    },
+    {
+      "archivo": "018.png",
+      "fotograma": 41,
+      "exposicion": 2,
+      "segundo": 1.6666666666666667
+    },
+    {
+      "archivo": "019.png",
+      "fotograma": 43,
+      "exposicion": 2,
+      "segundo": 1.75
+    },
+    {
+      "archivo": "020.png",
+      "fotograma": 45,
+      "exposicion": 2,
+      "segundo": 1.8333333333333333
+    },
+    {
+      "archivo": "021.png",
+      "fotograma": 47,
+      "exposicion": 2,
+      "segundo": 1.9166666666666667
+    },
+    {
+      "archivo": "022.png",
+      "fotograma": 49,
+      "exposicion": 2,
+      "segundo": 2.0
+    },
+    {
+      "archivo": "023.png",
+      "fotograma": 51,
+      "exposicion": 2,
+      "segundo": 2.0833333333333335
+    },
+    {
+      "archivo": "024.png",
+      "fotograma": 53,
+      "exposicion": 2,
+      "segundo": 2.1666666666666665
+    },
+    {
+      "archivo": "025.png",
+      "fotograma": 55,
+      "exposicion": 2,
+      "segundo": 2.25
+    },
+    {
+      "archivo": "026.png",
+      "fotograma": 57,
+      "exposicion": 2,
+      "segundo": 2.3333333333333335
+    },
+    {
+      "archivo": "027.png",
+      "fotograma": 59,
+      "exposicion": 2,
+      "segundo": 2.4166666666666665
+    },
+    {
+      "archivo": "028.png",
+      "fotograma": 61,
+      "exposicion": 2,
+      "segundo": 2.5
+    },
+    {
+      "archivo": "029.png",
+      "fotograma": 63,
+      "exposicion": 2,
+      "segundo": 2.5833333333333335
+    },
+    {
+      "archivo": "030.png",
+      "fotograma": 65,
+      "exposicion": 2,
+      "segundo": 2.6666666666666665
+    },
+    {
+      "archivo": "031.png",
+      "fotograma": 67,
+      "exposicion": 2,
+      "segundo": 2.75
+    },
+    {
+      "archivo": "032.png",
+      "fotograma": 69,
+      "exposicion": 2,
+      "segundo": 2.8333333333333335
+    },
+    {
+      "archivo": "033.png",
+      "fotograma": 71,
+      "exposicion": 2,
+      "segundo": 2.9166666666666665
+    },
+    {
+      "archivo": "034.png",
+      "fotograma": 73,
+      "exposicion": 2,
+      "segundo": 3.0
+    },
+    {
+      "archivo": "035.png",
+      "fotograma": 75,
+      "exposicion": 2,
+      "segundo": 3.0833333333333335
+    },
+    {
+      "archivo": "036.png",
+      "fotograma": 77,
+      "exposicion": 2,
+      "segundo": 3.1666666666666665
+    },
+    {
+      "archivo": "037.png",
+      "fotograma": 79,
+      "exposicion": 2,
+      "segundo": 3.25
+    },
+    {
+      "archivo": "038.png",
+      "fotograma": 81,
+      "exposicion": 2,
+      "segundo": 3.3333333333333335
+    },
+    {
+      "archivo": "039.png",
+      "fotograma": 83,
+      "exposicion": 2,
+      "segundo": 3.4166666666666665
+    },
+    {
+      "archivo": "040.png",
+      "fotograma": 85,
+      "exposicion": 2,
+      "segundo": 3.5
+    },
+    {
+      "archivo": "041.png",
+      "fotograma": 87,
+      "exposicion": 2,
+      "segundo": 3.5833333333333335
+    },
+    {
+      "archivo": "042.png",
+      "fotograma": 89,
+      "exposicion": 2,
+      "segundo": 3.6666666666666665
+    },
+    {
+      "archivo": "043.png",
+      "fotograma": 91,
+      "exposicion": 2,
+      "segundo": 3.75
+    },
+    {
+      "archivo": "044.png",
+      "fotograma": 93,
+      "exposicion": 2,
+      "segundo": 3.8333333333333335
+    },
+    {
+      "archivo": "045.png",
+      "fotograma": 95,
+      "exposicion": 3,
+      "segundo": 3.9166666666666665
+    },
+    {
+      "archivo": "046.png",
+      "fotograma": 98,
+      "exposicion": 3,
+      "segundo": 4.041666666666667
+    },
+    {
+      "archivo": "047.png",
+      "fotograma": 101,
+      "exposicion": 3,
+      "segundo": 4.166666666666667
+    },
+    {
+      "archivo": "048.png",
+      "fotograma": 104,
+      "exposicion": 3,
+      "segundo": 4.291666666666667
+    },
+    {
+      "archivo": "049.png",
+      "fotograma": 107,
+      "exposicion": 3,
+      "segundo": 4.416666666666667
+    },
+    {
+      "archivo": "050.png",
+      "fotograma": 110,
+      "exposicion": 3,
+      "segundo": 4.541666666666667
+    },
+    {
+      "archivo": "051.png",
+      "fotograma": 113,
+      "exposicion": 3,
+      "segundo": 4.666666666666667
+    },
+    {
+      "archivo": "052.png",
+      "fotograma": 116,
+      "exposicion": 3,
+      "segundo": 4.791666666666667
+    },
+    {
+      "archivo": "053.png",
+      "fotograma": 119,
+      "exposicion": 3,
+      "segundo": 4.916666666666667
+    },
+    {
+      "archivo": "054.png",
+      "fotograma": 122,
+      "exposicion": 3,
+      "segundo": 5.041666666666667
+    },
+    {
+      "archivo": "055.png",
+      "fotograma": 125,
+      "exposicion": 3,
+      "segundo": 5.166666666666667
+    },
+    {
+      "archivo": "056.png",
+      "fotograma": 128,
+      "exposicion": 3,
+      "segundo": 5.291666666666667
+    },
+    {
+      "archivo": "057.png",
+      "fotograma": 131,
+      "exposicion": 2,
+      "segundo": 5.416666666666667
+    }
+  ]
+}

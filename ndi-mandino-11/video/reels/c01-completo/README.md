@@ -13,7 +13,11 @@ Para cada capítulo, partir de la pista H íntegra. Localizar los cambios de esc
 
 Para regenerar C01, reunir `frames/p01.jpg` … `frames/p04.jpg` desde el piloto y las cuatro imágenes nuevas de esta carpeta. Ejecutar `python montar_completo.py /ruta/al/C01.mp3` (FFmpeg con libass y Pillow). Se conservan el montaje y las marcas de subtítulos.
 
-## Comparación pendiente de validación
+## Máster de alta calidad
+
+[Proyecto Blender, dibujos y regeneración](master/README.md): 20 ilustraciones, cinco planos animados y 1080 × 1920. Las copias ligeras siguen siendo pruebas separadas.
+
+## Comparación de cadencia
 
 [Capítulo 1 completo A/B, dos cadencias](comparativa-ab/README.md). Saltar a 5:35 para ver el giro de la jarra. El resto del montaje sigue siendo el piloto largo.
 

@@ -1,0 +1,290 @@
+[
+  {
+    "desde": 0.0,
+    "recurso": "frames/p01.jpg",
+    "nombre": "p01",
+    "detalle": false
+  },
+  {
+    "desde": 3.2083,
+    "recurso": "barco_A_HD.mp4",
+    "nombre": "barco_A_HD",
+    "detalle": false
+  },
+  {
+    "desde": 15.2083,
+    "recurso": "frames/p01.jpg",
+    "nombre": "p01",
+    "detalle": false
+  },
+  {
+    "desde": 20.75,
+    "recurso": "redes_A_HD.mp4",
+    "nombre": "redes_A_HD",
+    "detalle": false
+  },
+  {
+    "desde": 32.75,
+    "recurso": "frames/redes.png",
+    "nombre": "redes",
+    "detalle": false
+  },
+  {
+    "desde": 41.2083,
+    "recurso": "frames/p01.jpg",
+    "nombre": "p01",
+    "detalle": true
+  },
+  {
+    "desde": 58.7083,
+    "recurso": "frames/p04.jpg",
+    "nombre": "p04",
+    "detalle": false
+  },
+  {
+    "desde": 73.9167,
+    "recurso": "carbon_A_HD_v2.mp4",
+    "nombre": "carbon_A_HD_v2",
+    "detalle": false
+  },
+  {
+    "desde": 79.4167,
+    "recurso": "frames/carbon.png",
+    "nombre": "carbon",
+    "detalle": false
+  },
+  {
+    "desde": 94.25,
+    "recurso": "frames/mara-cesta.png",
+    "nombre": "mara-cesta",
+    "detalle": false
+  },
+  {
+    "desde": 113.4167,
+    "recurso": "frames/carbon.png",
+    "nombre": "carbon",
+    "detalle": true
+  },
+  {
+    "desde": 130.0833,
+    "recurso": "llegada_A_HD.mp4",
+    "nombre": "llegada_A_HD",
+    "detalle": false
+  },
+  {
+    "desde": 148.5,
+    "recurso": "frames/daro.png",
+    "nombre": "daro",
+    "detalle": true
+  },
+  {
+    "desde": 174.0,
+    "recurso": "frames/p04.jpg",
+    "nombre": "p04",
+    "detalle": true
+  },
+  {
+    "desde": 195.7083,
+    "recurso": "frames/p03.jpg",
+    "nombre": "p03",
+    "detalle": false
+  },
+  {
+    "desde": 222.2917,
+    "recurso": "frames/p05.jpg",
+    "nombre": "p05",
+    "detalle": false
+  },
+  {
+    "desde": 237.4583,
+    "recurso": "frames/recuento.png",
+    "nombre": "recuento",
+    "detalle": false
+  },
+  {
+    "desde": 270.0417,
+    "recurso": "frames/p03.jpg",
+    "nombre": "p03",
+    "detalle": true
+  },
+  {
+    "desde": 296.0833,
+    "recurso": "frames/recuento.png",
+    "nombre": "recuento",
+    "detalle": true
+  },
+  {
+    "desde": 321.7917,
+    "recurso": "frames/cliente.png",
+    "nombre": "cliente",
+    "detalle": false
+  },
+  {
+    "desde": 334.6667,
+    "recurso": "jarra_A_HD.mp4",
+    "nombre": "jarra_A_HD",
+    "detalle": false
+  },
+  {
+    "desde": 340.1667,
+    "recurso": "frames/cliente.png",
+    "nombre": "cliente",
+    "detalle": true
+  },
+  {
+    "desde": 358.9583,
+    "recurso": "frames/p05.jpg",
+    "nombre": "p05",
+    "detalle": true
+  },
+  {
+    "desde": 379.375,
+    "recurso": "frames/salma-encargo.png",
+    "nombre": "salma-encargo",
+    "detalle": false
+  },
+  {
+    "desde": 412.625,
+    "recurso": "frames/p03.jpg",
+    "nombre": "p03",
+    "detalle": false
+  },
+  {
+    "desde": 443.0,
+    "recurso": "frames/salma-encargo.png",
+    "nombre": "salma-encargo",
+    "detalle": true
+  },
+  {
+    "desde": 475.5417,
+    "recurso": "frames/pan-migas.png",
+    "nombre": "pan-migas",
+    "detalle": true
+  },
+  {
+    "desde": 505.625,
+    "recurso": "frames/p04.jpg",
+    "nombre": "p04",
+    "detalle": false
+  },
+  {
+    "desde": 542.9167,
+    "recurso": "frames/p06.jpg",
+    "nombre": "p06",
+    "detalle": false
+  },
+  {
+    "desde": 572.2083,
+    "recurso": "frames/p06.jpg",
+    "nombre": "p06",
+    "detalle": true
+  },
+  {
+    "desde": 592.3333,
+    "recurso": "frames/pan-migas.png",
+    "nombre": "pan-migas",
+    "detalle": false
+  },
+  {
+    "desde": 611.0417,
+    "recurso": "frames/p06.jpg",
+    "nombre": "p06",
+    "detalle": false
+  },
+  {
+    "desde": 636.5833,
+    "recurso": "frames/mara-cesta.png",
+    "nombre": "mara-cesta",
+    "detalle": true
+  },
+  {
+    "desde": 662.5,
+    "recurso": "frames/pan-migas.png",
+    "nombre": "pan-migas",
+    "detalle": true
+  },
+  {
+    "desde": 666.125,
+    "recurso": "frames/marcas.png",
+    "nombre": "marcas",
+    "detalle": false
+  },
+  {
+    "desde": 691.4167,
+    "recurso": "frames/p06.jpg",
+    "nombre": "p06",
+    "detalle": false
+  },
+  {
+    "desde": 713.4167,
+    "recurso": "frames/marcas.png",
+    "nombre": "marcas",
+    "detalle": true
+  },
+  {
+    "desde": 729.6667,
+    "recurso": "frames/carbon.png",
+    "nombre": "carbon",
+    "detalle": true
+  },
+  {
+    "desde": 750.0,
+    "recurso": "frames/p07.jpg",
+    "nombre": "p07",
+    "detalle": false
+  },
+  {
+    "desde": 768.6667,
+    "recurso": "frames/probar.png",
+    "nombre": "probar",
+    "detalle": false
+  },
+  {
+    "desde": 786.4583,
+    "recurso": "frames/probar.png",
+    "nombre": "probar",
+    "detalle": true
+  },
+  {
+    "desde": 802.7917,
+    "recurso": "frames/marcas.png",
+    "nombre": "marcas",
+    "detalle": false
+  },
+  {
+    "desde": 827.7083,
+    "recurso": "frames/p07.jpg",
+    "nombre": "p07",
+    "detalle": true
+  },
+  {
+    "desde": 841.6667,
+    "recurso": "frames/salma-condicion.png",
+    "nombre": "salma-condicion",
+    "detalle": false
+  },
+  {
+    "desde": 879.7083,
+    "recurso": "frames/mapa-final.png",
+    "nombre": "mapa-final",
+    "detalle": true
+  },
+  {
+    "desde": 903.5417,
+    "recurso": "frames/p08.jpg",
+    "nombre": "p08",
+    "detalle": false
+  },
+  {
+    "desde": 921.2083,
+    "recurso": "frames/salma-condicion.png",
+    "nombre": "salma-condicion",
+    "detalle": true
+  },
+  {
+    "desde": 946.25,
+    "recurso": "frames/mapa-final.png",
+    "nombre": "mapa-final",
+    "detalle": false
+  }
+]
