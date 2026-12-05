@@ -4,6 +4,8 @@ Dirección elegida: **grafito y aguada**, interior monocromo en A5. Esta página
 
 ## Abrir y revisar
 
+[Comparativa A5 de C08 y C14 (PDF)](PRUEBA_ESCALA_A5_C08_C14_V1.pdf) · [control y recomendación](PRUEBA_ESCALA_A5_C08_C14_V1.md). Imprimir al 100 %, sin ajustar, y medir la regla de 50 mm para comprobar escala.
+
 | Capítulo y tipo | Archivo | Qué revisar | Estado |
 |---|---|---|---|
 | C01 · Apertura | [PDF A5](GA_C01_APERTURA_B_V1.pdf) · [vista PNG](GA_C01_APERTURA_B_V1_VISTA.png) · [ficha](GA_C01_APERTURA_B_V1.md) | Equilibrio de ilustración y texto, aire bajo el título y densidad de grises. El PNG y el PDF son la misma prueba. | Grafito y aguada elegido; composición bien recibida. Control técnico GA pendiente. |
