@@ -16,8 +16,8 @@ La [comparativa A/B de C01](GA_C01_MUESTRA_V1.png) queda como referencia histór
 
 | Prioridad | Capítulo | Propuesta y lugar | Cuándo descartarla o aplazarla |
 |---|---|---|---|
-| 1 | C10 · Viñeta interior | Tras el gesto de Daro que deja vacío el cuadro de recepción. Dos manos, tablilla y luz oblicua, sin escritura que el lector deba descifrar. | Si se lee como ficha escolar o interrumpe el cierre. La [escena C10](../manuscrito/C10_V1.md) manda. |
-| 2 | C14 · Viñeta interior | Un gesto de entrega **después** de que ocurra, si da aire al clímax sin adelantarlo. | Confirmar solo cuando se escriba y revise C14. No generar a partir de la escaleta. |
+| 1 | C14 · Viñeta interior | [Entrega en mano](../manuscrito/C14_V1.md#L56-L62), entre escenas 2 y 3. Primer plano del bulto de tela, el nudo doble y las manos que lo reciben. Elian puede aparecer solo por las manos; sin cartel de feria ni cuadro marcado. | La ruptura de escena ya da un sitio natural de prueba. Descartar si añade una segunda pausa o vuelve literal lo que ya se entiende al leer. **Ficha textual, sin imagen.** |
+| 2 | C10 · Viñeta interior | [Después del cuadro sin marcar](../manuscrito/C10_V1.md#L54-L61). Dos manos, tablilla de cera y luz oblicua, sin escritura que deba descifrarse. | Prioridad menor: puede parecer material didáctico y repetir el registro del cuaderno. Descartar si interrumpe el paso al gesto final. **Ficha textual, sin imagen.** |
 | Después del manuscrito revisado y GA | Resto de aperturas y apoyos del cuaderno | Elegir un motivo distinto y reconocible por capítulo; conservar la apertura de C01 como referencia de composición, no repetir la misma imagen. | No iniciar lote ni maquetación definitiva antes de los controles del proyecto. |
 
 Criterio para aceptar una viñeta: a tamaño real ayuda a imaginar el lugar, la acción o una emoción; no revela lo que aún no ha pasado, ni añade una pausa donde el ritmo necesita seguir. Mantener el manuscrito como prioridad y agrupar las pruebas para revisión del director.
