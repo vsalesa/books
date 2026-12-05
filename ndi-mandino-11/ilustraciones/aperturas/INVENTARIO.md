@@ -12,5 +12,8 @@ Dirección B: grafito y aguada. No son arte definitivo ni aprobación GA. Conser
 | C07 | [PNG](C07_APERTURA_V1.png) | Hombre de la cuerda en el brocal bajo. Se ven casas lejanas, pero no se identifica el molino. |
 | C08 | [PNG](C08_APERTURA_V1.png) | Mimbre, relleno y animal al llegar al ensanche. El bulto visible es utilería genérica, no se presenta como el encargo de Iria. |
 | C09 | [PNG](C09_APERTURA_V1.png) | Los niños tienden el paño cerca de una raíz, sin contacto ni reconciliación adelantada. |
+| C10 | [PNG](C10_APERTURA_V1.png) | Tablillas y punzón junto a las raíces. Recuadros sin datos ni señales de recepción. |
+| C11 | [PNG](C11_APERTURA_V1.png) | Pico de la piedra y comienzo de la vereda entre paredes. No muestra la salida. |
+| C12 | [PNG](C12_APERTURA_V1.png) | Daro guía a una mula, no a las dos de golpe. Muros, curva y control del adulto visibles. |
 
-**Avance:** 9/15 aperturas. [Escenas e ilustraciones interiores](../LISTA_REVISION_IMAGENES.md).
+**Avance:** 12/15 aperturas. [Escenas e ilustraciones interiores](../LISTA_REVISION_IMAGENES.md).

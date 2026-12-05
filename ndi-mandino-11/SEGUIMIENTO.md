@@ -16,6 +16,8 @@
 
 - **Bloque 10:30 completado por adelantado · H07–H09.** [Control C07–C09](editorial/F05_B03_C07_C09_V1.md). [Aperturas C01–C09](ilustraciones/aperturas/INVENTARIO.md): 9/15. [Lámina 3](cuaderno/J03_MENUDO_INVENTO_V1.svg): 3/5. Viñeta C08 V3 asignada al punto en que el cuenco aún está en el suelo (2/3). Siguiente unidad pendiente: C10–C12 y juego 4.
 
+- **Bloque 11:00 completado por adelantado · H10–H12.** [Control C10–C12 y cierre del acto II](editorial/F05_B04_C10_C12_V1.md). 12/15 aperturas y [4/5 láminas](cuaderno/J04_EL_PRIMER_PASO_V1.svg). Croquis con rutas hipotéticas, no rutas autorizadas. Siguiente unidad: C13–C15, entrega y quinta lámina.
+
 ## Histórico · cierre del primer borrador, 15 capítulos
 
 - [C14 V1, La entrega](manuscrito/C14_V1.md) y [C15 V1, Una mesa más grande](manuscrito/C15_V1.md) terminan la historia: se resuelven los encargos, el retraso tiene coste y el regreso deja un gesto de gratitud y de oportunidad compartida.
