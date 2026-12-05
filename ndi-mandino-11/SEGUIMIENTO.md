@@ -2,6 +2,8 @@
 
 ## Vigente · El pequeño gran vendedor (título de trabajo)
 
+- [C06 V4.2, amanecer](manuscrito/C06_NOCHE_V4_2.md): Elian y Mara juegan un momento con el eco. Elian puede reconocer que el valle le gusta sin negar que anoche quería volverse; el rato de confianza prepara lo que les costará el aljibe. No aprende aún el nombre de Iria ni cambia el aviso o el cierre.
+
 - **12:30 Madrid** · [C13, Bera en el molino](manuscrito/C13_LA_ESPERA_V4.md), [C14, avisar a Iria](manuscrito/C14_DECISION_V5_2.md), [C15, confirmar quién recibió](manuscrito/C15_EMOCION_V3_1.md). 808 palabras netas de un arco completo: Bera no puede cargar la harina ya pagada; Elian no abre el bulto ajeno; Iria la alcanza y entrega lo pendiente. Comprobados C02, el recibo de C14, la vuelta del carro y los tres cierres. Siguiente unidad: corte de lectura trazable sin dar por alcanzada la meta de 180 páginas.
 
 - [C02 V4, el encargo de las bolsas](manuscrito/C02_LAS_BOLSAS_V4.md): la clienta tiene harina ya pagada por personas que no pueden volver mañana. Explica por qué recurrir al taller de jarras verdes sería un coste real. Todavía no dice su nombre; Elian lo aprende en C06. No se toca el olvido del molino ni el cierre de las sandalias. Posterior al PDF de 102 páginas.

@@ -63,6 +63,7 @@ Los retratos están en grafito y aguada. **Son propuestas para revisar**, no eda
 | Caminante de los corrales | Adulto que conoce un paso a pie, pero no puede asegurar que vaya al molino. No recibe el bulto. | C04 |
 | Mujer de las cabras | Adulta que conoce las veredas. Elian sostiene el cuenco para la cabra pequeña. | C06 |
 | Hombre del aljibe | Adulto, mensajero circunstancial. Lleva la cuerda y transmite el aviso; no es Daro ni un protagonista. | C07 |
+| Bera | Adulta que ya ha pagado la harina. Llega al molino con una cesta de dos mellas y no puede volver al día siguiente. Iria la alcanza en el corral. | C13–C15 |
 | Molinero | Adulto que atiende la muela. Habla con el grupo cuando Iria ya no está. | C13 |
 | Muchacha del molino | Secundaria joven, sin edad fijada. No debe dibujarse como Iria. | C13 |
 | Vendedora de harina y vendedor de la balanza | Dos adultos distintos de Iria: una atiende su saco y el otro negocia con Mara. | C14 |
