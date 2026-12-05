@@ -1,6 +1,6 @@
 # Audiolibro V5.12 · segunda narración (H · Amplia)
 
-**En producción.** H fue la opción elegida tras comparar las tres muestras de apertura. La [primera narración completa](../produccion-v1/ESCUCHAR.md) sigue disponible y no se modifica. El texto sigue fijado a V5.12; no es una actualización editorial del manuscrito.
+**En producción: 3 de 15 capítulos y 2 de 2 extras.** H fue la opción elegida tras comparar las tres muestras de apertura. La [primera narración completa](../produccion-v1/ESCUCHAR.md) sigue disponible y no se modifica. El texto sigue fijado a V5.12; no es una actualización editorial del manuscrito.
 
 ## Dirección
 
@@ -23,5 +23,13 @@ El segundo comando acepta cualquier lista de C01–C15, Q16 y Q17. Los resultado
 
 ## Pistas verificadas
 
-- [Q16 · Preguntas del cuaderno](pistas/Q16.mp3) (4:06).
-- [Q17 · Soluciones del cuaderno](pistas/Q17.mp3) (1:45). Contiene respuestas; escuchar después de las preguntas. Las dos pistas extra están listas; falta el relato.
+### Relato
+
+- [C03 · Dos manos para un cesto](pistas/C03.mp3) (12:29).
+- [C05 · Lo que otros no ven](pistas/C05.mp3) (12:07).
+- [C07 · Una palabra de más](pistas/C07.mp3) (9:06).
+
+### Cuaderno (fuera de la reproducción automática)
+
+- [Q16 · Pistas del viaje. Preguntas](pistas/Q16.mp3) (4:06).
+- [Q17 · Pistas del viaje. Soluciones](pistas/Q17.mp3) (1:45).

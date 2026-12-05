@@ -1,0 +1,44 @@
+{
+  "id": "C07",
+  "titulo": "Una palabra de más",
+  "fuente_SHA256": "f8662e8723b955a5e19e4061f5d9d9844e5a2876c6e860f03c9dff684d6ae255",
+  "voz": "em_santa",
+  "segundos": 545.9,
+  "palabras": 1249,
+  "locuciones": 157,
+  "Pico_dBTP": -3.8,
+  "solo_musica": [
+    [
+      "entrada",
+      0.0,
+      2.2
+    ],
+    [
+      "entre el número y el título del capítulo",
+      3.48,
+      4.58
+    ],
+    [
+      "después del título del capítulo",
+      6.05,
+      12.35
+    ],
+    [
+      "cambio de escena",
+      162.86,
+      166.16
+    ],
+    [
+      "cambio de escena",
+      452.97,
+      456.27
+    ],
+    [
+      "salida",
+      542.05,
+      545.85
+    ]
+  ],
+  "bytes": 4367549,
+  "sha256": "4ca0dd25842403776272ea1b439ef7a007620a0411fb9ec66de13da64a82f006"
+}

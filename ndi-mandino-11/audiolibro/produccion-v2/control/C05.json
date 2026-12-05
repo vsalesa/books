@@ -1,0 +1,44 @@
+{
+  "id": "C05",
+  "titulo": "Lo que otros no ven",
+  "fuente_SHA256": "ded98c818ffcd3c70c16a88e5283df416efbf98eb88cef914f8744890f947191",
+  "voz": "em_santa",
+  "segundos": 726.5,
+  "palabras": 1714,
+  "locuciones": 197,
+  "Pico_dBTP": -4.4,
+  "solo_musica": [
+    [
+      "entrada",
+      0.0,
+      2.2
+    ],
+    [
+      "entre el número y el título del capítulo",
+      3.52,
+      4.62
+    ],
+    [
+      "después del título del capítulo",
+      6.12,
+      12.42
+    ],
+    [
+      "cambio de escena",
+      155.69,
+      158.99
+    ],
+    [
+      "cambio de escena",
+      333.46,
+      336.76
+    ],
+    [
+      "salida",
+      722.65,
+      726.45
+    ]
+  ],
+  "bytes": 5812349,
+  "sha256": "bec4390cb62bd87f26bc929c016c43712ffa3e3efe34b83c2746645cf76e6529"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "C03",
+  "titulo": "Dos manos para un cesto",
+  "fuente_SHA256": "21e74e42a5538474797c349fd3c89979c6d707255988ae0070cc413bda0d9fa9",
+  "voz": "em_santa",
+  "segundos": 749.38,
+  "palabras": 1771,
+  "locuciones": 212,
+  "Pico_dBTP": -5.4,
+  "solo_musica": [
+    [
+      "entrada",
+      0.0,
+      2.2
+    ],
+    [
+      "entre el número y el título del capítulo",
+      3.37,
+      4.47
+    ],
+    [
+      "después del título del capítulo",
+      6.14,
+      12.44
+    ],
+    [
+      "cambio de escena",
+      138.39,
+      141.69
+    ],
+    [
+      "cambio de escena",
+      325.43,
+      328.73
+    ],
+    [
+      "cambio de escena",
+      619.5,
+      622.8
+    ],
+    [
+      "salida",
+      745.52,
+      749.32
+    ]
+  ],
+  "bytes": 5995329,
+  "sha256": "c2bad2c96402dc8e7a71b3c9aa8f864756b851d0b9d5414536b1c261ff66b17a"
+}
