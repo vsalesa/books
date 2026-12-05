@@ -1,13 +1,20 @@
 # Seguimiento
 
-## Vigente · C11–C13 escritos y revisados
+## Vigente · primer borrador completo, 15 capítulos
+
+- [C14 V1, La entrega](manuscrito/C14_V1.md) y [C15 V1, Una mesa más grande](manuscrito/C15_V1.md) terminan la historia: se resuelven los encargos, el retraso tiene coste y el regreso deja un gesto de gratitud y de oportunidad compartida.
+- [Revisión C14–C15, acto III y salida del borrador](editorial/REVISION_CIERRE_F04_V1.md). Control por escena y capítulo, por acto y antes de avanzar de fase. El recuento de los 15 capítulos es **13.819 palabras con encabezados**, por debajo de la hipótesis inicial. No es una previsión de páginas ni se rellenará por cifra.
+- **Solo G2 queda en pausa:** falta cotejo con una edición identificada y revisión integral antes de pedir aprobación. C01 V2A.1 y C02–C15 V1 se conservan; no empezar lote de arte, maquetación definitiva ni publicación. Siguiente trabajo independiente: preparar matriz de enseñanzas y trazabilidad, seguida de los borradores textuales del cuaderno y fichas de ubicación cuando aporten algo.
+
+
+## Historial · C11–C13 escritos y revisados
 
 - [C11 V1](manuscrito/C11_V1.md): Elian propone comprobar la bajada al camino del molino sin mover los animales. El aviso y la entrega siguen abiertos.
 - [C12 V1](manuscrito/C12_V1.md): el grupo baja por la vereda comprobada, salva un nuevo contratiempo y vuelve a comprobar carga y destino. Se resuelve el itinerario, no la entrega.
 - [C13 V1](manuscrito/C13_V1.md): no encuentran a Iria en el molino. Elian pide a Dios valor para decir lo que pasó; salen hacia la feria con el bulto y el cuadro sin marcar.
 - [Revisión por escenas, capítulos, bloque y cierre de acto II](editorial/REVISION_BLOQUE_C11_C13_V1.md). Control editorial interno; sin validación de lectores ni cotejo de una edición identificada.
 
-**Siguiente: C14 y C15.** Entrega que se comprueba, colaboración puesta en acción y cierre original mediante un gesto, sin coda explicativa. Mantener G2 pendiente del cotejo y del director. Los preparativos independientes autorizados pueden continuar si el gate se atasca.
+**Entonces quedaban C14 y C15.** Entrega que se comprueba, colaboración puesta en acción y cierre original mediante un gesto, sin coda explicativa. Mantener G2 pendiente del cotejo y del director. Los preparativos independientes autorizados pueden continuar si el gate se atasca.
 
 
 ## Historial · C08–C10 escritos y revisados
@@ -17,7 +24,7 @@
 - [C10 V1](manuscrito/C10_V1.md): el grupo distingue bulto, destino y recepción. Daro actualiza por sí solo el registro de un traslado temporal.
 - [Previo](editorial/PREVIO_BLOQUE_C08_C10_V1.md) y [revisión interna](editorial/REVISION_BLOQUE_C08_C10_V1.md). Control por nueve escenas, tres capítulos y bloque; el juego de C08 ya tiene anclaje, no se ha producido todavía.
 
-**Siguiente: C11**, plantear una decisión viable hacia la feria sin dar por hecho el aviso ni la entrega del molino. Mantener el cotejo de una edición identificada antes de cerrar G2. F04 sigue abierta y no se inician arte de lote, maquetación definitiva ni publicación.
+**Entonces seguía C11**, plantear una decisión viable hacia la feria sin dar por hecho el aviso ni la entrega del molino. Mantener el cotejo de una edición identificada antes de cerrar G2. F04 sigue abierta y no se inician arte de lote, maquetación definitiva ni publicación.
 
 ## Instrucción del director · durante la noche
 
