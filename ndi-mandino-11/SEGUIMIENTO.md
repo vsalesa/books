@@ -1,3 +1,7 @@
+## Muestra de páginas editoriales V1.1
+
+- [Muestra actualizada](complementos/MUESTRA_PAGINAS_EDITORIALES_V1_1.pdf): se retiraron el encabezado de la última página y la aclaración cartográfica. Se verificaron las dos páginas cambiadas y que las otras siete, las imágenes y la paginación permanecen iguales. Sigue separada del manuscrito.
+
 ## Pruebas de cubierta, páginas editoriales y controles
 
 - [Portada frontal A5](cubierta/PORTADA_FRONTAL_A5_V1.pdf) y [cubierta desplegada KDP de prueba](cubierta/CUBIERTA_KDP_PRUEBA_180P_V1.pdf). Hipótesis de 180 páginas y papel blanco, ajustable. No lista para publicar: confirmar cantidad de páginas, material y máster de 300 ppp.
