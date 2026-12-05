@@ -1,0 +1,54 @@
+{
+  "id": "C14",
+  "titulo": "La entrega",
+  "fuente_SHA256": "b8c8cdbf1334b7866ce5b56e2727af7dfd7d7e83dc603b7ae31e13c88da35c3d",
+  "voz": "em_santa",
+  "segundos": 1330.42,
+  "palabras": 3137,
+  "locuciones": 380,
+  "Pico_dBTP": -3.6,
+  "solo_musica": [
+    [
+      "entrada",
+      0.0,
+      2.2
+    ],
+    [
+      "entre el número y el título del capítulo",
+      3.69,
+      4.79
+    ],
+    [
+      "después del título del capítulo",
+      5.73,
+      12.03
+    ],
+    [
+      "cambio de escena",
+      300.34,
+      303.64
+    ],
+    [
+      "cambio de escena",
+      591.25,
+      594.55
+    ],
+    [
+      "cambio de escena",
+      828.77,
+      832.07
+    ],
+    [
+      "cambio de escena",
+      1227.63,
+      1230.93
+    ],
+    [
+      "salida",
+      1326.56,
+      1330.36
+    ]
+  ],
+  "bytes": 10643637,
+  "sha256": "fd221c0fa3d486ceecb4195c12bd76d16cd2936efbcdb15a17022112fb3f54d5"
+}

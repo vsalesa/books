@@ -1,6 +1,6 @@
 # Audiolibro V5.12 · segunda narración (H · Amplia)
 
-**En producción: 14 de 15 capítulos y 2 de 2 extras.** H fue la opción elegida tras comparar las tres muestras de apertura. La [primera narración completa](../produccion-v1/ESCUCHAR.md) sigue disponible y no se modifica. El texto sigue fijado a V5.12; no es una actualización editorial del manuscrito.
+**Grabación completa, con verificación técnica.** H fue la opción elegida tras comparar las tres muestras de apertura. La [primera narración completa](../produccion-v1/ESCUCHAR.md) sigue disponible y no se modifica. El texto sigue fijado a V5.12; no es una actualización editorial del manuscrito.
 
 ## Dirección
 
@@ -38,9 +38,12 @@ El segundo comando acepta cualquier lista de C01–C15, Q16 y Q17. Los resultado
 - [C11 · Antes de que cierre la feria](pistas/C11.mp3) (8:29).
 - [C12 · El primer paso](pistas/C12.mp3) (6:55).
 - [C13 · Cuando no sabes qué elegir](pistas/C13.mp3) (14:05).
+- [C14 · La entrega](pistas/C14.mp3) (22:10).
 - [C15 · Una mesa más grande](pistas/C15.mp3) (13:03).
 
 ### Cuaderno (fuera de la reproducción automática)
 
 - [Q16 · Pistas del viaje. Preguntas](pistas/Q16.mp3) (4:06).
 - [Q17 · Pistas del viaje. Soluciones](pistas/Q17.mp3) (1:45).
+
+[Escuchar o descargar](ESCUCHAR.md).

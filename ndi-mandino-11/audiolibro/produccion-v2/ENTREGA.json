@@ -1,0 +1,826 @@
+{
+  "editorial": "V5.12",
+  "voice": "em_santa",
+  "direccion": "H · Amplia",
+  "total": 17,
+  "pistas": [
+    {
+      "id": "C01",
+      "titulo": "Más allá de la puerta",
+      "fuente_SHA256": "49767bc87fc9783043057ff7992541875134f68fe45dd35977e5f0e836d989c5",
+      "voz": "em_santa",
+      "segundos": 962.95,
+      "palabras": 2043,
+      "locuciones": 278,
+      "Pico_dBTP": -3.3,
+      "solo_musica": [
+        [
+          "entrada",
+          0,
+          3.2
+        ],
+        [
+          "después del título del libro",
+          5.1,
+          10.6
+        ],
+        [
+          "entre el número y el título del capítulo",
+          11.73,
+          12.83
+        ],
+        [
+          "después del título del capítulo",
+          14.43,
+          20.73
+        ],
+        [
+          "cambio de escena",
+          222.92,
+          226.22
+        ],
+        [
+          "cambio de escena",
+          540.22,
+          543.52
+        ],
+        [
+          "cambio de escena",
+          838.98,
+          842.28
+        ],
+        [
+          "salida",
+          959.09,
+          962.89
+        ]
+      ],
+      "bytes": 7703937,
+      "sha256": "1d06d20583b992f15f7c07c9ddb0fadc2be2ac05e4b62b6e7129cd9dc56f298c"
+    },
+    {
+      "id": "C02",
+      "titulo": "Las marcas del taller",
+      "fuente_SHA256": "f0b9bd93eea074ce5710978cac532569a9384680854c32126888c48f150efa4f",
+      "voz": "em_santa",
+      "segundos": 1359.38,
+      "palabras": 3248,
+      "locuciones": 393,
+      "Pico_dBTP": -5.3,
+      "solo_musica": [
+        [
+          "entrada",
+          0,
+          2.2
+        ],
+        [
+          "entre el número y el título del capítulo",
+          3.39,
+          4.49
+        ],
+        [
+          "después del título del capítulo",
+          6.14,
+          12.44
+        ],
+        [
+          "cambio de escena",
+          192.72,
+          196.02
+        ],
+        [
+          "cambio de escena",
+          381,
+          384.3
+        ],
+        [
+          "cambio de escena",
+          1095.35,
+          1098.65
+        ],
+        [
+          "salida",
+          1355.53,
+          1359.33
+        ]
+      ],
+      "bytes": 10875391,
+      "sha256": "b05a59fdb50fde27d3e49fa035621772f57603983bcb5017fc08c0a9a571dd8e"
+    },
+    {
+      "id": "C03",
+      "titulo": "Dos manos para un cesto",
+      "fuente_SHA256": "21e74e42a5538474797c349fd3c89979c6d707255988ae0070cc413bda0d9fa9",
+      "voz": "em_santa",
+      "segundos": 749.38,
+      "palabras": 1771,
+      "locuciones": 212,
+      "Pico_dBTP": -5.4,
+      "solo_musica": [
+        [
+          "entrada",
+          0,
+          2.2
+        ],
+        [
+          "entre el número y el título del capítulo",
+          3.37,
+          4.47
+        ],
+        [
+          "después del título del capítulo",
+          6.14,
+          12.44
+        ],
+        [
+          "cambio de escena",
+          138.39,
+          141.69
+        ],
+        [
+          "cambio de escena",
+          325.43,
+          328.73
+        ],
+        [
+          "cambio de escena",
+          619.5,
+          622.8
+        ],
+        [
+          "salida",
+          745.52,
+          749.32
+        ]
+      ],
+      "bytes": 5995329,
+      "sha256": "c2bad2c96402dc8e7a71b3c9aa8f864756b851d0b9d5414536b1c261ff66b17a"
+    },
+    {
+      "id": "C04",
+      "titulo": "El camino roto",
+      "fuente_SHA256": "31ed9bf66d11b89ac7b36530d007a2be5314992843a009d66783d1a3ddb0592a",
+      "voz": "em_santa",
+      "segundos": 962.66,
+      "palabras": 2245,
+      "locuciones": 288,
+      "Pico_dBTP": -4.9,
+      "solo_musica": [
+        [
+          "entrada",
+          0,
+          2.2
+        ],
+        [
+          "entre el número y el título del capítulo",
+          3.52,
+          4.62
+        ],
+        [
+          "después del título del capítulo",
+          5.9,
+          12.2
+        ],
+        [
+          "cambio de escena",
+          168.88,
+          172.18
+        ],
+        [
+          "cambio de escena",
+          402.33,
+          405.63
+        ],
+        [
+          "cambio de escena",
+          625.86,
+          629.16
+        ],
+        [
+          "cambio de escena",
+          817.31,
+          820.61
+        ],
+        [
+          "salida",
+          958.8,
+          962.6
+        ]
+      ],
+      "bytes": 7701624,
+      "sha256": "d196087b54de56dabbd2de1fed36df490771b15affaa1f17e782668a861557e9"
+    },
+    {
+      "id": "C05",
+      "titulo": "Lo que otros no ven",
+      "fuente_SHA256": "ded98c818ffcd3c70c16a88e5283df416efbf98eb88cef914f8744890f947191",
+      "voz": "em_santa",
+      "segundos": 726.5,
+      "palabras": 1714,
+      "locuciones": 197,
+      "Pico_dBTP": -4.4,
+      "solo_musica": [
+        [
+          "entrada",
+          0,
+          2.2
+        ],
+        [
+          "entre el número y el título del capítulo",
+          3.52,
+          4.62
+        ],
+        [
+          "después del título del capítulo",
+          6.12,
+          12.42
+        ],
+        [
+          "cambio de escena",
+          155.69,
+          158.99
+        ],
+        [
+          "cambio de escena",
+          333.46,
+          336.76
+        ],
+        [
+          "salida",
+          722.65,
+          726.45
+        ]
+      ],
+      "bytes": 5812349,
+      "sha256": "bec4390cb62bd87f26bc929c016c43712ffa3e3efe34b83c2746645cf76e6529"
+    },
+    {
+      "id": "C06",
+      "titulo": "El día que nos queda",
+      "fuente_SHA256": "f6cc114c0dd44155276b1261b7783516bca6630f5e6504d42b01faefd6db10f6",
+      "voz": "em_santa",
+      "segundos": 1029.22,
+      "palabras": 2412,
+      "locuciones": 288,
+      "Pico_dBTP": -4.9,
+      "solo_musica": [
+        [
+          "entrada",
+          0,
+          2.2
+        ],
+        [
+          "entre el número y el título del capítulo",
+          3.35,
+          4.45
+        ],
+        [
+          "después del título del capítulo",
+          5.84,
+          12.14
+        ],
+        [
+          "cambio de escena",
+          223.25,
+          226.55
+        ],
+        [
+          "cambio de escena",
+          518.09,
+          521.39
+        ],
+        [
+          "cambio de escena",
+          768.17,
+          771.47
+        ],
+        [
+          "cambio de escena",
+          915.41,
+          918.71
+        ],
+        [
+          "salida",
+          1025.35,
+          1029.15
+        ]
+      ],
+      "bytes": 8234047,
+      "sha256": "e3b67b9ae9c32a202dcb0eab9e84dd7fff28d895c2d29287127cd1312d55016c"
+    },
+    {
+      "id": "C07",
+      "titulo": "Una palabra de más",
+      "fuente_SHA256": "f8662e8723b955a5e19e4061f5d9d9844e5a2876c6e860f03c9dff684d6ae255",
+      "voz": "em_santa",
+      "segundos": 545.9,
+      "palabras": 1249,
+      "locuciones": 157,
+      "Pico_dBTP": -3.8,
+      "solo_musica": [
+        [
+          "entrada",
+          0,
+          2.2
+        ],
+        [
+          "entre el número y el título del capítulo",
+          3.48,
+          4.58
+        ],
+        [
+          "después del título del capítulo",
+          6.05,
+          12.35
+        ],
+        [
+          "cambio de escena",
+          162.86,
+          166.16
+        ],
+        [
+          "cambio de escena",
+          452.97,
+          456.27
+        ],
+        [
+          "salida",
+          542.05,
+          545.85
+        ]
+      ],
+      "bytes": 4367549,
+      "sha256": "4ca0dd25842403776272ea1b439ef7a007620a0411fb9ec66de13da64a82f006"
+    },
+    {
+      "id": "C08",
+      "titulo": "La demostración del siglo",
+      "fuente_SHA256": "233a3541e8335354d8288663366d62e9270fcf56bbb9b49ad7237ec547db418e",
+      "voz": "em_santa",
+      "segundos": 479.59,
+      "palabras": 1071,
+      "locuciones": 148,
+      "Pico_dBTP": -3.8,
+      "solo_musica": [
+        [
+          "entrada",
+          0,
+          2.2
+        ],
+        [
+          "entre el número y el título del capítulo",
+          3.5,
+          4.6
+        ],
+        [
+          "después del título del capítulo",
+          6.41,
+          12.71
+        ],
+        [
+          "cambio de escena",
+          125.6,
+          128.9
+        ],
+        [
+          "cambio de escena",
+          284.26,
+          287.56
+        ],
+        [
+          "salida",
+          475.73,
+          479.53
+        ]
+      ],
+      "bytes": 3837060,
+      "sha256": "829cf43a875fee1129311770be6099b0b7d4a7d30c88389815d3fa8c723dec2d"
+    },
+    {
+      "id": "C09",
+      "titulo": "Volver a hablar",
+      "fuente_SHA256": "f7bd141af57c5536248b116fa7c9f247efc3a1cec4baad53b920427f2364e349",
+      "voz": "em_santa",
+      "segundos": 801.6,
+      "palabras": 1825,
+      "locuciones": 241,
+      "Pico_dBTP": -4.6,
+      "solo_musica": [
+        [
+          "entrada",
+          0,
+          2.2
+        ],
+        [
+          "entre el número y el título del capítulo",
+          3.48,
+          4.58
+        ],
+        [
+          "después del título del capítulo",
+          5.86,
+          12.16
+        ],
+        [
+          "cambio de escena",
+          287.33,
+          290.63
+        ],
+        [
+          "cambio de escena",
+          418.78,
+          422.08
+        ],
+        [
+          "cambio de escena",
+          738.89,
+          742.19
+        ],
+        [
+          "salida",
+          797.75,
+          801.55
+        ]
+      ],
+      "bytes": 6413113,
+      "sha256": "f24778149aaa5409646ea2e4f72580403803a4ec85c7a01e4ecff6fedb7254a4"
+    },
+    {
+      "id": "C10",
+      "titulo": "El dibujo que todos entendían",
+      "fuente_SHA256": "33b5e4f23417e7fdf8d55c5b8d8f5c9d9ce2e2fc446f415604f28338e6edf3d4",
+      "voz": "em_santa",
+      "segundos": 577.13,
+      "palabras": 1305,
+      "locuciones": 167,
+      "Pico_dBTP": -5.2,
+      "solo_musica": [
+        [
+          "entrada",
+          0,
+          2.2
+        ],
+        [
+          "entre el número y el título del capítulo",
+          3.44,
+          4.54
+        ],
+        [
+          "después del título del capítulo",
+          6.63,
+          12.93
+        ],
+        [
+          "cambio de escena",
+          113.52,
+          116.82
+        ],
+        [
+          "cambio de escena",
+          136.12,
+          139.42
+        ],
+        [
+          "cambio de escena",
+          437.14,
+          440.44
+        ],
+        [
+          "salida",
+          573.27,
+          577.07
+        ]
+      ],
+      "bytes": 4617353,
+      "sha256": "737f5cb385e9cb301bd3b5a611061dd07eb9af33fbb7254e07bcd4d8ade5d85c"
+    },
+    {
+      "id": "C11",
+      "titulo": "Antes de que cierre la feria",
+      "fuente_SHA256": "8a0632ace6f6619dd83442d1fa271912235e17a7ea0e4befbc8b25bb2dfd60fb",
+      "voz": "em_santa",
+      "segundos": 509.45,
+      "palabras": 1169,
+      "locuciones": 143,
+      "Pico_dBTP": -4,
+      "solo_musica": [
+        [
+          "entrada",
+          0,
+          2.2
+        ],
+        [
+          "entre el número y el título del capítulo",
+          3.5,
+          4.6
+        ],
+        [
+          "después del título del capítulo",
+          6.48,
+          12.78
+        ],
+        [
+          "cambio de escena",
+          93.4,
+          96.7
+        ],
+        [
+          "cambio de escena",
+          428.96,
+          432.26
+        ],
+        [
+          "salida",
+          505.59,
+          509.39
+        ]
+      ],
+      "bytes": 4075911,
+      "sha256": "a35b6b6ad22e01f31e8e610db1aed393b47a854b0ffcc0f2923085040e3edf6d"
+    },
+    {
+      "id": "C12",
+      "titulo": "El primer paso",
+      "fuente_SHA256": "2549c5e92c84dbdbead4096203547b8d38b6ba8f53b8aaac3365e05e16a4064b",
+      "voz": "em_santa",
+      "segundos": 415.44,
+      "palabras": 955,
+      "locuciones": 121,
+      "Pico_dBTP": -4.4,
+      "solo_musica": [
+        [
+          "entrada",
+          0,
+          2.2
+        ],
+        [
+          "entre el número y el título del capítulo",
+          3.48,
+          4.58
+        ],
+        [
+          "después del título del capítulo",
+          5.82,
+          12.12
+        ],
+        [
+          "cambio de escena",
+          81.22,
+          84.52
+        ],
+        [
+          "cambio de escena",
+          269.73,
+          273.03
+        ],
+        [
+          "salida",
+          411.59,
+          415.39
+        ]
+      ],
+      "bytes": 3323833,
+      "sha256": "332120545d0fdc8587046ea0c48c06f02337f82a839741d305e83c56a9546ed1"
+    },
+    {
+      "id": "C13",
+      "titulo": "Cuando no sabes qué elegir",
+      "fuente_SHA256": "8e7ce3c9caf8b2e8d60e58179a1c4fc02d3928637dbd91c54adb1c01098969a0",
+      "voz": "em_santa",
+      "segundos": 845.38,
+      "palabras": 1983,
+      "locuciones": 233,
+      "Pico_dBTP": -5,
+      "solo_musica": [
+        [
+          "entrada",
+          0,
+          2.2
+        ],
+        [
+          "entre el número y el título del capítulo",
+          3.52,
+          4.62
+        ],
+        [
+          "después del título del capítulo",
+          6.53,
+          12.83
+        ],
+        [
+          "cambio de escena",
+          118.82,
+          122.12
+        ],
+        [
+          "cambio de escena",
+          644.89,
+          648.19
+        ],
+        [
+          "cambio de escena",
+          740.47,
+          743.77
+        ],
+        [
+          "salida",
+          841.51,
+          845.31
+        ]
+      ],
+      "bytes": 6763334,
+      "sha256": "c883ce75f8f580d1418f12f6b3cb238cc3752e42c4feed2862eab9bfb4d47164"
+    },
+    {
+      "id": "C14",
+      "titulo": "La entrega",
+      "fuente_SHA256": "b8c8cdbf1334b7866ce5b56e2727af7dfd7d7e83dc603b7ae31e13c88da35c3d",
+      "voz": "em_santa",
+      "segundos": 1330.42,
+      "palabras": 3137,
+      "locuciones": 380,
+      "Pico_dBTP": -3.6,
+      "solo_musica": [
+        [
+          "entrada",
+          0,
+          2.2
+        ],
+        [
+          "entre el número y el título del capítulo",
+          3.69,
+          4.79
+        ],
+        [
+          "después del título del capítulo",
+          5.73,
+          12.03
+        ],
+        [
+          "cambio de escena",
+          300.34,
+          303.64
+        ],
+        [
+          "cambio de escena",
+          591.25,
+          594.55
+        ],
+        [
+          "cambio de escena",
+          828.77,
+          832.07
+        ],
+        [
+          "cambio de escena",
+          1227.63,
+          1230.93
+        ],
+        [
+          "salida",
+          1326.56,
+          1330.36
+        ]
+      ],
+      "bytes": 10643637,
+      "sha256": "fd221c0fa3d486ceecb4195c12bd76d16cd2936efbcdb15a17022112fb3f54d5"
+    },
+    {
+      "id": "C15",
+      "titulo": "Una mesa más grande",
+      "fuente_SHA256": "c30cad45561f85f4992c9537332c4498d813405be53b3857daa56baf1e96d792",
+      "voz": "em_santa",
+      "segundos": 782.98,
+      "palabras": 1870,
+      "locuciones": 210,
+      "Pico_dBTP": -5.2,
+      "solo_musica": [
+        [
+          "entrada",
+          0,
+          2.2
+        ],
+        [
+          "entre el número y el título del capítulo",
+          3.54,
+          4.64
+        ],
+        [
+          "después del título del capítulo",
+          6.31,
+          12.61
+        ],
+        [
+          "cambio de escena",
+          218.74,
+          222.04
+        ],
+        [
+          "cambio de escena",
+          634.75,
+          638.05
+        ],
+        [
+          "salida",
+          779.11,
+          782.91
+        ]
+      ],
+      "bytes": 6264127,
+      "sha256": "43998ba94bf6a76e5e7f9c56c35e0c2c2c470a3d21624f8a2bb8ba31aa2c2544"
+    },
+    {
+      "id": "Q16",
+      "titulo": "Pistas del viaje. Preguntas",
+      "fuente_SHA256": "02bf860756bdef41e7a64ea2f2b85029ef647b6f2c23d4ed0526118b59fb372a",
+      "voz": "em_santa",
+      "segundos": 246.46,
+      "palabras": 518,
+      "locuciones": 75,
+      "Pico_dBTP": -4.6,
+      "solo_musica": [
+        [
+          "entrada",
+          0,
+          2.2
+        ],
+        [
+          "después del título",
+          4.14,
+          10.44
+        ],
+        [
+          "cambio de escena",
+          23.01,
+          26.31
+        ],
+        [
+          "cambio de escena",
+          86.82,
+          90.12
+        ],
+        [
+          "cambio de escena",
+          136.6,
+          139.9
+        ],
+        [
+          "cambio de escena",
+          197.62,
+          200.92
+        ],
+        [
+          "salida",
+          242.59,
+          246.39
+        ]
+      ],
+      "bytes": 1971974,
+      "sha256": "5ed17ce97a1190fc26c6a7b15cc2e4adca27df9f11639418013bc59ddb32c163"
+    },
+    {
+      "id": "Q17",
+      "titulo": "Pistas del viaje. Soluciones",
+      "fuente_SHA256": "a872c1a76e288d86fe33798b69584229f57fda9151aff199a1459282bdf4fb9d",
+      "voz": "em_santa",
+      "segundos": 104.98,
+      "palabras": 196,
+      "locuciones": 28,
+      "Pico_dBTP": -4.5,
+      "solo_musica": [
+        [
+          "entrada",
+          0,
+          2.2
+        ],
+        [
+          "después del título",
+          4.16,
+          10.46
+        ],
+        [
+          "cambio de escena",
+          18.22,
+          21.52
+        ],
+        [
+          "cambio de escena",
+          41.49,
+          44.79
+        ],
+        [
+          "cambio de escena",
+          69.03,
+          72.33
+        ],
+        [
+          "salida",
+          101.11,
+          104.91
+        ]
+      ],
+      "bytes": 840135,
+      "sha256": "b6aed90eceef2fdb77de5caeda4a2a265c27ff95ca9227bf491a9f19cc6bcd50"
+    }
+  ]
+}
