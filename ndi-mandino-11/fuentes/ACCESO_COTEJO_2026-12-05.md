@@ -1,0 +1,12 @@
+# Ruta de consulta para el cotejo · 5 de diciembre de 2026
+
+**Resultado nuevo:** hay ejemplares físicos identificados de la **primera parte** en el catálogo oficial de la Red de Bibliotecas de Aragón. No se ha accedido al texto ni solicitado préstamo o reserva. La disponibilidad que sigue es la visible en el catálogo público al comprobarlo; puede cambiar.
+
+| Ruta | Edición y estado visto |
+|---|---|
+| **Biblioteca Municipal de Cadrete** | [Ficha permanente de la red](https://bibliotecas.aragon.es/cgi-bin/opac?TITN=77470). Grijalbo, 18.ª edición, D.L. 1990, 123 p. y una hoja, ISBN **84-253-1145-4**; traducción de Benjamín E. Mercado según el resultado bibliográfico. Signatura **DA MAN ven**, estado **Disponible** en «Ejemplares». En esta misma ficha figuran también Alcorisa, Mas de las Matas y San Mateo de Gállego; el catálogo mostraba cuatro disponibles en total. |
+| Biblioteca Municipal de Caspe | Consultando [el catálogo de la Red](https://bibliotecas.aragon.es/cgi-bin/opac?SUBC=IBA/IBA), elegir «Todas las Bibliotecas» y buscar **9788499083278**. La ficha de la primera parte, [corroborada por el editor](https://www.penguinlibros.com/es/libro-de-negocio/35768-libro-el-vendedor-mas-grande-del-mundo-i-9788499083278), mostraba **un ejemplar disponible en Caspe**. |
+| Biblioteca Municipal de Ayerbe | Mismo catálogo de toda la Red, **84-9759-320-0**, Debolsillo, 2003. Aparecía un ejemplar disponible con signatura **658.8 MAN ven**. En Barbastro la otra ficha de Debolsillo, de 2007, mostraba **cero disponibles** al consultar. |
+| [eBiblio Aragón](https://aragon.ebiblio.es/resources?q=9786070779763) | El catálogo público no devolvió entradas para el ISBN **9786070779763**, de Diana. No es una afirmación sobre todas las bibliotecas digitales. La [ficha del mismo EPUB en la red Serra](https://serra.overdrive.com/media/6446053) acredita editorial e ISBN y enlaza una muestra, pero no se verificó un acceso íntegro para el director. |
+
+**Recomendación:** usar la edición de Grijalbo en Cadrete si el acceso presencial resulta práctico. No se ha comprobado si se puede trasladar a otra sucursal, ni contactado con ninguna biblioteca. Al poder consultar una copia, usar la [matriz de las diez enseñanzas](../editorial/MATRIZ_ENSENANZAS_MANUSCRITO_V1.md) y registrar ubicación y diferencias conceptuales por fila. **No subir el libro ni reproducir páginas.** G2 sigue pendiente hasta poder verificar el cotejo y completar la revisión correspondiente.
