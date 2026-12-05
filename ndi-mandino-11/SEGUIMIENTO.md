@@ -4,7 +4,7 @@
 
 - [C14 V1, La entrega](manuscrito/C14_V1.md) y [C15 V1, Una mesa más grande](manuscrito/C15_V1.md) terminan la historia: se resuelven los encargos, el retraso tiene coste y el regreso deja un gesto de gratitud y de oportunidad compartida.
 - [Revisión C14–C15, acto III y salida del borrador](editorial/REVISION_CIERRE_F04_V1.md). Control por escena y capítulo, por acto y antes de avanzar de fase. El recuento de los 15 capítulos es **13.819 palabras con encabezados**, por debajo de la hipótesis inicial. No es una previsión de páginas ni se rellenará por cifra.
-- **Solo G2 queda en pausa:** falta cotejo con una edición identificada y revisión integral antes de pedir aprobación. C01 V2A.1 y C02–C15 V1 se conservan; no empezar lote de arte, maquetación definitiva ni publicación. Siguiente trabajo independiente: preparar matriz de enseñanzas y trazabilidad, seguida de los borradores textuales del cuaderno y fichas de ubicación cuando aporten algo.
+- **Solo G2 queda en pausa:** falta cotejo con una edición identificada y revisión integral antes de pedir aprobación. C01 V2A.1 y C02–C15 V1 se conservan; no empezar lote de arte, maquetación definitiva ni publicación. [Matriz de enseñanzas del manuscrito V1](editorial/MATRIZ_ENSENANZAS_MANUSCRITO_V1.md) guardada: 10/10 con evidencia de escena, todavía sin cotejo con una edición identificada. Siguiente trabajo independiente: borrador textual de los cinco juegos del Cuaderno de Elian y fichas de ubicación cuando aporten algo.
 
 
 ## Historial · C11–C13 escritos y revisados
