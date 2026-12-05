@@ -17,7 +17,6 @@ Este registro responde a tres preguntas: qué cambió en cada versión, qué mej
 | [V5.5](REVISION_EDITORIAL_GENERAL_V5_5.md) | C10–C11 | Elian devuelve una moneda que ya tiene a su alcance; Daro distingue custodia y entrega en la tablilla sin recibir instrucciones de Elian. | Agencia **3→4**, transferencia **3→4** y ritmo/cierres **3→4**, locales. |
 | [V5.6](REVISION_EDITORIAL_C04_V5_6.md) | C04–C05 | Daro prepara la retirada; tras decidir persistir, Elian propone explorar la loma sin mover las mulas. El reconocimiento de C05 depende de esa elección. | Agencia **3→4** y causalidad/transferencia **3→4**, locales. |
 | [V5.7](REVISION_EDITORIAL_C14_V5_7.md) | Hilo C06/C07/C09/C14/C15 | En la feria, Elian cuenta lo del carro antes de que Salma se vaya. Mara se queda, pero no habla por él. Iria da el precio y Salma acuerda descontarlo. El gesto cumple el pacto de la manta sin repetirlo. | Cumplimiento de promesa/causalidad **3→4** y agencia relacional **3→4**, solo en este hilo; voz y ritmo **3→3**. |
-
 | [V5.8](REVISION_CIERRE_C15_V5_8.md) | C13–C15, último bloque de C15 | El recuerdo de la oración se ancla al agua del molino y al cuadro que Elian no marcó. Se quita una explicación; la imagen final no cambia. | Retrospectiva/cierre **3→4** en C15; no acredita el conjunto. |
 
 ## Cotejo directo con el original
