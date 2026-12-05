@@ -1,0 +1,138 @@
+# Capítulo 14
+## La entrega
+
+Lo primero que vio Elian de la feria fue un hombre que enrollaba una estera. Le habría gustado que estuviera desenrollándola. Al otro lado de la entrada, dos mujeres desataban el toldo de un puesto y una tercera sujetaba una esquina para que no barriera los cuencos.
+
+Daro encontró sitio para las mulas donde no estorbaban a los que salían. Desde allí Elian vio a una mujer levantar una mano por encima de las esteras. Con la otra sujetaba la última, que ya empezaba a levantarse con el viento. La reconoció antes de verle la cara. Al hombre del aceite no lo veía, pero reconoció su caja del sol en el puesto de al lado. Tenía la tapa abierta y dentro no quedaba más que un paño.
+
+Mara miró por encima de las cabezas.
+
+—La harina está más atrás. Mira los sacos de aquella mesa.
+
+Elian vio los sacos. Entre ellos y las mulas pasaban personas con cestos, un burro que no quería moverse y un muchacho que llevaba tantas varas al hombro que todo el mundo tenía que agacharse cuando se volvía.
+
+—Daro y yo nos ocupamos de las jarras —dijo Salma—. Id juntos hasta los sacos. Si Iria no está allí, volved aquí antes de buscar en otro sitio.
+
+Elian sacó el bulto con ayuda de Daro. La tablilla estaba encima del resto de la carga. Estuvo a punto de llevársela también. Mara ya se había vuelto para abrirse paso, pero él le tocó el brazo.
+
+—Si la llevo, aquí no pueden anotar lo que entreguen.
+
+Volvió la tablilla del derecho y se la dejó a Daro. Después alcanzó a Mara llevando el bulto con las dos manos.
+
+***
+
+En la mesa de la harina quedaban dos sacos llenos y uno que empezaba a doblarse sobre sí mismo. La mujer que los atendía conocía a Iria, pero acababa de verla marcharse. Señaló la salida del otro extremo de la feria.
+
+Elian se puso de puntillas. Por encima de la gente alcanzaba a ver esa salida, una abertura estrecha por la que pasaban los carros de uno en uno. Quiso echar a correr. Detrás de los sacos sonó la voz de Mara.
+
+—¿Se ha ido de aquí o se ha ido de la feria?
+
+—De aquí. Me pidió que le guardara este saco hasta que encontrase a quien se lo llevara.
+
+Elian bajó los talones. Si seguía corriendo por donde alguien había visto a Iria hacía un momento, llegaría siempre un momento tarde. Mara señaló el saco más cercano a ellos.
+
+—¿Podemos esperarla a este lado?
+
+La mujer les hizo sitio junto a una pata de la mesa. Mientras esperaban, Elian vio salir dos carros. El segundo se quedó atravesado y todo el mundo se puso a indicarle al hombre del ramal lo que tenía que hacer. Nadie le dejó sitio para hacerlo.
+
+—No creo que sea fácil encontrar a quien te lleve un saco ahora mismo —dijo.
+
+—No —dijo una mujer a su espalda—. Me están diciendo todos que me lo lleve mañana.
+
+Elian se volvió con el bulto todavía apretado contra el pecho. La vendedora ya estaba cogiendo el saco que había guardado.
+
+—¿Iria?
+
+—Sí. ¿Me buscáis a mí?
+
+Elian asintió. Le mostró el nudo antes de decir de dónde venían. Iria acercó la mano al cordel, lo reconoció y retiró la mano un instante.
+
+—Pensé que ya no veníais.
+
+—Nos habíamos comprometido a pasar ayer. Yo apunté el bulto, pero olvidé poner el molino en la lista. Luego encontramos el paso cortado y hoy, cuando llegamos al molino, ya te habías ido.
+
+—Primero me dijeron que venía un bulto del puerto —dijo Iria—. Eso podía ser cualquier cosa. El hombre de la cuerda me dio el recado de Salma antes de que saliera. Para entonces ya había pedido prestadas las jarras verdes. Mañana me toca lavarlas y devolverlas, pero al menos nadie se fue con las manos vacías.
+
+Elian no supo si debía decir algo más. Iria miró el bulto y extendió las dos manos.
+
+—Esto sí me hace falta. No me quedaba una sola bolsa sana para la harina.
+
+Elian se lo tendió. Durante un instante siguió sosteniendo el peso, hasta que sintió que ella lo tenía bien cogido. Entonces soltó.
+
+***
+
+Volvieron con Iria hasta las mulas. Ella llevaba el bulto y había acordado que el saco esperase en el puesto hasta que despejaran la salida. Salma no le pidió a Elian que volviera a contarlo todo. Habló con Iria del retraso y del otro pedido, y quedaron en ajustar la cuenta antes del próximo viaje.
+
+Daro abrió la tablilla. La mujer de las esteras había recibido sus tres jarras. El hombre del aceite había vuelto a buscar su caja, pero solo llevaba dos jarras entre los brazos. Elian vio la tercera aún en el cesto, con el sol atado al cordel.
+
+—Se iba a ir con dos —dijo Daro—. Ahí va la que falta.
+
+Mara no tuvo que preguntarle de cuál hablaba. Se la alcanzó a Salma. Elian se quedó con la tablilla abierta hasta que el hombre hizo sitio en su caja y Salma le puso dentro la última. Daro marcó el cuadro del aceite.
+
+—Y el del molino —dijo Elian.
+
+Le tendió la tablilla a Mara. Ella trazó la marca frente al nombre de Iria. Al devolverle la punta, dejó el pulgar un momento junto al dibujo del nudo, sin tocar la marca recién hecha.
+
+Mara devolvió la tablilla, pero no se movió de allí. En la mesa de al lado un hombre desmontaba una balanza. Tenía el brazo entre las rodillas y tiraba de uno de los cordones con los dientes. En el plato de la izquierda había un remiendo de metal, levantado por un borde como un pétalo grueso.
+
+Elian le hizo un gesto hacia la mesa.
+
+—Ya están las jarras —dijo.
+
+Mara miró a Salma. Esta acercó el cesto a una pata de la mesa para que el carro que salía no le pasara por encima.
+
+—Te veo desde aquí —dijo—. No hace falta que lo guardes deprisa porque estemos recogiendo.
+
+Mara se acercó al hombre de la balanza. Elian fue con ella. Quería ver dónde se notaba que un plato pesaba más que el otro. El hombre tiró una vez más del cordón antes de mirarles.
+
+—¿Qué queréis pesar?
+
+—Harina —dijo Mara—. Pero primero quiero pesar nada.
+
+El hombre dejó de tirar. Mara señaló los platos. Al principio Elian pensó que se había equivocado al hablar. Cuando el hombre volvió a colgarlos, Mara introdujo un dedo por debajo de cada uno para que dejaran de oscilar y los soltó a la vez. El brazo bajó despacio del lado del remiendo.
+
+—Eso es la hebra —dijo el hombre—. Se ha quedado enganchada arriba.
+
+La soltó y levantó el conjunto. El plato del remiendo volvió a quedarse abajo. Mara no le dijo que se lo había advertido. Estiró la mano para sujetar el brazo y preguntó si podían cambiar los platos de lado. El hombre deshizo un nudo y le pasó el otro. La primera vez los colgaron torcidos; la segunda, el plato remendado bajó al lado contrario.
+
+El hombre miró el trozo de metal como si hasta entonces no lo hubiese visto entero.
+
+—El remiendo me lo puso mi tío —dijo—. La balanza lleva dos ferias sin salir de la caja.
+
+En la mesa quedaban una piedra pequeña y dos trozos de cerámica. Mara probó a dejar el menor en el plato ligero. Bajó demasiado. Elian encontró debajo de la mesa una piedrecita plana, pero cuando se la tendió, Mara le señaló el carro que esperaba pasar. Alguien había dejado aquella piedra bajo una rueda. La devolvió a su sitio.
+
+—Puedo buscar algo que la compense —dijo Mara—. Pero no sé todavía cuánto me va a costar arreglarlo.
+
+Sacó la bolsita. La moneda del agujero se le quedó un momento colgada de un hilo.
+
+—Tengo tres. Por dos me la llevo y me queda una para el arreglo.
+
+El hombre volvió a coger el brazo de la balanza. Ya no tenía a nadie detrás esperando para comprar. Tampoco tenía un cordón lo bastante largo para amarrarla bien a su caja. Miró a Mara.
+
+—Dos, si me echáis una mano para cerrar la caja. No me salen las tres cuerdas cuando tengo las dos manos ocupadas.
+
+Mara se volvió hacia Salma. Detrás de ella quedaban las mulas y los cestos. Salma asintió antes de recoger el ramal. Mara se arrodilló al lado de la caja.
+
+Sacó la cuerdecilla del cesto y probó a pasarla por debajo. Elian la sostuvo mientras ella buscaba el extremo. No le salió a la primera. En la segunda, el hombre pudo bajar la tapa sin tener que soltar ni una de las otras dos cuerdas.
+
+Cuando Mara guardó la balanza, separó los platos con el paño del almuerzo. La moneda que le quedaba tintineó en el fondo de la bolsita. Elian no se acordaba de que una sola moneda pudiera sonar tanto.
+
+La mujer de las esteras pasó por detrás de ellos con la jarra vieja metida en una red. Al reconocer a Elian, la bajó al suelo. Un trapo asomaba entre las cuerdas por donde antes había tenido el asa.
+
+—No se ha caído el fondo —dijo.
+
+—Ya lo veo.
+
+—Y no se me ha vuelto a caer la estera. Ahora me falta una para casa. De las que puede levantar mi sobrino sin que yo lo levante a él.
+
+Elian miró el cesto vacío. Estuvo a punto de decir que en el taller tenían una que le iba a gustar. Se acordó de la facilidad con que había hecho chocar la de los peces contra la pared.
+
+—¿Me lo traes al taller? Si viene él, puede probarla con agua.
+
+La mujer tiró de la red. De debajo de la jarra salió una hebra que se había quedado enganchada en la pata de la mesa.
+
+—El próximo día de mercado. Si no le sale faena antes.
+
+Elian se lo repitió. No escribió una raya debajo de la mano. En el reverso, donde Daro había apuntado el nombre de Salma, escribió: «Esteras. Próximo mercado. Probar con agua».
+
+Daro se agachó para coger un cesto. Elian se ocupó del otro. Al levantarlo, tiró con demasiada fuerza y el cesto salió disparado hasta tocarle la barbilla. Era la primera vez en todo el viaje que no pesaba nada.
