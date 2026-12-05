@@ -1,6 +1,12 @@
 # Seguimiento
 
-## Vigente · PDF ilustrado de lectura V1
+## Vigente · El pequeño gran vendedor (título de trabajo)
+
+- Nueva meta: **al menos 180 páginas A5 con historia**, no tipografía mayor ni material de relleno. El PDF de 72 páginas es la V1 de lectura y se conserva. Elian tiene 11 años y Mara 12 durante todo el viaje; que su aspecto no envejezca entre dibujos. C01 es referencia de continuidad; los adultos del relato siguen siendo adultos.
+- Ampliación ya escrita: [C02](manuscrito/C02_AMPLIADO_V2.md) y [C14](manuscrito/C14_AMPLIADO_V2.md), **989 palabras nuevas**. Elian intenta colocar su jarra favorita, descubre por qué no le sirve a la clienta y aplaza esa primera venta. En la feria ella vuelve con una necesidad distinta y él cambia cómo la atiende. Control: no añade una cuarta entrega a las tres del encargo, no toca molino ni rito de cierre; últimos párrafos intactos. Pendiente leer con el resto de la ampliación; no integradas en el PDF V1.
+- Siguiente trabajo: añadir decisiones y consecuencias a la salida y el viaje, sin ampliar el tiempo de la historia por defecto. Trabajo de prosa por encima de nuevas fichas; checkpoints hasta las 13:00 de Madrid sin dar el objetivo largo por alcanzado.
+
+## Histórico · PDF ilustrado de lectura V1
 
 - **Entregado por adelantado:** [PDF A5 completo, 72 páginas](lectura/BORRADOR_LECTURA_ILUSTRADO_V1.pdf), con 15 capítulos, 15 aperturas distintas, tres viñetas interiores y cinco láminas-juego. [Manifiesto y comprobaciones](lectura/MANIFIESTO_LECTURA_V1.md); [commit del archivo](https://github.com/vsalesa/books/commit/047a245c61375256eff8f07cf28d09d43d770dc4).
 - [Control transversal](editorial/F05_AUDITORIA_TRANSVERSAL_V1.md) y [entrega editorial de borrador](editorial/F05_ENTREGA_V1.md). G2/GA no aprobadas; no es una edición definitiva.
