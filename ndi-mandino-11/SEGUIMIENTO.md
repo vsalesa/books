@@ -1,3 +1,9 @@
+## V5.16 candidata: dictamen transversal y analogías
+
+- [Dictamen de voz y tensión](editorial/DICTAMEN_VOZ_TENSION_V5_16.md): destaca internamente la focalización de decisiones en los tres actos; voz, estilo y ritmo en conjunto siguen en 3. Prioridad: lectura corrida de C11–C13 con los datos imprescindibles. Sin modificar el PDF vigente ni C15.
+- [Analogías con Mandino](editorial/ANALOGIAS_MANDINO_EL_PEQUENO_GRAN_VENDEDOR_V5_16.md): cotejo directo, matriz de los diez pergaminos, estructura, motivo material y desenlace. No incluye el original.
+- Reanudar desde el dictamen, no repetir la pasada de línea ya cerrada.
+
 ## V5.16 candidata: pasada de línea completa (15/15)
 
 - [C13–C15: molino, feria y cierre](editorial/PASADA_LINEA_C13_C15_V5_16.md). Se adelanta la tanda a petición del director. Dos escenas interiores retocadas: el coste de Bera queda en la harina y la cesta vacía; la tentación en la feria conserva la custodia correcta de la tablilla. C15 íntegro y PDF vigente V5.15.
