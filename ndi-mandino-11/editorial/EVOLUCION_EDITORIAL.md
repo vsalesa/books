@@ -8,6 +8,8 @@ Este registro responde a tres preguntas: qué cambió en cada versión, qué mej
 - **Condiciones de dirección de este libro:** protagonista de once años en una historia original; decisiones costosas y emoción legible sin glosas; reflexión interior separada de la acción; cierre de escena en capítulos intermedios y cierre completo y retrospectivo en el último; juego visual autónomo; arte coherente con la edad y la escena. La fidelidad filosófica a Mandino se verifica como requisito específico, no sustituye la calidad literaria general.
 - **Escala:** 0 ausente, 1 grave, 2 insuficiente, 3 cumple, 4 destaca; NE no evaluado. No se promedian notas. Un 4 exige una mejora que se pueda señalar en el texto o la maqueta y comprobar frente a la versión anterior. Si la prueba es de una escena o un arco, se registra como local. Una nota global exige evidencia representativa de todo el manuscrito o de todo el objeto que se evalúa.
 
+**Justificación de cada nota.** La ficha enlazada debe decir qué bastaba para un 3, qué evidencia concreta sostiene el 4 (o por qué no sube), dónde comprobarla, qué podría contradecirla y a qué tramo se limita. Se distingue calidad del texto de avance respecto a la base: cambiar una frase no basta para subir la puntuación. Ejemplo: [por qué destaca el cierre de C15](REVISION_CIERRE_C15_V5_8.md#por-qué-un-4-y-no-un-3).
+
 ## Historial comprobable
 
 | Corte | Alcance | Cambio y evidencia | Evolución registrada |
