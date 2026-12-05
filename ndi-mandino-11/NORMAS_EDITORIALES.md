@@ -5,7 +5,7 @@ Vigentes para `ndi-mandino-11`. [Seguimiento](SEGUIMIENTO.md) · [Plan maestro y
 ## Historia y extensión
 - Título de trabajo: **El pequeño gran vendedor**. El PDF V1 de 72 páginas y el corte de 87 se preservan como borradores, no como entregas que cumplan el encargo largo.
 - Objetivo: al menos **180 páginas A5 con historia sustantiva**. Ganar extensión escribiendo secuencias completas: deseo, obstáculo, elección y consecuencia. No aumentar las páginas con blancos, tipografía, recapitulaciones o moralejas. La cifra se confirma sobre el PDF completo.
-- **Revisión de emoción en todo el libro:** cada escena decisiva debe dejar ver qué le importa al niño, qué teme perder y qué cambia entre él y los demás. Priorizar palabras que le salgan, se le corten o se trague, y pensamientos breves que él diría. No describir paso a paso cada gesto ni etiquetar lo que el habla ya transmite. Mantener gestos y operaciones solo si cambian la escena. Revisar tanto el afecto, humor y alivio como la vergüenza o el miedo.
+- **Revisión de emoción en todo el libro:** cada escena decisiva debe dejar ver qué le importa al niño, qué teme perder y qué cambia entre él y los demás. Priorizar palabras que le salgan, se le corten o se trague, y pensamientos breves que él diría. No describir paso a paso cada gesto ni etiquetar lo que el habla ya transmite. Mantener gestos y operaciones solo si cambian la escena. Si la réplica ya muestra la emoción, cortar la glosa: «Tú también estabas ahí, Mara» se sostiene sola. Revisar tanto el afecto, humor y alivio como la vergüenza o el miedo.
 - Elian tiene 11 años y Mara 12 durante todo el viaje. No crecen de edad entre capítulos. Lectura, voz y conflicto reconocibles para un lector de 11 años, sin infantilizarlo.
 - Diez enseñanzas cotejadas con la fuente que el director ha aceptado; preservar «Persistiré hasta alcanzar el éxito» y la espiritualidad explícita. Mantener trama y expresión propias. No subir la copia de consulta al repositorio.
 
@@ -33,7 +33,8 @@ Vigentes para `ndi-mandino-11`. [Seguimiento](SEGUIMIENTO.md) · [Plan maestro y
 - [x] Releer C02–C04 desde Elian: cambia «me llevan» por «nos vamos»; elige volver por Mara aunque le cueste el primer cruce; tras el error del molino, teme que le quiten la tablilla y la deja a la vista. Cierres intactos.
 - [x] Pasada emocional C05–C07: miedo a que dejen de contar con él, comprender que Mara pierde algo propio, y elegir una coartada aun sabiendo que es injusta.
 - [x] Pasada C07–C10 con la voz del niño: acusación que se le escapa, chiste que tapa el disgusto, disculpa que no exige perdón y turno de palabra cedido. Se recorta detalle mecánico.
-- [ ] Continuar C11–C13: qué quiere dejar atrás, cómo escucha a Mara y qué le cuesta contar la verdad en el molino. Después C14–C15 y relectura global. Medir densidad, no solo páginas; después continuar las secuencias pendientes.
+- [x] Pasada C11–C13: Mara no acepta consuelos que no le sirven, Elian confía en lo que ella ve y su oración deja oír la excusa que querría usar.
+- [ ] C14–C15 y relectura global: coste de admitirlo ante Iria, alivio ganado y retorno al escalón sin traducir las réplicas. Medir densidad, no solo páginas; después continuar las secuencias pendientes.
 - [x] Revisar las 15 aperturas y 3 viñetas. C09, C12 y C14 tienen candidatas centradas en los niños; quedan anotadas mejoras opcionales de foco en C07 y C08.
 - [x] Convertir los cinco juegos en láminas autónomas y comprobar las soluciones contra cada imagen sin usar el capítulo. La prueba A5 mantiene las soluciones separadas.
 - [ ] Solo tras nuevas secuencias y controles, montar un corte actualizado; comprobar cierres, páginas reales, lectura A5 e ilustraciones. Mantener G2 y GA sin aprobar hasta revisión del director.
