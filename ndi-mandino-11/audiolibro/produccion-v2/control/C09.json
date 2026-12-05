@@ -1,0 +1,49 @@
+{
+  "id": "C09",
+  "titulo": "Volver a hablar",
+  "fuente_SHA256": "f7bd141af57c5536248b116fa7c9f247efc3a1cec4baad53b920427f2364e349",
+  "voz": "em_santa",
+  "segundos": 801.6,
+  "palabras": 1825,
+  "locuciones": 241,
+  "Pico_dBTP": -4.6,
+  "solo_musica": [
+    [
+      "entrada",
+      0.0,
+      2.2
+    ],
+    [
+      "entre el número y el título del capítulo",
+      3.48,
+      4.58
+    ],
+    [
+      "después del título del capítulo",
+      5.86,
+      12.16
+    ],
+    [
+      "cambio de escena",
+      287.33,
+      290.63
+    ],
+    [
+      "cambio de escena",
+      418.78,
+      422.08
+    ],
+    [
+      "cambio de escena",
+      738.89,
+      742.19
+    ],
+    [
+      "salida",
+      797.75,
+      801.55
+    ]
+  ],
+  "bytes": 6413113,
+  "sha256": "f24778149aaa5409646ea2e4f72580403803a4ec85c7a01e4ecff6fedb7254a4"
+}

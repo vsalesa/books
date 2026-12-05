@@ -1,6 +1,6 @@
 # Audiolibro V5.12 · segunda narración (H · Amplia)
 
-**En producción: 11 de 15 capítulos y 2 de 2 extras.** H fue la opción elegida tras comparar las tres muestras de apertura. La [primera narración completa](../produccion-v1/ESCUCHAR.md) sigue disponible y no se modifica. El texto sigue fijado a V5.12; no es una actualización editorial del manuscrito.
+**En producción: 12 de 15 capítulos y 2 de 2 extras.** H fue la opción elegida tras comparar las tres muestras de apertura. La [primera narración completa](../produccion-v1/ESCUCHAR.md) sigue disponible y no se modifica. El texto sigue fijado a V5.12; no es una actualización editorial del manuscrito.
 
 ## Dirección
 
@@ -33,6 +33,7 @@ El segundo comando acepta cualquier lista de C01–C15, Q16 y Q17. Los resultado
 - [C06 · El día que nos queda](pistas/C06.mp3) (17:09).
 - [C07 · Una palabra de más](pistas/C07.mp3) (9:06).
 - [C08 · La demostración del siglo](pistas/C08.mp3) (8:00).
+- [C09 · Volver a hablar](pistas/C09.mp3) (13:22).
 - [C10 · El dibujo que todos entendían](pistas/C10.mp3) (9:37).
 - [C11 · Antes de que cierre la feria](pistas/C11.mp3) (8:29).
 - [C12 · El primer paso](pistas/C12.mp3) (6:55).
