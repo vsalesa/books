@@ -7,6 +7,7 @@
 - [Apertura corregida de C03](ilustraciones/aperturas/C03_APERTURA_V2.png) usando C01 como referencia de edad y rostro. V1 conservada; queda comprobar C09 y otras figuras, sin apartarse de la prosa.
 - [C03 ampliado](manuscrito/C03_AMPLIADO_V2.md): el carro del cruce separa lo que Elian conoce a pie de lo que cabe con una mula cargada. Mara ve el otro lado y los adultos mueven el carro. Control: C03 acaba en la misma jarra del pretil; quedan intactos el nudo del cesto y el lugar del bulto en la segunda mula.
 - [C04 ampliado](manuscrito/C04_AMPLIADO_V2.md): la salida por los corrales es viable para un caminante, no prueba que vaya al molino ni que deba custodiar el encargo. Control con el cruce de C03 y el aviso de C06–C07: no entrega el bulto ni cree que el aviso ya esté hecho. Quedan intactos motivo de persistencia y cierre del acto.
+- [C06 ampliado](manuscrito/C06_AMPLIADO_V2.md): Mara ha ahorrado para una balanza y el retraso también amenaza algo suyo. Control: recoge el puesto de cuentas de C01 y la escucha de C02; no altera el agua compartida ni el aviso. La balanza necesita resolución concreta en C14/C15, sin quitar la entrega de Iria del centro.
 - Siguiente trabajo: añadir decisiones y consecuencias a la salida y el viaje, sin ampliar el tiempo de la historia por defecto. Trabajo de prosa por encima de nuevas fichas; checkpoints hasta las 13:00 de Madrid sin dar el objetivo largo por alcanzado.
 
 ## Histórico · PDF ilustrado de lectura V1
