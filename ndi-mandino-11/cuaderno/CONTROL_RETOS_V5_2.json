@@ -1,0 +1,184 @@
+{
+  "C02": {
+    "solutions": [
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "without_unique_seals": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "without_two_crosses": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ]
+  },
+  "C05": {
+    "solutions": [
+      [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    ],
+    "without_first_swap_restriction": [
+      [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    ]
+  },
+  "C08": {
+    "formula": "J = V + A, V > A => J > 2A",
+    "two_apples_vs_cup_examples": [
+      [
+        100,
+        150
+      ],
+      [
+        100,
+        250
+      ]
+    ]
+  },
+  "C11": {
+    "conditions": [
+      "pozo",
+      "puente de piedra",
+      "sin escaleras"
+    ],
+    "roads": {
+      "1": [
+        true,
+        true,
+        false
+      ],
+      "2": [
+        true,
+        true,
+        true
+      ],
+      "3": [
+        true,
+        false,
+        true
+      ],
+      "4": [
+        false,
+        true,
+        true
+      ]
+    },
+    "solutions": [
+      2
+    ],
+    "if_one_condition_is_ignored": {
+      "pozo": [
+        2,
+        4
+      ],
+      "puente de piedra": [
+        2,
+        3
+      ],
+      "sin escaleras": [
+        1,
+        2
+      ]
+    }
+  },
+  "C14": {
+    "clues": [
+      "arriba",
+      "franja pintada",
+      "extremo izquierdo de su estante"
+    ],
+    "truth_table": {
+      "olas": [
+        true,
+        true,
+        true
+      ],
+      "zigzag": [
+        true,
+        true,
+        false
+      ],
+      "un asa": [
+        true,
+        false,
+        false
+      ],
+      "sin cuerda": [
+        false,
+        false,
+        true
+      ],
+      "remendada": [
+        false,
+        false,
+        false
+      ]
+    },
+    "exactly_one_wrong": {
+      "jar": "zigzag",
+      "false_clue": "extremo izquierdo de su estante"
+    },
+    "all_true": "olas"
+  }
+}

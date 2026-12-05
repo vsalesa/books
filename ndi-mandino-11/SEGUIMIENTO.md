@@ -1,3 +1,7 @@
+## V5.2: nuevo juego del camino a la feria
+
+- [Lectura V5.2](lectura/LECTURA_AMPLIADA_V5_2.pdf), p. 85, y [cuaderno V5.2](cuaderno/CUADERNO_ILUSTRADO_V5_2.pdf): cuatro rutas ilustradas y tres condiciones necesarias. Se ha comprobado una única solución. El reto de barcas queda en el cuaderno anterior. Prosa, cierres y 117 páginas intactos.
+
 ## V5.1: consigna corregida
 
 - [Lectura V5.1](lectura/LECTURA_AMPLIADA_V5_1.pdf), p. 16, y [cuaderno V5.1](cuaderno/CUADERNO_ILUSTRADO_V5_1.pdf): eliminada la condición de mojarse en Los tres bultos. Se comprobó contra la lámina que la respuesta principal es única y que forzar el círculo de abajo a la derecha deja un solo cruce. Texto narrativo, ilustraciones y 117 páginas intactos.
