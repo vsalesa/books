@@ -35,7 +35,9 @@ Vigentes para `ndi-mandino-11`. [Seguimiento](SEGUIMIENTO.md) · [Plan maestro y
 - [x] Pasada C07–C10 con la voz del niño: acusación que se le escapa, chiste que tapa el disgusto, disculpa que no exige perdón y turno de palabra cedido. Se recorta detalle mecánico.
 - [x] Pasada C11–C13: Mara no acepta consuelos que no le sirven, Elian confía en lo que ella ve y su oración deja oír la excusa que querría usar.
 - [x] C14–C15: la disculpa no le devuelve a Iria el tiempo ni el dinero; Elian acepta acompañarla a decirlo. En el retorno entiende el coste y elige qué historia conserva.
-- [ ] Relectura global de la versión de trabajo. Segunda pasada de dureza: localizar dónde el conflicto todavía se resuelve sin coste y añadir secuencias completas en lugar de recargar las réplicas. Medir densidad, no solo páginas; después continuar las secuencias pendientes.
+- [x] Primera relectura global reunida y cotejada en el PDF de 93 páginas.
+- [x] Primera escena nueva de la segunda pasada, C04: volver es una opción real y Elian acepta compartir su responsabilidad sin pedirle a Mara que le cubra.
+- [ ] Segunda pasada: continuar con la consecuencia de esa decisión al terminar el día en C05–C06; añadir secuencias completas en lugar de recargar las réplicas. Medir densidad, no solo páginas; después continuar las secuencias pendientes.
 - [x] Revisar las 15 aperturas y 3 viñetas. C09, C12 y C14 tienen candidatas centradas en los niños; quedan anotadas mejoras opcionales de foco en C07 y C08.
 - [x] Convertir los cinco juegos en láminas autónomas y comprobar las soluciones contra cada imagen sin usar el capítulo. La prueba A5 mantiene las soluciones separadas.
 - [ ] Solo tras nuevas secuencias y controles, montar un corte actualizado; comprobar cierres, páginas reales, lectura A5 e ilustraciones. Mantener G2 y GA sin aprobar hasta revisión del director.
