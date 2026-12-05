@@ -1,3 +1,7 @@
+## Audiolibro H: C01 revisado
+
+- [Frase corregida en el capítulo 1](audiolibro/produccion-v2/revisiones/C01_H_R1.md): misma voz Santa y pausas, únicas palabras nuevas en ese capítulo; resto de pistas, PDF y manuscrito sin cambios. El [Short V2](video/shorts/c01-piloto/v2/README.md) conserva la misma revisión. Para la serie de vídeo, el director ha especificado un Reel por capítulo completo.
+
 ## Short C01 · muestra en revisión
 
 - [MP4 e ilustraciones del piloto](video/shorts/c01-piloto/README.md): 30 s, Santa, cuatro planos nuevos de grafito y aguada con movimiento 2D. No se publica en redes ni se altera la edición sonora.

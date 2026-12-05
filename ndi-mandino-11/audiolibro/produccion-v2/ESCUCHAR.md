@@ -1,12 +1,12 @@
 # El pequeño gran vendedor · Santa, H · Amplia
 
-Texto de V5.12. **15 capítulos, 3 h 21:18 de relato.** Apertura y pausas de la dirección H. La edición anterior se conserva. Verificación técnica de archivos y tiempos, no escucha humana integral.
+Texto de V5.12 con [una frase revisada en C01](revisiones/C01_H_R1.md). **15 capítulos, 3 h 21:17 de relato.** Apertura y pausas de la dirección H. La edición anterior se conserva. Verificación técnica de archivos y tiempos, no escucha humana integral.
 
 [Lista .m3u8 para un reproductor compatible](https://raw.githubusercontent.com/vsalesa/books/main/ndi-mandino-11/audiolibro/produccion-v2/NOVELA.m3u8)
 
 ## Relato
 
-- [C01 · Más allá de la puerta](https://raw.githubusercontent.com/vsalesa/books/main/ndi-mandino-11/audiolibro/produccion-v2/pistas/C01.mp3) (16:03).
+- [C01 · Más allá de la puerta](https://raw.githubusercontent.com/vsalesa/books/main/ndi-mandino-11/audiolibro/produccion-v2/pistas/C01.mp3) (16:02).
 - [C02 · Las marcas del taller](https://raw.githubusercontent.com/vsalesa/books/main/ndi-mandino-11/audiolibro/produccion-v2/pistas/C02.mp3) (22:39).
 - [C03 · Dos manos para un cesto](https://raw.githubusercontent.com/vsalesa/books/main/ndi-mandino-11/audiolibro/produccion-v2/pistas/C03.mp3) (12:29).
 - [C04 · El camino roto](https://raw.githubusercontent.com/vsalesa/books/main/ndi-mandino-11/audiolibro/produccion-v2/pistas/C04.mp3) (16:03).

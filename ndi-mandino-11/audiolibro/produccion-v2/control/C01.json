@@ -1,12 +1,12 @@
 {
   "id": "C01",
   "titulo": "Más allá de la puerta",
-  "fuente_SHA256": "49767bc87fc9783043057ff7992541875134f68fe45dd35977e5f0e836d989c5",
+  "fuente_SHA256": "7dd09429ec41ae8ec6c34ba91642e85fe2beb60d98984b72fb6efde4fe76c273",
   "voz": "em_santa",
-  "segundos": 962.95,
-  "palabras": 2043,
+  "segundos": 962.33,
+  "palabras": 2044,
   "locuciones": 278,
-  "Pico_dBTP": -3.3,
+  "Pico_dBTP": -3.2,
   "solo_musica": [
     [
       "entrada",
@@ -30,25 +30,25 @@
     ],
     [
       "cambio de escena",
-      222.92,
-      226.22
+      222.3,
+      225.6
     ],
     [
       "cambio de escena",
-      540.22,
-      543.52
+      539.6,
+      542.9
     ],
     [
       "cambio de escena",
-      838.98,
-      842.28
+      838.36,
+      841.66
     ],
     [
       "salida",
-      959.09,
-      962.89
+      958.47,
+      962.27
     ]
   ],
-  "bytes": 7703937,
-  "sha256": "1d06d20583b992f15f7c07c9ddb0fadc2be2ac05e4b62b6e7129cd9dc56f298c"
+  "bytes": 7698945,
+  "sha256": "9a81dd9c62ddd49fc8b3efb18416936869574e8fb3d71d8b3d00498d1d5c8d41"
 }
