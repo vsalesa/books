@@ -4,7 +4,7 @@
 
 - [Revisión de edad y protagonismo](ilustraciones/LISTA_REVISION_IMAGENES.md) con nuevas aperturas C09, C12 y C14, y [cinco juegos autónomos ilustrados](cuaderno/CUADERNO_ILUSTRADO_V2_PRUEBA.pdf). Pruebas guardadas por separado; todavía no incluidas en el corte de 87 páginas.
 
-- [Normas editoriales y lista operativa](NORMAS_EDITORIALES.md). [C15 ampliado](manuscrito/C15_AMPLIADO_V2_1.md): Elian cierra su primera venta, Mara ya ha probado su balanza e la cuenta del porte queda ajustada. Elian mira atrás con su primer mapa: distingue persistir de empeñarse en su primera ruta, gracias a lo que cambió al escuchar a otros y decir la verdad. El viaje acaba en el mismo umbral, sin abrir otra aventura. Relectura con C01, C02, C06, C09, C13 y C14; posterior al PDF de 87 páginas.
+- [Normas editoriales y lista operativa](NORMAS_EDITORIALES.md). [C15 ampliado V2.2](manuscrito/C15_AMPLIADO_V2_2.md): Elian vuelve solo al escalón del primero. Compara los dos mapas; la enseñanza sale de lo que estuvo a punto de ocultar y de la decisión que tomó, no de un diálogo didáctico. La imagen final cierra sin prometer otra aventura. Releído con el deseo de salir de C01, la oración de C13 y la entrega de C14; todavía fuera del PDF de 87 páginas.
 
 - **[Leer la novela seguida, corte de las 11:00](lectura/LECTURA_EN_CURSO_2026-12-05_1100.md):** 15 capítulos, 9 ampliados, 18.548 palabras (+4.775 frente al PDF V1). [PDF ilustrado del mismo corte: 87 páginas A5](lectura/LECTURA_EN_CURSO_ILUSTRADA_2026-12-05_1100.pdf). 15 aperturas, 3 viñetas y 5 juegos. El PDF V1 de 72 páginas se conserva. El archivo de lectura fija el estado de ese corte; los capítulos siguen evolucionando por separado.
 

@@ -25,7 +25,7 @@ Vigentes para `ndi-mandino-11`. [Seguimiento](SEGUIMIENTO.md) · [Plan maestro y
 
 ## Lista operativa viva · ronda actual
 - [x] Conservar y verificar el corte ilustrado de 87 páginas como referencia, no como objetivo alcanzado.
-- [x] Reescribir el final del libro con mirada retrospectiva y contrastarlo con C01, C13, la negociación de Mara y la promesa de probar una jarra con agua. [C15 ampliado, cierre V2.1](manuscrito/C15_AMPLIADO_V2_1.md).
+- [x] Reescribir el final del libro con mirada retrospectiva y contrastarlo con C01, C13, la negociación de Mara y la promesa de probar una jarra con agua. [C15 ampliado, cierre V2.2](manuscrito/C15_AMPLIADO_V2_2.md).
 - [x] Leer y comprobar los quince cierres con el arranque del capítulo siguiente. C08 corregido en la salida del ensanche; C11 conserva una suspensión deliberada porque el capítulo culmina al esperar la comprobación, no al inventar la salida. Proteger los cierres en cada nueva ampliación.
 - [x] Añadir una escena completa a C13: echar mano de un relevo dudoso cuesta tiempo y deja el encargo sin responsable. Revisado con C12, C14 y el final; la oración y el cuadro vacío conservados.
 - [ ] Reforzar un arco con principio y consecuencia en C01–C04. Medir densidad, no solo páginas; después continuar las secuencias pendientes.
