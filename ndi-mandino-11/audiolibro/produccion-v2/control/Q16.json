@@ -1,0 +1,49 @@
+{
+  "id": "Q16",
+  "titulo": "Pistas del viaje. Preguntas",
+  "fuente_SHA256": "02bf860756bdef41e7a64ea2f2b85029ef647b6f2c23d4ed0526118b59fb372a",
+  "voz": "em_santa",
+  "segundos": 246.46,
+  "palabras": 518,
+  "locuciones": 75,
+  "Pico_dBTP": -4.6,
+  "solo_musica": [
+    [
+      "entrada",
+      0.0,
+      2.2
+    ],
+    [
+      "después del título",
+      4.14,
+      10.44
+    ],
+    [
+      "cambio de escena",
+      23.01,
+      26.31
+    ],
+    [
+      "cambio de escena",
+      86.82,
+      90.12
+    ],
+    [
+      "cambio de escena",
+      136.6,
+      139.9
+    ],
+    [
+      "cambio de escena",
+      197.62,
+      200.92
+    ],
+    [
+      "salida",
+      242.59,
+      246.39
+    ]
+  ],
+  "bytes": 1971974,
+  "sha256": "5ed17ce97a1190fc26c6a7b15cc2e4adca27df9f11639418013bc59ddb32c163"
+}

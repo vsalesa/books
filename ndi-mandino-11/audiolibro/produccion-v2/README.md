@@ -23,4 +23,5 @@ El segundo comando acepta cualquier lista de C01–C15, Q16 y Q17. Los resultado
 
 ## Pistas verificadas
 
-- [Q17 · Soluciones del cuaderno](pistas/Q17.mp3) (1:45). Contiene respuestas; escuchar después de las preguntas. Es la primera pista terminada, no el álbum completo.
+- [Q16 · Preguntas del cuaderno](pistas/Q16.mp3) (4:06).
+- [Q17 · Soluciones del cuaderno](pistas/Q17.mp3) (1:45). Contiene respuestas; escuchar después de las preguntas. Las dos pistas extra están listas; falta el relato.
