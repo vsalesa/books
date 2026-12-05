@@ -1,3 +1,8 @@
+## V5.16 candidata de prosa: empezar el salto de 3 a 4
+
+- [Tres escenas editadas, comparativas y control](editorial/PRUEBA_LINEA_3_A_4_V5_16.md). Dos subidas locales, no una nota del conjunto. C06, C09 y C13 tienen fuentes nuevas; se conserva el último bloque íntegro en los tres. El final C15, el PDF V5.15, el cuaderno y el audio quedan intactos.
+- Próximo bloque de lectura de línea: C01–C03. Cotejar con las nuevas candidatas cuando se llegue a C06, C09 y C13. No considerar cerrada ni maquetada V5.16.
+
 ## Audiolibro: elegir los espacios de la apertura
 
 - [F, G y H con Santa](audiolibro/direccion-v2/README.md). Voz y puntuación iguales; 1,1 s entre número y título del capítulo, pausa más larga antes de la primera frase. Dirección pendiente de elección. No se rehízo el audio completo.
