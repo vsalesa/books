@@ -6,7 +6,7 @@
 
 | Capítulo | Título | Gesto que merece animación | Estado |
 |---|---|---|---|
-| C01 | Más allá de la puerta | La mano gira la jarra; el dedo busca la grieta. Elian acerca la tablilla a Salma. | Capítulo íntegro V1 + toma de prueba; falta ampliar ilustraciones e integrar. |
+| C01 | Más allá de la puerta | La mano gira la jarra; el dedo busca la grieta. Elian acerca la tablilla a Salma. | [Capítulo íntegro A/B para validar](c01-completo/comparativa-ab/README.md). Una toma integrada; ampliación en espera. |
 | C02 | Las marcas del taller | Daro sigue las marcas sin ayuda; cesto vacío y palillo del nudo. | Pendiente de guion de planos. |
 | C03 | Dos manos para un cesto | Mara sujeta el paño con los dientes; entre los dos ajustan el nudo. | Pendiente de guion de planos. |
 | C04 | El camino roto | Elian deja ver la tablilla sin soltarla; tanteo junto al camino cortado. | Pendiente de guion de planos. |
@@ -21,6 +21,8 @@
 | C13 | Cuando no sabes qué elegir | Harina que cae, cesta que se va vacía y presión de la punta en la mano. | Pendiente de guion de planos. |
 | C14 | La entrega | Iria toma el bulto; Mara deja la moneda en la bolsa, se inclina y sujeta la caja. | Pendiente de guion de planos. |
 | C15 | Una mesa más grande | El muchacho carga la jarra sin ayuda; Elian da la vuelta al mapa. | Pendiente de guion de planos. |
+
+**Pausa de decisión:** comparar las dos cadencias en C01 a 5:35. No aplicar ninguna a los siguientes capítulos hasta la validación del director.
 
 ## Orden de producción y entregas verificables
 

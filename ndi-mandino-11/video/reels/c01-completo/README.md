@@ -13,6 +13,10 @@ Para cada capítulo, partir de la pista H íntegra. Localizar los cambios de esc
 
 Para regenerar C01, reunir `frames/p01.jpg` … `frames/p04.jpg` desde el piloto y las cuatro imágenes nuevas de esta carpeta. Ejecutar `python montar_completo.py /ruta/al/C01.mp3` (FFmpeg con libass y Pillow). Se conservan el montaje y las marcas de subtítulos.
 
+## Comparación pendiente de validación
+
+[Capítulo 1 completo A/B, dos cadencias](comparativa-ab/README.md). Saltar a 5:35 para ver el giro de la jarra. El resto del montaje sigue siendo el piloto largo.
+
 ## Descargar en un solo archivo
 
 **[MP4 ligero directamente en GitHub](C01_REEL_COMPLETO_DESCARGA.mp4)** (16:02, 432 × 768, voz y subtítulos, 10,3 MB). No depende de Pages. SHA-256 `5b7755e615fc86b0db6a9aa315c70b31e0adc66652f977e24a53604f75ac584e`.

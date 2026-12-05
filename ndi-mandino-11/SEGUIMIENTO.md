@@ -1,3 +1,9 @@
+## Serie de vídeo: C01 completo en dos cadencias
+
+- [A/B del capítulo 1](video/reels/c01-completo/comparativa-ab/README.md): 16:02 ambas versiones, Santa intacta. A: 8 exposiciones/s; B: 12. Saltar a 5:35 (toma de 5,5 s). Resto del montaje largo anterior.
+- [Proyecto editable, pruebas aisladas y skills consultadas](video/reels/c01-completo/animacion-jarra/comparativa/README.md). Blender 4.3.2, sin servicios de generación de vídeo.
+- En pausa para la serie hasta que el director escoja cadencia. No se toca la revisión del manuscrito.
+
 ## Serie de vídeo: 15 capítulos, uno por MP4
 
 - [Plan de producción y estado por capítulo](video/reels/PLAN_SERIE_CAPITULOS.md).
