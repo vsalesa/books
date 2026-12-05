@@ -1,0 +1,127 @@
+{
+  "muestras": [
+    {
+      "voice": "ef_dora",
+      "nombre": "Dora",
+      "archivo": "A_Dora_con_musica.mp3",
+      "segundos": 60.74,
+      "titulo": [
+        3.2,
+        4.91
+      ],
+      "solo_musica": [
+        {
+          "tramo": "entrada",
+          "desde": 0,
+          "hasta": 3.2
+        },
+        {
+          "tramo": "después del título",
+          "desde": 4.91,
+          "hasta": 6.96
+        },
+        {
+          "tramo": "interludio",
+          "desde": 36.59,
+          "hasta": 41.09
+        },
+        {
+          "tramo": "salida",
+          "desde": 56.98,
+          "hasta": 60.68
+        }
+      ],
+      "pico_mezcla_dBFS": -1.31,
+      "bytes": 850883,
+      "sha256": "c30c6f486b5cd53286ed6e7a071c707c6845ca524e7b8e00558c2da2eb7a48f9",
+      "lufs": -21.6,
+      "pico_mp3_dBTP": -1.7,
+      "git": "ba7afd9f11dd70fe36f4f1dd48f96ad69cd07283",
+      "ganancia_comparacion_dB": 0.5
+    },
+    {
+      "voice": "em_alex",
+      "nombre": "Alex",
+      "archivo": "B_Alex_con_musica.mp3",
+      "segundos": 61.56,
+      "titulo": [
+        3.2,
+        5.12
+      ],
+      "solo_musica": [
+        {
+          "tramo": "entrada",
+          "desde": 0,
+          "hasta": 3.2
+        },
+        {
+          "tramo": "después del título",
+          "desde": 5.12,
+          "hasta": 7.17
+        },
+        {
+          "tramo": "interludio",
+          "desde": 37.3,
+          "hasta": 41.8
+        },
+        {
+          "tramo": "salida",
+          "desde": 57.79,
+          "hasta": 61.49
+        }
+      ],
+      "pico_mezcla_dBFS": -1.31,
+      "bytes": 862307,
+      "sha256": "631bdbe673ccfc8a3408d62701e92763d485a38f46dda3f0f74fe047aa623692",
+      "lufs": -21.7,
+      "pico_mp3_dBTP": -4.4,
+      "git": "f155cdb5e8de46ca109f88359a7a09e25e25873e",
+      "ganancia_comparacion_dB": -2.6
+    },
+    {
+      "voice": "em_santa",
+      "nombre": "Santa",
+      "archivo": "C_Santa_con_musica.mp3",
+      "segundos": 61.97,
+      "titulo": [
+        3.2,
+        5.1
+      ],
+      "solo_musica": [
+        {
+          "tramo": "entrada",
+          "desde": 0,
+          "hasta": 3.2
+        },
+        {
+          "tramo": "después del título",
+          "desde": 5.1,
+          "hasta": 7.15
+        },
+        {
+          "tramo": "interludio",
+          "desde": 37.58,
+          "hasta": 42.08
+        },
+        {
+          "tramo": "salida",
+          "desde": 58.2,
+          "hasta": 61.9
+        }
+      ],
+      "pico_mezcla_dBFS": -1.31,
+      "bytes": 868020,
+      "sha256": "a9805a058978be921cc1764d3653bcf6020f73c311aca51c4f3ccc17c806c2ef",
+      "lufs": -21.6,
+      "pico_mp3_dBTP": -4.1,
+      "git": "e53e39e78402e2c3d59b3ef4471981b37d3e4977",
+      "ganancia_comparacion_dB": -1.8
+    }
+  ],
+  "motivo": {
+    "archivo": "MUSICA_Motivo_del_viaje.mp3",
+    "bytes": 897249,
+    "git": "cb435c6cffed3d5f73013ad41f122288f4cc5a2a",
+    "sha256": "b268489cb4d62b37460e5e78efc6f246d00e8fda9f8815dfd36cb7b204b2b191"
+  }
+}

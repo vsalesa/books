@@ -1,3 +1,7 @@
+## Audiolibro: nuevas muestras con música original
+
+- [Muestras A, B y C con el título hablado](audiolibro/muestras-v2/README.md). Interludio de 4,5 s, entrada y despedida musicales; sonoridad igualada. En pausa hasta que el director escoja voz. Novela y PDF sin cambios.
+
 ## Audiolibro: muestras antes de producir
 
 - [Tres voces con el mismo pasaje de C01](audiolibro/README.md). Pendiente la elección del director. No se ha renderizado la novela. Base V5.12; juegos y soluciones se prevén separados de los 15 capítulos.

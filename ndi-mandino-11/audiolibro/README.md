@@ -1,5 +1,7 @@
 # Audiolibro · Selección de la voz
 
+[Abrir las muestras actuales con título y música](muestras-v2/README.md). Debajo se conservan las primeras pruebas sin música.
+
 Base literaria: [V5.12](../lectura/LECTURA_AMPLIADA_V5_12.pdf), fijada en [20dcd3b](https://github.com/vsalesa/books/tree/20dcd3ba9d1fc2f7fe24d8bfc4052ce467cdc11a/ndi-mandino-11). Solo se han producido las muestras. La grabación de los quince capítulos no inicia hasta la elección solicitada por el director.
 
 | Opción | Muestra | Duración |
