@@ -1,3 +1,8 @@
+## V5.16 candidata: pasada de línea completa (15/15)
+
+- [C13–C15: molino, feria y cierre](editorial/PASADA_LINEA_C13_C15_V5_16.md). Se adelanta la tanda a petición del director. Dos escenas interiores retocadas: el coste de Bera queda en la harina y la cesta vacía; la tentación en la feria conserva la custodia correcta de la tablilla. C15 íntegro y PDF vigente V5.15.
+- Siguiente: comparación transversal para el 4 en voz y tensión con las fuentes vigentes. No repetir C13–C15. Cierre, prueba de lector, corrección integral y maqueta se verifican por separado. Sin nueva calificación global.
+
 ## V5.16 candidata: foco para el 4 de voz y tensión
 
 - [Diagnóstico por acto y corrección localizada en C14](editorial/UMBRAL_4_VOZ_Y_TENSION_V5_16.md). Se cambia una explicación por la salida fácil que Elian imagina antes de comprometerse con Iria. No sube ninguna nota sin reevaluación; C15 y PDF intactos.
