@@ -37,6 +37,8 @@ Este registro responde a tres preguntas: qué cambió en cada versión, qué mej
 
 - [Camino, refugio y noche C04–C06](PASADA_LINEA_C04_C06_V5_16.md): 4 local del gesto que sigue a «No te la iba a quitar». Un recorte sin subida en C05 y C06 conserva su 4 local de la primera prueba.
 
+- [Ruptura y primera disculpa C07–C09](PASADA_LINEA_C07_C09_V5_16.md): dos ajustes de línea en C09; se conservan las notas locales previas sin adjudicar otro 4.
+
 ## Cotejo directo con el original
 
 [Informe de cotejo Mandino → V5.7](COTEJO_DIRECTO_MANDINO_V5_7.md): se reabrió el PDF entregado por Víctor, con páginas de visor y escenas concretas. Nueve enseñanzas suficientemente dramatizadas; una parcial (emociones y cambio de mirada). Se anotan diferencias de arquitectura y dos mejoras de prosa. En V5.9, [el contraste aljibe/señal](REVISION_EDITORIAL_C12_V5_9.md) aporta evidencia suficiente del matiz antes parcial de M06 en ese hilo. Sin nueva calificación global.

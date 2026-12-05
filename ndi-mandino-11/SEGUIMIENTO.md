@@ -1,3 +1,8 @@
+## V5.16 candidata de prosa: C07–C09
+
+- [Lectura de línea y regresión](editorial/PASADA_LINEA_C07_C09_V5_16.md). C07 y C08 se conservan; en C09 se ajustan la petición de ayuda y la lectura del registro. Se mantienen la disculpa, el final de capítulo y la distancia que Mara marca.
+- Próxima tanda: C10–C12. El PDF vigente es V5.15. No se concede 4 global.
+
 ## V5.16 candidata de prosa: C04–C06
 
 - [Lectura de línea, comparativa y regresión](editorial/PASADA_LINEA_C04_C06_V5_16.md). Afinados el gesto de la tablilla, la espera de Daro y la respuesta a Mara. No se cambiaron los cierres ni el principio de perseverancia. El PDF vigente es V5.15.
