@@ -2,6 +2,8 @@
 
 ## Vigente · El pequeño gran vendedor (título de trabajo)
 
+- **[PDF vigente de lectura: primera pasada emocional, 93 páginas A5](lectura/LECTURA_EMOCIONAL_V1.pdf)** · 21.247 palabras de prosa, 15 capítulos, 3 nuevas aperturas, 3 viñetas y cinco juegos ilustrados autónomos. El nuevo final está en C15. [Fuentes y control de este corte](lectura/MANIFIESTO_EMOCIONAL_V1.md). No cumple aún la meta de 180 páginas ni supone G2/GA aprobadas.
+
 - Reflexión separada de la acción en [C04](manuscrito/C04_EMOCION_V3_1.md), [C07](manuscrito/C07_EMOCION_V3_2_1.md) y [C13](manuscrito/C13_EMOCION_V3_1.md). La frase de Mara se sostiene sin glosa. [C14](manuscrito/C14_EMOCION_V4_1.md) conserva la decisión difícil y corrige el recado del carro, sin cambiar el coste ni el cierre.
 
 - Pasada [C14](manuscrito/C14_EMOCION_V4.md) y [C15](manuscrito/C15_EMOCION_V3.md): Iria no debe tranquilizar a Elian, y la disculpa no paga su carro. Al volver, Elian puede ver el coste y recordar lo que eligió decir. Culmina la primera pasada emocional en los 15 capítulos; siguiente control: relectura conjunta y segunda pasada de decisiones difíciles.
