@@ -1,3 +1,8 @@
+## V5.16 candidata: foco para el 4 de voz y tensión
+
+- [Diagnóstico por acto y corrección localizada en C14](editorial/UMBRAL_4_VOZ_Y_TENSION_V5_16.md). Se cambia una explicación por la salida fácil que Elian imagina antes de comprometerse con Iria. No sube ninguna nota sin reevaluación; C15 y PDF intactos.
+- Mantener C13–C15 como próximo bloque formal de línea; cotejar C14 con la candidata `C14_DECISION_V5_5.md` y comprobar que el hilo molino → feria → taller muestra el coste de sus decisiones.
+
 ## V5.16 candidata de prosa: C10–C12
 
 - [Lectura de línea y regresión](editorial/PASADA_LINEA_C10_C12_V5_16.md). Dos recortes en C11 y C12; moneda, entrega y señal conservadas. Sin nuevos 4 locales.
