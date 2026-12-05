@@ -1,3 +1,7 @@
+## Audiolibro confirmado: C · Santa
+
+- [Producción y reanudación](audiolibro/produccion-v1/README.md), basada en V5.12. Confirmados título hablado, música, pausas sin locución y soluciones en pista separada. Síntesis iniciada; esperar comprobación antes de darla por terminada.
+
 ## Lectura V5.13: reconocer el mérito sin glosa
 
 - [PDF verificado](lectura/LECTURA_AMPLIADA_V5_13.pdf#page=67) · [razón, pasajes y regresión](editorial/REVISION_EDITORIAL_C07_C09_V5_13.md). C07–C09 revisados; solo se editó C08. No se reabre el aljibe, no se acelera el perdón y se conservan el final y el cuaderno ilustrado.
