@@ -1,3 +1,10 @@
+## Matriz ejecutada y primer bloque aplicado
+
+- [Revisión comparada de la V5.3](editorial/REVISION_LITERARIA_COMPARADA_V5_3.md): 15 capítulos medidos, ocho variables y diez enseñanzas; ocho con evidencia suficiente y dos parciales en esa base. Se distingue el extracto oficial del inicio del cotejo conceptual previo y de lo todavía no evaluado.
+- [Lectura V5.4](lectura/LECTURA_AMPLIADA_V5_4.pdf): primeros cambios aplicados y comprobados en C03, C08, C09, C10, C12 y C15. [Regresión y prioridades](editorial/APLICACION_REVISION_LITERARIA_V5_4.md). 117 páginas y última imagen intacta. No se declara nueva calificación global ni puerta aprobada.
+- [Muestra editorial V1.2](complementos/MUESTRA_PAGINAS_EDITORIALES_V1_2.pdf): misma dedicatoria, sin encabezado. Continúa aparte de la lectura.
+- Siguiente: comprobar M04 con la versión corregida y preparar la lectura con público objetivo; completar el contraste de recursos de Mandino si se obtiene una fuente identificada con más alcance. No confundir los extractos con una lectura integral.
+
 ## Muestra de páginas editoriales V1.1
 
 - [Muestra actualizada](complementos/MUESTRA_PAGINAS_EDITORIALES_V1_1.pdf): se retiraron el encabezado de la última página y la aclaración cartográfica. Se verificaron las dos páginas cambiadas y que las otras siete, las imágenes y la paginación permanecen iguales. Sigue separada del manuscrito.
