@@ -1,6 +1,6 @@
 # Audiolibro V5.12 · segunda narración (H · Amplia)
 
-**En producción: 8 de 15 capítulos y 2 de 2 extras.** H fue la opción elegida tras comparar las tres muestras de apertura. La [primera narración completa](../produccion-v1/ESCUCHAR.md) sigue disponible y no se modifica. El texto sigue fijado a V5.12; no es una actualización editorial del manuscrito.
+**En producción: 11 de 15 capítulos y 2 de 2 extras.** H fue la opción elegida tras comparar las tres muestras de apertura. La [primera narración completa](../produccion-v1/ESCUCHAR.md) sigue disponible y no se modifica. El texto sigue fijado a V5.12; no es una actualización editorial del manuscrito.
 
 ## Dirección
 
@@ -26,6 +26,7 @@ El segundo comando acepta cualquier lista de C01–C15, Q16 y Q17. Los resultado
 ### Relato
 
 - [C01 · Más allá de la puerta](pistas/C01.mp3) (16:03).
+- [C02 · Las marcas del taller](pistas/C02.mp3) (22:39).
 - [C03 · Dos manos para un cesto](pistas/C03.mp3) (12:29).
 - [C04 · El camino roto](pistas/C04.mp3) (16:03).
 - [C05 · Lo que otros no ven](pistas/C05.mp3) (12:07).
@@ -33,6 +34,8 @@ El segundo comando acepta cualquier lista de C01–C15, Q16 y Q17. Los resultado
 - [C07 · Una palabra de más](pistas/C07.mp3) (9:06).
 - [C08 · La demostración del siglo](pistas/C08.mp3) (8:00).
 - [C10 · El dibujo que todos entendían](pistas/C10.mp3) (9:37).
+- [C11 · Antes de que cierre la feria](pistas/C11.mp3) (8:29).
+- [C12 · El primer paso](pistas/C12.mp3) (6:55).
 
 ### Cuaderno (fuera de la reproducción automática)
 

@@ -1,0 +1,49 @@
+{
+  "id": "C02",
+  "titulo": "Las marcas del taller",
+  "fuente_SHA256": "f0b9bd93eea074ce5710978cac532569a9384680854c32126888c48f150efa4f",
+  "voz": "em_santa",
+  "segundos": 1359.38,
+  "palabras": 3248,
+  "locuciones": 393,
+  "Pico_dBTP": -5.3,
+  "solo_musica": [
+    [
+      "entrada",
+      0.0,
+      2.2
+    ],
+    [
+      "entre el número y el título del capítulo",
+      3.39,
+      4.49
+    ],
+    [
+      "después del título del capítulo",
+      6.14,
+      12.44
+    ],
+    [
+      "cambio de escena",
+      192.72,
+      196.02
+    ],
+    [
+      "cambio de escena",
+      381.0,
+      384.3
+    ],
+    [
+      "cambio de escena",
+      1095.35,
+      1098.65
+    ],
+    [
+      "salida",
+      1355.53,
+      1359.33
+    ]
+  ],
+  "bytes": 10875391,
+  "sha256": "b05a59fdb50fde27d3e49fa035621772f57603983bcb5017fc08c0a9a571dd8e"
+}

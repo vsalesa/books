@@ -1,0 +1,44 @@
+{
+  "id": "C11",
+  "titulo": "Antes de que cierre la feria",
+  "fuente_SHA256": "8a0632ace6f6619dd83442d1fa271912235e17a7ea0e4befbc8b25bb2dfd60fb",
+  "voz": "em_santa",
+  "segundos": 509.45,
+  "palabras": 1169,
+  "locuciones": 143,
+  "Pico_dBTP": -4.0,
+  "solo_musica": [
+    [
+      "entrada",
+      0.0,
+      2.2
+    ],
+    [
+      "entre el número y el título del capítulo",
+      3.5,
+      4.6
+    ],
+    [
+      "después del título del capítulo",
+      6.48,
+      12.78
+    ],
+    [
+      "cambio de escena",
+      93.4,
+      96.7
+    ],
+    [
+      "cambio de escena",
+      428.96,
+      432.26
+    ],
+    [
+      "salida",
+      505.59,
+      509.39
+    ]
+  ],
+  "bytes": 4075911,
+  "sha256": "a35b6b6ad22e01f31e8e610db1aed393b47a854b0ffcc0f2923085040e3edf6d"
+}

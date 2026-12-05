@@ -1,0 +1,44 @@
+{
+  "id": "C12",
+  "titulo": "El primer paso",
+  "fuente_SHA256": "2549c5e92c84dbdbead4096203547b8d38b6ba8f53b8aaac3365e05e16a4064b",
+  "voz": "em_santa",
+  "segundos": 415.44,
+  "palabras": 955,
+  "locuciones": 121,
+  "Pico_dBTP": -4.4,
+  "solo_musica": [
+    [
+      "entrada",
+      0.0,
+      2.2
+    ],
+    [
+      "entre el número y el título del capítulo",
+      3.48,
+      4.58
+    ],
+    [
+      "después del título del capítulo",
+      5.82,
+      12.12
+    ],
+    [
+      "cambio de escena",
+      81.22,
+      84.52
+    ],
+    [
+      "cambio de escena",
+      269.73,
+      273.03
+    ],
+    [
+      "salida",
+      411.59,
+      415.39
+    ]
+  ],
+  "bytes": 3323833,
+  "sha256": "332120545d0fdc8587046ea0c48c06f02337f82a839741d305e83c56a9546ed1"
+}
