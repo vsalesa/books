@@ -2,6 +2,8 @@
 
 ## Vigente · El pequeño gran vendedor (título de trabajo)
 
+- **13:00 Madrid · cierre de la ventana del 5 de diciembre.** Se conserva la lectura ampliada V3: 15 capítulos, 26.273 palabras y 110 páginas A5. Reconciliadas las fuentes con el manifiesto y verificados el PDF, las ilustraciones y el cuaderno. La novela queda en pausa, no terminada; faltan 70 páginas frente a la meta, pendientes G2 y GA. **Para retomar:** ampliar primero el tramo antes de la salida (C01–C03) con una decisión nueva que cambie qué significa para Elian ganarse la confianza y tenga consecuencia en la feria. Comprobarla con el cierre del libro antes de montar otra edición. Seguir desde las fuentes del manifiesto V3, sin cambiar edad, tipografía ni añadir material gráfico para alcanzar páginas.
+
 - **[PDF vigente: 110 páginas A5, corte de trabajo](lectura/LECTURA_AMPLIADA_V3.pdf)** · 26.273 palabras de prosa, 15 capítulos, ocho aperturas V2, tres viñetas y cinco retos de deducción. Integra C02, C10 y el arco C13–C15 de Bera, además de la escena de amanecer de C06. Son 2.322 palabras nuevas frente al PDF de 102 páginas y 12.500 frente al de 72. [Fuentes y control del corte](lectura/MANIFIESTO_AMPLIADO_V3.md). La meta de 180 sigue abierta; no se incluyen los retratos en la cuenta de páginas.
 
 - [C06 V4.2, amanecer](manuscrito/C06_NOCHE_V4_2.md): Elian y Mara juegan un momento con el eco. Elian puede reconocer que el valle le gusta sin negar que anoche quería volverse; el rato de confianza prepara lo que les costará el aljibe. No aprende aún el nombre de Iria ni cambia el aviso o el cierre.
