@@ -1,3 +1,9 @@
+## Evolución editorial y versión V5.7
+
+- [Registro de evolución por criterio y versión](editorial/EVOLUCION_EDITORIAL.md): evidencia antes/después, diferencia entre notas locales y globales, y tareas pendientes para sostener «Destaca».
+- [PDF verificado](lectura/LECTURA_AMPLIADA_V5_7.pdf#page=104) · [Revisión de C14](editorial/REVISION_EDITORIAL_C14_V5_7.md). El pacto se cumple en la feria sin repetirlo: Elian asume el coste delante de Salma; Mara se queda sin hablar por él. El último capítulo, las ilustraciones y los juegos no cambian.
+- Siguiente bloque: comprobar cómo el cierre C15 recoge los costes y aprendizajes del viaje. Se adelantó el trabajo programado de C14; la siguiente tanda debe leer este estado y no repetirlo.
+
 ## Primera tanda de «Destaca»: V5.6
 
 - [PDF verificado](lectura/LECTURA_AMPLIADA_V5_6.pdf) y [control editorial del giro de C04](editorial/REVISION_EDITORIAL_C04_V5_6.md). Elian propone reconocer el paso sin mover las mulas; Daro conserva autoridad y límite. Dos «Destaca» locales (agencia y causalidad); no subir notas del conjunto por una escena.
