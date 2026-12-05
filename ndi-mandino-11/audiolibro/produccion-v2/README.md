@@ -20,3 +20,7 @@ Usar el mismo directorio de trabajo de [la primera narración](../produccion-v1/
 ```
 
 El segundo comando acepta cualquier lista de C01–C15, Q16 y Q17. Los resultados se escriben en `out-h/` con SHA-256, duración, pico y marcas de música. Las locuciones se guardan por separado y las pistas ya verificadas se saltan al reanudar. Las soluciones siguen separadas.
+
+## Pistas verificadas
+
+- [Q17 · Soluciones del cuaderno](pistas/Q17.mp3) (1:45). Contiene respuestas; escuchar después de las preguntas. Es la primera pista terminada, no el álbum completo.

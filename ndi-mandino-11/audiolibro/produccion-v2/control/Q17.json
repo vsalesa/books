@@ -1,0 +1,44 @@
+{
+  "id": "Q17",
+  "titulo": "Pistas del viaje. Soluciones",
+  "fuente_SHA256": "a872c1a76e288d86fe33798b69584229f57fda9151aff199a1459282bdf4fb9d",
+  "voz": "em_santa",
+  "segundos": 104.98,
+  "palabras": 196,
+  "locuciones": 28,
+  "Pico_dBTP": -4.5,
+  "solo_musica": [
+    [
+      "entrada",
+      0.0,
+      2.2
+    ],
+    [
+      "después del título",
+      4.16,
+      10.46
+    ],
+    [
+      "cambio de escena",
+      18.22,
+      21.52
+    ],
+    [
+      "cambio de escena",
+      41.49,
+      44.79
+    ],
+    [
+      "cambio de escena",
+      69.03,
+      72.33
+    ],
+    [
+      "salida",
+      101.11,
+      104.91
+    ]
+  ],
+  "bytes": 840135,
+  "sha256": "b6aed90eceef2fdb77de5caeda4a2a265c27ff95ca9227bf491a9f19cc6bcd50"
+}
