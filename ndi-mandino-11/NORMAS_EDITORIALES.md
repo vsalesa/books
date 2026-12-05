@@ -27,7 +27,8 @@ Vigentes para `ndi-mandino-11`. [Seguimiento](SEGUIMIENTO.md) · [Plan maestro y
 - [x] Conservar y verificar el corte ilustrado de 87 páginas como referencia, no como objetivo alcanzado.
 - [x] Reescribir el final del libro con mirada retrospectiva y contrastarlo con C01, C13, la negociación de Mara y la promesa de probar una jarra con agua. [C15 ampliado, cierre V2.1](manuscrito/C15_AMPLIADO_V2_1.md).
 - [x] Leer y comprobar los quince cierres con el arranque del capítulo siguiente. C08 corregido en la salida del ensanche; C11 conserva una suspensión deliberada porque el capítulo culmina al esperar la comprobación, no al inventar la salida. Proteger los cierres en cada nueva ampliación.
-- [ ] Añadir secuencias narrativas de recorrido completo. Próxima unidad de prosa: C13, consecuencia tangible de llegar tarde al molino; releer junto a C12 y C14. Después reforzar un arco con principio y consecuencia en C01–C04 y medir densidad, no solo páginas.
+- [x] Añadir una escena completa a C13: echar mano de un relevo dudoso cuesta tiempo y deja el encargo sin responsable. Revisado con C12, C14 y el final; la oración y el cuadro vacío conservados.
+- [ ] Reforzar un arco con principio y consecuencia en C01–C04. Medir densidad, no solo páginas; después continuar las secuencias pendientes.
 - [x] Revisar las 15 aperturas y 3 viñetas. C09, C12 y C14 tienen candidatas centradas en los niños; quedan anotadas mejoras opcionales de foco en C07 y C08.
 - [x] Convertir los cinco juegos en láminas autónomas y comprobar las soluciones contra cada imagen sin usar el capítulo. La prueba A5 mantiene las soluciones separadas.
 - [ ] Solo tras nuevas secuencias y controles, montar un corte actualizado; comprobar cierres, páginas reales, lectura A5 e ilustraciones. Mantener G2 y GA sin aprobar hasta revisión del director.
