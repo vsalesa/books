@@ -2,6 +2,8 @@
 
 ## Vigente · El pequeño gran vendedor (título de trabajo)
 
+- [C14 V5.1](manuscrito/C14_DECISION_V5_1.md): Mara renuncia a comprar si pagar tres la deja sin poder reparar la balanza. Ayuda con la caja antes de que el hombre le ofrezca dos. El mercader del aceite pregunta por las jarras a Daro, no a Elian; se conserva la primera venta propia en C15. 373 palabras más que C14 V5. [C06 V4.1](manuscrito/C06_NOCHE_V4_1.md): en la noche aún dice «la mujer del molino»; aprende «Iria» por la mañana. Versiones anteriores conservadas, sin reabrir el cierre.
+
 - **12:00 Madrid, segunda unidad** · [C14, dos encargos a la vez](manuscrito/C14_DECISION_V5.md). El hombre del aceite le pregunta a Elian por las jarras y solo espera hasta que vuelva su carro. Al delegar la entrega, Elian renuncia al puesto que se había imaginado para hacerse cargo de su error con Iria. Control con C11, C13 y C15: la cuenta del porte no cambia, salen las tres jarras y no cambia la última imagen. Después del PDF de 93 páginas.
 
 - **12:00 Madrid** · [C08](manuscrito/C08_CONSECUENCIA_V4.md) y [C09](manuscrito/C09_CONSECUENCIA_V4.md). Elian reconoce que Mara vio la huella del cuenco; ella no deja que ese gesto sustituya a la disculpa. Ahora la disputa rompe un acuerdo que el lector vio nacer en la noche de C06. Releído con C07 y C10: «Tú también estabas ahí, Mara» intacto, cierres conservados y bulto en primera mula sin marcar como entregado. Continuar con el precio de cumplir entre C11 y C14.
