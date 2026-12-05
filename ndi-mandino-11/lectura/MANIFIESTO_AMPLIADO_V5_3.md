@@ -1,0 +1,3 @@
+# Lectura ampliada V5.3 · El pequeño gran vendedor
+
+[PDF A5](LECTURA_AMPLIADA_V5_3.pdf) · 117 páginas. Las láminas de juegos (pp. 16, 42, 64, 85 y 104) ocupan el A5 completo. Número superpuesto abajo y centrado, con las coordenadas del folio narrativo, sin franja blanca. Consignas y soluciones de [V5.2](MANIFIESTO_AMPLIADO_V5_2.md), mismo manuscrito y paginación. Se verificaron los bordes, la posición real de los folios, el texto y las soluciones. El PDF termina en el borde de corte A5; no es una entrega de imprenta con sangrado adicional. [Cuaderno V5.3](../cuaderno/CUADERNO_ILUSTRADO_V5_3.pdf) · [Control](CONTROL_AMPLIADO_V5_3.json).

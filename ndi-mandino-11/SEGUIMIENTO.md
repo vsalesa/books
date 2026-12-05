@@ -1,3 +1,7 @@
+## V5.3: juegos a página completa
+
+- [Lectura V5.3](lectura/LECTURA_AMPLIADA_V5_3.pdf) y [cuaderno V5.3](cuaderno/CUADERNO_ILUSTRADO_V5_3.pdf): las cinco láminas llenan el A5. El folio se mantiene abajo, centrado, en la misma posición que el resto del libro y sobre la ilustración. Verificados posición, texto y soluciones. El manuscrito sigue en 117 páginas; no cambia el siguiente bloque de prosa.
+
 ## V5.2: nuevo juego del camino a la feria
 
 - [Lectura V5.2](lectura/LECTURA_AMPLIADA_V5_2.pdf), p. 85, y [cuaderno V5.2](cuaderno/CUADERNO_ILUSTRADO_V5_2.pdf): cuatro rutas ilustradas y tres condiciones necesarias. Se ha comprobado una única solución. El reto de barcas queda en el cuaderno anterior. Prosa, cierres y 117 páginas intactos.
