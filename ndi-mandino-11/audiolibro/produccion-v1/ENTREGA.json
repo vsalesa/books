@@ -1,0 +1,81 @@
+{
+  "base": "20dcd3ba9d1fc2f7fe24d8bfc4052ce467cdc11a",
+  "editorial": "V5.12",
+  "voice": "em_santa",
+  "total": 17,
+  "pistas": [
+    {
+      "id": "C07",
+      "titulo": "Una palabra de más",
+      "fuente_SHA256": "f8662e8723b955a5e19e4061f5d9d9844e5a2876c6e860f03c9dff684d6ae255",
+      "voz": "em_santa",
+      "segundos": 413.45,
+      "palabras": 1249,
+      "locuciones": 64,
+      "Pico_dBTP": -4.3,
+      "solo_musica": [
+        [
+          "entrada",
+          0,
+          2.2
+        ],
+        [
+          "cambio de escena",
+          118.06,
+          121.36
+        ],
+        [
+          "cambio de escena",
+          339.9,
+          343.2
+        ],
+        [
+          "salida",
+          409.59,
+          413.39
+        ]
+      ],
+      "bytes": 3307901,
+      "sha256": "156818063661368abd5992ff77e5eef08984ceefd22cc165c95aa9399c9c6a50"
+    },
+    {
+      "id": "C10",
+      "titulo": "El dibujo que todos entendían",
+      "fuente_SHA256": "33b5e4f23417e7fdf8d55c5b8d8f5c9d9ce2e2fc446f415604f28338e6edf3d4",
+      "voz": "em_santa",
+      "segundos": 430.92,
+      "palabras": 1305,
+      "locuciones": 65,
+      "Pico_dBTP": -4.4,
+      "solo_musica": [
+        [
+          "entrada",
+          0,
+          2.2
+        ],
+        [
+          "cambio de escena",
+          75.19,
+          78.49
+        ],
+        [
+          "cambio de escena",
+          94.09,
+          97.39
+        ],
+        [
+          "cambio de escena",
+          324.85,
+          328.15
+        ],
+        [
+          "salida",
+          427.07,
+          430.87
+        ]
+      ],
+      "bytes": 3447689,
+      "sha256": "a4736983b7e9aeec2878cd9b4e013376a286a81176865ed96316af40dfbfda21"
+    }
+  ]
+}

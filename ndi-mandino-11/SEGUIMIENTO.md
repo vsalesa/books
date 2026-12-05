@@ -1,3 +1,7 @@
+## Audiolibro Santa: primeras dos pistas verificadas
+
+- [Índice de descarga parcial](audiolibro/produccion-v1/ESCUCHAR.md): C07 y C10, producidos en paralelo. Faltan 13 capítulos y las dos pistas del cuaderno. Se añadió guardado por locución al generar para reanudar sin repetir el trabajo si se suspende la sesión. La lectura base sigue siendo V5.12.
+
 ## Audiolibro confirmado: C · Santa
 
 - [Producción y reanudación](audiolibro/produccion-v1/README.md), basada en V5.12. Confirmados título hablado, música, pausas sin locución y soluciones en pista separada. Síntesis iniciada; esperar comprobación antes de darla por terminada.

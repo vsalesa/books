@@ -3,7 +3,7 @@
 Uso: .kok/bin/python producir.py C01 C02 ... [Q16 Q17]
 Requiere score_voice.py (funciones de síntesis y partitura), Kokoro ONNX 0.6.1, NumPy y FFmpeg.
 """
-import json, hashlib, re, subprocess, sys
+import json, hashlib, re, subprocess, sys, os
 from pathlib import Path
 import numpy as np
 import score_voice as z
@@ -12,7 +12,7 @@ from kokoro_onnx import Kokoro
 SR=z.SR
 V='em_santa'
 TARGET=Path('out'); TARGET.mkdir(exist_ok=True)
-o=ort.SessionOptions();o.intra_op_num_threads=2;o.inter_op_num_threads=1
+o=ort.SessionOptions();o.intra_op_num_threads=1;o.inter_op_num_threads=1
 sess=ort.InferenceSession('model/kokoro-v1.0.onnx',o,providers=['CPUExecutionProvider'])
 syn=Kokoro.from_session(sess,'model/voices-v1.0.bin')
 def split(line,maxlen=250):
@@ -34,8 +34,20 @@ def split(line,maxlen=250):
     return chunks
 def rms(x):
     return float(np.sqrt(np.mean(x.astype(np.float64)**2)))
+CACHE=Path('checkpoints'); CACHE.mkdir(exist_ok=True)
 def synth(text,speed=.95):
-    return z.tts(syn,text,V,speed)
+    tag=hashlib.sha256(f'kokoro-v1.0:7d5df8ec:es:{V}:{speed}:{text}'.encode()).hexdigest()
+    dest=CACHE/(tag+'.npy')
+    if dest.exists():
+        a=np.load(dest,allow_pickle=False)
+        if a.ndim==1 and SR*.16<len(a)<SR*32 and np.isfinite(a).all():
+            return a
+    a=z.tts(syn,text,V,speed)
+    if not np.isfinite(a).all():raise RuntimeError('No se puede guardar una locución no válida')
+    temp=CACHE/(tag+'.'+str(os.getpid())+'.tmp.npy')
+    np.save(temp,a,allow_pickle=False)
+    os.replace(temp,dest)
+    return a
 def md_blocks(txt):
     p=[]; body=txt.splitlines()
     title=body[1].removeprefix('## ').strip()
