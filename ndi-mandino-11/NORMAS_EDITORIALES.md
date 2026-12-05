@@ -11,7 +11,7 @@ Vigentes para `ndi-mandino-11`. [Seguimiento](SEGUIMIENTO.md) · [Plan maestro y
 ## Cierres
 - **Todo capítulo tiene un cierre deliberado.** Puede dejar tensión para el siguiente, pero la última acción, descubrimiento o imagen remata lo que acaba de suceder. Nada después que vuelva a abrir el capítulo.
 - **El último capítulo cierra la historia completa.** Volver a la promesa del comienzo y resolver por acciones lo que estaba en juego para Elian y Mara. No basta con cerrar un encargo o escribir una frase bonita. No introducir una subtrama ni prometer otro viaje en el último movimiento.
-- Probar cada cierre con el comienzo del capítulo siguiente; para el final, comparar también C01 y las siembras que la ampliación haya añadido. No imponer moraleja explicativa ni reabrir por añadir extensión.
+- Probar cada cierre con el comienzo del capítulo siguiente; para el final, comparar también C01 y las siembras que la ampliación haya añadido. Dar al libro una breve mirada retrospectiva en la voz de Elian: qué creía, qué aprendió al actuar y qué entiende ahora. Una enseñanza explícita y ganada por la historia, no un sermón ni un nuevo episodio después del cierre.
 
 ## Ilustraciones y juegos
 - Grafito y aguada, interior A5; una apertura ilustrada por capítulo y viñetas intermedias donde ayuden a imaginar o a respirar. El modelo visual es C01. Elian y Mara deben reconocerse como niños, también en silueta y postura. Cuando el interés de la escena sea suyo, son figura principal; los adultos reales conservan su edad y su responsabilidad.
@@ -19,14 +19,14 @@ Vigentes para `ndi-mandino-11`. [Seguimiento](SEGUIMIENTO.md) · [Plan maestro y
 - Usar láminas ilustradas de grafito y aguada sobre pergamino claro, no fichas SVG de aspecto esquemático. Guardar originales visibles y versiones en GitHub. Situar juegos fuera de la escena de cierre y mantener soluciones aparte. 
 
 ## Forma de trabajo
-- El coordinador elige y descompone las tareas. Comenzar por la primera acción útil, sin esperar una nueva orden ni usar el reloj como permiso. Terminar y comprobar cada lista en orden; si una unidad depende de aprobación, dejarla indicada y tomar la siguiente independiente.
+- El coordinador elige y descompone las tareas. Al abrir una tanda, preparar una secuencia corta y ordenada de acciones con criterio de cierre. Empezar de inmediato y tomar una por una hasta terminar la secuencia: ejecutar, revisar, corregir, verificar y marcar. Un hallazgo concreto puede cambiar el siguiente paso. Si una acción queda bloqueada, dejar escrito por qué y de qué depende y seguir con la siguiente independiente. Si termina la tanda o la disponibilidad, guardar lo comprobado y el siguiente paso exacto, sin dar la secuencia por acabada.
 - Las tandas son activaciones, no trabajo continuo ni garantía de un commit por reloj. Cada tanda activa debe apuntar a un cambio revisable. No simular progreso con commits vacíos. Si se detiene el trabajo, decir qué quedó hecho, qué falta y dónde retomar. No consumir Work, Codex ni API de pago sin autorización.
 - Control después de cada escena, capítulo, cada tres capítulos o 6.000 palabras, cada acto, antes de cambiar de fase y tras cambios importantes. Corregir y volver a comprobar. No avanzar una unidad con defectos críticos o mayores de esa unidad sin resolver. Narrativa primero, registro breve y exacto. No confundir revisión propia con evaluación externa.
 
 ## Lista operativa viva · ronda actual
 - [x] Conservar y verificar el corte ilustrado de 87 páginas como referencia, no como objetivo alcanzado.
-- [x] Reescribir C15 y contrastarlo con C01, la negociación de Mara y la promesa de probar una jarra con agua. [C15 ampliado](manuscrito/C15_AMPLIADO_V2.md).
-- [ ] Leer y comprobar los quince cierres consecutivos en las fuentes de trabajo. Corregir los que no cierren y protegerlos en cada nueva ampliación.
+- [x] Reescribir el final del libro con mirada retrospectiva y contrastarlo con C01, C13, la negociación de Mara y la promesa de probar una jarra con agua. [C15 ampliado, cierre V2.1](manuscrito/C15_AMPLIADO_V2_1.md).
+- [x] Leer y comprobar los quince cierres con el arranque del capítulo siguiente. C08 corregido en la salida del ensanche; C11 conserva una suspensión deliberada porque el capítulo culmina al esperar la comprobación, no al inventar la salida. Proteger los cierres en cada nueva ampliación.
 - [ ] Añadir secuencias narrativas de recorrido completo. Próxima unidad de prosa: C13, consecuencia tangible de llegar tarde al molino; releer junto a C12 y C14. Después reforzar un arco con principio y consecuencia en C01–C04 y medir densidad, no solo páginas.
 - [ ] Corregir las aperturas donde los protagonistas parezcan adultos o donde ocupen el foco personajes secundarios. Validar junto al modelo de C01 y guardar candidatas sin sustituir el PDF histórico.
 - [ ] Convertir los cinco juegos en láminas autónomas. Pasar una revisión sin consultar el texto de los capítulos. Mantener soluciones separadas.

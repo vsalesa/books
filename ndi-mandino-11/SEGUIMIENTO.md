@@ -2,7 +2,7 @@
 
 ## Vigente · El pequeño gran vendedor (título de trabajo)
 
-- [Normas editoriales y lista operativa](NORMAS_EDITORIALES.md). [C15 ampliado](manuscrito/C15_AMPLIADO_V2.md): Elian cierra su primera venta, Mara ya ha probado su balanza e Iria recibe el ajuste del porte. El mapa vuelve a la mesa del taller: el viaje cierra donde prometió empezar, sin abrir otra aventura. Relectura con C01, C02, C06, C09, C13 y C14; posterior al PDF de 87 páginas.
+- [Normas editoriales y lista operativa](NORMAS_EDITORIALES.md). [C15 ampliado](manuscrito/C15_AMPLIADO_V2_1.md): Elian cierra su primera venta, Mara ya ha probado su balanza e la cuenta del porte queda ajustada. Elian mira atrás con su primer mapa: distingue persistir de empeñarse en su primera ruta, gracias a lo que cambió al escuchar a otros y decir la verdad. El viaje acaba en el mismo umbral, sin abrir otra aventura. Relectura con C01, C02, C06, C09, C13 y C14; posterior al PDF de 87 páginas.
 
 - **[Leer la novela seguida, corte de las 11:00](lectura/LECTURA_EN_CURSO_2026-12-05_1100.md):** 15 capítulos, 9 ampliados, 18.548 palabras (+4.775 frente al PDF V1). [PDF ilustrado del mismo corte: 87 páginas A5](lectura/LECTURA_EN_CURSO_ILUSTRADA_2026-12-05_1100.pdf). 15 aperturas, 3 viñetas y 5 juegos. El PDF V1 de 72 páginas se conserva. El archivo de lectura fija el estado de ese corte; los capítulos siguen evolucionando por separado.
 
@@ -17,7 +17,7 @@
 - [C09 ampliado](manuscrito/C09_AMPLIADO_V2.md): la disculpa no devuelve por sí sola la confianza. Elian deja a Mara explicar qué quiere hacer en la feria y acepta encargarse de envolver jarras si Daro debe llevar la cuenta. Relectura C07–C10: el bulto sigue pendiente, Mara decide prestar la tablilla de prueba y el cierre de C09 queda intacto.
 - [C11 ampliado](manuscrito/C11_AMPLIADO_V2.md) y [C12 ampliado](manuscrito/C12_AMPLIADO_V2.md): separarse no ahorra camino si Iria no está; la feria importa a Mara aunque decida mirar la salida al molino. En la bajada, Mara ve a Daro y Elian a Salma: se necesitan para dar el aviso. Control C10–C13: el bulto vuelve al primer cesto antes de explorar, Daro conserva el manejo de las mulas y los dos cierres permanecen. +682 palabras netas.
 - [C14 V2.3](manuscrito/C14_AMPLIADO_V2_3.md): Elian se ocupa de envolver la última jarra mientras Daro lleva la cuenta, como ofreció en C09. Reconoce la balanza de Mara por el remiendo señalado en C11. +308 palabras netas; entrega de Iria, tres jarras por pedido y cierre preservados. Cambio posterior al corte ilustrado de las 11:00.
-- Siguiente trabajo: comprobar los quince cierres con los capítulos contiguos y ampliar la llegada al molino (C13). Ver estados y unidades siguientes en NORMAS_EDITORIALES.md.
+- Comprobados los quince cierres junto al arranque siguiente; [C08 ajustado](manuscrito/C08_CIERRE_V2.md) para eliminar el doble arranque del grupo sin mover la imagen final de las piedras. Siguiente unidad de prosa: ampliar la llegada al molino (C13). Ver estados y unidades siguientes en NORMAS_EDITORIALES.md.
 
 ## Histórico · PDF ilustrado de lectura V1
 
