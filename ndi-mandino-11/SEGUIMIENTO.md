@@ -2,6 +2,8 @@
 
 ## Vigente · El pequeño gran vendedor (título de trabajo)
 
+- Pasada emocional [C05](manuscrito/C05_EMOCION_V2.md), [C06](manuscrito/C06_EMOCION_V3.md) y [C07](manuscrito/C07_EMOCION_V3.md): miedo a que dejen de contar con él, el coste particular para Mara y el momento en que Elian elige una excusa aun siendo consciente de que es injusta. Cierres e ilustración de C05 conservados.
+
 - Pasada emocional C01–C04 verificada: [C02](manuscrito/C02_EMOCION_V3.md), [C03](manuscrito/C03_EMOCION_V3.md) y [C04](manuscrito/C04_EMOCION_V3.md). Alegría compartida, perder el primer cruce por volver a ayudar y dejar a la vista el error. Cierres y decisiones de trama intactos. Continuar por C05–C07.
 
 - [C01 revisión emocional](manuscrito/C01_EMOCION_V3.md): cuando Elian ofrece el trabajo de Mara para ir a la feria, ella no acepta que el pan sustituya a una disculpa. Elian reconoce por qué usó su nombre. Siembra la herida que vuelve en C07 y C09. G1 y cierre intactos; revisar ahora C02–C04 y continuar por todo el libro.
