@@ -1,5 +1,7 @@
 # Cotejo de Mandino V3 · diez enseñanzas y decisiones de transposición
 
+**Decisión vigente:** el director acepta la copia facilitada como referencia editorial de trabajo. El cotejo directo ya hecho de los diez apartados es suficiente para continuar F05; no se requiere buscar otra edición. Lo que sigue documenta el cotejo y su procedencia no verificada en el momento de la lectura.
+
 **Resultado:** cotejo directo de los diez apartados en el PDF de consulta facilitado por el director. La copia contiene publicidad, errores de transcripción y no permite identificar de manera fiable su edición, traducción o autorización. **Contenido contrastado 10/10 en la copia; cotejo de una edición editorial identificada todavía pendiente.** Complementa [Fuentes V2](COTEJO_G1_V2.md); no las sustituye. Se excluyó el contenido publicitario. No se subió el PDF, sus imágenes ni transcripciones al repositorio.
 
 ## Localización y lectura

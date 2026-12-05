@@ -1,6 +1,12 @@
 # Seguimiento
 
-## Vigente · primer borrador completo, 15 capítulos
+## Vigente · revisión del borrador retomada
+
+- **Fuente de trabajo aceptada por el director.** La copia que facilitó y ya se leyó vale para el [cotejo de las diez enseñanzas](fuentes/COTEJO_MANDINO_V3.md). No hace falta identificar otra edición. Esta decisión no certifica el ISBN ni autoriza reproducir material de la fuente.
+- **Primera pasada F05:** [C02](manuscrito/C02_REV_F05_V1.md) y [C14](manuscrito/C14_REV_F05_V1.md) enlazan la necesidad de Iria con el coste del retraso; [C08](manuscrito/C08_REV_F05_V1.md) aclara el traslado del bulto. Son candidatos de trabajo, con los originales conservados. [Control y siguiente bloque](editorial/REVISION_F05_TRAMO_CONTINUIDAD_V1.md).
+- El primer borrador conserva sus quince capítulos. Sigue pendiente completar la lectura integral y solicitar **G2**; no se ha aprobado ni abierto producción de arte o maquetación definitiva.
+
+## Histórico · cierre del primer borrador, 15 capítulos
 
 - [C14 V1, La entrega](manuscrito/C14_V1.md) y [C15 V1, Una mesa más grande](manuscrito/C15_V1.md) terminan la historia: se resuelven los encargos, el retraso tiene coste y el regreso deja un gesto de gratitud y de oportunidad compartida.
 - [Revisión C14–C15, acto III y salida del borrador](editorial/REVISION_CIERRE_F04_V1.md). Control por escena y capítulo, por acto y antes de avanzar de fase. El recuento de los 15 capítulos es **13.819 palabras con encabezados**, por debajo de la hipótesis inicial. No es una previsión de páginas ni se rellenará por cifra.
