@@ -1,6 +1,6 @@
 # Evolución editorial · El pequeño gran vendedor
 
-Este registro responde a tres preguntas: qué cambió en cada versión, qué mejoró y qué falta para poder decir «Destaca». La [versión de lectura actual, V5.12](../lectura/LECTURA_AMPLIADA_V5_12.pdf), tiene 122 páginas A5: 116 de lectura base y seis del cuaderno. El [seguimiento operativo](../SEGUIMIENTO.md) indica qué revisar después.
+Este registro responde a tres preguntas: qué cambió en cada versión, qué mejoró y qué falta para poder decir «Destaca». La [versión de lectura actual, V5.13](../lectura/LECTURA_AMPLIADA_V5_13.pdf), tiene 122 páginas A5: 116 de lectura base y seis del cuaderno. El [seguimiento operativo](../SEGUIMIENTO.md) indica qué revisar después.
 
 ## De dónde salen los criterios
 
@@ -26,6 +26,7 @@ Este registro responde a tres preguntas: qué cambió en cada versión, qué mej
 | [V5.10](REVISION_VOZ_ARRANQUE_V5_10.md) | C01–C03; se cambia la prueba de C02 | Las manos de Elian y el hueco que Daro reserva prueban que el recuento funciona sin que se expliquen dos veces. | Voz y ritmo **3→4** en la escena; agencia y continuidad **3→3**. |
 | [V5.11](REVISION_EDITORIAL_C04_C06_V5_11.md) | C04–C06; cambia el refugio de C05 | Las manos ocupadas, la manta sin abrir y la vacilación con el pan hacen legible la renuncia de Elian sin explicarla. El cordero sigue siendo el mismo animal. | Voz y subtexto **3→4** en la escena; agencia y ritmo del bloque **3→3**. |
 | [V5.12](INTEGRACION_CUADERNO_V5_12.md) | Seis páginas después del relato | Tres retos ilustrados, pistas opcionales y soluciones; páginas 1–116 conservadas. | Integración y verificación de diseño de lectura; sin nuevas notas literarias. |
+| [V5.13](REVISION_EDITORIAL_C07_C09_V5_13.md) | C07–C09; cambia C08 | La espera y el cordel hacen visible lo que le cuesta a Elian reconocer el hallazgo de Mara; concederle el mérito no cancela lo del aljibe. | Voz y subtexto **3→4** en la escena; agencia y causalidad **3→3**. |
 
 ## Cotejo directo con el original
 
@@ -42,4 +43,4 @@ Este registro responde a tres preguntas: qué cambió en cada versión, qué mej
 | Exactitud, originalidad y corrección | La continuidad se ha cotejado en tramos intervenidos. | Auditoría de hechos, hoja de estilo y pasada de corrección completa. Cotejo estilístico integral y derechos: **NE** en este corte; no equivale a aprobación. |
 | Arte, composición y producción | Última nota publicada: composición de lectura **3**; preparación de imprenta **2**. V5.7 conserva las 23 colocaciones de arte y los cinco juegos a sangre en la prueba de lectura. | Auditar coherencia de las edades, legibilidad de imágenes y juegos, índice y preliminares, resolución nativa, sangrado real y cubierta. Una maqueta de lectura no es una prueba de imprenta. |
 
-**Próxima revisión:** revisar C07–C09, proteger la intensidad de la ruptura y la disculpa sin glosarlas, y verificar los cierres. Actualizar esta misma tabla al guardar cada corte verificado. No hay un «Destaca» global concedido ni se cambia el estado de los gates.
+**Próxima revisión:** revisar C10–C12 como bloque, sin repetir lo ya resuelto sobre la moneda, la tablilla o la señal. Actualizar esta misma tabla al guardar cada corte verificado. No hay un «Destaca» global concedido ni se cambia el estado de los gates.

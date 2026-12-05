@@ -1,3 +1,8 @@
+## Lectura V5.13: reconocer el mérito sin glosa
+
+- [PDF verificado](lectura/LECTURA_AMPLIADA_V5_13.pdf#page=67) · [razón, pasajes y regresión](editorial/REVISION_EDITORIAL_C07_C09_V5_13.md). C07–C09 revisados; solo se editó C08. No se reabre el aljibe, no se acelera el perdón y se conservan el final y el cuaderno ilustrado.
+- Tanda 19:35 completada. Próxima a las 20:05, hora peninsular: revisión C10–C12 sin repetir mejoras anteriores. El audiolibro con la voz C · Santa se produce desde V5.12, la edición solicitada.
+
 ## Audiolibro: nuevas muestras con música original
 
 - [Muestras A, B y C con el título hablado](audiolibro/muestras-v2/README.md). Interludio de 4,5 s, entrada y despedida musicales; sonoridad igualada. En pausa hasta que el director escoja voz. Novela y PDF sin cambios.
