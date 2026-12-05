@@ -5,6 +5,123 @@
   "total": 17,
   "pistas": [
     {
+      "id": "C01",
+      "titulo": "Más allá de la puerta",
+      "fuente_SHA256": "49767bc87fc9783043057ff7992541875134f68fe45dd35977e5f0e836d989c5",
+      "voz": "em_santa",
+      "segundos": 724.54,
+      "palabras": 2043,
+      "locuciones": 157,
+      "Pico_dBTP": -3.7,
+      "solo_musica": [
+        [
+          "entrada",
+          0,
+          3.2
+        ],
+        [
+          "después del título",
+          5.1,
+          7.15
+        ],
+        [
+          "cambio de escena",
+          170.62,
+          173.92
+        ],
+        [
+          "cambio de escena",
+          405.76,
+          409.06
+        ],
+        [
+          "cambio de escena",
+          627.66,
+          630.96
+        ],
+        [
+          "salida",
+          720.68,
+          724.48
+        ]
+      ],
+      "bytes": 5796609,
+      "sha256": "15eee69f5e38edadc947aca1a035539ef5241e14741b67c77375c10d85a0b3cc"
+    },
+    {
+      "id": "C03",
+      "titulo": "Dos manos para un cesto",
+      "fuente_SHA256": "21e74e42a5538474797c349fd3c89979c6d707255988ae0070cc413bda0d9fa9",
+      "voz": "em_santa",
+      "segundos": 574.97,
+      "palabras": 1771,
+      "locuciones": 81,
+      "Pico_dBTP": -4.6,
+      "solo_musica": [
+        [
+          "entrada",
+          0,
+          2.2
+        ],
+        [
+          "cambio de escena",
+          103.63,
+          106.93
+        ],
+        [
+          "cambio de escena",
+          249.97,
+          253.27
+        ],
+        [
+          "cambio de escena",
+          471.07,
+          474.37
+        ],
+        [
+          "salida",
+          571.1,
+          574.9
+        ]
+      ],
+      "bytes": 4600065,
+      "sha256": "127f0ab1ef0846c5a663de1a5fb277acd18518c26a675d7d7a2edeea6d7b3976"
+    },
+    {
+      "id": "C05",
+      "titulo": "Lo que otros no ven",
+      "fuente_SHA256": "ded98c818ffcd3c70c16a88e5283df416efbf98eb88cef914f8744890f947191",
+      "voz": "em_santa",
+      "segundos": 560.83,
+      "palabras": 1714,
+      "locuciones": 76,
+      "Pico_dBTP": -4.8,
+      "solo_musica": [
+        [
+          "entrada",
+          0,
+          2.2
+        ],
+        [
+          "cambio de escena",
+          115.4,
+          118.7
+        ],
+        [
+          "cambio de escena",
+          252.74,
+          256.04
+        ],
+        [
+          "salida",
+          556.97,
+          560.77
+        ]
+      ],
+      "bytes": 4486973,
+      "sha256": "fc8fb611b98f6977f3bdf7cb2f83bac50cd2ac1f2b763b7c990093ac05268154"
+    },
+    {
       "id": "C07",
       "titulo": "Una palabra de más",
       "fuente_SHA256": "f8662e8723b955a5e19e4061f5d9d9844e5a2876c6e860f03c9dff684d6ae255",
@@ -144,6 +261,113 @@
       ],
       "bytes": 3108039,
       "sha256": "dcafa82265d23d16f9819de848f349ebe04b210b9de68fe468b25783fe3a79fa"
+    },
+    {
+      "id": "C12",
+      "titulo": "El primer paso",
+      "fuente_SHA256": "2549c5e92c84dbdbead4096203547b8d38b6ba8f53b8aaac3365e05e16a4064b",
+      "voz": "em_santa",
+      "segundos": 312.96,
+      "palabras": 955,
+      "locuciones": 36,
+      "Pico_dBTP": -5,
+      "solo_musica": [
+        [
+          "entrada",
+          0,
+          2.2
+        ],
+        [
+          "cambio de escena",
+          58.3,
+          61.6
+        ],
+        [
+          "cambio de escena",
+          198.69,
+          201.99
+        ],
+        [
+          "salida",
+          309.09,
+          312.89
+        ]
+      ],
+      "bytes": 2503993,
+      "sha256": "060ebbe37f62c238c4c3c447f739386062a0160286630ef761961f9d8015f207"
+    },
+    {
+      "id": "C13",
+      "titulo": "Cuando no sabes qué elegir",
+      "fuente_SHA256": "8e7ce3c9caf8b2e8d60e58179a1c4fc02d3928637dbd91c54adb1c01098969a0",
+      "voz": "em_santa",
+      "segundos": 649.18,
+      "palabras": 1983,
+      "locuciones": 85,
+      "Pico_dBTP": -4.8,
+      "solo_musica": [
+        [
+          "entrada",
+          0,
+          2.2
+        ],
+        [
+          "cambio de escena",
+          89.09,
+          92.39
+        ],
+        [
+          "cambio de escena",
+          493.18,
+          496.48
+        ],
+        [
+          "cambio de escena",
+          568.04,
+          571.34
+        ],
+        [
+          "salida",
+          645.32,
+          649.12
+        ]
+      ],
+      "bytes": 5193734,
+      "sha256": "01e70e769d98c110764590f3d9803317ea6da7885c35d21a6ba9069e63b58d08"
+    },
+    {
+      "id": "C15",
+      "titulo": "Una mesa más grande",
+      "fuente_SHA256": "c30cad45561f85f4992c9537332c4498d813405be53b3857daa56baf1e96d792",
+      "voz": "em_santa",
+      "segundos": 603.26,
+      "palabras": 1870,
+      "locuciones": 86,
+      "Pico_dBTP": -4.5,
+      "solo_musica": [
+        [
+          "entrada",
+          0,
+          2.2
+        ],
+        [
+          "cambio de escena",
+          166.44,
+          169.74
+        ],
+        [
+          "cambio de escena",
+          482.1,
+          485.4
+        ],
+        [
+          "salida",
+          599.41,
+          603.21
+        ]
+      ],
+      "bytes": 4826431,
+      "sha256": "cde4c6cab48e65cfe7bd12798fd274dc694c654255b97f9882963403888ffa08"
     }
   ]
 }

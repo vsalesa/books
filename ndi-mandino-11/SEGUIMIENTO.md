@@ -1,3 +1,7 @@
+## Audiolibro Santa: 10 capítulos verificados
+
+- [Índice y descargas](audiolibro/produccion-v1/ESCUCHAR.md). Ya se puede escuchar el comienzo (C01) con el título hablado. Pendientes: C02, C04, C06, C09, C14 y las dos pistas del cuaderno. La narración se conserva en V5.12.
+
 ## Lectura V5.14: el cruce sin saltos de continuidad
 
 - [PDF verificado](lectura/LECTURA_AMPLIADA_V5_14.pdf#page=89) · [balance y criterios](editorial/REVISION_EDITORIAL_C10_C12_V5_14.md). C10–C12 revisados; solo se aclaran el cesto de Mara y la continuidad de la tablilla en C12. Cierre y cuaderno intactos. Son 122 páginas.
