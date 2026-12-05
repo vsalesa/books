@@ -29,6 +29,21 @@ La hora marca el inicio de la tanda. Cada hito se considera hecho solo con evide
 
 Usar un nombre versionado por apertura en `ilustraciones/aperturas/`. Los juegos pueden dibujarse o componerse sobre el PDF con ilustración y rotulación editorial separadas: no delegar a un generador la ortografía, el número de fichas o las soluciones. Verificar cada PNG, posición **y** los totales en el PDF; una ficha de arte no cuenta como imagen hecha. Cuando una tanda termina un grupo visual, añadir al seguimiento qué capítulos ya tienen archivo y qué falta. Priorizar piezas que falten antes que reintentar por estilo una pieza que ya se lee.
 
+### Secuencia de producción y cifras acumuladas esperadas
+
+| Tanda (Madrid) | Entrega concreta de la tanda | Comprobación antes del commit | Total objetivo al cerrar |
+|---|---|---|---|
+| 09:30 | Revisar C01–C03. Recuperar la imagen de C01 sin el texto de la página piloto; producir C02 y C03. Lámina 1: marcas del taller. | 3 aperturas distintas; la lámina presenta mano 3/3 y sol 3/2 sin dar la respuesta. | 3 aperturas, 1 juego. |
+| 10:00 | Revisar C04–C06 y cierre del acto I. Producir aperturas C04, C05 y C06. Reutilizar la viñeta interior de los árboles. Lámina 2: vistas de los árboles. | En el juego se reconoce el tronco partido en ambas vistas; contrastar que apertura y viñeta de C05 no son la misma imagen. | 6 aperturas, 2 juegos, 1 viñeta interior asignada. |
+| 10:30 | Revisar C07–C09. Producir aperturas C07, C08 y C09. Reutilizar el cuenco V3 como viñeta intercalada. Lámina 3: el ensayo del cuenco. | C08 no anticipa el arreglo en su apertura; las tres opciones de cambio se distinguen en la lámina. | 9 aperturas, 3 juegos, 2 viñetas asignadas. |
+| 11:00 | Revisar C10–C12 y cierre del acto II. Producir aperturas C10, C11 y C12. Lámina 4: croquis de las dos rutas. | Dos caminos distintos con sus comprobaciones, sin que ninguno parezca verificado de antemano. | 12 aperturas, 4 juegos, 2 viñetas asignadas. |
+| 11:30 | Revisar C13–C15 y cierre del acto III. Producir aperturas C13, C14 y C15. Reutilizar la entrega de C14 como viñeta interior. Lámina 5: registro de encargos. | Tres estados distintos en el juego; la viñeta de C14 queda después de la entrega escrita y no repite la apertura. | 15 aperturas, 5 juegos, 3 viñetas asignadas. |
+| 12:00 | Cotejar los 15 capítulos seleccionados y montar el cuerpo A5, las cinco láminas y la hoja de soluciones. Recuperar primero cualquier pieza faltante. | Manifiesto con orden, procedencia de capítulos, archivos de imagen, anclas de viñetas y ubicación de juegos. Montaje editable o reproducible; sin contenido fuente protegido. | Primer PDF local con inventario de los 23 elementos visuales. |
+| 12:30 | Revisar el PDF de extremo a extremo y subir la versión que pase. | Medir A5; comprobar 15 aperturas únicas, 3 viñetas, 5 juegos, soluciones separadas del último capítulo, texto legible y ningún recorte; verificar el PDF descargado desde GitHub. | Objetivo: PDF A5 de borrador en GitHub antes de las 13:00. |
+| 13:00 | Punto de entrega y, si hizo falta, recuperación de un fallo de montaje. | Enlace al PDF y commit comprobados; comunicar qué resultó y qué no. No confundir la prueba con aprobar G2 o GA. | PDF completo o estado parcial con recuento real y detalle de lo que falta. |
+
+Separar, cuando haya trabajo completo para ello, **commit editorial**, **commit de imágenes/lámina** y **commit de montaje o verificación**. Un solo commit puede cerrar unidades estrechamente relacionadas. El seguimiento recoge cada resultado comprobado y el paso siguiente; si una tarea se retrasa, pasar la parte editorial que no dependa de ella y recuperar después la pieza concreta.
+
 ## Registro que se completa por tanda
 
 Añadir a [Seguimiento](../SEGUIMIENTO.md) una línea por resultado: **hora · IDs terminados · enlace al commit o archivo verificado · pendiente y próxima acción**. Para una corrección, conservar la V1 y confirmar la línea antes/después, el final de escena, y las dependencias afectadas. Para una decisión de conservar, indicar la escena y por qué ya funciona. No reetiquetar como terminado lo pendiente. Si hay desvío, explicarlo y recuperar primero el hito bloqueante; si quedan defectos críticos o mayores, no solicitar G2. La fuente de trabajo ya fue aceptada: no reabrir el cotejo bibliográfico.
