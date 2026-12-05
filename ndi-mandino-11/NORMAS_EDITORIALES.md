@@ -42,7 +42,8 @@ Vigentes para `ndi-mandino-11`. [Seguimiento](SEGUIMIENTO.md) · [Plan maestro y
 - [x] C14: la feria ya cierra y Elian tiene que elegir entre atender al mercader que por fin le pregunta a él o buscar a Iria para contar su error. Se queda sin la entrega que había imaginado; vuelve a tiempo de servir de otra forma.
 - [x] Arco de Mara: está dispuesta a irse sin balanza antes que gastar el dinero del arreglo. Elian no le presta una moneda para salvarle la decisión. Coste y pago de C14 confirmados en C15 sin reabrir el final.
 - [x] C05: refugiarse del aire requeriría quitar sitio a otro muchacho y su cordero. Elian no convierte el favor en un trueque. Se va al recodo sin techo; C06 continúa esa noche.
-- [ ] Siguiente unidad de prosa: ampliar el tramo intermedio con una obligación diferente de entregar cargas o encontrar rutas, y comprobar sus consecuencias en el arco completo.
+- [x] C10: nueva tentación comercial. La necesidad de la compradora es real y Elian podría cobrar más; rechaza vender algo ya prometido. Se preserva la primera venta propia en C15.
+- [ ] Siguiente unidad: ampliar consecuencias de los encargos para alguien que no sea Elian. Verificar los ecos con el último capítulo. No fabricar extensión con la galería o los juegos.
 - [x] Revisar las 15 aperturas y 3 viñetas. C09, C12 y C14 tienen candidatas centradas en los niños; quedan anotadas mejoras opcionales de foco en C07 y C08.
 - [x] Convertir los cinco juegos en láminas autónomas y comprobar las soluciones contra cada imagen sin usar el capítulo. La prueba A5 mantiene las soluciones separadas.
 - [ ] Solo tras nuevas secuencias y controles, montar un corte actualizado; comprobar cierres, páginas reales, lectura A5 e ilustraciones. Mantener G2 y GA sin aprobar hasta revisión del director.

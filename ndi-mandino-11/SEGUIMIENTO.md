@@ -2,6 +2,8 @@
 
 ## Vigente · El pequeño gran vendedor (título de trabajo)
 
+- [C10 V3, la venta que no debía hacer](manuscrito/C10_LA_OFERTA_V3.md): le ofrecen más dinero y una compradora necesita una jarra para llevar leche. Elian no vende una encargada, aunque podría cerrar su primera venta y el perjudicado no esté delante. El molino sigue pendiente y la carga no cambia. 729 palabras de escena que anticipa el mercado de C14 y contrasta con su primera venta propia en C15. Posterior al PDF de 102 páginas.
+
 - **[PDF vigente: segunda pasada en curso, 102 páginas A5](lectura/LECTURA_AMPLIADA_V2.pdf)** · 23.951 palabras de prosa, 15 capítulos, ocho aperturas V2, tres viñetas y cinco retos nuevos. Añade 2.704 palabras frente al corte de 93 páginas. [Fuentes y control del corte](lectura/MANIFIESTO_AMPLIADO_V2.md). La galería de personajes sigue como guía independiente y no se usa para contar páginas del libro. La meta de 180 sigue abierta.
 
 - [Guía ilustrada del reparto](ilustraciones/GUIA_DE_PERSONAJES.md): cinco retratos, función, continuidad y secundarios. Guardadas [cuatro aperturas revisadas](ilustraciones/LISTA_REVISION_IMAGENES.md), C04, C06, C07 y C08, para que cuando se ilustren personajes el foco corresponda a Elian o Mara. Los adultos necesarios conservan su papel. Los retratos y las aperturas se guardan como candidatas, no aprobación GA.
