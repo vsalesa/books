@@ -45,6 +45,8 @@ Este registro responde a tres preguntas: qué cambió en cada versión, qué mej
 
 - [Molino, feria y cierre C13–C15](PASADA_LINEA_C13_C15_V5_16.md): dos escenas interiores afinadas, C15 íntegro. Pasada de línea 15/15, pendiente dictamen transversal. El gráfico del corte C01–C12 preserva el estado al que corresponde.
 
+- [Lectura corrida C11–C13](LECTURA_CORRIDA_C11_C13_V5_16.md): tres recortes con regresión; mantiene las decisiones y el 3 de conjunto.
+
 ## Cotejo directo con el original
 
 [Informe de cotejo Mandino → V5.7](COTEJO_DIRECTO_MANDINO_V5_7.md): se reabrió el PDF entregado por Víctor, con páginas de visor y escenas concretas. Nueve enseñanzas suficientemente dramatizadas; una parcial (emociones y cambio de mirada). Se anotan diferencias de arquitectura y dos mejoras de prosa. En V5.9, [el contraste aljibe/señal](REVISION_EDITORIAL_C12_V5_9.md) aporta evidencia suficiente del matiz antes parcial de M06 en ese hilo. Sin nueva calificación global.

@@ -1,3 +1,8 @@
+## V5.16 candidata: ritmo C11–C13
+
+- [Lectura corrida y correcciones](editorial/LECTURA_CORRIDA_C11_C13_V5_16.md). Se aligeran la ruta, el recuento y la primera oferta del molino. Mantener para el siguiente cotejo las fuentes C11 V4.2, C12 V3.5 y C13 V4.4. C15 intacto; no se concede 4 global.
+- Siguiente: comprobación transversal de la tensión y viabilidad de maquetar V5.16 sin sustituir el PDF vigente hasta verificarlo.
+
 ## Vídeo: primer capítulo completo, Santa
 
 - [Reel C01 de 16:02, fuentes e ilustraciones](video/reels/c01-completo/README.md): 27 planos, ocho ilustraciones distintas (cuatro nuevas), audio H corregido íntegro y subtítulos. MP4 íntegro entregado en ChatGPT y archivado de forma reconstruible en GitHub. Sin publicación en Facebook.
