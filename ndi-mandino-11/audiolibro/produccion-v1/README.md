@@ -5,7 +5,7 @@
 - Quince pistas de relato (`C01`–`C15`). Título del libro hablado en la primera, número y nombre de capítulo al entrar en todas. Sin dramatización ni diálogo añadido.
 - Música original de cuerdas pulsadas y motivo de aire: baja bajo la voz y respira sola al entrar, entre escenas y al salir. No se lee encima de las pausas marcadas.
 - `Q16` adapta al oído los tres retos nuevos del [cuaderno](../../cuaderno/PISTAS_DEL_VIAJE_V1.md); `Q17` tiene solo el solucionario. Los cinco retos visuales anteriores remiten al PDF porque dependen de ver la lámina. No se anuncian soluciones dentro de la novela.
-- **Estado de este corte:** dos capítulos verificados y guardados en GitHub. Todavía no es un audiolibro completo. [Índice de descarga](ESCUCHAR.md).
+- **Estado de este corte:** 4 capítulos verificados y guardados en GitHub. Todavía no es un audiolibro completo. [Índice de descarga](ESCUCHAR.md).
 
 ## Reproducción del montaje
 

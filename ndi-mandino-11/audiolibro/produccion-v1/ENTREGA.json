@@ -39,6 +39,40 @@
       "sha256": "156818063661368abd5992ff77e5eef08984ceefd22cc165c95aa9399c9c6a50"
     },
     {
+      "id": "C08",
+      "titulo": "La demostración del siglo",
+      "fuente_SHA256": "233a3541e8335354d8288663366d62e9270fcf56bbb9b49ad7237ec547db418e",
+      "voz": "em_santa",
+      "segundos": 355.7,
+      "palabras": 1071,
+      "locuciones": 53,
+      "Pico_dBTP": -4.3,
+      "solo_musica": [
+        [
+          "entrada",
+          0,
+          2.2
+        ],
+        [
+          "cambio de escena",
+          89.95,
+          93.25
+        ],
+        [
+          "cambio de escena",
+          208.39,
+          211.69
+        ],
+        [
+          "salida",
+          351.85,
+          355.65
+        ]
+      ],
+      "bytes": 2845956,
+      "sha256": "6bc8320eaad37c4d0dfc2860c8e39a01fb4d37aebac175569de8ea9c65ac38ea"
+    },
+    {
       "id": "C10",
       "titulo": "El dibujo que todos entendían",
       "fuente_SHA256": "33b5e4f23417e7fdf8d55c5b8d8f5c9d9ce2e2fc446f415604f28338e6edf3d4",
@@ -76,6 +110,40 @@
       ],
       "bytes": 3447689,
       "sha256": "a4736983b7e9aeec2878cd9b4e013376a286a81176865ed96316af40dfbfda21"
+    },
+    {
+      "id": "C11",
+      "titulo": "Antes de que cierre la feria",
+      "fuente_SHA256": "8a0632ace6f6619dd83442d1fa271912235e17a7ea0e4befbc8b25bb2dfd60fb",
+      "voz": "em_santa",
+      "segundos": 388.46,
+      "palabras": 1169,
+      "locuciones": 51,
+      "Pico_dBTP": -3.9,
+      "solo_musica": [
+        [
+          "entrada",
+          0,
+          2.2
+        ],
+        [
+          "cambio de escena",
+          68.71,
+          72.01
+        ],
+        [
+          "cambio de escena",
+          324.61,
+          327.91
+        ],
+        [
+          "salida",
+          384.59,
+          388.39
+        ]
+      ],
+      "bytes": 3108039,
+      "sha256": "dcafa82265d23d16f9819de848f349ebe04b210b9de68fe468b25783fe3a79fa"
     }
   ]
 }
