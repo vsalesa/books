@@ -1,0 +1,107 @@
+[
+  {
+    "audio": "A_Pausa_actual.mp3",
+    "nombre": "A · Pausa actual",
+    "palabras_del_pasaje": 191,
+    "termina_titulo": 5.099,
+    "termina_titulo_capitulo": 9.474,
+    "comienza_texto": 10.474,
+    "duracion": 78.82,
+    "gaps": [
+      [
+        "entrada",
+        0,
+        3.2
+      ],
+      [
+        "después del título del libro",
+        5.099,
+        7.149
+      ],
+      [
+        "después del título del capítulo",
+        9.474,
+        10.474
+      ],
+      [
+        "salida de muestra",
+        74.95,
+        78.75
+      ]
+    ],
+    "LUFS": -21.4,
+    "dBTP": -3.6,
+    "sha256": "e76d7f8fecf828ffaf366c00e490d019a5b25199f5bc05a77f270e9c6e61ff20",
+    "bytes": 1103870
+  },
+  {
+    "audio": "B_Pausa_mas_amplia.mp3",
+    "nombre": "B · Pausa más amplia",
+    "palabras_del_pasaje": 191,
+    "termina_titulo": 5.099,
+    "termina_titulo_capitulo": 11.424,
+    "comienza_texto": 14.424,
+    "duracion": 82.75,
+    "gaps": [
+      [
+        "entrada",
+        0,
+        3.2
+      ],
+      [
+        "después del título del libro",
+        5.099,
+        9.099
+      ],
+      [
+        "después del título del capítulo",
+        11.424,
+        14.424
+      ],
+      [
+        "salida de muestra",
+        78.9,
+        82.7
+      ]
+    ],
+    "LUFS": -21.2,
+    "dBTP": -3.4,
+    "sha256": "e72b8339cda20feede601059de1da208669a25d659f333ef12a3ab7883bc8546",
+    "bytes": 1158979
+  },
+  {
+    "audio": "C_Pausa_y_entonacion.mp3",
+    "nombre": "C · Pausa y entonación",
+    "palabras_del_pasaje": 191,
+    "termina_titulo": 5.099,
+    "termina_titulo_capitulo": 11.424,
+    "comienza_texto": 14.424,
+    "duracion": 90.38,
+    "gaps": [
+      [
+        "entrada",
+        0,
+        3.2
+      ],
+      [
+        "después del título del libro",
+        5.099,
+        9.099
+      ],
+      [
+        "después del título del capítulo",
+        11.424,
+        14.424
+      ],
+      [
+        "salida de muestra",
+        86.525,
+        90.325
+      ]
+    ],
+    "LUFS": -21.3,
+    "dBTP": -3.6,
+    "sha256": "b574744d514155fbc31f2c377461c2d7af155ddb1654fd2c7900ff63d5dd97c6",
+    "bytes": 1265829
+  }
+]

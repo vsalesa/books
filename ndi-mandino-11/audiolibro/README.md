@@ -1,5 +1,7 @@
 # Audiolibro de El pequeño gran vendedor
 
+[Comparar las aperturas con pausas y entonación](direccion-v1/README.md), sin cambiar la edición completa.
+
 [Escuchar o descargar el audiolibro completo: 15 capítulos, juegos y soluciones](produccion-v1/ESCUCHAR.md).
 
 [Abrir las muestras actuales con título y música](muestras-v2/README.md). Debajo se conservan las primeras pruebas sin música.

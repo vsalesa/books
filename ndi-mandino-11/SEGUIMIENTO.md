@@ -1,3 +1,7 @@
+## Audiolibro: prueba de dirección A/B/C
+
+- [Muestras verificadas](audiolibro/direccion-v1/README.md). El director señaló el salto entre título y texto y la entonación plana. A conserva el espacio original; B lo amplía; C añade puntuación e intención. Pendiente elegir qué aplicar al audiolibro ya entregado.
+
 ## Audiolibro completo: Santa, V5.12
 
 - [Escuchar o descargar](audiolibro/produccion-v1/ESCUCHAR.md). Los 15 capítulos y las dos pistas del cuaderno están subidos y verificados. Duración del relato: 2:32:56; con extras: 2:37:26. Título locutado, música original y pausas sin voz. No se toca la lectura V5.14 ni se publica en plataformas.
