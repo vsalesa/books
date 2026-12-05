@@ -2,7 +2,9 @@
 
 **Muestra editorial para revisar.** Vídeo vertical de 30 segundos, en español, sin publicación en YouTube, Instagram ni otras redes. El audiolibro y el manuscrito no se sustituyen.
 
-[Ver o descargar el MP4](./C01_SHORT_SANTA_V1.mp4) · [Audiolibro completo](https://vsalesa.github.io/books/audiolibros/h.html)
+**Versión revisada:** [ver o descargar el MP4 V2](./v2/C01_SHORT_SANTA_V2.mp4) · [versión anterior](./C01_SHORT_SANTA_V1.mp4). En la voz y los subtítulos se usa «Lo que quería era salir de ella y descubrir qué había más allá».
+
+[Control y archivos de la V2](./v2/README.md) · [Audiolibro completo](https://vsalesa.github.io/books/audiolibros/h.html)
 
 | Plano | Imagen nueva | Movimiento |
 |---|---|---|
