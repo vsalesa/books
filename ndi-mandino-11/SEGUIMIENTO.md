@@ -1,3 +1,9 @@
+## Revisión de cierres en la siguiente lectura
+
+- Revisados los remates de los quince capítulos y dónde interfieren las láminas. Correcciones de manuscrito en [C02](manuscrito/C02_LAS_BOLSAS_V5_1.md), [C09](manuscrito/C09_CONSECUENCIA_V5.md), [C14](manuscrito/C14_DECISION_V5_3.md) y [C15](manuscrito/C15_EMOCION_V5.md).
+- C02 la visita del sobrino queda antes de la imagen de la puerta, no después. C09 una escena añadida comparte el último trago sin dar por resuelto el conflicto; conserva la luz que alcanza a ambos como final de capítulo. C14 separar entrega, balanza y regreso de la clienta. C15 rematar la venta con el niño llevando la jarra por sí mismo y ajustar la retrospectiva antes del mapa final.
+- Los juegos se revisan aparte antes del montaje definitivo: cada uno debe exigir varios pasos necesarios visibles en el arte. Pasan de después del cierre a una pausa intermedia; las soluciones permanecen en el cuaderno separado. Último PDF publicado de lectura: V4 hasta que se termine de verificar la nueva edición. No cambia ninguna aprobación.
+
 ## Lectura ampliada V4 y juegos de astucia
 
 - [PDF A5 V4](lectura/LECTURA_AMPLIADA_V4.pdf) verificado: 114 páginas, 27.531 palabras, quince capítulos. Conserva V3; todavía faltan 66 páginas para la meta. [Fuentes y control de V4](lectura/MANIFIESTO_AMPLIADO_V4.md).
