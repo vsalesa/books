@@ -2,6 +2,8 @@
 
 ## Vigente · El pequeño gran vendedor (título de trabajo)
 
+- Pasada de voz [C07.1](manuscrito/C07_EMOCION_V3_1.md), [C08](manuscrito/C08_EMOCION_V3.md), [C09](manuscrito/C09_EMOCION_V3.md), [C10](manuscrito/C10_EMOCION_V2.md): la emoción sale de lo que Elian dice, corta o no se atreve a decir. La disculpa no borra la herida; el humor no sustituye al perdón. Finales y bulto verificados. Siguiente unidad C11–C13.
+
 - Pasada emocional [C05](manuscrito/C05_EMOCION_V2.md), [C06](manuscrito/C06_EMOCION_V3.md) y [C07](manuscrito/C07_EMOCION_V3.md): miedo a que dejen de contar con él, el coste particular para Mara y el momento en que Elian elige una excusa aun siendo consciente de que es injusta. Cierres e ilustración de C05 conservados.
 
 - Pasada emocional C01–C04 verificada: [C02](manuscrito/C02_EMOCION_V3.md), [C03](manuscrito/C03_EMOCION_V3.md) y [C04](manuscrito/C04_EMOCION_V3.md). Alegría compartida, perder el primer cruce por volver a ayudar y dejar a la vista el error. Cierres y decisiones de trama intactos. Continuar por C05–C07.
