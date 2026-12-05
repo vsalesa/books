@@ -8,6 +8,10 @@
 - **Primera pasada F05:** [C02](manuscrito/C02_REV_F05_V1.md) y [C14](manuscrito/C14_REV_F05_V1.md) enlazan la necesidad de Iria con el coste del retraso; [C08](manuscrito/C08_REV_F05_V1.md) aclara el traslado del bulto. Son candidatos de trabajo, con los originales conservados. [Control y siguiente bloque](editorial/REVISION_F05_TRAMO_CONTINUIDAD_V1.md).
 - El primer borrador conserva sus quince capítulos. Sigue pendiente completar la lectura integral y solicitar **G2**; no se ha aprobado ni abierto producción de arte o maquetación definitiva.
 
+### Tandas del 5 de diciembre
+
+- **09:30 · H01–H03 y primer tramo visual cerrados.** [Control por escena y capítulos](editorial/F05_B01_C01_C03_V1.md), commit editorial `e1c1b80`. [Aperturas C01–C03](ilustraciones/aperturas/INVENTARIO.md): 3/15. [Lámina 1](cuaderno/J01_FALTA_UNO_V1.svg): 1/5; signos y cifras comprobados. No se ha montado el PDF. Próxima tanda: C04–C06, cierre del acto I, segunda lámina y control de la viñeta C05.
+
 ## Histórico · cierre del primer borrador, 15 capítulos
 
 - [C14 V1, La entrega](manuscrito/C14_V1.md) y [C15 V1, Una mesa más grande](manuscrito/C15_V1.md) terminan la historia: se resuelven los encargos, el retraso tiene coste y el regreso deja un gesto de gratitud y de oportunidad compartida.

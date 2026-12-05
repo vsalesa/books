@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="584" viewBox="0 0 520 584" role="img" aria-labelledby="tit desc">
+<title id="tit">El cuaderno de Elian: Falta uno</title>
+<desc id="desc">En el banco del taller, un fragmento con una mano y otro con un sol acompañan dos filas de marcas. Mano: tres anotados, tres atados. Sol: tres anotados, dos atados.</desc>
+<style>text{font-family:DejaVu Sans,sans-serif;fill:#282828}.label{font-size:14px}.copy{font-size:17px}.num{font-size:20px;font-weight:bold}.tally{stroke:#3e3a34;stroke-width:3;stroke-linecap:round;fill:none}.wood{stroke:#88837e;stroke-width:1;opacity:.23;fill:none}</style>
+<rect x="18" y="13" width="484" height="556" rx="14" fill="#faf8f3" stroke="#bbb5a9"/>
+<text x="42" y="48" class="label" font-weight="bold">EL CUADERNO DE ELIAN · JUEGO OPCIONAL</text>
+<text x="42" y="92" font-size="35" font-weight="bold">Falta uno</text>
+<text x="42" y="124" class="copy">Mira las marcas que Daro ha dejado en el banco.</text>
+<rect x="42" y="151" width="436" height="233" rx="10" fill="#e0dad0" stroke="#b3aa9a"/>
+<path class="wood" d="M43 167 Q199 150 476 168 M43 179 Q253 166 476 184 M44 250 Q250 237 476 249 M44 275 Q249 267 475 282 M44 348 Q300 334 475 349 M47 363 Q312 352 472 366"/>
+<rect x="61" y="176" width="398" height="183" rx="5" fill="#efebe3" stroke="#78736d" stroke-width="2"/>
+<path d="M76 222 H444 M76 287 H444" fill="none" stroke="#aaa49b"/>
+<text x="177" y="205" class="label">Apuntados</text><text x="337" y="205" class="label">Marca atada</text>
+<path d="M86 236 l16 -5 26 6 9 23 -19 20 -29 -4 -8 -21 Z" fill="#c6bdb0" stroke="#756a5b"/>
+<path d="M105 270 Q98 265 94 259 Q94 255 98 256 L103 259 L101 246 Q101 242 104 242 L108 253 L110 242 Q112 239 114 242 L114 252 L118 244 Q121 241 123 244 L120 255 L125 250 Q128 249 128 252 L125 261 Q121 269 115 272" fill="none" stroke="#514b43" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M87 303 l22 -7 23 10 5 24 -13 17 -31 1 -11 -19 Z" fill="#c6bdb0" stroke="#756a5b"/>
+<circle cx="109" cy="324" r="8" fill="none" stroke="#514b43" stroke-width="1.8"/>
+<path d="M109 311 v-5 M109 337 v5 M96 324 h-5 M122 324 h5 M100 315 l-4 -4 M118 315 l4 -4 M100 333 l-4 4 M118 333 l4 4" stroke="#514b43" stroke-width="1.8"/>
+<path class="tally" d="M192 240 l-3 19"/><path class="tally" d="M207 240 l-3 19"/><path class="tally" d="M222 240 l-3 19"/><text x="248" y="262" class="num">3</text>
+<path class="tally" d="M347 240 l-3 19"/><path class="tally" d="M362 240 l-3 19"/><path class="tally" d="M377 240 l-3 19"/><text x="403" y="262" class="num">3</text>
+<path class="tally" d="M192 306 l-3 19"/><path class="tally" d="M207 306 l-3 19"/><path class="tally" d="M222 306 l-3 19"/><text x="248" y="328" class="num">3</text>
+<path class="tally" d="M347 306 l-3 19"/><path class="tally" d="M362 306 l-3 19"/><text x="403" y="328" class="num">2</text>
+<path d="M45 405 Q97 399 136 411 Q155 421 133 430 Q112 436 105 424 Q102 409 151 400" fill="none" stroke="#928a80" stroke-width="2" opacity=".8"/>
+<text x="42" y="470" class="copy" font-weight="bold">¿Qué marca buscarías en el bulto</text>
+<text x="42" y="494" class="copy" font-weight="bold">que todavía está sobre la mesa?</text>
+<text x="42" y="534" class="label">Puedes señalarla. No necesitas escribir.</text>
+</svg>

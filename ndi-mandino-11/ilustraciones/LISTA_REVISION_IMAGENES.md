@@ -2,6 +2,8 @@
 
 Dirección elegida: **grafito y aguada**, interior monocromo en A5. Esta página distingue archivos que se pueden abrir de escenas que aún no tienen imagen. Las pruebas nuevas, cuando procedan, se guardan en esta misma carpeta `ilustraciones/` con capítulo, uso y versión; se enlazan aquí tras verificar el archivo. Aprobar el estilo no equivale a aprobar cada imagen ni a autorizar el lote.
 
+[Inventario de aperturas del borrador](aperturas/INVENTARIO.md) · [Lámina-juego 1](../cuaderno/J01_FALTA_UNO_V1.svg)
+
 ## Abrir y revisar
 
 [Comparativa A5 de C08 y C14 (PDF)](PRUEBA_ESCALA_A5_C08_C14_V1.pdf) · [control y recomendación](PRUEBA_ESCALA_A5_C08_C14_V1.md). Imprimir al 100 %, sin ajustar, y medir la regla de 50 mm para comprobar escala.
