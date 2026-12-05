@@ -1,8 +1,13 @@
 # Seguimiento
 
-## Vigente · revisión del borrador retomada
+## Vigente · PDF ilustrado de lectura V1
 
-- [Programación F05 del 5 dic.](editorial/PROGRAMACION_F05_2026-12-05.md): ocho tandas de 09:30 a 13:00, hora de Madrid, con hitos H01–H21 vinculados a archivos y commits. Meta de las 13:00: PDF A5 de borrador con los 15 capítulos, 15 aperturas, tres viñetas intercaladas y cinco juegos como láminas ilustradas. Es una nueva meta de borrador, no edición final. Calendario con recuentos por tanda; montaje a las 12:00, verificación y subida a las 12:30, punto de entrega a las 13:00. Pendientes las aperturas nuevas y montaje.
+- **Entregado por adelantado:** [PDF A5 completo, 72 páginas](lectura/BORRADOR_LECTURA_ILUSTRADO_V1.pdf), con 15 capítulos, 15 aperturas distintas, tres viñetas interiores y cinco láminas-juego. [Manifiesto y comprobaciones](lectura/MANIFIESTO_LECTURA_V1.md); [commit del archivo](https://github.com/vsalesa/books/commit/047a245c61375256eff8f07cf28d09d43d770dc4).
+- [Control transversal](editorial/F05_AUDITORIA_TRANSVERSAL_V1.md) y [entrega editorial de borrador](editorial/F05_ENTREGA_V1.md). G2/GA no aprobadas; no es una edición definitiva.
+
+## Histórico · revisión retomada y programación
+
+- [Programación F05 del 5 dic.](editorial/PROGRAMACION_F05_2026-12-05.md): ocho tandas de 09:30 a 13:00, hora de Madrid, con hitos H01–H21 vinculados a archivos y commits. Meta de las 13:00: PDF A5 de borrador con los 15 capítulos, 15 aperturas, tres viñetas intercaladas y cinco juegos como láminas ilustradas. Es una nueva meta de borrador, no edición final. Calendario con recuentos por tanda; montaje a las 12:00, verificación y subida a las 12:30, punto de entrega a las 13:00. Esa nota describe el momento de planificar; ver archivo entregado arriba.
 
 - **Fuente de trabajo aceptada por el director.** La copia que facilitó y ya se leyó vale para el [cotejo de las diez enseñanzas](fuentes/COTEJO_MANDINO_V3.md). No hace falta identificar otra edición. Esta decisión no certifica el ISBN ni autoriza reproducir material de la fuente.
 - **Primera pasada F05:** [C02](manuscrito/C02_REV_F05_V1.md) y [C14](manuscrito/C14_REV_F05_V1.md) enlazan la necesidad de Iria con el coste del retraso; [C08](manuscrito/C08_REV_F05_V1.md) aclara el traslado del bulto. Son candidatos de trabajo, con los originales conservados. [Control y siguiente bloque](editorial/REVISION_F05_TRAMO_CONTINUIDAD_V1.md).
@@ -19,6 +24,8 @@
 - **Bloque 11:00 completado por adelantado · H10–H12.** [Control C10–C12 y cierre del acto II](editorial/F05_B04_C10_C12_V1.md). 12/15 aperturas y [4/5 láminas](cuaderno/J04_EL_PRIMER_PASO_V1.svg). Croquis con rutas hipotéticas, no rutas autorizadas. Siguiente unidad: C13–C15, entrega y quinta lámina.
 
 - **Bloque 11:30 completado por adelantado · H13–H15.** [Control C13–C15 y cierre del acto III](editorial/F05_B05_C13_C15_V1.md). 15/15 aperturas y 5/5 láminas-juego (final: [La última comprobación](cuaderno/J05_ULTIMA_COMPROBACION_V1.svg)). Viñeta C14 V1 asignada después de «Entonces soltó.» (3/3 viñetas asignadas, falta montar). Sigue control transversal y montaje A5.
+
+- **Controles y PDF terminados por adelantado · H16–H21 y V01–V07.** Cotejo interno 10/10; versiones y arte anclados; 72 páginas y 23 piezas comprobadas. La entrega de borrador no equivale a aprobación G2.
 
 ## Histórico · cierre del primer borrador, 15 capítulos
 
