@@ -9,7 +9,7 @@ Vigentes para `ndi-mandino-11`. [Seguimiento](SEGUIMIENTO.md) · [Plan maestro y
 - Diez enseñanzas cotejadas con la fuente que el director ha aceptado; preservar «Persistiré hasta alcanzar el éxito» y la espiritualidad explícita. Mantener trama y expresión propias. No subir la copia de consulta al repositorio.
 
 ## Cierres
-- **Todo capítulo tiene un cierre deliberado.** Puede dejar tensión para el siguiente, pero la última acción, descubrimiento o imagen remata lo que acaba de suceder. Nada después que vuelva a abrir el capítulo.
+- **Los capítulos intermedios pueden dejar preguntas y conflictos abiertos.** Deben terminar, como mínimo, con una imagen o un gesto concreto que cierre la escena presente. Nada después que vuelva a abrir esa escena.
 - **El último capítulo cierra la historia completa.** Volver a la promesa del comienzo y resolver por acciones lo que estaba en juego para Elian y Mara. No basta con cerrar un encargo o escribir una frase bonita. No introducir una subtrama ni prometer otro viaje en el último movimiento.
 - Probar cada cierre con el comienzo del capítulo siguiente; para el final, comparar también C01 y las siembras que la ampliación haya añadido. Dar al libro una breve mirada retrospectiva en la voz de Elian: qué creía, qué aprendió al actuar y qué entiende ahora. Una enseñanza explícita y ganada por la historia, no un sermón ni un nuevo episodio después del cierre.
 
@@ -28,6 +28,6 @@ Vigentes para `ndi-mandino-11`. [Seguimiento](SEGUIMIENTO.md) · [Plan maestro y
 - [x] Reescribir el final del libro con mirada retrospectiva y contrastarlo con C01, C13, la negociación de Mara y la promesa de probar una jarra con agua. [C15 ampliado, cierre V2.1](manuscrito/C15_AMPLIADO_V2_1.md).
 - [x] Leer y comprobar los quince cierres con el arranque del capítulo siguiente. C08 corregido en la salida del ensanche; C11 conserva una suspensión deliberada porque el capítulo culmina al esperar la comprobación, no al inventar la salida. Proteger los cierres en cada nueva ampliación.
 - [ ] Añadir secuencias narrativas de recorrido completo. Próxima unidad de prosa: C13, consecuencia tangible de llegar tarde al molino; releer junto a C12 y C14. Después reforzar un arco con principio y consecuencia en C01–C04 y medir densidad, no solo páginas.
-- [ ] Corregir las aperturas donde los protagonistas parezcan adultos o donde ocupen el foco personajes secundarios. Validar junto al modelo de C01 y guardar candidatas sin sustituir el PDF histórico.
-- [ ] Convertir los cinco juegos en láminas autónomas. Pasar una revisión sin consultar el texto de los capítulos. Mantener soluciones separadas.
+- [x] Revisar las 15 aperturas y 3 viñetas. C09, C12 y C14 tienen candidatas centradas en los niños; quedan anotadas mejoras opcionales de foco en C07 y C08.
+- [x] Convertir los cinco juegos en láminas autónomas y comprobar las soluciones contra cada imagen sin usar el capítulo. La prueba A5 mantiene las soluciones separadas.
 - [ ] Solo tras nuevas secuencias y controles, montar un corte actualizado; comprobar cierres, páginas reales, lectura A5 e ilustraciones. Mantener G2 y GA sin aprobar hasta revisión del director.

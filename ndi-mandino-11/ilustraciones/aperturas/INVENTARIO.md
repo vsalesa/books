@@ -20,3 +20,10 @@ Dirección B: grafito y aguada. No son arte definitivo ni aprobación GA. Conser
 | C15 | [PNG](C15_APERTURA_V1.png) | Banco y escoba al regreso. No muestra la entrada del niño ni reproduce el gesto final. |
 
 **Avance:** 15/15 aperturas. [Escenas e ilustraciones interiores](../LISTA_REVISION_IMAGENES.md).
+
+
+## Candidatas de continuidad infantil V2
+
+- [C09](C09_APERTURA_V2.png): Elian (11) y Mara (12), con caras reconocibles al tender el paño.
+- [C12](C12_APERTURA_V2.png): los niños dan la señal; Daro adulto al fondo guía la mula.
+- [C14](C14_APERTURA_V2.png): los niños buscan a Iria, con los adultos de la feria como entorno.

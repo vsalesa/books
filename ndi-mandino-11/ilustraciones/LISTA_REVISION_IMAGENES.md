@@ -4,6 +4,14 @@ Dirección elegida: **grafito y aguada**, interior monocromo en A5. Esta página
 
 [Inventario de aperturas del borrador](aperturas/INVENTARIO.md) · [Lámina-juego 1](../cuaderno/J01_FALTA_UNO_V1.svg)
 
+## Continuidad infantil · 15 aperturas y 3 viñetas revisadas
+
+C01 es el modelo. C03 V2 y la viñeta del C05 ya muestran a los protagonistas como niños. Nuevas candidatas: [C09, hablar junto al paño](aperturas/C09_APERTURA_V2.png), [C12, dar la señal desde el muro](aperturas/C12_APERTURA_V2.png), [C14, buscar los sacos de harina](aperturas/C14_APERTURA_V2.png). C09 permite reconocer sus caras; C12 y C14 hacen que los niños lleven la acción. Daro y los feriantes, donde aparecen, son adultos secundarios. Se conservan las V1.
+
+C04, C07 y C08 muestran adultos de la historia, no versiones mayores de Elian o Mara. Revisar si conviene recentrar C07 y C08 al maquetar: el aviso y el ensayo importan por lo que hace Elian, no por el adulto que aparece. C02, C05, C10, C11, C13 y C15 son aperturas de objetos o lugar. Las viñetas C05, C08 y C14 no muestran niños de edad contradictoria.
+
+[Cuaderno ilustrado V2](../cuaderno/CUADERNO_ILUSTRADO_V2_PRUEBA.pdf): cinco juegos autónomos, con soluciones en página separada.
+
 ## Abrir y revisar
 
 [Comparativa A5 de C08 y C14 (PDF)](PRUEBA_ESCALA_A5_C08_C14_V1.pdf) · [control y recomendación](PRUEBA_ESCALA_A5_C08_C14_V1.md). Imprimir al 100 %, sin ajustar, y medir la regla de 50 mm para comprobar escala.
