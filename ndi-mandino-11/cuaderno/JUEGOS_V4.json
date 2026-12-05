@@ -1,0 +1,32 @@
+[
+  [
+    "C02",
+    "Los tres bultos",
+    "En el taller, Mara necesita tres bultos: uno de cada columna y cada uno con un sello distinto. Exactamente dos deben llevar las cuerdas cruzadas. ¿Cuáles se lleva?",
+    "Abajo a la izquierda (círculo), abajo en el centro (estrella) y arriba a la derecha (luna). Si el círculo fuera el de abajo a la derecha, en las otras dos columnas quedarían la estrella de arriba y la luna del centro: solo un cruce."
+  ],
+  [
+    "C05",
+    "Lo que ve Mara",
+    "Los tres miran al centro del círculo. ¿Quién ve la roca casi delante del árbol? De los otros dos, ¿quién ve el árbol a su derecha?",
+    "Quien lleva capucha está junto a la roca y ve el árbol casi detrás. Mara, la del manto oscuro y la trenza, está frente a Elian; desde su lado el árbol queda a su derecha."
+  ],
+  [
+    "C08",
+    "La trampa de la balanza",
+    "Mara usó manzanas que pesan todas lo mismo. La balanza de arriba está en equilibrio. En la de abajo, el plato más bajo pesa más. ¿Qué pesa más, la jarra o dos manzanas? ¿Cómo lo sabes?",
+    "La jarra. Si quitas una manzana de cada lado en la primera pesada, la jarra equivale al vaso y una manzana. La segunda pesada muestra que el vaso pesa más que una manzana."
+  ],
+  [
+    "C11",
+    "El cruce en el barro",
+    "Por este barro pasó una persona con sandalias y pasó una cabra. ¿Cuál pasó primero por el cruce? ¿Puedes saber solo con el dibujo si iban juntas? Señala la pista que te permite responder.",
+    "La persona pasó primero: la pezuña corta el borde de la huella de sandalia. No sabemos cuánto tiempo pasó entre las dos, así que no podemos asegurar que fueran juntas."
+  ],
+  [
+    "C14",
+    "Cuatro encargos en la feria",
+    "Cada persona se lleva una jarra distinta. Alba pide una pintada; Neri, una de arriba sin olas; Sira, una sin pintura y con cuerda; Tano, una sin pintura y con dos asas. La que no tiene cuerda se queda. ¿Cuál lleva cada cual?",
+    "Tano lleva la remendada de abajo. Sira, la de una sola asa. Neri, la del zigzag. Alba, la de las olas. Empezar por Tano permite descartar una jarra para cada persona siguiente."
+  ]
+]

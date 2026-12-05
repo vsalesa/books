@@ -1,3 +1,9 @@
+## Lectura ampliada V4 y juegos de astucia
+
+- [PDF A5 V4](lectura/LECTURA_AMPLIADA_V4.pdf) verificado: 114 páginas, 27.531 palabras, quince capítulos. Conserva V3; todavía faltan 66 páginas para la meta. [Fuentes y control de V4](lectura/MANIFIESTO_AMPLIADO_V4.md).
+- [Cuaderno V4](cuaderno/CUADERNO_ILUSTRADO_V4.pdf): cinco nuevas láminas ilustradas, originales guardados, pistas autocontenidas y soluciones aparte. Investigación, instrucciones y datos en [cuaderno](cuaderno/CUADERNO_ILUSTRADO_V4.md). Pendiente de lectura con público objetivo.
+- Siguiente ampliación: reforzar el coste emocional de la ruptura entre Elian y Mara (C06–C09) y qué cambia para ellos en la feria, sin reabrir el final ni aprobar puertas pendientes. Aumentar acciones y consecuencias, no el tamaño tipográfico ni el número de juegos.
+
 ## Ampliación tras la lectura de 110 páginas
 
 - Dos escenas candidatas nuevas: [C02 V5](manuscrito/C02_LAS_BOLSAS_V5.md) y [C15 V4](manuscrito/C15_EMOCION_V4.md). Antes de salir, Elian renuncia al paseo con Daro para ayudar al sobrino de la mujer de las esteras; al regreso le cede la prueba que decide la primera venta. Se mantienen la prueba de la tablilla, el encargo de Iria, la jarra de los peces sin vender, el cierre del mapa y las puertas editoriales pendientes. Revisión interna de continuidad y cierres; resta integrarlas en maqueta y revisar el bloque/acto en conjunto. No se declaran páginas nuevas sin exportar.
