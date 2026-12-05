@@ -49,6 +49,45 @@
       "sha256": "15eee69f5e38edadc947aca1a035539ef5241e14741b67c77375c10d85a0b3cc"
     },
     {
+      "id": "C02",
+      "titulo": "Las marcas del taller",
+      "fuente_SHA256": "f0b9bd93eea074ce5710978cac532569a9384680854c32126888c48f150efa4f",
+      "voz": "em_santa",
+      "segundos": 1035.82,
+      "palabras": 3248,
+      "locuciones": 161,
+      "Pico_dBTP": -4.2,
+      "solo_musica": [
+        [
+          "entrada",
+          0,
+          2.2
+        ],
+        [
+          "cambio de escena",
+          144.64,
+          147.94
+        ],
+        [
+          "cambio de escena",
+          287.25,
+          290.55
+        ],
+        [
+          "cambio de escena",
+          829.65,
+          832.95
+        ],
+        [
+          "salida",
+          1031.95,
+          1035.75
+        ]
+      ],
+      "bytes": 8286847,
+      "sha256": "ba8b63edf285d149b0702957bf9fff3bea71ee4dc8768ea04b7e535bda8e2261"
+    },
+    {
       "id": "C03",
       "titulo": "Dos manos para un cesto",
       "fuente_SHA256": "21e74e42a5538474797c349fd3c89979c6d707255988ae0070cc413bda0d9fa9",
@@ -88,6 +127,50 @@
       "sha256": "127f0ab1ef0846c5a663de1a5fb277acd18518c26a675d7d7a2edeea6d7b3976"
     },
     {
+      "id": "C04",
+      "titulo": "El camino roto",
+      "fuente_SHA256": "31ed9bf66d11b89ac7b36530d007a2be5314992843a009d66783d1a3ddb0592a",
+      "voz": "em_santa",
+      "segundos": 727.7,
+      "palabras": 2245,
+      "locuciones": 109,
+      "Pico_dBTP": -4.6,
+      "solo_musica": [
+        [
+          "entrada",
+          0,
+          2.2
+        ],
+        [
+          "cambio de escena",
+          129.75,
+          133.05
+        ],
+        [
+          "cambio de escena",
+          306.58,
+          309.88
+        ],
+        [
+          "cambio de escena",
+          473.96,
+          477.26
+        ],
+        [
+          "cambio de escena",
+          615.97,
+          619.27
+        ],
+        [
+          "salida",
+          723.85,
+          727.65
+        ]
+      ],
+      "bytes": 5821944,
+      "sha256": "c4d746ca1a09309663256bf077442bf03c0518229671e20ec8f3e5cf577f178f"
+    },
+    {
       "id": "C05",
       "titulo": "Lo que otros no ven",
       "fuente_SHA256": "ded98c818ffcd3c70c16a88e5283df416efbf98eb88cef914f8744890f947191",
@@ -120,6 +203,50 @@
       ],
       "bytes": 4486973,
       "sha256": "fc8fb611b98f6977f3bdf7cb2f83bac50cd2ac1f2b763b7c990093ac05268154"
+    },
+    {
+      "id": "C06",
+      "titulo": "El día que nos queda",
+      "fuente_SHA256": "f6cc114c0dd44155276b1261b7783516bca6630f5e6504d42b01faefd6db10f6",
+      "voz": "em_santa",
+      "segundos": 791.42,
+      "palabras": 2412,
+      "locuciones": 116,
+      "Pico_dBTP": -3.6,
+      "solo_musica": [
+        [
+          "entrada",
+          0,
+          2.2
+        ],
+        [
+          "cambio de escena",
+          170.39,
+          173.69
+        ],
+        [
+          "cambio de escena",
+          396.37,
+          399.67
+        ],
+        [
+          "cambio de escena",
+          589.23,
+          592.53
+        ],
+        [
+          "cambio de escena",
+          703.91,
+          707.21
+        ],
+        [
+          "salida",
+          787.57,
+          791.37
+        ]
+      ],
+      "bytes": 6331711,
+      "sha256": "25e0cee63e752654ce645dfa9ff8ba09da86bc2c8a7243cd987efb00c2f3eb9e"
     },
     {
       "id": "C07",
@@ -188,6 +315,45 @@
       ],
       "bytes": 2845956,
       "sha256": "6bc8320eaad37c4d0dfc2860c8e39a01fb4d37aebac175569de8ea9c65ac38ea"
+    },
+    {
+      "id": "C09",
+      "titulo": "Volver a hablar",
+      "fuente_SHA256": "f7bd141af57c5536248b116fa7c9f247efc3a1cec4baad53b920427f2364e349",
+      "voz": "em_santa",
+      "segundos": 599.33,
+      "palabras": 1825,
+      "locuciones": 89,
+      "Pico_dBTP": -4.4,
+      "solo_musica": [
+        [
+          "entrada",
+          0,
+          2.2
+        ],
+        [
+          "cambio de escena",
+          212.7,
+          216
+        ],
+        [
+          "cambio de escena",
+          310.12,
+          313.42
+        ],
+        [
+          "cambio de escena",
+          549.88,
+          553.18
+        ],
+        [
+          "salida",
+          595.47,
+          599.27
+        ]
+      ],
+      "bytes": 4794937,
+      "sha256": "ba0016f375e302fef58c9913dffb4963b7a39361d9d99eac95b1e5c9a10d41a1"
     },
     {
       "id": "C10",
@@ -336,6 +502,50 @@
       "sha256": "01e70e769d98c110764590f3d9803317ea6da7885c35d21a6ba9069e63b58d08"
     },
     {
+      "id": "C14",
+      "titulo": "La entrega",
+      "fuente_SHA256": "b8c8cdbf1334b7866ce5b56e2727af7dfd7d7e83dc603b7ae31e13c88da35c3d",
+      "voz": "em_santa",
+      "segundos": 1007.95,
+      "palabras": 3137,
+      "locuciones": 144,
+      "Pico_dBTP": -4.3,
+      "solo_musica": [
+        [
+          "entrada",
+          0,
+          2.2
+        ],
+        [
+          "cambio de escena",
+          228.18,
+          231.48
+        ],
+        [
+          "cambio de escena",
+          442.83,
+          446.13
+        ],
+        [
+          "cambio de escena",
+          625.69,
+          628.99
+        ],
+        [
+          "cambio de escena",
+          928.59,
+          931.89
+        ],
+        [
+          "salida",
+          1004.09,
+          1007.89
+        ]
+      ],
+      "bytes": 8063925,
+      "sha256": "6938d2f901b4fe5cff1250b1ae7d89c5e0e27c14b52c5cdd601f4bbff15578e0"
+    },
+    {
       "id": "C15",
       "titulo": "Una mesa más grande",
       "fuente_SHA256": "c30cad45561f85f4992c9537332c4498d813405be53b3857daa56baf1e96d792",
@@ -368,6 +578,99 @@
       ],
       "bytes": 4826431,
       "sha256": "cde4c6cab48e65cfe7bd12798fd274dc694c654255b97f9882963403888ffa08"
+    },
+    {
+      "id": "Q16",
+      "titulo": "Pistas del viaje. Preguntas",
+      "fuente_SHA256": "02bf860756bdef41e7a64ea2f2b85029ef647b6f2c23d4ed0526118b59fb372a",
+      "voz": "em_santa",
+      "segundos": 187.58,
+      "palabras": 518,
+      "locuciones": 15,
+      "Pico_dBTP": -3.9,
+      "solo_musica": [
+        [
+          "entrada",
+          0,
+          2.2
+        ],
+        [
+          "cambio de escena",
+          14.67,
+          17.97
+        ],
+        [
+          "cambio de escena",
+          64.15,
+          67.45
+        ],
+        [
+          "cambio de escena",
+          99.59,
+          102.89
+        ],
+        [
+          "cambio de escena",
+          145.89,
+          149.19
+        ],
+        [
+          "salida",
+          183.73,
+          187.53
+        ]
+      ],
+      "bytes": 1500998,
+      "sha256": "8786689de171ecc31a39191938ef6f198c8555a86332ca4b5b41b712d837587c"
+    },
+    {
+      "id": "Q17",
+      "titulo": "Pistas del viaje. Soluciones",
+      "fuente_SHA256": "a872c1a76e288d86fe33798b69584229f57fda9151aff199a1459282bdf4fb9d",
+      "voz": "em_santa",
+      "segundos": 81.89,
+      "palabras": 196,
+      "locuciones": 6,
+      "Pico_dBTP": -3.8,
+      "solo_musica": [
+        [
+          "entrada",
+          0,
+          2.2
+        ],
+        [
+          "cambio de escena",
+          11.7,
+          15
+        ],
+        [
+          "cambio de escena",
+          29.97,
+          33.27
+        ],
+        [
+          "cambio de escena",
+          50.77,
+          54.07
+        ],
+        [
+          "salida",
+          78.03,
+          81.83
+        ]
+      ],
+      "bytes": 655431,
+      "sha256": "5167585a3bd77453b7259b9d3cf3ad92cedfd39d441f0c26d77486cd87147cff"
     }
-  ]
+  ],
+  "estado": "completo",
+  "validacion": {
+    "pistas": 17,
+    "capitulos": 15,
+    "segundos": 9445.96,
+    "segundos_novela": 9176.49,
+    "palabras_novela": 27997,
+    "pico_maximo": -3.6,
+    "bytes": 75573183
+  }
 }

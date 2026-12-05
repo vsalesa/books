@@ -1,8 +1,10 @@
-# Audiolibro · Selección de la voz
+# Audiolibro de El pequeño gran vendedor
+
+[Escuchar o descargar el audiolibro completo: 15 capítulos, juegos y soluciones](produccion-v1/ESCUCHAR.md).
 
 [Abrir las muestras actuales con título y música](muestras-v2/README.md). Debajo se conservan las primeras pruebas sin música.
 
-Base literaria: [V5.12](../lectura/LECTURA_AMPLIADA_V5_12.pdf), fijada en [20dcd3b](https://github.com/vsalesa/books/tree/20dcd3ba9d1fc2f7fe24d8bfc4052ce467cdc11a/ndi-mandino-11). Víctor eligió **C · Santa**. La [producción de los quince capítulos](produccion-v1/README.md) ha comenzado; esta página conserva la comparación previa.
+Base literaria: [V5.12](../lectura/LECTURA_AMPLIADA_V5_12.pdf), fijada en [20dcd3b](https://github.com/vsalesa/books/tree/20dcd3ba9d1fc2f7fe24d8bfc4052ce467cdc11a/ndi-mandino-11). Víctor eligió **C · Santa**. La [producción de los quince capítulos](produccion-v1/README.md) está verificada; esta página conserva la comparación previa.
 
 | Opción | Muestra | Duración |
 |---|---|---:|

@@ -1,3 +1,7 @@
+## Audiolibro completo: Santa, V5.12
+
+- [Escuchar o descargar](audiolibro/produccion-v1/ESCUCHAR.md). Los 15 capítulos y las dos pistas del cuaderno están subidos y verificados. Duración del relato: 2:32:56; con extras: 2:37:26. Título locutado, música original y pausas sin voz. No se toca la lectura V5.14 ni se publica en plataformas.
+
 ## Audiolibro Santa: 10 capítulos verificados
 
 - [Índice y descargas](audiolibro/produccion-v1/ESCUCHAR.md). Ya se puede escuchar el comienzo (C01) con el título hablado. Pendientes: C02, C04, C06, C09, C14 y las dos pistas del cuaderno. La narración se conserva en V5.12.
