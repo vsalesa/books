@@ -1,0 +1,49 @@
+{
+  "voz": "em_santa",
+  "musica": "Motivo del viaje (misma partitura de audiolibro)",
+  "segundos": 30.0,
+  "locuciones": [
+    {
+      "plano": 0,
+      "desde": 0.55,
+      "hasta": 2.4486666666666665,
+      "texto": "El pequeño gran vendedor."
+    },
+    {
+      "plano": 0,
+      "desde": 3.0886666666666667,
+      "hasta": 4.219333333333333,
+      "texto": "Capítulo uno."
+    },
+    {
+      "plano": 0,
+      "desde": 4.519333333333333,
+      "hasta": 6.1193333333333335,
+      "texto": "Más allá de la puerta."
+    },
+    {
+      "plano": 0,
+      "desde": 7.139333333333333,
+      "hasta": 12.810166666666667,
+      "texto": "Aún no había salido el sol y ya se oía a los pescadores sacudir las redes contra el muelle."
+    },
+    {
+      "plano": 1,
+      "desde": 13.240166666666667,
+      "hasta": 17.670958333333335,
+      "texto": "Elian tenía once años y conocía casi todas las calles de su ciudad."
+    },
+    {
+      "plano": 2,
+      "desde": 18.190958333333334,
+      "hasta": 22.692291666666666,
+      "texto": "Lo que deseaba era conocer la primera que no supiera adónde llevaba."
+    },
+    {
+      "plano": 3,
+      "desde": 23.442291666666666,
+      "hasta": 27.585291666666667,
+      "texto": "Pero, antes de salir del taller, alguien tenía que confiar en él."
+    }
+  ]
+}

@@ -1,3 +1,8 @@
+## Short C01 · muestra en revisión
+
+- [MP4 e ilustraciones del piloto](video/shorts/c01-piloto/README.md): 30 s, Santa, cuatro planos nuevos de grafito y aguada con movimiento 2D. No se publica en redes ni se altera la edición sonora.
+- Se conserva el dictamen literario y el cotejo con Mandino. La futura prueba de actuación del personaje, si se autoriza usar créditos, es independiente de este piloto.
+
 ## V5.16 candidata: dictamen transversal y analogías
 
 - [Dictamen de voz y tensión](editorial/DICTAMEN_VOZ_TENSION_V5_16.md): destaca internamente la focalización de decisiones en los tres actos; voz, estilo y ritmo en conjunto siguen en 3. Prioridad: lectura corrida de C11–C13 con los datos imprescindibles. Sin modificar el PDF vigente ni C15.
