@@ -1,3 +1,8 @@
+## Lectura V5.9: la señal de Mara
+
+- [PDF verificado, página 88](lectura/LECTURA_AMPLIADA_V5_9.pdf#page=88) · [criterio y pruebas](editorial/REVISION_EDITORIAL_C12_V5_9.md) · [registro de evolución](editorial/EVOLUCION_EDITORIAL.md). La pared no deja ver a Daro: Elian da la señal porque escucha a Mara. La prosa no explica después el cambio. Escena, elección, límites de seguridad y cierres verificados.
+- Tanda de las 18:35 completada. Próximo alcance a las 19:05: pasada de voz y ritmo de C01–C03, elección de una corrección con evidencia y verificación de los cierres. Sin cambio de notas globales ni de gates.
+
 ## Lectura V5.8: ajuste aplicado tras cotejo directo
 
 - [PDF verificado, página 115](lectura/LECTURA_AMPLIADA_V5_8.pdf#page=115) · [revisión y regresión](editorial/REVISION_CIERRE_C15_V5_8.md) · [evolución](editorial/EVOLUCION_EDITORIAL.md). La oración se recuerda en el molino. Se verifican el carro, Bera, la balanza y la venta; última página intacta.

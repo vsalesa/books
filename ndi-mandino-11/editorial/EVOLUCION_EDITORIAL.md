@@ -1,6 +1,6 @@
 # Evolución editorial · El pequeño gran vendedor
 
-Este registro responde a tres preguntas: qué cambió en cada versión, qué mejoró y qué falta para poder decir «Destaca». La [versión de lectura actual, V5.8](../lectura/LECTURA_AMPLIADA_V5_8.pdf), tiene 116 páginas A5. El [seguimiento operativo](../SEGUIMIENTO.md) indica qué revisar después.
+Este registro responde a tres preguntas: qué cambió en cada versión, qué mejoró y qué falta para poder decir «Destaca». La [versión de lectura actual, V5.9](../lectura/LECTURA_AMPLIADA_V5_9.pdf), tiene 116 páginas A5. El [seguimiento operativo](../SEGUIMIENTO.md) indica qué revisar después.
 
 ## De dónde salen los criterios
 
@@ -20,10 +20,11 @@ Este registro responde a tres preguntas: qué cambió en cada versión, qué mej
 | [V5.6](REVISION_EDITORIAL_C04_V5_6.md) | C04–C05 | Daro prepara la retirada; tras decidir persistir, Elian propone explorar la loma sin mover las mulas. El reconocimiento de C05 depende de esa elección. | Agencia **3→4** y causalidad/transferencia **3→4**, locales. |
 | [V5.7](REVISION_EDITORIAL_C14_V5_7.md) | Hilo C06/C07/C09/C14/C15 | En la feria, Elian cuenta lo del carro antes de que Salma se vaya. Mara se queda, pero no habla por él. Iria da el precio y Salma acuerda descontarlo. El gesto cumple el pacto de la manta sin repetirlo. | Cumplimiento de promesa/causalidad **3→4** y agencia relacional **3→4**, solo en este hilo; voz y ritmo **3→3**. |
 | [V5.8](REVISION_CIERRE_C15_V5_8.md) | C13–C15, último bloque de C15 | El recuerdo de la oración se ancla al agua del molino y al cuadro que Elian no marcó. Se quita una explicación; la imagen final no cambia. | Retrospectiva/cierre **3→4** en C15; no acredita el conjunto. |
+| [V5.9](REVISION_EDITORIAL_C12_V5_9.md) | C07 → C09 → C12 | En el aljibe Elian desautorizó a Mara. Al cruzar las mulas ahora escucha su señal y la transmite aunque no ve a Daro; la duda queda en el gesto en vez de explicarse. | Voz, subtexto y transferencia emocional **3→4** en el giro; causalidad **3→3**. |
 
 ## Cotejo directo con el original
 
-[Informe de cotejo Mandino → V5.7](COTEJO_DIRECTO_MANDINO_V5_7.md): se reabrió el PDF entregado por Víctor, con páginas de visor y escenas concretas. Nueve enseñanzas suficientemente dramatizadas; una parcial (emociones y cambio de mirada). Se anotan diferencias de arquitectura y dos mejoras de prosa. Sin nueva calificación global.
+[Informe de cotejo Mandino → V5.7](COTEJO_DIRECTO_MANDINO_V5_7.md): se reabrió el PDF entregado por Víctor, con páginas de visor y escenas concretas. Nueve enseñanzas suficientemente dramatizadas; una parcial (emociones y cambio de mirada). Se anotan diferencias de arquitectura y dos mejoras de prosa. En V5.9, [el contraste aljibe/señal](REVISION_EDITORIAL_C12_V5_9.md) aporta evidencia suficiente del matiz antes parcial de M06 en ese hilo. Sin nueva calificación global.
 
 ## Tablero por dimensión
 
@@ -36,4 +37,4 @@ Este registro responde a tres preguntas: qué cambió en cada versión, qué mej
 | Exactitud, originalidad y corrección | La continuidad se ha cotejado en tramos intervenidos. | Auditoría de hechos, hoja de estilo y pasada de corrección completa. Cotejo estilístico integral y derechos: **NE** en este corte; no equivale a aprobación. |
 | Arte, composición y producción | Última nota publicada: composición de lectura **3**; preparación de imprenta **2**. V5.7 conserva las 23 colocaciones de arte y los cinco juegos a sangre en la prueba de lectura. | Auditar coherencia de las edades, legibilidad de imágenes y juegos, índice y preliminares, resolución nativa, sangrado real y cubierta. Una maqueta de lectura no es una prueba de imprenta. |
 
-**Próxima revisión:** trabajar el matiz pendiente de M06 en C09–C11 o en un retorno posterior: una acción en que Elian reconsidere su juicio, no otra explicación. Actualizar esta misma tabla al guardar cada corte verificado. No hay un «Destaca» global concedido ni se cambia el estado de los gates.
+**Próxima revisión:** revisar voz y ritmo del arranque C01–C03, detectar dónde se explica antes de mostrar y proteger los cierres. Actualizar esta misma tabla al guardar cada corte verificado. No hay un «Destaca» global concedido ni se cambia el estado de los gates.
