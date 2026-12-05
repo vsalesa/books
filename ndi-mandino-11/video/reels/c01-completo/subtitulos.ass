@@ -1,0 +1,292 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,34,&H00FCFAF4,&H00FCFAF4,&H900A0805,&H900A0805,0,0,0,0,100,100,0,0,3,7,0,2,68,88,223,1
+Style: Titulo,DejaVu Serif,48,&H00FCFAF4,&H00FCFAF4,&H800A0805,&H800A0805,1,0,0,0,100,100,0,0,3,12,0,8,66,66,138,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:10.45,Titulo,,0,0,0,,El pequeño gran vendedor
+Dialogue: 0,0:00:10.60,0:00:20.60,Titulo,,0,0,0,,Capítulo 1 · Más allá de la puerta
+Dialogue: 0,0:00:20.73,0:00:26.65,Sub,,0,0,0,,Aún no había salido el sol y ya se oía a los pescadores sacudir las redes contra el muelle.
+Dialogue: 0,0:00:26.97,0:00:34.74,Sub,,0,0,0,,Los vendedores levantaban sus puestos y los hombres que descargaban los barcos se llamaban en lenguas que Elian no entendía.
+Dialogue: 0,0:00:35.06,0:00:36.74,Sub,,0,0,0,,El aire olía a sal,
+Dialogue: 0,0:00:36.80,0:00:40.52,Sub,,0,0,0,,a cuerda mojada y al pan que acababa de salir de los hornos.
+Dialogue: 0,0:00:41.20,0:00:45.01,Sub,,0,0,0,,En los días de viento llegaban historias de lugares lejanos.
+Dialogue: 0,0:00:45.33,0:00:53.06,Sub,,0,0,0,,Los marineros hablaban de ciudades donde las casas parecían subir por las laderas de las montañas y de caminos tan largos que,
+Dialogue: 0,0:00:53.12,0:00:54.63,Sub,,0,0,0,,al caer la noche,
+Dialogue: 0,0:00:54.69,0:00:58.03,Sub,,0,0,0,,nadie sabía decir cuánto faltaba para llegar.
+Dialogue: 0,0:00:58.71,0:01:03.37,Sub,,0,0,0,,Elian tenía once años y conocía casi todas las calles de su ciudad.
+Dialogue: 0,0:01:04.05,0:01:08.13,Sub,,0,0,0,,Lo que quería era salir de ella y descubrir qué había más allá.
+Dialogue: 0,0:01:08.81,0:01:13.60,Sub,,0,0,0,,Aquella mañana había llegado al taller antes de que Salma abriera la puerta.
+Dialogue: 0,0:01:13.92,0:01:19.92,Sub,,0,0,0,,Se sentó en el escalón y sacó de entre los pliegues de su túnica un pedazo de una jarra rota.
+Dialogue: 0,0:01:20.24,0:01:23.30,Sub,,0,0,0,,Con un cabo de carbón había dibujado un puerto,
+Dialogue: 0,0:01:23.36,0:01:27.66,Sub,,0,0,0,,una línea de montañas y un camino que desaparecía por el borde.
+Dialogue: 0,0:01:28.34,0:01:30.44,Sub,,0,0,0,,El camino era inventado.
+Dialogue: 0,0:01:30.76,0:01:33.56,Sub,,0,0,0,,Las montañas, probablemente, también.
+Dialogue: 0,0:01:34.24,0:01:36.04,Sub,,0,0,0,,¿Otra vez tus caminos?
+Dialogue: 0,0:01:36.72,0:01:38.74,Sub,,0,0,0,,Elian levantó la vista.
+Dialogue: 0,0:01:39.06,0:01:42.33,Sub,,0,0,0,,Mara llevaba una cesta con dos panes pequeños.
+Dialogue: 0,0:01:42.65,0:01:52.75,Sub,,0,0,0,,Tenía doce años, una trenza que nunca conseguía mantenerse en su sitio y la desagradable costumbre de recordar cosas que a Elian le convenía olvidar.
+Dialogue: 0,0:01:53.43,0:01:55.44,Sub,,0,0,0,,Estoy haciendo un mapa.
+Dialogue: 0,0:01:56.12,0:01:57.19,Sub,,0,0,0,,Ya veo.
+Dialogue: 0,0:01:57.51,0:01:58.63,Sub,,0,0,0,,¿De dónde?
+Dialogue: 0,0:01:59.31,0:02:00.99,Sub,,0,0,0,,Todavía no lo sé.
+Dialogue: 0,0:02:01.67,0:02:05.07,Sub,,0,0,0,,Mara se sentó a su lado y partió uno de los panes.
+Dialogue: 0,0:02:05.75,0:02:06.93,Sub,,0,0,0,,Muy útil.
+Dialogue: 0,0:02:07.61,0:02:09.41,Sub,,0,0,0,,Le ofreció la mitad.
+Dialogue: 0,0:02:10.09,0:02:14.26,Sub,,0,0,0,,Elian iba a contestarle cuando vio a Daro aparecer por la esquina.
+Dialogue: 0,0:02:14.58,0:02:18.41,Sub,,0,0,0,,El conductor llevaba una cuerda enrollada sobre el hombro.
+Dialogue: 0,0:02:18.73,0:02:21.24,Sub,,0,0,0,,Detrás de él caminaban dos mulas,
+Dialogue: 0,0:02:21.30,0:02:26.62,Sub,,0,0,0,,que avanzaban con la tranquilidad de quien no tiene ninguna prisa por conocer mundo.
+Dialogue: 0,0:02:27.30,0:02:28.12,Sub,,0,0,0,,¡Daro!
+Dialogue: 0,0:02:28.48,0:02:30.29,Sub,,0,0,0,,¿Cuándo vais a la feria?
+Dialogue: 0,0:02:30.97,0:02:34.33,Sub,,0,0,0,,Dentro de unos días, si las cosas salen bien.
+Dialogue: 0,0:02:35.01,0:02:36.62,Sub,,0,0,0,,¿Y cuánto se tarda?
+Dialogue: 0,0:02:37.30,0:02:39.12,Sub,,0,0,0,,Depende del camino.
+Dialogue: 0,0:02:39.80,0:02:41.09,Sub,,0,0,0,,¿Y es lejos?
+Dialogue: 0,0:02:41.77,0:02:47.15,Sub,,0,0,0,,Lo suficiente para que me arrepienta de haber salido cuando llegue la primera cuesta.
+Dialogue: 0,0:02:47.83,0:02:49.72,Sub,,0,0,0,,Elian se puso en pie.
+Dialogue: 0,0:02:50.40,0:02:51.43,Sub,,0,0,0,,¿Puedo ir?
+Dialogue: 0,0:02:52.11,0:02:54.37,Sub,,0,0,0,,Daro miró hacia el taller.
+Dialogue: 0,0:02:55.05,0:02:58.04,Sub,,0,0,0,,Eso tendrás que preguntárselo a Salma.
+Dialogue: 0,0:02:58.72,0:03:00.63,Sub,,0,0,0,,Ya se lo he preguntado.
+Dialogue: 0,0:03:01.31,0:03:04.84,Sub,,0,0,0,,Pues entonces tendrás que preguntárselo mejor.
+Dialogue: 0,0:03:05.52,0:03:08.30,Sub,,0,0,0,,La puerta se abrió detrás de ellos.
+Dialogue: 0,0:03:08.62,0:03:12.51,Sub,,0,0,0,,Salma salió con las mangas recogidas y una llave en la mano.
+Dialogue: 0,0:03:13.19,0:03:15.37,Sub,,0,0,0,,Mara, comprueba los pedidos.
+Dialogue: 0,0:03:15.69,0:03:19.24,Sub,,0,0,0,,Elian, necesito que revises las jarras del patio.
+Dialogue: 0,0:03:19.92,0:03:21.79,Sub,,0,0,0,,Elian guardó su mapa.
+Dialogue: 0,0:03:22.11,0:03:24.55,Sub,,0,0,0,,Otra mañana contando jarras.
+Dialogue: 0,0:03:24.87,0:03:27.78,Sub,,0,0,0,,Se sabía de memoria el lugar de cada una,
+Dialogue: 0,0:03:27.84,0:03:35.02,Sub,,0,0,0,,el color que adquirían al salir del horno y hasta el sonido que hacían cuando se golpeaban suavemente con la uña.
+Dialogue: 0,0:03:35.70,0:03:39.34,Sub,,0,0,0,,Y, sin embargo, de todo cuanto fabricaban en aquel taller,
+Dialogue: 0,0:03:39.40,0:03:42.50,Sub,,0,0,0,,él era lo único que nunca salía de la ciudad.
+Dialogue: 0,0:03:45.60,0:03:50.95,Sub,,0,0,0,,En el patio habían colocado veinte jarras para un comprador que vendría a recogerlas.
+Dialogue: 0,0:03:51.27,0:03:56.76,Sub,,0,0,0,,Mara comprobaba el pedido en una tablilla mientras Elian examinaba los recipientes.
+Dialogue: 0,0:03:57.44,0:04:00.69,Sub,,0,0,0,,Diecisiete, dieciocho, diecinueve, veinte.
+Dialogue: 0,0:04:01.01,0:04:02.17,Sub,,0,0,0,,Ya está.
+Dialogue: 0,0:04:02.85,0:04:04.65,Sub,,0,0,0,,¿Has mirado los bordes?
+Dialogue: 0,0:04:05.33,0:04:08.32,Sub,,0,0,0,,Elian levantó la jarra que tenía delante.
+Dialogue: 0,0:04:09.00,0:04:09.76,Sub,,0,0,0,,Sí.
+Dialogue: 0,0:04:10.44,0:04:12.26,Sub,,0,0,0,,La de detrás también.
+Dialogue: 0,0:04:12.94,0:04:15.16,Sub,,0,0,0,,Mara, sé revisar una jarra.
+Dialogue: 0,0:04:15.84,0:04:19.29,Sub,,0,0,0,,En ese momento sonó una campanilla en la calle.
+Dialogue: 0,0:04:19.61,0:04:23.05,Sub,,0,0,0,,Desde la puerta vio pasar una pequeña caravana.
+Dialogue: 0,0:04:23.37,0:04:25.77,Sub,,0,0,0,,Había animales cargados con sacos,
+Dialogue: 0,0:04:25.83,0:04:29.99,Sub,,0,0,0,,hombres que caminaban junto a ellos y un muchacho algo mayor que él,
+Dialogue: 0,0:04:30.05,0:04:32.04,Sub,,0,0,0,,sentado sobre un fardo.
+Dialogue: 0,0:04:32.72,0:04:35.95,Sub,,0,0,0,,Le quedaba por revisar la de detrás del banco.
+Dialogue: 0,0:04:36.27,0:04:39.83,Sub,,0,0,0,,Dejó la que tenía en las manos y salió hasta el umbral.
+Dialogue: 0,0:04:40.51,0:04:45.66,Sub,,0,0,0,,El muchacho llevaba un sombrero que parecía demasiado grande para su cabeza.
+Dialogue: 0,0:04:45.98,0:04:47.96,Sub,,0,0,0,,Al pasar junto al taller,
+Dialogue: 0,0:04:48.02,0:04:51.14,Sub,,0,0,0,,se lo quitó para saludar a alguien de enfrente.
+Dialogue: 0,0:04:51.82,0:04:55.39,Sub,,0,0,0,,Elian lo siguió con la mirada hasta que desapareció.
+Dialogue: 0,0:04:56.07,0:04:58.64,Sub,,0,0,0,,¿Ese también tiene que contar jarras?
+Dialogue: 0,0:04:59.00,0:05:00.22,Sub,,0,0,0,,preguntó.
+Dialogue: 0,0:05:00.90,0:05:03.79,Sub,,0,0,0,,No lo sé —respondió Mara desde el patio—.
+Dialogue: 0,0:05:04.11,0:05:06.89,Sub,,0,0,0,,Pero tú todavía tienes que terminar.
+Dialogue: 0,0:05:07.57,0:05:14.15,Sub,,0,0,0,,Cuando volvió, Salma estaba conversando con un hombre que sostenía una de las asas de la jarra más grande.
+Dialogue: 0,0:05:14.83,0:05:17.29,Sub,,0,0,0,,Estas son las veinte —dijo Elian.
+Dialogue: 0,0:05:17.97,0:05:21.12,Sub,,0,0,0,,Salma hizo un gesto hacia los recipientes.
+Dialogue: 0,0:05:21.80,0:05:23.79,Sub,,0,0,0,,Ayudadle a cargarlas.
+Dialogue: 0,0:05:24.47,0:05:26.89,Sub,,0,0,0,,Elian tomó una jarra pequeña.
+Dialogue: 0,0:05:27.21,0:05:28.90,Sub,,0,0,0,,Mara cogió otra.
+Dialogue: 0,0:05:29.22,0:05:31.48,Sub,,0,0,0,,El cliente levantó la siguiente,
+Dialogue: 0,0:05:31.54,0:05:34.25,Sub,,0,0,0,,la giró y pasó un dedo por el borde.
+Dialogue: 0,0:05:34.93,0:05:36.84,Sub,,0,0,0,,Esta tiene una grieta.
+Dialogue: 0,0:05:37.52,0:05:39.13,Sub,,0,0,0,,Elian se acercó.
+Dialogue: 0,0:05:39.45,0:05:43.66,Sub,,0,0,0,,Una línea fina recorría la arcilla desde el cuello hasta el asa.
+Dialogue: 0,0:05:43.98,0:05:46.59,Sub,,0,0,0,,No era fácil verla desde arriba.
+Dialogue: 0,0:05:47.27,0:05:48.94,Sub,,0,0,0,,Esa no estaba…
+Dialogue: 0,0:05:49.62,0:05:50.84,Sub,,0,0,0,,Se detuvo.
+Dialogue: 0,0:05:51.16,0:05:52.71,Sub,,0,0,0,,Era la del banco.
+Dialogue: 0,0:05:53.03,0:05:56.09,Sub,,0,0,0,,La que ni siquiera había llegado a levantar.
+Dialogue: 0,0:05:56.77,0:05:58.29,Sub,,0,0,0,,Salma la apartó.
+Dialogue: 0,0:05:58.97,0:06:01.56,Sub,,0,0,0,,Traed una del almacén, por favor.
+Dialogue: 0,0:06:02.24,0:06:04.04,Sub,,0,0,0,,Elian fue corriendo.
+Dialogue: 0,0:06:04.36,0:06:06.75,Sub,,0,0,0,,Encontró una del mismo tamaño,
+Dialogue: 0,0:06:06.81,0:06:09.25,Sub,,0,0,0,,la revisó y regresó con ella.
+Dialogue: 0,0:06:09.57,0:06:11.39,Sub,,0,0,0,,El cliente la aceptó y,
+Dialogue: 0,0:06:11.45,0:06:14.26,Sub,,0,0,0,,poco después, se marchó con su pedido.
+Dialogue: 0,0:06:14.94,0:06:18.68,Sub,,0,0,0,,Salma esperó hasta que el ruido de sus pasos desapareció.
+Dialogue: 0,0:06:19.36,0:06:21.97,Sub,,0,0,0,,¿Has terminado de revisar las demás?
+Dialogue: 0,0:06:22.65,0:06:23.40,Sub,,0,0,0,,Sí.
+Dialogue: 0,0:06:24.08,0:06:27.23,Sub,,0,0,0,,Mara abrió la boca, pero Elian habló antes.
+Dialogue: 0,0:06:27.91,0:06:28.81,Sub,,0,0,0,,Bueno…
+Dialogue: 0,0:06:29.28,0:06:30.57,Sub,,0,0,0,,creo que sí.
+Dialogue: 0,0:06:31.25,0:06:33.95,Sub,,0,0,0,,Salma le tendió la jarra agrietada.
+Dialogue: 0,0:06:34.63,0:06:36.94,Sub,,0,0,0,,Llévala a la mesa de trabajo.
+Dialogue: 0,0:06:37.62,0:06:39.10,Sub,,0,0,0,,Elian la cogió.
+Dialogue: 0,0:06:39.42,0:06:43.37,Sub,,0,0,0,,Le molestaba que Mara hubiera presenciado todo aquello.
+Dialogue: 0,0:06:43.69,0:06:47.31,Sub,,0,0,0,,Le molestaba aún más que no hubiera sido culpa de Mara.
+Dialogue: 0,0:06:47.99,0:06:51.96,Sub,,0,0,0,,Dejó el recipiente sobre la mesa y se volvió hacia Salma.
+Dialogue: 0,0:06:52.64,0:06:54.42,Sub,,0,0,0,,Puedo hacerlo mejor.
+Dialogue: 0,0:06:55.10,0:06:56.49,Sub,,0,0,0,,Espero que sí.
+Dialogue: 0,0:06:57.17,0:06:59.28,Sub,,0,0,0,,Si me dejases ir a la feria,
+Dialogue: 0,0:06:59.34,0:07:03.36,Sub,,0,0,0,,verías que puedo hacer muchas más cosas que revisar jarras.
+Dialogue: 0,0:07:04.04,0:07:06.84,Sub,,0,0,0,,Salma se apoyó en el borde de la mesa.
+Dialogue: 0,0:07:07.52,0:07:08.68,Sub,,0,0,0,,¿Qué cosas?
+Dialogue: 0,0:07:09.36,0:07:11.03,Sub,,0,0,0,,Ayudar a vender.
+Dialogue: 0,0:07:11.35,0:07:12.98,Sub,,0,0,0,,Hablar con la gente.
+Dialogue: 0,0:07:13.30,0:07:15.08,Sub,,0,0,0,,Aprender los caminos.
+Dialogue: 0,0:07:15.40,0:07:17.03,Sub,,0,0,0,,Lo que haga falta.
+Dialogue: 0,0:07:17.71,0:07:19.81,Sub,,0,0,0,,¿Y quién revisaría las jarras?
+Dialogue: 0,0:07:20.49,0:07:22.59,Sub,,0,0,0,,Elian no supo qué decir.
+Dialogue: 0,0:07:23.27,0:07:25.17,Sub,,0,0,0,,Mara podría hacerlo.
+Dialogue: 0,0:07:25.85,0:07:29.27,Sub,,0,0,0,,Desde el patio llegó un ruido de barro contra madera.
+Dialogue: 0,0:07:29.59,0:07:31.41,Sub,,0,0,0,,Era la cesta de Mara.
+Dialogue: 0,0:07:31.73,0:07:36.03,Sub,,0,0,0,,Elian conocía el ruido que hacía cuando la dejaba con las dos manos.
+Dialogue: 0,0:07:36.35,0:07:38.69,Sub,,0,0,0,,Esta vez solo había sonado una vez,
+Dialogue: 0,0:07:38.75,0:07:41.33,Sub,,0,0,0,,como si la hubiera soltado de lado.
+Dialogue: 0,0:07:42.01,0:07:45.13,Sub,,0,0,0,,Mara tiene su propio trabajo —dijo Salma.
+Dialogue: 0,0:07:45.81,0:07:47.98,Sub,,0,0,0,,Elian miró hacia el patio.
+Dialogue: 0,0:07:48.30,0:07:50.67,Sub,,0,0,0,,La cesta había quedado tumbada.
+Dialogue: 0,0:07:50.99,0:07:52.81,Sub,,0,0,0,,Mara volvió por ella.
+Dialogue: 0,0:07:53.13,0:07:55.49,Sub,,0,0,0,,La levantó de un asa sin mirarlo,
+Dialogue: 0,0:07:55.55,0:07:58.72,Sub,,0,0,0,,pero en el suelo había quedado una miga grande.
+Dialogue: 0,0:07:59.04,0:08:00.78,Sub,,0,0,0,,Parecía de su pan.
+Dialogue: 0,0:08:01.10,0:08:07.51,Sub,,0,0,0,,Antes, cuando partían uno, Mara siempre le daba el pedazo grande si él fingía que no se daba cuenta.
+Dialogue: 0,0:08:07.83,0:08:11.47,Sub,,0,0,0,,A Elian le habría gustado desandar lo que acababa de decir,
+Dialogue: 0,0:08:11.53,0:08:15.12,Sub,,0,0,0,,por lo menos hasta donde aún no había usado su nombre.
+Dialogue: 0,0:08:15.80,0:08:17.71,Sub,,0,0,0,,Tocó el mapa de arcilla,
+Dialogue: 0,0:08:17.77,0:08:20.53,Sub,,0,0,0,,que sobresalía un poco de su túnica.
+Dialogue: 0,0:08:20.85,0:08:25.30,Sub,,0,0,0,,La víspera había ensayado aquella conversación en el escalón.
+Dialogue: 0,0:08:25.62,0:08:29.83,Sub,,0,0,0,,En su versión nadie tenía que quedarse para que él pudiera irse.
+Dialogue: 0,0:08:30.51,0:08:33.37,Sub,,0,0,0,,Entonces nunca voy a salir de aquí.
+Dialogue: 0,0:08:34.05,0:08:35.70,Sub,,0,0,0,,No he dicho eso.
+Dialogue: 0,0:08:36.38,0:08:39.46,Sub,,0,0,0,,Pero si cada día tengo que hacer lo mismo…
+Dialogue: 0,0:08:40.14,0:08:42.95,Sub,,0,0,0,,Hoy necesito que termines tu trabajo.
+Dialogue: 0,0:08:43.27,0:08:45.56,Sub,,0,0,0,,Mañana hablaremos del viaje.
+Dialogue: 0,0:08:46.24,0:08:48.27,Sub,,0,0,0,,Elian quiso insistir.
+Dialogue: 0,0:08:48.59,0:08:50.50,Sub,,0,0,0,,Tenía la sensación de que,
+Dialogue: 0,0:08:50.56,0:08:52.86,Sub,,0,0,0,,si no lo hacía en aquel instante,
+Dialogue: 0,0:08:52.92,0:08:55.40,Sub,,0,0,0,,la oportunidad se le escaparía.
+Dialogue: 0,0:08:56.08,0:08:59.80,Sub,,0,0,0,,Pero Salma ya estaba recogiendo las herramientas.
+Dialogue: 0,0:09:02.90,0:09:04.37,Sub,,0,0,0,,A la hora de comer,
+Dialogue: 0,0:09:04.43,0:09:06.43,Sub,,0,0,0,,Elian se sentó en el patio,
+Dialogue: 0,0:09:06.49,0:09:08.20,Sub,,0,0,0,,lejos de las mesas.
+Dialogue: 0,0:09:08.52,0:09:14.93,Sub,,0,0,0,,Partió el pan que le quedaba y lanzó una miga a un pájaro que había encontrado refugio junto al muro.
+Dialogue: 0,0:09:15.61,0:09:18.12,Sub,,0,0,0,,Mara se acercó con su tablilla.
+Dialogue: 0,0:09:18.80,0:09:20.43,Sub,,0,0,0,,Si te vas a la feria,
+Dialogue: 0,0:09:20.49,0:09:22.95,Sub,,0,0,0,,yo no me quedo a hacer tu trabajo.
+Dialogue: 0,0:09:23.63,0:09:25.58,Sub,,0,0,0,,Elian bajó los ojos.
+Dialogue: 0,0:09:25.90,0:09:28.49,Sub,,0,0,0,,Tenía una miga pegada al pulgar.
+Dialogue: 0,0:09:29.17,0:09:31.53,Sub,,0,0,0,,No tenía que haber dicho eso.
+Dialogue: 0,0:09:32.21,0:09:34.30,Sub,,0,0,0,,Elian masticó despacio.
+Dialogue: 0,0:09:34.98,0:09:36.83,Sub,,0,0,0,,¿Tú quieres ir a la feria?
+Dialogue: 0,0:09:37.51,0:09:38.43,Sub,,0,0,0,,Claro.
+Dialogue: 0,0:09:39.11,0:09:40.96,Sub,,0,0,0,,Aquello le sorprendió.
+Dialogue: 0,0:09:41.64,0:09:43.88,Sub,,0,0,0,,¿Por qué no lo has dicho nunca?
+Dialogue: 0,0:09:44.56,0:09:46.66,Sub,,0,0,0,,Porque no me preguntabas.
+Dialogue: 0,0:09:47.34,0:09:52.00,Sub,,0,0,0,,Elian había dejado el pedazo grande de pan al otro lado de la rodilla.
+Dialogue: 0,0:09:52.32,0:09:53.67,Sub,,0,0,0,,Se lo acercó.
+Dialogue: 0,0:09:53.99,0:09:55.62,Sub,,0,0,0,,Mara no lo cogió.
+Dialogue: 0,0:09:56.30,0:09:58.27,Sub,,0,0,0,,No era por el pan —dijo.
+Dialogue: 0,0:09:58.95,0:09:59.90,Sub,,0,0,0,,Lo sé.
+Dialogue: 0,0:10:00.22,0:10:02.17,Sub,,0,0,0,,Elian bajó el pedazo.
+Dialogue: 0,0:10:02.49,0:10:07.79,Sub,,0,0,0,,Le había salido «lo sé» con la voz que ponía cuando no quería que le preguntaran más.
+Dialogue: 0,0:10:08.11,0:10:10.72,Sub,,0,0,0,,Probó a decirlo de otra manera—.
+Dialogue: 0,0:10:11.04,0:10:14.95,Sub,,0,0,0,,A Salma no le iba a parecer bien dejar el patio sin nadie.
+Dialogue: 0,0:10:15.27,0:10:19.29,Sub,,0,0,0,,Y pensé que si decía tu nombre ya no tenía que pensar más.
+Dialogue: 0,0:10:19.97,0:10:23.60,Sub,,0,0,0,,Mara se agachó a sacarse una brizna de la sandalia.
+Dialogue: 0,0:10:23.92,0:10:26.02,Sub,,0,0,0,,La enrolló entre los dedos.
+Dialogue: 0,0:10:26.70,0:10:31.15,Sub,,0,0,0,,Podías haber preguntado cómo dejarlo hecho antes de salir.
+Dialogue: 0,0:10:31.83,0:10:32.58,Sub,,0,0,0,,Sí.
+Dialogue: 0,0:10:33.26,0:10:35.92,Sub,,0,0,0,,Eso no lo ensayaste en el escalón.
+Dialogue: 0,0:10:36.60,0:10:38.03,Sub,,0,0,0,,Elian la miró.
+Dialogue: 0,0:10:38.35,0:10:42.75,Sub,,0,0,0,,No sabía que Mara hubiera pasado por delante del taller la víspera.
+Dialogue: 0,0:10:43.07,0:10:50.69,Sub,,0,0,0,,De repente le dio todavía más vergüenza acordarse de las veces que había fingido la voz de Salma para decirse que sí.
+Dialogue: 0,0:10:51.37,0:10:53.26,Sub,,0,0,0,,Esa parte no —dijo.
+Dialogue: 0,0:10:53.94,0:10:57.47,Sub,,0,0,0,,Mara se sentó, aunque dejó un hueco entre los dos.
+Dialogue: 0,0:10:57.79,0:11:00.25,Sub,,0,0,0,,Abrió la mano para coger el pan.
+Dialogue: 0,0:11:00.57,0:11:02.20,Sub,,0,0,0,,Lo partió de nuevo.
+Dialogue: 0,0:11:02.52,0:11:05.43,Sub,,0,0,0,,Esta vez se quedó con el pedazo grande.
+Dialogue: 0,0:11:06.11,0:11:08.01,Sub,,0,0,0,,Le mostró la tablilla.
+Dialogue: 0,0:11:08.33,0:11:15.02,Sub,,0,0,0,,Había anotado varios pedidos, algunos con dibujos sencillos para distinguir las formas de los recipientes.
+Dialogue: 0,0:11:15.70,0:11:19.42,Sub,,0,0,0,,Mi hermano dice que en la feria hay puestos de todo tipo.
+Dialogue: 0,0:11:19.74,0:11:25.53,Sub,,0,0,0,,Quiero ver cómo hacen las cuentas los mercaderes que venden cosas que vienen de muy lejos.
+Dialogue: 0,0:11:26.21,0:11:28.39,Sub,,0,0,0,,Yo quiero conocer el camino.
+Dialogue: 0,0:11:29.07,0:11:31.08,Sub,,0,0,0,,Pues estamos arreglados.
+Dialogue: 0,0:11:31.40,0:11:34.79,Sub,,0,0,0,,Tú mirando las montañas y yo contando cosas.
+Dialogue: 0,0:11:35.47,0:11:36.89,Sub,,0,0,0,,Elian sonrió.
+Dialogue: 0,0:11:37.21,0:11:40.61,Sub,,0,0,0,,Luego vio una marca en la tablilla que no reconoció.
+Dialogue: 0,0:11:41.29,0:11:42.53,Sub,,0,0,0,,¿Qué es eso?
+Dialogue: 0,0:11:43.21,0:11:46.31,Sub,,0,0,0,,Un pedido que todavía no está completo.
+Dialogue: 0,0:11:46.63,0:11:49.52,Sub,,0,0,0,,Cuando falta algo, hago una raya aquí.
+Dialogue: 0,0:11:50.20,0:11:52.75,Sub,,0,0,0,,Elian pensó en la jarra agrietada.
+Dialogue: 0,0:11:53.43,0:11:55.57,Sub,,0,0,0,,¿Y si se te olvida comprobarlo?
+Dialogue: 0,0:11:56.25,0:11:58.20,Sub,,0,0,0,,Por eso hago la raya.
+Dialogue: 0,0:11:58.88,0:12:02.39,Sub,,0,0,0,,Mara se levantó y se sacudió las migas de la túnica.
+Dialogue: 0,0:12:03.07,0:12:05.68,Sub,,0,0,0,,Voy a ayudar a Salma con los sacos.
+Dialogue: 0,0:12:06.36,0:12:09.33,Sub,,0,0,0,,Elian se quedó un rato más en el patio.
+Dialogue: 0,0:12:09.65,0:12:11.07,Sub,,0,0,0,,Sacó el mapa.
+Dialogue: 0,0:12:11.39,0:12:15.60,Sub,,0,0,0,,El camino de carbón le había dejado una raya negra en el pulgar.
+Dialogue: 0,0:12:15.92,0:12:19.25,Sub,,0,0,0,,Fue al almacén a buscar más pedazos de jarra.
+Dialogue: 0,0:12:19.93,0:12:24.42,Sub,,0,0,0,,Sobre una de ellas hizo una marca para cada jarra que debía revisar.
+Dialogue: 0,0:12:24.74,0:12:28.00,Sub,,0,0,0,,En otra dibujó un recipiente con el cuello largo,
+Dialogue: 0,0:12:28.06,0:12:31.26,Sub,,0,0,0,,otro con dos asas y otro con la boca ancha.
+Dialogue: 0,0:12:31.58,0:12:34.77,Sub,,0,0,0,,Le llevó más tiempo del que había imaginado.
+Dialogue: 0,0:12:35.45,0:12:39.77,Sub,,0,0,0,,Cuando terminó, volvió a examinar las jarras del siguiente pedido.
+Dialogue: 0,0:12:40.09,0:12:42.23,Sub,,0,0,0,,No se limitó a contarlas.
+Dialogue: 0,0:12:42.55,0:12:44.16,Sub,,0,0,0,,Las giró una por una,
+Dialogue: 0,0:12:44.22,0:12:47.99,Sub,,0,0,0,,comprobó sus bordes y las separó en pequeños grupos.
+Dialogue: 0,0:12:48.67,0:12:52.58,Sub,,0,0,0,,En la última encontró una irregularidad cerca del asa.
+Dialogue: 0,0:12:52.90,0:12:56.51,Sub,,0,0,0,,No sabía si era una grieta o una marca de la arcilla.
+Dialogue: 0,0:12:57.19,0:13:00.12,Sub,,0,0,0,,Estuvo a punto de dejarla en su sitio.
+Dialogue: 0,0:13:00.80,0:13:03.11,Sub,,0,0,0,,Entonces la llevó a Salma.
+Dialogue: 0,0:13:03.79,0:13:05.76,Sub,,0,0,0,,Esta no sé si está bien.
+Dialogue: 0,0:13:06.44,0:13:09.29,Sub,,0,0,0,,Salma la examinó a la luz de la puerta.
+Dialogue: 0,0:13:09.97,0:13:11.28,Sub,,0,0,0,,Está bien.
+Dialogue: 0,0:13:11.60,0:13:14.10,Sub,,0,0,0,,Es una marca de cuando la hicieron.
+Dialogue: 0,0:13:14.78,0:13:20.50,Sub,,0,0,0,,Le devolvió la jarra y reparó en el trozo de cerámica que Elian llevaba en la otra mano.
+Dialogue: 0,0:13:21.18,0:13:22.11,Sub,,0,0,0,,¿Y eso?
+Dialogue: 0,0:13:22.79,0:13:25.18,Sub,,0,0,0,,Es para no olvidarme de ninguna.
+Dialogue: 0,0:13:25.86,0:13:28.01,Sub,,0,0,0,,Salma observó los dibujos.
+Dialogue: 0,0:13:28.69,0:13:30.40,Sub,,0,0,0,,¿Has revisado todas?
+Dialogue: 0,0:13:31.08,0:13:33.18,Sub,,0,0,0,,Elian señaló las marcas.
+Dialogue: 0,0:13:33.86,0:13:34.98,Sub,,0,0,0,,Estas sí.
+Dialogue: 0,0:13:35.30,0:13:37.22,Sub,,0,0,0,,Me quedan las del fondo.
+Dialogue: 0,0:13:37.90,0:13:40.64,Sub,,0,0,0,,Salma miró hacia el fondo del patio.
+Dialogue: 0,0:13:41.32,0:13:44.64,Sub,,0,0,0,,Déjame el trozo en la mesa cuando termines.
+Dialogue: 0,0:13:45.32,0:13:47.40,Sub,,0,0,0,,Elian regresó al patio.
+Dialogue: 0,0:13:47.72,0:13:52.08,Sub,,0,0,0,,Esperaba, al menos, que Salma le dijera algo acerca del viaje.
+Dialogue: 0,0:13:52.40,0:13:55.29,Sub,,0,0,0,,Pero todavía quedaban jarras por revisar y,
+Dialogue: 0,0:13:55.35,0:13:58.56,Sub,,0,0,0,,aquella vez, no pensaba dejarlas a medias.
+Dialogue: 0,0:14:01.66,0:14:09.84,Sub,,0,0,0,,A la mañana siguiente, Daro extendió sobre una mesa varias cuerdas y unas piezas de madera que servirían para asegurar la carga.
+Dialogue: 0,0:14:10.52,0:14:13.38,Sub,,0,0,0,,Elian llegó con la escoba sobre el hombro.
+Dialogue: 0,0:14:13.70,0:14:15.76,Sub,,0,0,0,,Mara estaba junto a la mesa,
+Dialogue: 0,0:14:15.82,0:14:17.53,Sub,,0,0,0,,hablando con Salma.
+Dialogue: 0,0:14:18.21,0:14:20.42,Sub,,0,0,0,,Ven —le dijo esta última.
+Dialogue: 0,0:14:21.10,0:14:22.94,Sub,,0,0,0,,Elian dejó la escoba.
+Dialogue: 0,0:14:23.62,0:14:26.72,Sub,,0,0,0,,Tenemos que llevar varios pedidos a la feria.
+Dialogue: 0,0:14:27.04,0:14:30.42,Sub,,0,0,0,,Daro se ocupará del camino y de los animales.
+Dialogue: 0,0:14:30.74,0:14:33.20,Sub,,0,0,0,,Mara me ayudará con las cuentas.
+Dialogue: 0,0:14:33.88,0:14:35.77,Sub,,0,0,0,,Elian miró a su amiga.
+Dialogue: 0,0:14:36.09,0:14:39.02,Sub,,0,0,0,,Ella intentó disimular una sonrisa.
+Dialogue: 0,0:14:39.70,0:14:44.76,Sub,,0,0,0,,Salma puso sobre la mesa el pedazo de jarra que él le había dejado la víspera.
+Dialogue: 0,0:14:45.44,0:14:50.74,Sub,,0,0,0,,Ayer podrías haber puesto una raya por todas y venir a decirme que habías acabado.
+Dialogue: 0,0:14:51.06,0:14:54.40,Sub,,0,0,0,,En cambio, me trajiste la que no sabías juzgar.
+Dialogue: 0,0:14:55.08,0:14:58.67,Sub,,0,0,0,,Elian buscó en la cerámica la marca de aquella jarra.
+Dialogue: 0,0:14:58.99,0:15:02.88,Sub,,0,0,0,,La había hecho torcida porque tenía la otra mano ocupada.
+Dialogue: 0,0:15:03.56,0:15:07.58,Sub,,0,0,0,,En el camino también habrá cosas que no sepamos —dijo Salma—.
+Dialogue: 0,0:15:07.90,0:15:10.98,Sub,,0,0,0,,¿Podrías llevar el registro de lo que cargamos,
+Dialogue: 0,0:15:11.04,0:15:13.70,Sub,,0,0,0,,de lo que entregamos y de lo que nos queda?
+Dialogue: 0,0:15:14.38,0:15:15.60,Sub,,0,0,0,,¿En el camino?
+Dialogue: 0,0:15:16.28,0:15:19.92,Sub,,0,0,0,,Mañana, Daro va a preparar la carga con tus marcas.
+Dialogue: 0,0:15:20.24,0:15:23.07,Sub,,0,0,0,,Si puede hacerlo sin que tú se las expliques,
+Dialogue: 0,0:15:23.13,0:15:24.07,Sub,,0,0,0,,vienes.
+Dialogue: 0,0:15:24.75,0:15:27.11,Sub,,0,0,0,,Mara le acercó una tablilla.
+Dialogue: 0,0:15:27.79,0:15:30.95,Sub,,0,0,0,,Haz una marca para las cuerdas —dijo Daro—.
+Dialogue: 0,0:15:31.27,0:15:35.48,Sub,,0,0,0,,Siempre aparece alguien que asegura que no se ha llevado la última.
+Dialogue: 0,0:15:36.16,0:15:40.24,Sub,,0,0,0,,Mara levantó la cuerda en la que Daro tenía apoyado el codo.
+Dialogue: 0,0:15:40.56,0:15:44.17,Sub,,0,0,0,,Él se hizo a un lado sin dejar de mirar la tablilla.
+Dialogue: 0,0:15:44.49,0:15:45.91,Sub,,0,0,0,,Elian se rio.
+Dialogue: 0,0:15:46.23,0:15:48.73,Sub,,0,0,0,,Sacó el mapa y lo puso al lado.
+Dialogue: 0,0:15:49.05,0:15:51.93,Sub,,0,0,0,,El camino de carbón se acababa en el borde,
+Dialogue: 0,0:15:51.99,0:15:53.27,Sub,,0,0,0,,como siempre.
+Dialogue: 0,0:15:53.59,0:15:58.57,Sub,,0,0,0,,Apoyó la tablilla contra el pedazo de jarra y buscó el sitio por donde seguir.

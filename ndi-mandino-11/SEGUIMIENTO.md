@@ -1,3 +1,8 @@
+## Vídeo: primer capítulo completo, Santa
+
+- [Reel C01 de 16:02, fuentes e ilustraciones](video/reels/c01-completo/README.md): 27 planos, ocho ilustraciones distintas (cuatro nuevas), audio H corregido íntegro y subtítulos. MP4 íntegro entregado en ChatGPT y archivado de forma reconstruible en GitHub. Sin publicación en Facebook.
+- [Ampliación visual propuesta](video/reels/c01-completo/AMPLIACION_VISUAL.md): 26 ilustraciones distintas; no confundir cambio de plano con ilustración nueva.
+
 ## Audiolibro H: C01 revisado
 
 - [Frase corregida en el capítulo 1](audiolibro/produccion-v2/revisiones/C01_H_R1.md): misma voz Santa y pausas, únicas palabras nuevas en ese capítulo; resto de pistas, PDF y manuscrito sin cambios. El [Short V2](video/shorts/c01-piloto/v2/README.md) conserva la misma revisión. Para la serie de vídeo, el director ha especificado un Reel por capítulo completo.
