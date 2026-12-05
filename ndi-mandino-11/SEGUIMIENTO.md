@@ -2,6 +2,8 @@
 
 ## Vigente · El pequeño gran vendedor (título de trabajo)
 
+- [C05 V3: el techo que no era suyo](manuscrito/C05_REFUGIO_V3.md). Tras saber que no llegarán al molino, Elian quiere el cobijo antes de entender a quién quitaría el sitio. El grupo acaba a la intemperie en el recodo, donde empieza la noche de C06. 705 palabras aproximadas de escena nueva; paisaje de los árboles, viñeta y cierre conservados.
+
 - [Cuaderno V3 de retos ilustrados](cuaderno/CUADERNO_ILUSTRADO_V3_RETOS_DE_ELIAN.pdf): cinco problemas originales por deducción, no por simple conteo. [Investigación, decisiones y verificación](cuaderno/CUADERNO_ILUSTRADO_V3.md). Sustituye a V2 en el siguiente montaje, no en el PDF anterior.
 
 - [C14 V5.1](manuscrito/C14_DECISION_V5_1.md): Mara renuncia a comprar si pagar tres la deja sin poder reparar la balanza. Ayuda con la caja antes de que el hombre le ofrezca dos. El mercader del aceite pregunta por las jarras a Daro, no a Elian; se conserva la primera venta propia en C15. 373 palabras más que C14 V5. [C06 V4.1](manuscrito/C06_NOCHE_V4_1.md): en la noche aún dice «la mujer del molino»; aprende «Iria» por la mañana. Versiones anteriores conservadas, sin reabrir el cierre.
