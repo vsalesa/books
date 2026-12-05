@@ -1,0 +1,20 @@
+{
+  "pages_provisional": 180,
+  "paper": "white",
+  "trim_mm": [
+    148.0,
+    210.0
+  ],
+  "bleed_mm": 3.175,
+  "spine_mm": 10.296143999999998,
+  "cover_mm": [
+    312.646144,
+    216.35
+  ],
+  "native_art_px": [
+    1510,
+    1042
+  ],
+  "native_art_effective_ppi": 122.3,
+  "status": "prueba grafica; no publicar"
+}

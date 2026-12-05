@@ -1,3 +1,10 @@
+## Pruebas de cubierta, páginas editoriales y controles
+
+- [Portada frontal A5](cubierta/PORTADA_FRONTAL_A5_V1.pdf) y [cubierta desplegada KDP de prueba](cubierta/CUBIERTA_KDP_PRUEBA_180P_V1.pdf). Hipótesis de 180 páginas y papel blanco, ajustable. No lista para publicar: confirmar cantidad de páginas, material y máster de 300 ppp.
+- [Muestra separada de páginas anteriores y posteriores](complementos/MUESTRA_PAGINAS_EDITORIALES_V1.pdf): sin integrar en el manuscrito de lectura. Incluye portadilla, créditos, dedicatoria propuesta, prólogo, mapa y material del viajero, cuento breve con cuatro viñetas y colofón. No se cuenta para el objetivo de extensión.
+- [Auditoría de cierres](editorial/AUDITORIA_CIERRES_V5_3.md): 15 finales, 14 transiciones y 58 bloques narrativos del PDF verificado. Conservar última imagen; asignar antes de la revisión literaria los cinco ajustes localizados.
+- [Matriz de revisión comparada](editorial/MATRIZ_REVISION_LITERARIA_COMPARADA_V1.md): medición según la arquitectura de Books y cuatro comprobaciones de muestra. El cotejo íntegro con Mandino queda para después, no se declara realizado. El último PDF narrativo verificado sigue siendo V5.3 (117 páginas); si hay otro corte, fijar URL/SHA/PDF antes del cotejo. Sin cambios de manuscrito ni aprobaciones nuevas.
+
 ## V5.3: juegos a página completa
 
 - [Lectura V5.3](lectura/LECTURA_AMPLIADA_V5_3.pdf) y [cuaderno V5.3](cuaderno/CUADERNO_ILUSTRADO_V5_3.pdf): las cinco láminas llenan el A5. El folio se mantiene abajo, centrado, en la misma posición que el resto del libro y sobre la ilustración. Verificados posición, texto y soluciones. El manuscrito sigue en 117 páginas; no cambia el siguiente bloque de prosa.
