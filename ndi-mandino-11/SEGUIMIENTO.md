@@ -1,3 +1,8 @@
+## Ampliación tras la lectura de 110 páginas
+
+- Dos escenas candidatas nuevas: [C02 V5](manuscrito/C02_LAS_BOLSAS_V5.md) y [C15 V4](manuscrito/C15_EMOCION_V4.md). Antes de salir, Elian renuncia al paseo con Daro para ayudar al sobrino de la mujer de las esteras; al regreso le cede la prueba que decide la primera venta. Se mantienen la prueba de la tablilla, el encargo de Iria, la jarra de los peces sin vender, el cierre del mapa y las puertas editoriales pendientes. Revisión interna de continuidad y cierres; resta integrarlas en maqueta y revisar el bloque/acto en conjunto. No se declaran páginas nuevas sin exportar.
+- Sustituir juegos V3: dibujos narrativos originales en grafito y aguada, con todas las pistas en objetos de la escena. El PDF V3 se conserva como versión anterior, no como meta.
+
 # Seguimiento
 
 ## Vigente · El pequeño gran vendedor (título de trabajo)
