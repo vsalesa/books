@@ -1,3 +1,8 @@
+## Lectura V5.14: el cruce sin saltos de continuidad
+
+- [PDF verificado](lectura/LECTURA_AMPLIADA_V5_14.pdf#page=89) · [balance y criterios](editorial/REVISION_EDITORIAL_C10_C12_V5_14.md). C10–C12 revisados; solo se aclaran el cesto de Mara y la continuidad de la tablilla en C12. Cierre y cuaderno intactos. Son 122 páginas.
+- Tanda 20:05 completada. Próxima a las 20:35 Madrid: C13–C15 y balance de la lectura global sin tocar el final. El audiolibro V5.12 se mantiene como trabajo separado.
+
 ## Audiolibro Santa: primeras dos pistas verificadas
 
 - [Índice de descarga parcial](audiolibro/produccion-v1/ESCUCHAR.md): C07 y C10, producidos en paralelo. Faltan 13 capítulos y las dos pistas del cuaderno. Se añadió guardado por locución al generar para reanudar sin repetir el trabajo si se suspende la sesión. La lectura base sigue siendo V5.12.
