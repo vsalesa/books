@@ -9,7 +9,7 @@ Dos versiones de **Más allá de la puerta**, con el capítulo 1 íntegro. El au
 | A · Marcada | 8 exposiciones/s: tres fotogramas de vídeo por dibujo. | [C01 completo A](C01_COMPLETO_A.mp4) |
 | B · Suave | 12 exposiciones/s: dos fotogramas de vídeo por dibujo. | [C01 completo B](C01_COMPLETO_B.mp4) |
 
-Fuera de esos 5,5 segundos, las dos versiones conservan el montaje largo anterior. No se pretende que el resto del capítulo ya incorpore actuación animada ni que estén incluidas las 26 ilustraciones propuestas. El director validará la cadencia antes de extenderla. No se publica en redes.
+Fuera de esos 5,5 segundos, las dos versiones conservan el montaje largo anterior. No se pretende que el resto del capítulo ya incorpore actuación animada ni que estén incluidas las 26 ilustraciones propuestas. El director eligió A · Marcada. Los MP4 de aquí son copias ligeras de comparación; falta un máster de mayor calidad para la ampliación definitiva. No se publica en redes.
 
 - [Clips aislados, proyecto editable y referencias](../animacion-jarra/comparativa/README.md).
 - [Plan de la serie](../../PLAN_SERIE_CAPITULOS.md). [Guion de ampliación](../AMPLIACION_VISUAL.md).

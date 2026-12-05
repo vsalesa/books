@@ -1,3 +1,8 @@
+## Serie de vídeo: A validada y máster separado
+
+- [Plan de la serie](video/reels/PLAN_SERIE_CAPITULOS.md): Víctor elige A · Marcada; ya no está pendiente decidir la cadencia. La comparación comprimida pierde textura y no se acepta como máster.
+- [Guion del puerto y taller](video/reels/c01-completo/PUERTO_Y_TALLER_GUION_VISUAL.md): ampliación iniciada con planos nuevos de carbón y llegada de Daro. Conservar Santa, audio, subtítulos y anteriores.
+
 ## Serie de vídeo: C01 completo en dos cadencias
 
 - [A/B del capítulo 1](video/reels/c01-completo/comparativa-ab/README.md): 16:02 ambas versiones, Santa intacta. A: 8 exposiciones/s; B: 12. Saltar a 5:35 (toma de 5,5 s). Resto del montaje largo anterior.
