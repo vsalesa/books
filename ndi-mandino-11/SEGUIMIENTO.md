@@ -2,6 +2,8 @@
 
 ## Vigente · El pequeño gran vendedor (título de trabajo)
 
+- [C01 revisión emocional](manuscrito/C01_EMOCION_V3.md): cuando Elian ofrece el trabajo de Mara para ir a la feria, ella no acepta que el pan sustituya a una disculpa. Elian reconoce por qué usó su nombre. Siembra la herida que vuelve en C07 y C09. G1 y cierre intactos; revisar ahora C02–C04 y continuar por todo el libro.
+
 - [Revisión de edad y protagonismo](ilustraciones/LISTA_REVISION_IMAGENES.md) con nuevas aperturas C09, C12 y C14, y [cinco juegos autónomos ilustrados](cuaderno/CUADERNO_ILUSTRADO_V2_PRUEBA.pdf). Pruebas guardadas por separado; todavía no incluidas en el corte de 87 páginas.
 
 - [Normas editoriales y lista operativa](NORMAS_EDITORIALES.md). [C15 ampliado V2.2](manuscrito/C15_AMPLIADO_V2_2.md): Elian vuelve solo al escalón del primero. Compara los dos mapas; la enseñanza sale de lo que estuvo a punto de ocultar y de la decisión que tomó, no de un diálogo didáctico. La imagen final cierra sin prometer otra aventura. Releído con el deseo de salir de C01, la oración de C13 y la entrega de C14; todavía fuera del PDF de 87 páginas.

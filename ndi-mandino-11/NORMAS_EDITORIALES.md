@@ -5,6 +5,7 @@ Vigentes para `ndi-mandino-11`. [Seguimiento](SEGUIMIENTO.md) · [Plan maestro y
 ## Historia y extensión
 - Título de trabajo: **El pequeño gran vendedor**. El PDF V1 de 72 páginas y el corte de 87 se preservan como borradores, no como entregas que cumplan el encargo largo.
 - Objetivo: al menos **180 páginas A5 con historia sustantiva**. Ganar extensión escribiendo secuencias completas: deseo, obstáculo, elección y consecuencia. No aumentar las páginas con blancos, tipografía, recapitulaciones o moralejas. La cifra se confirma sobre el PDF completo.
+- **Revisión de emoción en todo el libro:** cada escena decisiva debe dejar ver qué le importa al niño, qué teme perder y qué cambia entre él y los demás. Priorizar gestos, decisiones y frases que les cueste decir; evitar etiquetar emociones o acumular obstáculos de inventario. Revisar tanto el afecto, humor y alivio como la vergüenza o el miedo.
 - Elian tiene 11 años y Mara 12 durante todo el viaje. No crecen de edad entre capítulos. Lectura, voz y conflicto reconocibles para un lector de 11 años, sin infantilizarlo.
 - Diez enseñanzas cotejadas con la fuente que el director ha aceptado; preservar «Persistiré hasta alcanzar el éxito» y la espiritualidad explícita. Mantener trama y expresión propias. No subir la copia de consulta al repositorio.
 
@@ -28,7 +29,8 @@ Vigentes para `ndi-mandino-11`. [Seguimiento](SEGUIMIENTO.md) · [Plan maestro y
 - [x] Reescribir el final del libro con mirada retrospectiva y contrastarlo con C01, C13, la negociación de Mara y la promesa de probar una jarra con agua. [C15 ampliado, cierre V2.2](manuscrito/C15_AMPLIADO_V2_2.md).
 - [x] Leer y comprobar los quince cierres con el arranque del capítulo siguiente. C08 corregido en la salida del ensanche; C11 conserva una suspensión deliberada porque el capítulo culmina al esperar la comprobación, no al inventar la salida. Proteger los cierres en cada nueva ampliación.
 - [x] Añadir una escena completa a C13: echar mano de un relevo dudoso cuesta tiempo y deja el encargo sin responsable. Revisado con C12, C14 y el final; la oración y el cuadro vacío conservados.
-- [ ] Reforzar un arco con principio y consecuencia en C01–C04. Medir densidad, no solo páginas; después continuar las secuencias pendientes.
+- [x] Reforzar el primer roce de Elian y Mara: C01 prepara el reproche de C07 sin cambiar la condición para viajar ni el cierre.
+- [ ] Releer C02–C04 desde la ilusión de salir y la decepción de no poder cumplir. Continuar por los demás bloques con la misma pasada emocional. Medir densidad, no solo páginas; después continuar las secuencias pendientes.
 - [x] Revisar las 15 aperturas y 3 viñetas. C09, C12 y C14 tienen candidatas centradas en los niños; quedan anotadas mejoras opcionales de foco en C07 y C08.
 - [x] Convertir los cinco juegos en láminas autónomas y comprobar las soluciones contra cada imagen sin usar el capítulo. La prueba A5 mantiene las soluciones separadas.
 - [ ] Solo tras nuevas secuencias y controles, montar un corte actualizado; comprobar cierres, páginas reales, lectura A5 e ilustraciones. Mantener G2 y GA sin aprobar hasta revisión del director.
