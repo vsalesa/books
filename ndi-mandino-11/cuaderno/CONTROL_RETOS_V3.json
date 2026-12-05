@@ -1,0 +1,40 @@
+{
+  "j1": [
+    [
+      "ola",
+      "pez",
+      "hoja",
+      "sol"
+    ]
+  ],
+  "j2": [
+    "D"
+  ],
+  "j3": {
+    "validAssignments": 140,
+    "outcomes": [
+      1
+    ]
+  },
+  "j4": [
+    [
+      [
+        "Puerto",
+        "Aljibe",
+        "Molino",
+        "Feria"
+      ],
+      11
+    ]
+  ],
+  "j5": [
+    [
+      1,
+      2,
+      3,
+      0
+    ]
+  ],
+  "pdfSha256": "40f6c2d90b67227d982768618cb31e56efb580d9ba44c2655dd39df074c0f5f7",
+  "pages": 6
+}

@@ -16,7 +16,7 @@ Vigentes para `ndi-mandino-11`. [Seguimiento](SEGUIMIENTO.md) · [Plan maestro y
 
 ## Ilustraciones y juegos
 - Grafito y aguada, interior A5; una apertura ilustrada por capítulo y viñetas intermedias donde ayuden a imaginar o a respirar. El modelo visual es C01. Elian y Mara deben reconocerse como niños, también en silueta y postura. Cuando el interés de la escena sea suyo, son figura principal; los adultos reales conservan su edad y su responsabilidad.
-- Cada juego es opcional, comprensible y **resoluble por lo que se ve en su propia lámina**, sin consultar el capítulo ni saber nada de fuera. La consigna puede indicar qué observar, no aportar una pista que falte en el dibujo. Comprobar la respuesta antes de integrar la lámina. Si hay varias, convertirlo en exploración explícita o revisar el diseño.
+- Cada juego exige cruzar al menos dos pistas o decisiones; su dificultad consiste en deducir, no en descifrar una consigna poco clara. Cada juego es opcional, comprensible y **resoluble por lo que se ve en su propia lámina**, sin consultar el capítulo ni saber nada de fuera. La consigna puede indicar qué observar, no aportar una pista que falte en el dibujo. Comprobar la respuesta antes de integrar la lámina. Si hay varias, convertirlo en exploración explícita o revisar el diseño.
 - Usar láminas ilustradas de grafito y aguada sobre pergamino claro, no fichas SVG de aspecto esquemático. Guardar originales visibles y versiones en GitHub. Situar juegos fuera de la escena de cierre y mantener soluciones aparte. 
 
 ## Forma de trabajo

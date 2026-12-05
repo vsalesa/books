@@ -2,6 +2,8 @@
 
 ## Vigente · El pequeño gran vendedor (título de trabajo)
 
+- [Cuaderno V3 de retos ilustrados](cuaderno/CUADERNO_ILUSTRADO_V3_RETOS_DE_ELIAN.pdf): cinco problemas originales por deducción, no por simple conteo. [Investigación, decisiones y verificación](cuaderno/CUADERNO_ILUSTRADO_V3.md). Sustituye a V2 en el siguiente montaje, no en el PDF anterior.
+
 - [C14 V5.1](manuscrito/C14_DECISION_V5_1.md): Mara renuncia a comprar si pagar tres la deja sin poder reparar la balanza. Ayuda con la caja antes de que el hombre le ofrezca dos. El mercader del aceite pregunta por las jarras a Daro, no a Elian; se conserva la primera venta propia en C15. 373 palabras más que C14 V5. [C06 V4.1](manuscrito/C06_NOCHE_V4_1.md): en la noche aún dice «la mujer del molino»; aprende «Iria» por la mañana. Versiones anteriores conservadas, sin reabrir el cierre.
 
 - **12:00 Madrid, segunda unidad** · [C14, dos encargos a la vez](manuscrito/C14_DECISION_V5.md). El hombre del aceite le pregunta a Elian por las jarras y solo espera hasta que vuelva su carro. Al delegar la entrega, Elian renuncia al puesto que se había imaginado para hacerse cargo de su error con Iria. Control con C11, C13 y C15: la cuenta del porte no cambia, salen las tres jarras y no cambia la última imagen. Después del PDF de 93 páginas.
