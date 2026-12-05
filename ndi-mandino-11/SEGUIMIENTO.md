@@ -1,3 +1,7 @@
+## Cuaderno de Elian: Pistas del viaje
+
+- [Tres juegos y preguntas](cuaderno/PISTAS_DEL_VIAJE_V1.md) · [soluciones aparte](cuaderno/SOLUCIONES_PISTAS_DEL_VIAJE_V1.md) · [control editorial](editorial/CONTROL_CUADERNO_PISTAS_V1.md). Los dos acertijos tienen solución comprobada; la lectura del mapa admite interpretaciones razonadas. Complemento opcional separado; no cambia el final ni se modifica el PDF de lectura.
+
 ## Lectura V5.11: el refugio y el pan
 
 - [PDF verificado](lectura/LECTURA_AMPLIADA_V5_11.pdf#page=46) · [justificación del criterio y regresión](editorial/REVISION_EDITORIAL_C04_C06_V5_11.md) · [evolución](editorial/EVOLUCION_EDITORIAL.md). Revisados C04–C06; solo cambia el refugio. C05 sigue terminando con el barro en manos de Daro y C15 queda idéntico.
