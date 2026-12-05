@@ -15,5 +15,8 @@ Dirección B: grafito y aguada. No son arte definitivo ni aprobación GA. Conser
 | C10 | [PNG](C10_APERTURA_V1.png) | Tablillas y punzón junto a las raíces. Recuadros sin datos ni señales de recepción. |
 | C11 | [PNG](C11_APERTURA_V1.png) | Pico de la piedra y comienzo de la vereda entre paredes. No muestra la salida. |
 | C12 | [PNG](C12_APERTURA_V1.png) | Daro guía a una mula, no a las dos de golpe. Muros, curva y control del adulto visibles. |
+| C13 | [PNG](C13_APERTURA_V1.png) | Umbral del molino, canal y saco. Puerta sin Iria; no atribuye la salida del conflicto a la oración. |
+| C14 | [PNG](C14_APERTURA_V1.png) | La feria empieza a recoger: estera y toldo. No repite las manos del momento de entrega. |
+| C15 | [PNG](C15_APERTURA_V1.png) | Banco y escoba al regreso. No muestra la entrada del niño ni reproduce el gesto final. |
 
-**Avance:** 12/15 aperturas. [Escenas e ilustraciones interiores](../LISTA_REVISION_IMAGENES.md).
+**Avance:** 15/15 aperturas. [Escenas e ilustraciones interiores](../LISTA_REVISION_IMAGENES.md).

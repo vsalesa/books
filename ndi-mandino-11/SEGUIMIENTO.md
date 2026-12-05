@@ -18,6 +18,8 @@
 
 - **Bloque 11:00 completado por adelantado · H10–H12.** [Control C10–C12 y cierre del acto II](editorial/F05_B04_C10_C12_V1.md). 12/15 aperturas y [4/5 láminas](cuaderno/J04_EL_PRIMER_PASO_V1.svg). Croquis con rutas hipotéticas, no rutas autorizadas. Siguiente unidad: C13–C15, entrega y quinta lámina.
 
+- **Bloque 11:30 completado por adelantado · H13–H15.** [Control C13–C15 y cierre del acto III](editorial/F05_B05_C13_C15_V1.md). 15/15 aperturas y 5/5 láminas-juego (final: [La última comprobación](cuaderno/J05_ULTIMA_COMPROBACION_V1.svg)). Viñeta C14 V1 asignada después de «Entonces soltó.» (3/3 viñetas asignadas, falta montar). Sigue control transversal y montaje A5.
+
 ## Histórico · cierre del primer borrador, 15 capítulos
 
 - [C14 V1, La entrega](manuscrito/C14_V1.md) y [C15 V1, Una mesa más grande](manuscrito/C15_V1.md) terminan la historia: se resuelven los encargos, el retraso tiene coste y el regreso deja un gesto de gratitud y de oportunidad compartida.
