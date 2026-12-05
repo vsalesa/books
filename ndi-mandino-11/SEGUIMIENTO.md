@@ -1,3 +1,9 @@
+## V5 verificada: cierres y deducción visual
+
+- [Lectura V5](lectura/LECTURA_AMPLIADA_V5.pdf): 117 páginas A5, 28.226 palabras, 15 capítulos. Cambios en C02, C09, C14 y C15. La retrospectiva y la imagen del mapa cierran la última página. No se ha alcanzado la meta de 180.
+- [Cuaderno V5](cuaderno/CUADERNO_ILUSTRADO_V5.pdf): cinco juegos resueltos y comprobados antes de montarlos. En el libro quedan entre escenas; las soluciones solo están en el cuaderno.
+- Próximo bloque de prosa: reforzar con una consecuencia real de la ruptura C07–C09, que se resuelva en la feria. Comprobar cierre de cada escena, capítulo y alcance de recapitulación final, sin repetir la misma lección. No hay nueva aprobación.
+
 ## Revisión de cierres en la siguiente lectura
 
 - Revisados los remates de los quince capítulos y dónde interfieren las láminas. Correcciones de manuscrito en [C02](manuscrito/C02_LAS_BOLSAS_V5_1.md), [C09](manuscrito/C09_CONSECUENCIA_V5.md), [C14](manuscrito/C14_DECISION_V5_3.md) y [C15](manuscrito/C15_EMOCION_V5.md).
