@@ -12,6 +12,8 @@
 
 - **09:30 · H01–H03 y primer tramo visual cerrados.** [Control por escena y capítulos](editorial/F05_B01_C01_C03_V1.md), commit editorial `e1c1b80`. [Aperturas C01–C03](ilustraciones/aperturas/INVENTARIO.md): 3/15. [Lámina 1](cuaderno/J01_FALTA_UNO_V1.svg): 1/5; signos y cifras comprobados. No se ha montado el PDF. Próxima tanda: C04–C06, cierre del acto I, segunda lámina y control de la viñeta C05.
 
+- **Bloque 10:00 completado antes de su arranque · H04–H06.** [Control C04–C06 y cierre de acto I](editorial/F05_B02_C04_C06_V1.md), commit `f788829`. [Aperturas C01–C06](ilustraciones/aperturas/INVENTARIO.md): 6/15. [Lámina 2](cuaderno/J02_LOS_ARBOLES_V1.svg): 2/5; texto y superposición comprobados. Viñeta C05 asignada tras el dibujo de Elian (1/3, todavía no montada). Siguiente unidad pendiente: C07–C09, lámina 3 y viñeta C08.
+
 ## Histórico · cierre del primer borrador, 15 capítulos
 
 - [C14 V1, La entrega](manuscrito/C14_V1.md) y [C15 V1, Una mesa más grande](manuscrito/C15_V1.md) terminan la historia: se resuelven los encargos, el retraso tiene coste y el regreso deja un gesto de gratitud y de oportunidad compartida.

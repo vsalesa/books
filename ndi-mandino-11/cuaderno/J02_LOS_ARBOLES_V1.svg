@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="520" height="584" viewBox="0 0 520 584" role="img"><title>El cuaderno de Elian: Los árboles no andan</title><desc>Dos dibujos sobre fragmentos de cerámica: los mismos dos árboles vistos desde posiciones distintas.</desc>
+<style>text{font-family:DejaVu Sans,sans-serif;fill:#282828}.label{font-size:14px}.copy{font-size:17px}</style>
+<rect x="18" y="13" width="484" height="556" rx="14" fill="#faf8f3" stroke="#bbb5a9"/>
+<text x="42" y="48" class="label" font-weight="bold">EL CUADERNO DE ELIAN · JUEGO OPCIONAL</text><text x="42" y="92" font-size="32" font-weight="bold">Los árboles no andan</text><text x="42" y="124" class="copy">Elian dibujó estos árboles desde dos sitios distintos.</text>
+<defs><g id="fork"><path d="M37 118 Q42 95 39 82 Q25 58 16 24 L28 20 Q31 47 44 61 Q52 46 63 22 L75 26 Q66 52 50 80 L54 118 Z" fill="#6a665e" stroke="#42413d" stroke-width="2"/><path d="M0 25 Q10 5 31 16 Q44 29 28 40 Q12 47 0 25 M55 18 Q75 2 92 14 Q104 27 90 40 Q66 46 55 18" fill="#a5a198" stroke="#69665d"/></g><g id="straight"><path d="M38 129 Q43 98 37 40 L50 39 Q51 89 56 129 Z" fill="#44413c" stroke="#35332f" stroke-width="2"/><path d="M10 39 Q11 20 24 18 Q30 3 48 8 Q65 4 72 22 Q83 25 80 38 Q74 55 45 52 Q18 57 10 39" fill="#77736a" stroke="#49463f" stroke-width="2"/></g></defs>
+<path d="M42 166 l25 -13 177 5 4 213 -17 14 -171 -1 -13 -18 Z M272 156 l193 2 13 16 -9 206 -186 5 -11 -15 Z" fill="#e4ddd2" stroke="#a9a092" stroke-width="2"/>
+<path d="M56 344 Q134 324 238 349 M286 347 Q372 325 465 348" fill="none" stroke="#8d8577"/>
+<text x="64" y="185" class="label">Vista A</text><text x="297" y="185" class="label">Vista B</text>
+<use href="#fork" xlink:href="#fork" x="143" y="213"/><use href="#straight" xlink:href="#straight" x="64" y="221"/>
+<use href="#fork" xlink:href="#fork" x="356" y="213"/><use href="#straight" xlink:href="#straight" x="328" y="221"/>
+<text x="42" y="454" class="copy" font-weight="bold">Busca el tronco partido en las dos vistas.</text><text x="42" y="484" class="copy" font-weight="bold">En la vista B, ¿qué árbol queda delante?</text><text x="42" y="534" class="label">Fíjate en qué parte de un dibujo queda tapada.</text>
+</svg>
