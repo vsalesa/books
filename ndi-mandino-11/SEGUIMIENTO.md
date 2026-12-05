@@ -1,3 +1,8 @@
+## Lectura V5.10: voz y ritmo del arranque
+
+- [PDF verificado, página 14](lectura/LECTURA_AMPLIADA_V5_10.pdf#page=14) · [razón del 3→4 y pruebas](editorial/REVISION_VOZ_ARRANQUE_V5_10.md) · [evolución](editorial/EVOLUCION_EDITORIAL.md). Revisados C01–C03. Solo cambia la prueba de Daro de C02: duda en las manos de Elian, comprobación en el cesto vacío. Los tres cierres se mantienen.
+- Se ha adelantado el bloque anunciado para las 19:05. Reanudar con C04–C06, sin duplicar la corrección de C02, y comprobar el coste y la respuesta a cada decisión del primer tramo de viaje.
+
 ## Lectura V5.9: la señal de Mara
 
 - [PDF verificado, página 88](lectura/LECTURA_AMPLIADA_V5_9.pdf#page=88) · [criterio y pruebas](editorial/REVISION_EDITORIAL_C12_V5_9.md) · [registro de evolución](editorial/EVOLUCION_EDITORIAL.md). La pared no deja ver a Daro: Elian da la señal porque escucha a Mara. La prosa no explica después el cambio. Escena, elección, límites de seguridad y cierres verificados.
