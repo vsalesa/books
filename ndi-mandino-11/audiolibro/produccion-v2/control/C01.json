@@ -1,0 +1,54 @@
+{
+  "id": "C01",
+  "titulo": "Más allá de la puerta",
+  "fuente_SHA256": "49767bc87fc9783043057ff7992541875134f68fe45dd35977e5f0e836d989c5",
+  "voz": "em_santa",
+  "segundos": 962.95,
+  "palabras": 2043,
+  "locuciones": 278,
+  "Pico_dBTP": -3.3,
+  "solo_musica": [
+    [
+      "entrada",
+      0.0,
+      3.2
+    ],
+    [
+      "después del título del libro",
+      5.1,
+      10.6
+    ],
+    [
+      "entre el número y el título del capítulo",
+      11.73,
+      12.83
+    ],
+    [
+      "después del título del capítulo",
+      14.43,
+      20.73
+    ],
+    [
+      "cambio de escena",
+      222.92,
+      226.22
+    ],
+    [
+      "cambio de escena",
+      540.22,
+      543.52
+    ],
+    [
+      "cambio de escena",
+      838.98,
+      842.28
+    ],
+    [
+      "salida",
+      959.09,
+      962.89
+    ]
+  ],
+  "bytes": 7703937,
+  "sha256": "1d06d20583b992f15f7c07c9ddb0fadc2be2ac05e4b62b6e7129cd9dc56f298c"
+}
