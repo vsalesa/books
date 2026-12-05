@@ -4,6 +4,7 @@
 
 - Nueva meta: **al menos 180 páginas A5 con historia**, no tipografía mayor ni material de relleno. El PDF de 72 páginas es la V1 de lectura y se conserva. Elian tiene 11 años y Mara 12 durante todo el viaje; que su aspecto no envejezca entre dibujos. C01 es referencia de continuidad; los adultos del relato siguen siendo adultos.
 - Ampliación ya escrita: [C02](manuscrito/C02_AMPLIADO_V2.md) y [C14](manuscrito/C14_AMPLIADO_V2.md), **989 palabras nuevas**. Elian intenta colocar su jarra favorita, descubre por qué no le sirve a la clienta y aplaza esa primera venta. En la feria ella vuelve con una necesidad distinta y él cambia cómo la atiende. Control: no añade una cuarta entrega a las tres del encargo, no toca molino ni rito de cierre; últimos párrafos intactos. Pendiente leer con el resto de la ampliación; no integradas en el PDF V1.
+- [Apertura corregida de C03](ilustraciones/aperturas/C03_APERTURA_V2.png) usando C01 como referencia de edad y rostro. V1 conservada; queda comprobar C09 y otras figuras, sin apartarse de la prosa.
 - Siguiente trabajo: añadir decisiones y consecuencias a la salida y el viaje, sin ampliar el tiempo de la historia por defecto. Trabajo de prosa por encima de nuevas fichas; checkpoints hasta las 13:00 de Madrid sin dar el objetivo largo por alcanzado.
 
 ## Histórico · PDF ilustrado de lectura V1
