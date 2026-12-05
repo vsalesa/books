@@ -30,6 +30,11 @@ Este registro responde a tres preguntas: qué cambió en cada versión, qué mej
 | [V5.14](REVISION_EDITORIAL_C10_C12_V5_14.md) | C10–C12, dos referencias físicas de C12 | Se aclara quién lleva el cesto y se elimina una devolución de tablilla que no había cambiado de manos. | Exactitud local **2→3**; no se atribuye otro «Destaca» a un arreglo de continuidad. |
 | [V5.15](BALANCE_EDITORIAL_MANUSCRITO_V5_15.md) | C13–C15 y cotejo de los 15 cierres | Se retira una referencia ambigua al salir Bera; se conserva el molino y se comprueba cómo sus deudas se pagan en C14–C15. | Continuidad del bloque **3→3**. Balance global por dimensión, sin extrapolar los 4 locales. |
 
+### Pasadas de línea candidatas, posteriores al corte V5.15
+
+- [Muestra en C06/C09/C13](PRUEBA_LINEA_3_A_4_V5_16.md): dos 4 locales; se conservan el final y el PDF de lectura.
+- [Arranque C01–C03](PASADA_LINEA_C01_C03_V5_16.md): dos subidas locales de voz y subtexto, verificadas en la fuente candidata. No actualizan retroactivamente la gráfica del corte V5.15 ni constituyen un 4 global.
+
 ## Cotejo directo con el original
 
 [Informe de cotejo Mandino → V5.7](COTEJO_DIRECTO_MANDINO_V5_7.md): se reabrió el PDF entregado por Víctor, con páginas de visor y escenas concretas. Nueve enseñanzas suficientemente dramatizadas; una parcial (emociones y cambio de mirada). Se anotan diferencias de arquitectura y dos mejoras de prosa. En V5.9, [el contraste aljibe/señal](REVISION_EDITORIAL_C12_V5_9.md) aporta evidencia suficiente del matiz antes parcial de M06 en ese hilo. Sin nueva calificación global.

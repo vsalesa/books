@@ -1,3 +1,8 @@
+## V5.16 candidata de prosa: voz en el arranque C01–C03
+
+- [Lectura de línea y comparativa](editorial/PASADA_LINEA_C01_C03_V5_16.md). Dos cambios de voz en C01 y C03; C02 queda intacto. Cerrados los controles de escena, capítulo y empalmes del arranque; PDF de lectura y audiolibro conservados.
+- Próximo bloque de línea: C04–C06, incluyendo el contraste con C06 V4.3. Los puntos anteriores que indicaban empezar C01–C03 quedan superados.
+
 ## V5.16 candidata de prosa: empezar el salto de 3 a 4
 
 - [Tres escenas editadas, comparativas y control](editorial/PRUEBA_LINEA_3_A_4_V5_16.md). Dos subidas locales, no una nota del conjunto. C06, C09 y C13 tienen fuentes nuevas; se conserva el último bloque íntegro en los tres. El final C15, el PDF V5.15, el cuaderno y el audio quedan intactos.
