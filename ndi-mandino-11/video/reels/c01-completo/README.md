@@ -15,6 +15,12 @@ Para regenerar C01, reunir `frames/p01.jpg` … `frames/p04.jpg` desde el piloto
 
 ## Descargar en un solo archivo
 
+**[MP4 ligero directamente en GitHub](C01_REEL_COMPLETO_DESCARGA.mp4)** (16:02, 432 × 768, voz y subtítulos, 10,3 MB). No depende de Pages. SHA-256 `5b7755e615fc86b0db6a9aa315c70b31e0adc66652f977e24a53604f75ac584e`.
+
+[Prueba de animación por poses](animacion-jarra/README.md) (plano suelto, aún no insertado) · [Plan de los 15 capítulos](../PLAN_SERIE_CAPITULOS.md).
+
+### Original de mayor resolución
+
 [MP4 completo en GitHub Pages](https://vsalesa.github.io/books/audiolibros/reels/C01_REEL_COMPLETO_SANTA.mp4) (versión original, 16:02, sin recomprimir).
 
 ## MP4 archivado en GitHub

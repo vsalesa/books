@@ -1,0 +1,103 @@
+{
+  "fps": 24,
+  "exposicion_fotogramas": 3,
+  "duracion": 5.5,
+  "canales": [
+    "giro",
+    "pulgar",
+    "indice"
+  ],
+  "poses": [
+    [
+      0.0,
+      -0.72,
+      0.6,
+      0.24,
+      "Agarre inicial"
+    ],
+    [
+      0.32,
+      -0.72,
+      0.6,
+      0.24,
+      "Quietud"
+    ],
+    [
+      0.64,
+      -0.62,
+      0.5,
+      0.4,
+      "Preparar el giro"
+    ],
+    [
+      1.01,
+      -0.36,
+      0.4,
+      0.65,
+      "Cargar peso hacia el índice"
+    ],
+    [
+      1.47,
+      0.16,
+      0.28,
+      0.66,
+      "Girar la pieza"
+    ],
+    [
+      1.92,
+      0.55,
+      0.18,
+      0.51,
+      "La grieta queda a la vista"
+    ],
+    [
+      2.26,
+      0.62,
+      0.22,
+      0.35,
+      "Frenar el giro"
+    ],
+    [
+      2.66,
+      0.62,
+      0.53,
+      0.23,
+      "El pulgar se acerca a la grieta"
+    ],
+    [
+      3.04,
+      0.62,
+      0.86,
+      0.12,
+      "Rozar el borde"
+    ],
+    [
+      3.25,
+      0.62,
+      0.72,
+      0.12,
+      "Detener el dedo"
+    ],
+    [
+      3.7,
+      0.62,
+      -0.21,
+      0.2,
+      "Retirar el pulgar"
+    ],
+    [
+      4.24,
+      0.62,
+      -0.39,
+      0.26,
+      "Sostener sin girar más"
+    ],
+    [
+      5.5,
+      0.62,
+      -0.39,
+      0.26,
+      "Pausa final"
+    ]
+  ]
+}

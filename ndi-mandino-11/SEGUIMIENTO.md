@@ -1,3 +1,8 @@
+## Serie de vídeo: 15 capítulos, uno por MP4
+
+- [Plan de producción y estado por capítulo](video/reels/PLAN_SERIE_CAPITULOS.md).
+- C01: [MP4 ligero íntegro en el repositorio](video/reels/c01-completo/C01_REEL_COMPLETO_DESCARGA.mp4) y [prueba de la jarra animada por poses](video/reels/c01-completo/animacion-jarra/README.md). La prueba está separada; falta completar la ampliación visual e incorporarla. Sin publicación en redes ni créditos consumidos.
+
 ## V5.16 candidata: ritmo C11–C13
 
 - [Lectura corrida y correcciones](editorial/LECTURA_CORRIDA_C11_C13_V5_16.md). Se aligeran la ruta, el recuento y la primera oferta del molino. Mantener para el siguiente cotejo las fuentes C11 V4.2, C12 V3.5 y C13 V4.4. C15 intacto; no se concede 4 global.
