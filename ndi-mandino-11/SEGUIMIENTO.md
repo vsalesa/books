@@ -2,6 +2,8 @@
 
 ## Vigente · El pequeño gran vendedor (título de trabajo)
 
+- **12:00 Madrid** · [C08](manuscrito/C08_CONSECUENCIA_V4.md) y [C09](manuscrito/C09_CONSECUENCIA_V4.md). Elian reconoce que Mara vio la huella del cuenco; ella no deja que ese gesto sustituya a la disculpa. Ahora la disputa rompe un acuerdo que el lector vio nacer en la noche de C06. Releído con C07 y C10: «Tú también estabas ahí, Mara» intacto, cierres conservados y bulto en primera mula sin marcar como entregado. Continuar con el precio de cumplir entre C11 y C14.
+
 - Segunda pasada: [C06, la noche fuera del puerto](manuscrito/C06_NOCHE_V4.md). Antes de la disputa del aljibe, Elian admite que se arrepiente y los niños acuerdan no dejar solo al otro cuando haya que explicar el retraso. Elian no conoce aún el nombre de Iria; lo aprende en la mañana de C06. No se toca el cierre. Cambio posterior al PDF de 93 páginas.
 
 - Segunda pasada: [C04, decidir si vuelven](manuscrito/C04_DECISION_V4.md). Daro ofrece regresar; Salma fija lo que no se resuelve con volver. Elian comparte la tablilla con Mara sin pedirle que lo cubra. Se conserva el cierre y el terreno no se da por seguro. Nuevo tras el PDF de 93 páginas. Próximo paso C05–C06: que se note el coste de seguir cuando ya no llegarán ese día.
