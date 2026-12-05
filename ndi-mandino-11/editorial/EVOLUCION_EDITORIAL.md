@@ -10,6 +10,8 @@ Este registro responde a tres preguntas: qué cambió en cada versión, qué mej
 
 **Justificación de cada nota.** La ficha enlazada debe decir qué bastaba para un 3, qué evidencia concreta sostiene el 4 (o por qué no sube), dónde comprobarla, qué podría contradecirla y a qué tramo se limita. Se distingue calidad del texto de avance respecto a la base: cambiar una frase no basta para subir la puntuación. Ejemplo: [por qué destaca el cierre de C15](REVISION_CIERRE_C15_V5_8.md#por-qué-un-4-y-no-un-3).
 
+[Retrospectiva V5.3–V5.9](RETROSPECTIVA_DE_LAS_NOTAS_V5_3_A_V5_9.md): qué justificaba el 3, por qué cada 4 local se sostiene y en qué pasajes comparar las dos versiones. Las mejoras sin nota histórica se conservan como hallazgos, no como puntuaciones inventadas.
+
 ## Historial comprobable
 
 | Corte | Alcance | Cambio y evidencia | Evolución registrada |
@@ -31,7 +33,7 @@ Este registro responde a tres preguntas: qué cambió en cada versión, qué mej
 | Dimensión | Evidencia actual | Para poder decir «Destaca» en el conjunto |
 |---|---|---|
 | Estructura, causalidad y personajes | 4 locales documentados en C04–C05, C10–C11 y el pacto que desemboca en C14. | Cotejar decisión, coste y consecuencia de cada arco por acto, y auditar los enlaces entre actos. |
-| Voz, estilo y ritmo | 3 en las pasadas locales de voz; 4 local de ritmo en C10–C11. | Lectura de línea de los 15 capítulos: voz reconocible a los once años, escenas sin glosa, exposición al servicio del conflicto y sin repetición que aplane el ritmo. |
+| Voz, estilo y ritmo | 4 local de ritmo en C10–C11 y de voz/subtexto en el giro C12; el conjunto aún no se ha puntuado como 4. | Lectura de línea de los 15 capítulos: voz reconocible a los once años, escenas sin glosa, exposición al servicio del conflicto y sin repetición que aplane el ritmo. |
 | Cierres | Los 15 se auditaron en V5.3; V5.7 conserva el remate de C14; V5.8 revalida el final completo de C15 y deja su última página intacta. | Revalidar los 15 en el último corte y el final como retrospectiva y resolución, sin confundir cierre de escena con cierre de la trama. |
 | Intención y lector | Transferencia narrativa 4 local en C11; cotejo temático parcial en alcance editorial. | Comprobar que los principios cambian elecciones en el conjunto, y que un lector de la edad entiende el coste y puede resolver los juegos sin explicación. Prueba real: **NE**. |
 | Exactitud, originalidad y corrección | La continuidad se ha cotejado en tramos intervenidos. | Auditoría de hechos, hoja de estilo y pasada de corrección completa. Cotejo estilístico integral y derechos: **NE** en este corte; no equivale a aprobación. |
