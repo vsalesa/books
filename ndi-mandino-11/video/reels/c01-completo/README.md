@@ -13,7 +13,11 @@ Para cada capítulo, partir de la pista H íntegra. Localizar los cambios de esc
 
 Para regenerar C01, reunir `frames/p01.jpg` … `frames/p04.jpg` desde el piloto y las cuatro imágenes nuevas de esta carpeta. Ejecutar `python montar_completo.py /ruta/al/C01.mp3` (FFmpeg con libass y Pillow). Se conservan el montaje y las marcas de subtítulos.
 
-## Máster de alta calidad
+## Montaje vigente del capítulo
+
+**76 planos y 76 ilustraciones de origen distintas**, sin volver a una lámina usada en otro tramo ni repetir la misma toma en bucle. [Máster de alta calidad, proyecto Blender y regeneración](master/README.md) · [MP4 de descarga ligero, en la misma ruta de GitHub](C01_REEL_COMPLETO_DESCARGA.mp4). Versiones anteriores en el historial.
+
+## Máster de alta calidad (primera prueba, referencia histórica)
 
 [Proyecto Blender, dibujos y regeneración](master/README.md): 20 ilustraciones, cinco planos animados y 1080 × 1920. Las copias ligeras siguen siendo pruebas separadas.
 
@@ -23,7 +27,7 @@ Para regenerar C01, reunir `frames/p01.jpg` … `frames/p04.jpg` desde el piloto
 
 ## Descargar en un solo archivo
 
-**[MP4 ligero directamente en GitHub](C01_REEL_COMPLETO_DESCARGA.mp4)** (16:02, 432 × 768, voz y subtítulos, 10,3 MB). No depende de Pages. SHA-256 `5b7755e615fc86b0db6a9aa315c70b31e0adc66652f977e24a53604f75ac584e`.
+**[MP4 ligero directamente en GitHub](C01_REEL_COMPLETO_DESCARGA.mp4)**: usa la revisión vigente de 76 planos. No depende de Pages. La copia de comparación anterior está en el historial.
 
 [Prueba de animación por poses](animacion-jarra/README.md) (plano suelto, aún no insertado) · [Plan de los 15 capítulos](../PLAN_SERIE_CAPITULOS.md).
 

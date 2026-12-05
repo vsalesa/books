@@ -1,3 +1,9 @@
+## C01 · nueva versión del capítulo completo, sin repetir dibujos
+
+- [Compilación, planos, control y proyecto Blender](video/reels/c01-completo/master/README.md): 76 planos, 76 ilustraciones de origen distintas. 16:02, 1080p y la pista íntegra de Santa sin recodificar. Libre de repetición de láminas entre acciones; se conserva cadencia A.
+- [MP4 ligero de C01](video/reels/c01-completo/C01_REEL_COMPLETO_DESCARGA.mp4) actualizado en la misma ruta del repositorio. Máster reproducible en la misma ruta de GitHub Actions. Se conserva el montaje anterior en Git, no como copia nueva.
+- Siguiente trabajo nocturno independiente: guion de planos de C02 sin imágenes recicladas; registrar estado de los capítulos y continuar sin servicios de pago ni publicar en redes.
+
 ## Lectura V5.16 · PDF A5 verificado
 
 - [PDF de 122 páginas](lectura/LECTURA_AMPLIADA_V5_16.pdf), [fuentes y regeneración](lectura/MANIFIESTO_AMPLIADO_V5_16.md) y [balance por criterio](editorial/CIERRE_CORTE_V5_16.md). Quince capítulos cotejados con sus fuentes, cinco juegos de página completa y seis páginas del cuaderno idénticos a V5.15. C15 y la última imagen se conservan.

@@ -6,7 +6,7 @@
 
 | Capítulo | Título | Gesto que merece animación | Estado |
 |---|---|---|---|
-| C01 | Más allá de la puerta | La mano gira la jarra; el dedo busca la grieta. Elian acerca la tablilla a Salma. | [Cadencia A validada](c01-completo/comparativa-ab/README.md). Ampliación visual iniciada; falta un máster de calidad. |
+| C01 | Más allá de la puerta | La mano gira la jarra; el dedo busca la grieta. Elian acerca la tablilla a Salma. | [Capítulo íntegro renovado: 76 planos únicos, con control y proyecto](c01-completo/master/README.md). |
 | C02 | Las marcas del taller | Daro sigue las marcas sin ayuda; cesto vacío y palillo del nudo. | Pendiente de guion de planos. |
 | C03 | Dos manos para un cesto | Mara sujeta el paño con los dientes; entre los dos ajustan el nudo. | Pendiente de guion de planos. |
 | C04 | El camino roto | Elian deja ver la tablilla sin soltarla; tanteo junto al camino cortado. | Pendiente de guion de planos. |
@@ -25,6 +25,8 @@
 **Validación de cadencia:** Víctor eligió **A · Marcada**. Referencia: la toma de 5:35 en [C01 A](c01-completo/comparativa-ab/README.md), 8 exposiciones/s en una línea de tiempo de 24 fps. Mantener el dibujo tres fotogramas de vídeo por exposición como pauta de partida, con pausas justificadas por el gesto. La elección no aprueba la calidad de imagen de la copia de prueba.
 
 **Control de calidad de imagen:** separar máster y descarga ligera. Comprobar el grano de grafito en encuadres equivalentes del original y del MP4 final, ver subtítulos en teléfono y evitar que el máster herede la escala 432 × 768 o la fuerte compresión de la comparativa. Mantener las ilustraciones nuevas a resolución suficiente y conservar sus originales. Máster vertical de al menos 720 × 1280, y 1080 × 1920 si lo permite el material de origen; ampliar un dibujo pequeño no se cuenta como mejora de detalle. [Guion del primer bloque](c01-completo/PUERTO_Y_TALLER_GUION_VISUAL.md).
+
+**Regla de dirección para todos los capítulos:** prohibido reutilizar un dibujo después de cambiar de plano a otra parte de la historia: un recorte o acercamiento no cuenta como dibujo distinto. Puede sostenerse una pose para cadencia A dentro de la misma toma. No repetir clips en bucle. Una sola versión por commit sobre los mismos archivos; tags solo para hitos que el director quiera marcar.
 
 ## Orden de producción y entregas verificables
 

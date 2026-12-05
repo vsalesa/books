@@ -9,6 +9,8 @@ from scipy.interpolate import RBFInterpolator
 from scipy.ndimage import map_coordinates
 root=Path(__file__).resolve().parent
 mode=sys.argv[1]
+duration=float(sys.argv[2])
+max_frames=round(duration*24)
 src=Image.open(root/'frames'/('redes.png' if mode=='redes' else 'p01.jpg')).convert('RGB')
 W,H=src.size
 img=np.asarray(src)
@@ -35,10 +37,11 @@ else:
  boat=smooth((x-109)/18)*smooth((355-x)/18)*smooth((y-224)/26)*smooth((475-y)/15)
  water=smooth((y-444)/17)*smooth((x-(0 if False else np.clip((y-525)*.62,0,192)))/20)*smooth((350-x)/22)*smooth((699-y)/26)
 def frame(t):
- phase=t*2*math.pi/3
+ phase=t*2*math.pi/duration
+ waterphase=t*2*math.pi/3.25
  if mode=='redes':
     # Fase de flexión y tirón: la red responde un poco más tarde que las manos.
-    h=(1-math.cos(phase))*.5
+    h=(1-math.cos(phase))*.47 + .095*math.sin(phase*1.65)
     rx=rig[:,:,0]*h
     ry=rig[:,:,1]*h
     ry+=2.2*gauss(147,558,52,30)*math.sin(phase-.5)
@@ -47,8 +50,8 @@ def frame(t):
     angle=.023*math.sin(phase)
     rx=boat*(-angle*(y-444)+1.4*math.sin(phase*.93))
     ry=boat*(angle*(x-241)+2.5*math.sin(phase+.2))
- rx+=water*(2.5*np.sin(y*.276+phase)+.95*np.sin(y*.61-phase*2+x*.014))
- ry+=water*(1.15*np.sin(y*.198-phase+x*.046))
+ rx+=water*(2.5*np.sin(y*.276+waterphase)+.95*np.sin(y*.61-waterphase*1.74+x*.014))
+ ry+=water*(1.15*np.sin(y*.198-waterphase+x*.046))
  coords=[np.clip(ys-ry*H/836,0,H-1),np.clip(xs-rx*W/470,0,W-1)]
  rgb=np.stack([map_coordinates(img[:,:,i],coords,order=1,mode='nearest') for i in range(3)],axis=-1)
  # Las crestas luminosas se desplazan únicamente por la máscara del agua.
@@ -57,10 +60,10 @@ def frame(t):
 output=root/(mode+'_A_HD.mp4')
 p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r','24','-i','pipe:0','-vf','scale=1080:1920:flags=lanczos','-c:v','libx264','-preset','fast','-threads','3','-crf','16','-pix_fmt','yuv420p','-movflags','+faststart',str(output)],stdin=subprocess.PIPE)
 i=0
-while i<72:
+while i<max_frames:
  t=i/24
- use=2 if mode=='redes' and .6<t<1.65 else 3
- use=min(use,72-i)
+ use=2 if mode=='redes' and .20*duration<t<.56*duration else 3
+ use=min(use,max_frames-i)
  q=frame(t).tobytes()
  for j in range(use):p.stdin.write(q)
  i+=use

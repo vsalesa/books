@@ -1,0 +1,13 @@
+{
+  "planos": 76,
+  "origenes_visuales_unicos": 76,
+  "cuadros_video": 23095,
+  "resolucion": [
+    1080,
+    1920
+  ],
+  "duracion": 962.291667,
+  "audio_hash": "SHA256=90567adc8af18e67145597ab18ebef8abbc5c7f3f62417ad05bbbdf46761e8e7",
+  "bytes": 95029041,
+  "sha256": "4ed57925d041bf127876f4e586023e11ac52e536b4d7ef42c1f95f5b666706ca"
+}

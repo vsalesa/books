@@ -1,290 +1,686 @@
 [
   {
-    "desde": 0.0,
-    "recurso": "frames/p01.jpg",
-    "nombre": "p01",
-    "detalle": false
+    "start": 0,
+    "id": "p01",
+    "mode": "barco",
+    "nombre": "casco y reflejo",
+    "end": 126,
+    "sha256_imagen": "75dbc82078b848b15393a2682bcb0b88e604986fc667b98893b132da52f721f1",
+    "dibujo": "frames/p01.jpg"
   },
   {
-    "desde": 3.2083,
-    "recurso": "barco_A_HD.mp4",
-    "nombre": "barco_A_HD",
-    "detalle": false
+    "start": 126,
+    "id": "s01b",
+    "mode": "water",
+    "nombre": "amarra tensa",
+    "end": 296,
+    "sha256_imagen": "c24b1d474057b768612260c671523507e93d3f77233fab4079e53dcc0a2aa5e3",
+    "dibujo": "frames/s01b.png"
   },
   {
-    "desde": 15.2083,
-    "recurso": "frames/p01.jpg",
-    "nombre": "p01",
-    "detalle": false
+    "start": 296,
+    "id": "vela",
+    "mode": "wind",
+    "nombre": "vela se hincha y cede",
+    "end": 497,
+    "sha256_imagen": "f5238809920b684b0671b47f4b387b53a53c7e9e939be0965ef33a177abcc401",
+    "dibujo": "frames/vela.png"
   },
   {
-    "desde": 20.75,
-    "recurso": "redes_A_HD.mp4",
-    "nombre": "redes_A_HD",
-    "detalle": false
+    "start": 497,
+    "id": "redes",
+    "mode": "redes",
+    "nombre": "tirón de los pescadores",
+    "end": 647,
+    "sha256_imagen": "184ed010a78011d31a973e0e6a4d64590f0ec9b00c7ccb03957c4729abcc4ce6",
+    "dibujo": "frames/redes.png"
   },
   {
-    "desde": 32.75,
-    "recurso": "frames/redes.png",
-    "nombre": "redes",
-    "detalle": false
+    "start": 647,
+    "id": "s01a",
+    "mode": "hands",
+    "nombre": "toldo se extiende",
+    "end": 722,
+    "sha256_imagen": "78c99bbc6aa1f603386359e526f73a651ec58142bf09456eaa5a141cddb237f8",
+    "dibujo": "frames/s01a.png"
   },
   {
-    "desde": 41.2083,
-    "recurso": "frames/p01.jpg",
-    "nombre": "p01",
-    "detalle": true
+    "start": 722,
+    "id": "descarga",
+    "mode": "lift",
+    "nombre": "bulto toca el cajón",
+    "end": 841,
+    "sha256_imagen": "a6c576e1dcc72d20e357900b8f0a96a8ab78c4d711354a37d25d35572172c9b2",
+    "dibujo": "frames/descarga.png"
   },
   {
-    "desde": 58.7083,
-    "recurso": "frames/p04.jpg",
-    "nombre": "p04",
-    "detalle": false
+    "start": 841,
+    "id": "horno",
+    "mode": "steam",
+    "nombre": "vapor y mano del panadero",
+    "end": 989,
+    "sha256_imagen": "08a64b071ec6fe667f472e8c2e5c6076cee27679f340f30b9e48584f763085f7",
+    "dibujo": "frames/horno.png"
   },
   {
-    "desde": 73.9167,
-    "recurso": "carbon_A_HD_v2.mp4",
-    "nombre": "carbon_A_HD_v2",
-    "detalle": false
+    "start": 989,
+    "id": "s01c",
+    "mode": "air",
+    "nombre": "pueblo en la ladera",
+    "end": 1164,
+    "sha256_imagen": "4cb49be1ad600b717ec3f5c004424cf148692df8af1a72440536ff2ac26ea28e",
+    "dibujo": "frames/s01c.png"
   },
   {
-    "desde": 79.4167,
-    "recurso": "frames/carbon.png",
-    "nombre": "carbon",
-    "detalle": false
+    "start": 1164,
+    "id": "s01d",
+    "mode": "air",
+    "nombre": "camino imaginado",
+    "end": 1409,
+    "sha256_imagen": "c46db64f3bbb85f3c67baf5e7bc1bfbc059844446367ad6c0e41c7a3059104f6",
+    "dibujo": "frames/s01d.png"
   },
   {
-    "desde": 94.25,
-    "recurso": "frames/mara-cesta.png",
-    "nombre": "mara-cesta",
-    "detalle": false
+    "start": 1409,
+    "id": "elian-umbral",
+    "mode": "head",
+    "nombre": "Elian levanta la mirada",
+    "end": 1651,
+    "sha256_imagen": "4784e29a02bbd07140c20b9543b8c372a3fc0b9ab8bccd6d948cf96e9eba61bb",
+    "dibujo": "frames/elian-umbral.png"
   },
   {
-    "desde": 113.4167,
-    "recurso": "frames/carbon.png",
-    "nombre": "carbon",
-    "detalle": true
+    "start": 1651,
+    "id": "p04",
+    "mode": "cloth",
+    "nombre": "un paso fuera del umbral",
+    "end": 1774,
+    "sha256_imagen": "e268ebddc38a935bd5acd3cb5436edac459768ddae64b769472e50de6509dc5b",
+    "dibujo": "frames/p04.jpg"
   },
   {
-    "desde": 130.0833,
-    "recurso": "llegada_A_HD.mp4",
-    "nombre": "llegada_A_HD",
-    "detalle": false
+    "start": 1774,
+    "id": "carbon",
+    "mode": "carbon",
+    "nombre": "carbón, surco y retirada",
+    "end": 2120,
+    "sha256_imagen": "b65176092b3c6abcff62e24ab5a71d73834a3bcdc1d2c16aaed0d6a23513fccc",
+    "dibujo": "frames/carbon.png"
   },
   {
-    "desde": 148.5,
-    "recurso": "frames/daro.png",
-    "nombre": "daro",
-    "detalle": true
+    "start": 2120,
+    "id": "s02a",
+    "mode": "hands",
+    "nombre": "esconde el mapa apenas",
+    "end": 2262,
+    "sha256_imagen": "fccc9f3b79efcb1aaf7cd514d16f68ce09d59d11e9714b9bd31b5f1808d4461c",
+    "dibujo": "frames/s02a.png"
   },
   {
-    "desde": 174.0,
-    "recurso": "frames/p04.jpg",
-    "nombre": "p04",
-    "detalle": true
+    "start": 2262,
+    "id": "mara-cesta",
+    "mode": "head",
+    "nombre": "Mara se inclina hacia él",
+    "end": 2481,
+    "sha256_imagen": "bf7a51cfafd6f82b6b2d152a0988e4584a3deee9af786e41779b9a2926f0d522",
+    "dibujo": "frames/mara-cesta.png"
   },
   {
-    "desde": 195.7083,
-    "recurso": "frames/p03.jpg",
-    "nombre": "p03",
-    "detalle": false
+    "start": 2481,
+    "id": "s02b",
+    "mode": "object",
+    "nombre": "cesto y pan",
+    "end": 2722,
+    "sha256_imagen": "b9b4b903685c544bdecc20ee41561411f30595457efe8e0be2c410c2b7ccad88",
+    "dibujo": "frames/s02b.png"
   },
   {
-    "desde": 222.2917,
-    "recurso": "frames/p05.jpg",
-    "nombre": "p05",
-    "detalle": false
+    "start": 2722,
+    "id": "s02c",
+    "mode": "hands",
+    "nombre": "muestra el mapa",
+    "end": 3122,
+    "sha256_imagen": "013fca42e802d38cb90fe42cd90ff19f7c30c1527210b861d1dd5c690617b46a",
+    "dibujo": "frames/s02c.png"
   },
   {
-    "desde": 237.4583,
-    "recurso": "frames/recuento.png",
-    "nombre": "recuento",
-    "detalle": false
+    "start": 3122,
+    "id": "daro",
+    "mode": "llegada",
+    "nombre": "paso de Daro y mulas",
+    "end": 3329,
+    "sha256_imagen": "73c0d70234b5d1488b7521276eaf2c95aba1949c36cdc0b7eb43fa2d74f1abee",
+    "dibujo": "frames/daro.png"
   },
   {
-    "desde": 270.0417,
-    "recurso": "frames/p03.jpg",
-    "nombre": "p03",
-    "detalle": true
+    "start": 3329,
+    "id": "s02d",
+    "mode": "walk",
+    "nombre": "pisadas de las mulas",
+    "end": 3535,
+    "sha256_imagen": "5dd0e65e2e6c1f890d31fd3d86ea4df00ac8ae3d08951f4e33987bb0537d09bb",
+    "dibujo": "frames/s02d.png"
   },
   {
-    "desde": 296.0833,
-    "recurso": "frames/recuento.png",
-    "nombre": "recuento",
-    "detalle": true
+    "start": 3535,
+    "id": "s03a",
+    "mode": "head",
+    "nombre": "Elian llama a Daro",
+    "end": 3883,
+    "sha256_imagen": "4a0619fc1505bb89a8c70dd7227b059df527d2b7b3abcbffa8d75a0b2bda44b6",
+    "dibujo": "frames/s03a.png"
   },
   {
-    "desde": 321.7917,
-    "recurso": "frames/cliente.png",
-    "nombre": "cliente",
-    "detalle": false
+    "start": 3883,
+    "id": "s03b",
+    "mode": "object",
+    "nombre": "la cuerda se asienta",
+    "end": 4200,
+    "sha256_imagen": "89c6f85f95f7dc65d5651c4355eba7164a11294486e98edd9a7793ebb1beebdb",
+    "dibujo": "frames/s03b.png"
   },
   {
-    "desde": 334.6667,
-    "recurso": "jarra_A_HD.mp4",
-    "nombre": "jarra_A_HD",
-    "detalle": false
+    "start": 4200,
+    "id": "p03",
+    "mode": "head",
+    "nombre": "Elian vuelve la vista al taller",
+    "end": 4526,
+    "sha256_imagen": "7d77099b85730a8b3bcca1eef4ce12c9087dc007e5e206f2ccd7a18e8fe719f5",
+    "dibujo": "frames/p03.jpg"
   },
   {
-    "desde": 340.1667,
-    "recurso": "frames/cliente.png",
-    "nombre": "cliente",
-    "detalle": true
+    "start": 4526,
+    "id": "s03c",
+    "mode": "hands",
+    "nombre": "gira la llave",
+    "end": 4850,
+    "sha256_imagen": "1686694013f590ff745bf82435ed0493007a10d674e908bc736a6359c0e17dfb",
+    "dibujo": "frames/s03c.png"
   },
   {
-    "desde": 358.9583,
-    "recurso": "frames/p05.jpg",
-    "nombre": "p05",
-    "detalle": true
+    "start": 4850,
+    "id": "s03d",
+    "mode": "hands",
+    "nombre": "guarda el mapa",
+    "end": 5335,
+    "sha256_imagen": "0a90d6cc8790bbcad24bbce30946170b2af8f2b3e765c6e41e5408bcd4855ee5",
+    "dibujo": "frames/s03d.png"
   },
   {
-    "desde": 379.375,
-    "recurso": "frames/salma-encargo.png",
-    "nombre": "salma-encargo",
-    "detalle": false
+    "start": 5335,
+    "id": "recuento",
+    "mode": "head",
+    "nombre": "vuelve a la jornada de jarras",
+    "end": 5784,
+    "sha256_imagen": "f9d5b79200536b279b69ac488129df59ac7b22e1606647ffc14774fb23d2dbb1",
+    "dibujo": "frames/recuento.png"
   },
   {
-    "desde": 412.625,
-    "recurso": "frames/p03.jpg",
-    "nombre": "p03",
-    "detalle": false
+    "start": 5784,
+    "id": "s04a",
+    "mode": "hands",
+    "nombre": "cuenta con el dedo",
+    "end": 6010,
+    "sha256_imagen": "257b0f4034a3084351c77043cf3d43af96d2cee7f57c715409279f4d1dd56adf",
+    "dibujo": "frames/s04a.png"
   },
   {
-    "desde": 443.0,
-    "recurso": "frames/salma-encargo.png",
-    "nombre": "salma-encargo",
-    "detalle": true
+    "start": 6010,
+    "id": "s04b",
+    "mode": "head",
+    "nombre": "Mara señala la que queda atrás",
+    "end": 6322,
+    "sha256_imagen": "8ef46b5be64e7a42bc3de758e4b5a7ccbfb6b43a0b5326df120318be1f1e09be",
+    "dibujo": "frames/s04b.png"
   },
   {
-    "desde": 475.5417,
-    "recurso": "frames/pan-migas.png",
-    "nombre": "pan-migas",
-    "detalle": true
+    "start": 6322,
+    "id": "s04c",
+    "mode": "walk",
+    "nombre": "paso de un viajero a lo lejos",
+    "end": 6631,
+    "sha256_imagen": "d4f0aec6bbc46a951c2007cc92a52c0a8d0a6a5048a7904c79e8a175dafbed34",
+    "dibujo": "frames/s04c.png"
   },
   {
-    "desde": 505.625,
-    "recurso": "frames/p04.jpg",
-    "nombre": "p04",
-    "detalle": false
+    "start": 6631,
+    "id": "s04d",
+    "mode": "head",
+    "nombre": "asoma al umbral",
+    "end": 7106,
+    "sha256_imagen": "eb026a920817304cb52fef05463fa0da62aef676bde55e3ee8c21e0c8190f250",
+    "dibujo": "frames/s04d.png"
   },
   {
-    "desde": 542.9167,
-    "recurso": "frames/p06.jpg",
-    "nombre": "p06",
-    "detalle": false
+    "start": 7106,
+    "id": "p05",
+    "mode": "head",
+    "nombre": "Mara le devuelve a las jarras",
+    "end": 7446,
+    "sha256_imagen": "4e999a6b74bb65d65fc2927accb5a755e4d4eee49c3591bb77dfd4397eb67979",
+    "dibujo": "frames/p05.jpg"
   },
   {
-    "desde": 572.2083,
-    "recurso": "frames/p06.jpg",
-    "nombre": "p06",
-    "detalle": true
+    "start": 7446,
+    "id": "s13a",
+    "mode": "walk",
+    "nombre": "vuelve desde el umbral",
+    "end": 7723,
+    "sha256_imagen": "a66dc6924779a3d0b5ef6753fd7bbd0f6eeec7e2da497f9e0cbc02abe5e39088",
+    "dibujo": "frames/s13a.png"
   },
   {
-    "desde": 592.3333,
-    "recurso": "frames/pan-migas.png",
-    "nombre": "pan-migas",
-    "detalle": false
+    "start": 7723,
+    "id": "s05a",
+    "mode": "lift",
+    "nombre": "prepara la carga",
+    "end": 7885,
+    "sha256_imagen": "92167c4ecfb090abd1687c6884a9dfe4b86a69e426b69e98777ad520d9dc8e94",
+    "dibujo": "frames/s05a.png"
   },
   {
-    "desde": 611.0417,
-    "recurso": "frames/p06.jpg",
-    "nombre": "p06",
-    "detalle": false
+    "start": 7885,
+    "id": "cliente",
+    "mode": "head",
+    "nombre": "observa al cliente",
+    "end": 7957,
+    "sha256_imagen": "75c7f480729673b7ea301b83836f030c5c517e20ec2c3c70ed185bfb4805ffdb",
+    "dibujo": "frames/cliente.png"
   },
   {
-    "desde": 636.5833,
-    "recurso": "frames/mara-cesta.png",
-    "nombre": "mara-cesta",
-    "detalle": true
+    "start": 7957,
+    "id": "p02",
+    "mode": "jarra",
+    "nombre": "giro e inspección de la grieta",
+    "end": 8147,
+    "sha256_imagen": "46f9c05418ef366ddbe355cd3411e62ded14d241cd5bffe1dec1e7a025df72e7",
+    "dibujo": "frames/p02.jpg"
   },
   {
-    "desde": 662.5,
-    "recurso": "frames/pan-migas.png",
-    "nombre": "pan-migas",
-    "detalle": true
+    "start": 8147,
+    "id": "s05b",
+    "mode": "head",
+    "nombre": "Elian se acerca a ver la grieta",
+    "end": 8615,
+    "sha256_imagen": "31a99ce45e1ace93dd2faca1ef682e3bc2ca295fd2f75b3ea3c36f4b14ae34e9",
+    "dibujo": "frames/s05b.png"
   },
   {
-    "desde": 666.125,
-    "recurso": "frames/marcas.png",
-    "nombre": "marcas",
-    "detalle": false
+    "start": 8615,
+    "id": "s05c",
+    "mode": "lift",
+    "nombre": "busca un repuesto intacto",
+    "end": 8998,
+    "sha256_imagen": "28b6b44211c8dd9449d9b26c4fc459005247a3397d4019560091225fd3215cd0",
+    "dibujo": "frames/s05c.png"
   },
   {
-    "desde": 691.4167,
-    "recurso": "frames/p06.jpg",
-    "nombre": "p06",
-    "detalle": false
+    "start": 8998,
+    "id": "s05d",
+    "mode": "walk",
+    "nombre": "cliente se aleja",
+    "end": 9310,
+    "sha256_imagen": "bd96bc43460bcffa1391e16133b2ccc2624c44db47b981a387fc75d82c90d44f",
+    "dibujo": "frames/s05d.png"
   },
   {
-    "desde": 713.4167,
-    "recurso": "frames/marcas.png",
-    "nombre": "marcas",
-    "detalle": true
+    "start": 9310,
+    "id": "s06a",
+    "mode": "hands",
+    "nombre": "peso de la jarra sin revisar",
+    "end": 9642,
+    "sha256_imagen": "06bf931d45c31d6e1ccb8c2ed385cc539c64f88c308808612bb1d7d503050773",
+    "dibujo": "frames/s06a.png"
   },
   {
-    "desde": 729.6667,
-    "recurso": "frames/carbon.png",
-    "nombre": "carbon",
-    "detalle": true
+    "start": 9642,
+    "id": "s13b",
+    "mode": "head",
+    "nombre": "Salma espera la respuesta",
+    "end": 9903,
+    "sha256_imagen": "35a7b30a894e7116793728d1661c4b7e2304a6413e3ac586972bae651a0f5531",
+    "dibujo": "frames/s13b.png"
   },
   {
-    "desde": 750.0,
-    "recurso": "frames/p07.jpg",
-    "nombre": "p07",
-    "detalle": false
+    "start": 9903,
+    "id": "s06b",
+    "mode": "head",
+    "nombre": "Elian pide ir a la feria",
+    "end": 10296,
+    "sha256_imagen": "b17a0880bf3fe2353edbb58c6203d14d5171cea0c3e6491830de16291d83634a",
+    "dibujo": "frames/s06b.png"
   },
   {
-    "desde": 768.6667,
-    "recurso": "frames/probar.png",
-    "nombre": "probar",
-    "detalle": false
+    "start": 10296,
+    "id": "s06c",
+    "mode": "object",
+    "nombre": "Salma apoya la mano en el banco",
+    "end": 10639,
+    "sha256_imagen": "046c65c2854af5e8b640ae2f932499c11bf334d5134d43fea70d1812e71f55b4",
+    "dibujo": "frames/s06c.png"
   },
   {
-    "desde": 786.4583,
-    "recurso": "frames/probar.png",
-    "nombre": "probar",
-    "detalle": true
+    "start": 10639,
+    "id": "salma-encargo",
+    "mode": "head",
+    "nombre": "Elian propone que lo haga Mara",
+    "end": 10951,
+    "sha256_imagen": "4cca28913ae605884a5acb92dcb5d58b9cae12ab2d090ea36b2105445f345c02",
+    "dibujo": "frames/salma-encargo.png"
   },
   {
-    "desde": 802.7917,
-    "recurso": "frames/marcas.png",
-    "nombre": "marcas",
-    "detalle": false
+    "start": 10951,
+    "id": "s06d",
+    "mode": "object",
+    "nombre": "el cesto cae de lado",
+    "end": 11497,
+    "sha256_imagen": "566003bd805996a8fb266d5e2c089650c28fcb12fc67655ab984c907dea6be54",
+    "dibujo": "frames/s06d.png"
   },
   {
-    "desde": 827.7083,
-    "recurso": "frames/p07.jpg",
-    "nombre": "p07",
-    "detalle": true
+    "start": 11497,
+    "id": "s12a",
+    "mode": "walk",
+    "nombre": "Mara se va con el cesto",
+    "end": 11899,
+    "sha256_imagen": "363b4ad62f4d54056a5abe9ba05da8cfda5e65e626f2575572abba6969f8132e",
+    "dibujo": "frames/s12a.png"
   },
   {
-    "desde": 841.6667,
-    "recurso": "frames/salma-condicion.png",
-    "nombre": "salma-condicion",
-    "detalle": false
+    "start": 11899,
+    "id": "s12b",
+    "mode": "hands",
+    "nombre": "aprieta el mapa entre los pliegues",
+    "end": 12360,
+    "sha256_imagen": "7318c4a1d7fb9349ceec1a4d51e1fe76f9ba732c918062f31ae093e438919f81",
+    "dibujo": "frames/s12b.png"
   },
   {
-    "desde": 879.7083,
-    "recurso": "frames/mapa-final.png",
-    "nombre": "mapa-final",
-    "detalle": true
+    "start": 12360,
+    "id": "s12c",
+    "mode": "hands",
+    "nombre": "Salma recoge herramientas",
+    "end": 12722,
+    "sha256_imagen": "d510f820d69df83ebde85c383d804c7095698ae7f76c9a9df7b48a113383e55e",
+    "dibujo": "frames/s12c.png"
   },
   {
-    "desde": 903.5417,
-    "recurso": "frames/p08.jpg",
-    "nombre": "p08",
-    "detalle": false
+    "start": 12722,
+    "id": "s13c",
+    "mode": "hands",
+    "nombre": "Salma recoge lo último",
+    "end": 13030,
+    "sha256_imagen": "f7d78c2a2311579bba11a51aa023898be075349ebf45c8926cf2cd4f68b18978",
+    "dibujo": "frames/s13c.png"
   },
   {
-    "desde": 921.2083,
-    "recurso": "frames/salma-condicion.png",
-    "nombre": "salma-condicion",
-    "detalle": true
+    "start": 13030,
+    "id": "s07b",
+    "mode": "bird",
+    "nombre": "salta un pájaro hacia la miga",
+    "end": 13452,
+    "sha256_imagen": "c62286ee6c0c5cb82cd424f41739e6cba3cd2f9f2372b02107f6d44c8cf98b11",
+    "dibujo": "frames/s07b.png"
   },
   {
-    "desde": 946.25,
-    "recurso": "frames/mapa-final.png",
-    "nombre": "mapa-final",
-    "detalle": false
+    "start": 13452,
+    "id": "s07a",
+    "mode": "hands",
+    "nombre": "mira el pulgar",
+    "end": 13821,
+    "sha256_imagen": "8defc2c3f6edbea0c502c7002a21a22eccd8b22175e98f7728cfc2be40559c89",
+    "dibujo": "frames/s07a.png"
+  },
+  {
+    "start": 13821,
+    "id": "s07c",
+    "mode": "head",
+    "nombre": "vacila junto a Mara",
+    "end": 14216,
+    "sha256_imagen": "5b23246b247d2fb0fb6611620d336b57bb9df05c13826da4d6730e94f240186d",
+    "dibujo": "frames/s07c.png"
+  },
+  {
+    "start": 14216,
+    "id": "pan-migas",
+    "mode": "hands",
+    "nombre": "atento al pan que no coge",
+    "end": 14754,
+    "sha256_imagen": "faa6cf76f3bcaad145f9f125dab96f7b38db47f22a7979dcbff75edf20239e99",
+    "dibujo": "frames/pan-migas.png"
+  },
+  {
+    "start": 14754,
+    "id": "s07d",
+    "mode": "hands",
+    "nombre": "Mara saca una brizna de la sandalia",
+    "end": 15176,
+    "sha256_imagen": "aa4f901bba010054599ff3f5fd12d063001a3fec8c8d1a06eb30bee393683125",
+    "dibujo": "frames/s07d.png"
+  },
+  {
+    "start": 15176,
+    "id": "p06",
+    "mode": "head",
+    "nombre": "escucha sin acercarse",
+    "end": 15634,
+    "sha256_imagen": "36af3049a0220845cbee1d1ac1a24a8c8cd9d5f66d3db3d2e28b748a6d0be310",
+    "dibujo": "frames/p06.jpg"
+  },
+  {
+    "start": 15634,
+    "id": "s08a",
+    "mode": "hands",
+    "nombre": "vuelve a partir el pan",
+    "end": 16124,
+    "sha256_imagen": "71ce3ad8d765ae6f621b91736a8498b216f90a3230e355ebc314f750e445a616",
+    "dibujo": "frames/s08a.png"
+  },
+  {
+    "start": 16124,
+    "id": "s08b",
+    "mode": "object",
+    "nombre": "gira la tablilla de encargos",
+    "end": 16406,
+    "sha256_imagen": "405e026bbcce9a83cfc104221eecfab96807b527ff927284a579bff2460c5f38",
+    "dibujo": "frames/s08b.png"
+  },
+  {
+    "start": 16406,
+    "id": "s13d",
+    "mode": "head",
+    "nombre": "Mara le cuenta qué quiere ver en la feria",
+    "end": 16692,
+    "sha256_imagen": "3e1efbcc5270254f693d962f40f65970a344bfddb17452d233a0602178d87275",
+    "dibujo": "frames/s13d.png"
+  },
+  {
+    "start": 16692,
+    "id": "s12d",
+    "mode": "hands",
+    "nombre": "Mara traza la raya",
+    "end": 17253,
+    "sha256_imagen": "3f0de41971971adc785bf3fa168a1069397caed357baaae9ffce5e0081fcbc04",
+    "dibujo": "frames/s12d.png"
+  },
+  {
+    "start": 17253,
+    "id": "s08c",
+    "mode": "hands",
+    "nombre": "saca el trozo de arcilla",
+    "end": 17664,
+    "sha256_imagen": "af444a47edf527061321a3a45c1d10aeaec357b727525aedeff55e42ff676d5b",
+    "dibujo": "frames/s08c.png"
+  },
+  {
+    "start": 17664,
+    "id": "s08d",
+    "mode": "hands",
+    "nombre": "graba marcas nuevas",
+    "end": 18000,
+    "sha256_imagen": "df9f8accc970390cb0ad26e819711094fbeef6cb71368e2d09567431e7690fb4",
+    "dibujo": "frames/s08d.png"
+  },
+  {
+    "start": 18000,
+    "id": "s09a",
+    "mode": "lift",
+    "nombre": "ordena los recipientes",
+    "end": 18301,
+    "sha256_imagen": "f87d0905fd99f93589554d3c7634b1f5afd85738b60026dadb65a56ad8a0e5dc",
+    "dibujo": "frames/s09a.png"
+  },
+  {
+    "start": 18301,
+    "id": "p07",
+    "mode": "hands",
+    "nombre": "gira una jarra",
+    "end": 18448,
+    "sha256_imagen": "bb99518b6d173f7db18741ab50cc190028fc37c8ca50fc8bb406803cb1d8a5a0",
+    "dibujo": "frames/p07.jpg"
+  },
+  {
+    "start": 18448,
+    "id": "s09b",
+    "mode": "hands",
+    "nombre": "duda ante la línea",
+    "end": 18653,
+    "sha256_imagen": "2ed2d37ad12dd3d6f309922c02ce1db1a9eb9c757a4857a6743f70d6d0734fa3",
+    "dibujo": "frames/s09b.png"
+  },
+  {
+    "start": 18653,
+    "id": "probar",
+    "mode": "head",
+    "nombre": "decide enseñarla",
+    "end": 18875,
+    "sha256_imagen": "0de659143d444a46f9f6e9dda37562aa35fda2f97b5c68eeb9100e720d80dd76",
+    "dibujo": "frames/probar.png"
+  },
+  {
+    "start": 18875,
+    "id": "s09c",
+    "mode": "lift",
+    "nombre": "acercan la jarra a la luz",
+    "end": 19267,
+    "sha256_imagen": "a3ccfd76c631b88063e87f108f703b344e8a08e54bd987942cf5e62ed7914a29",
+    "dibujo": "frames/s09c.png"
+  },
+  {
+    "start": 19267,
+    "id": "marcas",
+    "mode": "hands",
+    "nombre": "muestra las rayas",
+    "end": 19788,
+    "sha256_imagen": "adadced7665739c6b14e0d428d73f89fe857a5a22af542e84082bfb2a730470e",
+    "dibujo": "frames/marcas.png"
+  },
+  {
+    "start": 19788,
+    "id": "s09d",
+    "mode": "walk",
+    "nombre": "vuelve a las jarras pendientes",
+    "end": 20200,
+    "sha256_imagen": "27e1601492ccd5218d43fece1c09d93b983ccc72ea3894d088ee242c3ff6ff7e",
+    "dibujo": "frames/s09d.png"
+  },
+  {
+    "start": 20200,
+    "id": "s10a",
+    "mode": "object",
+    "nombre": "Daro extiende la cuerda",
+    "end": 20597,
+    "sha256_imagen": "a0189a216d4097fc765826e9822685593095666da3d241803dcbcdc05fce6fd5",
+    "dibujo": "frames/s10a.png"
+  },
+  {
+    "start": 20597,
+    "id": "s10b",
+    "mode": "object",
+    "nombre": "Elian deja la escoba",
+    "end": 20897,
+    "sha256_imagen": "e52a8a477332c8559a714ddfb7dcf8e24435034a33067e86528de04035567e95",
+    "dibujo": "frames/s10b.png"
+  },
+  {
+    "start": 20897,
+    "id": "salma-condicion",
+    "mode": "head",
+    "nombre": "escucha a Salma",
+    "end": 21250,
+    "sha256_imagen": "044fffdc44b203e94a418cd83b60a508133f6a91744435c7609ff554f51d194b",
+    "dibujo": "frames/salma-condicion.png"
+  },
+  {
+    "start": 21250,
+    "id": "s10c",
+    "mode": "hands",
+    "nombre": "la raya salió torcida",
+    "end": 21685,
+    "sha256_imagen": "e581f0e548b8da6ed8d666f372d16f1aff0c6fca6a9b341d760ca559dd4179e9",
+    "dibujo": "frames/s10c.png"
+  },
+  {
+    "start": 21685,
+    "id": "p08",
+    "mode": "head",
+    "nombre": "Salma propone un encargo",
+    "end": 21991,
+    "sha256_imagen": "2fa24e3d055411ccc1703c1c4bd4ead9b3b4dec8620be8fabde7f79482bac264",
+    "dibujo": "frames/p08.jpg"
+  },
+  {
+    "start": 21991,
+    "id": "s10d",
+    "mode": "hands",
+    "nombre": "la condición: las marcas sin explicaciones",
+    "end": 22267,
+    "sha256_imagen": "2188732630b63854b8ab166b13d73afa442d96d15433cebd91f32faaaa12641d",
+    "dibujo": "frames/s10d.png"
+  },
+  {
+    "start": 22267,
+    "id": "s11a",
+    "mode": "hands",
+    "nombre": "Mara levanta la cuerda",
+    "end": 22668,
+    "sha256_imagen": "03a04243a59593fdf652d6da2b3fab5c1ded04ad446751c73a090a7c50c475be",
+    "dibujo": "frames/s11a.png"
+  },
+  {
+    "start": 22668,
+    "id": "s11b",
+    "mode": "head",
+    "nombre": "Elian se ríe",
+    "end": 22747,
+    "sha256_imagen": "4a70e4179885132febff9046c97c7f94fef70085f443d81a4a86453f5a251463",
+    "dibujo": "frames/s11b.png"
+  },
+  {
+    "start": 22747,
+    "id": "mapa-final",
+    "mode": "hands",
+    "nombre": "el barro y la tablilla",
+    "end": 22810,
+    "sha256_imagen": "f9f58d0555315db331e9c242ab5cfa064e46c67ff161045238787dcee83ae3b1",
+    "dibujo": "frames/mapa-final.png"
+  },
+  {
+    "start": 22810,
+    "id": "s11c",
+    "mode": "object",
+    "nombre": "inclina la tablilla",
+    "end": 22886,
+    "sha256_imagen": "b05ca2a468677c15d7b2d8ace100e7f2ab9a8f21194dbe8b64423e80c2258faf",
+    "dibujo": "frames/s11c.png"
+  },
+  {
+    "start": 22886,
+    "id": "s11d",
+    "mode": "head",
+    "nombre": "busca dónde seguir dibujando",
+    "end": 23095,
+    "sha256_imagen": "6e1617522bbd93ffd372fd30f55e681c55e4f0d298cea8a571c96b996560e355",
+    "dibujo": "frames/s11d.png"
   }
 ]
