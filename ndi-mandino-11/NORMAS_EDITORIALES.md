@@ -39,7 +39,8 @@ Vigentes para `ndi-mandino-11`. [Seguimiento](SEGUIMIENTO.md) · [Plan maestro y
 - [x] Primera escena nueva de la segunda pasada, C04: volver es una opción real y Elian acepta compartir su responsabilidad sin pedirle a Mara que le cubra.
 - [x] C06: noche fuera del puerto; Elian admite que quiere volver y que preferiría que Mara diera el aviso. La oferta mutua hace más grave que él la interrumpa en C07. C05 conserva la imagen de entregar el dibujo y salta a una escena nocturna nueva.
 - [x] C07–C09: Elian reconoce ante Daro que la observación fue de Mara. Ella no acepta que acertar con el cuenco cierre lo del aljibe. En la disculpa retoma el trato de la noche anterior. Cierres e ilustración intactos.
-- [ ] Tanda siguiente: buscar una secuencia mayor en el tramo C11–C14 donde haya que renunciar a algo para cumplir. Evitar otra variación de inventario o camino estrecho.
+- [x] C14: la feria ya cierra y Elian tiene que elegir entre atender al mercader que por fin le pregunta a él o buscar a Iria para contar su error. Se queda sin la entrega que había imaginado; vuelve a tiempo de servir de otra forma.
+- [ ] Próxima tanda: ampliar el arco de Mara de la noche a la feria con una pérdida posible que no se resuelva por casualidad. Revisar la lectura del bloque con C15, sin volver a abrir el final.
 - [x] Revisar las 15 aperturas y 3 viñetas. C09, C12 y C14 tienen candidatas centradas en los niños; quedan anotadas mejoras opcionales de foco en C07 y C08.
 - [x] Convertir los cinco juegos en láminas autónomas y comprobar las soluciones contra cada imagen sin usar el capítulo. La prueba A5 mantiene las soluciones separadas.
 - [ ] Solo tras nuevas secuencias y controles, montar un corte actualizado; comprobar cierres, páginas reales, lectura A5 e ilustraciones. Mantener G2 y GA sin aprobar hasta revisión del director.

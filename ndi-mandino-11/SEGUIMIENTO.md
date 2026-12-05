@@ -2,6 +2,8 @@
 
 ## Vigente · El pequeño gran vendedor (título de trabajo)
 
+- **12:00 Madrid, segunda unidad** · [C14, dos encargos a la vez](manuscrito/C14_DECISION_V5.md). El hombre del aceite le pregunta a Elian por las jarras y solo espera hasta que vuelva su carro. Al delegar la entrega, Elian renuncia al puesto que se había imaginado para hacerse cargo de su error con Iria. Control con C11, C13 y C15: la cuenta del porte no cambia, salen las tres jarras y no cambia la última imagen. Después del PDF de 93 páginas.
+
 - **12:00 Madrid** · [C08](manuscrito/C08_CONSECUENCIA_V4.md) y [C09](manuscrito/C09_CONSECUENCIA_V4.md). Elian reconoce que Mara vio la huella del cuenco; ella no deja que ese gesto sustituya a la disculpa. Ahora la disputa rompe un acuerdo que el lector vio nacer en la noche de C06. Releído con C07 y C10: «Tú también estabas ahí, Mara» intacto, cierres conservados y bulto en primera mula sin marcar como entregado. Continuar con el precio de cumplir entre C11 y C14.
 
 - Segunda pasada: [C06, la noche fuera del puerto](manuscrito/C06_NOCHE_V4.md). Antes de la disputa del aljibe, Elian admite que se arrepiente y los niños acuerdan no dejar solo al otro cuando haya que explicar el retraso. Elian no conoce aún el nombre de Iria; lo aprende en la mañana de C06. No se toca el cierre. Cambio posterior al PDF de 93 páginas.
