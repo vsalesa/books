@@ -2,6 +2,8 @@
 
 ## Vigente · El pequeño gran vendedor (título de trabajo)
 
+- **12:30 Madrid** · [C13, Bera en el molino](manuscrito/C13_LA_ESPERA_V4.md), [C14, avisar a Iria](manuscrito/C14_DECISION_V5_2.md), [C15, confirmar quién recibió](manuscrito/C15_EMOCION_V3_1.md). 808 palabras netas de un arco completo: Bera no puede cargar la harina ya pagada; Elian no abre el bulto ajeno; Iria la alcanza y entrega lo pendiente. Comprobados C02, el recibo de C14, la vuelta del carro y los tres cierres. Siguiente unidad: corte de lectura trazable sin dar por alcanzada la meta de 180 páginas.
+
 - [C02 V4, el encargo de las bolsas](manuscrito/C02_LAS_BOLSAS_V4.md): la clienta tiene harina ya pagada por personas que no pueden volver mañana. Explica por qué recurrir al taller de jarras verdes sería un coste real. Todavía no dice su nombre; Elian lo aprende en C06. No se toca el olvido del molino ni el cierre de las sandalias. Posterior al PDF de 102 páginas.
 
 - [C10 V3, la venta que no debía hacer](manuscrito/C10_LA_OFERTA_V3.md): le ofrecen más dinero y una compradora necesita una jarra para llevar leche. Elian no vende una encargada, aunque podría cerrar su primera venta y el perjudicado no esté delante. El molino sigue pendiente y la carga no cambia. 729 palabras de escena que anticipa el mercado de C14 y contrasta con su primera venta propia en C15. Posterior al PDF de 102 páginas.

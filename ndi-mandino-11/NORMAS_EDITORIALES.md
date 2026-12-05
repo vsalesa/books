@@ -44,7 +44,8 @@ Vigentes para `ndi-mandino-11`. [Seguimiento](SEGUIMIENTO.md) · [Plan maestro y
 - [x] C05: refugiarse del aire requeriría quitar sitio a otro muchacho y su cordero. Elian no convierte el favor en un trueque. Se va al recodo sin techo; C06 continúa esa noche.
 - [x] C10: nueva tentación comercial. La necesidad de la compradora es real y Elian podría cobrar más; rechaza vender algo ya prometido. Se preserva la primera venta propia en C15.
 - [x] C02: plantar el daño antes de la feria. Iria cuenta qué clientes esperan y qué le costará devolver jarras prestadas. Elian no aprende su nombre antes de C06.
-- [ ] Siguiente unidad: hacer visible la espera del molino en el viaje y releer la respuesta de Iria a Elian; mantener al cliente como persona, no como ejemplo.
+- [x] C13–C15: Bera ya ha pagado la harina, pero no puede llevársela ni volver mañana. Elian no abre por su cuenta el bulto de Iria: transmite el problema entero y ella alcanza a Bera antes del cierre del corral. El final del mapa no se reabre.
+- [ ] Preparar el corte de lectura y verificar páginas e ilustraciones. Mantener abierta la ampliación hacia 180 páginas.
 - [x] Revisar las 15 aperturas y 3 viñetas. C09, C12 y C14 tienen candidatas centradas en los niños; quedan anotadas mejoras opcionales de foco en C07 y C08.
 - [x] Convertir los cinco juegos en láminas autónomas y comprobar las soluciones contra cada imagen sin usar el capítulo. La prueba A5 mantiene las soluciones separadas.
 - [ ] Solo tras nuevas secuencias y controles, montar un corte actualizado; comprobar cierres, páginas reales, lectura A5 e ilustraciones. Mantener G2 y GA sin aprobar hasta revisión del director.
