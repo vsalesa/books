@@ -1,3 +1,8 @@
+## V5.16 candidata de prosa: C04–C06
+
+- [Lectura de línea, comparativa y regresión](editorial/PASADA_LINEA_C04_C06_V5_16.md). Afinados el gesto de la tablilla, la espera de Daro y la respuesta a Mara. No se cambiaron los cierres ni el principio de perseverancia. El PDF vigente es V5.15.
+- Próxima tanda: C07–C09, incluyendo cotejo con C09 V5.2. No se concede 4 global.
+
 ## V5.16 candidata de prosa: voz en el arranque C01–C03
 
 - [Lectura de línea y comparativa](editorial/PASADA_LINEA_C01_C03_V5_16.md). Dos cambios de voz en C01 y C03; C02 queda intacto. Cerrados los controles de escena, capítulo y empalmes del arranque; PDF de lectura y audiolibro conservados.
