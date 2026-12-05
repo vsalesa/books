@@ -1,0 +1,576 @@
+{
+  "lotes": [
+    {
+      "archivo": "laminas-01.zip",
+      "sha256": "fa57f3608e1797064936ccd1819a8db0b16938a9c1fa7a716814d0a4339dc61d",
+      "fuentes": [
+        {
+          "archivo": "portal.png",
+          "sha256": "026cffdbb06243b810a4191ad48f1dcd03ef4d2a3ed7d50a0e9f97c1cf9f7ead"
+        },
+        {
+          "archivo": "cuenco.png",
+          "sha256": "acc7c981564a9ebef91b23e914286234e4f84be1c637879c005751bf145f8bbf"
+        },
+        {
+          "archivo": "revela.png",
+          "sha256": "6942cb08ccd8e28448141a7c0a02f6e0c3cb7d877e23daeb9d95f9820926bdc6"
+        },
+        {
+          "archivo": "sol.png",
+          "sha256": "e5da518db2a695d877d23fa3f28636a0cdc8d37206d031e1ffcd3ce0728548dc"
+        },
+        {
+          "archivo": "dos-pedidos.png",
+          "sha256": "f81a14551ab4f119bb6efbf328ea578d9dca04916bd76711d39215b3b162232d"
+        },
+        {
+          "archivo": "recuerdo-esteras.png",
+          "sha256": "8134f370f6a696d406c3728e077dc2e4e9a5e694f1cdc0a5e19ccc09c978b470"
+        },
+        {
+          "archivo": "caja-aceite.png",
+          "sha256": "3ce9d047cf0aa332972d480f0878086b3350977b5edc644cdb6d9f26dc2cbfb2"
+        },
+        {
+          "archivo": "ata-etiqueta.png",
+          "sha256": "ad1f01777b1774e2eb197ca706b8ee2677a6ff49eff7001f42807a1f3b47f80b"
+        },
+        {
+          "archivo": "recuento.png",
+          "sha256": "3ab45b26cf45ede7efc58d1efdece43e239a2befeeda108aebab15490172c2c9"
+        },
+        {
+          "archivo": "casco.png",
+          "sha256": "31256cbb02b9bc1063bcfa269cc37e70bca035a1a5cb2e3c244a78eae64eceae"
+        },
+        {
+          "archivo": "mara-pan.png",
+          "sha256": "1cc6e21a52be2d4e58713a7bd12f40adb06a67ba79e8ce21099edf14bc77131e"
+        },
+        {
+          "archivo": "oculta.png",
+          "sha256": "0db680c0e9e0caa162227f130af0aaf2249e5a7e59a74a4bdb35f5b4c75595f0"
+        }
+      ]
+    },
+    {
+      "archivo": "laminas-02.zip",
+      "sha256": "f2461886e5f83ae5a64d96c9dd3a2e965090488477259fefd13b5381102bd001",
+      "fuentes": [
+        {
+          "archivo": "codo.png",
+          "sha256": "a15abff4d7fba8c2b8c10c7665061d8eff26cb9eddaff4d71945c80e19fc7b04"
+        },
+        {
+          "archivo": "mirada.png",
+          "sha256": "a2bbc16367fcd463873fc28981c9b459a73c0ffc1147c61de9b205467d719d1a"
+        },
+        {
+          "archivo": "carbon-y-marcas.png",
+          "sha256": "b0468876b87be60157890470b9fb78933fc2e5a2a887807bd9c73cd834cf0550"
+        },
+        {
+          "archivo": "da-vuelta.png",
+          "sha256": "276fc0bdcecd0a58f34d91107c255c4fb03aa717763545009f80371b824cc4ce"
+        },
+        {
+          "archivo": "mara-no-prueba.png",
+          "sha256": "5ab96925f8791494bda26a2998873726de3d6c92e60da587fbc2e30c99d662b1"
+        },
+        {
+          "archivo": "salma-banco.png",
+          "sha256": "614d230612a1246a60d8fb9f292e8860d0794db42727c55c313ae99de7bd2a04"
+        },
+        {
+          "archivo": "deja-tablilla.png",
+          "sha256": "f3dc7035eb5bc7a22964b51443681e37ed48cd345dda1f2eaa1a27c95da20eaa"
+        },
+        {
+          "archivo": "daro-manta.png",
+          "sha256": "c58b296255244db561373fb3bb3ecce49f74f5ee8fdcdb649801d0f35c2913c7"
+        },
+        {
+          "archivo": "manta-mulas.png",
+          "sha256": "188584706c056ce14048aebea281558d1c80e34d4130b2fe5e2e518851a656a4"
+        },
+        {
+          "archivo": "bajo-alero.png",
+          "sha256": "e1dd1ad5d6e83a07851e3e4f3473fc0ec717f9b8bc25fe85c31089b6b41e798b"
+        },
+        {
+          "archivo": "muneca.png",
+          "sha256": "b863091fd5b0ab83d7aa7cb86fa56e09d0e06f72b66bfe8d3f10c15616a239df"
+        },
+        {
+          "archivo": "primer-sol.png",
+          "sha256": "4e142f6b42c38e5910677f6a9b79379fa5776933c02cc59606a3f2f33a8ad357"
+        },
+        {
+          "archivo": "aparta-sol.png",
+          "sha256": "3fabc33939e93f461b810d1a2fcdd018a0c17bc2a859cb6639c4619beda5317f"
+        },
+        {
+          "archivo": "una.png",
+          "sha256": "7a9c21cb345b441160a5429ea8cb308aa459da456f2943f53c13f9a729c09dc4"
+        },
+        {
+          "archivo": "fardo-mano.png",
+          "sha256": "e3959c74853fe92e3403dd4860f88a666edf3796e7374f283b0293af24d4d71a"
+        }
+      ]
+    },
+    {
+      "archivo": "laminas-03.zip",
+      "sha256": "a25d02e9e6fb5c8e9f4b204249457eca19e3911add6b93e1697fe790ad698005",
+      "fuentes": [
+        {
+          "archivo": "fila-tres.png",
+          "sha256": "d41b412d089d9f443a69868e24cb08f11bc69069e0846494f0c0189f152da6be"
+        },
+        {
+          "archivo": "suelta-dedos.png",
+          "sha256": "c519872c567fdc12fffe03ecfed5897f61139640bbb08d73807ec93c5af3d73d"
+        },
+        {
+          "archivo": "dos-soles.png",
+          "sha256": "e4f0a696724d7d71569e5688b0d0e5c4113deef4fbc507247d0d5118cc608186"
+        },
+        {
+          "archivo": "jarra-sin-marca.png",
+          "sha256": "c17dc73b603004feab9db7292321ad0e1459f1ac358098930902a3441c3f7de8"
+        },
+        {
+          "archivo": "no-sale.png",
+          "sha256": "eab89bd6a269027bc84244d5aad6e44d4880b7710fb5fc7c65f71a18a17a7453"
+        },
+        {
+          "archivo": "une-pieza.png",
+          "sha256": "4783a49880307c34f9381b261a54f40f9c2a905359ec1309db66f8911e94713f"
+        },
+        {
+          "archivo": "cesto-vacio.png",
+          "sha256": "311f53471aa4bae3efb3b9eac8259036d6a98ac43fe936275b458d1bb9d108bd"
+        },
+        {
+          "archivo": "cabe-tercera.png",
+          "sha256": "19cfcd4c17a1fdbfde6f848b0a0a8b7912796a098de218da1a75f8ccee66c689"
+        },
+        {
+          "archivo": "llevatela.png",
+          "sha256": "b917e020f015ca2698871d5269e5079c1180895b01c7bdb81716cbecc6e0828f"
+        },
+        {
+          "archivo": "nudo-salma.png",
+          "sha256": "b122965ca34b7b6cac0fe944f9d3e04a54480979b88541e7fca4ec957b2571ea"
+        },
+        {
+          "archivo": "pan-salma.png",
+          "sha256": "7d6384b028ba29d95e2a622bb093609cbd3fc7acb76a3484d74179886bdc611c"
+        },
+        {
+          "archivo": "gracias-ensayo.png",
+          "sha256": "75e28248512cf4a3a343c57446d3c84fcdc492d2f7948f948175cc8fb51543d6"
+        },
+        {
+          "archivo": "risa.png",
+          "sha256": "a0880f597c46638d618906670ce430b91892a784c17f070a05bd4529f9839b07"
+        },
+        {
+          "archivo": "busca-mara.png",
+          "sha256": "e1610f1e64fa2a99bb18cfa5b827540b3bfcb3d1aa5426cc39dbfbec35c40f34"
+        },
+        {
+          "archivo": "recuerdo-pan.png",
+          "sha256": "4a9bbc548f8cc3e8375ae3fdc10f69c4e150a6a947d7653eb78f2d1aabd3cf58"
+        }
+      ]
+    },
+    {
+      "archivo": "laminas-04.zip",
+      "sha256": "3a7e2f6c81e31e3dafafd7fa38c2846cd981bc9d246dd391b304888bfc018963",
+      "fuentes": [
+        {
+          "archivo": "nos-vamos.png",
+          "sha256": "6bf876d5abf52ac1bdb80964bea57263de962265a5d80ea7c57467840befe987"
+        },
+        {
+          "archivo": "pulgar-tunica.png",
+          "sha256": "76c2a4b50ffdcbb0e581428a217cb7bcceb8881de9d33c5a1cddc4efcc805785"
+        },
+        {
+          "archivo": "borra-carbon.png",
+          "sha256": "3e4107ceb67d74c2e9b50d08c9035f3bb2a9625d249934e54002d8692d6530ca"
+        },
+        {
+          "archivo": "media-raya.png",
+          "sha256": "f793524e7721c7919647e0e15076b7a42a75e4abc1fceb5158350391852aac53"
+        },
+        {
+          "archivo": "lleva-jarra-peces.png",
+          "sha256": "3bdac2e41eed834f638d400c6ea1e0f8985dd552e77a88dd913483bd9f4772ef"
+        },
+        {
+          "archivo": "peces-grabados.png",
+          "sha256": "7121de4971fe9a485fcfb163ca2516bcf4e2afc40b85e1949353ab7cb652dc49"
+        },
+        {
+          "archivo": "cajon-en-umbral.png",
+          "sha256": "439dfe5cea5090998d5ea95ecd9dbe9b21eb01771b9767107721fc0944077faf"
+        },
+        {
+          "archivo": "dedo-en-borde.png",
+          "sha256": "8be5310f2ae3c3fd3afdc36b8a14893c59035585a5a9c7a178559a0ed9447c3a"
+        },
+        {
+          "archivo": "cuna-cajon.png",
+          "sha256": "93b1e13552a1abb8039bc3e1ed285fd4d0f35dcecdb65353ec72a4f770cdda95"
+        },
+        {
+          "archivo": "vuelve-esterera.png",
+          "sha256": "7065f49d777717b180babc73dc27c7293bc8e74cd6c4e7cf639594b5e4b5b81b"
+        },
+        {
+          "archivo": "dedos-vendados.png",
+          "sha256": "d3c60107563c754d3d9d2fc1c8e339a9b24d7d4fedbf73c0af29edfc25781e19"
+        },
+        {
+          "archivo": "asa-rota.png",
+          "sha256": "f62823be01c0ce6533ff210229d8054ab24eaecf76f0488efff5e5588edb612e"
+        },
+        {
+          "archivo": "dos-asas.png",
+          "sha256": "a5c023b270d70fa852564d70ee88f8202a4bb9edb896902eb0176a81490665c4"
+        },
+        {
+          "archivo": "prueba-mano.png",
+          "sha256": "8584277c11960cc72bd9380c15832079d97975d6ec0670ec1004c46108ef5d50"
+        }
+      ]
+    },
+    {
+      "archivo": "laminas-05.zip",
+      "sha256": "e534fc3e80f9afd6637f4cf604a1dd735c80ed86473de2f4a815727959aef2fd",
+      "fuentes": [
+        {
+          "archivo": "bajo-el-brazo.png",
+          "sha256": "e6a62b9cd82ecef27bc472caf2a30c111b0789328760c296630aeef6847a2a70"
+        },
+        {
+          "archivo": "choque-pared.png",
+          "sha256": "48fff5d35e9457002970f3a6ecef600c8c59568664ce291f86146adbc3172619"
+        },
+        {
+          "archivo": "peso-distinto.png",
+          "sha256": "07381a29fdbdf7b1e727d324d019db6d87599270518f5be47ed47987d9b3c881"
+        },
+        {
+          "archivo": "redondel.png",
+          "sha256": "3c73050108973eb9378a8b7c042d88edc420df9c65f4ca0419a3408861740dc7"
+        },
+        {
+          "archivo": "banco-y-cesto.png",
+          "sha256": "820c428a1a0dd5de50de6665a978a89004c07182b378566130a4274c743ae00c"
+        },
+        {
+          "archivo": "pregunta-fuente.png",
+          "sha256": "4a42193e2319052321ff1c918532ebaca4ae4155c3c861771c874b19b078083e"
+        },
+        {
+          "archivo": "retira-jarra.png",
+          "sha256": "c01dbca0db4be156959f2168a2a0107dd88dd71caf72856f2cb750e5ee28df4a"
+        },
+        {
+          "archivo": "dos-bocas.png",
+          "sha256": "300c94fbf64acc967d5a552cf109a84f1533d25992da8ab69ce4cbb857488c45"
+        },
+        {
+          "archivo": "lleva-vasija-rota.png",
+          "sha256": "896552751ea208abc7c4eb11e0546fbb0cf46f01ffc03f3a9810a09baa6b0ded"
+        },
+        {
+          "archivo": "arranque-a-luz.png",
+          "sha256": "ca0512439e23b50075719452b3299ac0b78df6e609191c7cdbf1714de4c2f97b"
+        },
+        {
+          "archivo": "mujer-enrolla.png",
+          "sha256": "7fed89d44f45d4a39ad621f9941a316687df9217c46e8e275daba0f4b0dfc120"
+        },
+        {
+          "archivo": "bolsa-de-melones.png",
+          "sha256": "184b56de9f36ad0b3b87f6674809a492676747d847c30efbdcb680ed48f00d2a"
+        },
+        {
+          "archivo": "imagina-enganche.png",
+          "sha256": "6c3c7039cfd8b3e8ab5144f6b728eee9a46b3591b3a90b472394381300610a27"
+        }
+      ]
+    },
+    {
+      "archivo": "laminas-06.zip",
+      "sha256": "40e3edbef0b742b018f189fa901cf2fbbe5507ce5bc816e6ab0fad786ca9cfec",
+      "fuentes": [
+        {
+          "archivo": "protege-punta.png",
+          "sha256": "71d1b3b29c7baf0e82fb3edf333b8c3f3c04de471c229bb2acea90c71f03f4bb"
+        },
+        {
+          "archivo": "pano-dentro.png",
+          "sha256": "d0b58935eaee2dcbcf4f0805e41a9b81b3cb19c6ac9ebd7fa536d626e070cf3a"
+        },
+        {
+          "archivo": "sale-con-risa.png",
+          "sha256": "ff061a0a92ac16dbc218371efc9a3fdc4968f6be74f97f523cb286f256381313"
+        },
+        {
+          "archivo": "venta-imaginada.png",
+          "sha256": "9f7f3d6f0bdd17099a6c41e4219d02e74a773b3c95812f038161644eb080a528"
+        },
+        {
+          "archivo": "jarra-estante.png",
+          "sha256": "ebb3195593d4a9ac60111fa5776b8f0cd1028dad824e080790322e2444654765"
+        },
+        {
+          "archivo": "estera-en-umbral.png",
+          "sha256": "df1acd02793bf3aeea7c404cfc349f61fd3bfb8a35a23c41f39f3228784b1d2d"
+        },
+        {
+          "archivo": "sobrino-entra.png",
+          "sha256": "cd5df468dbfb2a93937ee46faf37089299b37be56af899bcc9211e57f06a6a20"
+        },
+        {
+          "archivo": "busca-cabo.png",
+          "sha256": "3a5355375b6a0ccd276564154ce70b22a5204ecf97d9de62e89cf56a4130ab64"
+        },
+        {
+          "archivo": "nudo-cerrado.png",
+          "sha256": "2f2e18a83a77a66bfc34d8b9cacd8a0a3cafb0363e9d47d15c1a7f9c43adc22b"
+        },
+        {
+          "archivo": "estera-hombro.png",
+          "sha256": "0d529dd51dbc418a9e5bb3e08b94e8f9047011c97ed41566f8b8553ad0977b8e"
+        },
+        {
+          "archivo": "dos-dedos-sobrino.png",
+          "sha256": "74d33df0c541a65de34fafe3bf3d74e403362210a669fdce08efe96b38b2712f"
+        },
+        {
+          "archivo": "salma-no-zanja.png",
+          "sha256": "62b9f26174a14f84a8ec18a5f9fa9adc48e310546dc82c0a3f5caca7edf267c0"
+        },
+        {
+          "archivo": "cajon-solo.png",
+          "sha256": "7d7c28b6fc2cbc80ece5dbe20419f73d34beaf96432ece0ae40f01f1aa229917"
+        },
+        {
+          "archivo": "prueba-posible.png",
+          "sha256": "812d08cb655802de304c09456ae3762a25beb7aca9a575551bbbdda34212e940"
+        },
+        {
+          "archivo": "pez-reves.png",
+          "sha256": "0c850bd4dd65b026262979cac9531263e2ad2d85c27aea0159a245f7cc4871a0"
+        }
+      ]
+    },
+    {
+      "archivo": "laminas-07.zip",
+      "sha256": "59ba3eab1ae4d35cc0dc55d700adda0c63fe438dbcf50b0bf0523785abf17e28",
+      "fuentes": [
+        {
+          "archivo": "pregunta-agua.png",
+          "sha256": "813910b08e35ef686d29f8003813cacd9abb9f5813834c8df6e382a6a22add5b"
+        },
+        {
+          "archivo": "no-detras.png",
+          "sha256": "cb3143a44eac8aa0c737307e81373cd3eb62dfd87604ba6af971de5e108d694f"
+        },
+        {
+          "archivo": "tablas-daro.png",
+          "sha256": "580af17af6d42121b891c447117b85b534cdc66e2ac0bc249b66e3e1b8a1a137"
+        },
+        {
+          "archivo": "mula-carga.png",
+          "sha256": "83b3023b8b3db5d98621d276f23f2f5e077ae807e7504df1e5323a22ee1c8411"
+        },
+        {
+          "archivo": "camino-de-muelle.png",
+          "sha256": "ef4212ea5dd33d69861d4d73a1b86cfca94e7c2bf2a5a2d5e5be89fa7f845a58"
+        },
+        {
+          "archivo": "fibra-labio.png",
+          "sha256": "3a51b4b8836ac6f68dd017f3571ed4a8514e8310c33133725d5cabbb32764283"
+        },
+        {
+          "archivo": "trato-cuerda.png",
+          "sha256": "5e06f4cc82cb176f00170e568e3c5c463ac1614c199224f27d62ff0a3c0ad96c"
+        },
+        {
+          "archivo": "ramal-descolgado.png",
+          "sha256": "6b7e1c3c0e89a2fe10dd5f9710f51250fd8527a1febbfb1e86227d61345fc44d"
+        },
+        {
+          "archivo": "elige-quedarse.png",
+          "sha256": "ba71e6fe72988b1f7ff5bc1afe404efb428328d13040a7f742926a572d0e94c6"
+        },
+        {
+          "archivo": "dos-extremos.png",
+          "sha256": "13ea8b48153f9cd992e2f92173001c6027ac2feaccd4d4ee99468634628aeddb"
+        },
+        {
+          "archivo": "estera-tobillos.png",
+          "sha256": "7d77dc5d0390248658c6e60147b8650c849fdf782bb707b051943fb09f2e874b"
+        },
+        {
+          "archivo": "palillo-por-debajo.png",
+          "sha256": "8197ff4dac96cbbcf023a513bfeec7e4fa53ad9f06d15f746b75d07e722baf69"
+        },
+        {
+          "archivo": "pasa-daro.png",
+          "sha256": "c4cf5733607faeb8faa69f42ae5c55829ba292db89854cd0cd17175272f0b887"
+        }
+      ]
+    },
+    {
+      "archivo": "laminas-08.zip",
+      "sha256": "4d778127a1b6a384efcaa2afa62c45ea334a1f2a24e93a6391b9dc55c3f2c28a",
+      "fuentes": [
+        {
+          "archivo": "se-va-ramal.png",
+          "sha256": "cb70e5b12b5fbbaf012bf13fd9b73b51f9c1b6f4246835d5a38a2f13282353c4"
+        },
+        {
+          "archivo": "hueco-en-nudo.png",
+          "sha256": "7fbc23cf69074da976fb3b5e73a13b30f0634b753ca3978ddbc1f1e3d14fd8ff"
+        },
+        {
+          "archivo": "cuerda-floja.png",
+          "sha256": "172cc1d359d57f504418997aace705cf2f4f5799087d04504d79c212082f156a"
+        },
+        {
+          "archivo": "enrolla-solo.png",
+          "sha256": "32ef88c2fcc70dfd74954a12340a37f6c1c62629128e15537dac179a763cda6e"
+        },
+        {
+          "archivo": "endereza-estera.png",
+          "sha256": "a679ccc6cebf19a8347c1c7bf57965299d591d25089dc11221f79c156151fa4c"
+        },
+        {
+          "archivo": "palillo-torcido.png",
+          "sha256": "d6483e7b2a8f4b9417bebd1b49e8f9185f9613e86beab0b168d0a1dcc93dab50"
+        },
+        {
+          "archivo": "mula-perdida.png",
+          "sha256": "2ac753324b145b25ee23e92d1dfa217f4dfb62b419b37eeac9f341ecef2c19b3"
+        },
+        {
+          "archivo": "cajon-al-suelo.png",
+          "sha256": "172d4a685b15c10924942692f55936425f862dbb1625535828c6be78591f79c2"
+        },
+        {
+          "archivo": "segunda-hoja.png",
+          "sha256": "2efdccb9fa76789215329d66a3101c4c3e61cb9fe074fa2fd7eb35b0fd570cf1"
+        },
+        {
+          "archivo": "iria-llega.png",
+          "sha256": "e180c2bb5bc558f51df9a074b52e4eaf562a45fa15197e73888642d49ac59ec0"
+        },
+        {
+          "archivo": "cordel-hogaza.png",
+          "sha256": "7617bd1583382af8112443c1e03d6c772eca257653910e4989d567a018f2805c"
+        },
+        {
+          "archivo": "nino-sandalia.png",
+          "sha256": "55b95c3693360bf410e3fde23660eef034defe7c85dfae6eaa2e3efa4bbc36e8"
+        },
+        {
+          "archivo": "levanta-remiendo.png",
+          "sha256": "8e14514cb1d3b904997aa5008c8603bc0035441f8fffdaec852e25b286bcafd0"
+        },
+        {
+          "archivo": "agujero-tela.png",
+          "sha256": "0c43a1ff6c0d08e1c93ae7bde5cf6bb15b5868f2dc96b657e9c161afd98b8ce5"
+        }
+      ]
+    },
+    {
+      "archivo": "laminas-09.zip",
+      "sha256": "0e7bd47d61942864a09daf0ced42dc846dafaf9f705b961386efd32dfaef0aad",
+      "fuentes": [
+        {
+          "archivo": "mide-harina.png",
+          "sha256": "60cc855cbe7f73121e08649308406b98665d663d04e1a1bcc47a8b3e586e820b"
+        },
+        {
+          "archivo": "recoloca-punta.png",
+          "sha256": "40d0f7a28c07700ff150ec0c9169d0fb3ac5221dc95a940332e5403bffb0c52a"
+        },
+        {
+          "archivo": "imita-a-su-madre.png",
+          "sha256": "25ed5b50f248da102069eba11045932ec9aeb0c9011764262ff34aa1a012e506"
+        },
+        {
+          "archivo": "jarras-verdes.png",
+          "sha256": "4491a8cad2c0ef9b85452fb001d82b39ae15e59c289d96eff7597535e30d831c"
+        },
+        {
+          "archivo": "espacio-de-los-peces.png",
+          "sha256": "94c0aced0d3baa0587e3834acdf26232e3ac56c6f759317b4160b7da5b95f1d6"
+        },
+        {
+          "archivo": "elige-el-pequeno.png",
+          "sha256": "7142ba449a2a3de40a573075f9b97a09d8273daa7030a96da785bbe669bcad50"
+        },
+        {
+          "archivo": "remiendo-costura.png",
+          "sha256": "fbf965e43c99cad0f7b080a05534b9109e03700f5fbba71f0cfe59f2df9e6e3c"
+        },
+        {
+          "archivo": "mano-mide-peso.png",
+          "sha256": "cd52a6766b5cb523f4d8f3a593f8875877491f2167783fe69da0e7d591b2af27"
+        },
+        {
+          "archivo": "entre-encargos.png",
+          "sha256": "a1a19003bb8b1cde08978358fe70ad50c48bd41c77d75547718e7d90cbfeda9b"
+        },
+        {
+          "archivo": "se-suelta-nino.png",
+          "sha256": "36858be0f38c4c749b7570c785b6eec546b8f4bfe4a83deca4e9b093f508e67b"
+        },
+        {
+          "archivo": "devuelve-sandalia.png",
+          "sha256": "1dd818d4c88bb2379582b52555e583591b2180ff9302e378352cdd88d37385f5"
+        },
+        {
+          "archivo": "una-raya-mas.png",
+          "sha256": "0d7b883c9e99a85f3f0309fc7e3e7325662e4d3a467005ab7276c638ea19e736"
+        },
+        {
+          "archivo": "lugar-para-pan.png",
+          "sha256": "c7381bf9510c65db9e66444be99d98ff1df890419d3e49906d394babd2350df7"
+        },
+        {
+          "archivo": "recoge-hilo.png",
+          "sha256": "07a70cdfa4b7478b22468ae6e62d3bd5d47ea653c34d1e60d91652e592e004a1"
+        }
+      ]
+    },
+    {
+      "archivo": "laminas-10.zip",
+      "sha256": "4a593f0a806f213ed8cb6aee024325f196a34449d59ce35f83169f30605e7867",
+      "fuentes": [
+        {
+          "archivo": "sandalias-atardecer.png",
+          "sha256": "b42578d6a0ae22e6fe77098c95ca95da07edce1046a96a9f4a2adb9190e5df57"
+        },
+        {
+          "archivo": "doble-pasada.png",
+          "sha256": "148af94bc4b9a696e19126fd8d1ce27be3b33ad6b146886188ccb7feb93faef0"
+        },
+        {
+          "archivo": "punta-a-la-calle.png",
+          "sha256": "abc60ebc9eba2ae575f380e9cc00af6010cd4b2e2c1ea72b8ab9292cba7f3477"
+        }
+      ]
+    }
+  ]
+}

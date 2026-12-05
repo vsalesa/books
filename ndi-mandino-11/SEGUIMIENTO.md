@@ -1,3 +1,9 @@
+## C02 · vídeo completo de «Las marcas del taller»
+
+- [Máster reproducible, Blender y control](video/reels/c02-completo/master/README.md). 22:39, 1080 × 1920, 24 fps, 128 originales distintos, subtítulos y la pista H continua de Santa. Cuatro bloques y exportación completa decodificados; nueve comprobaciones de sincronía sin desfase detectable.
+- [MP4 ligero](video/reels/c02-completo/C02_REEL_COMPLETO_DESCARGA.mp4) para móvil. El máster se respalda por [GitHub Actions](https://github.com/vsalesa/books/actions/workflows/exportar-c02-master.yml). Los originales aceptados para este montaje y el proyecto Blender están guardados, sin directorios por revisión.
+- Siguiente: C03 «Dos manos para un cesto» sigue el audio H de 12:29. Guion temporizado y primer arte en preparación, aún no publicado. No hay cambios en manuscrito, PDF ni pistas del audiolibro.
+
 ## C01 · nueva versión del capítulo completo, sin repetir dibujos
 
 - [Compilación, planos, control y proyecto Blender](video/reels/c01-completo/master/README.md): 76 planos, 76 ilustraciones de origen distintas. 16:02, 1080p y la pista íntegra de Santa sin recodificar. Libre de repetición de láminas entre acciones; se conserva cadencia A.

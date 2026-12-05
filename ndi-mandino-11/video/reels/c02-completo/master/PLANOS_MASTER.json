@@ -1,0 +1,898 @@
+[
+  {
+    "key": "portal",
+    "start_frame": 0,
+    "frames": 299,
+    "description": "Entrada del taller, mañana fija con luz que atraviesa la puerta",
+    "sha256": "026cffdbb06243b810a4191ad48f1dcd03ef4d2a3ed7d50a0e9f97c1cf9f7ead"
+  },
+  {
+    "key": "cuenco",
+    "start_frame": 299,
+    "frames": 344,
+    "description": "Cuenco boca abajo sobre el registro, mano de Elian se acerca",
+    "sha256": "acc7c981564a9ebef91b23e914286234e4f84be1c637879c005751bf145f8bbf"
+  },
+  {
+    "key": "revela",
+    "start_frame": 643,
+    "frames": 245,
+    "description": "Elian levanta el cuenco y busca las marcas",
+    "sha256": "6942cb08ccd8e28448141a7c0a02f6e0c3cb7d877e23daeb9d95f9820926bdc6"
+  },
+  {
+    "key": "sol",
+    "start_frame": 888,
+    "frames": 246,
+    "description": "Detalle de sol descentrado y las tres rayas, se detiene el dedo",
+    "sha256": "e5da518db2a695d877d23fa3f28636a0cdc8d37206d031e1ffcd3ce0728548dc"
+  },
+  {
+    "key": "dos-pedidos",
+    "start_frame": 1134,
+    "frames": 313,
+    "description": "Dos grupos de jarras pequeñas y etiquetas, empieza el recorrido de una mano",
+    "sha256": "f81a14551ab4f119bb6efbf328ea578d9dca04916bd76711d39215b3b162232d"
+  },
+  {
+    "key": "recuerdo-esteras",
+    "start_frame": 1447,
+    "frames": 165,
+    "description": "La vendedora recordada levanta la mano; se lee de dónde sale el símbolo",
+    "sha256": "8134f370f6a696d406c3728e077dc2e4e9a5e694f1cdc0a5e19ccc09c978b470"
+  },
+  {
+    "key": "caja-aceite",
+    "start_frame": 1612,
+    "frames": 160,
+    "description": "Tapa de caja con un sol tosco junto a las jarras del aceite",
+    "sha256": "3ce9d047cf0aa332972d480f0878086b3350977b5edc644cdb6d9f26dc2cbfb2"
+  },
+  {
+    "key": "ata-etiqueta",
+    "start_frame": 1772,
+    "frames": 267,
+    "description": "Pasa el hilo por su etiqueta sin mover la caja",
+    "sha256": "ad1f01777b1774e2eb197ca706b8ee2677a6ff49eff7001f42807a1f3b47f80b"
+  },
+  {
+    "key": "recuento",
+    "start_frame": 2039,
+    "frames": 244,
+    "description": "Elian vuelve a contar sin por qué, mirada baja y toca la raya inferior",
+    "sha256": "3ab45b26cf45ede7efc58d1efdece43e239a2befeeda108aebab15490172c2c9"
+  },
+  {
+    "key": "casco",
+    "start_frame": 2283,
+    "frames": 141,
+    "description": "Casco de mula golpea el umbral; el resto del encuadre queda quieto",
+    "sha256": "31256cbb02b9bc1063bcfa269cc37e70bca035a1a5cb2e3c244a78eae64eceae"
+  },
+  {
+    "key": "mara-pan",
+    "start_frame": 2424,
+    "frames": 116,
+    "description": "Mara aparece masticando con curiosidad",
+    "sha256": "1cc6e21a52be2d4e58713a7bd12f40adb06a67ba79e8ce21099edf14bc77131e"
+  },
+  {
+    "key": "oculta",
+    "start_frame": 2540,
+    "frames": 132,
+    "description": "Elian mete la tablilla bajo el brazo",
+    "sha256": "0db680c0e9e0caa162227f130af0aaf2249e5a7e59a74a4bdb35f5b4c75595f0"
+  },
+  {
+    "key": "codo",
+    "start_frame": 2672,
+    "frames": 273,
+    "description": "Mara detecta carbón en el codo y Elian se gira para verlo",
+    "sha256": "a15abff4d7fba8c2b8c10c7665061d8eff26cb9eddaff4d71945c80e19fc7b04"
+  },
+  {
+    "key": "mirada",
+    "start_frame": 2945,
+    "frames": 269,
+    "description": "Elian hace la broma, Mara mira el patio",
+    "sha256": "a2bbc16367fcd463873fc28981c9b459a73c0ffc1147c61de9b205467d719d1a"
+  },
+  {
+    "key": "carbon-y-marcas",
+    "start_frame": 3214,
+    "frames": 271,
+    "description": "Señala qué bultos tienen las marcas visibles, no adelantar prueba de Daro",
+    "sha256": "b0468876b87be60157890470b9fb78933fc2e5a2a887807bd9c73cd834cf0550"
+  },
+  {
+    "key": "da-vuelta",
+    "start_frame": 3485,
+    "frames": 216,
+    "description": "Recoloca el bulto con el símbolo fuera",
+    "sha256": "276fc0bdcecd0a58f34d91107c255c4fb03aa717763545009f80371b824cc4ce"
+  },
+  {
+    "key": "mara-no-prueba",
+    "start_frame": 3701,
+    "frames": 425,
+    "description": "Mara se limpia las manos y evita hacer de Daro",
+    "sha256": "5ab96925f8791494bda26a2998873726de3d6c92e60da587fbc2e30c99d662b1"
+  },
+  {
+    "key": "salma-banco",
+    "start_frame": 4126,
+    "frames": 260,
+    "description": "Salma se ajusta el manto e indica el banco",
+    "sha256": "614d230612a1246a60d8fb9f292e8860d0794db42727c55c313ae99de7bd2a04"
+  },
+  {
+    "key": "deja-tablilla",
+    "start_frame": 4386,
+    "frames": 318,
+    "description": "Elian la suelta y no cambia el sol",
+    "sha256": "f3dc7035eb5bc7a22964b51443681e37ed48cd345dda1f2eaa1a27c95da20eaa"
+  },
+  {
+    "key": "daro-manta",
+    "start_frame": 4704,
+    "frames": 182,
+    "description": "Daro, joven de mayor talla que Elian, entra de costado y la manta desbordada le tapa la cara.",
+    "sha256": "c58b296255244db561373fb3bb3ecce49f74f5ee8fdcdb649801d0f35c2913c7"
+  },
+  {
+    "key": "manta-mulas",
+    "start_frame": 4886,
+    "frames": 101,
+    "description": "Deposita la manta junto a las mulas; una mula mueve una oreja al sentirla.",
+    "sha256": "188584706c056ce14048aebea281558d1c80e34d4130b2fe5e2e518851a656a4"
+  },
+  {
+    "key": "bajo-alero",
+    "start_frame": 4987,
+    "frames": 194,
+    "description": "Elian se coloca en sombra; ve las manos del examinador al fondo.",
+    "sha256": "e1dd1ad5d6e83a07851e3e4f3473fc0ec717f9b8bc25fe85c31089b6b41e798b"
+  },
+  {
+    "key": "muneca",
+    "start_frame": 5181,
+    "frames": 84,
+    "description": "Una mano le apreta la muñeca a la otra, escorzo desde el pecho.",
+    "sha256": "b863091fd5b0ab83d7aa7cb86fa56e09d0e06f72b66bfe8d3f10c15616a239df"
+  },
+  {
+    "key": "primer-sol",
+    "start_frame": 5265,
+    "frames": 112,
+    "description": "Daro despeja el rincón y levanta el primer fardo del sol.",
+    "sha256": "4e142f6b42c38e5910677f6a9b79379fa5776933c02cc59606a3f2f33a8ad357"
+  },
+  {
+    "key": "aparta-sol",
+    "start_frame": 5377,
+    "frames": 101,
+    "description": "Angulo desde el banco: examina el registro y arrastra el del sol a un lado.",
+    "sha256": "3fabc33939e93f461b810d1a2fcdd018a0c17bc2a859cb6639c4619beda5317f"
+  },
+  {
+    "key": "una",
+    "start_frame": 5478,
+    "frames": 89,
+    "description": "Pulgar hundido en la palma de Elian.",
+    "sha256": "7a9c21cb345b441160a5429ea8cb308aa459da456f2943f53c13f9a729c09dc4"
+  },
+  {
+    "key": "fardo-mano",
+    "start_frame": 5567,
+    "frames": 122,
+    "description": "Coge el otro fardo: la etiqueta de arcilla con una mano tallada se balancea.",
+    "sha256": "e3959c74853fe92e3403dd4860f88a666edf3796e7374f283b0293af24d4d71a"
+  },
+  {
+    "key": "fila-tres",
+    "start_frame": 5689,
+    "frames": 225,
+    "description": "Deposita el tercero junto al umbral y se sacude las rodillas.",
+    "sha256": "d41b412d089d9f443a69868e24cb08f11bc69069e0846494f0c0189f152da6be"
+  },
+  {
+    "key": "suelta-dedos",
+    "start_frame": 5914,
+    "frames": 120,
+    "description": "Elian entiende el orden y destensa los dedos, visto desde las rodillas.",
+    "sha256": "c519872c567fdc12fffe03ecfed5897f61139640bbb08d73807ec93c5af3d73d"
+  },
+  {
+    "key": "dos-soles",
+    "start_frame": 6034,
+    "frames": 241,
+    "description": "Daro señala el hueco al lado de los dos fardos del sol, reconocibles por el sello.",
+    "sha256": "e4f0a696724d7d71569e5688b0d0e5c4113deef4fbc507247d0d5118cc608186"
+  },
+  {
+    "key": "jarra-sin-marca",
+    "start_frame": 6275,
+    "frames": 303,
+    "description": "Jarra envuelta en tela en mesa del fondo, cordel a su lado sin atar.",
+    "sha256": "c17dc73b603004feab9db7292321ad0e1459f1ac358098930902a3441c3f7de8"
+  },
+  {
+    "key": "no-sale",
+    "start_frame": 6578,
+    "frames": 96,
+    "description": "Plano de rostro: Elian abre la boca y decide no intervenir.",
+    "sha256": "eab89bd6a269027bc84244d5aad6e44d4880b7710fb5fc7c65f71a18a17a7453"
+  },
+  {
+    "key": "une-pieza",
+    "start_frame": 6674,
+    "frames": 232,
+    "description": "Daro alinea la ficha suelta con la segunda fila del registro.",
+    "sha256": "4783a49880307c34f9381b261a54f40f9c2a905359ec1309db66f8911e94713f"
+  },
+  {
+    "key": "cesto-vacio",
+    "start_frame": 6906,
+    "frames": 166,
+    "description": "Cesto vacío arrastrado al lado de los otros dos bultos del sol.",
+    "sha256": "311f53471aa4bae3efb3b9eac8259036d6a98ac43fe936275b458d1bb9d108bd"
+  },
+  {
+    "key": "cabe-tercera",
+    "start_frame": 7072,
+    "frames": 161,
+    "description": "Daro mantiene la palma sobre el cesto reservado y mira la mesa.",
+    "sha256": "19cfcd4c17a1fdbfde6f848b0a0a8b7912796a098de218da1a75f8ccee66c689"
+  },
+  {
+    "key": "llevatela",
+    "start_frame": 7233,
+    "frames": 136,
+    "description": "Deja que Elian se lleve la tablilla, perfil bajo al otro lado del banco.",
+    "sha256": "b917e020f015ca2698871d5269e5079c1180895b01c7bdb81716cbecc6e0828f"
+  },
+  {
+    "key": "nudo-salma",
+    "start_frame": 7369,
+    "frames": 142,
+    "description": "Salma sostiene un nudo de la manta y se da cuenta de que el chico la mira.",
+    "sha256": "b122965ca34b7b6cac0fe944f9d3e04a54480979b88541e7fca4ec957b2571ea"
+  },
+  {
+    "key": "pan-salma",
+    "start_frame": 7511,
+    "frames": 308,
+    "description": "Señala un pan para el viaje, desde el punto de vista de Elian.",
+    "sha256": "7d6384b028ba29d95e2a622bb093609cbd3fc7acb76a3484d74179886bdc611c"
+  },
+  {
+    "key": "gracias-ensayo",
+    "start_frame": 7819,
+    "frames": 263,
+    "description": "Elian aprieta los labios y ensaya la frase; la frase se le queda dentro, nada de letras.",
+    "sha256": "75e28248512cf4a3a343c57446d3c84fcdc492d2f7948f948175cc8fb51543d6"
+  },
+  {
+    "key": "risa",
+    "start_frame": 8082,
+    "frames": 165,
+    "description": "Se le escapa una risa, hombros sueltos antes de que Salma termine.",
+    "sha256": "a0880f597c46638d618906670ce430b91892a784c17f070a05bd4529f9839b07"
+  },
+  {
+    "key": "busca-mara",
+    "start_frame": 8247,
+    "frames": 276,
+    "description": "Elian encuentra a Mara al fondo, aún masticando.",
+    "sha256": "e1610f1e64fa2a99bb18cfa5b827540b3bfcb3d1aa5426cc39dbfbec35c40f34"
+  },
+  {
+    "key": "recuerdo-pan",
+    "start_frame": 8523,
+    "frames": 137,
+    "description": "Primer plano retrospectivo de manos de Mara partiendo su pan en dos.",
+    "sha256": "4a9bbc548f8cc3e8375ae3fdc10f69c4e150a6a947d7653eb78f2d1aabd3cf58"
+  },
+  {
+    "key": "nos-vamos",
+    "start_frame": 8660,
+    "frames": 117,
+    "description": "Elian se lo dice a Mara incluyéndola y ella traga por fin.",
+    "sha256": "6bf876d5abf52ac1bdb80964bea57263de962265a5d80ea7c57467840befe987"
+  },
+  {
+    "key": "pulgar-tunica",
+    "start_frame": 8777,
+    "frames": 57,
+    "description": "Mara limpia su propio pulgar en la túnica; encuadre detalle debajo del pecho.",
+    "sha256": "76c2a4b50ffdcbb0e581428a217cb7bcceb8881de9d33c5a1cddc4efcc805785"
+  },
+  {
+    "key": "borra-carbon",
+    "start_frame": 8834,
+    "frames": 215,
+    "description": "Con el pulgar le borra un poco de carbón a Elian; movimiento y contacto visibles.",
+    "sha256": "3e4107ceb67d74c2e9b50d08c9035f3bb2a9625d249934e54002d8692d6530ca"
+  },
+  {
+    "key": "media-raya",
+    "start_frame": 9049,
+    "frames": 174,
+    "description": "En el codo queda la media raya que Elian decide no borrarse.",
+    "sha256": "f793524e7721c7919647e0e15076b7a42a75e4abc1fceb5158350391852aac53"
+  },
+  {
+    "key": "lleva-jarra-peces",
+    "start_frame": 9223,
+    "frames": 300,
+    "description": "Elian sale con la jarra entre las manos; el peso se nota en cómo la agarra.",
+    "sha256": "3bdac2e41eed834f638d400c6ea1e0f8985dd552e77a88dd913483bd9f4772ef"
+  },
+  {
+    "key": "peces-grabados",
+    "start_frame": 9523,
+    "frames": 300,
+    "description": "Sobre la arcilla tres peces tallados, uno mira hacia el lado contrario. No añadir cuarto ni hacerlos nadar.",
+    "sha256": "7121de4971fe9a485fcfb163ca2516bcf4e2afc40b85e1949353ab7cb652dc49"
+  },
+  {
+    "key": "cajon-en-umbral",
+    "start_frame": 9823,
+    "frames": 327,
+    "description": "Se agacha para colocar la jarra encima del cajón.",
+    "sha256": "439dfe5cea5090998d5ea95ecd9dbe9b21eb01771b9767107721fc0944077faf"
+  },
+  {
+    "key": "dedo-en-borde",
+    "start_frame": 10150,
+    "frames": 268,
+    "description": "Salma comprueba el borde de su propia vasija sin alzar la mirada.",
+    "sha256": "8be5310f2ae3c3fd3afdc36b8a14893c59035585a5a9c7a178559a0ed9447c3a"
+  },
+  {
+    "key": "cuna-cajon",
+    "start_frame": 10418,
+    "frames": 247,
+    "description": "Trozo de barro bajo un pie del cajón; movimiento corto de asentarlo.",
+    "sha256": "93b1e13552a1abb8039bc3e1ed285fd4d0f35dcecdb65353ec72a4f770cdda95"
+  },
+  {
+    "key": "vuelve-esterera",
+    "start_frame": 10665,
+    "frames": 212,
+    "description": "Vuelve la mujer de las esteras con el rollo de esparto bajo el brazo.",
+    "sha256": "7065f49d777717b180babc73dc27c7293bc8e74cd6c4e7cf639594b5e4b5b81b"
+  },
+  {
+    "key": "dedos-vendados",
+    "start_frame": 10877,
+    "frames": 355,
+    "description": "Dos dedos juntos en una tira de lino; el pulgar libre se acomoda en la estera.",
+    "sha256": "d3c60107563c754d3d9d2fc1c8e339a9b24d7d4fedbf73c0af29edfc25781e19"
+  },
+  {
+    "key": "asa-rota",
+    "start_frame": 11232,
+    "frames": 270,
+    "description": "Vista cercana de asa desprendida por arriba y aún adherida abajo.",
+    "sha256": "f62823be01c0ce6533ff210229d8054ab24eaecf76f0488efff5e5588edb612e"
+  },
+  {
+    "key": "dos-asas",
+    "start_frame": 11502,
+    "frames": 173,
+    "description": "Elian señala las dos asas de su jarra, comparando.",
+    "sha256": "a5c023b270d70fa852564d70ee88f8202a4bb9edb896902eb0176a81490665c4"
+  },
+  {
+    "key": "prueba-mano",
+    "start_frame": 11675,
+    "frames": 367,
+    "description": "La mujer prueba a asirla con los dos dedos vendados; que la sujeción se vea.",
+    "sha256": "8584277c11960cc72bd9380c15832079d97975d6ec0670ec1004c46108ef5d50"
+  },
+  {
+    "key": "bajo-el-brazo",
+    "start_frame": 12042,
+    "frames": 178,
+    "description": "Mujer acomoda el rollo; mirada hacia la jarra en ángulo contrapicado.",
+    "sha256": "e6a62b9cd82ecef27bc472caf2a30c111b0789328760c296630aeef6847a2a70"
+  },
+  {
+    "key": "choque-pared",
+    "start_frame": 12220,
+    "frames": 290,
+    "description": "La jarra se inclina con el peso y apenas toca la pared.",
+    "sha256": "48fff5d35e9457002970f3a6ecef600c8c59568664ce291f86146adbc3172619"
+  },
+  {
+    "key": "peso-distinto",
+    "start_frame": 12510,
+    "frames": 170,
+    "description": "Elian toma el peso en ambas manos y se detiene.",
+    "sha256": "07381a29fdbdf7b1e727d324d019db6d87599270518f5be47ed47987d9b3c881"
+  },
+  {
+    "key": "redondel",
+    "start_frame": 12680,
+    "frames": 347,
+    "description": "Mira el cerco húmedo pequeño en el cajón desde arriba.",
+    "sha256": "3c73050108973eb9378a8b7c042d88edc420df9c65f4ca0419a3408861740dc7"
+  },
+  {
+    "key": "banco-y-cesto",
+    "start_frame": 13027,
+    "frames": 274,
+    "description": "El poco espacio que tiene para depositar la jarra, entre la pata y las esteras cortas.",
+    "sha256": "820c428a1a0dd5de50de6665a978a89004c07182b378566130a4274c743ae00c"
+  },
+  {
+    "key": "pregunta-fuente",
+    "start_frame": 13301,
+    "frames": 327,
+    "description": "Elian pregunta por las esteras de la fuente, mujer con la mano vendada desocupada.",
+    "sha256": "4a42193e2319052321ff1c918532ebaca4ae4155c3c861771c874b19b078083e"
+  },
+  {
+    "key": "retira-jarra",
+    "start_frame": 13628,
+    "frames": 202,
+    "description": "Devuelve al cajón la de los peces y se agacha a mirar en el estante.",
+    "sha256": "c01dbca0db4be156959f2168a2a0107dd88dd71caf72856f2cb750e5ee28df4a"
+  },
+  {
+    "key": "dos-bocas",
+    "start_frame": 13830,
+    "frames": 202,
+    "description": "Detalle de dos jarras con los bordes desconchados: ambas deben verse.",
+    "sha256": "300c94fbf64acc967d5a552cf109a84f1533d25992da8ab69ce4cbb857488c45"
+  },
+  {
+    "key": "lleva-vasija-rota",
+    "start_frame": 14032,
+    "frames": 226,
+    "description": "Elian pide permiso y acerca la jarra rota al banco de Salma.",
+    "sha256": "896552751ea208abc7c4eb11e0546fbb0cf46f01ffc03f3a9810a09baa6b0ded"
+  },
+  {
+    "key": "arranque-a-luz",
+    "start_frame": 14258,
+    "frames": 286,
+    "description": "Salma gira la rota sin jalar el asa, la luz revela cómo arrancó.",
+    "sha256": "ca0512439e23b50075719452b3299ac0b78df6e609191c7cdbf1714de4c2f97b"
+  },
+  {
+    "key": "mujer-enrolla",
+    "start_frame": 14544,
+    "frames": 283,
+    "description": "La mujer vuelve a enrollar distraídamente la estera, la mano herida acompaña.",
+    "sha256": "7fed89d44f45d4a39ad621f9941a316687df9217c46e8e275daba0f4b0dfc120"
+  },
+  {
+    "key": "bolsa-de-melones",
+    "start_frame": 14827,
+    "frames": 225,
+    "description": "Imagen mental pequeña de bolsa de cuerda que guardaría la vasija; no mostrar daño añadido.",
+    "sha256": "184b56de9f36ad0b3b87f6674809a492676747d847c30efbdcb680ed48f00d2a"
+  },
+  {
+    "key": "imagina-enganche",
+    "start_frame": 15052,
+    "frames": 200,
+    "description": "Primerísimo plano imaginado de cabo atrapado en la punta del asa rota, no accidente real.",
+    "sha256": "6c3c7039cfd8b3e8ab5144f6b728eee9a46b3591b3a90b472394381300610a27"
+  },
+  {
+    "key": "protege-punta",
+    "start_frame": 15252,
+    "frames": 206,
+    "description": "Elian tapa el filo con la palma sin apretarlo, sostiene un paño para cubrirlo.",
+    "sha256": "71d1b3b29c7baf0e82fb3edf333b8c3f3c04de471c229bb2acea90c71f03f4bb"
+  },
+  {
+    "key": "pano-dentro",
+    "start_frame": 15458,
+    "frames": 366,
+    "description": "Manos de la mujer doblan el paño en cuatro y lo guardan dentro.",
+    "sha256": "d0b58935eaee2dcbcf4f0805e41a9b81b3cb19c6ac9ebd7fa536d626e070cf3a"
+  },
+  {
+    "key": "sale-con-risa",
+    "start_frame": 15824,
+    "frames": 193,
+    "description": "La esterera se vuelve hacia el umbral y solo sonríe lejos.",
+    "sha256": "ff061a0a92ac16dbc218371efc9a3fdc4968f6be74f97f523cb286f256381313"
+  },
+  {
+    "key": "venta-imaginada",
+    "start_frame": 16017,
+    "frames": 282,
+    "description": "Imagen breve que distinga lo imaginado: la jarra ya no está en el cajón, Elian esperaba venderla.",
+    "sha256": "9f7f3d6f0bdd17099a6c41e4219d02e74a773b3c95812f038161644eb080a528"
+  },
+  {
+    "key": "jarra-estante",
+    "start_frame": 16299,
+    "frames": 325,
+    "description": "En realidad, Elian vuelve a llevar la jarra al estante.",
+    "sha256": "ebb3195593d4a9ac60111fa5776b8f0cd1028dad824e080790322e2444654765"
+  },
+  {
+    "key": "estera-en-umbral",
+    "start_frame": 16624,
+    "frames": 445,
+    "description": "Un muchacho pisa por accidente un extremo de la estera mientras la sujeta.",
+    "sha256": "df1acd02793bf3aeea7c404cfc349f61fd3bfb8a35a23c41f39f3228784b1d2d"
+  },
+  {
+    "key": "sobrino-entra",
+    "start_frame": 17069,
+    "frames": 451,
+    "description": "Muchacho algo más alto que Elian, túnica de lino corta, distinto de él y Daro.",
+    "sha256": "cd5df468dbfb2a93937ee46faf37089299b37be56af899bcc9211e57f06a6a20"
+  },
+  {
+    "key": "busca-cabo",
+    "start_frame": 17520,
+    "frames": 265,
+    "description": "El muchacho gira el rollo, mira por dónde entra el cabo.",
+    "sha256": "3a5355375b6a0ccd276564154ce70b22a5204ecf97d9de62e89cf56a4130ab64"
+  },
+  {
+    "key": "nudo-cerrado",
+    "start_frame": 17785,
+    "frames": 294,
+    "description": "Primer nudo apretado en primer plano, aún no hay espacio.",
+    "sha256": "2f2e18a83a77a66bfc34d8b9cacd8a0a3cafb0363e9d47d15c1a7f9c43adc22b"
+  },
+  {
+    "key": "estera-hombro",
+    "start_frame": 18079,
+    "frames": 337,
+    "description": "La estera se abre de golpe y el muchacho la retiene con el hombro contra la pared.",
+    "sha256": "0d529dd51dbc418a9e5bb3e08b94e8f9047011c97ed41566f8b8553ad0977b8e"
+  },
+  {
+    "key": "dos-dedos-sobrino",
+    "start_frame": 18416,
+    "frames": 304,
+    "description": "El muchacho recrea la venda tocándose dos dedos; mirada baja.",
+    "sha256": "74d33df0c541a65de34fafe3bf3d74e403362210a669fdce08efe96b38b2712f"
+  },
+  {
+    "key": "salma-no-zanja",
+    "start_frame": 18720,
+    "frames": 322,
+    "description": "Elian mira a Salma al fondo; ella sigue trabajando sin zanjar el asunto.",
+    "sha256": "62b9f26174a14f84a8ec18a5f9fa9adc48e310546dc82c0a3f5caca7edf267c0"
+  },
+  {
+    "key": "cajon-solo",
+    "start_frame": 19042,
+    "frames": 398,
+    "description": "Cajón vacío al lado del umbral, tiempo de ofrecer ya pasó.",
+    "sha256": "7d7c28b6fc2cbc80ece5dbe20419f73d34beaf96432ece0ae40f01f1aa229917"
+  },
+  {
+    "key": "prueba-posible",
+    "start_frame": 19440,
+    "frames": 341,
+    "description": "Elian desde el estante mira la jarra y al muchacho a distinta profundidad de campo dibujada.",
+    "sha256": "812d08cb655802de304c09456ae3762a25beb7aca9a575551bbbdda34212e940"
+  },
+  {
+    "key": "pez-reves",
+    "start_frame": 19781,
+    "frames": 222,
+    "description": "Detalle original del pez que nada al revés, perspectiva a través del asa.",
+    "sha256": "0c850bd4dd65b026262979cac9531263e2ad2d85c27aea0159a245f7cc4871a0"
+  },
+  {
+    "key": "pregunta-agua",
+    "start_frame": 20003,
+    "frames": 295,
+    "description": "Elian se asoma a preguntarle por qué quiere hacerlo; el chico afloja un hombro.",
+    "sha256": "813910b08e35ef686d29f8003813cacd9abb9f5813834c8df6e382a6a22add5b"
+  },
+  {
+    "key": "no-detras",
+    "start_frame": 20298,
+    "frames": 158,
+    "description": "El muchacho le contesta sin mirarlo, sujeto al rollo.",
+    "sha256": "cb3143a44eac8aa0c737307e81373cd3eb62dfd87604ba6af971de5e108d694f"
+  },
+  {
+    "key": "tablas-daro",
+    "start_frame": 20456,
+    "frames": 353,
+    "description": "Daro suelta dos tablas de carga junto a la puerta del patio.",
+    "sha256": "580af17af6d42121b891c447117b85b534cdc66e2ac0bc249b66e3e1b8a1a137"
+  },
+  {
+    "key": "mula-carga",
+    "start_frame": 20809,
+    "frames": 341,
+    "description": "Perfil de la mula, manta de un lado y correas del lado de los cestos; mueve una oreja.",
+    "sha256": "83b3023b8b3db5d98621d276f23f2f5e077ae807e7504df1e5323a22ee1c8411"
+  },
+  {
+    "key": "camino-de-muelle",
+    "start_frame": 21150,
+    "frames": 185,
+    "description": "Elian sigue con la mirada la calle abierta hacia el muelle; el muchacho queda en la sombra del primer plano.",
+    "sha256": "ef4212ea5dd33d69861d4d73a1b86cfca94e7c2bf2a5a2d5e5be89fa7f845a58"
+  },
+  {
+    "key": "fibra-labio",
+    "start_frame": 21335,
+    "frames": 361,
+    "description": "Muchacho con una fibra de cuerda en el labio, concentración infantil.",
+    "sha256": "3a51b4b8836ac6f68dd017f3571ed4a8514e8310c33133725d5cabbb32764283"
+  },
+  {
+    "key": "trato-cuerda",
+    "start_frame": 21696,
+    "frames": 452,
+    "description": "El muchacho ofrece el cabo para que Elian vea dónde se atascó, no suelta todo el rollo.",
+    "sha256": "5e06f4cc82cb176f00170e568e3c5c463ac1614c199224f27d62ff0a3c0ad96c"
+  },
+  {
+    "key": "ramal-descolgado",
+    "start_frame": 22148,
+    "frames": 292,
+    "description": "Primer plano del ramal que Daro descuelga en otro espacio; tintineo solo en la pista original.",
+    "sha256": "6b7e1c3c0e89a2fe10dd5f9710f51250fd8527a1febbfb1e86227d61345fc44d"
+  },
+  {
+    "key": "elige-quedarse",
+    "start_frame": 22440,
+    "frames": 284,
+    "description": "Elian gira sobre el umbral desde la calle hacia el muchacho.",
+    "sha256": "ba71e6fe72988b1f7ff5bc1afe404efb428328d13040a7f742926a572d0e94c6"
+  },
+  {
+    "key": "dos-extremos",
+    "start_frame": 22724,
+    "frames": 414,
+    "description": "Ángulo desde el suelo: cada uno sostiene una parte de la cuerda, dos direcciones visuales.",
+    "sha256": "13ea8b48153f9cd992e2f92173001c6027ac2feaccd4d4ee99468634628aeddb"
+  },
+  {
+    "key": "estera-tobillos",
+    "start_frame": 23138,
+    "frames": 120,
+    "description": "Sentados en el escalón; estera encima de los tobillos.",
+    "sha256": "7d77dc5d0390248658c6e60147b8650c849fdf782bb707b051943fb09f2e874b"
+  },
+  {
+    "key": "palillo-por-debajo",
+    "start_frame": 23258,
+    "frames": 255,
+    "description": "El palillo de los peces entra por debajo de una vuelta; la mano del muchacho estabiliza la otra.",
+    "sha256": "8197ff4dac96cbbcf023a513bfeec7e4fa53ad9f06d15f746b75d07e722baf69"
+  },
+  {
+    "key": "pasa-daro",
+    "start_frame": 23513,
+    "frames": 277,
+    "description": "Daro y mula cruzan al fondo en perfiles nuevos; los dos chicos permanecen en la tarea.",
+    "sha256": "c4cf5733607faeb8faa69f42ae5c55829ba292db89854cd0cd17175272f0b887"
+  },
+  {
+    "key": "se-va-ramal",
+    "start_frame": 23790,
+    "frames": 429,
+    "description": "Exterior corto: la silueta de Daro se aleja calle abajo; el ramal ya lejos de los chicos.",
+    "sha256": "cb70e5b12b5fbbaf012bf13fd9b73b51f9c1b6f4246835d5a38a2f13282353c4"
+  },
+  {
+    "key": "hueco-en-nudo",
+    "start_frame": 24219,
+    "frames": 160,
+    "description": "Ahora el dedo sostiene el hueco conseguido; sale el cabo desde el otro lado.",
+    "sha256": "7fbc23cf69074da976fb3b5e73a13b30f0634b753ca3978ddbc1f1e3d14fd8ff"
+  },
+  {
+    "key": "cuerda-floja",
+    "start_frame": 24379,
+    "frames": 293,
+    "description": "Relajación: la cuerda floja cruza las piernas; los muchachos aún no hablan.",
+    "sha256": "172cc1d359d57f504418997aace705cf2f4f5799087d04504d79c212082f156a"
+  },
+  {
+    "key": "enrolla-solo",
+    "start_frame": 24672,
+    "frames": 360,
+    "description": "El sobrino retoma las vueltas de la estera, Elian no mete las manos.",
+    "sha256": "32ef88c2fcc70dfd74954a12340a37f6c1c62629128e15537dac179a763cda6e"
+  },
+  {
+    "key": "endereza-estera",
+    "start_frame": 25032,
+    "frames": 383,
+    "description": "El muchacho cambia el rollo de brazo y por fin lo endereza sin ayuda.",
+    "sha256": "a679ccc6cebf19a8347c1c7bf57965299d591d25089dc11221f79c156151fa4c"
+  },
+  {
+    "key": "palillo-torcido",
+    "start_frame": 25415,
+    "frames": 244,
+    "description": "Elian se queda con el palillo curvado entre dos dedos, detalle sin repetir.",
+    "sha256": "d6483e7b2a8f4b9417bebd1b49e8f9185f9613e86beab0b168d0a1dcc93dab50"
+  },
+  {
+    "key": "mula-perdida",
+    "start_frame": 25659,
+    "frames": 189,
+    "description": "Punta de la calle hacia puestos y una mula al fondo; punto de vista de Elian.",
+    "sha256": "2ac753324b145b25ee23e92d1dfa217f4dfb62b419b37eeac9f341ecef2c19b3"
+  },
+  {
+    "key": "cajon-al-suelo",
+    "start_frame": 25848,
+    "frames": 286,
+    "description": "Elian baja el cajón ladeado y evita que golpee el suelo.",
+    "sha256": "172d4a685b15c10924942692f55936425f862dbb1625535828c6be78591f79c2"
+  },
+  {
+    "key": "segunda-hoja",
+    "start_frame": 26134,
+    "frames": 234,
+    "description": "La segunda hoja se abre hacia dentro; un bloque de luz alcanza el lugar antes ocupado por la jarra.",
+    "sha256": "2efdccb9fa76789215329d66a3101c4c3e61cb9fe074fa2fd7eb35b0fd570cf1"
+  },
+  {
+    "key": "iria-llega",
+    "start_frame": 26368,
+    "frames": 243,
+    "description": "La mujer que trae el encargo de las bolsas entra de la mano de un niño pequeño.",
+    "sha256": "e180c2bb5bc558f51df9a074b52e4eaf562a45fa15197e73888642d49ac59ec0"
+  },
+  {
+    "key": "cordel-hogaza",
+    "start_frame": 26611,
+    "frames": 339,
+    "description": "Bulto del tamaño de una hogaza, tela gruesa y dos vueltas de cordel hasta el nudo.",
+    "sha256": "7617bd1583382af8112443c1e03d6c772eca257653910e4989d567a018f2805c"
+  },
+  {
+    "key": "nino-sandalia",
+    "start_frame": 26950,
+    "frames": 446,
+    "description": "La sandalia suelta del hijo de Iria arrastra al intentar levantar el bulto agarrado al nudo.",
+    "sha256": "55b95c3693360bf410e3fde23660eef034defe7c85dfae6eaa2e3efa4bbc36e8"
+  },
+  {
+    "key": "levanta-remiendo",
+    "start_frame": 27396,
+    "frames": 410,
+    "description": "En el banco Iria tira solo de la punta de la tela que ve Elian.",
+    "sha256": "8e14514cb1d3b904997aa5008c8603bc0035441f8fffdaec852e25b286bcafd0"
+  },
+  {
+    "key": "agujero-tela",
+    "start_frame": 27806,
+    "frames": 394,
+    "description": "Dedo de Iria junto al agujero debajo del remiendo, profundidad visible.",
+    "sha256": "0c43a1ff6c0d08e1c93ae7bde5cf6bb15b5868f2dc96b657e9c161afd98b8ce5"
+  },
+  {
+    "key": "mide-harina",
+    "start_frame": 28200,
+    "frames": 411,
+    "description": "Breve plano de lo que describe Iria: bolsa en balanza de harina, no afirmar que están allí aún.",
+    "sha256": "60cc855cbe7f73121e08649308406b98665d663d04e1a1bcc47a8b3e586e820b"
+  },
+  {
+    "key": "recoloca-punta",
+    "start_frame": 28611,
+    "frames": 245,
+    "description": "Iria asegura la punta bajo el cordel en un plano de manos, el niño observa.",
+    "sha256": "40d0f7a28c07700ff150ec0c9169d0fb3ac5221dc95a940332e5403bffb0c52a"
+  },
+  {
+    "key": "imita-a-su-madre",
+    "start_frame": 28856,
+    "frames": 174,
+    "description": "El niño imita el gesto con sus propios dedos junto a la rodilla.",
+    "sha256": "25ed5b50f248da102069eba11045932ec9aeb0c9011764262ff34aa1a012e506"
+  },
+  {
+    "key": "jarras-verdes",
+    "start_frame": 29030,
+    "frames": 431,
+    "description": "Salma indica unas jarras verdes que esperan su turno, atención en los objetos, no personajes nuevos.",
+    "sha256": "4491a8cad2c0ef9b85452fb001d82b39ae15e59c289d96eff7597535e30d831c"
+  },
+  {
+    "key": "espacio-de-los-peces",
+    "start_frame": 29461,
+    "frames": 299,
+    "description": "Bulto modesto ocupa donde estuvo la jarra; nuevo encuadre que deja ver la estantería.",
+    "sha256": "94c0aced0d3baa0587e3834acdf26232e3ac56c6f759317b4160b7da5b95f1d6"
+  },
+  {
+    "key": "elige-el-pequeno",
+    "start_frame": 29760,
+    "frames": 380,
+    "description": "Elian calcula la diferencia de espacio mirando entre los dos encargos sin moverlos.",
+    "sha256": "7142ba449a2a3de40a573075f9b97a09d8273daa7030a96da785bbe669bcad50"
+  },
+  {
+    "key": "remiendo-costura",
+    "start_frame": 30140,
+    "frames": 388,
+    "description": "Iria le revela la costura separada; punto de vista lateral del banco.",
+    "sha256": "fbf965e43c99cad0f7b080a05534b9109e03700f5fbba71f0cfe59f2df9e6e3c"
+  },
+  {
+    "key": "mano-mide-peso",
+    "start_frame": 30528,
+    "frames": 287,
+    "description": "Una mano sopesa sin carga, gesto corto; pasado y presente claramente distinguidos.",
+    "sha256": "cd52a6766b5cb523f4d8f3a593f8875877491f2167783fe69da0e7d591b2af27"
+  },
+  {
+    "key": "entre-encargos",
+    "start_frame": 30815,
+    "frames": 274,
+    "description": "Salma coloca el bulto con los encargos del viaje, esfuerzo de dos manos.",
+    "sha256": "a1a19003bb8b1cde08978358fe70ad50c48bd41c77d75547718e7d90cbfeda9b"
+  },
+  {
+    "key": "se-suelta-nino",
+    "start_frame": 31089,
+    "frames": 167,
+    "description": "El niño se suelta de la adulta y se adelanta unos pasos, una sandalia queda atrás.",
+    "sha256": "36858be0f38c4c749b7570c785b6eec546b8f4bfe4a83deca4e9b093f508e67b"
+  },
+  {
+    "key": "devuelve-sandalia",
+    "start_frame": 31256,
+    "frames": 309,
+    "description": "Elian entrega a Iria la sandalia que el niño perdió.",
+    "sha256": "1dd818d4c88bb2379582b52555e583591b2180ff9302e378352cdd88d37385f5"
+  },
+  {
+    "key": "una-raya-mas",
+    "start_frame": 31565,
+    "frames": 85,
+    "description": "Elian termina la raya nueva justo al pie de la tablilla; gesto con carbón.",
+    "sha256": "0d7b883c9e99a85f3f0309fc7e3e7325662e4d3a467005ab7276c638ea19e736"
+  },
+  {
+    "key": "lugar-para-pan",
+    "start_frame": 31650,
+    "frames": 243,
+    "description": "Daro en el patio desplaza un costal y le indica el hueco para el pan.",
+    "sha256": "c7381bf9510c65db9e66444be99d98ff1df890419d3e49906d394babd2350df7"
+  },
+  {
+    "key": "recoge-hilo",
+    "start_frame": 31893,
+    "frames": 195,
+    "description": "Elian levanta el hilo sobrante dejando el banco detrás.",
+    "sha256": "07a70cdfa4b7478b22468ae6e62d3bd5d47ea653c34d1e60d91652e592e004a1"
+  },
+  {
+    "key": "sandalias-atardecer",
+    "start_frame": 32088,
+    "frames": 168,
+    "description": "Detalle de sus sandalias junto a recipientes secándose. La luz ya no parece de mañana.",
+    "sha256": "b42578d6a0ae22e6fe77098c95ca95da07edce1046a96a9f4a2adb9190e5df57"
+  },
+  {
+    "key": "doble-pasada",
+    "start_frame": 32256,
+    "frames": 130,
+    "description": "Ata el hilo pasando dos veces por el agujero.",
+    "sha256": "148af94bc4b9a696e19126fd8d1ce27be3b33ad6b146886188ccb7feb93faef0"
+  },
+  {
+    "key": "punta-a-la-calle",
+    "start_frame": 32386,
+    "frames": 238,
+    "description": "Última imagen: las dos sandalias quedan orientadas hacia la calle, todavía no sale.",
+    "sha256": "abc60ebc9eba2ae575f380e9cc00af6010cd4b2e2c1ea72b8ab9292cba7f3477"
+  }
+]

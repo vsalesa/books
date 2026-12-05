@@ -7,7 +7,7 @@
 | Capítulo | Título | Gesto que merece animación | Estado |
 |---|---|---|---|
 | C01 | Más allá de la puerta | La mano gira la jarra; el dedo busca la grieta. Elian acerca la tablilla a Salma. | [Capítulo íntegro renovado: 76 planos únicos, con control y proyecto](c01-completo/master/README.md). |
-| C02 | Las marcas del taller | Daro sigue las marcas sin ayuda; cesto vacío y palillo del nudo. | Pendiente de guion de planos. |
+| C02 | Las marcas del taller | Daro sigue las marcas sin ayuda; cesto vacío y palillo del nudo. | [Capítulo íntegro, 22:39, 128 imágenes únicas, controles y proyecto](c02-completo/master/README.md). |
 | C03 | Dos manos para un cesto | Mara sujeta el paño con los dientes; entre los dos ajustan el nudo. | Pendiente de guion de planos. |
 | C04 | El camino roto | Elian deja ver la tablilla sin soltarla; tanteo junto al camino cortado. | Pendiente de guion de planos. |
 | C05 | Lo que otros no ven | Profundidad entre dos árboles; mirar de nuevo y entregar el fragmento de barro. | Pendiente de guion de planos. |

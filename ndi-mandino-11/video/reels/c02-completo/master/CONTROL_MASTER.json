@@ -1,0 +1,166 @@
+{
+  "capitulo": "Las marcas del taller",
+  "fuente_audio_sha256": "b05a59fdb50fde27d3e49fa035621772f57603983bcb5017fc08c0a9a571dd8e",
+  "master_sha256": "3f4cea6a4006c220bbe785f006e58ddc98167def2d3b6290257c1caed6b35d5f",
+  "bytes": 218490680,
+  "fotogramas": 32624,
+  "duracion_video": 1359.3333333333333,
+  "ancho": 1080,
+  "alto": 1920,
+  "fps": 24,
+  "planos": 128,
+  "originales": 128,
+  "bloques": [
+    {
+      "block": 1,
+      "shots": 19,
+      "unique_sources": 19,
+      "video_frames": 4704,
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "seconds": 196.0,
+      "audio_s": 196.0,
+      "audio_lag_ms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audio_match": [
+        0.99998,
+        0.99998,
+        0.99997,
+        0.99998
+      ],
+      "first_frame": 0,
+      "last_frame_exclusive": 4704,
+      "decoded_without_errors": true
+    },
+    {
+      "block": 2,
+      "shots": 27,
+      "unique_sources": 27,
+      "video_frames": 4519,
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "seconds": 188.29166666666666,
+      "audio_s": 188.292,
+      "audio_lag_ms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audio_match": [
+        0.99996,
+        0.99998,
+        0.99996,
+        0.99999
+      ],
+      "first_frame": 4704,
+      "last_frame_exclusive": 9223,
+      "decoded_without_errors": true
+    },
+    {
+      "block": 3,
+      "shots": 60,
+      "unique_sources": 60,
+      "video_frames": 17145,
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "seconds": 714.375,
+      "audio_s": 714.375,
+      "audio_lag_ms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audio_match": [
+        0.99998,
+        0.99997,
+        0.99995,
+        0.99998
+      ],
+      "first_frame": 9223,
+      "last_frame_exclusive": 26368,
+      "decoded_without_errors": true
+    },
+    {
+      "block": 4,
+      "shots": 22,
+      "unique_sources": 22,
+      "video_frames": 6256,
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "seconds": 260.6666666666667,
+      "audio_s": 260.666,
+      "audio_lag_ms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audio_match": [
+        0.99998,
+        0.99999,
+        0.99996,
+        0.99999
+      ],
+      "first_frame": 26368,
+      "last_frame_exclusive": 32624,
+      "decoded_without_errors": true
+    }
+  ],
+  "cotejo_audio_continuo": [
+    {
+      "segundo": 26.2,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99998
+    },
+    {
+      "segundo": 209.6,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99997
+    },
+    {
+      "segundo": 393.6,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99993
+    },
+    {
+      "segundo": 570.4,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99997
+    },
+    {
+      "segundo": 731.7,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99998
+    },
+    {
+      "segundo": 970.6,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99998
+    },
+    {
+      "segundo": 1105.1,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99996
+    },
+    {
+      "segundo": 1297.9,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99997
+    },
+    {
+      "segundo": 1342.7,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99997
+    }
+  ]
+}
