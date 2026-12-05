@@ -18,6 +18,10 @@ Este registro responde a tres preguntas: qué cambió en cada versión, qué mej
 | [V5.6](REVISION_EDITORIAL_C04_V5_6.md) | C04–C05 | Daro prepara la retirada; tras decidir persistir, Elian propone explorar la loma sin mover las mulas. El reconocimiento de C05 depende de esa elección. | Agencia **3→4** y causalidad/transferencia **3→4**, locales. |
 | [V5.7](REVISION_EDITORIAL_C14_V5_7.md) | Hilo C06/C07/C09/C14/C15 | En la feria, Elian cuenta lo del carro antes de que Salma se vaya. Mara se queda, pero no habla por él. Iria da el precio y Salma acuerda descontarlo. El gesto cumple el pacto de la manta sin repetirlo. | Cumplimiento de promesa/causalidad **3→4** y agencia relacional **3→4**, solo en este hilo; voz y ritmo **3→3**. |
 
+## Cotejo directo con el original
+
+[Informe de cotejo Mandino → V5.7](COTEJO_DIRECTO_MANDINO_V5_7.md): se reabrió el PDF entregado por Víctor, con páginas de visor y escenas concretas. Nueve enseñanzas suficientemente dramatizadas; una parcial (emociones y cambio de mirada). Se anotan diferencias de arquitectura y dos mejoras de prosa. Sin nueva calificación global.
+
 ## Tablero por dimensión
 
 | Dimensión | Evidencia actual | Para poder decir «Destaca» en el conjunto |

@@ -1,3 +1,8 @@
+## Cotejo directo con el texto de Mandino
+
+- [Informe contrastado con el PDF entregado](editorial/COTEJO_DIRECTO_MANDINO_V5_7.md); no se ha usado la síntesis anterior como prueba. Diez pergaminos y escenas de marco/cierre, con páginas de visor y evidencia en V5.7. No se comparte la fuente en GitHub.
+- Próxima intervención: fijar en C15 que la tentación y la oración se recuerdan del molino (C13), y comprobar que la retrospectiva no glosa el giro del barro. Después, revisar el matiz pendiente de M06 sin explicar la emoción en diálogo.
+
 ## Evolución editorial y versión V5.7
 
 - [Registro de evolución por criterio y versión](editorial/EVOLUCION_EDITORIAL.md): evidencia antes/después, diferencia entre notas locales y globales, y tareas pendientes para sostener «Destaca».
