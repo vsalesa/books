@@ -1,6 +1,6 @@
 # Evolución editorial · El pequeño gran vendedor
 
-Este registro responde a tres preguntas: qué cambió en cada versión, qué mejoró y qué falta para poder decir «Destaca». La [versión de lectura actual, V5.7](../lectura/LECTURA_AMPLIADA_V5_7.pdf), tiene 116 páginas A5. El [seguimiento operativo](../SEGUIMIENTO.md) indica qué revisar después.
+Este registro responde a tres preguntas: qué cambió en cada versión, qué mejoró y qué falta para poder decir «Destaca». La [versión de lectura actual, V5.8](../lectura/LECTURA_AMPLIADA_V5_8.pdf), tiene 116 páginas A5. El [seguimiento operativo](../SEGUIMIENTO.md) indica qué revisar después.
 
 ## De dónde salen los criterios
 
@@ -18,6 +18,8 @@ Este registro responde a tres preguntas: qué cambió en cada versión, qué mej
 | [V5.6](REVISION_EDITORIAL_C04_V5_6.md) | C04–C05 | Daro prepara la retirada; tras decidir persistir, Elian propone explorar la loma sin mover las mulas. El reconocimiento de C05 depende de esa elección. | Agencia **3→4** y causalidad/transferencia **3→4**, locales. |
 | [V5.7](REVISION_EDITORIAL_C14_V5_7.md) | Hilo C06/C07/C09/C14/C15 | En la feria, Elian cuenta lo del carro antes de que Salma se vaya. Mara se queda, pero no habla por él. Iria da el precio y Salma acuerda descontarlo. El gesto cumple el pacto de la manta sin repetirlo. | Cumplimiento de promesa/causalidad **3→4** y agencia relacional **3→4**, solo en este hilo; voz y ritmo **3→3**. |
 
+| [V5.8](REVISION_CIERRE_C15_V5_8.md) | C13–C15, último bloque de C15 | El recuerdo de la oración se ancla al agua del molino y al cuadro que Elian no marcó. Se quita una explicación; la imagen final no cambia. | Retrospectiva/cierre **3→4** en C15; no acredita el conjunto. |
+
 ## Cotejo directo con el original
 
 [Informe de cotejo Mandino → V5.7](COTEJO_DIRECTO_MANDINO_V5_7.md): se reabrió el PDF entregado por Víctor, con páginas de visor y escenas concretas. Nueve enseñanzas suficientemente dramatizadas; una parcial (emociones y cambio de mirada). Se anotan diferencias de arquitectura y dos mejoras de prosa. Sin nueva calificación global.
@@ -28,9 +30,9 @@ Este registro responde a tres preguntas: qué cambió en cada versión, qué mej
 |---|---|---|
 | Estructura, causalidad y personajes | 4 locales documentados en C04–C05, C10–C11 y el pacto que desemboca en C14. | Cotejar decisión, coste y consecuencia de cada arco por acto, y auditar los enlaces entre actos. |
 | Voz, estilo y ritmo | 3 en las pasadas locales de voz; 4 local de ritmo en C10–C11. | Lectura de línea de los 15 capítulos: voz reconocible a los once años, escenas sin glosa, exposición al servicio del conflicto y sin repetición que aplane el ritmo. |
-| Cierres | Los 15 se auditaron en V5.3; V5.7 solo altera el tramo de feria, conserva la imagen de la marca y deja idénticos el cierre de C14 y todo C15. | Revalidar los 15 en el último corte y el final como retrospectiva y resolución, sin confundir cierre de escena con cierre de la trama. |
+| Cierres | Los 15 se auditaron en V5.3; V5.7 conserva el remate de C14; V5.8 revalida el final completo de C15 y deja su última página intacta. | Revalidar los 15 en el último corte y el final como retrospectiva y resolución, sin confundir cierre de escena con cierre de la trama. |
 | Intención y lector | Transferencia narrativa 4 local en C11; cotejo temático parcial en alcance editorial. | Comprobar que los principios cambian elecciones en el conjunto, y que un lector de la edad entiende el coste y puede resolver los juegos sin explicación. Prueba real: **NE**. |
 | Exactitud, originalidad y corrección | La continuidad se ha cotejado en tramos intervenidos. | Auditoría de hechos, hoja de estilo y pasada de corrección completa. Cotejo estilístico integral y derechos: **NE** en este corte; no equivale a aprobación. |
 | Arte, composición y producción | Última nota publicada: composición de lectura **3**; preparación de imprenta **2**. V5.7 conserva las 23 colocaciones de arte y los cinco juegos a sangre en la prueba de lectura. | Auditar coherencia de las edades, legibilidad de imágenes y juegos, índice y preliminares, resolución nativa, sangrado real y cubierta. Una maqueta de lectura no es una prueba de imprenta. |
 
-**Próxima revisión:** comprobar en C15 qué decisiones del viaje se convierten en hechos en el puerto y si la retrospectiva permite cerrar lo que el relato prometió, sin añadir narración después de la imagen del mapa. Actualizar esta misma tabla al guardar cada corte verificado. No hay un «Destaca» global concedido ni se cambia el estado de los gates.
+**Próxima revisión:** trabajar el matiz pendiente de M06 en C09–C11 o en un retorno posterior: una acción en que Elian reconsidere su juicio, no otra explicación. Actualizar esta misma tabla al guardar cada corte verificado. No hay un «Destaca» global concedido ni se cambia el estado de los gates.

@@ -1,3 +1,8 @@
+## Lectura V5.8: ajuste aplicado tras cotejo directo
+
+- [PDF verificado, página 115](lectura/LECTURA_AMPLIADA_V5_8.pdf#page=115) · [revisión y regresión](editorial/REVISION_CIERRE_C15_V5_8.md) · [evolución](editorial/EVOLUCION_EDITORIAL.md). La oración se recuerda en el molino. Se verifican el carro, Bera, la balanza y la venta; última página intacta.
+- Esta tarea se adelantó antes de la tanda de las 18:35. Siguiente frente: M06, que Elian vea a alguien de otro modo por lo que descubre y tome otra decisión. No repetir C14 ni C15, ya revisados.
+
 ## Cotejo directo con el texto de Mandino
 
 - [Informe contrastado con el PDF entregado](editorial/COTEJO_DIRECTO_MANDINO_V5_7.md); no se ha usado la síntesis anterior como prueba. Diez pergaminos y escenas de marco/cierre, con páginas de visor y evidencia en V5.7. No se comparte la fuente en GitHub.
