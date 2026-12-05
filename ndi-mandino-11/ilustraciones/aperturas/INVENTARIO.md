@@ -27,3 +27,8 @@ Dirección B: grafito y aguada. No son arte definitivo ni aprobación GA. Conser
 - [C09](C09_APERTURA_V2.png): Elian (11) y Mara (12), con caras reconocibles al tender el paño.
 - [C12](C12_APERTURA_V2.png): los niños dan la señal; Daro adulto al fondo guía la mula.
 - [C14](C14_APERTURA_V2.png): los niños buscan a Iria, con los adultos de la feria como entorno.
+
+
+## Segunda revisión del foco infantil
+
+[Quién es quién y retratos](../GUIA_DE_PERSONAJES.md). Aperturas candidatas [C04](C04_APERTURA_V2.png), [C06](C06_APERTURA_V2.png), [C07](C07_APERTURA_V2.png) y [C08](C08_APERTURA_V2.png). Ver la escena y la función de los adultos en la [lista de revisión](../LISTA_REVISION_IMAGENES.md).

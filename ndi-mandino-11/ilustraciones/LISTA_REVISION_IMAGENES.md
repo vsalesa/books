@@ -4,6 +4,19 @@ Dirección elegida: **grafito y aguada**, interior monocromo en A5. Esta página
 
 [Inventario de aperturas del borrador](aperturas/INVENTARIO.md) · [Lámina-juego 1](../cuaderno/J01_FALTA_UNO_V1.svg)
 
+## Reparto e imágenes revisadas
+
+[Guía ilustrada de Elian, Mara, Salma, Daro e Iria](GUIA_DE_PERSONAJES.md). Los retratos son propuestas de trabajo.
+
+| Apertura | Nuevo centro de la imagen | Adulto, si aparece |
+|---|---|---|
+| [C04 V2](aperturas/C04_APERTURA_V2.png) | Mara y Elian comparten la tablilla ante el camino roto. | Daro y su mula se quedan lejos, en el terreno firme; no se confunden con los niños. |
+| [C06 V2](aperturas/C06_APERTURA_V2.png) | Elian sostiene el cuenco para la cabra y Mara observa. | Salma vierte el agua en la escena escrita; el dibujo recoge el momento posterior. |
+| [C07 V2](aperturas/C07_APERTURA_V2.png) | Elian y Mara junto al brocal, después del aviso. | El hombre de la cuerda se aleja al fondo; es el mensajero, no Elian. |
+| [C08 V2](aperturas/C08_APERTURA_V2.png) | Mara señala la huella y Elian sostiene el cuenco. | Daro atiende la carga en el capítulo y no hace falta mostrarlo en esta toma. |
+
+Las V1 se conservan. Se eligieron nuevos encuadres con los niños al frente; falta validación artística definitiva.
+
 ## Continuidad infantil · 15 aperturas y 3 viñetas revisadas
 
 C01 es el modelo. C03 V2 y la viñeta del C05 ya muestran a los protagonistas como niños. Nuevas candidatas: [C09, hablar junto al paño](aperturas/C09_APERTURA_V2.png), [C12, dar la señal desde el muro](aperturas/C12_APERTURA_V2.png), [C14, buscar los sacos de harina](aperturas/C14_APERTURA_V2.png). C09 permite reconocer sus caras; C12 y C14 hacen que los niños lleven la acción. Daro y los feriantes, donde aparecen, son adultos secundarios. Se conservan las V1.

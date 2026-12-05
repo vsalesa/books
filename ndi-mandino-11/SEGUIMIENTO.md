@@ -2,6 +2,8 @@
 
 ## Vigente · El pequeño gran vendedor (título de trabajo)
 
+- [Guía ilustrada del reparto](ilustraciones/GUIA_DE_PERSONAJES.md): cinco retratos, función, continuidad y secundarios. Guardadas [cuatro aperturas revisadas](ilustraciones/LISTA_REVISION_IMAGENES.md), C04, C06, C07 y C08, para que cuando se ilustren personajes el foco corresponda a Elian o Mara. Los adultos necesarios conservan su papel. Los retratos y las aperturas se guardan como candidatas, no aprobación GA.
+
 - [C05 V3: el techo que no era suyo](manuscrito/C05_REFUGIO_V3.md). Tras saber que no llegarán al molino, Elian quiere el cobijo antes de entender a quién quitaría el sitio. El grupo acaba a la intemperie en el recodo, donde empieza la noche de C06. 705 palabras aproximadas de escena nueva; paisaje de los árboles, viñeta y cierre conservados.
 
 - [Cuaderno V3 de retos ilustrados](cuaderno/CUADERNO_ILUSTRADO_V3_RETOS_DE_ELIAN.pdf): cinco problemas originales por deducción, no por simple conteo. [Investigación, decisiones y verificación](cuaderno/CUADERNO_ILUSTRADO_V3.md). Sustituye a V2 en el siguiente montaje, no en el PDF anterior.
