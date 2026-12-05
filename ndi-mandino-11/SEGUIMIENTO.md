@@ -2,6 +2,8 @@
 
 ## Vigente · El pequeño gran vendedor (título de trabajo)
 
+- Reflexión separada de la acción en [C04](manuscrito/C04_EMOCION_V3_1.md), [C07](manuscrito/C07_EMOCION_V3_2_1.md) y [C13](manuscrito/C13_EMOCION_V3_1.md). La frase de Mara se sostiene sin glosa. [C14](manuscrito/C14_EMOCION_V4_1.md) conserva la decisión difícil y corrige el recado del carro, sin cambiar el coste ni el cierre.
+
 - Pasada [C14](manuscrito/C14_EMOCION_V4.md) y [C15](manuscrito/C15_EMOCION_V3.md): Iria no debe tranquilizar a Elian, y la disculpa no paga su carro. Al volver, Elian puede ver el coste y recordar lo que eligió decir. Culmina la primera pasada emocional en los 15 capítulos; siguiente control: relectura conjunta y segunda pasada de decisiones difíciles.
 
 - Pasada [C11](manuscrito/C11_EMOCION_V3.md), [C12](manuscrito/C12_EMOCION_V3.md), [C13](manuscrito/C13_EMOCION_V3.md): lo que Mara no quiere oír, fiarse de lo que el otro ve y la excusa que Elian quiere usar ante Salma. Sin cambiar ruta, entrega ni cierres. Se fija «Tú también estabas ahí, Mara» sin glosa en C07. Siguiente unidad C14–C15.
