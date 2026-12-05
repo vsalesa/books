@@ -24,6 +24,13 @@ jobs:
         uses: actions/checkout@v4
       - name: Preparar entorno GitHub Pages
         uses: actions/configure-pages@v5
+      - name: Preparar MP4 íntegro del capítulo 1
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p docs/audiolibros/reels
+          cat "ndi-mandino-11/video/reels/c01-completo/C01_REEL_COMPLETO_SANTA.mp4.part0"{1,2,3,4} > docs/audiolibros/reels/C01_REEL_COMPLETO_SANTA.mp4
+          printf '%s  %s\n' 'ce89fdfe73a1394a064ba0ba236c5c5ae4c4b4e48e505b71a542d9d3198e7a49' 'docs/audiolibros/reels/C01_REEL_COMPLETO_SANTA.mp4' | sha256sum --check
       - name: Subir sitio estático
         uses: actions/upload-pages-artifact@v3
         with:

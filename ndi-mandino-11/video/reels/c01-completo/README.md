@@ -13,6 +13,10 @@ Para cada capítulo, partir de la pista H íntegra. Localizar los cambios de esc
 
 Para regenerar C01, reunir `frames/p01.jpg` … `frames/p04.jpg` desde el piloto y las cuatro imágenes nuevas de esta carpeta. Ejecutar `python montar_completo.py /ruta/al/C01.mp3` (FFmpeg con libass y Pillow). Se conservan el montaje y las marcas de subtítulos.
 
+## Descargar en un solo archivo
+
+[MP4 completo en GitHub Pages](https://vsalesa.github.io/books/audiolibros/reels/C01_REEL_COMPLETO_SANTA.mp4) (versión original, 16:02, sin recomprimir).
+
 ## MP4 archivado en GitHub
 
 El MP4 completo se entregó en ChatGPT. Aquí sus cuatro fragmentos binarios se recomponen **sin volver a codificar**. Descárgalos juntos:
