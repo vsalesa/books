@@ -1,3 +1,9 @@
+## Pasada editorial general V5.5 y continuidad
+
+- [PDF V5.5](lectura/LECTURA_AMPLIADA_V5_5.pdf) · 116 páginas. Cambios en C10 y C11: prueba visible de la renuncia a la venta y Daro usa el registro sin ayuda. Cierres e ilustraciones verificados.
+- [Rúbrica del bloque y pendientes editoriales](editorial/REVISION_EDITORIAL_GENERAL_V5_5.md): tres «Destaca» locales (agencia, transferencia, ritmo); no se elevaron automáticamente las notas globales. Pendientes de prueba real y de imprenta señalados aparte.
+- Continuación acotada programada para el 5 de diciembre, 18:05, 18:35 y 19:05 (hora peninsular). Abrir cada tanda desde este seguimiento; no asumir trabajo continuo entre tandas. Siguiente frente: revisar voz y promesas de C01–C06 con criterios de desarrollo y de línea, luego comprobar el efecto en el acto antes de pasar a corrección general y producción.
+
 ## Matriz ejecutada y primer bloque aplicado
 
 - [Revisión comparada de la V5.3](editorial/REVISION_LITERARIA_COMPARADA_V5_3.md): 15 capítulos medidos, ocho variables y diez enseñanzas; ocho con evidencia suficiente y dos parciales en esa base. Se distingue el extracto oficial del inicio del cotejo conceptual previo y de lo todavía no evaluado.
