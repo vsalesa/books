@@ -1,3 +1,8 @@
+## Lectura V5.15: balance de los quince capítulos
+
+- [PDF verificado](lectura/LECTURA_AMPLIADA_V5_15.pdf#page=95) · [balance con 15 cierres y 14 empalmes](editorial/BALANCE_EDITORIAL_MANUSCRITO_V5_15.md). Solo se quita una referencia confusa en C13. El final, 122 páginas y cuaderno siguen intactos. Se conservan las notas locales sin convertirlas en un «Destaca» global.
+- Tanda 20:35 completada. Queda en pausa la revisión de prosa tras esta serie. Próxima acción independiente: lectura de línea y corrección integral con hoja de estilo. Prueba real de lector e imprenta pendientes. El audiolibro conserva la base V5.12.
+
 ## Audiolibro: prueba de dirección A/B/C
 
 - [Muestras verificadas](audiolibro/direccion-v1/README.md). El director señaló el salto entre título y texto y la entonación plana. A conserva el espacio original; B lo amplía; C añade puntuación e intención. Pendiente elegir qué aplicar al audiolibro ya entregado.
