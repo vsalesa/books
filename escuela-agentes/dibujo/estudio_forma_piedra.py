@@ -50,7 +50,7 @@ def reshape_layer(layer):
           "old width,height,base",stats(src),"new width,height,base",stats(changed))
     return Image.fromarray(changed)
 
-def light_faces(layer):
+def light_faces(layer, accents=True):
     src=np.asarray(layer).copy()
     y,x=np.ogrid[:H,:W]
     # Near-white marks are reserved for a few exposed changes of plane,
@@ -70,9 +70,9 @@ def light_faces(layer):
     foot=(x>882)&(x<1060)&(y>437)&(y<506)
     weight=foot*np.clip((src[:,:,3].astype(float)-160)/85,0,1)
     tone=src[:,:,:3].astype(float)
-    delta=weight*(flats+sweep-turning)
+    delta=weight*((flats if accents else 0)+sweep*(1.08 if not accents else 1)-turning)
     target= tone+delta[:,:,None]
-    target=np.where(delta[:,:,None]>0,np.maximum(tone,np.minimum(target,250)),target)
+    target=np.where(delta[:,:,None]>0,np.maximum(tone,np.minimum(target,250 if accents else 242)),target)
     corrected=src.copy()
     corrected[:,:,:3]=np.uint8(np.clip(np.rint(target),0,255))
     assert np.array_equal(corrected[:,:,3],src[:,:,3])
@@ -112,20 +112,21 @@ def plate(ref,before,after,b_layer,a_layer):
     d.text((25,619),"La base conserva altura. No se repinta el grano ni se cambia la sombra sobre la manta en esta pasada.",font=ff(17),fill="#51463b")
     return out
 
-def light_plate(ref,a,b):
-    sheet=Image.new("RGB",(1510,565),"#f3efe6")
+def light_plate(ref,a,b,c):
+    sheet=Image.new("RGB",(1510,580),"#f3efe6")
     d=ImageDraw.Draw(sheet)
     ff=lambda k:ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",k)
-    d.text((25,18),"Piedra delantera · el blanco separa las caras",font=ff(31),fill="#322a22")
+    d.text((25,18),"Luces de la piedra · claros no son siempre blancos",font=ff(31),fill="#322a22")
     for x,label,im,zone in ((24,"Original · referencia",ref,(1180,608,1515,803)),
-                           (523,"Silueta nueva, sin retocar la luz",a,(850,414,1095,578)),
-                           (1022,"Misma silueta, luces selectivas",b,(850,414,1095,578))):
+                           (397,"Sin retocar la luz",a,(850,414,1095,578)),
+                           (770,"Solo degradado",b,(850,414,1095,578)),
+                           (1143,"Degradado + acentos",c,(850,414,1095,578))):
         d.text((x,82),label,font=ff(21),fill="#3e342a")
         crop=im.crop(zone).convert("RGB")
-        crop=crop.resize((455,round(455*crop.height/crop.width)),Image.Resampling.LANCZOS)
+        crop=crop.resize((342,round(342*crop.height/crop.width)),Image.Resampling.LANCZOS)
         sheet.paste(crop,(x,125))
-    d.text((25,476),"El plano alto recibe luz ancha. Los blancos más claros se limitan a unos cantos orientados hacia ella.",font=ff(17),fill="#51463b")
-    d.text((25,510),"No es un brillo uniforme: se mantienen zonas mates y la sombra que hace girar la piedra.",font=ff(17),fill="#51463b")
+    d.text((25,400),"La silueta y el apoyo son idénticos en las tres pruebas. Solo cambia el reparto de claros.",font=ff(17),fill="#51463b")
+    d.text((25,436),"El degradado explica el giro. Los acentos se reservan para aristas que sí cortan la luz.",font=ff(17),fill="#51463b")
     return sheet
 
 def main():
@@ -139,6 +140,8 @@ def main():
     if base.size!=(W,H):parser.error("expected a 1320x646 study layer")
     corrected=reshape_layer(base)
     corrected.save(a.out/"PIEDRAS_FORMA_CAPA_1320x646.png",optimize=True)
+    soft=light_faces(corrected, accents=False)
+    soft.save(a.out/"PIEDRAS_DEGRADADO_CAPA_1320x646.png",optimize=True)
     lit=light_faces(corrected)
     lit.save(a.out/"PIEDRAS_LUCES_CAPA_1320x646.png",optimize=True)
     if a.reference:
@@ -146,7 +149,7 @@ def main():
             a_view=compose(a.montage,corrected)
             plate(ref,compose(a.montage,base),a_view,base,corrected).save(
                  a.out/"PIEDRA_FORMA_COMPARATIVA.jpg",quality=94,optimize=True)
-            light_plate(ref,a_view,compose(a.montage,lit)).save(
+            light_plate(ref,a_view,compose(a.montage,soft),compose(a.montage,lit)).save(
                  a.out/"PIEDRA_LUCES_COMPARATIVA.jpg",quality=94,optimize=True)
 if __name__=="__main__":
     main()
