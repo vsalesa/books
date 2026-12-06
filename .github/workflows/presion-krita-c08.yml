@@ -22,7 +22,7 @@ jobs:
         run: |
           set -euo pipefail
           sudo apt-get update -qq
-          sudo apt-get install -y --no-install-recommends xvfb xauth libxcb-cursor0 libgl1 libegl1 libegl-mesa0 libopengl0 libxcb-xinerama0 libxcb-keysyms1 libxcb-icccm4 libxkbcommon-x11-0 python3-pil
+          sudo apt-get install -y --no-install-recommends xvfb xauth libxcb-cursor0 libgl1 libegl1 libegl-mesa0 libopengl0 libxcb-xinerama0 libxcb-keysyms1 libxcb-icccm4 libxkbcommon-x11-0 python3-pil ffmpeg
           cd "$RUNNER_TEMP"
           curl -fL --retry 2 --max-time 180 'https://download.kde.org/stable/krita/6.0.4/krita-6.0.4-x86_64.AppImage' -o krita.AppImage
           printf '%s  %s\n' 4ec9a45892308134b0ff5410f30aa9e68ae58d0dae5fb122666cfd27dfd6de9f krita.AppImage | sha256sum --check
@@ -66,9 +66,12 @@ jobs:
           assert low>0 and high>low*1.35 and right>left*1.35,(low,high,left,right)
           print("Presión verificada: masa óptica alta/baja =",round(high/low,2),"fuerte/inicio de rampa =",round(right/left,2))
           PY2
+          ffmpeg -y -hide_banner -loglevel error -framerate 5 -i 'fotogramas-presion/trazo-%04d.png' -vf 'tpad=stop_mode=clone:stop_duration=2,fps=24,format=yuv420p' -c:v libx264 -crf 18 -movflags +faststart PRESION_KRITA_C08_PROCESO.mp4
+          test -s PRESION_KRITA_C08_PROCESO.mp4
+          ffmpeg -v error -i PRESION_KRITA_C08_PROCESO.mp4 -f null -
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add PRESION_KRITA_C08.png PRESION_KRITA_C08.kra
+          git add PRESION_KRITA_C08.png PRESION_KRITA_C08.kra PRESION_KRITA_C08_PROCESO.mp4
           git diff --cached --quiet && exit 0
           git commit -m 'Prueba C08: guardar curva y trazos de presión nativa de Krita'
           git pull --rebase origin main

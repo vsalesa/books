@@ -27,6 +27,17 @@ class Demo(Extension):
     def draw(self):
         try:
             d=self.doc
+            d.setBatchmode(True)
+            hist=out/"fotogramas-presion"
+            hist.mkdir(exist_ok=True)
+            shots=0
+            marks=0
+            def snapshot():
+                nonlocal shots
+                d.refreshProjection()
+                d.waitForDone()
+                assert d.exportImage(str(hist/f"trazo-{shots:04d}.png"),InfoObject())
+                shots+=1
             view=self.w.activeView()
             presets=self.a.resources("preset")
             choices=[(n,p) for n,p in presets.items() if "basic-5" in n.lower() and "size" in n.lower()]
@@ -41,9 +52,14 @@ class Demo(Extension):
             d.rootNode().addChildNode(layer,None)
             d.setActiveNode(layer)
             assert hasattr(layer,"paintLine"),"Falta Node.paintLine en esta versión"
+            snapshot()
             def line(x,y,z,t,a,b):
+                nonlocal marks
                 layer.paintLine(QPointF(x,y),QPointF(z,t),a,b,"ForegroundColor")
                 d.waitForDone()
+                marks+=1
+                if marks<=3 or marks%18==0:
+                    snapshot()
             view.setBrushSize(42.)
             line(105,92,651,92,.18,.18)
             line(105,158,651,158,.68,.68)
@@ -75,11 +91,10 @@ class Demo(Extension):
                 x=247+u*194
                 y=469+26*math.sin(math.pi*u)
                 cue([(x,y),(x+18,y+20),(x+28,y+30)], [.12,.26,.45],1.9)
-            d.refreshProjection()
-            d.waitForDone()
+            snapshot()
             assert d.saveAs(str(out/"PRESION_KRITA_C08.kra"))
             assert d.exportImage(str(out/"PRESION_KRITA_C08.png"),InfoObject())
-            (out/"krita-ok.json").write_text(json.dumps({"preset":name,"presiones":[[.18,.18],[.68,.68],[.13,.94]],"ruta":"Node.paintLine","formato":[760,660]}))
+            (out/"krita-ok.json").write_text(json.dumps({"preset":name,"presiones":[[.18,.18],[.68,.68],[.13,.94]],"ruta":"Node.paintLine","formato":[760,660],"capturas":shots,"trazos_nativos":marks}))
         except Exception:
             (out/"krita-error.txt").write_text(traceback.format_exc())
 Krita.instance().addExtension(Demo(Krita.instance()))
