@@ -51,6 +51,8 @@ python estudio_pie.py
 - **Cautelas sobre Krita y GIMP.** Se comprobó edición y exportación por capas, y un dibujo aislado con pincel nativo de GIMP. Una exportación idéntica no verifica estilo. La prueba de presión nativa de Krita no quedó validada; no contarla como técnica dominada. No relanzar Actions de esta práctica ni depender de una descarga grande para poder dibujar. El flujo local verificado permite practicar mientras otro método está bloqueado.
 
 
+Antes del detalle, hacer la [prueba de volumen sin líneas](SKILL.md#prueba-de-volumen-sin-líneas): apagar delineado interior, grano y sombra proyectada; juzgar primero el giro de los planos. Reponer el contacto para juzgar el apoyo, y solo luego el detalle que tenga una función.
+
 ### Acabado de pierna, pie y sandalia
 
 | Pasada | Intervención aislada | Qué debe poder señalar el revisor |
