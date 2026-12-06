@@ -43,8 +43,8 @@ Separación de luces y sombras antes de retocar la textura. El valle se lee algo
 |---|---:|---|---|
 | Domingo 6 dic. 2026 | 17:45 | R2a · trenzado en ambas direcciones; conservar contorno, grosor y nudo. | Ensayo concluido · 17:45–17:47 · sin promoción |
 | Domingo 6 dic. 2026 | 18:15 | Conjunto · probar reducción del contraste global sin perder volumen ni sepia. | Programada |
-| Domingo 6 dic. 2026 | 18:45 | Retomar C2a o pasar al perfil de boca C4c o al apoyo P1a según el diagnóstico. | Programada |
-| Domingo 6 dic. 2026 | 19:15 | Siguiente frente que no dependa de un ensayo descartado; registrar veredicto y acción siguiente. | Programada |
+| Domingo 6 dic. 2026 | 18:45 | Dedos · cotejo uno a uno: forma retraída, falanges, uñas y sombras cortas. | Programada |
+| Domingo 6 dic. 2026 | 19:15 | Piedras · eliminar la repetición de brillos; seguir las caras con claros desiguales. | Programada |
 
 Los focos de las últimas tres tandas son orientativos: se eligen según la evidencia de la anterior, sin elevar notas por calendario.
 
@@ -108,8 +108,8 @@ En las fichas de abajo, «comparativa» señala la mejor evidencia disponible, n
 | ID | Detalle | Nota | Estado | Qué falta o qué conservar | Comparativa y selección |
 |---|---|---:|---|---|---|
 | P1a | Piedra trasera: forma y apoyo | 2/4 | [ensayo base](CASO_CUENCO.md) | Conservar la inclinación, aplanar el apoyo sin hacer un óvalo. | [Comparativa](PIEDRA_POSTERIOR_ETAPAS.jpg). Hay una solución en el montaje de trabajo, no cierre: se comprobará de nuevo el apoyo. |
-| P1b | Piedra trasera: caras y rugosidad | 2/4 | [ensayo base](CASO_CUENCO.md) | Hacer que el claro marque el plano; reunir poros en grupos. | [Comparativa](CUENCO_PIEDRA_POSTERIOR_COMPARATIVA.jpg). Rugosidad parcial; comprobar que no se repitan las marcas en la cara clara. |
-| P2a | Piedra delantera: perfil y luz ramificada | 2/4 | [ensayo base](CASO_CUENCO.md) | Ver el giro con claros progresivos, sin punta ni rayas blancas. | [Comparativa](PIEDRA_LUZ_RAMIFICADA_COMPARATIVA.jpg). La luz ramificada se conserva como pista de trabajo, no como copia fiel de las caras. |
+| P1b | Piedra trasera: caras y rugosidad | 2/4 | [ensayo base](CASO_CUENCO.md) | Hacer que cada claro marque un plano distinto; evitar brillos repetidos y reunir poros en grupos. | [Comparativa](CUENCO_PIEDRA_POSTERIOR_COMPARATIVA.jpg). Rugosidad parcial; comprobar que no se repitan las marcas en la cara clara. |
+| P2a | Piedra delantera: perfil y luz ramificada | 2/4 | [ensayo base](CASO_CUENCO.md) | Leer el giro con claros progresivos de ancho, borde y separación desiguales, sin punta ni rayas blancas. | [Comparativa](PIEDRA_LUZ_RAMIFICADA_COMPARATIVA.jpg). La luz ramificada se conserva como pista de trabajo, no como copia fiel de las caras. |
 | P2b | Piedra delantera: poros y contacto | 2/4 | [ensayo base](CASO_CUENCO.md) | Separar rugosidad de sombra y corte del apoyo. | [Comparativa](PIEDRA_GRANO_COMPARATIVA.jpg). Separar grano mineral y sombra. La textura del ensayo todavía no basta. |
 | PG1 | Gravilla: tamaños, grupos y huecos | 1/4 | [ensayo base](CASO_CUENCO.md) | Pasar primero por medianas y huecos; después por partículas menores. | [Comparativa](PEDREGAL_COMPARATIVA.jpg). Primera grava del montaje; falta jerarquía entre tamaños y grupos. |
 | PG2 | Gravilla: polvo, perspectiva y apoyo | 1/4 | [observado](PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Sombra corta por debajo de cada grupo; suavizar hacia el fondo. | [Comparativa](PEDREGAL_COMPARATIVA.jpg). Hay contexto para observar el contacto. Sin un ensayo reciente aislado del polvo. |
