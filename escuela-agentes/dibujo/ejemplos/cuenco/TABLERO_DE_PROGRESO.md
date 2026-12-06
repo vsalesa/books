@@ -17,11 +17,19 @@
 
 **42 detalles registrados · 1 con correspondencia suficiente · 40 necesitan trabajo · 1 por puntuar.** No saco una nota media: el sepia no compensa un dedo que no apoya o una boca de cuenco mal resuelta.
 
-**En foco:** dos cabos separados y alternados en la cuerda. Se oscurece la vuelta, pero los cruces parecen ondas regulares; R2a sigue en 2/4. Próximo frente: cotejar las pruebas e intervenir otro detalle si no hay dos mejoras integrables.
+**En pausa tras seis tandas.** Las pruebas no aportan dos mejoras compatibles que pasen a la vez en recorte y escena. No se toca el montaje. Para retomar: redibujar el perfil y las uniones de los dos primeros dedos antes de añadir sombra o textura y cotejar el apoyo en el cuero.
 
 [Mapa de recortes comparados](MAPA_MICROESCENA_COMPARADO.jpg) · [Plan de despiece completo](PLAN_DESPIECE_MINUCIOSO_CUENCO.md)
 
 ## Última evolución del dibujo
+
+**Gravilla · grupos irregulares, caras y apoyo.** Como no había dos cambios que pasaran el cotejo, se probó la franja baja derecha del pedregal. B asienta mejor algunos granos en ampliación, pero no recupera la continuidad del suelo. **PG1 y PG2: 1/4**, sin integración.
+
+[![Original, antes y variantes de la gravilla](GRAVILLA_CARAS_APOYO_COMPARATIVA.jpg)](GRAVILLA_CARAS_APOYO_COMPARATIVA.jpg)
+
+[Procedimiento reproducible](prueba_gravilla_apoyo.py).
+
+### Prueba anterior · cabos de la cuerda
 
 **Cuerda · volumen propio de cada cabo.** B alterna qué cabo pasa por encima de forma visible en el recorte, pero aún parece un patrón regular a escala de escena. **2/4**, sin integración.
 
@@ -61,7 +69,7 @@ Separación de luces y sombras antes de retocar la textura. El valle se lee algo
 
 ## Estado de trabajo y horarios
 
-**Domingo 6 de diciembre de 2026, 22:32 (hora peninsular).** Terminó la prueba de cabos de la cuerda. Próximo inicio programado, a las 23:00: cotejo de las pruebas, sin integrar las que no pasan.
+**Domingo 6 de diciembre de 2026, 23:01 (hora peninsular).** Terminó la sexta tanda. No quedan inicios programados en esta serie; el estudio está en pausa.
 
 | Día | Hora peninsular | Prioridad prevista | Estado al corte |
 |---|---:|---|---|
@@ -79,9 +87,11 @@ Las cuatro tandas quedan documentadas. La mejora tonal del conjunto no eleva por
 | 6 dic. | 21:30 | Cuenco: perfil del labio y apoyo. | Ensayo 21:30 · sin promoción |
 | 6 dic. | 22:00 | Manta: pliegue o trama alta según la comprobación. | Ensayo 22:00 · sin promoción |
 | 6 dic. | 22:30 | Cuerda: separar cabos volumétricos, sin estampado repetido. | Ensayo 22:32 · sin promoción |
-| 6 dic. | 23:00 | Cotejar e integrar solo cambios que pasen; si no, continuar un frente pendiente. | Programada |
+| 6 dic. | 23:00 | Cotejar; se pasó a una prueba de gravilla al no haber dos mejoras compatibles. | Cierre 23:01 · sin integración |
 
 Los horarios son inicios previstos, no trabajo continuo entre tandas ni garantía de cambio de nota.
+
+**Cierre de la serie (20:30–23:00 previstas).** Cinco frentes ensayados y una prueba final de gravilla. Los controles de forma y apoyo descartaron el encaje de dedos y la boca del cuenco; los de lectura de material descartaron planos de piedra, trama alta y cuerda. No hubo ascensos de nota ni cambios en el montaje. La prueba de gravilla queda como evidencia, no como mejora aprobada.
 
 
 **Aprendizaje externo:** [prueba de Resource2Skill y tutoriales de pintura](NOTA_PILOTO_RESOURCE2SKILL.md). Incluye técnicas cotejadas en fuentes de los pintores y la prueba local de la manta; sin extracción de vídeo.
@@ -90,6 +100,7 @@ Los horarios son inicios previstos, no trabajo continuo entre tandas ni garantí
 
 | Frente | Comparativos | Selección o descarte |
 |---|---|---|
+| PG1/PG2 · gravilla baja derecha | [Original, control y A/B](GRAVILLA_CARAS_APOYO_COMPARATIVA.jpg) · [código](prueba_gravilla_apoyo.py) | B da apoyo a granos cercanos; no reconstruye el suelo a escala de escena. |
 | R2a · cabos con volumen propio | [Original, control y A/B](CUERDA_CABOS_VOLUMEN_COMPARATIVA.jpg) · [código](prueba_cabos_volumetricos.py) | B separa los cabos y baja la claridad local, pero no pasa por la regularidad de la forma. |
 | M1c · giro de la trama alta | [Original, control y A/B](MANTA_TRAMA_ALTA_GIRO_COMPARATIVA.jpg) · [código](prueba_trama_alta_manta.py) | B sigue la pendiente; falta la irregularidad de los manojos de hilo. No se integra. |
 | C4c · labio y apoyo | [Original, control y A/B](CUENCO_LABIO_APOYO_COMPARATIVA.jpg) · [código](prueba_labio_apoyo.py) | B baja el brillo del filo, pero la regularidad sigue dominando. No se integra. |
@@ -156,8 +167,8 @@ En las fichas de abajo, «comparativa» señala la mejor evidencia disponible, n
 | P1b | Piedra trasera: caras y rugosidad | 2/4 | [ensayo base](CASO_CUENCO.md) | Hacer que cada claro marque un plano distinto; evitar brillos repetidos y reunir poros en grupos. | [Comparativa](CUENCO_PIEDRA_POSTERIOR_COMPARATIVA.jpg). Rugosidad parcial; comprobar que no se repitan las marcas en la cara clara.  [Nueva prueba](PIEDRAS_CLAROS_ORGANICOS_COMPARATIVA.jpg): Mantener el claro ancho y roto, no volver al brillo regular. |
 | P2a | Piedra delantera: perfil y luz ramificada | 2/4 | [ensayo base](CASO_CUENCO.md) | Leer el giro con claros progresivos de ancho, borde y separación desiguales, sin punta ni rayas blancas. | [Comparativa](PIEDRA_LUZ_RAMIFICADA_COMPARATIVA.jpg). La luz ramificada se conserva como pista de trabajo, no como copia fiel de las caras. [Nueva reconstrucción de planos](PIEDRA_DELANTERA_PLANOS_COMPARATIVA.jpg): 2/4, no pasa a escala de escena.  [Nueva prueba](PIEDRAS_CLAROS_ORGANICOS_COMPARATIVA.jpg): Las ramas apenas separan los planos; sin promoción. |
 | P2b | Piedra delantera: poros y contacto | 2/4 | [ensayo base](CASO_CUENCO.md) | Separar rugosidad de sombra y corte del apoyo. | [Comparativa](PIEDRA_GRANO_COMPARATIVA.jpg). Separar grano mineral y sombra. La textura del ensayo todavía no basta. |
-| PG1 | Gravilla: tamaños, grupos y huecos | 1/4 | [ensayo base](CASO_CUENCO.md) | Pasar primero por medianas y huecos; después por partículas menores. | [Comparativa](PEDREGAL_COMPARATIVA.jpg). Primera grava del montaje; falta jerarquía entre tamaños y grupos. |
-| PG2 | Gravilla: polvo, perspectiva y apoyo | 1/4 | [observado](PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Sombra corta por debajo de cada grupo; suavizar hacia el fondo. | [Comparativa](PEDREGAL_COMPARATIVA.jpg). Hay contexto para observar el contacto. Sin un ensayo reciente aislado del polvo. |
+| PG1 | Gravilla: tamaños, grupos y huecos | 1/4 | [ensayo base](CASO_CUENCO.md) | Pasar primero por medianas y huecos; después por partículas menores. | [Comparativa](PEDREGAL_COMPARATIVA.jpg). [Último ensayo por grupos](GRAVILLA_CARAS_APOYO_COMPARATIVA.jpg). Falta continuidad tonal entre grupos sin borrar los huecos. |
+| PG2 | Gravilla: polvo, perspectiva y apoyo | 1/4 | [observado](PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Sombra corta por debajo de cada grupo; suavizar hacia el fondo. | [Comparativa](PEDREGAL_COMPARATIVA.jpg). [Último ensayo de cara y apoyo](GRAVILLA_CARAS_APOYO_COMPARATIVA.jpg). Sombras cortas visibles en recorte; queda aislado del resto del suelo. |
 
 ## Pie y sandalia
 
@@ -272,7 +283,11 @@ El detalle está dentro del tablero. Los estudios se pueden desplegar por zona; 
 
 - **Piedra trasera.** [Comparación de la piedra trasera](CUENCO_PIEDRA_POSTERIOR_COMPARATIVA.jpg). Pasadas separadas de perfil, cara alta y apoyo. Se conserva la prueba en la base de trabajo, pero los planos y el peso aún requieren revisión.
 - **Piedra delantera.** [Luz ramificada](PIEDRA_LUZ_RAMIFICADA_COMPARATIVA.jpg) · [Grano](PIEDRA_GRANO_COMPARATIVA.jpg). Los claros separan caras sin líneas. La rama hacia la izquierda sirve de guía, no de diagnóstico aprobado; siguen importando la forma poco puntiaguda y el contacto corto.
-- **Gravilla, polvo y escala.** [Pedregal](PEDREGAL_COMPARATIVA.jpg). Primeras agrupaciones y sombras separadas del paño. Falta que los tamaños y huecos cambien con la profundidad y que el suelo no parezca una dispersión uniforme. No hay un control reciente aislado del polvo.
+- **Gravilla, polvo y escala.** [Primer pedregal](PEDREGAL_COMPARATIVA.jpg). En el original, piedras grandes aisladas sobre un suelo continuo de partículas y pequeños huecos. A prueba grupos sobre un lecho leve de polvo; B conserva centros y tamaños e incorpora caras y sombras cortas de apoyo. Cambiaron 6.888 píxeles en A y 9.148 en B; el alfa de manta, pie y piedra principal excluyó esas zonas. El claro del lateral no se elimina. No se usaron píxeles del original para pintar.
+
+[![Original, antes y variantes de la gravilla](GRAVILLA_CARAS_APOYO_COMPARATIVA.jpg)](GRAVILLA_CARAS_APOYO_COMPARATIVA.jpg)
+
+**Dictamen:** B apoya algunos grupos en el recorte, pero la transición al blanco sigue brusca y no tiene presencia a escala de escena. PG1 y PG2 quedan en **1/4**; no se integra. [Código](prueba_gravilla_apoyo.py).
 
 </details>
 
