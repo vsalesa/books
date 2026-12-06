@@ -17,4 +17,4 @@
 - **P4-montaje · pendiente** (después de P3-proporciones). Montaje identificado como prueba. Reemplazar solo las capas estudiadas y ajustar apoyo y oclusión. Mantener el original.
 - **P5-lectura · pendiente** (después de P4-montaje). Comparativa de conjunto. Se entiende la escena en miniatura y se distinguen materiales de cerca.
 
-La siguiente pasada es **solo proporciones**. No ensamblar hasta verificar esa miniatura. Queda para Víctor elegir una escena nueva cuando considere que el estudio ya basta. [Reglas y plan como datos](cuenco.json).
+Orden actualizado por Víctor: **elevar cuenco, revisar pie, cotejar proporciones y solo después montar**. La cuerda se conserva. [Nuevo cuenco aislado](../../CUENCO_VOLCADO_ESTUDIO.jpg): comprobado su volumen y apoyo, aún no igualado el acabado del cordel. Queda para Víctor elegir una escena nueva cuando considere que el estudio ya basta. [Reglas y plan como datos](cuenco.json).

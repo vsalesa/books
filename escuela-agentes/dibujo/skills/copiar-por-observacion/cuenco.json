@@ -40,6 +40,14 @@
       "comprobacion": "No aparece doble sombra ni hueco bajo la suela; la sombra cae en manta o cuenco según el tramo.",
       "estado": "hipótesis",
       "alcance": "Montaje pendiente."
+    },
+    {
+      "id": "R5-cuenco",
+      "observacion": "Las vetas periódicas sellaban el volumen como un estampado; el cuenco se apoya en una elipse.",
+      "accion": "Resolver la proyección y la sombra en contacto primero; dibujar vetas discontinuas orientadas de modo distinto en el casco y en el pie.",
+      "comprobacion": "Borde apoyado, luz legible y madera no repetitiva a dos escalas.",
+      "estado": "probada en este ejercicio",
+      "alcance": "Nuevo cuenco aislado; acabado todavía por debajo del cordel."
     }
   ],
   "plan": [
@@ -62,9 +70,29 @@
       "regla": "R3-cordel"
     },
     {
-      "id": "P3-proporciones",
+      "id": "P2b-cuenco",
       "depende_de": [
         "P2-cordel"
+      ],
+      "salida": "Cuenco volcado, capa y sombra independientes",
+      "estado": "hecho",
+      "criterio": "Volumen y apoyo verificables; no equivale a aprobación de acabado.",
+      "regla": "R5-cuenco"
+    },
+    {
+      "id": "P2c-pie",
+      "depende_de": [
+        "P2b-cuenco"
+      ],
+      "salida": "Segunda práctica del pie",
+      "estado": "pendiente",
+      "criterio": "Alinear calado de dedos y cuero a la escala del encuadre.",
+      "regla": "R2-pie"
+    },
+    {
+      "id": "P3-proporciones",
+      "depende_de": [
+        "P2c-pie"
       ],
       "salida": "Miniatura de siluetas y guía de relaciones",
       "estado": "pendiente",
