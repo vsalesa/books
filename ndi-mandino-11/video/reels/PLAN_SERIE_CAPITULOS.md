@@ -14,7 +14,7 @@
 | C06 | El día que nos queda | Mara abre la bolsa; Elian mira las monedas y sostiene el pellejo de agua. | [Capítulo íntegro, 17:09, 103 imágenes únicas, controles y proyecto](c06-completo/master/README.md). |
 | C07 | Una palabra de más | Mara recoge el cesto; Elian inicia un paso que no termina. | [Capítulo íntegro, 9:06, 52 imágenes únicas, controles y proyecto](c07-completo/master/README.md). |
 | C08 | La demostración del siglo | Prueba del cuenco y la huella; Mara señala y Elian le cede el mérito. | [Capítulo íntegro, 7:59, 53 imágenes únicas, controles y proyecto](c08-completo/master/README.md). |
-| C09 | Volver a hablar | Mara decide si sostiene el cuenco; la tablilla queda entre los dos. | Escaleta de 80 planos ajustada a la pista; ilustraciones pendientes. |
+| C09 | Volver a hablar | Mara decide si sostiene el cuenco; la tablilla queda entre los dos. | Escaleta de 80 planos ajustada a la pista; [4 originales preparados](c09-completo/preproduccion/README.md), sin vídeo. |
 | C10 | El dibujo que todos entendían | La moneda rueda hasta la rodilla y Elian la devuelve con el dedo. | Escaleta de 52 planos ajustada a la pista; ilustraciones pendientes. |
 | C11 | Antes de que cierre la feria | Daro marca el reverso; Elian deja el mapa sin dibujar el tramo desconocido. | Escaleta de 47 planos ajustada a la pista; ilustraciones pendientes. |
 | C12 | El primer paso | Cruce de la primera mula y señal de mano de Elian tras el toque de Mara. | Escaleta de 42 planos ajustada a la pista; ilustraciones pendientes. |
