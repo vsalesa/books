@@ -29,6 +29,12 @@ Start with the intact reference to establish light, gesture and focus. Then make
 | Facial shadows | Dark outlines around nose and jaw; equal soft smudges on both cheeks. | Inspect nose and cheek in one crop. Distinguish form shadow from cast shadow; edge quality changes with contact and distance. Light direction still reads at thumbnail size. |
 | Expression lines | Wrinkles added everywhere to signal detail. | Inspect eyelid, brow and mouth corner in context. Place a short compression fold where the gesture pushes the skin; let it fade where the skin stretches. Use age-appropriate restraint for children. |
 
+### Shrink the region: perspective, form, shadows, surface
+
+Use nested crops: scene → element → one join, plane or mark. Pick the smallest crop that still shows a nearby plane, an anchor or the receiving surface. If the crop removes the relation needed to answer the question, widen it. Compare projected width perpendicular to the local axis against a shared visible anchor, not raw pixels from unmatched views. Solve placement, scale, foreshortening and overlaps first. Turn off grain, construct the planes and fix roots and supports.
+
+Distinguish form shadow from tight contact and directional cast shadow. Toe gaps are not equally dark or continuous; lose the seam where the digits join. A stone needs differently lit facets and localized support; gravel needs short shadows that vary with size, relief and depth, not equal dots. Cloth lifts and presses into the ground; fringe strands overlap or lift individually. Roughness follows material and form: clusters of chips/pores in stone, tension wrinkles and worn edges in leather, layered construction and localized wear in soles, weave turning/compressing in cloth, grain changing around wood. Keep some hard and some lost edges. Surface detail must still read as material, not noise, at output size.
+
 Check **detail off → 100% inspection → output size**. If form fails with detail off, fix construction. If a mark explains no visible feature at 100%, remove it. If the scene or expression is lost after reduction, soften or simplify the mark. Tested here on leather; the portrait examples are instructions to test, not verified transfer.
 
 ## Tools and parameters
