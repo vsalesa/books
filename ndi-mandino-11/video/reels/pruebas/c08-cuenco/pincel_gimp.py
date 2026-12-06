@@ -5,7 +5,10 @@ from gi.repository import Gimp, Gegl, Gio
 W,H=820,1000
 img=Gimp.Image.new(W,H,Gimp.ImageBaseType.RGB)
 nr=random.Random(107)
-def col(c): return Gegl.Color.new(c)
+def col(c):
+    rgb=[int(c[i:i+2],16) for i in (1,3,5)]
+    l=sum(x*w for x,w in zip(rgb,(.2126,.7152,.0722)))
+    return Gegl.Color.new("#"+"".join(f"{round(l+(x-l)*.32):02x}" for x in rgb))
 def layer(n):
     l=Gimp.Layer.new(img,n,W,H,Gimp.ImageType.RGBA_IMAGE,100,Gimp.LayerMode.NORMAL)
     img.insert_layer(l,None,0)
@@ -22,8 +25,8 @@ count=0
 def stroke(l,points,color="#4b4137",size=2,opacity=70,hard=55):
     global count
     Gimp.context_set_foreground(col(color))
-    Gimp.context_set_brush_size(size)
-    Gimp.context_set_brush_hardness(hard)
+    assert Gimp.context_set_brush_size(max(1.,size))
+    assert Gimp.context_set_brush_hardness(hard/100.)
     Gimp.context_set_opacity(opacity)
     flat=[float(v) for t in points for v in t]
     assert Gimp.paintbrush_default(l,flat), "falló una pincelada"
