@@ -100,3 +100,7 @@ Conseguir una recreación reconocible y fiel al original **en este estudio**, no
 [Tablero permanente de progreso](TABLERO_DE_PROGRESO.md). Después de la siguiente prueba, actualizar la fila cotejada, su evidencia y foco; no subir la nota sin superar su criterio visual.
 
 **Avisos de avance:** enviar solo un aviso breve con enlace al tablero cuando una mejora visual verificada, un criterio cerrado o una subida de nota queden guardados en GitHub. No enviar imágenes ni adelantos al chat. Las pruebas descartadas o las revisiones sin avance se anotan en el ejemplo, sin aviso.
+
+### Rotar sin perder el hilo
+
+Si dos enfoques causales de una zona no pasan, anotar el fallo, la evidencia y qué queda pendiente, y pasar a una zona que no dependa de esa corrección. Reabrir la anterior cuando haya una hipótesis distinta; no esperar confirmación para ensayar los frentes independientes. No convertir una prueba descartada en una subida de nota. El tablero conserva el próximo foco y la última comparativa de dibujo junto al SVG de métricas. Cambiar solo el enlace visible al último ensayo; Git y las fichas conservan las pruebas anteriores.

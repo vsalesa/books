@@ -17,9 +17,17 @@
 
 **42 detalles registrados · 1 con correspondencia suficiente · 40 necesitan trabajo · 1 por puntuar.** No saco una nota media: el sepia no compensa un dedo que no apoya o una boca de cuenco mal resuelta.
 
-**En foco:** dedo gordo y segundo, ambos en **1/4**. [Reconstruí los dos perfiles y el cuero entre ambos](DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg). La separación se lee en el recorte, pero las puntas aún parecen lisas y no pasan en conjunto. Siguiente control: distinguir los planos de la falange y fundir su unión con el empeine antes de añadir uñas o grano.
+**En foco:** cara frontal del canto del cuenco, C2a **2/4**. El plano ya se separa mejor del disco en el recorte, pero aún no se acredita el espesor. La unión de los dedos queda pendiente en 1/4; cambia el frente, no la nota.
 
 [Mapa de recortes comparados](MAPA_MICROESCENA_COMPARADO.jpg) · [Plan de despiece completo](PLAN_DESPIECE_MINUCIOSO_CUENCO.md)
+
+## Última evolución del dibujo
+
+**C2a · disco y cara frontal del canto.** Aclara la separación de planos en el recorte; todavía no valida el espesor ni cambia la nota. La imagen muestra el original, el antes y las dos variantes, no una versión incorporada al montaje.
+
+[![Original, antes y variantes del canto del cuenco](CUENCO_CANTO_C2A_COMPARATIVA.jpg)](CUENCO_CANTO_C2A_COMPARATIVA.jpg)
+
+[Evaluación y prueba reproducible](PLAN_CANTO_C2A.md).
 
 ## Cuenco
 
@@ -28,7 +36,7 @@
 | C1a | Disco: silueta y elipse | 2/4 | [observado](PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Aplanar el arco del fondo y comprobar la elipse contra el canto. |
 | C1b | Disco: anillos y veta superior | 1/4 | [observado](PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Separar anillos rotos de veta que cruza el plano; no usar la veta del costado. |
 | C1c | Disco: muescas del borde | 1/4 | [observado](PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Marcar solo las roturas visibles y su efecto sobre la luz del filo. |
-| C2a | Canto: espesor y cara frontal | 2/4 | [observado](PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Cotejar el espesor de la cara frontal sin cuerda nueva ni veta. |
+| C2a | Canto: espesor y cara frontal | 2/4 | [ensayado sin promoción](PLAN_CANTO_C2A.md) · [A/B](CUENCO_CANTO_C2A_COMPARATIVA.jpg) | Ajustar el espesor visible sin dibujar otro filo ni tocar la cuerda. |
 | C2b | Sombra de la cuerda en el cuello | 2/4 | [ensayado](PLAN_CIERRE_CUERDA_Y_PIE.md) | Oscuridad corta en contacto; no envolver todo el cuello. |
 | C3a | Hombro izquierdo: forma y sombra | 2/4 | [ensayado](PLAN_CUENCO_SOMBRA_APOYO.md) | Oscurecer la cara lateral con transición, sin cubrir la madera. |
 | C3b | Veta izquierda: dirección y grano | 2/4 | [ensayado](PLAN_MATERIA_CUENCO_Y_MANTA.md) | Quitar periodicidad, introducir bifurcaciones y cambios de grosor. |
