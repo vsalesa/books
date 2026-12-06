@@ -15,3 +15,5 @@ Para regenerar: en un directorio escribible, instala las dependencias citadas y 
 - [Receta de generación local sin cuota](generar_local.sh): dos pasadas con Stable Diffusion 1.5, una desde texto y otra a partir del cuenco original dibujado en la primera prueba nativa de GIMP. La referencia de estilo no se usa como entrada ni se calca. Los pesos públicos no se incluyen en el repositorio. La receta no es certificación de que el modelo, su salida o el acabado ya hayan superado la prueba.
 
 **Criterio visual antes de tocar el vídeo:** cotejar [la referencia generada](../../../../ilustraciones/C08_CUENCO_PRUEBA_V1.png) por trama del grafito, separación de materiales (madera, cordel, manta, piedra), sombra de contacto y plausibilidad del vuelco. Esa prueba de referencia no está aprobada para insertarse en el libro. Como controles de familia, usar las láminas de [grafito y aguada ya aceptadas](../../../../ilustraciones/INVENTARIO.md). Nada de este directorio se considera arte final de C08.
+
+[Aprendizajes observados y criterios de aceptación](APRENDIZAJES.md).

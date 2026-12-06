@@ -21,3 +21,7 @@
 2. Mantener el original al rehacer o recortar un archivo utilizado. Identificar dónde se usa y si está pendiente, elegido o aprobado.
 3. Volver a leer el archivo desde GitHub y verificar el binario por identificador o hash cuando corresponda. Enlazar archivo y decisión desde [seguimiento](../SEGUIMIENTO.md) o desde la ficha de arte, sin depender de un adjunto temporal.
 4. Si el guardado falla, no contar el archivo como archivado. Recuperar o resolver el fallo antes de entregar un enlace como definitivo.
+
+## Referencia para nuevas pruebas de dibujo y animación
+
+Para comparar flujo por capas, pincel nativo o generación local con el grafito y aguada del libro, consultar los [aprendizajes de la prueba del cuenco](../video/reels/pruebas/c08-cuenco/APRENDIZAJES.md). Es una referencia de método, no una aprobación de arte.
