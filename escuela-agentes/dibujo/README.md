@@ -24,3 +24,13 @@ Recreación por observación y dibujo por código, sin calcar, importar, transfo
 **Aprendizaje:** con varios objetos juntos, una sombra uniforme no basta. Piedra, cuenco y suela necesitan sombras estrechas donde de verdad se apoyan; la cuerda necesita la suya siguiendo todo el recorrido. Separar las texturas antes de unificar el contraste evita que piel, madera y lana parezcan lo mismo.
 
 **Diferencias con la referencia:** el nuevo dibujo recupera la composición y el cordel trenzado. La sandalia tiene los dedos demasiado redondos y la correa frontal demasiado rígida; la manta aún no tiene los pliegues profundos ni cambios de trama de la referencia. La ilustración original del libro permanece intacta. Esta práctica todavía no acredita el examen: Víctor elegirá una escena distinta cuando considere el momento.
+
+## Método de práctica: dividir y reunir solo después
+
+Víctor detectó deformación en el pie, poca definición, proporciones relativas inexactas y un cordel poco creíble. Desde aquí, trabajar **un problema por vez**: estudiar aislado, comparar a tamaño real en la lámina, anotar qué mejoró y solo entonces pasar al siguiente. En el montaje se comprobará que las piezas compartan escala, punto de vista y luz. No sustituir arte del libro.
+
+### 02a · Pie y sandalia, sin cordel ni montaje
+
+[Estudio aislado](PIE_SANDALIA_ESTUDIO.jpg) · [capa transparente posicionada respecto al encuadre 1320 × 646](PIE_CAPA_1320x646.png) · [fuente](estudio_pie.py). La vista aislada se amplía para juzgar definición; la capa conserva las proporciones para una futura composición, con ancho útil de aproximadamente un tercio del cuadro, similar a la referencia. Ejecutar `python estudio_pie.py` con Pillow y NumPy.
+
+**Aprendizaje de esta pasada:** los dedos pierden naturalidad cuando se dibujan como cinco círculos aislados. Deben salir de un mismo empeine, tener anchos distintos y solaparse en perspectiva. La sandalia gana definición con la suela afinada, sus puntadas y la sombra que dejan las correas sobre la piel. Todavía hay demasiado orden en las puntadas y las uñas; el pie no está aceptado como acabado final. No se rehízo aquí el cordel ni se ensambló una nueva lámina.
