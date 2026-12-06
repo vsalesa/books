@@ -1,3 +1,9 @@
+## C08 · vídeo completo de «La demostración del siglo»
+
+- [Máster reproducible, Blender y control](video/reels/c08-completo/master/README.md). 7:59, 1080 × 1920, 24 fps, 53 originales distintos, subtítulos y la pista H continua de Santa. 3 bloques y exportación completa decodificados; 11 cotejos de sincronía.
+- [MP4 ligero](video/reels/c08-completo/C08_REEL_COMPLETO_DESCARGA.mp4) para móvil. [Máster 1080p en la Release canónica](https://github.com/vsalesa/books/releases/download/elian-video-masters/C08_MASTER_1080P_SANTA_A.mp4) una vez comprobado el archivo de la Release. Las fuentes y el proyecto Blender quedan en sus rutas canónicas.
+- C09 («Volver a hablar») tiene una escaleta y un guion audiovisual de 80 planos, no un vídeo publicado. No cambian el manuscrito, el PDF ni las pistas del audiolibro.
+
 ## Serie ilustrada · preparación de C08–C15
 
 - C01–C07 entregados. [Escaleta y puntos de control de los ocho capítulos restantes](video/reels/PLAN_SERIE_CAPITULOS.md#preparación-verificada-de-c08c15--6-de-diciembre): 525 planos definidos sobre la narración Santa H.

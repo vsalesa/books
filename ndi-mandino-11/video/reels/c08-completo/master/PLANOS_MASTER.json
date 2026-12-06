@@ -1,0 +1,373 @@
+[
+  {
+    "key": "la-cuesta-ladeada",
+    "start_frame": 0,
+    "frames": 305,
+    "description": "Título: sendero se tuerce de costado desde el brocal, dos mulas en diagonal cuesta abajo, fresco ocre.",
+    "sha256": "164a6995ca86218e8f07c37ac7070b6f07ab50cfb9d978b51676fc39fc0d804a"
+  },
+  {
+    "key": "hombro-mas-alto",
+    "start_frame": 305,
+    "frames": 251,
+    "description": "Daro de espaldas camina con desnivel lateral, Elian observa desde el borde. No agua delante.",
+    "sha256": "a0e733a923884840c059f4856526b6fc3839df8f7ddcfd2f4d0487288614390e"
+  },
+  {
+    "key": "toc-del-mimbre",
+    "start_frame": 556,
+    "frames": 187,
+    "description": "Único cesto lateral de la primera mula oscilando, jarra aún no se ve.",
+    "sha256": "ddc582f86e3ec81ed19c9bd49c79b56f873ef1d5b6a5b231d95a7b5cad08a6ae"
+  },
+  {
+    "key": "mano-en-el-ramal",
+    "start_frame": 743,
+    "frames": 271,
+    "description": "Salma se acerca por el frente y sujeta ramal entre los dedos, Daro se acerca al cesto.",
+    "sha256": "d28f8be093f688fce1a7a5f9b8055db3592e837b06b9503ab3f08dd022f2e5a3"
+  },
+  {
+    "key": "se-ha-corrido",
+    "start_frame": 1014,
+    "frames": 138,
+    "description": "Daro abre el cesto con ambas manos. Pide la manta pequeña. Mira el relleno, no grieta.",
+    "sha256": "20671b943708eee231678b03931d5d45c7448600d3e0bcffd2158f2fb1799372"
+  },
+  {
+    "key": "asa-a-un-dedo",
+    "start_frame": 1152,
+    "frames": 289,
+    "description": "Detalle de asa de jarra a un dedo de mimbre. Un doblez la separa, no romper.",
+    "sha256": "71dc0a46ebea3842ad548b98a60384e01fd7635da91ecda988544bd30804b32f"
+  },
+  {
+    "key": "sujetarla-por-el-cuello",
+    "start_frame": 1441,
+    "frames": 150,
+    "description": "Elian intenta mostrar idea con manos a altura de cuello de la jarra sin tocar la carga.",
+    "sha256": "2519a709fdf0a720e0297043cd3c1ee7b9e22f71ff77179d2f68d10dde441bdc"
+  },
+  {
+    "key": "hebra-en-el-nudillo",
+    "start_frame": 1591,
+    "frames": 199,
+    "description": "La mano de Daro sale con una hebra visible y deja espacio al niño.",
+    "sha256": "951a97e1d5ed8bb3753b848b6189219906f1cd5abce3521c3c1824ed3aec00e0"
+  },
+  {
+    "key": "dos-piedras-lisas",
+    "start_frame": 1790,
+    "frames": 239,
+    "description": "Elian localiza dos piedras casi iguales, con una cara lisa cada una, a ras de suelo en claro llano.",
+    "sha256": "bd37b691ff7b1fba5d23e3dd7e56cdd536e278eb587f1a9d5e3385b4a860835d"
+  },
+  {
+    "key": "un-lazo-en-el-centro",
+    "start_frame": 2029,
+    "frames": 205,
+    "description": "Boceto mental, el niño imagina cordel tendido entre esas dos piedras y un lazo a altura de cuello.",
+    "sha256": "7e87bb35d335db47e8db870279d5070b88a37728c84653566e3901a266a301ea"
+  },
+  {
+    "key": "sitio-lejos-de-las-patas",
+    "start_frame": 2234,
+    "frames": 241,
+    "description": "Salma señala otra zona del camino, mulas lejos y sin moverse atrás.",
+    "sha256": "a8bea3ae2951e86b18e0d13f36a821b57d5d1e6e11ac4b75879e94fc7d75d0f0"
+  },
+  {
+    "key": "cuenco-vacio-de-madera",
+    "start_frame": 2475,
+    "frames": 195,
+    "description": "Ante mano de Salma, cuenco de aguada, vacío y con pie estrecho. Nada de loza.",
+    "sha256": "eb7cb07b8cbf1ac6545e5cc63510d668e69af4e17537f4cca332dfdb22ab7f4e"
+  },
+  {
+    "key": "las-lleva-al-otro-lado",
+    "start_frame": 2670,
+    "frames": 191,
+    "description": "Elian cruza con dos piedras y manta junto al claro, ya sin patas al alcance.",
+    "sha256": "9c2ecbb1bccb0a6f823ad47b12508787c4a51efcc6392a8e29ec16147bd62aaf"
+  },
+  {
+    "key": "polvo-en-las-rodillas",
+    "start_frame": 2861,
+    "frames": 233,
+    "description": "Mara se sacude el polvo, pone cesto de tablillas cerca. Él ve el gesto pero no invita a mirar.",
+    "sha256": "e8e18cfacba093ab26908b0824421025c976985d12f4999161d0cf5bfd814ad0"
+  },
+  {
+    "key": "dos-extremos-del-cordel",
+    "start_frame": 3094,
+    "frames": 206,
+    "description": "Desde arriba, pie de cuenco dentro del lazo, extremos del cordel bajos, una piedra por cada extremo.",
+    "sha256": "625bf4a967e81840e194dfd7536a86682a35f098005109306f82638ac234f0ef"
+  },
+  {
+    "key": "una-punta-de-la-manta",
+    "start_frame": 3300,
+    "frames": 252,
+    "description": "Elian dobla solo una esquina, levantada como pequeña rampa. Los tres objetos están sobre lana.",
+    "sha256": "65e5948dd4c7d24c8a399848760c6324d06a4525497aa85320a4e7c49c225307"
+  },
+  {
+    "key": "cuenco-contra-la-tension",
+    "start_frame": 3552,
+    "frames": 138,
+    "description": "El cuenco resbala unos centímetros hacia abajo, cordel tira y brevemente lo para. Anclajes quietos.",
+    "sha256": "9640b1fc4863c22d0d515d55024a3b86ed05014febacb508b5e2229e8666566c"
+  },
+  {
+    "key": "busca-la-cara-de-daro",
+    "start_frame": 3690,
+    "frames": 163,
+    "description": "Elian alza los ojos con esperanza; Daro solo observa.",
+    "sha256": "68f0ee7bef8a4be2e707ef5a134e9aa8129a85e3e9147203faba1387c823668d"
+  },
+  {
+    "key": "rueda-la-primera",
+    "start_frame": 3853,
+    "frames": 142,
+    "description": "Cae una piedra lisa; cordel tenso hace deslizar la segunda. Cambiar postura, no esconder el mecanismo.",
+    "sha256": "65141e467d6a1bd50c9a444d993698461b04df6bbd5a4bd5b406e4340a523cac"
+  },
+  {
+    "key": "sale-boca-abajo",
+    "start_frame": 3995,
+    "frames": 103,
+    "description": "Cuenco gira al salir de la manta, mismo lazo queda en pie. No efecto explosivo.",
+    "sha256": "69354e0ef7fd88918cd30f615b2b9679bf0aac077a6ba7c040ef8671e3d49ed5"
+  },
+  {
+    "key": "se-para-en-sandalia",
+    "start_frame": 4098,
+    "frames": 287,
+    "description": "Corte a la punta de sandalia donde queda invertido, con brizna pegada y mota de polvo.",
+    "sha256": "41d3c4724300d695408fd1791e9dac55e3d20e754b54637746e53641c13b538f"
+  },
+  {
+    "key": "brizna-colgando",
+    "start_frame": 4385,
+    "frames": 126,
+    "description": "Elian levanta cuenco de madera boca abajo; pequeño tallo cuelga del borde.",
+    "sha256": "5a07b905f69421ec49a44486013f736acbfb07ff2c713e4031edc31e59b4d915"
+  },
+  {
+    "key": "casi-y-dos-piedras",
+    "start_frame": 4511,
+    "frames": 277,
+    "description": "Niño se corrige con humor pequeño. No triunfo ni llanto.",
+    "sha256": "f0d03c09e5b7c618735873184894f7574ce8e1f3d23b88702be9f4dad30397ac"
+  },
+  {
+    "key": "se-sienta-daro",
+    "start_frame": 4788,
+    "frames": 285,
+    "description": "Daro no se burla, se sienta junto al niño; él aparta una de las dos piedras y dobla un borde.",
+    "sha256": "1a73747293b60396438130b9cba45c8f8528b77de8fedff6174a8ee92a082bdf"
+  },
+  {
+    "key": "los-dos-ante-el-cuenco",
+    "start_frame": 5073,
+    "frames": 273,
+    "description": "Se quedan mirando el cuenco, corte más bajo, obra de madera en primer plano.",
+    "sha256": "56fb9f5164143863650c6a8924883c9c2436cc87e64d4940b95bfa3afc47eac5"
+  },
+  {
+    "key": "debajo-de-un-banco",
+    "start_frame": 5346,
+    "frames": 203,
+    "description": "Recuerdo imaginado de puerto, juego entre Mara y Elian como niños; no es la prueba actual.",
+    "sha256": "9ffeafbac39228a88261f876cd8364e495d148addc88ca649380cf3d579cee17"
+  },
+  {
+    "key": "mara-senala-la-huella",
+    "start_frame": 5549,
+    "frames": 275,
+    "description": "Antes de marchar con su cesto, Mara señala un punto de la manta, no se lo explica todo.",
+    "sha256": "bd11d10a13545aebd53cec5c644cbde42e9c2880931e541683fca49069a47cf1"
+  },
+  {
+    "key": "dos-surcos-y-una-huella",
+    "start_frame": 5824,
+    "frames": 262,
+    "description": "Dos surcos finos de cuerda y una huella redonda completa del pie, dibujo close frontal de la lana.",
+    "sha256": "4b325cd0a403a885b2efce952fd004529df229e5037574afc31529459a7e1b93"
+  },
+  {
+    "key": "antes-de-que-tire-el-lazo",
+    "start_frame": 6086,
+    "frames": 200,
+    "description": "Elian sigue con la uña qué dirección tomó el pie ANTES de tensarse la cuerda; no mueve cuenco aún.",
+    "sha256": "0e858f7e97bf8677bfa8023ed042a11a03a446f7434f96db5f24973f80b7f095"
+  },
+  {
+    "key": "trapo-enrollado-al-pie",
+    "start_frame": 6286,
+    "frames": 280,
+    "description": "Vuelve a colocar las dos piedras y el cordel intacto. Introduce trapo al lado del pie, no en cuello.",
+    "sha256": "8302a7e5f7cd25d31a651ecc0a824eeec94e0da905e50c1a8db4748c6e399d6d"
+  },
+  {
+    "key": "se-apoya-no-se-vuelca",
+    "start_frame": 6566,
+    "frames": 120,
+    "description": "Mismo cuenco pero nuevo dibujo: ladeado solo un poco y el pie queda trabado contra el trapo.",
+    "sha256": "3c30ea261d8933d52a4c537b3ff7513d3b452f511c7e077d1396c7cbf35ad6ef"
+  },
+  {
+    "key": "piedra-se-mueve-cuenco-no",
+    "start_frame": 6686,
+    "frames": 215,
+    "description": "Sube un poco más la pendiente. Una piedra se mueve con peso; el cuenco queda.",
+    "sha256": "988937c75fef550ae5f480bb66cbcdadf9625842e1b0cdb653ad397099613934"
+  },
+  {
+    "key": "la-carga-abierta",
+    "start_frame": 6901,
+    "frames": 189,
+    "description": "De vuelta a la primera mula sobre llano, cesto abierto y jarra entera, Daro llama con mano baja.",
+    "sha256": "bad9a978cc65d99118533d8a6aeed6e78447f253315288b2b74b14f336ec428e"
+  },
+  {
+    "key": "hueco-mas-abajo",
+    "start_frame": 7090,
+    "frames": 173,
+    "description": "Daro saca el relleno que subió; se distingue el hueco junto al pie de la jarra real.",
+    "sha256": "d1024906ba715aae87b2f5aab50f457a0f5d6f93391e518d7117adc2775428db"
+  },
+  {
+    "key": "apunta-cerca-del-fondo",
+    "start_frame": 7263,
+    "frames": 106,
+    "description": "Elian señala la base desde el borde, no está a altura del cuello.",
+    "sha256": "dd8a8a3449bac2b0a41f1bc7f21200afbbfec10a8e7af9ac5a07d32745f7dcc6"
+  },
+  {
+    "key": "ajusta-el-doblez",
+    "start_frame": 7369,
+    "frames": 219,
+    "description": "Daro presiona tira de manta seca junto a pie en cesto; palpa al otro lado.",
+    "sha256": "60d73ca09b084547b65195c38e4db64a89890a173a546634f89bd3c51cd79e4d"
+  },
+  {
+    "key": "traslado-del-bulto",
+    "start_frame": 7588,
+    "frames": 151,
+    "description": "Salma entrega a Daro bulto de tela, segunda mula al fondo donde iba por fuera del costal.",
+    "sha256": "b30d0c91a8236f97fa48a33c5e55b7abedca12ee735bb516080386263f9ef918"
+  },
+  {
+    "key": "nudo-hacia-fuera",
+    "start_frame": 7739,
+    "frames": 180,
+    "description": "Bulto encima de manta con único nudo doble a la vista. Cesto sigue abierto.",
+    "sha256": "f220a7181590d9b6187dc1a1efec9a542795cccd09c6315d28dfb88e2284c984"
+  },
+  {
+    "key": "polvo-en-el-cordel",
+    "start_frame": 7919,
+    "frames": 187,
+    "description": "Recoge el cordel y ve adherida la tierra de la cuesta. Las piedras quedan juntas.",
+    "sha256": "41d8278bded2e8e996d892b91ce49aa892fb101fe50353760daa7cec5439abd1"
+  },
+  {
+    "key": "el-pie-bien-calzado",
+    "start_frame": 8106,
+    "frames": 293,
+    "description": "Elian en voz alta. Daro le alcanza sobrante de manta, no le da jarra.",
+    "sha256": "30072be1ba39a5b333b6e2ffc5144f7c9dfc2b1d7f836b55ef0d5f7789348211"
+  },
+  {
+    "key": "no-era-el-cordel",
+    "start_frame": 8399,
+    "frames": 155,
+    "description": "Daro pregunta cómo se dio cuenta, sin reprochar. Salma al fondo con las dos mulas.",
+    "sha256": "64b588cfb8ea82034f80f45c02ed546c6440089bef4385626883607b3cd76dd3"
+  },
+  {
+    "key": "deja-un-hueco-para-decirlo",
+    "start_frame": 8554,
+    "frames": 246,
+    "description": "Elian habla de la marca, Daro espera; Mara al alcance de la voz.",
+    "sha256": "16a254de45e41c02cbc6f4c7a7c573b45882a0e5a0d3f57e9e25b6cdff5fb801"
+  },
+  {
+    "key": "mara-podia-oirlo",
+    "start_frame": 8800,
+    "frames": 185,
+    "description": "Desde el lugar de Elian se ve a Mara de espaldas en luz de camino, mirando su cesto.",
+    "sha256": "a421d6380ba1567a650fc34e8f09339388bcc32847dce995646aee22d47d0355"
+  },
+  {
+    "key": "me-lo-enseno-mara",
+    "start_frame": 8985,
+    "frames": 226,
+    "description": "Un plano breve de Elian diciendo el nombre con dificultad; no sonrisa de triunfo ni charla añadida.",
+    "sha256": "d856faeef5c1d313a6c71812a17bb80235ce8917c7efcbd640654780d5f71b39"
+  },
+  {
+    "key": "las-piedras-iban-con-el",
+    "start_frame": 9211,
+    "frames": 332,
+    "description": "Mara explica con mano que las piedras siguieron al cuenco, no viceversa; Daro se gira a escuchar.",
+    "sha256": "11c1240abf02d670abf6f0ef36d07db1885c84877205f483cc6aa95654dc30b1"
+  },
+  {
+    "key": "la-ronda-de-la-huella",
+    "start_frame": 9543,
+    "frames": 271,
+    "description": "Mara y Daro observan la huella redonda de espaldas a Elian; manta en sitio apartado.",
+    "sha256": "7100e1e646dd3d18102f905e7de3b302d70584bebe56f34d47f4bc08c48aeecc"
+  },
+  {
+    "key": "vuelve-a-bajar-el-cordel",
+    "start_frame": 9814,
+    "frames": 287,
+    "description": "Elian levanta el cordel para intervenir y lo baja; nadie se vuelve.",
+    "sha256": "10f3122811c1347e2bf9be0a0960f74c68f69937376337ec4858421a458c1d15"
+  },
+  {
+    "key": "se-hace-a-un-lado",
+    "start_frame": 10101,
+    "frames": 205,
+    "description": "Mara vuelve a por cesto y él le deja pasar. Distancia y tensión contenidas.",
+    "sha256": "9e61e6d1a8e9efb546a8545a05b8828dc0e31a61b0b6809696263623d410d679"
+  },
+  {
+    "key": "con-el-cuenco",
+    "start_frame": 10306,
+    "frames": 260,
+    "description": "Elian asiente despacio; pausa antes de responder, la niña agarra el asa hacia abajo.",
+    "sha256": "166b0186078841894de805ca2cb8e7f6e631e94ff2615ef6afd2e90eb839da97"
+  },
+  {
+    "key": "la-mula-espera-a-la-otra",
+    "start_frame": 10566,
+    "frames": 275,
+    "description": "Primera mula sobre parte firme, segunda se aproxima, Daro espera a un lado.",
+    "sha256": "6563278dd5128d127ac201430b1c26b2121f2fae3bc53706ef2a3eb764cac48a"
+  },
+  {
+    "key": "no-vino-aquel-toc",
+    "start_frame": 10841,
+    "frames": 196,
+    "description": "Elian camina al lado de Salma, ve cesto sin golpe. No se repite encuadre del toc.",
+    "sha256": "debe322b47ad099171a9a5af66a2e224dd33e7cdda2626a82e93c38118c441c8"
+  },
+  {
+    "key": "mara-unos-pasos-por-delante",
+    "start_frame": 11037,
+    "frames": 142,
+    "description": "Plano desde atrás de niña con cesta, no se vuelve; otros lejos sin que él llame.",
+    "sha256": "49881d53f7be15734c36bdc87bc5eabae392f1ac62485d20d38a651e2ee8205b"
+  },
+  {
+    "key": "cara-lisa-hacia-abajo",
+    "start_frame": 11179,
+    "frames": 330,
+    "description": "Cierre a la orilla del camino: manos del niño dejan dos piedras exactas cara lisa abajo, una después de otra.",
+    "sha256": "59b4f3e5a392bc21c49584a2a0f996ed47196d389470e1689134268e2c229395"
+  }
+]

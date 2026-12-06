@@ -1,0 +1,246 @@
+{
+  "lotes": [
+    {
+      "archivo": "laminas-01.zip",
+      "sha256": "1e5030018a5ba408354a8416ec65862906f4082a4446ca1b019aecc27e92ce2c",
+      "fuentes": [
+        {
+          "archivo": "la-cuesta-ladeada.png",
+          "sha256": "164a6995ca86218e8f07c37ac7070b6f07ab50cfb9d978b51676fc39fc0d804a"
+        },
+        {
+          "archivo": "hombro-mas-alto.png",
+          "sha256": "a0e733a923884840c059f4856526b6fc3839df8f7ddcfd2f4d0487288614390e"
+        },
+        {
+          "archivo": "toc-del-mimbre.png",
+          "sha256": "ddc582f86e3ec81ed19c9bd49c79b56f873ef1d5b6a5b231d95a7b5cad08a6ae"
+        },
+        {
+          "archivo": "mano-en-el-ramal.png",
+          "sha256": "d28f8be093f688fce1a7a5f9b8055db3592e837b06b9503ab3f08dd022f2e5a3"
+        },
+        {
+          "archivo": "se-ha-corrido.png",
+          "sha256": "20671b943708eee231678b03931d5d45c7448600d3e0bcffd2158f2fb1799372"
+        },
+        {
+          "archivo": "asa-a-un-dedo.png",
+          "sha256": "71dc0a46ebea3842ad548b98a60384e01fd7635da91ecda988544bd30804b32f"
+        },
+        {
+          "archivo": "sujetarla-por-el-cuello.png",
+          "sha256": "2519a709fdf0a720e0297043cd3c1ee7b9e22f71ff77179d2f68d10dde441bdc"
+        },
+        {
+          "archivo": "hebra-en-el-nudillo.png",
+          "sha256": "951a97e1d5ed8bb3753b848b6189219906f1cd5abce3521c3c1824ed3aec00e0"
+        },
+        {
+          "archivo": "dos-piedras-lisas.png",
+          "sha256": "bd37b691ff7b1fba5d23e3dd7e56cdd536e278eb587f1a9d5e3385b4a860835d"
+        },
+        {
+          "archivo": "un-lazo-en-el-centro.png",
+          "sha256": "7e87bb35d335db47e8db870279d5070b88a37728c84653566e3901a266a301ea"
+        },
+        {
+          "archivo": "sitio-lejos-de-las-patas.png",
+          "sha256": "a8bea3ae2951e86b18e0d13f36a821b57d5d1e6e11ac4b75879e94fc7d75d0f0"
+        },
+        {
+          "archivo": "cuenco-vacio-de-madera.png",
+          "sha256": "eb7cb07b8cbf1ac6545e5cc63510d668e69af4e17537f4cca332dfdb22ab7f4e"
+        },
+        {
+          "archivo": "las-lleva-al-otro-lado.png",
+          "sha256": "9c2ecbb1bccb0a6f823ad47b12508787c4a51efcc6392a8e29ec16147bd62aaf"
+        }
+      ]
+    },
+    {
+      "archivo": "laminas-02.zip",
+      "sha256": "1da88fb40f49e2370758c2cc180c6d48761ca897f0ae4c51b2978c86caab8aa4",
+      "fuentes": [
+        {
+          "archivo": "polvo-en-las-rodillas.png",
+          "sha256": "e8e18cfacba093ab26908b0824421025c976985d12f4999161d0cf5bfd814ad0"
+        },
+        {
+          "archivo": "dos-extremos-del-cordel.png",
+          "sha256": "625bf4a967e81840e194dfd7536a86682a35f098005109306f82638ac234f0ef"
+        },
+        {
+          "archivo": "una-punta-de-la-manta.png",
+          "sha256": "65e5948dd4c7d24c8a399848760c6324d06a4525497aa85320a4e7c49c225307"
+        },
+        {
+          "archivo": "cuenco-contra-la-tension.png",
+          "sha256": "9640b1fc4863c22d0d515d55024a3b86ed05014febacb508b5e2229e8666566c"
+        },
+        {
+          "archivo": "busca-la-cara-de-daro.png",
+          "sha256": "68f0ee7bef8a4be2e707ef5a134e9aa8129a85e3e9147203faba1387c823668d"
+        },
+        {
+          "archivo": "rueda-la-primera.png",
+          "sha256": "65141e467d6a1bd50c9a444d993698461b04df6bbd5a4bd5b406e4340a523cac"
+        },
+        {
+          "archivo": "sale-boca-abajo.png",
+          "sha256": "69354e0ef7fd88918cd30f615b2b9679bf0aac077a6ba7c040ef8671e3d49ed5"
+        },
+        {
+          "archivo": "se-para-en-sandalia.png",
+          "sha256": "41d3c4724300d695408fd1791e9dac55e3d20e754b54637746e53641c13b538f"
+        },
+        {
+          "archivo": "brizna-colgando.png",
+          "sha256": "5a07b905f69421ec49a44486013f736acbfb07ff2c713e4031edc31e59b4d915"
+        },
+        {
+          "archivo": "casi-y-dos-piedras.png",
+          "sha256": "f0d03c09e5b7c618735873184894f7574ce8e1f3d23b88702be9f4dad30397ac"
+        },
+        {
+          "archivo": "se-sienta-daro.png",
+          "sha256": "1a73747293b60396438130b9cba45c8f8528b77de8fedff6174a8ee92a082bdf"
+        },
+        {
+          "archivo": "los-dos-ante-el-cuenco.png",
+          "sha256": "56fb9f5164143863650c6a8924883c9c2436cc87e64d4940b95bfa3afc47eac5"
+        }
+      ]
+    },
+    {
+      "archivo": "laminas-03.zip",
+      "sha256": "5afa4c0f57c234a346cc345009c975132b85ca64dc9cd0c82ddc55effb025ec7",
+      "fuentes": [
+        {
+          "archivo": "debajo-de-un-banco.png",
+          "sha256": "9ffeafbac39228a88261f876cd8364e495d148addc88ca649380cf3d579cee17"
+        },
+        {
+          "archivo": "mara-senala-la-huella.png",
+          "sha256": "bd11d10a13545aebd53cec5c644cbde42e9c2880931e541683fca49069a47cf1"
+        },
+        {
+          "archivo": "dos-surcos-y-una-huella.png",
+          "sha256": "4b325cd0a403a885b2efce952fd004529df229e5037574afc31529459a7e1b93"
+        },
+        {
+          "archivo": "antes-de-que-tire-el-lazo.png",
+          "sha256": "0e858f7e97bf8677bfa8023ed042a11a03a446f7434f96db5f24973f80b7f095"
+        },
+        {
+          "archivo": "trapo-enrollado-al-pie.png",
+          "sha256": "8302a7e5f7cd25d31a651ecc0a824eeec94e0da905e50c1a8db4748c6e399d6d"
+        },
+        {
+          "archivo": "se-apoya-no-se-vuelca.png",
+          "sha256": "3c30ea261d8933d52a4c537b3ff7513d3b452f511c7e077d1396c7cbf35ad6ef"
+        },
+        {
+          "archivo": "piedra-se-mueve-cuenco-no.png",
+          "sha256": "988937c75fef550ae5f480bb66cbcdadf9625842e1b0cdb653ad397099613934"
+        },
+        {
+          "archivo": "la-carga-abierta.png",
+          "sha256": "bad9a978cc65d99118533d8a6aeed6e78447f253315288b2b74b14f336ec428e"
+        },
+        {
+          "archivo": "hueco-mas-abajo.png",
+          "sha256": "d1024906ba715aae87b2f5aab50f457a0f5d6f93391e518d7117adc2775428db"
+        },
+        {
+          "archivo": "apunta-cerca-del-fondo.png",
+          "sha256": "dd8a8a3449bac2b0a41f1bc7f21200afbbfec10a8e7af9ac5a07d32745f7dcc6"
+        },
+        {
+          "archivo": "ajusta-el-doblez.png",
+          "sha256": "60d73ca09b084547b65195c38e4db64a89890a173a546634f89bd3c51cd79e4d"
+        },
+        {
+          "archivo": "traslado-del-bulto.png",
+          "sha256": "b30d0c91a8236f97fa48a33c5e55b7abedca12ee735bb516080386263f9ef918"
+        }
+      ]
+    },
+    {
+      "archivo": "laminas-04.zip",
+      "sha256": "447a156485e4c74815257024178b60ae863bd0079daf3796a288894deb0745b9",
+      "fuentes": [
+        {
+          "archivo": "nudo-hacia-fuera.png",
+          "sha256": "f220a7181590d9b6187dc1a1efec9a542795cccd09c6315d28dfb88e2284c984"
+        },
+        {
+          "archivo": "polvo-en-el-cordel.png",
+          "sha256": "41d8278bded2e8e996d892b91ce49aa892fb101fe50353760daa7cec5439abd1"
+        },
+        {
+          "archivo": "el-pie-bien-calzado.png",
+          "sha256": "30072be1ba39a5b333b6e2ffc5144f7c9dfc2b1d7f836b55ef0d5f7789348211"
+        },
+        {
+          "archivo": "no-era-el-cordel.png",
+          "sha256": "64b588cfb8ea82034f80f45c02ed546c6440089bef4385626883607b3cd76dd3"
+        },
+        {
+          "archivo": "deja-un-hueco-para-decirlo.png",
+          "sha256": "16a254de45e41c02cbc6f4c7a7c573b45882a0e5a0d3f57e9e25b6cdff5fb801"
+        },
+        {
+          "archivo": "mara-podia-oirlo.png",
+          "sha256": "a421d6380ba1567a650fc34e8f09339388bcc32847dce995646aee22d47d0355"
+        },
+        {
+          "archivo": "me-lo-enseno-mara.png",
+          "sha256": "d856faeef5c1d313a6c71812a17bb80235ce8917c7efcbd640654780d5f71b39"
+        },
+        {
+          "archivo": "las-piedras-iban-con-el.png",
+          "sha256": "11c1240abf02d670abf6f0ef36d07db1885c84877205f483cc6aa95654dc30b1"
+        },
+        {
+          "archivo": "la-ronda-de-la-huella.png",
+          "sha256": "7100e1e646dd3d18102f905e7de3b302d70584bebe56f34d47f4bc08c48aeecc"
+        },
+        {
+          "archivo": "vuelve-a-bajar-el-cordel.png",
+          "sha256": "10f3122811c1347e2bf9be0a0960f74c68f69937376337ec4858421a458c1d15"
+        }
+      ]
+    },
+    {
+      "archivo": "laminas-05.zip",
+      "sha256": "c1a75863f68885c63e6131b6f12813fe407764f3923a4be99a3751926deec7b3",
+      "fuentes": [
+        {
+          "archivo": "se-hace-a-un-lado.png",
+          "sha256": "9e61e6d1a8e9efb546a8545a05b8828dc0e31a61b0b6809696263623d410d679"
+        },
+        {
+          "archivo": "con-el-cuenco.png",
+          "sha256": "166b0186078841894de805ca2cb8e7f6e631e94ff2615ef6afd2e90eb839da97"
+        },
+        {
+          "archivo": "la-mula-espera-a-la-otra.png",
+          "sha256": "6563278dd5128d127ac201430b1c26b2121f2fae3bc53706ef2a3eb764cac48a"
+        },
+        {
+          "archivo": "no-vino-aquel-toc.png",
+          "sha256": "debe322b47ad099171a9a5af66a2e224dd33e7cdda2626a82e93c38118c441c8"
+        },
+        {
+          "archivo": "mara-unos-pasos-por-delante.png",
+          "sha256": "49881d53f7be15734c36bdc87bc5eabae392f1ac62485d20d38a651e2ee8205b"
+        },
+        {
+          "archivo": "cara-lisa-hacia-abajo.png",
+          "sha256": "59b4f3e5a392bc21c49584a2a0f996ed47196d389470e1689134268e2c229395"
+        }
+      ]
+    }
+  ]
+}

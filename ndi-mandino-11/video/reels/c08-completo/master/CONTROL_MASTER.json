@@ -1,0 +1,150 @@
+{
+  "capitulo": "La demostración del siglo",
+  "fuente_audio_sha256": "829cf43a875fee1129311770be6099b0b7d4a7d30c88389815d3fa8c723dec2d",
+  "master_sha256": "e335ae01464569eafc7a4ac950df0cb0173afbe7b782ab1a5dfbaf3baba9bfaa",
+  "bytes": 91338076,
+  "fotogramas": 11509,
+  "duracion_video": 479.5416666666667,
+  "ancho": 1080,
+  "alto": 1920,
+  "fps": 24,
+  "planos": 53,
+  "originales": 53,
+  "bloques": [
+    {
+      "block": 1,
+      "shots": 14,
+      "unique_sources": 14,
+      "video_frames": 3094,
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "seconds": 128.91666666666666,
+      "audio_s": 128.917,
+      "audio_lag_ms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audio_match": [
+        0.99998,
+        0.99996,
+        0.99998,
+        0.99999
+      ],
+      "first_frame": 0,
+      "last_frame_exclusive": 3094,
+      "decoded_without_errors": true
+    },
+    {
+      "block": 2,
+      "shots": 18,
+      "unique_sources": 18,
+      "video_frames": 3807,
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "seconds": 158.625,
+      "audio_s": 158.625,
+      "audio_lag_ms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audio_match": [
+        0.99997,
+        0.99997,
+        0.99997,
+        0.99999
+      ],
+      "first_frame": 3094,
+      "last_frame_exclusive": 6901,
+      "decoded_without_errors": true
+    },
+    {
+      "block": 3,
+      "shots": 21,
+      "unique_sources": 21,
+      "video_frames": 4608,
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "seconds": 192.0,
+      "audio_s": 191.992,
+      "audio_lag_ms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audio_match": [
+        0.99998,
+        0.99997,
+        0.99998,
+        0.99999
+      ],
+      "first_frame": 6901,
+      "last_frame_exclusive": 11509,
+      "decoded_without_errors": true
+    }
+  ],
+  "cotejo_audio_continuo": [
+    {
+      "segundo": 21.5,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99998
+    },
+    {
+      "segundo": 53.0,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99996
+    },
+    {
+      "segundo": 98.8,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99998
+    },
+    {
+      "segundo": 153.3,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99998
+    },
+    {
+      "segundo": 172.0,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99995
+    },
+    {
+      "segundo": 229.9,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99998
+    },
+    {
+      "segundo": 276.8,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99998
+    },
+    {
+      "segundo": 321.3,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99998
+    },
+    {
+      "segundo": 374.4,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99997
+    },
+    {
+      "segundo": 435.4,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99998
+    },
+    {
+      "segundo": 474.3,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99996
+    }
+  ]
+}

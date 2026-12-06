@@ -1,0 +1,55 @@
+name: Verificar y archivar el máster C08
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/exportar-c08-master.yml'
+permissions:
+  contents: write
+concurrency: archivo-master-elian-c08
+jobs:
+  exportar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Preparar herramientas
+        shell: bash
+        run: |
+          set -euo pipefail
+          if ! command -v ffmpeg >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y --no-install-recommends ffmpeg
+          fi
+          python3 -m venv "$RUNNER_TEMP/elian-venv"
+          source "$RUNNER_TEMP/elian-venv/bin/activate"
+          python -m pip install 'numpy==2.3.5' 'scipy==1.17.0' 'Pillow==13.0.0'
+      - name: Regenerar el máster y comprobar fuentes y audio
+        shell: bash
+        run: |
+          set -euo pipefail
+          source "$RUNNER_TEMP/elian-venv/bin/activate"
+          bash 'ndi-mandino-11/video/reels/c08-completo/master/regenerar.sh' --solo-video
+      - name: Archivar en la Release canónica sin sobrescribir
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          tag=elian-video-masters
+          file=ndi-mandino-11/video/reels/c08-completo/master/C08_MASTER_1080P_SANTA_A.mp4
+          name="$(basename "$file")"
+          expected="sha256:$(sha256sum "$file" | cut -d ' ' -f1)"
+          url="repos/$GH_REPO/releases/tags/$tag"
+          before="$(gh api "$url")"
+          jq -e --arg tag "$tag" '.tag_name==$tag and (.draft|not)' <<< "$before"
+          count="$(jq -r --arg name "$name" '[.assets[] | select(.name==$name)] | length' <<< "$before")"
+          if [[ "$count" == 0 ]]; then
+            gh release upload "$tag" "$file"
+          elif [[ "$count" != 1 ]]; then
+            echo "La Release contiene archivos duplicados; no se modifica." >&2
+            exit 1
+          fi
+          gh api "$url" | jq -e --arg name "$name" --arg digest "$expected"             '.assets[] | select(.name==$name and .digest==$digest and .state=="uploaded") | .browser_download_url'
