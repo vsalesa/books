@@ -7,6 +7,12 @@ description: "Create a new illustration from visual references, or study a refer
 
 This is progressive scaffolding, not model training. The starting package is **a brief for a new scene, authorized visual references, and a pinned revision of this skill**. No previous chat or worked example is needed. Distinguish an observation study from a new illustration. Never trace, import or transfer reference pixels into the artwork. Only recreate a composition when explicitly commissioned as a study. Do not replace approved art.
 
+## Start gate: finish close observation before painting
+
+**Use previous learning from moment zero**, not as a late repair step. Before making any illustration marks, read the whole frame and make a grid and native-resolution micro-crops of critical areas. Measurement marks belong only on a separate observation sheet. Each critical area needs a reference crop and anchor, shape and perspective, light planes/halftones/shadows/support, material and grain, discrepancy from the baseline, a proposed correction, and an acceptance test both in crop and at output size. If a necessary form or relationship is still unclear, do not paint that area yet. Record non-blocking uncertainties without inventing detail.
+
+A practice discovers and tests a rule. On a new commission, load the rules relevant to the material and scene up front, with scope and evidence. Use untransferred rules as hypotheses, not guarantees. After painting return to the same observation map and mark improvement shown, still open, or not applicable. [A documented practice plan](ANALISIS_PREVIO_CUENCO.md) is available when a worked example is allowed.
+
 ## Brief and plan
 
 1. Record the action, focus, required traits, output, tools, and cost limits. Assign each reference a job: identity/age, framing, material, light, palette or texture. Say what to retain and what not to carry over. Separate observed facts from hypotheses about production.

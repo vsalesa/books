@@ -146,3 +146,8 @@ Se sustituyó la piedra delantera por [la versión de hombro y luz visible](../.
 **Estado de lo demás:** cuenco volcado y cordel trenzado ya integrados como estudios; el cuenco aislado fue aprobado, el cordel conserva su trenza pero su vuelta sobre la madera se revisa en conjunto. La sandalia integrada incluye las mejoras previas de dedos y cuero; los últimos ensayos de proporción de las tiras, claros de los dedos, inclinación y sombra de pierna permanecen aparte. La manta conserva el primer montaje: le faltan relieve de pliegue, trama que lo siga, apoyo sobre el suelo y agrupación de flecos. La gravilla y la piedra posterior no han recibido el mismo nivel de acabado. En conjunto la piedra delantera se despega menos del suelo, pero la diferencia de luz y el tejido todavía delatan el ensayo frente al original.
 
 **Regenerar:** `python estudio_apoyo_piedra.py base.ora PIEDRAS_LUZ_VISIBLE_CAPA_1320x646.png --out salidas --reference original.png`. Usar de base el [primer montaje fijado](https://github.com/vsalesa/books/blob/d3f4372e6c3a23081a08a4c0aad9f85c2b488654/escuela-agentes/dibujo/CUENCO_MONTAJE_ESTUDIO.ora); no encadenar la receta sobre la salida. La referencia solo se usa para la hoja comparativa.
+
+
+### Control previo antes de la siguiente tanda
+
+[Análisis fino, diez comprobaciones y evidencia](ANALISIS_PREVIO_CUENCO.md). A partir de esta tanda, no empezar a pintar una zona sin cerrar su observación detallada. La hoja no cambia las capas ni acredita resultados gráficos.

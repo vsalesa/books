@@ -14,6 +14,8 @@ Se trata de **apuntalamiento progresivo**, no de entrenamiento del LLM ni de un 
 
 ## 2. Cómo mirar antes de tocar la herramienta
 
+La [puerta de análisis fino](SKILL.md#puerta-de-arranque-análisis-fino-antes-de-pintar) es un requisito de arranque. No sustituirla por «luego ya afinaré». La hoja de observación, las mediciones y las preguntas se preparan antes de pintar.
+
 Cuando haya que comparar proporciones o una posición difícil, añade una [cuadrícula guía que se amplía con el lienzo](SKILL.md#cuadrícula-de-observación-y-zoom). Identifica la misma casilla en ambas imágenes, subdivide solo si lo exige el detalle, vuelve a comparar casillas vecinas y apaga la guía antes de exportar.
 
 Aplica el [protocolo de recortes y detalle útil](SKILL.md#trocear-la-referencia-para-entender-el-detalle). Para cada motivo, conserva un recorte con contexto y otro más cerrado si responde una pregunta distinta. Revisa el microrecorte en este orden: perspectiva y tamaño relativo, forma y solapes, sombra propia/contacto/proyectada, rugosidad específica. Vuelve al entorno entre pasadas. Si en el recorte no se ve el plano receptor, no cierres la sombra todavía. Obsérvalos con la imagen completa: un borde perfecto aislado puede ser incorrecto al volver a la pose o a la zona que lo sostiene.
