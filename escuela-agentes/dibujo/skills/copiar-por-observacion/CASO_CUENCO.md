@@ -40,3 +40,11 @@ Orden para continuar, una pasada cada vez: **comprobar ejes de pierna, tobillo y
 [Vista A/B/C](../../PIERNA_EJE_COMPARATIVA.jpg) · [regenerador](../../estudio_eje_pierna.py). A es el punto de partida; B y C cambian el desplazamiento del eje de la parte alta de la pierna (amplitudes **7 y 14 px** en el marco original). El desplazamiento vuelve a cero en el borde y antes de la correa. Es una variación geométrica sobre el dibujo propio, no sobre los píxeles de la referencia. La comparación RGBA acota ambos cambios a x1139–1317, y1–149, sin alterar pie ni sandalia. Las sombras existentes viajan con la geometría: **no se han vuelto a pintar**.
 
 **Diagnóstico:** B conserva una transición más natural, aunque el cambio es pequeño. C exagera la curva lateral y crea una inflexión que no conviene adoptar. No sustituir el pie canónico por estos ensayos. La forma y luz de pantorrilla/tobillo se deben probar por separado; el cordel y el cuenco se mantienen intactos. Regenerar: `python estudio_eje_pierna.py PIE_CAPA_1320x646.png` usando [la capa de partida](https://github.com/vsalesa/books/blob/08635bb2ffc4a4e94e6e205a6c8ccca234802554/escuela-agentes/dibujo/PIE_CAPA_1320x646.png).
+
+### Comparativa de sombra propia · sin cambiar la postura
+
+[Antes/después](../../PIERNA_SOMBRA_COMPARATIVA.jpg) · [sombra transparente](../../PIERNA_SOMBRA_CAPA_1320x646.png) · [regenerador](../../estudio_sombra_pierna.py). Se usó el dibujo canónico previo, no las variantes B/C, para no mezclar postura con luz. Se ensayó una media tinta en el lateral que gira fuera de la luz y un segundo oscurecimiento más leve cerca del tobillo. La banda central sigue luminosa. Al acercarse a la correa el ajuste disminuye; no se añade sombra proyectada bajo la suela.
+
+**Control**: 17.027 píxeles cambian entre x1139–1276 e y0–159; el canal alfa es idéntico. Correas, suela y dedos quedan fuera. El cambio da algo más de volumen sin oscurecer toda la pierna; todavía no acredita acabado ni aprobación de elemento. La sombra se guarda como capa de ensayo; el pie canónico, cordel, cuenco y arte del libro quedan intactos.
+
+Regenerar desde la [capa canónica del pie](https://github.com/vsalesa/books/blob/08635bb2ffc4a4e94e6e205a6c8ccca234802554/escuela-agentes/dibujo/PIE_CAPA_1320x646.png): `python estudio_sombra_pierna.py PIE_CAPA_1320x646.png` (Pillow y NumPy).
