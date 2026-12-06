@@ -94,7 +94,8 @@
       "salida": "Segunda práctica del pie",
       "estado": "pendiente",
       "criterio": "Alinear calado de dedos y cuero a la escala del encuadre.",
-      "regla": "R2-pie"
+      "regla": "R2-pie",
+      "observacion": "Iteración localizada de dedos: verificados 10020 píxeles distintos dentro de [895,303,1058,402], sin cambios fuera. Pendiente de visto bueno de elemento."
     },
     {
       "id": "P3-proporciones",
@@ -136,5 +137,6 @@
     "elemento": "comprobar al tamaño final y en detalle",
     "composicion": "comprobar escala, entorno, luz, apoyo y oclusión tras reunir las partes",
     "regla": "consolidar solo tras pasar la revisión del alcance correspondiente"
-  }
+  },
+  "protocolo_detallado": "escuela-agentes/dibujo/skills/copiar-por-observacion/MANUAL.md"
 }

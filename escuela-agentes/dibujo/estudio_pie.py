@@ -1,5 +1,6 @@
 """Estudio original de pie y sandalia; Python, Pillow y NumPy, sin imagen de entrada."""
 from io import BytesIO
+from pathlib import Path
 import math, random, zipfile, xml.etree.ElementTree as ET
 import numpy as np
 from PIL import Image,ImageDraw,ImageFilter,ImageChops
@@ -108,11 +109,25 @@ toemask=mask(bed)
 s=merge(s,rgb(59+grain*.08,(106*g(106,383,67,13)+47*g(54,365,31,14))*np.asarray(toemask)/255))
 for i,(poly,(cx,cy),nail) in enumerate(toes):
     poly=tipwarp(poly,cy,1.08+i*.018); nail=tipwarp(nail,cy,1.08+i*.018); cx-=11;cy+=8
-    s=form(s,poly,202+i*2,[(cx+4,cy-7,25,13,39)],[(cx-4,cy+14,21,9,38),(cx-15,cy+5,9,12,24)],.74,(.61,-.48),1.48,1.25)
-    s=form(s,nail,224,[(cx-1,cy-5,10,7,10)],[(cx+3,cy+8,15,5,21)],.43,(.95,-.22),.29,1.28)
-    s=lines(s,[(nail[:4],101,132,1.14), (nail[2:],233,122,.78), ([(cx+4,cy-15),(cx+9,cy-14),(cx+12,cy-11)],111,109,1.1), ([(cx+5,cy-12),(cx+9,cy-11),(cx+11,cy-9)],126,80,.86), (poly[5:9],75,102,.94)])
-    if i>=1:
-        s=lines(s,[(poly[3:6],79,103,1.0), ([(cx-10,cy+5),(cx-4,cy+10),(cx+3,cy+8)],158,109,.9)])
+    # Sombreado articulado: apoyo bajo los dedos y una luz distinta en cada falange.
+    tone=[205,199,196,200,198][i]
+    s=form(s,poly,tone,[(cx+3,cy-4,17+1.5*i,10,40),(cx+9,cy-19,13,8,19)],
+           [(cx-3,cy+12,22,6,52),(cx-13,cy+4,8,12,28),(cx+10,cy-14,13,5,12)],.65,(.60,-.48),1.75,1.24)
+    # La base de cada uña es blanda; en las menores apenas asoma el canto.
+    s=form(s,nail,211+min(i,3)*2,[(cx+1,cy-4,9,5,12)],
+           [(cx-4,cy+5,11,5,13)],.41,(.91,-.22),.30,1.18)
+    edge=nail[1:4] if i in (0,1,3) else nail[:4]
+    cut=nail[-3:] if i!=0 else nail[2:4]
+    marks=[(edge,123,74+i*6,.83), (cut,230,101,.62),
+           (poly[5:9],69,70+5*i,.89)]
+    if i in (1,2,4): marks.append(([(cx+3,cy-14),(cx+7,cy-14+i*.55),(cx+10,cy-9)],116,77,.82))
+    if i in (2,4): marks.append(([(cx+3,cy-10),(cx+7,cy-9),(cx+9,cy-6)],136,62,.68))
+    if i>=1: marks.append((poly[3:6],81,71,.80))
+    s=lines(s,marks)
+
+import ast
+# Estado de las pinceladas no modificadas, congelado en la primera práctica.
+rr.setstate(ast.literal_eval(Path(__file__).with_name("pie_semilla_capas.txt").read_text()))
 # The hem of the front strap occludes part of the forefoot; add its cast shadow before drawing the leather.
 s=merge(s,rgb(68+grain*.10,(70*g(180,349,15,34)+41*g(124,320,31,12))*np.asarray(skm)/255))
 # Straps curve around the foot; width contracts in perspective and margins carry fine stitching.

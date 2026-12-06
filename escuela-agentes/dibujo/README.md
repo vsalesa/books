@@ -6,6 +6,8 @@ Esto es **apuntalamiento progresivo**, no entrenamiento del LLM. No se modifican
 
 Si la tarea parte de una ilustración que se quiere estudiar o rehacer, abrir [copiador por observación](skills/copiar-por-observacion/SKILL.md) antes de dibujar. Leer el [caso del cuenco](skills/copiar-por-observacion/CASO_CUENCO.md) solo para ver las reglas y el plan de esa escena. No activar esta ruta para cambiar una ilustración aprobada.
 
+Para decidir qué herramienta usar y cómo comprobar su aportación, consultar el [manual operativo detallado](skills/copiar-por-observacion/MANUAL.md).
+
 ## Ejercicio 01 · Volumen, material y apoyo
 
 - **Ejemplo de partida:** [cuenco de madera](../../ndi-mandino-11/video/reels/pruebas/c08-cuenco/APRENDIZAJES.md). Aprendizaje: la veta sigue la curvatura y la sombra debe empezar donde el objeto toca la superficie.

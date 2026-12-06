@@ -36,4 +36,4 @@ La referencia permite leer decisiones visuales, no trasladar píxeles. La salida
 
 Entregar el plan junto al estado real: distinguir lo observado, dibujado, probado y pendiente. En Books los estudios quedan fuera del libro a menos que su director apruebe esa incorporación.
 
-**Formato de entrega:** referencia y propósito; reglas `id · observación · acción · comprobación · estado`; pasos `id · depende de · salida · aceptación`; evidencias y límites. Consultar [el caso del cuenco](CASO_CUENCO.md) solo si se necesita un ejemplo. No cargar todo el manual de Books.
+**Formato de entrega:** referencia y propósito; reglas `id · observación · acción · comprobación · estado`; pasos `id · depende de · salida · aceptación`; evidencias y límites. Consultar el [manual detallado de uso de la herramienta y relevo](MANUAL.md) cuando se vaya a dibujar o entregar el proceso a otro agente. Abrir [el caso del cuenco](CASO_CUENCO.md) solo si se necesita un ejemplo. No cargar todo el manual de Books.

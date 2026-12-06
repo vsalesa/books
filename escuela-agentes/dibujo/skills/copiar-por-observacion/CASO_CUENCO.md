@@ -22,3 +22,7 @@ Orden actualizado por Víctor: **elevar cuenco, revisar pie, cotejar proporcione
 ## Registro de revisión · cuenco aislado
 
 Víctor dio el visto bueno al **cuenco volcado aislado**, no al pie ni al montaje. La vuelta de comprobación se cerró con el [cuenco corregido](../../CUENCO_VOLCADO_ESTUDIO.jpg): primero la forma y el plano de apoyo, después el contacto bajo el borde y las vetas discontinuas, con orientación diferente en casco y en pie de madera. La [lámina anterior](../../ESCUELA_DIBUJO_CUENCO_COMPLETO.jpg) muestra el problema de partida. Para conservar el volumen al integrarlo, mantener su sombra como capa separada y ajustarla a la manta. **Aprendizaje consolidado para esta pieza; composición y transferencia pendientes.** La siguiente tarea independiente sigue siendo elevar el pie humano.
+
+## Iteración controlada · dedos y luz del pie
+
+[Antes](https://github.com/vsalesa/books/blob/2d8edc42e75a1bc0790d6a2b252c21e39d8d0113/escuela-agentes/dibujo/PIE_SANDALIA_ESTUDIO.jpg) · [siguiente intento](../../PIE_SANDALIA_ESTUDIO.jpg). Se suavizó el borde de las uñas y se cambió la sombra bajo los dedos sin recolocar la suela ni redibujar el cuero. Se verificó una diferencia de 10.020 píxeles RGBA dentro de x895–1058, y303–402 en el encuadre 1320 × 646; no cambió ningún píxel fuera de esa región. Mejora observada, no aprobación del elemento ni de la composición. Véase [cómo repetir la prueba](MANUAL.md).
