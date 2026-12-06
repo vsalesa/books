@@ -37,3 +37,7 @@ Before painting, record: `brief/baseline · crop/anchor · visible risk · named
 ## Aplicación · grupos de pliegues alrededor de un objeto
 
 [Plan previo y resultados: centro de la manta](PLAN_PLIEGUES_CENTRO.md). For related folds, plan a dominant ridge and supporting ridges/valleys, keep the outline and texture fixed in the tonal test, and avoid giving all peaks the same brightness or width. Compare the entire scene and matched crops, not an exaggerated difference map.
+
+## Aplicación · romper una trama demasiado periódica
+
+[Ficha de observación y prueba bajo la suela](PLAN_TRAMA_SUELA.md). Limit the trial to the thread pattern; preserve broad lighting and silhouette. When reducing an overly regular pattern, replace it with coherent, interrupted directions rather than simply blurring it. Compare the thread grouping with the original at the same scale.
