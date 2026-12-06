@@ -17,17 +17,17 @@
 
 **42 detalles registrados · 1 con correspondencia suficiente · 40 necesitan trabajo · 1 por puntuar.** No saco una nota media: el sepia no compensa un dedo que no apoya o una boca de cuenco mal resuelta.
 
-**En foco:** reconstrucción del encaje de los cinco dedos sobre el cuero. Se eliminó el reborde doble en el ensayo, pero el relieve todavía no corresponde al original. Siguiente frente: planos de la piedra delantera.
+**En foco:** planos de la piedra delantera ensayados por separado del grano. La transición de luz mejora como diagnóstico, pero la forma pierde volumen a tamaño de escena. P2a sigue en 2/4. Próximo frente: labio y apoyo del cuenco.
 
 [Mapa de recortes comparados](MAPA_MICROESCENA_COMPARADO.jpg) · [Plan de despiece completo](PLAN_DESPIECE_MINUCIOSO_CUENCO.md)
 
 ## Última evolución del dibujo
 
-**Dedos · encaje real sobre el cuero.** A y B repintan el borde desde los cinco perfiles. B ensaya además el giro de las puntas y sombras cortas de apoyo. El contacto ya no tiene el reborde doble, pero las puntas aún se ven lisas; no se integra ni sube la nota.
+**Piedra delantera · planos por debajo del grano.** Se probó retirar parte de las manchas claras repetitivas y reconstruir la dirección de la luz sin mover silueta ni apoyo. B se acerca a la asimetría del original, pero aplana la piedra a escala de escena. **2/4**, sin integración.
 
-[![Original, antes y encaje en el cuero A/B](DEDOS_ENCAJE_CUERO_COMPARATIVA.jpg)](DEDOS_ENCAJE_CUERO_COMPARATIVA.jpg)
+[![Original, antes y variantes de planos minerales](PIEDRA_DELANTERA_PLANOS_COMPARATIVA.jpg)](PIEDRA_DELANTERA_PLANOS_COMPARATIVA.jpg)
 
-[Diagnóstico](PLAN_CINCO_DEDOS.md#encaje-pintado-sobre-el-cuero) · [Código](prueba_encaje_dedos.py) · [Mapa de partida](DEDOS_MAPA_APOYOS_COMPARATIVA.jpg).
+[Procedimiento reproducible](prueba_planos_piedra.py) · [Prueba del encaje de los dedos](DEDOS_ENCAJE_CUERO_COMPARATIVA.jpg).
 
 ### Prueba adicional · lomo delantero de la manta (M2a)
 
@@ -37,7 +37,7 @@ Separación de luces y sombras antes de retocar la textura. El valle se lee algo
 
 ## Estado de trabajo y horarios
 
-**Domingo 6 de diciembre de 2026, 20:31 (hora peninsular).** Terminó la prueba de apoyos del pie iniciada a las 20:30. Siguiente inicio programado, a las 21:00: planos de la piedra delantera.
+**Domingo 6 de diciembre de 2026, 21:03 (hora peninsular).** Terminó la prueba de piedra delantera iniciada a las 21:02. Próximo inicio programado, a las 21:30: labio y apoyo del cuenco.
 
 | Día | Hora peninsular | Prioridad prevista | Estado al corte |
 |---|---:|---|---|
@@ -51,7 +51,7 @@ Las cuatro tandas quedan documentadas. La mejora tonal del conjunto no eleva por
 | Domingo 6 dic. 2026 | Inicio peninsular | Frente previsto | Estado al corte |
 |---|---:|---|---|
 | 6 dic. | 20:30 | Pie: reconstruir cómo apoyan los cinco dedos sobre el cuero. | Ensayo 20:30–20:31 · sin promoción |
-| 6 dic. | 21:00 | Piedra delantera: modelar caras antes de brillos/grano. | Programada |
+| 6 dic. | 21:00 | Piedra delantera: modelar caras antes de brillos/grano. | Ensayo 21:02–21:03 · sin promoción |
 | 6 dic. | 21:30 | Cuenco: perfil del labio y apoyo. | Programada |
 | 6 dic. | 22:00 | Manta: pliegue o trama alta según la comprobación. | Programada |
 | 6 dic. | 22:30 | Cuerda: separar cabos volumétricos, sin estampado repetido. | Programada |
@@ -68,6 +68,7 @@ Los horarios son inicios previstos, no trabajo continuo entre tandas ni garantí
 |---|---|---|
 | F1–F5 · encaje pintado | [Antes y A/B](DEDOS_ENCAJE_CUERO_COMPARATIVA.jpg) · [diagnóstico](PLAN_CINCO_DEDOS.md#encaje-pintado-sobre-el-cuero) | B sirve como ensayo de contacto; no se da por buena la forma a escala final. |
 | F1–F5 · geometría de apoyos | [Original, control y máscaras A/B](DEDOS_MAPA_APOYOS_COMPARATIVA.jpg) · [criterio de aceptación](PLAN_CINCO_DEDOS.md#mapa-de-apoyos-f1f5) | Usar B como primera guía de encaje y A como control. Todavía no es un cambio al pie pintado. |
+| P2a · planos bajo la piedra delantera | [Original, control y A/B](PIEDRA_DELANTERA_PLANOS_COMPARATIVA.jpg) · [código](prueba_planos_piedra.py) | B desplaza el claro hacia el hombro derecho, pero aplana la piedra. No se integra. |
 | P1b/P2a · luces de piedras | [Original, control y A/B](PIEDRAS_CLAROS_ORGANICOS_COMPARATIVA.jpg) · [código](prueba_claros_piedras.py) | B reduce el casquete repetitivo, pero no acredita todavía los tres planos. No se integra. |
 | Conjunto · contraste global | [Original, control y A/B](CONTRASTE_GLOBAL_CUENCO_COMPARATIVA.jpg) · [mediciones](contraste.json) | A reduce el rango un 6,8 % y deja visibles los apoyos. B se descarta para esta pasada. |
 | C2a · canto | [Cuenco, original y A/B](CUENCO_CANTO_C2A_COMPARATIVA.jpg) · [diagnóstico](PLAN_CANTO_C2A.md) | Se descarta el doble filo inicial. A y B hacen visible la cara frontal; ninguna queda seleccionada para integrar mientras no pase el espesor. |
@@ -126,7 +127,7 @@ En las fichas de abajo, «comparativa» señala la mejor evidencia disponible, n
 |---|---|---:|---|---|---|
 | P1a | Piedra trasera: forma y apoyo | 2/4 | [ensayo base](CASO_CUENCO.md) | Conservar la inclinación, aplanar el apoyo sin hacer un óvalo. | [Comparativa](PIEDRA_POSTERIOR_ETAPAS.jpg). Hay una solución en el montaje de trabajo, no cierre: se comprobará de nuevo el apoyo. |
 | P1b | Piedra trasera: caras y rugosidad | 2/4 | [ensayo base](CASO_CUENCO.md) | Hacer que cada claro marque un plano distinto; evitar brillos repetidos y reunir poros en grupos. | [Comparativa](CUENCO_PIEDRA_POSTERIOR_COMPARATIVA.jpg). Rugosidad parcial; comprobar que no se repitan las marcas en la cara clara.  [Nueva prueba](PIEDRAS_CLAROS_ORGANICOS_COMPARATIVA.jpg): Mantener el claro ancho y roto, no volver al brillo regular. |
-| P2a | Piedra delantera: perfil y luz ramificada | 2/4 | [ensayo base](CASO_CUENCO.md) | Leer el giro con claros progresivos de ancho, borde y separación desiguales, sin punta ni rayas blancas. | [Comparativa](PIEDRA_LUZ_RAMIFICADA_COMPARATIVA.jpg). La luz ramificada se conserva como pista de trabajo, no como copia fiel de las caras.  [Nueva prueba](PIEDRAS_CLAROS_ORGANICOS_COMPARATIVA.jpg): Las ramas apenas separan los planos; sin promoción. |
+| P2a | Piedra delantera: perfil y luz ramificada | 2/4 | [ensayo base](CASO_CUENCO.md) | Leer el giro con claros progresivos de ancho, borde y separación desiguales, sin punta ni rayas blancas. | [Comparativa](PIEDRA_LUZ_RAMIFICADA_COMPARATIVA.jpg). La luz ramificada se conserva como pista de trabajo, no como copia fiel de las caras. [Nueva reconstrucción de planos](PIEDRA_DELANTERA_PLANOS_COMPARATIVA.jpg): 2/4, no pasa a escala de escena.  [Nueva prueba](PIEDRAS_CLAROS_ORGANICOS_COMPARATIVA.jpg): Las ramas apenas separan los planos; sin promoción. |
 | P2b | Piedra delantera: poros y contacto | 2/4 | [ensayo base](CASO_CUENCO.md) | Separar rugosidad de sombra y corte del apoyo. | [Comparativa](PIEDRA_GRANO_COMPARATIVA.jpg). Separar grano mineral y sombra. La textura del ensayo todavía no basta. |
 | PG1 | Gravilla: tamaños, grupos y huecos | 1/4 | [ensayo base](CASO_CUENCO.md) | Pasar primero por medianas y huecos; después por partículas menores. | [Comparativa](PEDREGAL_COMPARATIVA.jpg). Primera grava del montaje; falta jerarquía entre tamaños y grupos. |
 | PG2 | Gravilla: polvo, perspectiva y apoyo | 1/4 | [observado](PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Sombra corta por debajo de cada grupo; suavizar hacia el fondo. | [Comparativa](PEDREGAL_COMPARATIVA.jpg). Hay contexto para observar el contacto. Sin un ensayo reciente aislado del polvo. |
@@ -207,6 +208,13 @@ El detalle está dentro del tablero. Los estudios se pueden desplegar por zona; 
 
 <details open>
 <summary><strong>Piedras y camino: caras, rugosidad, polvo y apoyos</strong></summary>
+
+**6 dic., segunda serie · P2a, planos bajo el grano.** La referencia tiene un flanco izquierdo oscuro, un giro claro oblicuo y una base que se pierde en la sombra. Esta vez no se pintó el claro sobre la luz anterior: se rehízo por separado la masa tonal y se devolvió una parte del residuo fino, reteniendo más poros oscuros que granos brillantes. A modela dos transiciones; B desplaza la luz hacia el hombro y le da tres salidas de ancho desigual. Se congelaron alfa, borde exterior, sombra arrojada y otras capas. Cambios comprobados dentro de la piedra: 13.981 píxeles en A, 13.964 en B; deltas Y P5/P50/P95 de −42/+5/+43 y −44/+2/+41.
+
+![Original, antes y las dos construcciones de los planos en la piedra](PIEDRA_DELANTERA_PLANOS_COMPARATIVA.jpg)
+
+**Dictamen:** B reduce el casquete y distingue mejor el lado iluminado de cerca, pero la transición con el contorno retenido produce una orla y debilita el volumen a tamaño de escena. No se integra ni sube P2a. Cuando se retome, leer y dibujar la silueta y los límites de las caras como unidad antes de modular el grano; no volver a sumar manchas claras. Se rota al cuenco.
+
 
 **6 dic., P1b/P2a · comprobación de luces orgánicas.** El original trasero tiene un claro oblicuo y ancho sobre una cara, no una colección de poros brillantes repetidos. En el delantero la luz cambia de ancho y va perdiendo borde hacia la izquierda. A agrupa los claros; B reduce más el casquete, diferencia los bordes en la piedra trasera y prueba tres ramas desiguales en la delantera. No modifica la silueta, el alfa, el apoyo ni las demás capas. El cotejo píxel a píxel limitó B a 7.387 píxeles de la trasera y 6.578 de la delantera; sus deltas Y P5/P50/P95 fueron −14/−2/+6 y −17/−1/+13, respectivamente.
 
