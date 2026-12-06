@@ -1,0 +1,62 @@
+name: Archivar másteres 1080p de Elian
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/archivar-masters-elian.yml']
+permissions:
+  actions: read
+  contents: write
+concurrency: archivo-masters-elian
+jobs:
+  archivar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      TAG: elian-video-masters
+    steps:
+      - name: Verificar los siete respaldos y archivarlos como archivos de Release
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          mkdir masters
+          cd masters
+          runs=(47581890359 47584090715 47585987338 47589061168 47590492141 47592238059 47593095976)
+          ids=(15958847079 15959379855 15960478517 15962700661 15961634918 15963199170 15963069999)
+          files=()
+          for i in "${!runs[@]}"; do
+            printf -v chapter 'C%02d' "$((i+1))"
+            id="${ids[i]}"
+            run="${runs[i]}"
+            file="${chapter}_MASTER_1080P_SANTA_A.mp4"
+            meta=$(gh api "repos/$GH_REPO/actions/artifacts/$id")
+            jq -e --arg run "$run" --arg name "$chapter-master-1080p" '(.workflow_run.id | tostring) == $run and .name == $name and (.expired | not)' <<< "$meta"
+            digest=$(jq -er '.digest | select(startswith("sha256:")) | ltrimstr("sha256:")' <<< "$meta")
+            gh api "repos/$GH_REPO/actions/artifacts/$id/zip" > "$chapter.zip"
+            printf '%s  %s\n' "$digest" "$chapter.zip" | sha256sum --check
+            unzip -p "$chapter.zip" "$file" > "$file"
+            test -s "$file"
+            rm "$chapter.zip"
+            files+=("$file")
+          done
+          sha256sum "${files[@]}" > SHA256SUMS.txt
+          files+=(SHA256SUMS.txt)
+          if ! gh release view "$TAG" >/dev/null 2>&1; then
+            gh release create "$TAG" --target "$GITHUB_SHA" --prerelease --latest=false \
+              --title 'El pequeño gran vendedor · Másteres 1080p' \
+              --notes 'Archivo audiovisual de revisión. MP4 de capítulo completo en 1080p, con voz de Santa. Los proyectos, ilustraciones originales e instrucciones de regeneración se mantienen en el repositorio. Los archivos SHA-256 permiten verificar las descargas.'
+          fi
+          for file in "${files[@]}"; do
+            expected="sha256:$(sha256sum "$file" | cut -d ' ' -f1)"
+            current=$(gh api "repos/$GH_REPO/releases/tags/$TAG" | jq -r --arg file "$file" '.assets[] | select(.name == $file) | .digest')
+            if [[ -z "$current" ]]; then
+              gh release upload "$TAG" "$file"
+            elif [[ "$current" != "$expected" ]]; then
+              echo "No se sobrescribe un archivo diferente: $file" >&2
+              exit 1
+            fi
+            gh api "repos/$GH_REPO/releases/tags/$TAG" | jq -e --arg file "$file" --arg hash "$expected" '.assets[] | select(.name == $file and .digest == $hash) | .browser_download_url'
+          done
