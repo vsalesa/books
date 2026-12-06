@@ -30,6 +30,8 @@ jobs:
           ./krita.AppImage --appimage-extract >/dev/null
           export XDG_CONFIG_HOME="$RUNNER_TEMP/kt-config" XDG_DATA_HOME="$RUNNER_TEMP/kt-data" XDG_CACHE_HOME="$RUNNER_TEMP/kt-cache"
           export KRITA_ARTE_OUT="$GITHUB_WORKSPACE/$ARTE_DIR"
+          export PYTHONHOME="$RUNNER_TEMP/squashfs-root/usr"
+          test -f "$PYTHONHOME/lib/python3.13/encodings/__init__.py"
           mkdir -p "$XDG_CONFIG_HOME" "$XDG_DATA_HOME/krita/pykrita/presion_c08"
           cp "$KRITA_ARTE_OUT/presion_krita.py" "$XDG_DATA_HOME/krita/pykrita/presion_c08/__init__.py"
           cat >"$XDG_DATA_HOME/krita/pykrita/presion_c08.desktop" <<'EOF'
