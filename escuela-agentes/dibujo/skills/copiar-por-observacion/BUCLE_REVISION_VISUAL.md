@@ -1,0 +1,40 @@
+# Bucle de revisión para cualquier dibujo / Drawing review loop
+
+La revisión empieza por lo que la imagen debe comunicar, no por el primer defecto que alguien señala. Funciona con o sin original: en un estudio de observación se compara con el original; en una creación se compara cada rasgo con su referencia pertinente y el conjunto con el encargo. No medir semejanza que el encargo no exige. No aplicar todas las técnicas por defecto.
+
+## Inventario de variables en orden
+
+| ID | Variable | Qué se observa | Prueba visible |
+|---|---|---|---|
+| C1 | Intención, gesto y foco | Qué debe entenderse primero, dirección y recorrido visual, masas y espacio negativo. | Miniatura sin títulos ni guías: ¿se entiende el sujeto, lo que hace y dónde mirar? |
+| F1 | Silueta, proporciones y colocación | Ejes, inclinación, tamaños relativos, huecos, apoyos y contactos entre formas. | Siluetas y tres anclas relativas; comparar sin sombras ni textura cuando sea posible. |
+| F2 | Perspectiva, escorzo y construcción | Planos que giran, convergencias, elipses, volumen, solapes y orden de profundidad. | Recorte con guías en hoja separada y luego sin ellas; la forma debe seguir siendo legible. |
+| L1 | Masas de valor y contraste | Dónde caen claros, medias tintas y oscuros; rango general frente al contraste puntual. | Imagen reducida y en gris: debe leerse el volumen antes del grano. |
+| L2 | Luz, gradiente y sombras | Separar lado iluminado, sombra propia, contacto y sombra proyectada. Anotar por separado salto tonal, distancia de transición y dirección. | A/B a igual forma: cambiar solo intensidad o ancho del degradado; comprobar apoyo sin halos y profundidad sin rayas. |
+| K1 | Color y temperatura | Temperatura de papel, sombras y luces, saturación y relaciones locales. | Muestras comparables de claros y medias tintas; comparar también en gris para detectar cambios involuntarios de valor. |
+| M1 | Estructura del material | Dirección, escala, densidad y continuidad de vetas, hilos, poros, escamas, pelo o fibras. Cómo giran o se comprimen en la forma. | Dos recortes del mismo material en planos distintos: deben parecer la misma materia en orientaciones distintas. |
+| M2 | Grano y marcas a dos escalas | Relieve de la unidad y microdetalle dentro de ella. Qué trazos se agrupan, se superponen o desaparecen. | Comparar a igual ancho y al tamaño final. Si solo hay ruido o estampado, revisar M1 antes de añadir detalle. |
+| E1 | Bordes y jerarquía del detalle | Bordes duros, blandos y perdidos; puntos de énfasis y transiciones entre capas. | Volver al conjunto sin guías: suficiente detalle en el foco, ningún contorno ni textura que compita sin motivo. |
+| I1 | Integración y salida | Coherencia de luz, perspectiva y contacto entre zonas; recorte, legibilidad y soporte final. | Comparar con el último estado válido y revisar cada contacto vecino. Reabrir las variables aguas arriba si cambia una forma. |
+
+Ejes de iteración, no notas de calidad: una variable puede estar `pasa`, `iterar`, `preservar` o `fuera_de_alcance` con motivo. Una ilustración estilizada puede omitir perspectiva realista, grano o detalle fino **si el encargo lo requiere**; comprobar que la decisión sea consistente. Si falta evidencia, decirlo y mantener abierto el rasgo; no sustituir la observación por una cifra.
+
+## Procedimiento
+
+1. **Fijar el punto de partida.** Guardar versión, intención, escala de salida y referencias. Leer el conjunto primero; inventariar todas las zonas visibles con el [control de cobertura](CONTROL_COBERTURA.md). Dividir cada zona por planos, materiales o función cuando cambie su comportamiento. Marcar lo que debe preservarse.
+2. **Recorrer las variables, antes de pintar.** En cada zona anotar diferencia observada, evidencia en recorte, causa probable (no necesariamente cierta), gravedad y veredicto. Los defectos de comprensión y geometría anteceden a los de valores y apoyo; estos anteceden a materia y pulido. Preparar el [plan previo de técnicas](PLAN_TECNICAS.md) solo para el siguiente bloque. Recuperar la técnica por el ID y la causa, no por el objeto: L2 se necesita tanto para un pliegue como para un plano de piedra.
+3. **Elegir una causa por vuelta.** Escoger la más temprana que desbloquea las demás. Declarar qué queda inmóvil y qué se va a probar. Escribir un criterio visible antes de pintar: «Se lee la cara en miniatura sin una raya blanca», no «queda mejor».
+4. **Probar y comprobar.** Guardar A=última versión válida y B=una modificación. Revisar primero B sin su explicación, después en recorte homólogo y escena completa a igual escala; con original, colócalo a la izquierda. Buscar cambios en regiones vecinas y confirmar invariantes (posición, alfa, valores o capas), cuando sean verificables. Una métrica o un mapa de diferencias corroboran alcance, pero no deciden calidad visual.
+5. **Decidir y repetir.** Adoptar B como base solo si mejora el criterio y no genera una regresión relevante. Si no mejora, revertir y cambiar la hipótesis, no acumular adornos. Tras **dos ensayos fallidos de la misma causa**, volver a observar el original/referencia o probar otra técnica antes de un tercer intento. Si cambió una silueta, una luz principal o el material, reabrir las variables derivadas y sus contactos. Registrar prueba útil aunque se descarte.
+6. **Cerrar o declarar pendiente.** Pasar por toda la escena al menos una vez en miniatura y a tamaño de salida. Ninguna región inventariada sin juicio, ningún defecto que rompa la intención sin resolver. Si lo que queda no justifica el coste en este encargo, registrar qué se pospone y por qué. Pedir intervención humana solo si cambia el objetivo, hay una elección expresiva real o falta una referencia esencial, no para descubrir lo que el agente podía revisar. Verificar y guardar la versión y los pendientes.
+
+**Registro por vuelta:** `zona · ID · evidencia · hipótesis · criterio · qué se mantiene fijo · A/B · regresiones · decisión · siguiente revisión`.
+
+**Ejemplos de transferencia**
+- Una cortina parece pintada sobre la pared: probar **L2** (contacto y caída) antes de **M1**. Si la trama gira bien pero el paño sigue sin peso, volver al contacto; no realzar la textura.
+- En un retrato las manos distraen del rostro: revisar **F1/F2** antes de suavizar su borde en **E1**. Si son anatómicamente coherentes y aún atraen la vista, el problema puede ser de contraste o foco, no de tamaño.
+- Metal mate y madera se confunden: mantener valores de forma fijos y probar **M1** por separado. Un metal no adquiere veta longitudinal por compartir el mismo tono del fondo.
+
+## English summary
+
+Inventory all visible zones, then cycle through intent/composition, shape and perspective, value/light/contact, color, material/grain, edges, and final integration. In each pass test one cause; state the invariant and a visible acceptance check before drawing. Compare at matched crop scale and in the whole image. Adopt only without relevant regressions; after two failures with the same cause, re-observe or change the technique, rather than adding detail. Re-open downstream checks whenever an upstream variable changes. Document rejected or pending passes. The coverage script checks that the review has no skipped inventory entries; it neither sees the picture nor certifies visual quality.

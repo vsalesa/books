@@ -6,3 +6,5 @@
 4. Si el mismo patrón tapa materiales distintos, volver a sus rasgos observables: lana = dos familias entrecruzadas que cambian de dirección; madera = vetas orientadas que siguen la curva. No dar por resuelto un material por haberlo probado en una sola zona.
 
 **English:** Before editing, inventory every visible region of the full scene. Split a material into materially different zones (e.g. top, valley, compression and edge). After each pass fill matching crop, material, light, evidence, verdict and next action for every region. Record unchanged or out-of-scope regions with a reason; these verdicts are not approvals. Run the coverage gate. It detects missing records, not visual quality; the agent must inspect the reference and the current whole image and crops without waiting for user feedback.
+
+Para el orden de revisión, criterios de aceptación y qué reabrir cuando cambia una forma, usar el [bucle de revisión visual](BUCLE_REVISION_VISUAL.md). See the [English summary](BUCLE_REVISION_VISUAL.md#english-summary).
