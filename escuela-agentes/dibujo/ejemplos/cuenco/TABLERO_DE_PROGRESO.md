@@ -17,25 +17,25 @@
 
 **42 detalles registrados · 1 con correspondencia suficiente · 40 necesitan trabajo · 1 por puntuar.** No saco una nota media: el sepia no compensa un dedo que no apoya o una boca de cuenco mal resuelta.
 
-**En foco:** cara frontal del canto del cuenco, C2a **2/4**. El plano ya se separa mejor del disco en el recorte, pero aún no se acredita el espesor. La unión de los dedos queda pendiente en 1/4; cambia el frente, no la nota.
+**En foco:** cerrada la prueba R2a de cruces y pendiente el contraste de la escena completa. El trenzado sigue en **2/4**; ambas direcciones aparecen en el recorte, pero aún no se leen como cabos entrelazados a tamaño de escena.
 
 [Mapa de recortes comparados](MAPA_MICROESCENA_COMPARADO.jpg) · [Plan de despiece completo](PLAN_DESPIECE_MINUCIOSO_CUENCO.md)
 
 ## Última evolución del dibujo
 
-**C2a · disco y cara frontal del canto.** Aclara la separación de planos en el recorte; todavía no valida el espesor ni cambia la nota. La imagen muestra el original, el antes y las dos variantes, no una versión incorporada al montaje.
+**R2a · trenzado en la vuelta del cuello.** Original, antes, cruce ancho A y cruce fino B. La alternativa B oscurece ligeramente el tramo; no se adopta porque las hebras todavía se leen como una textura continua.
 
-[![Original, antes y variantes del canto del cuenco](CUENCO_CANTO_C2A_COMPARATIVA.jpg)](CUENCO_CANTO_C2A_COMPARATIVA.jpg)
+[![Original, antes y variantes de la cuerda](CUERDA_R2A_TRENZADO_COMPARATIVA.jpg)](CUERDA_R2A_TRENZADO_COMPARATIVA.jpg)
 
-[Evaluación y prueba reproducible](PLAN_CANTO_C2A.md).
+[Procedimiento reproducible](prueba_trenzado_r2a.py).
 
 ## Estado de trabajo y horarios
 
-**Domingo 6 de diciembre de 2026, 17:45 (hora peninsular).** Empezó la prueba del trenzado de la cuerda. El contraste global del dibujo se comprobará por separado.
+**Domingo 6 de diciembre de 2026 (hora peninsular).** Trenzado ensayado desde las 17:45. El siguiente inicio programado, a las 18:15, corresponde al contraste del dibujo completo y no a la cuerda sola.
 
 | Día | Hora peninsular | Prioridad prevista | Estado al corte |
 |---|---:|---|---|
-| Domingo 6 dic. 2026 | 17:45 | R2a · trenzado en ambas direcciones; conservar contorno, grosor y nudo. | En curso · inicio 17:45 |
+| Domingo 6 dic. 2026 | 17:45 | R2a · trenzado en ambas direcciones; conservar contorno, grosor y nudo. | Ensayo concluido · 17:45–17:47 · sin promoción |
 | Domingo 6 dic. 2026 | 18:15 | Conjunto · probar reducción del contraste global sin perder volumen ni sepia. | Programada |
 | Domingo 6 dic. 2026 | 18:45 | Retomar C2a o pasar al perfil de boca C4c o al apoyo P1a según el diagnóstico. | Programada |
 | Domingo 6 dic. 2026 | 19:15 | Siguiente frente que no dependa de un ensayo descartado; registrar veredicto y acción siguiente. | Programada |
@@ -46,8 +46,9 @@ Los focos de las últimas tres tandas son orientativos: se eligen según la evid
 
 | Frente | Comparativos | Selección o descarte |
 |---|---|---|
-| C2a · canto, última prueba | [Cuenco, original y A/B](CUENCO_CANTO_C2A_COMPARATIVA.jpg) · [diagnóstico](PLAN_CANTO_C2A.md) | Se descarta el doble filo inicial. A y B hacen visible la cara frontal; ninguna queda seleccionada para integrar mientras no pase el espesor. |
+| C2a · canto | [Cuenco, original y A/B](CUENCO_CANTO_C2A_COMPARATIVA.jpg) · [diagnóstico](PLAN_CANTO_C2A.md) | Se descarta el doble filo inicial. A y B hacen visible la cara frontal; ninguna queda seleccionada para integrar mientras no pase el espesor. |
 | F1–F2 · unión de los dedos | [Dos perfiles conjuntos](DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg) · [geometría del surco](DEDO_GORDO_SURCO_GEOMETRIA_COMPARATIVA.jpg) · [anchuras de sombra](DEDO_GORDO_APOYO_LOCAL_COMPARATIVA.jpg) | Ninguna pasa en conjunto. B sirve para estudiar la retracción, no para el montaje. Se rota a otra parte. |
+| R2a · última prueba de cruces | [Original, control y A/B](CUERDA_R2A_TRENZADO_COMPARATIVA.jpg) · [código](prueba_trenzado_r2a.py) | B sirve como ensayo local; no pasa. La selección histórica del recorrido A y la nota no cambian. |
 | R2a/R2b · cuerda y nudo | [Cuerda y pie, A/B](CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg) · [ficha de evaluación](PLAN_CIERRE_CUERDA_Y_PIE.md) | A, preferida por Víctor como punto de partida. El nudo y el contraste aún no están aprobados. |
 | M1c/C3b/C4b · materiales | [Lana y madera](MANTA_Y_CUENCO_MATERIA_SEPIA_COMPARATIVA.jpg) · [extremos y grano](MANTA_PUNTAS_GRANO_COMPARATIVA.jpg) | Preservar la franja baja de manta. La veta interrumpida y la trama alta son ensayos; no se adoptan como acabado. |
 | IC · color | [Original, neutro y sepia](CUENCO_SEPIA_COMPARATIVA.jpg) · [montaje editable](CUENCO_MONTAJE_SEPIA.ora) | Sepia claro seleccionado como base cromática; **3/4**, sin que ello apruebe los demás detalles. |
@@ -77,7 +78,7 @@ En las fichas de abajo, «comparativa» señala la mejor evidencia disponible, n
 | R1a | Tramo que baja del cuenco | 2/4 | [observado](PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Separar suspensión y contacto sin repartir la sombra por igual. | [Comparativa](MAPA_MICROESCENA_COMPARADO.jpg). Recorrido actual como control; falta distinguir mejor tramo suspendido y apoyado. |
 | R1b | Lazada apoyada y torsión | 2/4 | [ensayado](PLAN_PLIEGUE_BAJO_CUERDA.md) | Revisar el cruce con el lomo de la manta y la tensión del arco. | [Comparativa](MANTA_PLIEGUE_BAJO_CUERDA_COMPARATIVA.jpg). Mantener la cuerda fija para estudiar el paño; no confundirlo con aprobación de la lazada. |
 | R1c | Punta abierta y fibras | 2/4 | [observado](PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Separar pocas hebras, con finales a distinta altura y apoyos. | [Comparativa](CORDEL_ESTUDIO.jpg). Conservar la lectura de las tres hebras como guía; la apertura final se revisa en conjunto. |
-| R2a | Vuelta alrededor del cuello | 2/4 | [ensayado](PLAN_CIERRE_CUERDA_Y_PIE.md) | Mantener el recorrido de A; la cuerda debe desaparecer detrás. | [Comparativa](CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg). A fue elegida como punto de partida por el recorrido bajo el canto, no como aprobación del nudo. |
+| R2a | Vuelta alrededor del cuello | 2/4 | [ensayado](PLAN_CIERRE_CUERDA_Y_PIE.md) | Mantener el recorrido de A; la cuerda debe desaparecer detrás. | [Comparativa](CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg). A fue elegida como punto de partida por el recorrido, no como aprobación del nudo. [Ensayo de cruces](CUERDA_R2A_TRENZADO_COMPARATIVA.jpg): 2/4, sin integración. |
 | R2b | Remate del nudo | 1/4 | [ensayado](PLAN_CIERRE_CUERDA_Y_PIE.md) | Compactar el cruce, asegurar continuidad e impedir que parezca pegado. | [Comparativa](CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg). El cruce ya es visible, pero se sigue viendo abultado; sin aprobado. |
 
 ## Manta
@@ -145,6 +146,13 @@ El detalle está dentro del tablero. Los estudios se pueden desplegar por zona; 
 
 <details open>
 <summary><strong>Cuerda: caída, lazada, cabos y nudo</strong></summary>
+
+**6 dic., R2a · cruces opuestos.** Se probaron dos familias diagonales con alternancia de cuál se ve por encima. A separa más los cruces; B los estrecha y oscurece el contacto sin aclarar los cabos. Se conservaron el alfa, el recorrido, el nudo y el resto de la escena. El chequeo píxel a píxel limitó los cambios a 1.863 píxeles en A y 1.852 en B, dentro de la vuelta. La intensidad RGB media de esos píxeles pasó de 190,5 a 187,9 en A y de 190,4 a 185,4 en B. No se aplicó ningún ajuste global.
+
+![Original, antes y variantes de los cruces](CUERDA_R2A_TRENZADO_COMPARATIVA.jpg)
+
+**Dictamen:** B tiene mejor separación que A en el recorte, pero no se aprecia la torsión de los cabos a escala de escena. Ambas quedan como pruebas; R2a sigue en **2/4** y R2b no se reevalúa. Para volver a la cuerda, dibujar primero cada cabo como un volumen individual y después resolver el solape, no limitarse a una trama sobre un cilindro. La siguiente tanda cambia de frente al contraste global.
+
 
 [![Comparativa: Cuerda: caída, lazada, cabos y nudo](CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg)](CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg)
 
