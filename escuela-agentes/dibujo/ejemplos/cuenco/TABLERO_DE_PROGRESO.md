@@ -17,17 +17,17 @@
 
 **42 detalles registrados · 1 con correspondencia suficiente · 40 necesitan trabajo · 1 por puntuar.** No saco una nota media: el sepia no compensa un dedo que no apoya o una boca de cuenco mal resuelta.
 
-**En foco:** F1–F5 cotejados con el original. La prueba local de F1/F2/F5 aún no resuelve el perfil ni el apoyo. Sigue la tanda de luces de las piedras, sin cambiar el criterio de contraste global.
+**En foco:** cotejo de las luces de las dos piedras. B reduce el casquete de brillos repetidos, pero no separa todavía las caras como el original. P1b/P2a siguen en 2/4. Serie de cuatro tandas terminada.
 
 [Mapa de recortes comparados](MAPA_MICROESCENA_COMPARADO.jpg) · [Plan de despiece completo](PLAN_DESPIECE_MINUCIOSO_CUENCO.md)
 
 ## Última evolución del dibujo
 
-**Dedos · observación de los cinco y prueba en F1, F2 y F5.** Las uñas y el giro de las puntas se probaron por separado. La variante B retrae el apoyo, pero deja un reborde y no se integra. **1/4** en los cinco.
+**Piedras · luces sin repetición regular.** Se probó relocalizar luces en caras asimétricas sin mover piedras ni apoyos. B se retiene como recorte de trabajo, no como acabado integrado. P1b/P2a **2/4**.
 
-[![Original, antes y variantes de los dedos](DEDOS_PLANOS_DISTALES_COMPARATIVA.jpg)](DEDOS_PLANOS_DISTALES_COMPARATIVA.jpg)
+[![Original, antes y variantes de las luces de las piedras](PIEDRAS_CLAROS_ORGANICOS_COMPARATIVA.jpg)](PIEDRAS_CLAROS_ORGANICOS_COMPARATIVA.jpg)
 
-[Diagnóstico dedo por dedo](PLAN_CINCO_DEDOS.md#segunda-lectura-planos-y-apoyo) · [Código](prueba_planos_distales.py). El [contraste global A](CONTRASTE_GLOBAL_CUENCO_COMPARATIVA.jpg) sigue como referencia aparte.
+[Procedimiento reproducible](prueba_claros_piedras.py) · [Prueba de los dedos](DEDOS_PLANOS_DISTALES_COMPARATIVA.jpg) · [Contraste global](CONTRASTE_GLOBAL_CUENCO_COMPARATIVA.jpg).
 
 ### Prueba adicional · lomo delantero de la manta (M2a)
 
@@ -37,16 +37,16 @@ Separación de luces y sombras antes de retocar la textura. El valle se lee algo
 
 ## Estado de trabajo y horarios
 
-**Domingo 6 de diciembre de 2026, 19:15 (hora peninsular).** En curso: comprobación de luces irregulares en las dos piedras sin retocar sus siluetas ni apoyos.
+**Domingo 6 de diciembre de 2026, 19:15 (hora peninsular).** Terminó la prueba de piedras y la serie de cuatro tandas. El estudio queda en pausa, sin otra tanda de dibujo programada en esta serie. Pendientes: lectura de las caras minerales y geometría del apoyo de los dedos.
 
 | Día | Hora peninsular | Prioridad prevista | Estado al corte |
 |---|---:|---|---|
 | Domingo 6 dic. 2026 | 17:45 | R2a · trenzado en ambas direcciones; conservar contorno, grosor y nudo. | Ensayo concluido · 17:45–17:47 · sin promoción |
 | Domingo 6 dic. 2026 | 18:15 | Conjunto · probar reducción del contraste global sin perder volumen ni sepia. | Ensayo concluido · 18:16–18:17 · A como referencia |
 | Domingo 6 dic. 2026 | 18:45 | Dedos · cotejo uno a uno: forma retraída, falanges, uñas y sombras cortas. | Ensayo concluido · 18:45–18:47 · sin promoción |
-| Domingo 6 dic. 2026 | 19:15 | Piedras · eliminar la repetición de brillos; seguir las caras con claros desiguales. | En curso · inicio 19:15 |
+| Domingo 6 dic. 2026 | 19:15 | Piedras · eliminar la repetición de brillos; seguir las caras con claros desiguales. | Ensayo concluido · 19:15–19:15 · sin promoción |
 
-Los focos de las últimas tres tandas son orientativos: se eligen según la evidencia de la anterior, sin elevar notas por calendario.
+Las cuatro tandas quedan documentadas. La mejora tonal del conjunto no eleva por sí sola la nota de un detalle.
 
 **Aprendizaje externo:** [prueba de Resource2Skill y tutoriales de pintura](NOTA_PILOTO_RESOURCE2SKILL.md). Incluye técnicas cotejadas en fuentes de los pintores y la prueba local de la manta; sin extracción de vídeo.
 
@@ -54,6 +54,7 @@ Los focos de las últimas tres tandas son orientativos: se eligen según la evid
 
 | Frente | Comparativos | Selección o descarte |
 |---|---|---|
+| P1b/P2a · luces de piedras | [Original, control y A/B](PIEDRAS_CLAROS_ORGANICOS_COMPARATIVA.jpg) · [código](prueba_claros_piedras.py) | B reduce el casquete repetitivo, pero no acredita todavía los tres planos. No se integra. |
 | Conjunto · contraste global | [Original, control y A/B](CONTRASTE_GLOBAL_CUENCO_COMPARATIVA.jpg) · [mediciones](contraste.json) | A reduce el rango un 6,8 % y deja visibles los apoyos. B se descarta para esta pasada. |
 | C2a · canto | [Cuenco, original y A/B](CUENCO_CANTO_C2A_COMPARATIVA.jpg) · [diagnóstico](PLAN_CANTO_C2A.md) | Se descarta el doble filo inicial. A y B hacen visible la cara frontal; ninguna queda seleccionada para integrar mientras no pase el espesor. |
 | F1/F2/F5 · planos distales | [Original, control y A/B](DEDOS_PLANOS_DISTALES_COMPARATIVA.jpg) · [cotejo](PLAN_CINCO_DEDOS.md#segunda-lectura-planos-y-apoyo) | B prueba retracción, uña parcial y apoyo sin tocar el empeine; se descarta la integración por lectura plana y reborde nuevo. |
@@ -110,8 +111,8 @@ En las fichas de abajo, «comparativa» señala la mejor evidencia disponible, n
 | ID | Detalle | Nota | Estado | Qué falta o qué conservar | Comparativa y selección |
 |---|---|---:|---|---|---|
 | P1a | Piedra trasera: forma y apoyo | 2/4 | [ensayo base](CASO_CUENCO.md) | Conservar la inclinación, aplanar el apoyo sin hacer un óvalo. | [Comparativa](PIEDRA_POSTERIOR_ETAPAS.jpg). Hay una solución en el montaje de trabajo, no cierre: se comprobará de nuevo el apoyo. |
-| P1b | Piedra trasera: caras y rugosidad | 2/4 | [ensayo base](CASO_CUENCO.md) | Hacer que cada claro marque un plano distinto; evitar brillos repetidos y reunir poros en grupos. | [Comparativa](CUENCO_PIEDRA_POSTERIOR_COMPARATIVA.jpg). Rugosidad parcial; comprobar que no se repitan las marcas en la cara clara. |
-| P2a | Piedra delantera: perfil y luz ramificada | 2/4 | [ensayo base](CASO_CUENCO.md) | Leer el giro con claros progresivos de ancho, borde y separación desiguales, sin punta ni rayas blancas. | [Comparativa](PIEDRA_LUZ_RAMIFICADA_COMPARATIVA.jpg). La luz ramificada se conserva como pista de trabajo, no como copia fiel de las caras. |
+| P1b | Piedra trasera: caras y rugosidad | 2/4 | [ensayo base](CASO_CUENCO.md) | Hacer que cada claro marque un plano distinto; evitar brillos repetidos y reunir poros en grupos. | [Comparativa](CUENCO_PIEDRA_POSTERIOR_COMPARATIVA.jpg). Rugosidad parcial; comprobar que no se repitan las marcas en la cara clara.  [Nueva prueba](PIEDRAS_CLAROS_ORGANICOS_COMPARATIVA.jpg): Mantener el claro ancho y roto, no volver al brillo regular. |
+| P2a | Piedra delantera: perfil y luz ramificada | 2/4 | [ensayo base](CASO_CUENCO.md) | Leer el giro con claros progresivos de ancho, borde y separación desiguales, sin punta ni rayas blancas. | [Comparativa](PIEDRA_LUZ_RAMIFICADA_COMPARATIVA.jpg). La luz ramificada se conserva como pista de trabajo, no como copia fiel de las caras.  [Nueva prueba](PIEDRAS_CLAROS_ORGANICOS_COMPARATIVA.jpg): Las ramas apenas separan los planos; sin promoción. |
 | P2b | Piedra delantera: poros y contacto | 2/4 | [ensayo base](CASO_CUENCO.md) | Separar rugosidad de sombra y corte del apoyo. | [Comparativa](PIEDRA_GRANO_COMPARATIVA.jpg). Separar grano mineral y sombra. La textura del ensayo todavía no basta. |
 | PG1 | Gravilla: tamaños, grupos y huecos | 1/4 | [ensayo base](CASO_CUENCO.md) | Pasar primero por medianas y huecos; después por partículas menores. | [Comparativa](PEDREGAL_COMPARATIVA.jpg). Primera grava del montaje; falta jerarquía entre tamaños y grupos. |
 | PG2 | Gravilla: polvo, perspectiva y apoyo | 1/4 | [observado](PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Sombra corta por debajo de cada grupo; suavizar hacia el fondo. | [Comparativa](PEDREGAL_COMPARATIVA.jpg). Hay contexto para observar el contacto. Sin un ensayo reciente aislado del polvo. |
@@ -192,6 +193,13 @@ El detalle está dentro del tablero. Los estudios se pueden desplegar por zona; 
 
 <details open>
 <summary><strong>Piedras y camino: caras, rugosidad, polvo y apoyos</strong></summary>
+
+**6 dic., P1b/P2a · comprobación de luces orgánicas.** El original trasero tiene un claro oblicuo y ancho sobre una cara, no una colección de poros brillantes repetidos. En el delantero la luz cambia de ancho y va perdiendo borde hacia la izquierda. A agrupa los claros; B reduce más el casquete, diferencia los bordes en la piedra trasera y prueba tres ramas desiguales en la delantera. No modifica la silueta, el alfa, el apoyo ni las demás capas. El cotejo píxel a píxel limitó B a 7.387 píxeles de la trasera y 6.578 de la delantera; sus deltas Y P5/P50/P95 fueron −14/−2/+6 y −17/−1/+13, respectivamente.
+
+![Original, antes y pruebas de las dos caras iluminadas](PIEDRAS_CLAROS_ORGANICOS_COMPARATIVA.jpg)
+
+**Dictamen:** B reduce el brillo repetitivo al ampliar, con menos diferencia a escala de escena. En la delantera, la luz aún parece una banda en lugar de separar planos; no se integra. Se conservan 2/4 en P1b y P2a. Si se retoma, construir primero la transición entre caras a partir de sus bordes observados y aplicar la rugosidad después, no intentar arreglar un plano con más granos claros.
+
 
 [![Comparativa: Piedras y camino: caras, rugosidad, polvo y apoyos](PIEDRA_POSTERIOR_ETAPAS.jpg)](PIEDRA_POSTERIOR_ETAPAS.jpg)
 
