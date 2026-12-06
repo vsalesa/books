@@ -1,0 +1,40 @@
+name: Pintar prueba C08 con pincel nativo
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/pincel-nativo-c08.yml'
+      - 'ndi-mandino-11/video/reels/pruebas/c08-cuenco/pincel_gimp.py'
+permissions:
+  contents: write
+jobs:
+  pincel:
+    runs-on: ubuntu-latest
+    container: debian:13-slim
+    timeout-minutes: 14
+    steps:
+      - run: |
+          apt-get update -qq
+          apt-get install -y --no-install-recommends git ca-certificates gimp gimp-data xvfb xauth python3
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: ndi-mandino-11/video/reels/pruebas/c08-cuenco/
+      - name: Pinceladas desde un lienzo en blanco
+        env:
+          ARTE_DIR: ndi-mandino-11/video/reels/pruebas/c08-cuenco/
+        run: |
+          set -eu
+          export ARTE_OUT="$GITHUB_WORKSPACE/$ARTE_DIR"
+          export GIMP3_DIRECTORY="$RUNNER_TEMP/gimp-config"
+          mkdir -p "$GIMP3_DIRECTORY"
+          cd "$ARTE_OUT"
+          xvfb-run -a gimp --new-instance --no-interface --batch-interpreter=python-fu-eval -b 'exec(open("pincel_gimp.py",encoding="utf-8").read())' --quit
+          python3 -c 'import struct; b=open("PINCEL_GIMP_C08.png","rb").read(24); assert b[:8] == b"\x89PNG\r\n\x1a\n" and struct.unpack(">II",b[16:24])==(820,1000)'
+          test -s PINCEL_GIMP_C08.xcf
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add PINCEL_GIMP_C08.png PINCEL_GIMP_C08.xcf
+          git diff --cached --quiet && exit 0
+          git commit -m 'Prueba C08: guardar las pinceladas nativas de GIMP'
+          git push origin HEAD:main
