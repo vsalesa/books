@@ -10,7 +10,7 @@
 | C02 | Las marcas del taller | Daro sigue las marcas sin ayuda; cesto vacío y palillo del nudo. | [Capítulo íntegro, 22:39, 128 imágenes únicas, controles y proyecto](c02-completo/master/README.md). |
 | C03 | Dos manos para un cesto | Mara sujeta el paño con los dientes; entre los dos ajustan el nudo. | [Capítulo íntegro, 12:29, 74 imágenes únicas, controles y proyecto](c03-completo/master/README.md). |
 | C04 | El camino roto | Elian deja ver la tablilla sin soltarla; tanteo junto al camino cortado. | [Capítulo íntegro, 16:03, 97 imágenes únicas, controles y proyecto](c04-completo/master/README.md). |
-| C05 | Lo que otros no ven | Profundidad entre dos árboles; mirar de nuevo y entregar el fragmento de barro. | Pendiente de guion de planos. |
+| C05 | Lo que otros no ven | Profundidad entre dos árboles; mirar de nuevo y entregar el fragmento de barro. | [Capítulo íntegro, 12:06, 81 imágenes únicas, controles y proyecto](c05-completo/master/README.md). |
 | C06 | El día que nos queda | Mara abre la bolsa; Elian mira las monedas y sostiene el pellejo de agua. | Pendiente de guion de planos. |
 | C07 | Una palabra de más | Mara recoge el cesto; Elian inicia un paso que no termina. | Pendiente de guion de planos. |
 | C08 | La demostración del siglo | Prueba del cuenco y la huella; Mara señala y Elian le cede el mérito. | Pendiente de guion de planos. |

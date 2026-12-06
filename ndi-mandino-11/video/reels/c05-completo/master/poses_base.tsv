@@ -1,0 +1,81 @@
+claro-con-loma	.31,.69,.19,.19,4,6,aire
+regresa-con-rama	.50,.72,.24,.23,13,11,paso;.67,.48,.19,.20,6,-5,aire
+comezon-tobillo	.30,.45,.25,.24,7,-13,toca;.46,.58,.21,.17,5,-11,toca
+piedra-suelta	.55,.47,.29,.19,16,-14,alza
+busca-loma	.58,.22,.21,.18,-4,7,mira;.44,.31,.25,.19,9,-9,alza
+arboles-vista-a	
+barro-arbol-partido	.58,.55,.31,.22,14,-4,toca
+jarra-cruza	.46,.69,.29,.24,10,9,paso;.71,.50,.23,.23,3,-10,alza
+mas-separados	
+mara-pregunta	.51,.32,.27,.23,7,-4,mira
+piedra-de-salma	.47,.69,.30,.23,9,12,paso
+arboles-vista-b	
+hueco-solo-hierba	.50,.58,.35,.17,12,-7,alza
+dibujo-no-anda	.50,.58,.32,.22,8,-11,alza;.57,.31,.25,.20,5,4,mira
+cerca-y-lejos	
+parece-misma-hondonada	
+mara-deja-jarra	.72,.63,.24,.17,0,12,apoya;.77,.77,.24,.18,-1,16,apoya
+vuelve-vista-a	.24,.66,.20,.25,3,7,apoya
+dorso-del-fragmento	.53,.61,.34,.22,13,-8,tira
+mara-llama-daro	.51,.49,.30,.21,10,-8,alza
+entrega-tras-senalar	.53,.61,.33,.23,13,-8,toca
+dos-posiciones	.50,.51,.28,.20,11,-8,alza
+daro-mira-fuera	.53,.36,.25,.23,9,-3,mira
+agachado-en-b	.25,.44,.28,.22,0,9,apoya;.31,.58,.24,.17,2,8,apoya
+no-es-un-no	.49,.31,.29,.22,4,0,mira
+que-queda-entre-ellos	.55,.47,.30,.18,12,-8,alza
+rama-aparta-hojas	.46,.63,.36,.20,22,-9,tira
+salma-deja-espera	.51,.46,.25,.20,12,-7,alza
+daro-se-adentra	.51,.69,.27,.25,9,10,paso
+loma-le-tapa	.56,.66,.28,.21,5,4,aire
+retira-la-manta	.64,.63,.36,.25,17,-16,tira;.30,.45,.21,.23,5,7,mira
+duda-del-barro	.56,.62,.27,.21,2,-9,alza
+regreso-imaginado	.49,.56,.30,.21,-11,11,suelta
+agua-sin-respuesta	.52,.62,.29,.17,14,-4,apoya
+decidir-una-vez	.58,.42,.28,.19,1,-9,alza
+rama-y-daro	.55,.48,.27,.16,7,4,aire;.61,.66,.20,.20,8,7,paso
+baja-buscando-apoyo	.49,.78,.28,.21,-9,16,paso;.63,.54,.31,.22,6,6,alza
+vaguada-con-anchura	
+todavia-no-molino	.55,.49,.29,.23,13,-7,alza
+daro-comprueba-entrada	.56,.71,.25,.23,9,10,paso
+salma-retiene-carga	.52,.47,.29,.21,-9,4,tira
+mulas-entran	.52,.71,.28,.25,11,13,paso;.52,.33,.23,.17,6,9,apoya
+trabajo-de-verlo	.53,.39,.27,.25,8,2,mira
+dentro-del-hueco	
+helechos-sin-agua	.54,.59,.22,.21,5,-4,aire
+dos-veredas	.38,.55,.27,.20,9,-14,alza
+sol-por-otro-lado	.49,.62,.32,.20,4,0,aire
+la-marca-no-acelera	.57,.29,.26,.17,8,7,toca
+ve-tejadillo	
+pies-cansados	.53,.65,.31,.22,-9,11,toca
+daro-sin-mula	.54,.66,.28,.23,12,9,paso
+cuerda-en-el-muro	.48,.61,.32,.11,4,4,aire
+tres-ovejas	.46,.60,.25,.17,6,-6,mira;.72,.54,.16,.17,2,5,aire
+muchacho-y-vara	.53,.52,.21,.23,11,-5,alza
+daro-manos-a-la-vista	.36,.40,.22,.20,-7,-13,alza;.68,.39,.22,.19,7,-13,alza
+hombre-del-techo	.52,.32,.23,.18,-10,5,toca
+pregunta-por-el-muro	.45,.49,.26,.22,14,-7,alza
+no-caben-todos	.59,.48,.30,.23,9,-9,alza
+hueco-bajo-tejado	
+manta-imaginada	
+daro-retrocede	.58,.65,.28,.22,-9,7,paso
+bala-el-cordero	.53,.33,.25,.22,-9,3,mira
+muchacho-con-cordero	.51,.54,.37,.22,-3,-9,alza;.63,.62,.19,.15,4,8,apoya
+padre-levanta-cuerda	.38,.61,.32,.19,5,-21,alza;.67,.57,.26,.21,5,7,apoya
+hueco-para-ellos	.59,.61,.24,.20,-1,4,apoya
+otro-sitio-seco	.54,.47,.30,.21,11,-8,alza
+recodo-piedras-planas	.40,.41,.31,.18,12,-7,alza
+mara-a-su-lado	.43,.55,.25,.20,7,8,paso
+manta-aun-enrollada	.50,.65,.31,.21,8,9,toca
+dos-dedos-en-bolsa	.50,.53,.27,.21,13,9,toca
+agacha-junto-a-cuerda	.44,.63,.24,.22,5,14,apoya
+cuando-duerma	.54,.57,.32,.23,0,7,apoya
+alcanzar-el-pan	.24,.60,.25,.17,16,-7,alza;.43,.51,.22,.14,-8,6,toca
+ya-lo-he-mirado	.51,.32,.27,.17,-9,4,mira
+suben-serpenteo	.50,.66,.32,.22,12,8,paso
+punta-de-tunica	.54,.54,.32,.23,16,-7,aire
+recodo-sin-techo	
+ata-primera-mula	.54,.58,.34,.20,-11,-7,tira
+cesto-al-suelo	.53,.61,.34,.23,-1,18,apoya
+barro-dos-caras	.61,.62,.32,.19,7,-9,tira;.49,.51,.21,.17,-4,8,toca
+arboles-hacia-arriba	.52,.60,.39,.25,5,-11,alza

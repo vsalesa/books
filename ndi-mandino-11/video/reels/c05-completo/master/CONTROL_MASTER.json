@@ -1,0 +1,145 @@
+{
+  "capitulo": "Lo que otros no ven",
+  "fuente_audio_sha256": "bec4390cb62bd87f26bc929c016c43712ffa3e3efe34b83c2746645cf76e6529",
+  "master_sha256": "2f187c8961393fc103367eb38772f7433267bba195de454ff06d9f9b0789a12b",
+  "bytes": 122689497,
+  "fotogramas": 17435,
+  "duracion_video": 726.4583333333334,
+  "ancho": 1080,
+  "alto": 1920,
+  "fps": 24,
+  "planos": 81,
+  "originales": 81,
+  "bloques": [
+    {
+      "block": 1,
+      "shots": 19,
+      "unique_sources": 19,
+      "video_frames": 3816,
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "seconds": 159.0,
+      "audio_s": 159.0,
+      "audio_lag_ms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audio_match": [
+        0.99998,
+        0.99997,
+        0.99997,
+        0.99999
+      ],
+      "first_frame": 0,
+      "last_frame_exclusive": 3816,
+      "decoded_without_errors": true
+    },
+    {
+      "block": 2,
+      "shots": 20,
+      "unique_sources": 20,
+      "video_frames": 4266,
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "seconds": 177.75,
+      "audio_s": 177.75,
+      "audio_lag_ms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audio_match": [
+        0.99997,
+        0.99996,
+        0.99997,
+        0.99999
+      ],
+      "first_frame": 3816,
+      "last_frame_exclusive": 8082,
+      "decoded_without_errors": true
+    },
+    {
+      "block": 3,
+      "shots": 42,
+      "unique_sources": 42,
+      "video_frames": 9353,
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "seconds": 389.7083333333333,
+      "audio_s": 389.698,
+      "audio_lag_ms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audio_match": [
+        0.99998,
+        0.99998,
+        0.99998,
+        1.0
+      ],
+      "first_frame": 8082,
+      "last_frame_exclusive": 17435,
+      "decoded_without_errors": true
+    }
+  ],
+  "cotejo_audio_continuo": [
+    {
+      "segundo": 37.2,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99996
+    },
+    {
+      "segundo": 118.0,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99997
+    },
+    {
+      "segundo": 191.4,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99997
+    },
+    {
+      "segundo": 247.8,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99998
+    },
+    {
+      "segundo": 297.3,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99998
+    },
+    {
+      "segundo": 355.6,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99998
+    },
+    {
+      "segundo": 458.1,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99998
+    },
+    {
+      "segundo": 531.7,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99995
+    },
+    {
+      "segundo": 633.1,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99998
+    },
+    {
+      "segundo": 716.2,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99998
+    }
+  ]
+}

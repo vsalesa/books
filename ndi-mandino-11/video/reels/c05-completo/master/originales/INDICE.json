@@ -1,0 +1,364 @@
+{
+  "lotes": [
+    {
+      "archivo": "laminas-01.zip",
+      "sha256": "11449b09c24c223cce33678325b3a988b230865450be7cf5dbb43e42a7c02f82",
+      "fuentes": [
+        {
+          "archivo": "claro-con-loma.png",
+          "sha256": "7f741e337903055b3cb3d2408747915ed55497f1d03b08825964c2bddb0bbfbd"
+        },
+        {
+          "archivo": "regresa-con-rama.png",
+          "sha256": "50756dcd45824d2ae062a133887fd2373d32c238713a5d67c571654870c069d9"
+        },
+        {
+          "archivo": "comezon-tobillo.png",
+          "sha256": "77af1a999d9786a70fb7d43f7ef9d7fc37e0c44c7e2788e6393ba1e46f77fcd0"
+        },
+        {
+          "archivo": "piedra-suelta.png",
+          "sha256": "5a53917234f1baedd5cdb13195df36276407cd77065c4d1b35f7a75bfce594f2"
+        },
+        {
+          "archivo": "busca-loma.png",
+          "sha256": "bdc63f9e476d39e192e9909e30e506757e9d01a98ce4d8f18d469d32347cbf91"
+        },
+        {
+          "archivo": "arboles-vista-a.png",
+          "sha256": "00cd3d89b94182f548d814d017e8133e8ab07d8b1f3383a9d143add7c11b56d3"
+        },
+        {
+          "archivo": "barro-arbol-partido.png",
+          "sha256": "191ffd29af2d5fcf544f9d853794b1955f81ea57ac316d9306acbbf2618510bc"
+        },
+        {
+          "archivo": "jarra-cruza.png",
+          "sha256": "d18456523894ecd878ba29d98c2a3b63000bc3b40aafeba4f37f4aefe0ca509e"
+        },
+        {
+          "archivo": "mas-separados.png",
+          "sha256": "bdc9767b47dbc6f4a55982cb1d8ee4433f90dde542a1a4b853ed312e31b2a5b8"
+        },
+        {
+          "archivo": "mara-pregunta.png",
+          "sha256": "bdadeadcf3408070b359ad5f6822a83e1041f31c9d443aa2320fb255a36df7b9"
+        },
+        {
+          "archivo": "piedra-de-salma.png",
+          "sha256": "098aeb1b3630ca8122ecbf7ba6174f346a03ddaf9b089e225154d6e14f259902"
+        },
+        {
+          "archivo": "arboles-vista-b.png",
+          "sha256": "88ab967dfa9a86a681507003e76bba552d6143dfb239d82787afc7919c09e6dd"
+        },
+        {
+          "archivo": "hueco-solo-hierba.png",
+          "sha256": "b8916fa8c34081a4f05e1e21a1da72d3314e724c42c45bc80c491d33cfba7992"
+        },
+        {
+          "archivo": "dibujo-no-anda.png",
+          "sha256": "556f22c184fd363cbc96c93945d17d49fd195c8ce5b378ded80363aae0ab6b5e"
+        },
+        {
+          "archivo": "cerca-y-lejos.png",
+          "sha256": "a250ca639b8a44fceeb58525784506b821d3747b145d6fb54ea53aae7a547e50"
+        }
+      ]
+    },
+    {
+      "archivo": "laminas-02.zip",
+      "sha256": "6230f834e7feb5d2622633bf3a477088808179fe64aa5ec17960dbfbeb3fc780",
+      "fuentes": [
+        {
+          "archivo": "parece-misma-hondonada.png",
+          "sha256": "2b7aa6e139dcc833615b37615cde9f06c0f362abef634e08e1a7b6b38d1a67c4"
+        },
+        {
+          "archivo": "mara-deja-jarra.png",
+          "sha256": "3cc153380d2788a789df0e9fbe0f5521ed7dbfcbf6d44af92e1ead46422d55e6"
+        },
+        {
+          "archivo": "vuelve-vista-a.png",
+          "sha256": "9e457150e35f26126b099bbff1efad0c3cf33789959a7ddbb506a36e9809aa4e"
+        },
+        {
+          "archivo": "dorso-del-fragmento.png",
+          "sha256": "0a2eef527cec54a92fb2059016bbefc4cf42414b56495f1be6ca83968d8f6c42"
+        },
+        {
+          "archivo": "mara-llama-daro.png",
+          "sha256": "96baf535c9bb329ecd9e4dfa79a7912e5a9464965ce42a22dfe9ce04dd2b5529"
+        },
+        {
+          "archivo": "entrega-tras-senalar.png",
+          "sha256": "24b3498e2bbb916383faf49550784c3dca8bbc993ef304c9e5c92111a5ff4466"
+        },
+        {
+          "archivo": "dos-posiciones.png",
+          "sha256": "1eafba644090832d3e1d196614a8e7cdc1b5a3ba602f99bc81de53cd54f0856f"
+        },
+        {
+          "archivo": "daro-mira-fuera.png",
+          "sha256": "dd506474654556ca19575b9bd4b8198e10c1eb0bb938f50e9b9de81a9c24f48d"
+        },
+        {
+          "archivo": "agachado-en-b.png",
+          "sha256": "ce62772ec3a3f2b4bd7e8b0a811fb7855bdb8911d8485ad57c60e05bad89a9f4"
+        },
+        {
+          "archivo": "no-es-un-no.png",
+          "sha256": "532f43df085ed39be7a007651323e85a03cd4b0bcfe22c86af3b1cb8191903ea"
+        },
+        {
+          "archivo": "que-queda-entre-ellos.png",
+          "sha256": "c7588b4803183ab0a6c030810db0d6c8aaf642bea508c50703db0c6d1a4d4746"
+        },
+        {
+          "archivo": "rama-aparta-hojas.png",
+          "sha256": "3a04fa2415bb3ae6ea502001810c531018687665b37484b8de748ddf7aa15950"
+        },
+        {
+          "archivo": "salma-deja-espera.png",
+          "sha256": "0f6fe82e73efa37d0d4f8018146aedb60459da0f59732a173817639d5c218e1e"
+        },
+        {
+          "archivo": "daro-se-adentra.png",
+          "sha256": "f108bc3913fb1753b9570d9df677c61e46dd675e95866ab1ee8cd9a2d063277a"
+        }
+      ]
+    },
+    {
+      "archivo": "laminas-03.zip",
+      "sha256": "29fbccf99bfe0001d1f13c1bc2cc0d18f5a59283393ff4b3ff18a85655793f5e",
+      "fuentes": [
+        {
+          "archivo": "loma-le-tapa.png",
+          "sha256": "db09c29bfc41d84d7b648eb946c1501e0f4eb7d834ff01a2e5ca79d51759b265"
+        },
+        {
+          "archivo": "retira-la-manta.png",
+          "sha256": "7441103b30d74f8f7cdf24db7a472aa3f4825945dbed6acdaa292191d8957f2e"
+        },
+        {
+          "archivo": "duda-del-barro.png",
+          "sha256": "cdf551393af0856645e046d28d4d8800176c56e1b82e89dc6c9549ca4218b019"
+        },
+        {
+          "archivo": "regreso-imaginado.png",
+          "sha256": "57264560c059fa693628e6e3fa279bd39d73214f0ab2901fd01b3692d7e61c0e"
+        },
+        {
+          "archivo": "agua-sin-respuesta.png",
+          "sha256": "132e7bb2b9d53bb765dd9ef716f517df6b60fb8f1a3dfad6847888b0a5bb5d1a"
+        },
+        {
+          "archivo": "decidir-una-vez.png",
+          "sha256": "743fdac3e4bbd2535d359dd244dad5c15bca7eb2930062a8f3ea47b9f90c5332"
+        },
+        {
+          "archivo": "rama-y-daro.png",
+          "sha256": "368e0abca3a80d81e7a552375a840a8aa8018cb8ca0a7a14091d80dffb1714bb"
+        },
+        {
+          "archivo": "baja-buscando-apoyo.png",
+          "sha256": "773c79994ffe91cb168a31b9971a30426314bc2b2ceb912144ef6f33b35dac83"
+        },
+        {
+          "archivo": "vaguada-con-anchura.png",
+          "sha256": "ee421198d19ff442436a24db17d0e5c6608c9227e1c758121225278be49daa7e"
+        },
+        {
+          "archivo": "todavia-no-molino.png",
+          "sha256": "35083514770e5d242124ba5f52bae2df5b36499bd5f6510e212df8bee973430f"
+        },
+        {
+          "archivo": "daro-comprueba-entrada.png",
+          "sha256": "0875e280e8bdf4da09c80ee6809f2f15499c64598fb891b485a96e1314828e20"
+        },
+        {
+          "archivo": "salma-retiene-carga.png",
+          "sha256": "6b33f580691c74eef2dd59acdf5fb6f370d3d7f4c6282f5b55901dbbc118fab2"
+        },
+        {
+          "archivo": "mulas-entran.png",
+          "sha256": "ebac486659e168001de9073e6dd394a4977fe61baf84f426033a9198e55828ef"
+        },
+        {
+          "archivo": "trabajo-de-verlo.png",
+          "sha256": "98e3b702822e3bc45e235d6ecf08fa50b7210a1e7beef853a62650cfc6742158"
+        },
+        {
+          "archivo": "dentro-del-hueco.png",
+          "sha256": "2cd534cbf7a8219971679e060ab85d406dc69cfa3d0e6dd2ac4d8356933cc7fa"
+        },
+        {
+          "archivo": "helechos-sin-agua.png",
+          "sha256": "e194d735ac6ec4606aa6ecc960b0c4f4fbcb20eb4f0dedca450c4cf7f47df543"
+        }
+      ]
+    },
+    {
+      "archivo": "laminas-04.zip",
+      "sha256": "0c152046cd347b215d2be4bfa8f66b5a9d73bc4eef1451a82d09ec47c759c06d",
+      "fuentes": [
+        {
+          "archivo": "dos-veredas.png",
+          "sha256": "5bbe2ccab4b65446d86a37f12c00d5741d901a2b61f3f7e48051216f054b1bb6"
+        },
+        {
+          "archivo": "sol-por-otro-lado.png",
+          "sha256": "ebc122b2f3e3a2acea7d45127cf21d746eba82a9f94b8c5f84e16d88e6d39e45"
+        },
+        {
+          "archivo": "la-marca-no-acelera.png",
+          "sha256": "9c89305f08f9ea9345feb21e221d4ad8121f7321aa9d33cfce32bcb198af4e0e"
+        },
+        {
+          "archivo": "ve-tejadillo.png",
+          "sha256": "c2d1d710ba2454cc2cce6a47411eb78413c8cfb9761f28289c2b821375e8d9ce"
+        },
+        {
+          "archivo": "pies-cansados.png",
+          "sha256": "81f00c24115b0bfe39314931fe9076d03ef8d6526abd7e226793eabfcc112109"
+        },
+        {
+          "archivo": "daro-sin-mula.png",
+          "sha256": "79aa89467e0490241001bd06c5c936eb5b6a2bb16d49d8a9aa1721a20729a4bc"
+        },
+        {
+          "archivo": "cuerda-en-el-muro.png",
+          "sha256": "cc991571c3c83228af5aa4581b8ea0d67a8510fc4b416271411ae3fbeaa8bbc7"
+        },
+        {
+          "archivo": "tres-ovejas.png",
+          "sha256": "3af8c27729d2fb4aa2206f5b6c2c7159c20e8aa3c52d1118a3ab66090b476138"
+        },
+        {
+          "archivo": "muchacho-y-vara.png",
+          "sha256": "fd911105be9c25be10a13b94c7f0c40bff7eef701f490fcae6080ba45c9dc1ef"
+        },
+        {
+          "archivo": "daro-manos-a-la-vista.png",
+          "sha256": "47a2f2cbf6d5053f803d85522d94f747d452365a45dbfaf36cc6478cce865f24"
+        },
+        {
+          "archivo": "hombre-del-techo.png",
+          "sha256": "8e794ad0f24250c9032d0e53d780a14d9b6f2e10ba258a839d6f7e71a07eed3a"
+        },
+        {
+          "archivo": "pregunta-por-el-muro.png",
+          "sha256": "8cfd044e1cae99eb83875455e7157a65d5ac2b49b45322ec06fb2f94d9c963b5"
+        },
+        {
+          "archivo": "no-caben-todos.png",
+          "sha256": "0e9a6bc1595da24734c1c3ea015562d0dc0b86590d3f1a3dfb193e7bd78c9ddf"
+        }
+      ]
+    },
+    {
+      "archivo": "laminas-05.zip",
+      "sha256": "cfe5dd5659605a642ff1f6db50e7678d952bcd0a1a5adb6ed4a0e4d0c59b5cc6",
+      "fuentes": [
+        {
+          "archivo": "hueco-bajo-tejado.png",
+          "sha256": "1cfc3f374c402c57d5dda12dd1e25235a767636ff8f2b32ec46ad70eaed03fdf"
+        },
+        {
+          "archivo": "manta-imaginada.png",
+          "sha256": "5b308a5a5c93e1ece5737fedbdff6971da2cd78cb58d5d51328e4857f3e894c6"
+        },
+        {
+          "archivo": "daro-retrocede.png",
+          "sha256": "14d50b0637c6e3510b105edf5cc4c41fd64a0af9a103303def2bf1f803f78132"
+        },
+        {
+          "archivo": "bala-el-cordero.png",
+          "sha256": "94a398f5721d9259ac483ad010540c6eec98f3ef1722a595a3d2a67427df0f4b"
+        },
+        {
+          "archivo": "muchacho-con-cordero.png",
+          "sha256": "1969c975bf82299ce1a86daf399f32aacbe094fe8d343504ae06ee5d3c3a3385"
+        },
+        {
+          "archivo": "padre-levanta-cuerda.png",
+          "sha256": "1b544ba6ceebf77117f9a12b1b694497f4eb09c7bc2bbdc617e296bc8f249d02"
+        },
+        {
+          "archivo": "hueco-para-ellos.png",
+          "sha256": "ac09cfc65108a237083117c257a97ee563e83d98c61d91fb6ee67d8b03e11739"
+        },
+        {
+          "archivo": "otro-sitio-seco.png",
+          "sha256": "17d57dddffbb967b7e5b885faef76a6c54399d5d9b11674eeddea52368b5eb8a"
+        },
+        {
+          "archivo": "recodo-piedras-planas.png",
+          "sha256": "a54638c5f9722fb30f738835e22f44c31b4c33c45dabef4df33748bf78e2de8c"
+        },
+        {
+          "archivo": "mara-a-su-lado.png",
+          "sha256": "a41d4582527be261d5fa52e2e9dfe325add948ec0851b663484258c51b283e98"
+        },
+        {
+          "archivo": "manta-aun-enrollada.png",
+          "sha256": "6bb1313d8bafd10a9a747602b73fab3d57987de0905a21cf58b02993544776c5"
+        },
+        {
+          "archivo": "dos-dedos-en-bolsa.png",
+          "sha256": "ec607f60c201ba765cc67346088118716c5e772fe80108ed72560390c365f760"
+        },
+        {
+          "archivo": "agacha-junto-a-cuerda.png",
+          "sha256": "95338f381591c228837388af738187cd65021edfd0409a7fb834934e53d88b24"
+        },
+        {
+          "archivo": "cuando-duerma.png",
+          "sha256": "54834f1d13fb91e5aeae022440dc4d08e2d4890a4802f9b95ca19ad5d034861c"
+        }
+      ]
+    },
+    {
+      "archivo": "laminas-06.zip",
+      "sha256": "c78664373a98ae84f7fee575597de1ffbf0017f7005cc58078c57f25244df6cb",
+      "fuentes": [
+        {
+          "archivo": "alcanzar-el-pan.png",
+          "sha256": "2cf5fe23825535df0533b4752301c04135f9d794615ee39da40e0c927c948d2d"
+        },
+        {
+          "archivo": "ya-lo-he-mirado.png",
+          "sha256": "a18f646a0b1c9fbe1e43209e2ae46629e99ceedb7c5e6fe5e9dc832e0dfe7ed3"
+        },
+        {
+          "archivo": "suben-serpenteo.png",
+          "sha256": "02d3578418d786fea2daa7821043fbf08220da1b3f909f78dade597151901146"
+        },
+        {
+          "archivo": "punta-de-tunica.png",
+          "sha256": "880e6fc91ccc598ac6ba9bdaee4a662484b6636b7808ffe4cc136f98dd653261"
+        },
+        {
+          "archivo": "recodo-sin-techo.png",
+          "sha256": "a0f83428f2e43ccc29946e41b1eae5181de5896b19c349cf7c0771d3bc549ae9"
+        },
+        {
+          "archivo": "ata-primera-mula.png",
+          "sha256": "8ac2ac575cb3b778760af7803c97e195683481f5ad21cde9e63a611ae37af447"
+        },
+        {
+          "archivo": "cesto-al-suelo.png",
+          "sha256": "282d0ea000607b0a6f81ec1e0d2bcadea58a60c5b1c5f9773a4b877bf03750a2"
+        },
+        {
+          "archivo": "barro-dos-caras.png",
+          "sha256": "42510ea3b5da9629d78c19ddf3e226af9d43fb6b9d6dee910e533f4882678c16"
+        },
+        {
+          "archivo": "arboles-hacia-arriba.png",
+          "sha256": "77c1efbfc8d8678e17b90fa2a9e205ed0a9df5e7ad076f252d6b76bf46277774"
+        }
+      ]
+    }
+  ]
+}

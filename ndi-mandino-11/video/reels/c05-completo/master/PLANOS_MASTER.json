@@ -1,0 +1,569 @@
+[
+  {
+    "key": "claro-con-loma",
+    "start_frame": 0,
+    "frames": 298,
+    "description": "Presentación en el claro, se ve loma pero aun no resolver los dos árboles.",
+    "sha256": "7f741e337903055b3cb3d2408747915ed55497f1d03b08825964c2bddb0bbfbd"
+  },
+  {
+    "key": "regresa-con-rama",
+    "start_frame": 298,
+    "frames": 161,
+    "description": "Daro baja con ramita seca en la mano sin tocar animales.",
+    "sha256": "50756dcd45824d2ae062a133887fd2373d32c238713a5d67c571654870c069d9"
+  },
+  {
+    "key": "comezon-tobillo",
+    "start_frame": 459,
+    "frames": 178,
+    "description": "Recorte original de la propia sandalia de Daro; usa la rama para rascar sin levantar mucha tierra.",
+    "sha256": "77af1a999d9786a70fb7d43f7ef9d7fc37e0c44c7e2788e6393ba1e46f77fcd0"
+  },
+  {
+    "key": "piedra-suelta",
+    "start_frame": 637,
+    "frames": 207,
+    "description": "Daro señala por dónde ha comprobado a pie y dónde no habría espacio de vuelta con carga.",
+    "sha256": "5a53917234f1baedd5cdb13195df36276407cd77065c4d1b35f7a75bfce594f2"
+  },
+  {
+    "key": "busca-loma",
+    "start_frame": 844,
+    "frames": 199,
+    "description": "Elian intenta ver la piedra de lejos, se prepara para mirar dos árboles.",
+    "sha256": "bdc63f9e476d39e192e9909e30e506757e9d01a98ce4d8f18d469d32347cbf91"
+  },
+  {
+    "key": "arboles-vista-a",
+    "start_frame": 1043,
+    "frames": 112,
+    "description": "Desde A, ambos árboles separados; el del fondo a la derecha tiene tronco en Y.",
+    "sha256": "00cd3d89b94182f548d814d017e8133e8ab07d8b1f3383a9d143add7c11b56d3"
+  },
+  {
+    "key": "barro-arbol-partido",
+    "start_frame": 1155,
+    "frames": 198,
+    "description": "Elian dibuja el tronco dividido en fragmento de cerámica, no papel.",
+    "sha256": "191ffd29af2d5fcf544f9d853794b1955f81ea57ac316d9306acbbf2618510bc"
+  },
+  {
+    "key": "jarra-cruza",
+    "start_frame": 1353,
+    "frames": 172,
+    "description": "Mara pasa con jarra; Elian levanta el fragmento para protegerlo.",
+    "sha256": "d18456523894ecd878ba29d98c2a3b63000bc3b40aafeba4f37f4aefe0ca509e"
+  },
+  {
+    "key": "mas-separados",
+    "start_frame": 1525,
+    "frames": 168,
+    "description": "Desde otro pequeño desplazamiento ve separación más clara; paisaje distinto, no zoom de vista A.",
+    "sha256": "bdc9767b47dbc6f4a55982cb1d8ee4433f90dde542a1a4b853ed312e31b2a5b8"
+  },
+  {
+    "key": "mara-pregunta",
+    "start_frame": 1693,
+    "frames": 175,
+    "description": "Mara se da cuenta de que el chico se levantó y le pregunta qué perdió.",
+    "sha256": "bdadeadcf3408070b359ad5f6822a83e1041f31c9d443aa2320fb255a36df7b9"
+  },
+  {
+    "key": "piedra-de-salma",
+    "start_frame": 1868,
+    "frames": 127,
+    "description": "Se desplazan lateralmente hasta la piedra plana, fondo no cambia dentro del plano.",
+    "sha256": "098aeb1b3630ca8122ecbf7ba6174f346a03ddaf9b089e225154d6e14f259902"
+  },
+  {
+    "key": "arboles-vista-b",
+    "start_frame": 1995,
+    "frames": 271,
+    "description": "Vista nueva: en B el árbol entero cercano casi tapa al dividido del fondo; éste conserva su fondo contra la loma.",
+    "sha256": "88ab967dfa9a86a681507003e76bba552d6143dfb239d82787afc7919c09e6dd"
+  },
+  {
+    "key": "hueco-solo-hierba",
+    "start_frame": 2266,
+    "frames": 226,
+    "description": "Elian señala hueco donde ahora no se ve el árbol; no dibujar un tronco fantasma.",
+    "sha256": "b8916fa8c34081a4f05e1e21a1da72d3314e724c42c45bc80c491d33cfba7992"
+  },
+  {
+    "key": "dibujo-no-anda",
+    "start_frame": 2492,
+    "frames": 264,
+    "description": "Mara hace una observación práctica a Elian; muestra el barro sin cambiar manos ni identidad.",
+    "sha256": "556f22c184fd363cbc96c93945d17d49fd195c8ce5b378ded80363aae0ab6b5e"
+  },
+  {
+    "key": "cerca-y-lejos",
+    "start_frame": 2756,
+    "frames": 269,
+    "description": "Nueva vista óptica, entero en primer plano y sólo parte del árbol dividido visible detrás. La loma permanece definida.",
+    "sha256": "a250ca639b8a44fceeb58525784506b821d3747b145d6fb54ea53aae7a547e50"
+  },
+  {
+    "key": "parece-misma-hondonada",
+    "start_frame": 3025,
+    "frames": 182,
+    "description": "Desde abajo el desnivel queda escondido; pregunta abierta, no revelar ya el paso.",
+    "sha256": "2b7aa6e139dcc833615b37615cde9f06c0f362abef634e08e1a7b6b38d1a67c4"
+  },
+  {
+    "key": "mara-deja-jarra",
+    "start_frame": 3207,
+    "frames": 186,
+    "description": "Mara deposita la jarra antes de volver a su primera posición, agachándose.",
+    "sha256": "3cc153380d2788a789df0e9fbe0f5521ed7dbfcbf6d44af92e1ead46422d55e6"
+  },
+  {
+    "key": "vuelve-vista-a",
+    "start_frame": 3393,
+    "frames": 228,
+    "description": "Punto más bajo con Mara en primer término: los dos árboles se separan de nuevo en el fondo, nuevo dibujo.",
+    "sha256": "9e457150e35f26126b099bbff1efad0c3cf33789959a7ddbb506a36e9809aa4e"
+  },
+  {
+    "key": "dorso-del-fragmento",
+    "start_frame": 3621,
+    "frames": 195,
+    "description": "Gira el fragmento irregular y dibuja dos árboles separados por una raya, no letras ni marcos.",
+    "sha256": "0a2eef527cec54a92fb2059016bbefc4cf42414b56495f1be6ca83968d8f6c42"
+  },
+  {
+    "key": "mara-llama-daro",
+    "start_frame": 3816,
+    "frames": 80,
+    "description": "Mara llama a Daro hacia los dos niños, árboles todavía al fondo.",
+    "sha256": "96baf535c9bb329ecd9e4dfa79a7912e5a9464965ce42a22dfe9ce04dd2b5529"
+  },
+  {
+    "key": "entrega-tras-senalar",
+    "start_frame": 3896,
+    "frames": 219,
+    "description": "Elian orienta el dibujo, señala los troncos, sigue agarrado un momento; no se lo quitan.",
+    "sha256": "24b3498e2bbb916383faf49550784c3dca8bbc993ef304c9e5c92111a5ff4466"
+  },
+  {
+    "key": "dos-posiciones",
+    "start_frame": 4115,
+    "frames": 174,
+    "description": "Desde junto al fragmento indica dónde estaban sentados, la loma queda anclada.",
+    "sha256": "1eafba644090832d3e1d196614a8e7cdc1b5a3ba602f99bc81de53cd54f0856f"
+  },
+  {
+    "key": "daro-mira-fuera",
+    "start_frame": 4289,
+    "frames": 96,
+    "description": "Daro mira primero el sitio real, no el dibujo. Gira los ojos y no el escenario.",
+    "sha256": "dd506474654556ca19575b9bd4b8198e10c1eb0bb938f50e9b9de81a9c24f48d"
+  },
+  {
+    "key": "agachado-en-b",
+    "start_frame": 4385,
+    "frames": 173,
+    "description": "Se agacha con las manos en rodillas junto a piedra de Salma, vista B casi solapada con bosque real.",
+    "sha256": "ce62772ec3a3f2b4bd7e8b0a811fb7855bdb8911d8485ad57c60e05bad89a9f4"
+  },
+  {
+    "key": "no-es-un-no",
+    "start_frame": 4558,
+    "frames": 173,
+    "description": "Elian se queda sin réplica al «puede ser». Expresión pequeña, no alegría prematura.",
+    "sha256": "532f43df085ed39be7a007651323e85a03cd4b0bcfe22c86af3b1cb8191903ea"
+  },
+  {
+    "key": "que-queda-entre-ellos",
+    "start_frame": 4731,
+    "frames": 128,
+    "description": "Mara formula la pregunta sobre el hueco; mira también al paisaje.",
+    "sha256": "c7588b4803183ab0a6c030810db0d6c8aaf642bea508c50703db0c6d1a4d4746"
+  },
+  {
+    "key": "rama-aparta-hojas",
+    "start_frame": 4859,
+    "frames": 178,
+    "description": "La ramita seca de Daro aparta hojas en tierra, no abierta una ruta todavía.",
+    "sha256": "3a04fa2415bb3ae6ea502001810c531018687665b37484b8de748ddf7aa15950"
+  },
+  {
+    "key": "salma-deja-espera",
+    "start_frame": 5037,
+    "frames": 239,
+    "description": "Salma indica sitio quieto junto a las mulas; Elian se sienta encima de su manta.",
+    "sha256": "0f6fe82e73efa37d0d4f8018146aedb60459da0f59732a173817639d5c218e1e"
+  },
+  {
+    "key": "daro-se-adentra",
+    "start_frame": 5276,
+    "frames": 108,
+    "description": "Daro avanza solo firme hacia el árbol de delante; los niños se quedan.",
+    "sha256": "f108bc3913fb1753b9570d9df677c61e46dd675e95866ab1ee8cd9a2d063277a"
+  },
+  {
+    "key": "loma-le-tapa",
+    "start_frame": 5384,
+    "frames": 283,
+    "description": "Ya no se ven cabeza o piernas de Daro por el tramo que oculta la loma; hoja tenue se mueve, no pan.",
+    "sha256": "db09c29bfc41d84d7b648eb946c1501e0f4eb7d834ff01a2e5ca79d51759b265"
+  },
+  {
+    "key": "retira-la-manta",
+    "start_frame": 5667,
+    "frames": 188,
+    "description": "El hocico va a la esquina, Elian la retira para que no la muerda.",
+    "sha256": "7441103b30d74f8f7cdf24db7a472aa3f4825945dbed6acdaa292191d8957f2e"
+  },
+  {
+    "key": "duda-del-barro",
+    "start_frame": 5855,
+    "frames": 220,
+    "description": "Repasa en sus manos los dos árboles del fragmento; piensa que pudo confundirlos.",
+    "sha256": "cdf551393af0856645e046d28d4d8800176c56e1b82e89dc6c9549ca4218b019"
+  },
+  {
+    "key": "regreso-imaginado",
+    "start_frame": 6075,
+    "frames": 316,
+    "description": "Contraste imaginado: Daro se sacude tierra de las manos y evita corregirlo; no confundir con lo que ocurre.",
+    "sha256": "57264560c059fa693628e6e3fa279bd39d73214f0ab2901fd01b3692d7e61c0e"
+  },
+  {
+    "key": "agua-sin-respuesta",
+    "start_frame": 6391,
+    "frames": 283,
+    "description": "Salma le ofrece agua mientras Elian pregunta qué pasa si no hay paso.",
+    "sha256": "132e7bb2b9d53bb765dd9ef716f517df6b60fb8f1a3dfad6847888b0a5bb5d1a"
+  },
+  {
+    "key": "decidir-una-vez",
+    "start_frame": 6674,
+    "frames": 211,
+    "description": "Primer plano diferente de conversación, se espera evidencia, no resolver el camino.",
+    "sha256": "743fdac3e4bbd2535d359dd244dad5c15bca7eb2930062a8f3ea47b9f90c5332"
+  },
+  {
+    "key": "rama-y-daro",
+    "start_frame": 6885,
+    "frames": 205,
+    "description": "Se mueve una rama al fondo: Daro reaparece bajo la loma, ENTRE los dos troncos.",
+    "sha256": "368e0abca3a80d81e7a552375a840a8aa8018cb8ca0a7a14091d80dffb1714bb"
+  },
+  {
+    "key": "baja-buscando-apoyo",
+    "start_frame": 7090,
+    "frames": 267,
+    "description": "Daro desciende entre árboles, brazos separados, se limpia las manos al pisar hierba.",
+    "sha256": "773c79994ffe91cb168a31b9971a30426314bc2b2ceb912144ef6f33b35dac83"
+  },
+  {
+    "key": "vaguada-con-anchura",
+    "start_frame": 7357,
+    "frames": 428,
+    "description": "Revela vaguada firme que se ensancha después del árbol dividido, no molino visible.",
+    "sha256": "ee421198d19ff442436a24db17d0e5c6608c9227e1c758121225278be49daa7e"
+  },
+  {
+    "key": "todavia-no-molino",
+    "start_frame": 7785,
+    "frames": 297,
+    "description": "Elian pregunta por el molino, Daro señala subida desde la que podrá comprobar, horizonte sin molino.",
+    "sha256": "35083514770e5d242124ba5f52bae2df5b36499bd5f6510e212df8bee973430f"
+  },
+  {
+    "key": "daro-comprueba-entrada",
+    "start_frame": 8082,
+    "frames": 119,
+    "description": "Antes de mover una mula, Daro vuelve a mirar la entrada y el espacio lateral.",
+    "sha256": "0875e280e8bdf4da09c80ee6809f2f15499c64598fb891b485a96e1314828e20"
+  },
+  {
+    "key": "salma-retiene-carga",
+    "start_frame": 8201,
+    "frames": 195,
+    "description": "Salma guía a los niños por un lado y mantiene animales en firme.",
+    "sha256": "6b33f580691c74eef2dd59acdf5fb6f370d3d7f4c6282f5b55901dbbc118fab2"
+  },
+  {
+    "key": "mulas-entran",
+    "start_frame": 8396,
+    "frames": 242,
+    "description": "La primera mula sigue a Daro con cabeza baja; no desesperar al animal, reacción en Elian.",
+    "sha256": "ebac486659e168001de9073e6dd394a4977fe61baf84f426033a9198e55828ef"
+  },
+  {
+    "key": "trabajo-de-verlo",
+    "start_frame": 8638,
+    "frames": 117,
+    "description": "Elian advierte la indiferencia de la mula y recuerda cuánto le costó.",
+    "sha256": "98e3b702822e3bc45e235d6ecf08fa50b7210a1e7beef853a62650cfc6742158"
+  },
+  {
+    "key": "dentro-del-hueco",
+    "start_frame": 8755,
+    "frames": 159,
+    "description": "Plano nuevo desde la vaguada: ahora se percibe bien el espacio entre los árboles.",
+    "sha256": "2cd534cbf7a8219971679e060ab85d406dc69cfa3d0e6dd2ac4d8356933cc7fa"
+  },
+  {
+    "key": "helechos-sin-agua",
+    "start_frame": 8914,
+    "frames": 265,
+    "description": "Helechos y sombras debajo de piedras, no introducir un cauce activo.",
+    "sha256": "e194d735ac6ec4606aa6ecc960b0c4f4fbcb20eb4f0dedca450c4cf7f47df543"
+  },
+  {
+    "key": "dos-veredas",
+    "start_frame": 9179,
+    "frames": 363,
+    "description": "Daro para en ancho espacio, dos veredas se separan en la otra ladera.",
+    "sha256": "5bbe2ccab4b65446d86a37f12c00d5741d901a2b61f3f7e48051216f054b1bb6"
+  },
+  {
+    "key": "sol-por-otro-lado",
+    "start_frame": 9542,
+    "frames": 162,
+    "description": "El sol cae del lado contrario. Daro dice que hoy no llegan al molino.",
+    "sha256": "ebc122b2f3e3a2acea7d45127cf21d746eba82a9f94b8c5f84e16d88e6d39e45"
+  },
+  {
+    "key": "la-marca-no-acelera",
+    "start_frame": 9704,
+    "frames": 220,
+    "description": "Elian toca la marca nueva en lo alto de la tablilla de encargos.",
+    "sha256": "9c89305f08f9ea9345feb21e221d4ad8121f7321aa9d33cfce32bcb198af4e0e"
+  },
+  {
+    "key": "ve-tejadillo",
+    "start_frame": 9924,
+    "frames": 206,
+    "description": "Lejos, la vereda baja deja ver un tejado de ramas sobre muro bajo, no casa completa.",
+    "sha256": "c2d1d710ba2454cc2cce6a47411eb78413c8cfb9761f28289c2b821375e8d9ce"
+  },
+  {
+    "key": "pies-cansados",
+    "start_frame": 10130,
+    "frames": 260,
+    "description": "Elian mira techo y da peso a sandalia que le duele.",
+    "sha256": "81f00c24115b0bfe39314931fe9076d03ef8d6526abd7e226793eabfcc112109"
+  },
+  {
+    "key": "daro-sin-mula",
+    "start_frame": 10390,
+    "frames": 101,
+    "description": "Daro se adelanta por delante mientras Salma retiene ambas mulas.",
+    "sha256": "79aa89467e0490241001bd06c5c936eb5b6a2bb16d49d8a9aa1721a20729a4bc"
+  },
+  {
+    "key": "cuerda-en-el-muro",
+    "start_frame": 10491,
+    "frames": 149,
+    "description": "Descubrir la cuerda extendida antes de reconocer a la oveja; no la abre nadie.",
+    "sha256": "cc991571c3c83228af5aa4581b8ea0d67a8510fc4b416271411ae3fbeaa8bbc7"
+  },
+  {
+    "key": "tres-ovejas",
+    "start_frame": 10640,
+    "frames": 105,
+    "description": "Una oveja echada y dos detrás, no cordero de brazos todavía.",
+    "sha256": "3af8c27729d2fb4aa2206f5b6c2c7159c20e8aa3c52d1118a3ab66090b476138"
+  },
+  {
+    "key": "muchacho-y-vara",
+    "start_frame": 10745,
+    "frames": 215,
+    "description": "Muchacho pastor de 11–12, cabello liso oscuro, atado con cinta ocre, vara demasiado corta.",
+    "sha256": "fd911105be9c25be10a13b94c7f0c40bff7eef701f490fcae6080ba45c9dc1ef"
+  },
+  {
+    "key": "daro-manos-a-la-vista",
+    "start_frame": 10960,
+    "frames": 239,
+    "description": "Daro muestra manos vacías, quietas y separadas de la cuerda.",
+    "sha256": "47a2f2cbf6d5053f803d85522d94f747d452365a45dbfaf36cc6478cce865f24"
+  },
+  {
+    "key": "hombre-del-techo",
+    "start_frame": 11199,
+    "frames": 152,
+    "description": "Sale padre adulto lentamente, se limpia la boca, no es el villager de C04.",
+    "sha256": "8e794ad0f24250c9032d0e53d780a14d9b6f2e10ba258a839d6f7e71a07eed3a"
+  },
+  {
+    "key": "pregunta-por-el-muro",
+    "start_frame": 11351,
+    "frames": 194,
+    "description": "Daro pide dormir del lado seco, animales quedarían fuera.",
+    "sha256": "8cfd044e1cae99eb83875455e7157a65d5ac2b49b45322ec06fb2f94d9c963b5"
+  },
+  {
+    "key": "no-caben-todos",
+    "start_frame": 11545,
+    "frames": 190,
+    "description": "El padre mira hacia viento y animales, no retratar como hostilidad.",
+    "sha256": "0e9a6bc1595da24734c1c3ea015562d0dc0b86590d3f1a3dfb193e7bd78c9ddf"
+  },
+  {
+    "key": "hueco-bajo-tejado",
+    "start_frame": 11735,
+    "frames": 249,
+    "description": "Elian mira ramas bajo el tejadillo, cree que cabe una manta.",
+    "sha256": "1cfc3f374c402c57d5dda12dd1e25235a767636ff8f2b32ec46ad70eaed03fdf"
+  },
+  {
+    "key": "manta-imaginada",
+    "start_frame": 11984,
+    "frames": 205,
+    "description": "Recuerdo anticipado imaginado: manta extendida y sandalias puestas, no mostrarlo como real.",
+    "sha256": "5b308a5a5c93e1ece5737fedbdff6971da2cd78cb58d5d51328e4857f3e894c6"
+  },
+  {
+    "key": "daro-retrocede",
+    "start_frame": 12189,
+    "frames": 348,
+    "description": "Daro se aparta de la cuerda y Elian considera pedir un rato, sin cruzarla.",
+    "sha256": "14d50b0637c6e3510b105edf5cc4c41fd64a0af9a103303def2bf1f803f78132"
+  },
+  {
+    "key": "bala-el-cordero",
+    "start_frame": 12537,
+    "frames": 146,
+    "description": "Se oye detrás del muro: el pastor gira hacia el interior. No mostrar un cordero distinto ya presente.",
+    "sha256": "94a398f5721d9259ac483ad010540c6eec98f3ef1722a595a3d2a67427df0f4b"
+  },
+  {
+    "key": "muchacho-con-cordero",
+    "start_frame": 12683,
+    "frames": 309,
+    "description": "Vuelve llevando animal pequeño y de patas juntas, brazos ocupados.",
+    "sha256": "1969c975bf82299ce1a86daf399f32aacbe094fe8d343504ae06ee5d3c3a3385"
+  },
+  {
+    "key": "padre-levanta-cuerda",
+    "start_frame": 12992,
+    "frames": 118,
+    "description": "El padre levanta cuerda y aparta ramas. El chico no suelta animal.",
+    "sha256": "1b544ba6ceebf77117f9a12b1b694497f4eb09c7bc2bbdc617e296bc8f249d02"
+  },
+  {
+    "key": "hueco-para-ellos",
+    "start_frame": 13110,
+    "frames": 298,
+    "description": "El espacio debajo del tejado queda justo para ambos, sombra protegida.",
+    "sha256": "ac09cfc65108a237083117c257a97ee563e83d98c61d91fb6ee67d8b03e11739"
+  },
+  {
+    "key": "otro-sitio-seco",
+    "start_frame": 13408,
+    "frames": 193,
+    "description": "Salma desde fuera pregunta por otro sitio seguro para dormir.",
+    "sha256": "17d57dddffbb967b7e5b885faef76a6c54399d5d9b11674eeddea52368b5eb8a"
+  },
+  {
+    "key": "recodo-piedras-planas",
+    "start_frame": 13601,
+    "frames": 312,
+    "description": "El hombre indica recodo, más alto viento, más abajo rastro húmedo. Nada de mapas nuevos.",
+    "sha256": "a54638c5f9722fb30f738835e22f44c31b4c33c45dabef4df33748bf78e2de8c"
+  },
+  {
+    "key": "mara-a-su-lado",
+    "start_frame": 13913,
+    "frames": 277,
+    "description": "Daro lo comprueba. Mara acerca cesto al lado de Elian y pregunta qué haría el muchacho.",
+    "sha256": "a41d4582527be261d5fa52e2e9dfe325add948ec0851b663484258c51b283e98"
+  },
+  {
+    "key": "manta-aun-enrollada",
+    "start_frame": 14190,
+    "frames": 196,
+    "description": "Contraste entre las manos ocupadas del pastor y la manta propia aún enrollada.",
+    "sha256": "6bb1313d8bafd10a9a747602b73fab3d57987de0905a21cf58b02993544776c5"
+  },
+  {
+    "key": "dos-dedos-en-bolsa",
+    "start_frame": 14386,
+    "frames": 164,
+    "description": "Encuentra pan y lo suelta en ese momento; no pasarlo todavía.",
+    "sha256": "ec607f60c201ba765cc67346088118716c5e772fe80108ed72560390c365f760"
+  },
+  {
+    "key": "agacha-junto-a-cuerda",
+    "start_frame": 14550,
+    "frames": 311,
+    "description": "Elian se agacha junto a cuerda casi en suelo para hablar al pastor, no cruza.",
+    "sha256": "95338f381591c228837388af738187cd65021edfd0409a7fb834934e53d88b24"
+  },
+  {
+    "key": "cuando-duerma",
+    "start_frame": 14861,
+    "frames": 254,
+    "description": "Pastor responde sin levantarse, cordero en brazos; cercanía sin sentimentalismo.",
+    "sha256": "54834f1d13fb91e5aeae022440dc4d08e2d4890a4802f9b95ca19ad5d034861c"
+  },
+  {
+    "key": "alcanzar-el-pan",
+    "start_frame": 15115,
+    "frames": 214,
+    "description": "Elian le acerca trozo de pan hasta que puede cogerlo sin levantarse; movimiento de ambas manos claro.",
+    "sha256": "2cf5fe23825535df0533b4752301c04135f9d794615ee39da40e0c927c948d2d"
+  },
+  {
+    "key": "ya-lo-he-mirado",
+    "start_frame": 15329,
+    "frames": 160,
+    "description": "Elian vuelve a Mara, respuesta corta indica decisión, no discurso.",
+    "sha256": "a18f646a0b1c9fbe1e43209e2ae46629e99ceedb7c5e6fe5e9dc832e0dfe7ed3"
+  },
+  {
+    "key": "suben-serpenteo",
+    "start_frame": 15489,
+    "frames": 302,
+    "description": "Grupo rodea mata con mulas y prueba tierra estable con el pie, tela a punto de agitarse.",
+    "sha256": "02d3578418d786fea2daa7821043fbf08220da1b3f909f78dade597151901146"
+  },
+  {
+    "key": "punta-de-tunica",
+    "start_frame": 15791,
+    "frames": 193,
+    "description": "Viento mete un extremo bajo el cinturón, luego se calma al doblar.",
+    "sha256": "880e6fc91ccc598ac6ba9bdaee4a662484b6636b7808ffe4cc136f98dd653261"
+  },
+  {
+    "key": "recodo-sin-techo",
+    "start_frame": 15984,
+    "frames": 274,
+    "description": "Descubren sitio seco SIN techo. Sombra suave, últimas luces aún en la vereda no elegida.",
+    "sha256": "a0f83428f2e43ccc29946e41b1eae5181de5896b19c349cf7c0771d3bc549ae9"
+  },
+  {
+    "key": "ata-primera-mula",
+    "start_frame": 16258,
+    "frames": 286,
+    "description": "Daro ata primera mula junto a piedra y mira futuro tramo de bajada.",
+    "sha256": "8ac2ac575cb3b778760af7803c97e195683481f5ad21cde9e63a611ae37af447"
+  },
+  {
+    "key": "cesto-al-suelo",
+    "start_frame": 16544,
+    "frames": 336,
+    "description": "Mara baja el cesto; se distingue el nudo pequeño fijo junto al asa, continuidad C03 sin reutilizar arte.",
+    "sha256": "282d0ea000607b0a6f81ec1e0d2bcadea58a60c5b1c5f9773a4b877bf03750a2"
+  },
+  {
+    "key": "barro-dos-caras",
+    "start_frame": 16880,
+    "frames": 388,
+    "description": "Elian gira el fragmento: a un lado viejo mapa imaginado, al dorso los dos árboles.",
+    "sha256": "42510ea3b5da9629d78c19ddf3e226af9d43fb6b9d6dee910e533f4882678c16"
+  },
+  {
+    "key": "arboles-hacia-arriba",
+    "start_frame": 17268,
+    "frames": 167,
+    "description": "Cierre a manos: entrega a Daro el fragmento con los dos árboles arriba y no el mapa viejo.",
+    "sha256": "77c1efbfc8d8678e17b90fa2a9e205ed0a9df5e7ad076f252d6b76bf46277774"
+  }
+]

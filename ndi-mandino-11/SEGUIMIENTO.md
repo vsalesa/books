@@ -1,3 +1,9 @@
+## C05 · vídeo completo de «Lo que otros no ven»
+
+- [Máster reproducible, Blender y control](video/reels/c05-completo/master/README.md). 12:06, 1080 × 1920, 24 fps, 81 originales distintos, subtítulos y la pista H continua de Santa. 3 bloques y exportación completa decodificados; 10 cotejos de sincronía.
+- [MP4 ligero](video/reels/c05-completo/C05_REEL_COMPLETO_DESCARGA.mp4) para móvil. [GitHub Actions](https://github.com/vsalesa/books/actions/workflows/exportar-c05-master.yml) respalda el HD. Las fuentes y el proyecto Blender quedan en sus rutas canónicas.
+- Siguiente: C06 «El día que nos queda», 17:09. Los cinco bloques parten de la pista Santa H; primeros dibujos de la conversación nocturna en preparación. No cambian el manuscrito, el PDF ni las pistas del audiolibro.
+
 ## C04 · vídeo completo de «El camino roto»
 
 - [Máster reproducible, Blender y control](video/reels/c04-completo/master/README.md). 16:03, 1080 × 1920, 24 fps, 97 originales distintos, subtítulos y la pista H continua de Santa. 5 bloques y exportación completa decodificados; 10 cotejos de sincronía.
