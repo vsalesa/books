@@ -17,11 +17,19 @@
 
 **42 detalles registrados · 1 con correspondencia suficiente · 40 necesitan trabajo · 1 por puntuar.** No saco una nota media: el sepia no compensa un dedo que no apoya o una boca de cuenco mal resuelta.
 
-**En foco:** trama alta de la manta. B gira con el pliegue, pero aún parece una retícula en vez de lana peinada; M1c sigue en 2/4. Próximo frente: cabos de la cuerda.
+**En foco:** dos cabos separados y alternados en la cuerda. Se oscurece la vuelta, pero los cruces parecen ondas regulares; R2a sigue en 2/4. Próximo frente: cotejar las pruebas e intervenir otro detalle si no hay dos mejoras integrables.
 
 [Mapa de recortes comparados](MAPA_MICROESCENA_COMPARADO.jpg) · [Plan de despiece completo](PLAN_DESPIECE_MINUCIOSO_CUENCO.md)
 
 ## Última evolución del dibujo
+
+**Cuerda · volumen propio de cada cabo.** B alterna qué cabo pasa por encima de forma visible en el recorte, pero aún parece un patrón regular a escala de escena. **2/4**, sin integración.
+
+[![Original, antes y variantes con dos cabos](CUERDA_CABOS_VOLUMEN_COMPARATIVA.jpg)](CUERDA_CABOS_VOLUMEN_COMPARATIVA.jpg)
+
+[Procedimiento reproducible](prueba_cabos_volumetricos.py).
+
+### Prueba anterior · trama alta de la manta
 
 **Manta · trama alta y giro del tejido.** Se aplicó la misma densidad de hilos con dirección fija o adaptada al pliegue. B rompe la diagonal rígida de A, pero las fibras siguen demasiado regulares. **2/4**, sin integración.
 
@@ -53,7 +61,7 @@ Separación de luces y sombras antes de retocar la textura. El valle se lee algo
 
 ## Estado de trabajo y horarios
 
-**Domingo 6 de diciembre de 2026, 22:00 (hora peninsular).** Terminó la prueba de trama alta de la manta. Próximo inicio programado, a las 22:30: separar los cabos de la cuerda.
+**Domingo 6 de diciembre de 2026, 22:32 (hora peninsular).** Terminó la prueba de cabos de la cuerda. Próximo inicio programado, a las 23:00: cotejo de las pruebas, sin integrar las que no pasan.
 
 | Día | Hora peninsular | Prioridad prevista | Estado al corte |
 |---|---:|---|---|
@@ -70,7 +78,7 @@ Las cuatro tandas quedan documentadas. La mejora tonal del conjunto no eleva por
 | 6 dic. | 21:00 | Piedra delantera: modelar caras antes de brillos/grano. | Ensayo 21:02–21:03 · sin promoción |
 | 6 dic. | 21:30 | Cuenco: perfil del labio y apoyo. | Ensayo 21:30 · sin promoción |
 | 6 dic. | 22:00 | Manta: pliegue o trama alta según la comprobación. | Ensayo 22:00 · sin promoción |
-| 6 dic. | 22:30 | Cuerda: separar cabos volumétricos, sin estampado repetido. | Programada |
+| 6 dic. | 22:30 | Cuerda: separar cabos volumétricos, sin estampado repetido. | Ensayo 22:32 · sin promoción |
 | 6 dic. | 23:00 | Cotejar e integrar solo cambios que pasen; si no, continuar un frente pendiente. | Programada |
 
 Los horarios son inicios previstos, no trabajo continuo entre tandas ni garantía de cambio de nota.
@@ -82,6 +90,7 @@ Los horarios son inicios previstos, no trabajo continuo entre tandas ni garantí
 
 | Frente | Comparativos | Selección o descarte |
 |---|---|---|
+| R2a · cabos con volumen propio | [Original, control y A/B](CUERDA_CABOS_VOLUMEN_COMPARATIVA.jpg) · [código](prueba_cabos_volumetricos.py) | B separa los cabos y baja la claridad local, pero no pasa por la regularidad de la forma. |
 | M1c · giro de la trama alta | [Original, control y A/B](MANTA_TRAMA_ALTA_GIRO_COMPARATIVA.jpg) · [código](prueba_trama_alta_manta.py) | B sigue la pendiente; falta la irregularidad de los manojos de hilo. No se integra. |
 | C4c · labio y apoyo | [Original, control y A/B](CUENCO_LABIO_APOYO_COMPARATIVA.jpg) · [código](prueba_labio_apoyo.py) | B baja el brillo del filo, pero la regularidad sigue dominando. No se integra. |
 | F1–F5 · encaje pintado | [Antes y A/B](DEDOS_ENCAJE_CUERO_COMPARATIVA.jpg) · [diagnóstico](PLAN_CINCO_DEDOS.md#encaje-pintado-sobre-el-cuero) | B sirve como ensayo de contacto; no se da por buena la forma a escala final. |
@@ -123,7 +132,7 @@ En las fichas de abajo, «comparativa» señala la mejor evidencia disponible, n
 | R1a | Tramo que baja del cuenco | 2/4 | [observado](PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Separar suspensión y contacto sin repartir la sombra por igual. | [Comparativa](MAPA_MICROESCENA_COMPARADO.jpg). Recorrido actual como control; falta distinguir mejor tramo suspendido y apoyado. |
 | R1b | Lazada apoyada y torsión | 2/4 | [ensayado](PLAN_PLIEGUE_BAJO_CUERDA.md) | Revisar el cruce con el lomo de la manta y la tensión del arco. | [Comparativa](MANTA_PLIEGUE_BAJO_CUERDA_COMPARATIVA.jpg). Mantener la cuerda fija para estudiar el paño; no confundirlo con aprobación de la lazada. |
 | R1c | Punta abierta y fibras | 2/4 | [observado](PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Separar pocas hebras, con finales a distinta altura y apoyos. | [Comparativa](CORDEL_ESTUDIO.jpg). Conservar la lectura de las tres hebras como guía; la apertura final se revisa en conjunto. |
-| R2a | Vuelta alrededor del cuello | 2/4 | [ensayado](PLAN_CIERRE_CUERDA_Y_PIE.md) | Mantener el recorrido de A; la cuerda debe desaparecer detrás. | [Comparativa](CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg). A fue elegida como punto de partida por el recorrido, no como aprobación del nudo. [Ensayo de cruces](CUERDA_R2A_TRENZADO_COMPARATIVA.jpg): 2/4, sin integración. |
+| R2a | Vuelta alrededor del cuello | 2/4 | [ensayado](PLAN_CIERRE_CUERDA_Y_PIE.md) | Mantener el recorrido de A; la cuerda debe desaparecer detrás. | [Comparativa](CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg). A fue elegida como punto de partida por el recorrido, no como aprobación del nudo. [Ensayo de cruces](CUERDA_R2A_TRENZADO_COMPARATIVA.jpg) y [dos cabos con volumen](CUERDA_CABOS_VOLUMEN_COMPARATIVA.jpg): 2/4, sin integración. |
 | R2b | Remate del nudo | 1/4 | [ensayado](PLAN_CIERRE_CUERDA_Y_PIE.md) | Compactar el cruce, asegurar continuidad e impedir que parezca pegado. | [Comparativa](CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg). El cruce ya es visible, pero se sigue viendo abultado; sin aprobado. |
 
 ## Manta
@@ -197,6 +206,12 @@ El detalle está dentro del tablero. Los estudios se pueden desplegar por zona; 
 
 <details open>
 <summary><strong>Cuerda: caída, lazada, cabos y nudo</strong></summary>
+
+**6 dic., R2a · sección y profundidad de los cabos.** En el original, cada cabo tiene cara clara y sombra propia, alterna por encima y se pierde bajo el otro. Se ancló el eje al alfa de la vuelta del control para no aplicar la prueba a un trayecto de otra versión. Se modelaron dos secciones curvas con radios variables: A mantiene uno arriba y B alterna el orden. Mismo recorrido, grosor, nudo y resto de escena. Cambiaron 1.785 píxeles por variante, x=578–722 e y=208–251, con RGB medio de 192,3 a 175,5 en A y 175,0 en B. No se altera el contraste global.
+
+[![Original, antes y variantes con dos cabos](CUERDA_CABOS_VOLUMEN_COMPARATIVA.jpg)](CUERDA_CABOS_VOLUMEN_COMPARATIVA.jpg)
+
+**Dictamen:** la diferencia entre uno encima y alternancia se reconoce en la ampliación; la ondulación sigue pareciendo un dibujo regular en vez de fibras que se pierden y reaparecen, y el conjunto no pasa. **2/4**. R2b no se reevalúa. Para volver a la cuerda: dibujar torsión oblicua asimétrica con cruces cortos y cortes de oclusión, no ondas continuas. [Código](prueba_cabos_volumetricos.py).
 
 **6 dic., R2a · cruces opuestos.** Se probaron dos familias diagonales con alternancia de cuál se ve por encima. A separa más los cruces; B los estrecha y oscurece el contacto sin aclarar los cabos. Se conservaron el alfa, el recorrido, el nudo y el resto de la escena. El chequeo píxel a píxel limitó los cambios a 1.863 píxeles en A y 1.852 en B, dentro de la vuelta. La intensidad RGB media de esos píxeles pasó de 190,5 a 187,9 en A y de 190,4 a 185,4 en B. No se aplicó ningún ajuste global.
 
