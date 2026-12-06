@@ -1,0 +1,9 @@
+# Dos vueltas del bucle: sujeción de la cuerda y sombra del pie
+
+- **F2/L2 · cuerda.** En el original la cuerda rodea el cuello por debajo del borde de madera y se pierde tras el lado derecho. En el estudio atraviesa la cara superior del cuello. Ensayar el cambio de recorrido únicamente en la unión al cuenco, con su contacto corto; conservar la lazada en la manta. No inventar un nudo visible donde el original no lo muestra con claridad.
+- **L1/L2 · pie.** En el original se lee una sombra continua en el lado derecho de la pierna y el talón, con transiciones suaves en el empeine. El granulado irregular sobre la piel en el estudio se lee más como suciedad que como volumen. Aislar la piel, bajar las manchas y reconstruir la caída continua. Mantener el cuero, forma, dedos y suela fijos.
+- Aplicar el [bucle de revisión](BUCLE_REVISION_VISUAL.md): comparar original, antes y ensayo a igual tamaño e inspeccionar el conjunto. Sepia y demás objetos fijos. Ninguna referencia entra en el render.
+
+**Resultado:** A desplaza la vuelta al pie del cuello; se conserva el tramo de cuerda que cae sobre la tela. Mejor lectura de sujeción, pero la trenza y el pequeño giro de entrada aún son más geométricos que en el original. Cambian 7.537 píxeles visibles dentro de x521–730/y189–277. B reduce el moteado y agrupa la sombra del lado de la pierna sin cambiar el alfa. Se descartó un suavizado mayor por aspecto plástico; todavía no capta el modelado de cada dedo ni la riqueza de la piel del original. Cambian 40.730 píxeles a la derecha (x906–1316/y0–392). Los paneles A y B son independientes; no se integran entre sí ni al máster.
+
+Regenerar con `python estudio_cuerda_pie_sepia.py CUENCO_MONTAJE_SEPIA.ora --reference original.png --out prueba`, base fijada en `3c08de5f1df80d54031f039529b3152bcd3b2790`.
