@@ -1,11 +1,6 @@
 name: Comprobar presión nativa en Krita
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/presion-krita-c08.yml'
-      - 'ndi-mandino-11/video/reels/pruebas/c08-cuenco/presion_krita.py'
 permissions:
   contents: write
 jobs:

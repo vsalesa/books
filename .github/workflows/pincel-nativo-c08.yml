@@ -1,11 +1,6 @@
 name: Pintar prueba C08 con pincel nativo
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/pincel-nativo-c08.yml'
-      - 'ndi-mandino-11/video/reels/pruebas/c08-cuenco/pincel_gimp.py'
 permissions:
   contents: write
 jobs:

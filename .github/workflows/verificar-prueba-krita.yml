@@ -1,11 +1,6 @@
 name: Verificar lámina de prueba en Krita
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/verificar-prueba-krita.yml'
-      - 'ndi-mandino-11/video/reels/pruebas/c08-cuenco/C08_CUENCO.ora'
 permissions:
   contents: read
 jobs:
