@@ -110,17 +110,18 @@
         "P2c-pie"
       ],
       "salida": "Miniatura de siluetas y guía de relaciones",
-      "estado": "pendiente",
+      "estado": "comprobación provisional",
       "criterio": "Cotejar cuenco/suela, cordel/canto de suela y hueco entre pie y cuenco.",
-      "regla": "R1-proporciones"
+      "regla": "R1-proporciones",
+      "observacion": "Cuenco 465 px, suela ~410 px; hueco de 9 px a y390 con alfa >90."
     },
     {
       "id": "P4-montaje",
       "depende_de": [
         "P3-proporciones"
       ],
-      "salida": "Montaje identificado como prueba",
-      "estado": "pendiente",
+      "salida": "ORA de 14 capas, vista plana y comparación con el original",
+      "estado": "primer ensayo sin aprobar",
       "criterio": "Reemplazar solo las capas estudiadas y ajustar apoyo y oclusión. Mantener el original.",
       "regla": "R4-apoyo"
     },
@@ -132,7 +133,8 @@
       "salida": "Comparativa de conjunto",
       "estado": "pendiente",
       "criterio": "Se entiende la escena en miniatura y se distinguen materiales de cerca.",
-      "regla": "R1-proporciones"
+      "regla": "R1-proporciones",
+      "observacion": "No pasa acabado. Prioridad: pliegue/material de manta, contactos y cuero sin acabado liso."
     }
   ],
   "transferencia": {

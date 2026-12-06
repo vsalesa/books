@@ -13,8 +13,8 @@
 
 - **P1-pie · hecho**. Vista aislada y capa 1320x646. Se leen empeine, correas y dedos.
 - **P2-cordel · hecho** (después de P1-pie). Vista aislada, capa posicionada y sombra separada. Se lee el giro a dos escalas.
-- **P3-proporciones · pendiente** (después de P2-cordel). Miniatura de siluetas y guía de relaciones. Cotejar cuenco/suela, cordel/canto de suela y hueco entre pie y cuenco.
-- **P4-montaje · pendiente** (después de P3-proporciones). Montaje identificado como prueba. Reemplazar solo las capas estudiadas y ajustar apoyo y oclusión. Mantener el original.
+- **P3-proporciones · comprobación provisional** (después de P2-cordel). Miniatura de siluetas y guía de relaciones. Cotejar cuenco/suela, cordel/canto de suela y hueco entre pie y cuenco.
+- **P4-montaje · primer ensayo sin aprobar** (después de P3-proporciones). Montaje identificado como prueba. Reemplazar solo las capas estudiadas y ajustar apoyo y oclusión. Mantener el original.
 - **P5-lectura · pendiente** (después de P4-montaje). Comparativa de conjunto. Se entiende la escena en miniatura y se distinguen materiales de cerca.
 
 Orden actualizado por Víctor: **elevar cuenco, revisar pie, cotejar proporciones y solo después montar**. La cuerda se conserva. [Nuevo cuenco aislado](../../CUENCO_VOLCADO_ESTUDIO.jpg): comprobado su volumen y apoyo, aún no igualado el acabado del cordel. Queda para Víctor elegir una escena nueva cuando considere que el estudio ya basta. [Reglas y plan como datos](cuenco.json).
@@ -65,3 +65,16 @@ Al ampliar se ven mejor la dirección de cada dedo y los pliegues; al reducir el
 - **Tira cruzada:** afiné el canto hacia la suela, perdí el borde en el solape y rompí la repetición de puntadas. No se añadieron irregularidades al azar por todo el perfil.
 
 Comparación RGBA: cambian **10.478 píxeles**, confinados a x951–1196, y272–387; la pierna, los dedos expuestos, suela, correa alta y talonera no se redibujan. La textura y el perfil son menos mecánicos; el empalme con la suela aún se puede reforzar. Ensayo, no aprobación del elemento. La [regla bilingüe de recortes y detalle](SKILL.md#trocear-la-referencia-para-entender-el-detalle) da ejemplos análogos para rostro, pelo, sombras y expresión; esos motivos todavía no se han probado en otro dibujo.
+
+
+### Primer montaje y comparación al lado del original
+
+[Comparación con el original](../../CUENCO_ORIGINAL_Y_ESTUDIO.jpg) · [estudio plano](../../CUENCO_MONTAJE_ESTUDIO.jpg) · [editable ORA, 14 capas](../../CUENCO_MONTAJE_ESTUDIO.ora) · [regenerador](../../estudio_montaje_cuenco.py). El original se muestra a la izquierda únicamente para revisar; el estudio, a la derecha. Planos generales al mismo ancho de presentación y dos recortes de sandalia al mismo ancho, con proporción intacta. Repetir este formato a partir de ahora.
+
+**P3:** marco del estudio 1320 × 646; cuenco 465 px de ancho, suela aproximadamente 410 px (relación 0,88 frente a aproximadamente 0,87 en la lectura visual del original); separación horizontal de unos 9 px en la fila y390 con alfa >90. Son medidas proyectadas y de este encuadre. El grosor del cordel aislado sigue en torno a 10 px; el contacto con la madera pesa más que ajustar la cifra.
+
+**P4:** se conservó el papel, camino, manta y piedras del primer dibujo; se sustituyeron las piezas y se descartó la antigua sombra combinada. La suela gana sombra de contacto propia; el cordel tiene un tramo posterior y otro visible con un pequeño contacto sobre la madera. El dibujo se puede recrear sin el original: se regeneró sin `--reference` y la vista plana y todos los ficheros internos del ORA dieron idéntico contenido.
+
+**P5 todavía no pasa.** El encaje general ya permite comparar, pero nuestra manta es más plana y las tiras aún parecen lisas. En el original, el tejido cambia de dirección y densidad al subir un pliegue, atrapa el contacto alrededor del cuenco y la suela, y los flecos se agrupan con irregularidad. Es el retoque con más efecto para la siguiente pasada; revisar también el canto y rugosidad del cuero, el brillo regular del cuenco y el contacto de la cuerda con los relieves. No es el acabado de la escena, una prueba de transferencia ni una sustitución del arte del libro.
+
+**Rehacer:** reunir `ESCUELA_DIBUJO_CUENCO_COMPLETO.ora`, `PIE_CAPA_1320x646.png`, las dos capas `CUENCO_VOLCADO_*` y las dos `CORDEL_*` de 1320 × 646 en una carpeta. Ejecutar `python estudio_montaje_cuenco.py carpeta --out salidas` (Pillow y NumPy, DejaVu Sans para la comparación). Añadir `--reference original.png` solo para producir además la lámina de observación.
