@@ -17,17 +17,17 @@
 
 **42 detalles registrados · 1 con correspondencia suficiente · 40 necesitan trabajo · 1 por puntuar.** No saco una nota media: el sepia no compensa un dedo que no apoya o una boca de cuenco mal resuelta.
 
-**En foco:** contraste de la escena completa cotejado. La compresión suave A baja el rango sin aclarar las sombras de apoyo. Es un ajuste de trabajo, no una aprobación del montaje. La próxima tanda retoma los dedos.
+**En foco:** F1–F5 cotejados con el original. La prueba local de F1/F2/F5 aún no resuelve el perfil ni el apoyo. Sigue la tanda de luces de las piedras, sin cambiar el criterio de contraste global.
 
 [Mapa de recortes comparados](MAPA_MICROESCENA_COMPARADO.jpg) · [Plan de despiece completo](PLAN_DESPIECE_MINUCIOSO_CUENCO.md)
 
 ## Última evolución del dibujo
 
-**Conjunto · contraste del dibujo completo.** La variante A contiene el papel y las superficies claras sin aplanar tanto la escena como B. A queda como referencia de trabajo. No cambia la ilustración publicada ni la puntuación del tablero.
+**Dedos · observación de los cinco y prueba en F1, F2 y F5.** Las uñas y el giro de las puntas se probaron por separado. La variante B retrae el apoyo, pero deja un reborde y no se integra. **1/4** en los cinco.
 
-[![Original, antes y variantes de contraste global](CONTRASTE_GLOBAL_CUENCO_COMPARATIVA.jpg)](CONTRASTE_GLOBAL_CUENCO_COMPARATIVA.jpg)
+[![Original, antes y variantes de los dedos](DEDOS_PLANOS_DISTALES_COMPARATIVA.jpg)](DEDOS_PLANOS_DISTALES_COMPARATIVA.jpg)
 
-[Procedimiento reproducible](prueba_contraste_global.py) · [Mediciones](contraste.json).
+[Diagnóstico dedo por dedo](PLAN_CINCO_DEDOS.md#segunda-lectura-planos-y-apoyo) · [Código](prueba_planos_distales.py). El [contraste global A](CONTRASTE_GLOBAL_CUENCO_COMPARATIVA.jpg) sigue como referencia aparte.
 
 ### Prueba adicional · lomo delantero de la manta (M2a)
 
@@ -37,13 +37,13 @@ Separación de luces y sombras antes de retocar la textura. El valle se lee algo
 
 ## Estado de trabajo y horarios
 
-**Domingo 6 de diciembre de 2026, 18:45 (hora peninsular).** En curso: revisión de los cinco dedos y un ensayo separado de los planos de flexión.
+**Domingo 6 de diciembre de 2026, 18:47 (hora peninsular).** Terminó la prueba de dedos sin promoción. Próxima tanda programada a las 19:15: luces orgánicas de las piedras.
 
 | Día | Hora peninsular | Prioridad prevista | Estado al corte |
 |---|---:|---|---|
 | Domingo 6 dic. 2026 | 17:45 | R2a · trenzado en ambas direcciones; conservar contorno, grosor y nudo. | Ensayo concluido · 17:45–17:47 · sin promoción |
 | Domingo 6 dic. 2026 | 18:15 | Conjunto · probar reducción del contraste global sin perder volumen ni sepia. | Ensayo concluido · 18:16–18:17 · A como referencia |
-| Domingo 6 dic. 2026 | 18:45 | Dedos · cotejo uno a uno: forma retraída, falanges, uñas y sombras cortas. | En curso · inicio 18:45 |
+| Domingo 6 dic. 2026 | 18:45 | Dedos · cotejo uno a uno: forma retraída, falanges, uñas y sombras cortas. | Ensayo concluido · 18:45–18:47 · sin promoción |
 | Domingo 6 dic. 2026 | 19:15 | Piedras · eliminar la repetición de brillos; seguir las caras con claros desiguales. | Programada |
 
 Los focos de las últimas tres tandas son orientativos: se eligen según la evidencia de la anterior, sin elevar notas por calendario.
@@ -56,6 +56,7 @@ Los focos de las últimas tres tandas son orientativos: se eligen según la evid
 |---|---|---|
 | Conjunto · contraste global | [Original, control y A/B](CONTRASTE_GLOBAL_CUENCO_COMPARATIVA.jpg) · [mediciones](contraste.json) | A reduce el rango un 6,8 % y deja visibles los apoyos. B se descarta para esta pasada. |
 | C2a · canto | [Cuenco, original y A/B](CUENCO_CANTO_C2A_COMPARATIVA.jpg) · [diagnóstico](PLAN_CANTO_C2A.md) | Se descarta el doble filo inicial. A y B hacen visible la cara frontal; ninguna queda seleccionada para integrar mientras no pase el espesor. |
+| F1/F2/F5 · planos distales | [Original, control y A/B](DEDOS_PLANOS_DISTALES_COMPARATIVA.jpg) · [cotejo](PLAN_CINCO_DEDOS.md#segunda-lectura-planos-y-apoyo) | B prueba retracción, uña parcial y apoyo sin tocar el empeine; se descarta la integración por lectura plana y reborde nuevo. |
 | F1–F2 · unión de los dedos | [Dos perfiles conjuntos](DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg) · [geometría del surco](DEDO_GORDO_SURCO_GEOMETRIA_COMPARATIVA.jpg) · [anchuras de sombra](DEDO_GORDO_APOYO_LOCAL_COMPARATIVA.jpg) | Ninguna pasa en conjunto. B sirve para estudiar la retracción, no para el montaje. Se rota a otra parte. |
 | R2a · última prueba de cruces | [Original, control y A/B](CUERDA_R2A_TRENZADO_COMPARATIVA.jpg) · [código](prueba_trenzado_r2a.py) | B sirve como ensayo local; no pasa. La selección histórica del recorrido A y la nota no cambian. |
 | R2a/R2b · cuerda y nudo | [Cuerda y pie, A/B](CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg) · [ficha de evaluación](PLAN_CIERRE_CUERDA_Y_PIE.md) | A, preferida por Víctor como punto de partida. El nudo y el contraste aún no están aprobados. |
@@ -119,11 +120,11 @@ En las fichas de abajo, «comparativa» señala la mejor evidencia disponible, n
 
 | ID | Detalle | Nota | Estado | Qué falta o qué conservar | Comparativa y selección |
 |---|---|---:|---|---|---|
-| F1 | Dedo gordo: forma, unión, uña | 1/4 | [ensayado sin promoción](PLAN_RECONSTRUCCION_DEDO.md#silueta-conjunta-f1f2-y-plano-de-apoyo--6-de-diciembre) · [A/B](DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg) | Volver a modelar los planos, no alargar la sombra ni adelantar la uña. | [Comparativa](DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg). Ninguna versión pasa. B retrae la punta, pero en conjunto ambos perfiles quedan lisos. |
-| F2 | Segundo dedo: punta, unión, uña | 1/4 | [ensayado en pareja](DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg) | Ajustar el plano distal y fundir el giro hacia el tercer dedo sin un borde duro. | [Comparativa](DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg). Sin promoción. La diferencia de altura no se sostiene sin resolver la unión con el tercero. |
+| F1 | Dedo gordo: forma, unión, uña | 1/4 | [ensayado sin promoción](PLAN_RECONSTRUCCION_DEDO.md#silueta-conjunta-f1f2-y-plano-de-apoyo--6-de-diciembre) · [A/B](DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg) | Volver a modelar los planos, no alargar la sombra ni adelantar la uña. | [Comparativa](DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg). Ninguna versión pasa. B retrae la punta, pero en conjunto ambos perfiles quedan lisos.  [Nueva prueba](DEDOS_PLANOS_DISTALES_COMPARATIVA.jpg): El reborde oscuro no reconstruye el apoyo. |
+| F2 | Segundo dedo: punta, unión, uña | 1/4 | [ensayado en pareja](DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg) | Ajustar el plano distal y fundir el giro hacia el tercer dedo sin un borde duro. | [Comparativa](DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg). Sin promoción. La diferencia de altura no se sostiene sin resolver la unión con el tercero.  [Nueva prueba](DEDOS_PLANOS_DISTALES_COMPARATIVA.jpg): El plano más corto sigue sin integrarse con F3. |
 | F3 | Tercer dedo: eje, pliegue, uña | 1/4 | [ensayado](PLAN_CINCO_DEDOS.md) | Conservar el eje oblicuo y dar a la uña un borde parcial y blando. | [Comparativa](CINCO_DEDOS_COMPARATIVA.jpg). Uña y eje más distinguibles en el recorte, sin aprobación del acabado. |
 | F4 | Cuarto dedo: proporción, unión, uña | 1/4 | [ensayado](PLAN_CINCO_DEDOS.md) | Acortar y estrechar frente al tercero sin ennegrecer el contacto. | [Comparativa](CINCO_DEDOS_COMPARATIVA.jpg). Sin variante aceptada; la parte anterior sigue lisa y poco diferenciada del tercero. |
-| F5 | Dedo pequeño: visibilidad y apoyo | 1/4 | [ensayado](PLAN_CINCO_DEDOS.md) | Separarlo del vecino con un contacto pequeño y una uña discreta. | [Comparativa](CINCO_DEDOS_COMPARATIVA.jpg). No se distingue bien del vecino. La prueba no cambia el punto de partida. |
+| F5 | Dedo pequeño: visibilidad y apoyo | 1/4 | [ensayado](PLAN_CINCO_DEDOS.md) | Separarlo del vecino con un contacto pequeño y una uña discreta. | [Comparativa](CINCO_DEDOS_COMPARATIVA.jpg). No se distingue bien del vecino. La prueba no cambia el punto de partida.  [Nueva prueba](DEDOS_PLANOS_DISTALES_COMPARATIVA.jpg): La uña discreta no arregla por sí sola el solape. |
 | F6 | Empeine: piel y textura fina | 2/4 | [ensayado](PLAN_CIERRE_CUERDA_Y_PIE.md) | Quitar el rayado sin aplanar la piel ni extender la sombra del pie. | [Comparativa](CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg). Se atenúa el rayado sin sombrear todo el empeine. El granulado se revisará en su escala. |
 | F7 | Tiras: arco, cruce, costura y cuero | 1/4 | [observado](PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Corregir recorrido y anchos antes del desgaste. | [Comparativa](TIRAS_DIMENSION_COMPARATIVA.jpg). Pruebas de proporciones registradas; no hay un cruce y una costura aceptados en conjunto. |
 | F8 | Suela: perfil, canto, costura y apoyo | 1/4 | [observado](PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Separar los planos y comprobar que apoyan antes de marcar costura. | [Comparativa](PIE_SANDALIA_ESTUDIO.jpg). Hay un canto de trabajo; falta un control separado de sus planos, costura y apoyo. |
@@ -202,6 +203,13 @@ El detalle está dentro del tablero. Los estudios se pueden desplegar por zona; 
 
 <details open>
 <summary><strong>Pie y sandalia: cinco dedos, empeine, tiras, suela y lazo</strong></summary>
+
+**6 dic., F1–F5 · planos y apoyo.** Se cotejaron los cinco dedos; se pintaron F1, F2 y F5 por tener el reborde o el solape más discordantes. A modela solo los planos distales. B añade uñas de borde incompleto, señales cortas de flexión y retracción de F1/F2. Cambian 1.232 píxeles en A y 1.431 en B, comprobados dentro del área de las puntas. No se toca el empeine, las bandas, el canto cosido ni el resto del dibujo.
+
+![Original, antes y ensayo distal](DEDOS_PLANOS_DISTALES_COMPARATIVA.jpg)
+
+**Dictamen:** la uña pequeña se diferencia en ampliación, pero el pie aún parece plano a escala de escena. Al recuperar cuero debajo de F1/F2 se ve un reborde horizontal que el original no tiene. Ninguna variante se integra y no se suben notas. Lo siguiente para el pie no es insistir con sombras: corregir el eje y el escalonamiento de los cinco apoyos en conjunto antes de detallar las uñas.
+
 
 [![Comparativa: Pie y sandalia: cinco dedos, empeine, tiras, suela y lazo](CINCO_DEDOS_COMPARATIVA.jpg)](CINCO_DEDOS_COMPARATIVA.jpg)
 

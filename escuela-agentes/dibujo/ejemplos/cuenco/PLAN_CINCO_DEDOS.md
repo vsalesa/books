@@ -17,3 +17,18 @@ Anclas: línea de la suela, tira y hueco entre dedos. Los recortes se solapan pa
 Regenerar desde la base sepia fijada en `3c08de5f1df80d54031f039529b3152bcd3b2790`: `python estudio_cinco_dedos.py CUENCO_MONTAJE_SEPIA.ora --reference original.png --out prueba`. La regla cambia zona a zona; no se copia un dedo cinco veces.
 
 [Reconstrucción del dedo gordo y su apoyo](PLAN_RECONSTRUCCION_DEDO.md). Probar contacto receptor antes de reutilizar la deformación local. No incorporado.
+
+
+## Segunda lectura: planos y apoyo
+
+Referencia a la izquierda; el nuevo ensayo se compara con el montaje sepia sin ajustes de contraste. [A/B reproducible](DEDOS_PLANOS_DISTALES_COMPARATIVA.jpg) · [código](prueba_planos_distales.py).
+
+| Dedo | Diferencia visible en el original respecto al estudio | Acción de esta tanda |
+|---|---|---|
+| F1 | El extremo gira y tiene un apoyo corto. Su uña es pequeña y desplazada, no el gran casquete claro. | B retrae y añade una uña parcial; el apoyo queda estratificado. No conservar. |
+| F2 | El plano en contacto es oblicuo y ancho; en el estudio se parece demasiado a F1. | Acortar el apoyo y separar uña de flexión; el surco con F3 no cambia. |
+| F3 | El eje oblicuo y su transición con F2 definen el escalón; en el estudio cae como un óvalo regular. | Congelado como control; rediseñar el eje antes de repintar la uña. |
+| F4 | Es más corto y está parcialmente oculto; el estudio le da casi el mismo relieve que a F3. | Congelado; corregir su proyección en el grupo antes de añadir sombra. |
+| F5 | Asoma alto por detrás de F4; la uña ocupa poco y no necesita un contorno cerrado. | B ensaya un bisel parcial, pero no recupera el suficiente solape. |
+
+**Resultado:** B no se integra. La pérdida de correspondencia viene del eje común de la fila y del apoyo de cada punta, no solo del valor de las sombras. En el siguiente enfoque aislar primero las siluetas y la superficie que las recibe; si un borde reconstruido parece una junta horizontal añadida, rechazarlo en vez de oscurecerlo.
