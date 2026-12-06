@@ -76,6 +76,8 @@ En una práctica se descubre y prueba una regla. En un encargo nuevo se cargan d
 
 **De menos a más, iterando dentro de cada nivel.** Tras cerrar el análisis, fija la silueta y su colocación, escala, inclinación y apoyos. Una silueta «perfecta» aquí significa fiel, bien colocada y natural, no una curva simétrica. Si falla al verla rellena, no la maquilles con grano. Después modela luz, media tinta, sombra propia y contacto; en los pliegues, el contraste entre cresta y valle describe el relieve antes de la trama. Itera una causa cada vez. Solo al pasar añade material, grano y claros o brillos selectivos. Al mover un contorno, invalida y vuelve a comprobar luces, sombras y textura dependientes.
 
+**Control de cobertura obligatorio:** antes de dar por revisada la escena, aplica el [control de cobertura visual](CONTROL_COBERTURA.md). Inventaría cada zona visible y verifica por separado las distintas caras de cada material, incluso si el usuario no las señaló.
+
 **Cierra también un [plan previo de técnicas](PLAN_TECNICAS.md).** Deja explícitas las secciones de skill que se traen, por qué aplican, el orden por capas, qué se descarta y la prueba visible de cada una. Si falta un conocimiento esencial, recupéralo antes de pintar; si no aplica, indícalo.
 
 ## Antes de dibujar

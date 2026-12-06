@@ -1,0 +1,106 @@
+{
+  "whole_view": "Comparativa de referencia, antes, A y B a igual ancho. Cambio de textura localizado; la forma y la luz de la base se conservan.",
+  "visible_regions": [
+    "manta_alta",
+    "manta_lazada",
+    "manta_suela",
+    "manta_baja",
+    "flecos",
+    "cuenco_cuerpo",
+    "cuenco_boca_y_cuello",
+    "cuerda",
+    "piedras",
+    "pie_y_sandalia",
+    "suelo_y_gravilla"
+  ],
+  "reviews": {
+    "manta_alta": {
+      "crop": "sobre el cuello",
+      "material": "lana cruzada",
+      "light": "caída de la cresta",
+      "evidence": "A muestra cruces, todavía con repetición",
+      "verdict": "iterar",
+      "next": "reorientar la trama en cada cara"
+    },
+    "manta_lazada": {
+      "crop": "dentro de la curva de la cuerda",
+      "material": "lana áspera",
+      "light": "cresta hacia el cuenco",
+      "evidence": "los grupos todavía no giran como el original",
+      "verdict": "iterar",
+      "next": "comparar en dos escalas"
+    },
+    "manta_suela": {
+      "crop": "debajo de la sandalia",
+      "material": "lana comprimida",
+      "light": "oclusión bajo la suela",
+      "evidence": "la versión de trabajo mantiene el paño poco comprimido",
+      "verdict": "iterar",
+      "next": "revisar cómo se apoya el pie"
+    },
+    "manta_baja": {
+      "crop": "y ≥395 del lienzo",
+      "material": "lana y borde",
+      "light": "media tinta delantera",
+      "evidence": "el tramo tiene textura y queda idéntico en este A/B",
+      "verdict": "preservar",
+      "next": "usar como control en esta vuelta"
+    },
+    "flecos": {
+      "crop": "borde delantero",
+      "material": "mechones torcidos",
+      "light": "sombras de contacto",
+      "evidence": "hay pruebas de hebras largas, no integradas",
+      "verdict": "iterar",
+      "next": "verificar unión a la raíz"
+    },
+    "cuenco_cuerpo": {
+      "crop": "pared volcada",
+      "material": "madera con veta oblicua",
+      "light": "gradiente lateral fijo",
+      "evidence": "B añade una veta visible pero aún regular",
+      "verdict": "iterar",
+      "next": "marcar bifurcaciones siguiendo el volumen"
+    },
+    "cuenco_boca_y_cuello": {
+      "crop": "apoyo inferior y anillo superior",
+      "material": "madera cortada",
+      "light": "contacto corto bajo la boca",
+      "evidence": "el borde sigue muy regular",
+      "verdict": "iterar",
+      "next": "trabajar forma en otra pasada"
+    },
+    "cuerda": {
+      "crop": "lazada y nudo",
+      "material": "fibras trenzadas",
+      "light": "toca la madera y cruza el paño",
+      "evidence": "sin cambios en esta prueba de superficies",
+      "verdict": "preservar",
+      "next": "mantener la composición"
+    },
+    "piedras": {
+      "crop": "piedras delantera y trasera",
+      "material": "caras minerales",
+      "light": "sombras de contacto",
+      "evidence": "no se retocan en el A/B",
+      "verdict": "fuera_de_alcance",
+      "next": "cotejar ambas por separado"
+    },
+    "pie_y_sandalia": {
+      "crop": "lado derecho",
+      "material": "piel y cuero",
+      "light": "apoyo de suela",
+      "evidence": "sin cambios en el A/B",
+      "verdict": "fuera_de_alcance",
+      "next": "revisar en otro ensayo"
+    },
+    "suelo_y_gravilla": {
+      "crop": "alrededor del paño",
+      "material": "guijarros y papel",
+      "light": "apoyos pequeños",
+      "evidence": "pendiente el aumento de jerarquía",
+      "verdict": "iterar",
+      "next": "separar tamaños y luego sombras"
+    }
+  }
+}
