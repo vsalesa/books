@@ -1,3 +1,9 @@
+## C06 · vídeo completo de «El día que nos queda»
+
+- [Máster reproducible, Blender y control](video/reels/c06-completo/master/README.md). 17:09, 1080 × 1920, 24 fps, 103 originales distintos, subtítulos y la pista H continua de Santa. 5 bloques y exportación completa decodificados; 10 cotejos de sincronía.
+- [MP4 ligero](video/reels/c06-completo/C06_REEL_COMPLETO_DESCARGA.mp4) para móvil. [GitHub Actions](https://github.com/vsalesa/books/actions/workflows/exportar-c06-master.yml) respalda el HD. Las fuentes y el proyecto Blender quedan en sus rutas canónicas.
+- Siguiente: montar C07 «Una palabra de más», con el aviso del molino y la discusión en el brocal. No cambian el manuscrito, el PDF ni las pistas del audiolibro.
+
 ## C05 · vídeo completo de «Lo que otros no ven»
 
 - [Máster reproducible, Blender y control](video/reels/c05-completo/master/README.md). 12:06, 1080 × 1920, 24 fps, 81 originales distintos, subtítulos y la pista H continua de Santa. 3 bloques y exportación completa decodificados; 10 cotejos de sincronía.

@@ -1,0 +1,458 @@
+{
+  "lotes": [
+    {
+      "archivo": "laminas-01.zip",
+      "sha256": "2a59948630b4b272f34481315987409b5c50c22d8b4954aa21c7edfd41613854",
+      "fuentes": [
+        {
+          "archivo": "recodo-de-noche.png",
+          "sha256": "a2c4a2f85874d13cd736b387d38bf201441c6436653d3537b73fdf2c58e64b0f"
+        },
+        {
+          "archivo": "escucha-desde-mata.png",
+          "sha256": "c752bb7cebb91ef92cdfd675f7a7b13f4664cc686c248db3ea79c424e1ea0769"
+        },
+        {
+          "archivo": "cuatro-panes.png",
+          "sha256": "1e53e77adfb3c8304def94fbdfaf736aeefd6cc40f98d474b39b9f7faf9359bd"
+        },
+        {
+          "archivo": "parte-el-duro.png",
+          "sha256": "f53837942480337e468bfc4b6c1441b95737379c601cb6e5f6933eb90eaef2c5"
+        },
+        {
+          "archivo": "iria-espera.png",
+          "sha256": "a006986001cf86c2d5b30b817950db3557ce61152822b7a770643b4c59673ef8"
+        },
+        {
+          "archivo": "manos-vacias-noche.png",
+          "sha256": "24996671e3adca16582059b626a6b0d56bd7a0119ffc543beba3fc4fcf7006f8"
+        },
+        {
+          "archivo": "mara-trae-manta.png",
+          "sha256": "27f5cd9e326e8cce556601c6834dbe2985cc451b671ff7b94a633db4f388c08c"
+        },
+        {
+          "archivo": "pregunta-por-decidir.png",
+          "sha256": "e6bc04ced424b1b33b66aee6a6bf9add9985d782598870620931677f085c3068"
+        },
+        {
+          "archivo": "deja-la-manta.png",
+          "sha256": "c58a22b1f1e5aa195db18731fe02150aadc30e0490c207f201947ac82bcb4050"
+        },
+        {
+          "archivo": "admite-arrepentirse.png",
+          "sha256": "c49b8fecfe49112d73a92697a302daf70296ac24d7807e965eb43ef32bdf472c"
+        },
+        {
+          "archivo": "recuerda-el-cordon.png",
+          "sha256": "bee85ef57ec380b3e6e189cfaa424b9c06707f015dbe17cbcd105328a7faa8c7"
+        },
+        {
+          "archivo": "mara-hubiera-vuelto.png",
+          "sha256": "900190b08f5e357910cdb0fa3aabd5396186bb8ddb99d48573b58719529b7fab"
+        },
+        {
+          "archivo": "risa-diminuta.png",
+          "sha256": "8a76b297b0b68288c01e9ab0577bf1b0b47902af51381d6da93372966d96a8d9"
+        },
+        {
+          "archivo": "daro-al-fondo.png",
+          "sha256": "fe782b9fbb60d13467d3ce68f6a9d8b8130c73b98541c54d8fd217c73f0341a5"
+        },
+        {
+          "archivo": "pide-avisar.png",
+          "sha256": "1220eb4a19f319918cb50d614f7352e00ec51ad7b093d2c5e7a94d17137931ac"
+        },
+        {
+          "archivo": "te-preguntaran.png",
+          "sha256": "40f332c2b4312a82cd24fa61615335f2585fa31e216a6d27fd8530af8071deef"
+        },
+        {
+          "archivo": "se-figuraba-mulas.png",
+          "sha256": "b5313f2c5ab5c3190cc1595c83e5c388fe2dbdd0ff9ce54d727a2fe8bcad3bd0"
+        },
+        {
+          "archivo": "lo-cuentan-juntos.png",
+          "sha256": "5efce94430c59c2f445fbf23991d512324d10c4cf76080a32f766278d8aaea92"
+        }
+      ]
+    },
+    {
+      "archivo": "laminas-02.zip",
+      "sha256": "18f1200fae508104c493ac790f5b730afade9830b0e1bbbccbab59357697d221",
+      "fuentes": [
+        {
+          "archivo": "pan-y-otra-manta.png",
+          "sha256": "e24abc06646c0a2bcd948a25e24c2d9dd3948ac88e854f832d319e7eb5dac375"
+        },
+        {
+          "archivo": "talon-y-manta.png",
+          "sha256": "a0c0332455876603d8155d7b1c23e640d9aef272a40f185573c5a56f6220fc06"
+        },
+        {
+          "archivo": "tierra-dura.png",
+          "sha256": "0e74bc3542b45660e4886fb012db880c771044b9a0edf5beab2670d8ec3e1cf4"
+        },
+        {
+          "archivo": "cierra-los-ojos.png",
+          "sha256": "8dab16c781139f4949094a7c77db302373bb49bd4500f36a788a33bed57cf37b"
+        },
+        {
+          "archivo": "ojos-al-golpe.png",
+          "sha256": "a7716e751c89a3acc78d42fa670c0fa9827bf5f71a0c8921b68879ff9c9120c2"
+        },
+        {
+          "archivo": "gota-bajo-rama.png",
+          "sha256": "144f4783ce3f5405ed7216ce4a56548ff48d7d5903afa35194ceb0678f339fe4"
+        },
+        {
+          "archivo": "boca-seca.png",
+          "sha256": "f3702a2c8d9ca44cdc884f36237f831b333bc666f52f0de63ee4e144e3edaa69"
+        },
+        {
+          "archivo": "mueve-la-rama.png",
+          "sha256": "3bb4d632d52333b0816aadbc21598641c989a28495fb919963927c975cb4821f"
+        },
+        {
+          "archivo": "salma-sostiene-fondo.png",
+          "sha256": "be61d5b1243431576e59da01b0aba6f1b196bec3a4c7beaf9c576811cc6465aa"
+        },
+        {
+          "archivo": "tapon-inclinado.png",
+          "sha256": "b03971560e623fcdfc17a019cf3b2454f8db37191d47d97e92c03e031796dd23"
+        },
+        {
+          "archivo": "de-pie-contra-piedra.png",
+          "sha256": "b03028888e578c46f2911a1c6ea149e679ec53d165f162c6e37ae40d76e34f2a"
+        },
+        {
+          "archivo": "dos-veredas-de-amanecer.png",
+          "sha256": "aaca58a241c0a2549f3cedddadf5cb4592d080f4bb0274321594bc203ff1eefc"
+        },
+        {
+          "archivo": "descarga-imaginada.png",
+          "sha256": "188383d722d824d9c3d289979f94b8c663863e92672099eaad96068a40c1789c"
+        },
+        {
+          "archivo": "mara-pregunta-pan.png",
+          "sha256": "538f5f022fafbe86a28ab5b58f5723a4beae46f32b8309f5c4860685b28e199a"
+        },
+        {
+          "archivo": "parte-se-desmorona.png",
+          "sha256": "a85e1614c10f23aa8445c8a5d666020310617995d02c5bc82013d44519aa7a8a"
+        },
+        {
+          "archivo": "devuelve-el-entero.png",
+          "sha256": "1756ee02dadbfb6b92f3a9745988f7923afbc2f4781d894fd4f732ef78e46aee"
+        },
+        {
+          "archivo": "broma-de-la-mula.png",
+          "sha256": "84fc6993689b84e8f87045633e2ac7169a34621335397c7af0bdd2f463429531"
+        },
+        {
+          "archivo": "una-miga-cada-vez.png",
+          "sha256": "a27b4458f5781c30006f92e26d148f93cfb011293989554dd459ef01dd93afba"
+        }
+      ]
+    },
+    {
+      "archivo": "laminas-03.zip",
+      "sha256": "5e34e912ae81edd75ab78e44698655ed86026d23b425e0b8de202725efd9770c",
+      "fuentes": [
+        {
+          "archivo": "sonido-a-la-derecha.png",
+          "sha256": "0ae1afa7c1ed036be6b91f0d3d1c826b17b8ec86821e489dcaeb046cae088217"
+        },
+        {
+          "archivo": "hierba-tapa-hondonada.png",
+          "sha256": "74d813297e655446c71c571465ed81392663c7a09473f38f8284938b9ecebfc6"
+        },
+        {
+          "archivo": "eligen-veredas.png",
+          "sha256": "c982e47637cc88bb5bf12bb9b6450eb95312df31f5a106e3fbd0e6cda0906df9"
+        },
+        {
+          "archivo": "la-otra-vereda.png",
+          "sha256": "d1ca7329b897ea9988cb869f53641fdf3b5f764df2023850e2c25825d37b5335"
+        },
+        {
+          "archivo": "risa-y-saludo.png",
+          "sha256": "3910aea8c904ad0b0fdbd8769727e6970f33e1f1b9fd616d8dde03440adad426"
+        },
+        {
+          "archivo": "ningun-nino.png",
+          "sha256": "e18181f59036e06b6b940cd1c2ae72c12a66de18305e3b7bce562217ed8deb8e"
+        },
+        {
+          "archivo": "voz-de-vuelta.png",
+          "sha256": "b55478bc7dcce77bf6ef1af0fe413cc1e220107fdfcdefd50c832ca27facd779"
+        },
+        {
+          "archivo": "dos-palmadas.png",
+          "sha256": "b02487de61a93521aba516ced9465653865560ffb914b4ee39958135714de75e"
+        },
+        {
+          "archivo": "desde-las-mulas.png",
+          "sha256": "0105de98cd795a7d3bbf5a1883b7b9f3379bcb482c2a1f84ccba4ee08fb1a848"
+        },
+        {
+          "archivo": "se-inclina-a-elian.png",
+          "sha256": "189f16f09d7b69afda2b05e2f0906fbf057b74e539f40452ba92b471f65c4479"
+        },
+        {
+          "archivo": "este-sitio-gusta.png",
+          "sha256": "dc38530e8346dd90a7986ac4abd2abf07a58ef21f57b9f768e2c4a631f79dff8"
+        },
+        {
+          "archivo": "a-mi-no-al-monte.png",
+          "sha256": "c6230bea10dc877a728382961395616d88e3d4f51bc38bd8597d2511d0b7d031"
+        },
+        {
+          "archivo": "escucha-lejos.png",
+          "sha256": "ed6d3c50c983b286d1bd00b23afc84affaa38780a150505be3ef5e2691d001e5"
+        },
+        {
+          "archivo": "recuerdo-de-puerto.png",
+          "sha256": "51051c852809de60b2aedbafaa543c6d5f52cb7441bb06c495c30dd4a197ca17"
+        },
+        {
+          "archivo": "palmada-sin-respuesta.png",
+          "sha256": "98ebe24b3a8bde14fb174125586e6fd3b66c0d953d2642d3771822bbfda4f3e0"
+        },
+        {
+          "archivo": "migas-en-rodilla.png",
+          "sha256": "4d3da0e9a4d1b0080124406ef9e2201eaca9a350060da21ece25c78e69eec195"
+        },
+        {
+          "archivo": "bolsa-de-manga.png",
+          "sha256": "e2b2f07762949b796c463db9548431977fd36c7453f590675bc9388caa16adea"
+        }
+      ]
+    },
+    {
+      "archivo": "laminas-04.zip",
+      "sha256": "c7716a43b43fd82f61976bbb8956db9dc94219ae27b3380111d4ffa4055feca7",
+      "fuentes": [
+        {
+          "archivo": "si-ya-recogieron.png",
+          "sha256": "f56cc80a8b2c45a40f3dda2315816200b6547c3b831321b5c11beae2f6acb4ea"
+        },
+        {
+          "archivo": "exactamente-tres.png",
+          "sha256": "b7a01d0b94f077993adbac64a54f9b2f3e2a7a8a8441c299b48d6477c3b1c5fa"
+        },
+        {
+          "archivo": "dos-y-una.png",
+          "sha256": "5f1eeee3906469882ec2c15b4306ff917ea9ecd2de6327c9e29e61c5a5797270"
+        },
+        {
+          "archivo": "daro-sacude-manta.png",
+          "sha256": "e3baf32bd6e5d4a81b17fd704777975e53db38c566e5a1fc64c8d42962b89ee0"
+        },
+        {
+          "archivo": "balanza-remendada.png",
+          "sha256": "3337f67e191c2c90c597e66cfbfd518620f5278c23127aec7839dda941ca322c"
+        },
+        {
+          "archivo": "balanza-sobre-cesto.png",
+          "sha256": "45a5f9f81659096594c59f7fdacaf6542c34f64121c7a877082002f3b24f0c0a"
+        },
+        {
+          "archivo": "recuerda-dedos-vendados.png",
+          "sha256": "310f46fcdd2ed0e379f16f1923bc54b07ab6e5c28c7d26329a73ff58aee5bdc1"
+        },
+        {
+          "archivo": "para-pesar-harina.png",
+          "sha256": "480ceb8c611bec71561fd73178e38a8c673b3ee4d3e68551b532007ce2be257a"
+        },
+        {
+          "archivo": "medir-con-una-taza.png",
+          "sha256": "a806ccdf661967013516e44ab4798d023595f32b70b0de2702bf701891d127fc"
+        },
+        {
+          "archivo": "no-se-come-dos.png",
+          "sha256": "cecc7e737d51b3bd488d4376b7c9383aebc8867891e8d96c63815328ab4fba72"
+        },
+        {
+          "archivo": "devuelve-una-a-una.png",
+          "sha256": "09af96b5479310004527fc569c94373bf3283fcf266ad833678953ed993f48bc"
+        },
+        {
+          "archivo": "y-salma-que-usa.png",
+          "sha256": "6539649b0bca179c3c1101bb9b8d8fb069a4072ba525c073ffc84f823ed103b5"
+        },
+        {
+          "archivo": "lo-que-habia-omitido.png",
+          "sha256": "6faede5329c6c5d39ebcff44dd54d4d610b93107b68ad201a440b252a7447ea2"
+        },
+        {
+          "archivo": "si-queda-vacia.png",
+          "sha256": "3a1b80454614b7a810e915730d6c5d5c678a031a2258aec0efbcfc480d5f64a3"
+        },
+        {
+          "archivo": "no-pierden-lo-mismo.png",
+          "sha256": "5d6ad040d1e9e6f1ece566a16366b8cfb33483fcc3b5abafd4de3027c8575787"
+        }
+      ]
+    },
+    {
+      "archivo": "laminas-05.zip",
+      "sha256": "c08923a6bd9b65f5dafcb03e66b089d1132a4c56bd740f911d37d79ac7438a7b",
+      "fuentes": [
+        {
+          "archivo": "se-reparten-feria.png",
+          "sha256": "b0b2b7ea745501390505a9efff07b04f6908e178456bb85dc24982e8e0fcb3cf"
+        },
+        {
+          "archivo": "manga-por-fuera.png",
+          "sha256": "3aa0ca03e4058c25fbfbfb29c80aa1a94217fcd22641a99f511ab4ac9f8eb871"
+        },
+        {
+          "archivo": "no-hacer-marca-prematura.png",
+          "sha256": "02196b32f515a8273b16c1fbc276ff04609809d5f38b6fae06e511f550af47dc"
+        },
+        {
+          "archivo": "pano-asoma-cesto.png",
+          "sha256": "dbd56cce560db0eaac7d2c9c21355d9ee28397ff191e44f310d09d8951891016"
+        },
+        {
+          "archivo": "promesa-que-no-hace.png",
+          "sha256": "a9d3c3696aa7678f514d292af27a9fc93540c94da33b26cc76b97236605cf0c7"
+        },
+        {
+          "archivo": "harina-y-taza.png",
+          "sha256": "ab83e123a9166d7b72a8f80eaf16104993cf45ba07c11672d8056749892db846"
+        },
+        {
+          "archivo": "puede-que-tengas-razon.png",
+          "sha256": "7d357e164e2e439c133ffda785efde103307b3ba7959b100535f7dce0d66ed0a"
+        },
+        {
+          "archivo": "bolsa-del-reves.png",
+          "sha256": "c8ac7c635edeaff7ef1a511ab57820dc8c57d71afdd403a30e47404259812bb3"
+        },
+        {
+          "archivo": "dos-cabras-llegan.png",
+          "sha256": "8074b90a857bcd8daf19e32f0c05f54b5b9b984ac1cd7566b019ff41e5b1d422"
+        },
+        {
+          "archivo": "vara-la-detiene.png",
+          "sha256": "76ddb75d25519b56be8327db881973d5efa2947644ef77505d42c13ce2815518"
+        },
+        {
+          "archivo": "pregunta-por-abajo.png",
+          "sha256": "a3ee7e4714658074ac3162af8109b72eda1eb58eecfc682ab425a880115df48f"
+        },
+        {
+          "archivo": "no-con-los-costales.png",
+          "sha256": "07a3d4f91efaa3cc2845ff1687cd53ba88bb03a4acb4fe86887c0ce0cc5e8235"
+        },
+        {
+          "archivo": "aljibe-arriba.png",
+          "sha256": "8397122eafb9a8e8ed225ab254e06f201ab4f0b5b450e92704122d8de32bc5a3"
+        },
+        {
+          "archivo": "descansar-al-agua.png",
+          "sha256": "2625cade06dae155ce80b0e94a9daaa4ac9accbce55d0f47d4ad4745f00f5da8"
+        },
+        {
+          "archivo": "trazo-de-vara.png",
+          "sha256": "159a6f62deaa28d6068df3007b48bbf870618fddbeb3788a7161b32b186762c4"
+        },
+        {
+          "archivo": "cuenco-al-cinturon.png",
+          "sha256": "51df03ae7108ffae40584aca83445bd7378d0f1d96cd6851c6ef4c2d017c2f63"
+        }
+      ]
+    },
+    {
+      "archivo": "laminas-06.zip",
+      "sha256": "66789e383eed612cd8a115b7fa7d1fd392e5c9764bea1d5f558fd065f9d351b3",
+      "fuentes": [
+        {
+          "archivo": "la-pequena-depende.png",
+          "sha256": "9684a3cc35e9f8b56b0202b2e430dc2379ade09f0552ef548dd9c137a73414b9"
+        },
+        {
+          "archivo": "salma-pesa-pellejo.png",
+          "sha256": "64409a932be20f67166bd1e756ad9274c450f0260e60905355a25036edf57b0a"
+        },
+        {
+          "archivo": "sujeta-el-cuenco.png",
+          "sha256": "26562b7977f2f57b5b3f439d374827d541384188a03feea9f8bd2f7da3bcd93c"
+        },
+        {
+          "archivo": "segundo-chorro.png",
+          "sha256": "9232a9618fa71045a81f6c5e0b081e44b1c8e55e4cacceb9d0c0e8fa9a48e234"
+        },
+        {
+          "archivo": "dos-marcas-mojadas.png",
+          "sha256": "d3c6684f159d14b0cbbc030f42ec2f693263554cdc62d2571cc3057b6d34ede7"
+        },
+        {
+          "archivo": "da-las-gracias.png",
+          "sha256": "665948a2555c02cc432271cda7ea5e1c3d9f005f7f46e95c2b01f9e1d0db20b1"
+        },
+        {
+          "archivo": "cencerro-se-aleja.png",
+          "sha256": "ecb324f985735064c3f836bd877dad952f4a7e89dc340c4e5b4bcacf8fbaae9b"
+        },
+        {
+          "archivo": "pregunta-que-hacen-hoy.png",
+          "sha256": "e3016d33d42b04448354f3665805d9b656f70e0113de3e5c382e93331ca7fdc9"
+        },
+        {
+          "archivo": "daro-sube-solo.png",
+          "sha256": "ed1248b0480c7952228daef8f5645b9beb8b889a23581e087cc9e82d3aff36b9"
+        },
+        {
+          "archivo": "solo-el-arranque.png",
+          "sha256": "6f8e7f25437bf1b0d27f5fca5703e2ae34b04c11acde1f5a7d3451426d9f738b"
+        },
+        {
+          "archivo": "prepara-los-costales.png",
+          "sha256": "2c691c68675705566ab156d158bca1c03cfa92fd0baab87c0415b8e69299a3a8"
+        },
+        {
+          "archivo": "marca-arriba.png",
+          "sha256": "989f93694819c08934188a96a92594fcb742ac1374a41baf061cabd38c1e5eeb"
+        },
+        {
+          "archivo": "si-no-llegamos.png",
+          "sha256": "bb672bb52c1b8306c2ae08a99868e5f5fdec403b13565eb8b7ebdfb413b4b30d"
+        },
+        {
+          "archivo": "aviso-no-hora.png",
+          "sha256": "a4daad488b4eae0e0ab1f7a8c4978e5b8d8a772f8be8ccc7e84c9f0841384bc5"
+        },
+        {
+          "archivo": "migas-junto-a-sandalias.png",
+          "sha256": "86583856edb2b2b255a4c9de05edea06ce52951ae1eee3d5cd6296112a4266ea"
+        }
+      ]
+    },
+    {
+      "archivo": "laminas-07.zip",
+      "sha256": "3fac91749b516bd311cd29c3f36fea0b5b19250a7493cfad93be9a78e7fa5de7",
+      "fuentes": [
+        {
+          "archivo": "avisarlo-antes.png",
+          "sha256": "04ea29884079573f13db9652bda95947b826ce4beeeeffd56af9e522bb0d642a"
+        },
+        {
+          "archivo": "iria-y-nudo.png",
+          "sha256": "2e2ab1128817f105be832d8b4c8cc7c80ac7ce42351ef0e56893d10dad89d2ee"
+        },
+        {
+          "archivo": "primera-mula-en-sombra.png",
+          "sha256": "e2a731015826643f62e2af4bf849edeb6119f7ab788f88f8d167a684510315e0"
+        },
+        {
+          "archivo": "pellejo-derecho.png",
+          "sha256": "b7432e49cfefea222f0403e6120815d0dbcb128857a256205003773e4312cf6a"
+        }
+      ]
+    }
+  ]
+}

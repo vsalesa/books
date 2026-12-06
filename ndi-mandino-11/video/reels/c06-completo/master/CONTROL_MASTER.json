@@ -1,0 +1,197 @@
+{
+  "capitulo": "El día que nos queda",
+  "fuente_audio_sha256": "e3b67b9ae9c32a202dcb0eab9e84dd7fff28d895c2d29287127cd1312d55016c",
+  "master_sha256": "d2b06f9d803795eb7662755ae270bcfef0215e95e0719893fa8c153d522dede9",
+  "bytes": 155961355,
+  "fotogramas": 24700,
+  "duracion_video": 1029.1666666666667,
+  "ancho": 1080,
+  "alto": 1920,
+  "fps": 24,
+  "planos": 103,
+  "originales": 103,
+  "bloques": [
+    {
+      "block": 1,
+      "shots": 22,
+      "unique_sources": 22,
+      "video_frames": 5437,
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "seconds": 226.54166666666666,
+      "audio_s": 226.542,
+      "audio_lag_ms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audio_match": [
+        0.99998,
+        0.99998,
+        0.99996,
+        0.99998
+      ],
+      "first_frame": 0,
+      "last_frame_exclusive": 5437,
+      "decoded_without_errors": true
+    },
+    {
+      "block": 2,
+      "shots": 29,
+      "unique_sources": 29,
+      "video_frames": 7076,
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "seconds": 294.8333333333333,
+      "audio_s": 294.833,
+      "audio_lag_ms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audio_match": [
+        0.99997,
+        0.99999,
+        0.99999,
+        0.99999
+      ],
+      "first_frame": 5437,
+      "last_frame_exclusive": 12513,
+      "decoded_without_errors": true
+    },
+    {
+      "block": 3,
+      "shots": 25,
+      "unique_sources": 25,
+      "video_frames": 6002,
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "seconds": 250.08333333333334,
+      "audio_s": 250.083,
+      "audio_lag_ms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audio_match": [
+        0.99997,
+        0.99997,
+        0.99999,
+        0.99998
+      ],
+      "first_frame": 12513,
+      "last_frame_exclusive": 18515,
+      "decoded_without_errors": true
+    },
+    {
+      "block": 4,
+      "shots": 16,
+      "unique_sources": 16,
+      "video_frames": 3534,
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "seconds": 147.25,
+      "audio_s": 147.25,
+      "audio_lag_ms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audio_match": [
+        0.99998,
+        0.99998,
+        0.99998,
+        0.99998
+      ],
+      "first_frame": 18515,
+      "last_frame_exclusive": 22049,
+      "decoded_without_errors": true
+    },
+    {
+      "block": 5,
+      "shots": 11,
+      "unique_sources": 11,
+      "video_frames": 2651,
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "seconds": 110.45833333333333,
+      "audio_s": 110.44,
+      "audio_lag_ms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audio_match": [
+        0.99998,
+        0.99997,
+        0.99998,
+        1.0
+      ],
+      "first_frame": 22049,
+      "last_frame_exclusive": 24700,
+      "decoded_without_errors": true
+    }
+  ],
+  "cotejo_audio_continuo": [
+    {
+      "segundo": 45.3,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99996
+    },
+    {
+      "segundo": 154.0,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99997
+    },
+    {
+      "segundo": 265.4,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99995
+    },
+    {
+      "segundo": 330.4,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99996
+    },
+    {
+      "segundo": 413.7,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99998
+    },
+    {
+      "segundo": 547.2,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99998
+    },
+    {
+      "segundo": 643.2,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99998
+    },
+    {
+      "segundo": 834.6,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99997
+    },
+    {
+      "segundo": 883.5,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99997
+    },
+    {
+      "segundo": 1021,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99997
+    }
+  ]
+}

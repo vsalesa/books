@@ -1,0 +1,723 @@
+[
+  {
+    "key": "recodo-de-noche",
+    "start_frame": 0,
+    "frames": 291,
+    "description": "Título en el campamento sin techo al anochecer. Ningún fuego ni otra familia.",
+    "sha256": "a2c4a2f85874d13cd736b387d38bf201441c6436653d3537b73fdf2c58e64b0f"
+  },
+  {
+    "key": "escucha-desde-mata",
+    "start_frame": 291,
+    "frames": 249,
+    "description": "Elian tumbado detrás de la mata; no puede ver el recuento.",
+    "sha256": "c752bb7cebb91ef92cdfd675f7a7b13f4664cc686c248db3ea79c424e1ea0769"
+  },
+  {
+    "key": "cuatro-panes",
+    "start_frame": 540,
+    "frames": 96,
+    "description": "Corte de narrador a cuatro panes en el paño; no es la vista de Elian.",
+    "sha256": "1e53e77adfb3c8304def94fbdfaf736aeefd6cc40f98d474b39b9f7faf9359bd"
+  },
+  {
+    "key": "parte-el-duro",
+    "start_frame": 636,
+    "frames": 114,
+    "description": "Mano de Salma corta uno en la piedra, otro ángulo, sin ruido añadido a la pista.",
+    "sha256": "f53837942480337e468bfc4b6c1441b95737379c601cb6e5f6933eb90eaef2c5"
+  },
+  {
+    "key": "iria-espera",
+    "start_frame": 750,
+    "frames": 337,
+    "description": "Imagen mental sobria de Iria esperando, no el encuentro ni el viaje logrado.",
+    "sha256": "a006986001cf86c2d5b30b817950db3557ce61152822b7a770643b4c59673ef8"
+  },
+  {
+    "key": "manos-vacias-noche",
+    "start_frame": 1087,
+    "frames": 257,
+    "description": "De vuelta al claro: Elian mira su mano abierta, sin nada preparado que ayude.",
+    "sha256": "24996671e3adca16582059b626a6b0d56bd7a0119ffc543beba3fc4fcf7006f8"
+  },
+  {
+    "key": "mara-trae-manta",
+    "start_frame": 1344,
+    "frames": 290,
+    "description": "Mara pasa delante, plegada en brazos; cesto a un lado de Salma.",
+    "sha256": "27f5cd9e326e8cce556601c6834dbe2985cc451b671ff7b94a633db4f388c08c"
+  },
+  {
+    "key": "pregunta-por-decidir",
+    "start_frame": 1634,
+    "frames": 185,
+    "description": "Elian la mira al notar que quiere preguntar si se arrepiente; no anticipar respuesta.",
+    "sha256": "e6bc04ced424b1b33b66aee6a6bf9add9985d782598870620931677f085c3068"
+  },
+  {
+    "key": "deja-la-manta",
+    "start_frame": 1819,
+    "frames": 115,
+    "description": "Mara posa la manta en tierra y le devuelve «¿de venir?».",
+    "sha256": "c58a22b1f1e5aa195db18731fe02150aadc30e0490c207f201947ac82bcb4050"
+  },
+  {
+    "key": "admite-arrepentirse",
+    "start_frame": 1934,
+    "frames": 322,
+    "description": "Primer plano de Elian, lo ha dicho deprisa y siente el peso.",
+    "sha256": "c49b8fecfe49112d73a92697a302daf70296ac24d7807e965eb43ef32bdf472c"
+  },
+  {
+    "key": "recuerda-el-cordon",
+    "start_frame": 2256,
+    "frames": 188,
+    "description": "Recuerdo desde otro ángulo de guardar cuerda en el cinto, claridad de mañana pasada.",
+    "sha256": "bee85ef57ec380b3e6e189cfaa424b9c06707f015dbe17cbcd105328a7faa8c7"
+  },
+  {
+    "key": "mara-hubiera-vuelto",
+    "start_frame": 2444,
+    "frames": 309,
+    "description": "Mara habla de ganas de echar a andar antes de que Salma contestara.",
+    "sha256": "900190b08f5e357910cdb0fa3aabd5396186bb8ddb99d48573b58719529b7fab"
+  },
+  {
+    "key": "risa-diminuta",
+    "start_frame": 2753,
+    "frames": 189,
+    "description": "Los dos se ríen pequeño junto a la manta, aire nocturno.",
+    "sha256": "8a76b297b0b68288c01e9ab0577bf1b0b47902af51381d6da93372966d96a8d9"
+  },
+  {
+    "key": "daro-al-fondo",
+    "start_frame": 2942,
+    "frames": 140,
+    "description": "Daro se oye en la zona de las dos mulas; no tapa conversación.",
+    "sha256": "fe782b9fbb60d13467d3ce68f6a9d8b8130c73b98541c54d8fd217c73f0341a5"
+  },
+  {
+    "key": "pide-avisar",
+    "start_frame": 3082,
+    "frames": 250,
+    "description": "Elian pregunta si Mara puede dar el aviso, gesto corto sin entregarle un objeto.",
+    "sha256": "1220eb4a19f319918cb50d614f7352e00ec51ad7b093d2c5e7a94d17137931ac"
+  },
+  {
+    "key": "te-preguntaran",
+    "start_frame": 3332,
+    "frames": 311,
+    "description": "Mara le devuelve pregunta con mirada natural de niña; también tendría que explicar.",
+    "sha256": "40f332c2b4312a82cd24fa61615335f2585fa31e216a6d27fd8530af8071deef"
+  },
+  {
+    "key": "se-figuraba-mulas",
+    "start_frame": 3643,
+    "frames": 454,
+    "description": "Elian se imagina quedarse al lado de las mulas sin acercarse; separar claramente de la acción real.",
+    "sha256": "b5313f2c5ab5c3190cc1595c83e5c388fe2dbdd0ff9ce54d727a2fe8bcad3bd0"
+  },
+  {
+    "key": "lo-cuentan-juntos",
+    "start_frame": 4097,
+    "frames": 180,
+    "description": "Entienden que ni uno ni otra tendrán que explicarlo solos.",
+    "sha256": "5efce94430c59c2f445fbf23991d512324d10c4cf76080a32f766278d8aaea92"
+  },
+  {
+    "key": "pan-y-otra-manta",
+    "start_frame": 4277,
+    "frames": 354,
+    "description": "Salma arrima pan a paño e interviene desde el otro lado de la mata.",
+    "sha256": "e24abc06646c0a2bcd948a25e24c2d9dd3948ac88e854f832d319e7eb5dac375"
+  },
+  {
+    "key": "talon-y-manta",
+    "start_frame": 4631,
+    "frames": 154,
+    "description": "Elian libera borde de debajo del talón para pasarlo a Mara.",
+    "sha256": "a0c0332455876603d8155d7b1c23e640d9aef272a40f185573c5a56f6220fc06"
+  },
+  {
+    "key": "tierra-dura",
+    "start_frame": 4785,
+    "frames": 357,
+    "description": "Se cambia de postura por la cadera sobre el suelo duro, no lesión.",
+    "sha256": "0e74bc3542b45660e4886fb012db880c771044b9a0edf5beab2670d8ec3e1cf4"
+  },
+  {
+    "key": "cierra-los-ojos",
+    "start_frame": 5142,
+    "frames": 295,
+    "description": "Cierra los ojos y repasa «las bolsas del molino» por dentro; cielo de noche sin letras.",
+    "sha256": "8dab16c781139f4949094a7c77db302373bb49bd4500f36a788a33bed57cf37b"
+  },
+  {
+    "key": "ojos-al-golpe",
+    "start_frame": 5437,
+    "frames": 109,
+    "description": "Abre los ojos al amanecer, oye un golpecito regular antes de localizarlo.",
+    "sha256": "a7716e751c89a3acc78d42fa670c0fa9827bf5f71a0c8921b68879ff9c9120c2"
+  },
+  {
+    "key": "gota-bajo-rama",
+    "start_frame": 5546,
+    "frames": 216,
+    "description": "Pellejo colgado de rama, pequeña gota cae hacia hoyo oscuro y localizado. No arroyo.",
+    "sha256": "144f4783ce3f5405ed7216ce4a56548ff48d7d5903afa35194ceb0678f339fe4"
+  },
+  {
+    "key": "boca-seca",
+    "start_frame": 5762,
+    "frames": 173,
+    "description": "Elian de 11 nota la sed mientras mira el hueco, adulto queda fuera de esta toma.",
+    "sha256": "f3702a2c8d9ca44cdc884f36237f831b333bc666f52f0de63ee4e144e3edaa69"
+  },
+  {
+    "key": "mueve-la-rama",
+    "start_frame": 5935,
+    "frames": 173,
+    "description": "Levanta por la correa y la rama se flexiona. No rasgar el cuero.",
+    "sha256": "3bb4d632d52333b0816aadbc21598641c989a28495fb919963927c975cb4821f"
+  },
+  {
+    "key": "salma-sostiene-fondo",
+    "start_frame": 6108,
+    "frames": 190,
+    "description": "Ella suelta de rama mientras Elian apoya las dos manos bajo el cuero.",
+    "sha256": "be61d5b1243431576e59da01b0aba6f1b196bec3a4c7beaf9c576811cc6465aa"
+  },
+  {
+    "key": "tapon-inclinado",
+    "start_frame": 6298,
+    "frames": 200,
+    "description": "Detalle de tapón: una gota al inclinar, sin rotura visible en el cuerpo.",
+    "sha256": "b03971560e623fcdfc17a019cf3b2454f8db37191d47d97e92c03e031796dd23"
+  },
+  {
+    "key": "de-pie-contra-piedra",
+    "start_frame": 6498,
+    "frames": 175,
+    "description": "Elian deja el pellejo de pie contra piedra y espera quieto; no cae nada.",
+    "sha256": "b03028888e578c46f2911a1c6ea149e679ec53d165f162c6e37ae40d76e34f2a"
+  },
+  {
+    "key": "dos-veredas-de-amanecer",
+    "start_frame": 6673,
+    "frames": 336,
+    "description": "Desde nueva vista, dos veredas siguen visibles frente al claro. Molino aún fuera de alcance.",
+    "sha256": "aaca58a241c0a2549f3cedddadf5cb4592d080f4bb0274321594bc203ff1eefc"
+  },
+  {
+    "key": "descarga-imaginada",
+    "start_frame": 7009,
+    "frames": 235,
+    "description": "Pequeño pensamiento visual de las bolsas entregadas a Iria, sin confundirlo con llegada real.",
+    "sha256": "188383d722d824d9c3d289979f94b8c663863e92672099eaad96068a40c1789c"
+  },
+  {
+    "key": "mara-pregunta-pan",
+    "start_frame": 7244,
+    "frames": 182,
+    "description": "Mara se acerca con el cesto arreglado. Pregunta por pan, no aparecen cuatro nuevos.",
+    "sha256": "538f5f022fafbe86a28ab5b58f5723a4beae46f32b8309f5c4860685b28e199a"
+  },
+  {
+    "key": "parte-se-desmorona",
+    "start_frame": 7426,
+    "frames": 141,
+    "description": "Elian parte el trozo; una mitad se deshace en su palma.",
+    "sha256": "a85e1614c10f23aa8445c8a5d666020310617995d02c5bc82013d44519aa7a8a"
+  },
+  {
+    "key": "devuelve-el-entero",
+    "start_frame": 7567,
+    "frames": 216,
+    "description": "Le pasa el entero, Mara se lo devuelve y abre palma para migas.",
+    "sha256": "1756ee02dadbfb6b92f3a9745988f7923afbc2f4781d894fd4f732ef78e46aee"
+  },
+  {
+    "key": "broma-de-la-mula",
+    "start_frame": 7783,
+    "frames": 197,
+    "description": "Mara le dice que no muerda la manta; se ve fondo una mula junto a manta, no Elian mordiéndola.",
+    "sha256": "84fc6993689b84e8f87045633e2ac7169a34621335397c7af0bdd2f463429531"
+  },
+  {
+    "key": "una-miga-cada-vez",
+    "start_frame": 7980,
+    "frames": 231,
+    "description": "Mara come una a una y Elian por fin sonríe. Cucharada no, dedos.",
+    "sha256": "a27b4458f5781c30006f92e26d148f93cfb011293989554dd459ef01dd93afba"
+  },
+  {
+    "key": "sonido-a-la-derecha",
+    "start_frame": 8211,
+    "frames": 209,
+    "description": "Elian escucha agua desde piedra, origen tiende a su derecha. No dibujar agua aún.",
+    "sha256": "0ae1afa7c1ed036be6b91f0d3d1c826b17b8ec86821e489dcaeb046cae088217"
+  },
+  {
+    "key": "hierba-tapa-hondonada",
+    "start_frame": 8420,
+    "frames": 309,
+    "description": "Se incorpora y solo ve hierba alta que tapa el fondo de donde llega el sonido.",
+    "sha256": "74d813297e655446c71c571465ed81392663c7a09473f38f8284938b9ecebfc6"
+  },
+  {
+    "key": "eligen-veredas",
+    "start_frame": 8729,
+    "frames": 316,
+    "description": "Pregunta por cuál se iría sin cargas; miran dos caminos, no señalan decisión operativa.",
+    "sha256": "c982e47637cc88bb5bf12bb9b6450eb95312df31f5a106e3fbd0e6cda0906df9"
+  },
+  {
+    "key": "la-otra-vereda",
+    "start_frame": 9045,
+    "frames": 247,
+    "description": "Mara dice que tomaría la otra. Se ve que es juego verbal, no plan de ruta.",
+    "sha256": "d1ca7329b897ea9988cb869f53641fdf3b5f764df2023850e2c25825d37b5335"
+  },
+  {
+    "key": "risa-y-saludo",
+    "start_frame": 9292,
+    "frames": 303,
+    "description": "Elian se ríe y al oír su eco alza mano para saludar a alguien que no ve.",
+    "sha256": "3910aea8c904ad0b0fdbd8769727e6970f33e1f1b9fd616d8dde03440adad426"
+  },
+  {
+    "key": "ningun-nino",
+    "start_frame": 9595,
+    "frames": 268,
+    "description": "Encuadre del claro y hierba donde no hay nadie. Ausencia sin sombra humana.",
+    "sha256": "e18181f59036e06b6b940cd1c2ae72c12a66de18305e3b7bce562217ed8deb8e"
+  },
+  {
+    "key": "voz-de-vuelta",
+    "start_frame": 9863,
+    "frames": 303,
+    "description": "Elian dice «eh» hacia el espacio; único niño en ese lado, no bocadillos dibujados.",
+    "sha256": "b55478bc7dcce77bf6ef1af0fe413cc1e220107fdfcdefd50c832ca27facd779"
+  },
+  {
+    "key": "dos-palmadas",
+    "start_frame": 10166,
+    "frames": 221,
+    "description": "Dos manos de Mara se juntan dos veces, eco explicado en pista. No añadir efecto de sonido.",
+    "sha256": "b02487de61a93521aba516ced9465653865560ffb914b4ee39958135714de75e"
+  },
+  {
+    "key": "desde-las-mulas",
+    "start_frame": 10387,
+    "frames": 279,
+    "description": "Daro pide calma desde lejos; mula de atrás se asienta. Mara alza mano para indicar que lo oyó.",
+    "sha256": "0105de98cd795a7d3bbf5a1883b7b9f3379bcb482c2a1f84ccba4ee08fb1a848"
+  },
+  {
+    "key": "se-inclina-a-elian",
+    "start_frame": 10666,
+    "frames": 379,
+    "description": "Mara se inclina y le pide algo que no se oiga desde las mulas.",
+    "sha256": "189f16f09d7b69afda2b05e2f0906fbf057b74e539f40452ba92b471f65c4479"
+  },
+  {
+    "key": "este-sitio-gusta",
+    "start_frame": 11045,
+    "frames": 289,
+    "description": "Mira el claro. Elian admite que le gusta pese a la gana de volver.",
+    "sha256": "dc38530e8346dd90a7986ac4abd2abf07a58ef21f57b9f768e2c4a631f79dff8"
+  },
+  {
+    "key": "a-mi-no-al-monte",
+    "start_frame": 11334,
+    "frames": 248,
+    "description": "Mara contesta sin ironía dura y luego se pone de pie en silencio.",
+    "sha256": "c6230bea10dc877a728382961395616d88e3d4f51bc38bd8597d2511d0b7d031"
+  },
+  {
+    "key": "escucha-lejos",
+    "start_frame": 11582,
+    "frames": 269,
+    "description": "Daro habla quedo con ambas mulas, hierba y agua están lejos de Elian. Eco ya no protagonista.",
+    "sha256": "ed6d3c50c983b286d1bd00b23afc84affaa38780a150505be3ef5e2691d001e5"
+  },
+  {
+    "key": "recuerdo-de-puerto",
+    "start_frame": 11851,
+    "frames": 342,
+    "description": "Contraste breve del puerto antes del alba, puerta o remo a distancia, composición nueva y sin personajes copiados.",
+    "sha256": "51051c852809de60b2aedbafaa543c6d5f52cb7441bb06c495c30dd4a197ca17"
+  },
+  {
+    "key": "palmada-sin-respuesta",
+    "start_frame": 12193,
+    "frames": 320,
+    "description": "De vuelta a la piedra, palmada menor de Elian y silencio. No segundo niño ni efecto de rebote.",
+    "sha256": "98ebe24b3a8bde14fb174125586e6fd3b66c0d953d2642d3771822bbfda4f3e0"
+  },
+  {
+    "key": "migas-en-rodilla",
+    "start_frame": 12513,
+    "frames": 225,
+    "description": "Mara se limpia migas en rodilla y empieza a buscar en cesto; no pan nuevo.",
+    "sha256": "4d3da0e9a4d1b0080124406ef9e2201eaca9a350060da21ece25c78e69eec195"
+  },
+  {
+    "key": "bolsa-de-manga",
+    "start_frame": 12738,
+    "frames": 231,
+    "description": "Bolsa pequeña hecha con manga, cordel corto que puede abrir con los dientes.",
+    "sha256": "e2b2f07762949b796c463db9548431977fd36c7453f590675bc9388caa16adea"
+  },
+  {
+    "key": "si-ya-recogieron",
+    "start_frame": 12969,
+    "frames": 167,
+    "description": "Pregunta sobre llegar después de que recojan; entrega algo aún fuera de encuadre.",
+    "sha256": "f56cc80a8b2c45a40f3dda2315816200b6547c3b831321b5c11beae2f6acb4ea"
+  },
+  {
+    "key": "exactamente-tres",
+    "start_frame": 13136,
+    "frames": 284,
+    "description": "Macro de su mano: exactamente tres monedas; una tiene agujero cerca del borde.",
+    "sha256": "b7a01d0b94f077993adbac64a54f9b2f3e2a7a8a8441c299b48d6477c3b1c5fa"
+  },
+  {
+    "key": "dos-y-una",
+    "start_frame": 13420,
+    "frames": 275,
+    "description": "Mara cuenta origen: dos se las dio Salma y la perforada era de hermano.",
+    "sha256": "5f1eeee3906469882ec2c15b4306ff917ea9ecd2de6327c9e29e61c5a5797270"
+  },
+  {
+    "key": "daro-sacude-manta",
+    "start_frame": 13695,
+    "frames": 256,
+    "description": "Elian pregunta qué iba a comprar; Mara mira a Daro de espaldas sacudiendo manta.",
+    "sha256": "e3baf32bd6e5d4a81b17fd704777975e53db38c566e5a1fc64c8d42962b89ee0"
+  },
+  {
+    "key": "balanza-remendada",
+    "start_frame": 13951,
+    "frames": 286,
+    "description": "Imagen mental de balanza de mesa con dos platos, uno remendado; no se compra.",
+    "sha256": "3337f67e191c2c90c597e66cfbfd518620f5278c23127aec7839dda941ca322c"
+  },
+  {
+    "key": "balanza-sobre-cesto",
+    "start_frame": 14237,
+    "frames": 256,
+    "description": "Imagina volver con ella sobre cesto; otro encuadre del pensamiento, no hecho real.",
+    "sha256": "45a5f9f81659096594c59f7fdacaf6542c34f64121c7a877082002f3b24f0c0a"
+  },
+  {
+    "key": "recuerda-dedos-vendados",
+    "start_frame": 14493,
+    "frames": 212,
+    "description": "Recuerdo breve de mano de la esterera probando asa, composición nueva, no reutilizar C02.",
+    "sha256": "310f46fcdd2ed0e379f16f1923bc54b07ab6e5c28c7d26329a73ff58aee5bdc1"
+  },
+  {
+    "key": "para-pesar-harina",
+    "start_frame": 14705,
+    "frames": 208,
+    "description": "Mara dice que quiere pesar harina. Manos sin monedas nuevas, hueco en la bolsa sigue presente.",
+    "sha256": "480ceb8c611bec71561fd73178e38a8c673b3ee4d3e68551b532007ce2be257a"
+  },
+  {
+    "key": "medir-con-una-taza",
+    "start_frame": 14913,
+    "frames": 181,
+    "description": "Ilustración mental de taza única irregular y panes de dos tamaños, no hacer caricatura del pequeño.",
+    "sha256": "a806ccdf661967013516e44ab4798d023595f32b70b0de2702bf701891d127fc"
+  },
+  {
+    "key": "no-se-come-dos",
+    "start_frame": 15094,
+    "frames": 144,
+    "description": "Remate entre los niños, toca escuchar a su amiga sin prejuzgar, sonrisa breve.",
+    "sha256": "cecc7e737d51b3bd488d4376b7c9383aebc8867891e8d96c63815328ab4fba72"
+  },
+  {
+    "key": "devuelve-una-a-una",
+    "start_frame": 15238,
+    "frames": 219,
+    "description": "Elian devuelve moneda a moneda. La del agujero tarda pegada al dedo.",
+    "sha256": "09af96b5479310004527fc569c94373bf3283fcf266ad833678953ed993f48bc"
+  },
+  {
+    "key": "y-salma-que-usa",
+    "start_frame": 15457,
+    "frames": 290,
+    "description": "Sugiere la balanza del taller, Mara señala que también tiene uso allí.",
+    "sha256": "6539649b0bca179c3c1101bb9b8d8fb069a4072ba525c073ffc84f823ed103b5"
+  },
+  {
+    "key": "lo-que-habia-omitido",
+    "start_frame": 15747,
+    "frames": 194,
+    "description": "Elian se queda pensando en lo que no había visto más allá del primer momento.",
+    "sha256": "6faede5329c6c5d39ebcff44dd54d4d610b93107b68ad201a440b252a7447ea2"
+  },
+  {
+    "key": "si-queda-vacia",
+    "start_frame": 15941,
+    "frames": 272,
+    "description": "Pensamiento: mesa vacía y bolsas aún sin entregar, no afirmarlo como hecho.",
+    "sha256": "3a1b80454614b7a810e915730d6c5d5c678a031a2258aec0efbcfc480d5f64a3"
+  },
+  {
+    "key": "no-pierden-lo-mismo",
+    "start_frame": 16213,
+    "frames": 128,
+    "description": "Contraste entre el cesto de Mara y sus propias manos; ya no cree que todos pierden lo mismo.",
+    "sha256": "5d6ad040d1e9e6f1ece566a16366b8cfb33483fcc3b5abafd4de3027c8575787"
+  },
+  {
+    "key": "se-reparten-feria",
+    "start_frame": 16341,
+    "frames": 217,
+    "description": "Elian ofrece ir a lo de las jarras con Daro para que ella mire la mesa, no promete que llegarán.",
+    "sha256": "b0b2b7ea745501390505a9efff07b04f6908e178456bb85dc24982e8e0fcb3cf"
+  },
+  {
+    "key": "manga-por-fuera",
+    "start_frame": 16558,
+    "frames": 203,
+    "description": "Mara cierra cordel. En un lado queda agujero y se ve tela interior de color distinto.",
+    "sha256": "3aa0ca03e4058c25fbfbfb29c80aa1a94217fcd22641a99f511ab4ac9f8eb871"
+  },
+  {
+    "key": "no-hacer-marca-prematura",
+    "start_frame": 16761,
+    "frames": 250,
+    "description": "Mara comprueba qué haría si ve jarra no retirada; señala tablilla de registro, no mapa de barro.",
+    "sha256": "02196b32f515a8273b16c1fbc276ff04609809d5f38b6fae06e511f550af47dc"
+  },
+  {
+    "key": "pano-asoma-cesto",
+    "start_frame": 17011,
+    "frames": 286,
+    "description": "Elian ve paño en la esquina y recuerda qué está realmente entregado: no marca nada.",
+    "sha256": "dbd56cce560db0eaac7d2c9c21355d9ee28397ff191e44f310d09d8951891016"
+  },
+  {
+    "key": "promesa-que-no-hace",
+    "start_frame": 17297,
+    "frames": 325,
+    "description": "Casi promete. Pensamiento distinto: Mara volvería con sus mismas tres monedas; no da garantías.",
+    "sha256": "a9d3c3696aa7678f514d292af27a9fc93540c94da33b26cc76b97236605cf0c7"
+  },
+  {
+    "key": "harina-y-taza",
+    "start_frame": 17622,
+    "frames": 296,
+    "description": "Recuerda que en casa ella seguirá con taza y no podrán pesar bien. Alterna con campo real.",
+    "sha256": "ab83e123a9166d7b72a8f80eaf16104993cf45ba07c11672d8056749892db846"
+  },
+  {
+    "key": "puede-que-tengas-razon",
+    "start_frame": 17918,
+    "frames": 217,
+    "description": "Sostiene su reconocimiento sin prometer hora ni compra.",
+    "sha256": "7d357e164e2e439c133ffda785efde103307b3ba7959b100535f7dce0d66ed0a"
+  },
+  {
+    "key": "bolsa-del-reves",
+    "start_frame": 18135,
+    "frames": 380,
+    "description": "Guarda bolsa bajo tablilla, él muestra agujero y ella la saca y gira para ponerlo hacia dentro.",
+    "sha256": "c8ac7c635edeaff7ef1a511ab57820dc8c57d71afdd403a30e47404259812bb3"
+  },
+  {
+    "key": "dos-cabras-llegan",
+    "start_frame": 18515,
+    "frames": 193,
+    "description": "Mujer adulta sube por vereda baja con dos cabras, una pequeña con cencerro.",
+    "sha256": "8074b90a857bcd8daf19e32f0c05f54b5b9b984ac1cd7566b019ff41e5b1d422"
+  },
+  {
+    "key": "vara-la-detiene",
+    "start_frame": 18708,
+    "frames": 189,
+    "description": "Se aparta al ver las mulas y levanta vara para detener la que iba delante, no las golpea.",
+    "sha256": "76ddb75d25519b56be8327db881973d5efa2947644ef77505d42c13ce2815518"
+  },
+  {
+    "key": "pregunta-por-abajo",
+    "start_frame": 18897,
+    "frames": 207,
+    "description": "Daro pregunta por el molino; mira la ruta no la presume.",
+    "sha256": "a3ee7e4714658074ac3162af8109b72eda1eb58eecfc682ab425a880115df48f"
+  },
+  {
+    "key": "no-con-los-costales",
+    "start_frame": 19104,
+    "frames": 240,
+    "description": "La mujer indica carga mojable si toman el bajo; la cabra pequeña ya olfatea la piedra.",
+    "sha256": "07a3d4f91efaa3cc2845ff1687cd53ba88bb03a4acb4fe86887c0ce0cc5e8235"
+  },
+  {
+    "key": "aljibe-arriba",
+    "start_frame": 19344,
+    "frames": 318,
+    "description": "Ella explica cómo se llega al aljibe y luego al molino por la sombra; no mostrarlos como alcanzados.",
+    "sha256": "8397122eafb9a8e8ed225ab254e06f201ab4f0b5b450e92704122d8de32bc5a3"
+  },
+  {
+    "key": "descansar-al-agua",
+    "start_frame": 19662,
+    "frames": 230,
+    "description": "Daro escucha y pide punto desde el que se ve el valle.",
+    "sha256": "2625cade06dae155ce80b0e94a9daaa4ac9accbce55d0f47d4ad4745f00f5da8"
+  },
+  {
+    "key": "trazo-de-vara",
+    "start_frame": 19892,
+    "frames": 136,
+    "description": "Traza gesto hacia arriba mediante vara, sin dibujar flecha o mapa.",
+    "sha256": "159a6f62deaa28d6068df3007b48bbf870618fddbeb3788a7161b32b186762c4"
+  },
+  {
+    "key": "cuenco-al-cinturon",
+    "start_frame": 20028,
+    "frames": 225,
+    "description": "Elian mira cuenco pequeño colgado en vez de seguir perfectamente la señal.",
+    "sha256": "51df03ae7108ffae40584aca83445bd7378d0f1d96cd6851c6ef4c2d017c2f63"
+  },
+  {
+    "key": "la-pequena-depende",
+    "start_frame": 20253,
+    "frames": 221,
+    "description": "Mujer señala al animal pequeño que olfatea la misma piedra, otro ángulo no repetido.",
+    "sha256": "9684a3cc35e9f8b56b0202b2e430dc2379ade09f0552ef548dd9c137a73414b9"
+  },
+  {
+    "key": "salma-pesa-pellejo",
+    "start_frame": 20474,
+    "frames": 225,
+    "description": "Ella abre el tapón y sopesa cuánto agua queda; no confundir con pellejo rajado.",
+    "sha256": "64409a932be20f67166bd1e756ad9274c450f0260e60905355a25036edf57b0a"
+  },
+  {
+    "key": "sujeta-el-cuenco",
+    "start_frame": 20699,
+    "frames": 262,
+    "description": "Elian sujeta cuenco bajo, la primera cabra bebe sin volcarlo.",
+    "sha256": "26562b7977f2f57b5b3f439d374827d541384188a03feea9f8bd2f7da3bcd93c"
+  },
+  {
+    "key": "segundo-chorro",
+    "start_frame": 20961,
+    "frames": 166,
+    "description": "Salma vierte otro poco para la mayor que espera, discreto chorro y manos estables.",
+    "sha256": "9232a9618fa71045a81f6c5e0b081e44b1c8e55e4cacceb9d0c0e8fa9a48e234"
+  },
+  {
+    "key": "dos-marcas-mojadas",
+    "start_frame": 21127,
+    "frames": 142,
+    "description": "Dos huellas húmedas separadas, junto a dos pezuñas. La mujer levanta el cuenco.",
+    "sha256": "d3c6684f159d14b0cbbc030f42ec2f693263554cdc62d2571cc3057b6d34ede7"
+  },
+  {
+    "key": "da-las-gracias",
+    "start_frame": 21269,
+    "frames": 199,
+    "description": "Le agradece guiarles y ella guarda el cuenco SIN beber. No mostrarle tragando.",
+    "sha256": "665948a2555c02cc432271cda7ea5e1c3d9f005f7f46e95c2b01f9e1d0db20b1"
+  },
+  {
+    "key": "cencerro-se-aleja",
+    "start_frame": 21468,
+    "frames": 272,
+    "description": "Mujer y ambas cabras se alejan cuesta abajo; pequeña con cencerro al cuello.",
+    "sha256": "ecb324f985735064c3f836bd877dad952f4a7e89dc340c4e5b4bcacf8fbaae9b"
+  },
+  {
+    "key": "pregunta-que-hacen-hoy",
+    "start_frame": 21740,
+    "frames": 309,
+    "description": "Elian vuelve a mirar la vereda que queda y el sol, pensando en hoy no ayer.",
+    "sha256": "e3016d33d42b04448354f3665805d9b656f70e0113de3e5c382e93331ca7fdc9"
+  },
+  {
+    "key": "daro-sube-solo",
+    "start_frame": 22049,
+    "frames": 179,
+    "description": "Daro asciende a pie hasta que la vereda dobla, animales siguen en claro.",
+    "sha256": "ed1248b0480c7952228daef8f5645b9beb8b889a23581e087cc9e82d3aff36b9"
+  },
+  {
+    "key": "solo-el-arranque",
+    "start_frame": 22228,
+    "frames": 146,
+    "description": "Regresa y dice que arrancan bien, sigue sin prometer llegar.",
+    "sha256": "6f8e7f25437bf1b0d27f5fca5703e2ae34b04c11acde1f5a7d3451426d9f738b"
+  },
+  {
+    "key": "prepara-los-costales",
+    "start_frame": 22374,
+    "frames": 117,
+    "description": "Salma ajusta los costales mientras Elian saca la tablilla de cera.",
+    "sha256": "2c691c68675705566ab156d158bca1c03cfa92fd0baab87c0415b8e69299a3a8"
+  },
+  {
+    "key": "marca-arriba",
+    "start_frame": 22491,
+    "frames": 223,
+    "description": "Revisa con dedo suspendido molino arriba, mano y sol debajo, sin confundir con mapa.",
+    "sha256": "989f93694819c08934188a96a92594fcb742ac1374a41baf061cabd38c1e5eeb"
+  },
+  {
+    "key": "si-no-llegamos",
+    "start_frame": 22714,
+    "frames": 133,
+    "description": "Alza la mirada a Salma: ve que Iria puede seguir esperando.",
+    "sha256": "bb672bb52c1b8306c2ae08a99868e5f5fdec403b13565eb8b7ebdfb413b4b30d"
+  },
+  {
+    "key": "aviso-no-hora",
+    "start_frame": 22847,
+    "frames": 259,
+    "description": "Salma reconoce que pueden mandar aviso si encuentran a alguien, pero no prometer una hora.",
+    "sha256": "a4daad488b4eae0e0ab1f7a8c4978e5b8d8a772f8be8ccc7e84c9f0841384bc5"
+  },
+  {
+    "key": "migas-junto-a-sandalias",
+    "start_frame": 23106,
+    "frames": 366,
+    "description": "Cerca de Salma agachada al cordel, Elian nota migas caídas a Mara.",
+    "sha256": "86583856edb2b2b255a4c9de05edea06ce52951ae1eee3d5cd6296112a4266ea"
+  },
+  {
+    "key": "avisarlo-antes",
+    "start_frame": 23472,
+    "frames": 295,
+    "description": "Elian propone dejar aviso listo; busca en el cesto material para anotarlo.",
+    "sha256": "04ea29884079573f13db9652bda95947b826ce4beeeeffd56af9e522bb0d642a"
+  },
+  {
+    "key": "iria-y-nudo",
+    "start_frame": 23767,
+    "frames": 426,
+    "description": "Salma le dice nombre y a quién preguntar, él lo anota corto junto al símbolo de nudo. Sin rótulo publicitario.",
+    "sha256": "2e2ab1128817f105be832d8b4c8cc7c80ac7ce42351ef0e56893d10dad89d2ee"
+  },
+  {
+    "key": "primera-mula-en-sombra",
+    "start_frame": 24193,
+    "frames": 182,
+    "description": "Daro hace pasar a la primera mula por tramo de vereda sin sol.",
+    "sha256": "e2a731015826643f62e2af4bf849edeb6119f7ab788f88f8d167a684510315e0"
+  },
+  {
+    "key": "pellejo-derecho",
+    "start_frame": 24375,
+    "frames": 325,
+    "description": "Elian lleva pellejo al hombro con mano DEBAJO manteniéndolo en vertical. Sin gota, primer paso, cierre.",
+    "sha256": "b7432e49cfefea222f0403e6120815d0dbcb128857a256205003773e4312cf6a"
+  }
+]
