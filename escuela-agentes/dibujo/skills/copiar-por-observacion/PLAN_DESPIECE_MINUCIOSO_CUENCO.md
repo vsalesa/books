@@ -71,3 +71,5 @@ Base de referencia: original RGB 1820×864 frente al montaje sepia reconstruido 
 4. **Integración:** después de cada hoja comprobar contacto con la vecina; al completar un grupo, revisar su figura sin ampliación; al terminar todos los grupos, revisar la escena entera. No integrar una pasada si el defecto reaparece o deja un borde artificial.
 
 **Registro por hoja:** referencia/recorte → observación → diferencia → hipótesis → ajuste único → antes/después → vecino → adoptar, revertir o pendiente. Este plan no declara que los detalles se hayan pintado ni aprobados. Se pintaron solo los cinco microensayos de dedos; la réplica restante sigue pendiente.
+
+[Tablero permanente de progreso](../../TABLERO_DE_PROGRESO.md). Después de la siguiente prueba, actualizar la fila cotejada, su evidencia y foco; no subir la nota sin superar su criterio visual.
