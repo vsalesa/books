@@ -35,3 +35,5 @@ Esta lista reúne la revisión propia y las observaciones de Víctor. Los diez p
 | 7 | **Cotejo final de la composición.** La cuerda, las piedras y el borde de la manta comparten espacio y luz; una mejora local no basta si el entorno se vuelve más plano o el contraste cambia el foco. | Pendiente. Ver original a la izquierda, recortes homólogos a igual ancho y escena completa sin guías. Cerrar solo lo que funciona en ambas escalas. |
 
 Prioridad por dependencia visual, no por facilidad de ejecución: primero forma y peso, luego detalle de superficie. La gravilla puede avanzar como ensayo independiente si se conserva el borde de la manta. En cada vuelta: observación propia → recorte → qué queda fijo → una causa → comparación → veredicto; conservar la versión anterior en Git.
+
+**Actualización de la manta:** [ensayo separado de valores y trama](PLAN_MANTA_VALORES_Y_TRAMA.md). Bajar la luz general antes de aumentar la oscuridad de un valle. La trama de la lazada no representa aún toda la manta.
