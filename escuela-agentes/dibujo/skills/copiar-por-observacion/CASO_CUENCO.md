@@ -167,3 +167,16 @@ Guardar como montaje de trabajo, sin sustituir el original del libro. Rehacer de
 Los cambios quedan en la región de manta bajo la suela: 25.614 píxeles de perfil, 22.664 de ajuste tonal y 9.425 de apoyo en la proyección. Solo se modificó la capa de manta y se agregó la de su apoyo; se verificaron los demás PNG de origen sin cambios. En miniatura ya se ve una cresta que sube y vuelve a caer, aunque el original tiene más inflexiones y todavía no se ha tejido encima. Mantener como progreso de trabajo, no como aprobado. Pendientes: trama orientada y flecos, luego pedregal.
 
 Rehacer: `python estudio_forma_manta.py base.ora --out salidas --reference original.png`, usando el [montaje con ambas piedras](https://github.com/vsalesa/books/blob/cd91c1185c6b9a537c766fde262daf379e0175ff/escuela-agentes/dibujo/CUENCO_MONTAJE_ESTUDIO.ora).
+
+
+### La manta gana trama y el borde gana grupos de flecos
+
+[Original, antes, trama y flecos](../../MANTA_TRAMA_Y_FLECOS_COMPARATIVA.jpg) · [receta de trama](../../estudio_trama_manta.py). B7/C8: tras pasar un primer control provisional de perfil y volumen, se probaron dos familias de hilos en perspectiva, con interrupciones y amplitud variable. La trama se comprime en el valle y sigue el giro, donde se ensayó otra vuelta de luces y sombras moderadas. Se añadió después fleco irregular por mechones cortos y largos; sus pequeñas sombras van en una capa diferente. Se descartó la primera vuelta por trama y flecos demasiado apagados frente a la referencia. **Control:** 186.498 píxeles visibles para trama y ajuste tonal de superficie, y 7.703 para mechones/sombras. Solo se modificó la capa de tela y se agregó la de sombras de mechones. Persiste una regularidad en zonas lisas y falta integrar mejor el contraste de la tela con el suelo; no aprobado.
+
+Rehacer a partir del [montaje de la forma y el apoyo](https://github.com/vsalesa/books/blob/3592bd032e3a7d36d996873dd5bad560e8cb7bc2/escuela-agentes/dibujo/CUENCO_MONTAJE_ESTUDIO.ora): `python estudio_trama_manta.py base.ora --out salidas --reference original.png`.
+
+### Pedregal alrededor de la manta
+
+[Original, antes, guijarros y sombras](../../PEDREGAL_COMPARATIVA.jpg) · [receta](../../estudio_pedregal.py) · [montaje editable actual](../../CUENCO_MONTAJE_ESTUDIO.ora). D9/D10: se probaron 428 guijarros y granos dibujados, con distribución por núcleos, zonas de descanso, caras claras y un aumento de tamaño hacia el primer plano. Se rechazó una sombra más grande que hacía que parecieran pegados encima. En la nueva vuelta, se deja polvo tenue como base y se distingue un apoyo corto de una caída suave. **Control visible:** 51.208 píxeles de suelo/grava y 11.359 de sombra. Se agregan capas separadas bajo la manta sin modificar ninguno de los PNG preexistentes. El montaje final de esta pasada tiene 18 capas. El suelo sigue más limpio que en el original; la incidencia del borde de la tela y la transición entre arena fina y gravilla quedan abiertas. No se convierte en arte final ni sustituye al original.
+
+Rehacer: ejecutar primero la receta de tramo/trama de la manta con su base fijada; usar esa salida como entrada a `python estudio_pedregal.py base.ora --out salidas --reference original.png`. En ambos scripts la referencia se usa únicamente en las comparativas. Volver a observar antes de la siguiente corrección, no aplicar cambios en bloque.

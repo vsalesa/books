@@ -13,6 +13,8 @@ This is progressive scaffolding, not model training. The starting package is **a
 
 A practice discovers and tests a rule. On a new commission, load the rules relevant to the material and scene up front, with scope and evidence. Use untransferred rules as hypotheses, not guarantees. After painting return to the same observation map and mark improvement shown, still open, or not applicable. [A documented practice plan](ANALISIS_PREVIO_CUENCO.md) is available when a worked example is allowed.
 
+**Required loop: observe → note → correct → observe again.** Revisit the reference and current work at the same scale; note the most consequential visible discrepancy, likely cause, and acceptance test; change one testable variable; compare again in the crop and full scene. If it does not improve the test, introduces a regression, or only appears in an exaggerated diagnostic, revert and observe again. Record whether the attempt was adopted, kept only as an experiment, or remains open. Repeat until the area meets its stated criterion; more iterations do not mean a pass.
+
 **Build from less to more, iterating within each level.** After closing observation, lock the silhouette, placement, relative scale, tilt and support. A good silhouette is faithful and natural, not necessarily symmetrical. If it fails as a filled shape, do not compensate with grain. Model light, halftone, form shadow and contact next; on cloth, the ridge-to-valley value transition communicates relief before weave. Change one cause at a time. Only after it passes, add material, grain and selective highlights. If an edge moves, revalidate every dependent shadow, value transition and texture.
 
 ## Brief and plan
