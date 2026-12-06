@@ -33,3 +33,5 @@ La sesión de cálculo no sobrevivió al siguiente arranque del entorno y no que
 [Estudio nuevo](C08_ESTUDIO_VETA.jpg) · [OpenRaster de cinco capas](C08_ESTUDIO_VETA.ora) · [fuente reproducible](estudio_veta.py). No es el retoque del dibujo volcado: es otro cuenco, visto desde arriba, para aislar el material. Se dibujó por código directamente, con Python, Pillow y NumPy, sin SVG importado, generador ni una aplicación de pincel nativo. Ejecutar `python estudio_veta.py` para regenerar.
 
 La prueba separa las pinceladas casi concéntricas de la cara interior y las que siguen el casco por fuera. La franja de sombra pegada al pie lo apoya mejor que una mancha uniforme. Al verla al 100 %, el canto aún tiene un brillo demasiado continuo y la pared un acabado más digital que el dibujo de referencia. Próxima corrección de dibujo: interrumpir el brillo, darle un par de mellas al canto y trabajar una veta irregular en lugar de aumentar el número de rayas. No se incorpora al capítulo.
+
+La práctica continúa en la [Escuela de dibujo](../../../../../escuela-agentes/dibujo/README.md), como ejercicios independientes. Se mantiene la ilustración original del cuenco en el libro.
