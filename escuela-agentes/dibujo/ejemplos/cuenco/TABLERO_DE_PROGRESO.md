@@ -17,11 +17,19 @@
 
 **42 detalles registrados · 1 con correspondencia suficiente · 40 necesitan trabajo · 1 por puntuar.** No saco una nota media: el sepia no compensa un dedo que no apoya o una boca de cuenco mal resuelta.
 
-**En foco:** planos de la piedra delantera ensayados por separado del grano. La transición de luz mejora como diagnóstico, pero la forma pierde volumen a tamaño de escena. P2a sigue en 2/4. Próximo frente: labio y apoyo del cuenco.
+**En foco:** boca volcada y apoyo ensayados por separado. La B quita luz al filo, pero el perfil sigue demasiado regular. C4c sigue en 1/4. Próximo frente: trama de la parte alta de la manta.
 
 [Mapa de recortes comparados](MAPA_MICROESCENA_COMPARADO.jpg) · [Plan de despiece completo](PLAN_DESPIECE_MINUCIOSO_CUENCO.md)
 
 ## Última evolución del dibujo
+
+**Cuenco · vuelta del labio y apoyos interrumpidos.** A apaga el filo claro y B añade contacto corto bajo algunos tramos. La boca todavía se lee como una elipse continua en ambas. **1/4**, sin integración.
+
+[![Original, antes y variantes de boca y apoyo](CUENCO_LABIO_APOYO_COMPARATIVA.jpg)](CUENCO_LABIO_APOYO_COMPARATIVA.jpg)
+
+[Procedimiento reproducible](prueba_labio_apoyo.py).
+
+### Prueba anterior · planos de la piedra delantera
 
 **Piedra delantera · planos por debajo del grano.** Se probó retirar parte de las manchas claras repetitivas y reconstruir la dirección de la luz sin mover silueta ni apoyo. B se acerca a la asimetría del original, pero aplana la piedra a escala de escena. **2/4**, sin integración.
 
@@ -37,7 +45,7 @@ Separación de luces y sombras antes de retocar la textura. El valle se lee algo
 
 ## Estado de trabajo y horarios
 
-**Domingo 6 de diciembre de 2026, 21:03 (hora peninsular).** Terminó la prueba de piedra delantera iniciada a las 21:02. Próximo inicio programado, a las 21:30: labio y apoyo del cuenco.
+**Domingo 6 de diciembre de 2026, 21:30 (hora peninsular).** Terminó la prueba de labio y apoyo del cuenco. Próximo inicio programado, a las 22:00: manta.
 
 | Día | Hora peninsular | Prioridad prevista | Estado al corte |
 |---|---:|---|---|
@@ -52,7 +60,7 @@ Las cuatro tandas quedan documentadas. La mejora tonal del conjunto no eleva por
 |---|---:|---|---|
 | 6 dic. | 20:30 | Pie: reconstruir cómo apoyan los cinco dedos sobre el cuero. | Ensayo 20:30–20:31 · sin promoción |
 | 6 dic. | 21:00 | Piedra delantera: modelar caras antes de brillos/grano. | Ensayo 21:02–21:03 · sin promoción |
-| 6 dic. | 21:30 | Cuenco: perfil del labio y apoyo. | Programada |
+| 6 dic. | 21:30 | Cuenco: perfil del labio y apoyo. | Ensayo 21:30 · sin promoción |
 | 6 dic. | 22:00 | Manta: pliegue o trama alta según la comprobación. | Programada |
 | 6 dic. | 22:30 | Cuerda: separar cabos volumétricos, sin estampado repetido. | Programada |
 | 6 dic. | 23:00 | Cotejar e integrar solo cambios que pasen; si no, continuar un frente pendiente. | Programada |
@@ -66,6 +74,7 @@ Los horarios son inicios previstos, no trabajo continuo entre tandas ni garantí
 
 | Frente | Comparativos | Selección o descarte |
 |---|---|---|
+| C4c · labio y apoyo | [Original, control y A/B](CUENCO_LABIO_APOYO_COMPARATIVA.jpg) · [código](prueba_labio_apoyo.py) | B baja el brillo del filo, pero la regularidad sigue dominando. No se integra. |
 | F1–F5 · encaje pintado | [Antes y A/B](DEDOS_ENCAJE_CUERO_COMPARATIVA.jpg) · [diagnóstico](PLAN_CINCO_DEDOS.md#encaje-pintado-sobre-el-cuero) | B sirve como ensayo de contacto; no se da por buena la forma a escala final. |
 | F1–F5 · geometría de apoyos | [Original, control y máscaras A/B](DEDOS_MAPA_APOYOS_COMPARATIVA.jpg) · [criterio de aceptación](PLAN_CINCO_DEDOS.md#mapa-de-apoyos-f1f5) | Usar B como primera guía de encaje y A como control. Todavía no es un cambio al pie pintado. |
 | P2a · planos bajo la piedra delantera | [Original, control y A/B](PIEDRA_DELANTERA_PLANOS_COMPARATIVA.jpg) · [código](prueba_planos_piedra.py) | B desplaza el claro hacia el hombro derecho, pero aplana la piedra. No se integra. |
@@ -96,7 +105,7 @@ En las fichas de abajo, «comparativa» señala la mejor evidencia disponible, n
 | C3b | Veta izquierda: dirección y grano | 2/4 | [ensayado](PLAN_MATERIA_CUENCO_Y_MANTA.md) | Quitar periodicidad, introducir bifurcaciones y cambios de grosor. | [Comparativa](MANTA_Y_CUENCO_MATERIA_SEPIA_COMPARATIVA.jpg). La veta curva interrumpida es la candidata; la primera, demasiado brillante, se descartó. |
 | C4a | Hombro derecho: claro y giro | 2/4 | [ensayado](PLAN_CUENCO_SOMBRA_APOYO.md) | Que se lean la parte alta y el lateral sin un parche plano. | [Comparativa](CUENCO_SOMBRA_APOYO_COMPARATIVA.jpg). La masa del claro todavía no gira como la referencia; sin selección final. |
 | C4b | Veta derecha y arañazos | 2/4 | [ensayado](PLAN_MATERIA_CUENCO_Y_MANTA.md) | Que la dirección siga la cara, con pocas roturas de desgaste. | [Comparativa](MANTA_Y_CUENCO_MATERIA_SEPIA_COMPARATIVA.jpg). La trama de madera se distingue de la lana; falta variar las interrupciones del costado. |
-| C4c | Boca volcada: perfil y apoyo | 1/4 | [ensayado](PLAN_CUENCO_SOMBRA_APOYO.md) | Reconstruir la curva y el asentamiento; conservar huecos, no dibujar un borde negro continuo. | [Comparativa](CUENCO_SOMBRA_APOYO_COMPARATIVA.jpg). La sombra corta da apoyo, pero no corrige la curva geométrica de la boca. |
+| C4c | Boca volcada: perfil y apoyo | 1/4 | [ensayado](PLAN_CUENCO_SOMBRA_APOYO.md) | Reconstruir la curva y el asentamiento; conservar huecos, no dibujar un borde negro continuo. | [Comparativa](CUENCO_SOMBRA_APOYO_COMPARATIVA.jpg). La sombra corta da apoyo, pero no corrige la curva geométrica de la boca. [Último ensayo de labio y apoyos](CUENCO_LABIO_APOYO_COMPARATIVA.jpg): falta reconstruir el perfil y las interrupciones del borde. |
 
 ## Cuerda
 
@@ -161,6 +170,12 @@ El detalle está dentro del tablero. Los estudios se pueden desplegar por zona; 
 
 <details open>
 <summary><strong>Cuenco: disco, canto, hombros, veta y boca</strong></summary>
+
+**6 dic., C4c · labio y apoyo.** El original tiene zonas donde la boca desaparece contra la manta y tramos de contacto más oscuro; el control conserva un filo claro casi continuo. A retoca la vuelta del labio con anchura variable y B añade bolsas cortas de oclusión. Se preservaron el alfa, el cordel, el pie, las piedras y el resto de la escena. La comprobación de diferencias limitó el trabajo a 7.116 píxeles en A y 9.212 en B, en el entorno de la boca. El original se usó solo para el cotejo.
+
+[![Boca a tamaño de escena y dos escalas de recorte](CUENCO_LABIO_APOYO_COMPARATIVA.jpg)](CUENCO_LABIO_APOYO_COMPARATIVA.jpg)
+
+**Dictamen:** B reduce el brillo, pero el filo que queda y el perfil todavía son demasiado regulares en el recorte, y a escala de escena no pasa el umbral. C4c permanece en **1/4**. Resulta más útil reconstruir las interrupciones de la silueta y los puntos de contacto que repetir el oscurecimiento. [Código](prueba_labio_apoyo.py).
 
 [![Comparativa: Cuenco: disco, canto, hombros, veta y boca](CUENCO_CANTO_C2A_COMPARATIVA.jpg)](CUENCO_CANTO_C2A_COMPARATIVA.jpg)
 
