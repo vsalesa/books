@@ -35,6 +35,8 @@ Use nested crops: scene → element → one join, plane or mark. Pick the smalle
 
 Distinguish form shadow from tight contact and directional cast shadow. Toe gaps are not equally dark or continuous; lose the seam where the digits join. A stone needs differently lit facets and localized support; gravel needs short shadows that vary with size, relief and depth, not equal dots. Cloth lifts and presses into the ground; fringe strands overlap or lift individually. Roughness follows material and form: clusters of chips/pores in stone, tension wrinkles and worn edges in leather, layered construction and localized wear in soles, weave turning/compressing in cloth, grain changing around wood. Keep some hard and some lost edges. Surface detail must still read as material, not noise, at output size.
 
+**Grain at three scales.** Preserve the large form; at mid scale group chips, pores, weave or wear where material and light justify them; at fine scale add restrained grain that ties them together. Distinguish paper tooth, object grain, and wear/dirt. Compare the crop at 100% and the thumbnail with grain off and on. If it creates equal dots, overrides the edge, or makes stone, leather, wool and wood look the same, reduce amplitude or density, or change orientation. Rounded stones can still contain crisp small edges.
+
 Check **detail off → 100% inspection → output size**. If form fails with detail off, fix construction. If a mark explains no visible feature at 100%, remove it. If the scene or expression is lost after reduction, soften or simplify the mark. Tested here on leather; the portrait examples are instructions to test, not verified transfer.
 
 ## Tools and parameters
