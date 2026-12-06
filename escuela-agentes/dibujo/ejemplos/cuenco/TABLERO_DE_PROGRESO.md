@@ -17,17 +17,17 @@
 
 **42 detalles registrados · 1 con correspondencia suficiente · 40 necesitan trabajo · 1 por puntuar.** No saco una nota media: el sepia no compensa un dedo que no apoya o una boca de cuenco mal resuelta.
 
-**En foco:** vuelta a la geometría del pie. Ya están separados y cotejados los cinco apoyos; falta pintarlos sobre el cuero sin crear rebordes. Las notas no cambian.
+**En foco:** reconstrucción del encaje de los cinco dedos sobre el cuero. Se eliminó el reborde doble en el ensayo, pero el relieve todavía no corresponde al original. Siguiente frente: planos de la piedra delantera.
 
 [Mapa de recortes comparados](MAPA_MICROESCENA_COMPARADO.jpg) · [Plan de despiece completo](PLAN_DESPIECE_MINUCIOSO_CUENCO.md)
 
 ## Última evolución del dibujo
 
-**Dedos · cinco ejes y puntos de apoyo.** El nuevo mapa compara la curva de apoyo del original con el estudio y dos construcciones. Es una guía para repintar el pie, no una versión pintada del montaje.
+**Dedos · encaje real sobre el cuero.** A y B repintan el borde desde los cinco perfiles. B ensaya además el giro de las puntas y sombras cortas de apoyo. El contacto ya no tiene el reborde doble, pero las puntas aún se ven lisas; no se integra ni sube la nota.
 
-[![Original, antes y dos mapas de apoyo](DEDOS_MAPA_APOYOS_COMPARATIVA.jpg)](DEDOS_MAPA_APOYOS_COMPARATIVA.jpg)
+[![Original, antes y encaje en el cuero A/B](DEDOS_ENCAJE_CUERO_COMPARATIVA.jpg)](DEDOS_ENCAJE_CUERO_COMPARATIVA.jpg)
 
-[Diagnóstico y próxima prueba](PLAN_CINCO_DEDOS.md#mapa-de-apoyos-f1f5) · [Código](mapa_apoyos_dedos.py) · [Luces de las piedras](PIEDRAS_CLAROS_ORGANICOS_COMPARATIVA.jpg).
+[Diagnóstico](PLAN_CINCO_DEDOS.md#encaje-pintado-sobre-el-cuero) · [Código](prueba_encaje_dedos.py) · [Mapa de partida](DEDOS_MAPA_APOYOS_COMPARATIVA.jpg).
 
 ### Prueba adicional · lomo delantero de la manta (M2a)
 
@@ -37,7 +37,7 @@ Separación de luces y sombras antes de retocar la textura. El valle se lee algo
 
 ## Estado de trabajo y horarios
 
-**Domingo 6 de diciembre de 2026, 20:10 (hora peninsular).** Trabajo directo 20:10–20:10: mapa de apoyos del pie guardado. Seis nuevas tandas verificadas entre 20:30 y 23:00.
+**Domingo 6 de diciembre de 2026, 20:31 (hora peninsular).** Terminó la prueba de apoyos del pie iniciada a las 20:30. Siguiente inicio programado, a las 21:00: planos de la piedra delantera.
 
 | Día | Hora peninsular | Prioridad prevista | Estado al corte |
 |---|---:|---|---|
@@ -50,7 +50,7 @@ Las cuatro tandas quedan documentadas. La mejora tonal del conjunto no eleva por
 
 | Domingo 6 dic. 2026 | Inicio peninsular | Frente previsto | Estado al corte |
 |---|---:|---|---|
-| 6 dic. | 20:30 | Pie: reconstruir cómo apoyan los cinco dedos sobre el cuero. | Programada |
+| 6 dic. | 20:30 | Pie: reconstruir cómo apoyan los cinco dedos sobre el cuero. | Ensayo 20:30–20:31 · sin promoción |
 | 6 dic. | 21:00 | Piedra delantera: modelar caras antes de brillos/grano. | Programada |
 | 6 dic. | 21:30 | Cuenco: perfil del labio y apoyo. | Programada |
 | 6 dic. | 22:00 | Manta: pliegue o trama alta según la comprobación. | Programada |
@@ -66,6 +66,7 @@ Los horarios son inicios previstos, no trabajo continuo entre tandas ni garantí
 
 | Frente | Comparativos | Selección o descarte |
 |---|---|---|
+| F1–F5 · encaje pintado | [Antes y A/B](DEDOS_ENCAJE_CUERO_COMPARATIVA.jpg) · [diagnóstico](PLAN_CINCO_DEDOS.md#encaje-pintado-sobre-el-cuero) | B sirve como ensayo de contacto; no se da por buena la forma a escala final. |
 | F1–F5 · geometría de apoyos | [Original, control y máscaras A/B](DEDOS_MAPA_APOYOS_COMPARATIVA.jpg) · [criterio de aceptación](PLAN_CINCO_DEDOS.md#mapa-de-apoyos-f1f5) | Usar B como primera guía de encaje y A como control. Todavía no es un cambio al pie pintado. |
 | P1b/P2a · luces de piedras | [Original, control y A/B](PIEDRAS_CLAROS_ORGANICOS_COMPARATIVA.jpg) · [código](prueba_claros_piedras.py) | B reduce el casquete repetitivo, pero no acredita todavía los tres planos. No se integra. |
 | Conjunto · contraste global | [Original, control y A/B](CONTRASTE_GLOBAL_CUENCO_COMPARATIVA.jpg) · [mediciones](contraste.json) | A reduce el rango un 6,8 % y deja visibles los apoyos. B se descarta para esta pasada. |
@@ -224,6 +225,13 @@ El detalle está dentro del tablero. Los estudios se pueden desplegar por zona; 
 
 <details open>
 <summary><strong>Pie y sandalia: cinco dedos, empeine, tiras, suela y lazo</strong></summary>
+
+**6 dic., segunda serie · encaje sobre el cuero.** Se reemplazó el reborde previo por cuero muestreado debajo de los apoyos en el estudio; encima se repintaron las cinco siluetas del mapa, sin usar píxeles del original. A aísla el plano receptor y B añade giro y sombra breve debajo de cada punta. Las diferencias respecto al control se limitaron a 4.051 píxeles en A y 4.041 en B, en el rectángulo x889–1038, y333–400. No se repintó el empeine ni se añadieron uñas.
+
+![Original, control y encajes pintados en el cuero](DEDOS_ENCAJE_CUERO_COMPARATIVA.jpg)
+
+**Dictamen:** desaparece el contorno doble y F1/F2 apoyan a altura más pareja. A tamaño de escena los dedos aún son demasiado uniformes y los valles intermedios apenas tienen profundidad. No se integra; siguen en **1/4**. Se deja el pie y se pasa a la piedra delantera en la siguiente tanda.
+
 
 **6 dic., F1–F5 · mapa de apoyos.** Se colocaron cinco anclas sobre el original y el estudio, y se dibujaron cinco perfiles distintos con dos longitudes de punta para permitir una prueba de encaje. En el original la curva de apoyos se va aplanando al llegar a F2/F1. En el estudio baja casi en diagonal hasta el último dedo. B reduce la proyección distal sin cambiar las raíces; se usa como guía. Las líneas de colores son diagnósticas, no se incorporan al dibujo.
 

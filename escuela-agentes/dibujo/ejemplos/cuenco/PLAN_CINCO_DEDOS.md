@@ -39,3 +39,10 @@ Referencia a la izquierda; el nuevo ensayo se compara con el montaje sepia sin a
 [Original, control y máscaras](DEDOS_MAPA_APOYOS_COMPARATIVA.jpg) · [reproducción](mapa_apoyos_dedos.py). El original se usa solo como referencia visible. El panel A prueba ejes distintos con los apoyos inferiores más desplegados; B retrae cada extremo por separado y conserva su raíz.
 
 Lección del cotejo: no obligar a los cinco puntos de apoyo a una diagonal de inclinación constante. La cadencia observada aproxima la altura de F1 y F2 mientras F3–F5 retroceden de manera desigual. B se usa como guía de trabajo, no como ejecución aprobada. Antes de uñas y grano, ocultar los contornos diagnósticos y exigir que se vea el talud de cada dedo entrando en el plano del cuero sin contorno doble; comprobar en recorte y en el conjunto. Si no pasa, no añadir contraste para disimularlo.
+
+
+## Encaje pintado sobre el cuero
+
+[Original, antes y dos pruebas pintadas](DEDOS_ENCAJE_CUERO_COMPARATIVA.jpg) · [reproducción](prueba_encaje_dedos.py).
+
+Usar B como prueba de que se puede eliminar el borde doble sin dibujar otra línea de sombra. No usarlo como pie final: F3 y F4 todavía se funden en una serie de volúmenes parecidos; F5 no tiene suficiente solape; F1/F2 ganan contacto pero pierden el giro anatómico y textura del original. La mejora puntual del borde no eleva una nota de dedo completa. Próximo enfoque cuando se retome: pintar los valles desde los planos de flexión, con cinco formas distintas, y solo luego recuperar facetas y uñas. No insistir en variar solo anchuras de sombra.
