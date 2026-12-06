@@ -17,11 +17,19 @@
 
 **42 detalles registrados · 1 con correspondencia suficiente · 40 necesitan trabajo · 1 por puntuar.** No saco una nota media: el sepia no compensa un dedo que no apoya o una boca de cuenco mal resuelta.
 
-**En foco:** boca volcada y apoyo ensayados por separado. La B quita luz al filo, pero el perfil sigue demasiado regular. C4c sigue en 1/4. Próximo frente: trama de la parte alta de la manta.
+**En foco:** trama alta de la manta. B gira con el pliegue, pero aún parece una retícula en vez de lana peinada; M1c sigue en 2/4. Próximo frente: cabos de la cuerda.
 
 [Mapa de recortes comparados](MAPA_MICROESCENA_COMPARADO.jpg) · [Plan de despiece completo](PLAN_DESPIECE_MINUCIOSO_CUENCO.md)
 
 ## Última evolución del dibujo
+
+**Manta · trama alta y giro del tejido.** Se aplicó la misma densidad de hilos con dirección fija o adaptada al pliegue. B rompe la diagonal rígida de A, pero las fibras siguen demasiado regulares. **2/4**, sin integración.
+
+[![Original, antes y variantes de la trama alta](MANTA_TRAMA_ALTA_GIRO_COMPARATIVA.jpg)](MANTA_TRAMA_ALTA_GIRO_COMPARATIVA.jpg)
+
+[Procedimiento reproducible](prueba_trama_alta_manta.py).
+
+### Prueba anterior · labio y apoyo del cuenco
 
 **Cuenco · vuelta del labio y apoyos interrumpidos.** A apaga el filo claro y B añade contacto corto bajo algunos tramos. La boca todavía se lee como una elipse continua en ambas. **1/4**, sin integración.
 
@@ -45,7 +53,7 @@ Separación de luces y sombras antes de retocar la textura. El valle se lee algo
 
 ## Estado de trabajo y horarios
 
-**Domingo 6 de diciembre de 2026, 21:30 (hora peninsular).** Terminó la prueba de labio y apoyo del cuenco. Próximo inicio programado, a las 22:00: manta.
+**Domingo 6 de diciembre de 2026, 22:00 (hora peninsular).** Terminó la prueba de trama alta de la manta. Próximo inicio programado, a las 22:30: separar los cabos de la cuerda.
 
 | Día | Hora peninsular | Prioridad prevista | Estado al corte |
 |---|---:|---|---|
@@ -61,7 +69,7 @@ Las cuatro tandas quedan documentadas. La mejora tonal del conjunto no eleva por
 | 6 dic. | 20:30 | Pie: reconstruir cómo apoyan los cinco dedos sobre el cuero. | Ensayo 20:30–20:31 · sin promoción |
 | 6 dic. | 21:00 | Piedra delantera: modelar caras antes de brillos/grano. | Ensayo 21:02–21:03 · sin promoción |
 | 6 dic. | 21:30 | Cuenco: perfil del labio y apoyo. | Ensayo 21:30 · sin promoción |
-| 6 dic. | 22:00 | Manta: pliegue o trama alta según la comprobación. | Programada |
+| 6 dic. | 22:00 | Manta: pliegue o trama alta según la comprobación. | Ensayo 22:00 · sin promoción |
 | 6 dic. | 22:30 | Cuerda: separar cabos volumétricos, sin estampado repetido. | Programada |
 | 6 dic. | 23:00 | Cotejar e integrar solo cambios que pasen; si no, continuar un frente pendiente. | Programada |
 
@@ -74,6 +82,7 @@ Los horarios son inicios previstos, no trabajo continuo entre tandas ni garantí
 
 | Frente | Comparativos | Selección o descarte |
 |---|---|---|
+| M1c · giro de la trama alta | [Original, control y A/B](MANTA_TRAMA_ALTA_GIRO_COMPARATIVA.jpg) · [código](prueba_trama_alta_manta.py) | B sigue la pendiente; falta la irregularidad de los manojos de hilo. No se integra. |
 | C4c · labio y apoyo | [Original, control y A/B](CUENCO_LABIO_APOYO_COMPARATIVA.jpg) · [código](prueba_labio_apoyo.py) | B baja el brillo del filo, pero la regularidad sigue dominando. No se integra. |
 | F1–F5 · encaje pintado | [Antes y A/B](DEDOS_ENCAJE_CUERO_COMPARATIVA.jpg) · [diagnóstico](PLAN_CINCO_DEDOS.md#encaje-pintado-sobre-el-cuero) | B sirve como ensayo de contacto; no se da por buena la forma a escala final. |
 | F1–F5 · geometría de apoyos | [Original, control y máscaras A/B](DEDOS_MAPA_APOYOS_COMPARATIVA.jpg) · [criterio de aceptación](PLAN_CINCO_DEDOS.md#mapa-de-apoyos-f1f5) | Usar B como primera guía de encaje y A como control. Todavía no es un cambio al pie pintado. |
@@ -123,7 +132,7 @@ En las fichas de abajo, «comparativa» señala la mejor evidencia disponible, n
 |---|---|---:|---|---|---|
 | M1a | Perfil alto y sucesión de puntas | 1/4 | [ensayado](PLAN_MANTA_PUNTAS_Y_GRANO.md) | Rehacer hombros desiguales; la punta sola no reproduce la cadena. | [Comparativa](MANTA_PUNTAS_GRANO_COMPARATIVA.jpg). La punta se conserva como estudio artístico. No equivale al perfil original de crestas encadenadas. |
 | M1b | Pliegue bajo la cuerda | 1/4 | [ensayado](PLAN_PLIEGUE_BAJO_CUERDA.md) | Dar continuidad y estrechar el giro; verificar los dos lados de la cuerda. | [Comparativa](MANTA_PLIEGUE_BAJO_CUERDA_COMPARATIVA.jpg). Continuidad bajo la cuerda ensayada; falta estrechar el giro y marcar la caída. |
-| M1c | Trama alta: giro y grano | 2/4 | [ensayado](PLAN_MATERIA_CUENCO_Y_MANTA.md) | Separar hilo y pelo fino; girar y comprimir los cruces con cada cara. | [Comparativa](MANTA_Y_CUENCO_MATERIA_SEPIA_COMPARATIVA.jpg). La prueba A conserva la zona baja; la trama alta aún queda demasiado uniforme. |
+| M1c | Trama alta: giro y grano | 2/4 | [ensayado](PLAN_MATERIA_CUENCO_Y_MANTA.md) | Separar hilo y pelo fino; girar y comprimir los cruces con cada cara. | [Comparativa](MANTA_Y_CUENCO_MATERIA_SEPIA_COMPARATIVA.jpg). La prueba anterior conserva la zona baja. [Último ensayo de trama alta](MANTA_TRAMA_ALTA_GIRO_COMPARATIVA.jpg): giro visible, fibras todavía demasiado uniformes. |
 | M2a | Lomo delantero y valle | 2/4 | [ensayado](PLAN_PLIEGUES_CENTRO.md) | Bajar el brillo sin perder el volumen; conservar la textura baja. | [Comparativa](MANTA_PLIEGUES_CENTRO_COMPARATIVA.jpg). Conservar la lectura del relieve como prueba. [Masas antes que trama](MANTA_M2A_MASAS_COMPARATIVA.jpg): el valle gana definición, pero sin cambio de nota. |
 | M2b | Flecos: raíces en el tejido | 1/4 | [ensayado](PLAN_FLECOS_MANTA.md) | Que algunos hilos del tejido continúen dentro del mechón. | [Comparativa](MANTA_FLECOS_DETALLE_COMPARATIVA.jpg). Se distinguen los cruces, pero no se adoptan: las raíces aún no nacen de la trama. |
 | M2c | Flecos: longitud, trenza y contacto | 2/4 | [ensayado](PLAN_FLECOS_MANTA.md) | Romper la separación uniforme entre grupos y cortar las sombras. | [Comparativa](MANTA_FLECOS_DETALLE_COMPARATIVA.jpg). Hebras largas y sombra cerca de la raíz, no puntas ennegrecidas; solo ensayo. |
@@ -206,6 +215,12 @@ El detalle está dentro del tablero. Los estudios se pueden desplegar por zona; 
 
 <details open>
 <summary><strong>Manta: perfil, valles, trama, flecos y suela</strong></summary>
+
+**6 dic., M1c · trama sobre el pliegue alto derecho.** La referencia muestra manojos de lana con crestas curvas, que se acortan en la pendiente. A dibuja los cruces con dirección fija; B gira y comprime la misma trama al cambiar de plano. Se redujo parte del grano fino de base en ambas para evitar interferencias. Máscara limitada a manta alta: 32.301 píxeles modificados en A, 32.162 en B; variación media de RGB en píxeles cambiados menor de 0,12/255 en ambos. El original se empleó solo para el cotejo.
+
+[![Original, antes y variantes de la trama alta](MANTA_TRAMA_ALTA_GIRO_COMPARATIVA.jpg)](MANTA_TRAMA_ALTA_GIRO_COMPARATIVA.jpg)
+
+**Dictamen:** B sigue mejor la dirección del pliegue en el recorte, pero todavía se ve como cuadrícula y pierde identidad material a tamaño de escena. Se conserva **2/4**. Para otra prueba: dibujar mechones irregulares sobre cada plano con huecos y volumen propio, no sumar más contraste a la rejilla. [Código](prueba_trama_alta_manta.py).
 
 **6 dic., M2a · valor antes de textura.** B oscurece un valle curvo dejando luz en la cresta, con alfa y resto de capas congelados. Cambian 17.931 píxeles de la zona local. El percentil 50 de luminancia de la ventana baja 5,2 puntos; el extremo claro apenas baja 1,1. Al reducir el grano, la caída queda más visible en el recorte, pero aún demasiado regular. **2/4**; prueba, no integración. No sustituye a la tanda de contraste de la escena completa.
 
