@@ -1,0 +1,254 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="976" viewBox="0 0 1480 976" role="img" aria-labelledby="name description">
+<title id="name">Correspondencia con el original · estudio del cuenco</title>
+<desc id="description">42 detalles, 1 suficientes, 0 con 4 de 4.</desc>
+<!-- tablero sha256: cdaf9689fd9f1e37f7521aed6726700deb278146eeefe476567969e94ed3b51f -->
+<rect x="0" y="0" width="1480" height="976" rx="0" fill="#f9f5ef"/>
+<g font-family="system-ui, DejaVu Sans, sans-serif">
+<text x="50" y="55" fill="#755943" font-size="21" font-weight="700">ESTUDIO DEL CUENCO   /   TABLERO DE CALIDAD</text>
+<text x="50" y="126" fill="#272627" font-size="52" font-weight="700">Correspondencia con el original</text>
+<text x="50" y="176" fill="#565355" font-size="26" font-weight="400">42 detalles · 1 con correspondencia suficiente · 0 en 4/4</text>
+<rect x="50" y="212" width="205" height="90" rx="12" fill="#833935"/>
+<text x="65" y="247" fill="#fffaf4" font-size="24" font-weight="700">0/4   ·   0</text>
+<text x="65" y="285" fill="#fffaf4" font-size="17" font-weight="400">No se distingue</text>
+<rect x="279" y="212" width="205" height="90" rx="12" fill="#a54b47"/>
+<text x="294" y="247" fill="#fffaf4" font-size="24" font-weight="700">1/4   ·   19</text>
+<text x="294" y="285" fill="#fffaf4" font-size="17" font-weight="400">Lejos</text>
+<rect x="508" y="212" width="205" height="90" rx="12" fill="#dfac62"/>
+<text x="523" y="247" fill="#2d2119" font-size="24" font-weight="700">2/4   ·   21</text>
+<text x="523" y="285" fill="#2d2119" font-size="17" font-weight="400">Parcial</text>
+<rect x="737" y="212" width="205" height="90" rx="12" fill="#3f7b76"/>
+<text x="752" y="247" fill="#fffaf4" font-size="24" font-weight="700">3/4   ·   1</text>
+<text x="752" y="285" fill="#fffaf4" font-size="17" font-weight="400">Suficiente</text>
+<rect x="966" y="212" width="205" height="90" rx="12" fill="#28573e"/>
+<text x="981" y="247" fill="#fffaf4" font-size="24" font-weight="700">4/4   ·   0</text>
+<text x="981" y="285" fill="#fffaf4" font-size="17" font-weight="400">Meta</text>
+<rect x="1195" y="212" width="205" height="90" rx="12" fill="#77747f"/>
+<text x="1210" y="247" fill="#fffaf4" font-size="24" font-weight="700">—   ·   1</text>
+<text x="1210" y="285" fill="#fffaf4" font-size="17" font-weight="400">Sin nota</text>
+<text x="50" y="349" fill="#272627" font-size="21" font-weight="700">DESPIECE POR ZONA</text>
+<text x="468" y="349" fill="#565355" font-size="19" font-weight="400">Cada ficha muestra ID y nota; el tablero conserva criterio y evidencia.</text>
+<rect x="50" y="371" width="1380" height="72" rx="10" fill="#efe7da"/>
+<text x="65" y="416" fill="#272627" font-size="22" font-weight="700">Cuenco</text>
+<g data-detail="C1a">
+<rect x="468" y="379" width="85" height="55" rx="8" fill="#dfac62"/>
+<text x="476" y="401" fill="#2d2119" font-size="15" font-weight="700">C1a</text>
+<text x="476" y="424" fill="#2d2119" font-size="16" font-weight="400">2/4</text>
+</g>
+<g data-detail="C1b">
+<rect x="563" y="379" width="85" height="55" rx="8" fill="#a54b47"/>
+<text x="571" y="401" fill="#fffaf4" font-size="15" font-weight="700">C1b</text>
+<text x="571" y="424" fill="#fffaf4" font-size="16" font-weight="400">1/4</text>
+</g>
+<g data-detail="C1c">
+<rect x="658" y="379" width="85" height="55" rx="8" fill="#a54b47"/>
+<text x="666" y="401" fill="#fffaf4" font-size="15" font-weight="700">C1c</text>
+<text x="666" y="424" fill="#fffaf4" font-size="16" font-weight="400">1/4</text>
+</g>
+<g data-detail="C2a">
+<rect x="753" y="379" width="85" height="55" rx="8" fill="#dfac62"/>
+<text x="761" y="401" fill="#2d2119" font-size="15" font-weight="700">C2a</text>
+<text x="761" y="424" fill="#2d2119" font-size="16" font-weight="400">2/4</text>
+</g>
+<g data-detail="C2b">
+<rect x="848" y="379" width="85" height="55" rx="8" fill="#dfac62"/>
+<text x="856" y="401" fill="#2d2119" font-size="15" font-weight="700">C2b</text>
+<text x="856" y="424" fill="#2d2119" font-size="16" font-weight="400">2/4</text>
+</g>
+<g data-detail="C3a">
+<rect x="943" y="379" width="85" height="55" rx="8" fill="#dfac62"/>
+<text x="951" y="401" fill="#2d2119" font-size="15" font-weight="700">C3a</text>
+<text x="951" y="424" fill="#2d2119" font-size="16" font-weight="400">2/4</text>
+</g>
+<g data-detail="C3b">
+<rect x="1038" y="379" width="85" height="55" rx="8" fill="#dfac62"/>
+<text x="1046" y="401" fill="#2d2119" font-size="15" font-weight="700">C3b</text>
+<text x="1046" y="424" fill="#2d2119" font-size="16" font-weight="400">2/4</text>
+</g>
+<g data-detail="C4a">
+<rect x="1133" y="379" width="85" height="55" rx="8" fill="#dfac62"/>
+<text x="1141" y="401" fill="#2d2119" font-size="15" font-weight="700">C4a</text>
+<text x="1141" y="424" fill="#2d2119" font-size="16" font-weight="400">2/4</text>
+</g>
+<g data-detail="C4b">
+<rect x="1228" y="379" width="85" height="55" rx="8" fill="#dfac62"/>
+<text x="1236" y="401" fill="#2d2119" font-size="15" font-weight="700">C4b</text>
+<text x="1236" y="424" fill="#2d2119" font-size="16" font-weight="400">2/4</text>
+</g>
+<g data-detail="C4c">
+<rect x="1323" y="379" width="85" height="55" rx="8" fill="#a54b47"/>
+<text x="1331" y="401" fill="#fffaf4" font-size="15" font-weight="700">C4c</text>
+<text x="1331" y="424" fill="#fffaf4" font-size="16" font-weight="400">1/4</text>
+</g>
+<rect x="50" y="462" width="1380" height="72" rx="10" fill="#f2ebe2"/>
+<text x="65" y="507" fill="#272627" font-size="22" font-weight="700">Cuerda</text>
+<g data-detail="R1a">
+<rect x="468" y="470" width="85" height="55" rx="8" fill="#dfac62"/>
+<text x="476" y="492" fill="#2d2119" font-size="15" font-weight="700">R1a</text>
+<text x="476" y="515" fill="#2d2119" font-size="16" font-weight="400">2/4</text>
+</g>
+<g data-detail="R1b">
+<rect x="563" y="470" width="85" height="55" rx="8" fill="#dfac62"/>
+<text x="571" y="492" fill="#2d2119" font-size="15" font-weight="700">R1b</text>
+<text x="571" y="515" fill="#2d2119" font-size="16" font-weight="400">2/4</text>
+</g>
+<g data-detail="R1c">
+<rect x="658" y="470" width="85" height="55" rx="8" fill="#dfac62"/>
+<text x="666" y="492" fill="#2d2119" font-size="15" font-weight="700">R1c</text>
+<text x="666" y="515" fill="#2d2119" font-size="16" font-weight="400">2/4</text>
+</g>
+<g data-detail="R2a">
+<rect x="753" y="470" width="85" height="55" rx="8" fill="#dfac62"/>
+<text x="761" y="492" fill="#2d2119" font-size="15" font-weight="700">R2a</text>
+<text x="761" y="515" fill="#2d2119" font-size="16" font-weight="400">2/4</text>
+</g>
+<g data-detail="R2b">
+<rect x="848" y="470" width="85" height="55" rx="8" fill="#a54b47"/>
+<text x="856" y="492" fill="#fffaf4" font-size="15" font-weight="700">R2b</text>
+<text x="856" y="515" fill="#fffaf4" font-size="16" font-weight="400">1/4</text>
+</g>
+<rect x="50" y="553" width="1380" height="72" rx="10" fill="#efe7da"/>
+<text x="65" y="598" fill="#272627" font-size="22" font-weight="700">Manta</text>
+<g data-detail="M1a">
+<rect x="468" y="561" width="85" height="55" rx="8" fill="#a54b47"/>
+<text x="476" y="583" fill="#fffaf4" font-size="15" font-weight="700">M1a</text>
+<text x="476" y="606" fill="#fffaf4" font-size="16" font-weight="400">1/4</text>
+</g>
+<g data-detail="M1b">
+<rect x="563" y="561" width="85" height="55" rx="8" fill="#a54b47"/>
+<text x="571" y="583" fill="#fffaf4" font-size="15" font-weight="700">M1b</text>
+<text x="571" y="606" fill="#fffaf4" font-size="16" font-weight="400">1/4</text>
+</g>
+<g data-detail="M1c">
+<rect x="658" y="561" width="85" height="55" rx="8" fill="#dfac62"/>
+<text x="666" y="583" fill="#2d2119" font-size="15" font-weight="700">M1c</text>
+<text x="666" y="606" fill="#2d2119" font-size="16" font-weight="400">2/4</text>
+</g>
+<g data-detail="M2a">
+<rect x="753" y="561" width="85" height="55" rx="8" fill="#dfac62"/>
+<text x="761" y="583" fill="#2d2119" font-size="15" font-weight="700">M2a</text>
+<text x="761" y="606" fill="#2d2119" font-size="16" font-weight="400">2/4</text>
+</g>
+<g data-detail="M2b">
+<rect x="848" y="561" width="85" height="55" rx="8" fill="#a54b47"/>
+<text x="856" y="583" fill="#fffaf4" font-size="15" font-weight="700">M2b</text>
+<text x="856" y="606" fill="#fffaf4" font-size="16" font-weight="400">1/4</text>
+</g>
+<g data-detail="M2c">
+<rect x="943" y="561" width="85" height="55" rx="8" fill="#dfac62"/>
+<text x="951" y="583" fill="#2d2119" font-size="15" font-weight="700">M2c</text>
+<text x="951" y="606" fill="#2d2119" font-size="16" font-weight="400">2/4</text>
+</g>
+<g data-detail="M3a">
+<rect x="1038" y="561" width="85" height="55" rx="8" fill="#dfac62"/>
+<text x="1046" y="583" fill="#2d2119" font-size="15" font-weight="700">M3a</text>
+<text x="1046" y="606" fill="#2d2119" font-size="16" font-weight="400">2/4</text>
+</g>
+<g data-detail="M3b">
+<rect x="1133" y="561" width="85" height="55" rx="8" fill="#a54b47"/>
+<text x="1141" y="583" fill="#fffaf4" font-size="15" font-weight="700">M3b</text>
+<text x="1141" y="606" fill="#fffaf4" font-size="16" font-weight="400">1/4</text>
+</g>
+<rect x="50" y="644" width="1380" height="72" rx="10" fill="#f2ebe2"/>
+<text x="65" y="689" fill="#272627" font-size="22" font-weight="700">Piedras y camino</text>
+<g data-detail="P1a">
+<rect x="468" y="652" width="85" height="55" rx="8" fill="#dfac62"/>
+<text x="476" y="674" fill="#2d2119" font-size="15" font-weight="700">P1a</text>
+<text x="476" y="697" fill="#2d2119" font-size="16" font-weight="400">2/4</text>
+</g>
+<g data-detail="P1b">
+<rect x="563" y="652" width="85" height="55" rx="8" fill="#dfac62"/>
+<text x="571" y="674" fill="#2d2119" font-size="15" font-weight="700">P1b</text>
+<text x="571" y="697" fill="#2d2119" font-size="16" font-weight="400">2/4</text>
+</g>
+<g data-detail="P2a">
+<rect x="658" y="652" width="85" height="55" rx="8" fill="#dfac62"/>
+<text x="666" y="674" fill="#2d2119" font-size="15" font-weight="700">P2a</text>
+<text x="666" y="697" fill="#2d2119" font-size="16" font-weight="400">2/4</text>
+</g>
+<g data-detail="P2b">
+<rect x="753" y="652" width="85" height="55" rx="8" fill="#dfac62"/>
+<text x="761" y="674" fill="#2d2119" font-size="15" font-weight="700">P2b</text>
+<text x="761" y="697" fill="#2d2119" font-size="16" font-weight="400">2/4</text>
+</g>
+<g data-detail="PG1">
+<rect x="848" y="652" width="85" height="55" rx="8" fill="#a54b47"/>
+<text x="856" y="674" fill="#fffaf4" font-size="15" font-weight="700">PG1</text>
+<text x="856" y="697" fill="#fffaf4" font-size="16" font-weight="400">1/4</text>
+</g>
+<g data-detail="PG2">
+<rect x="943" y="652" width="85" height="55" rx="8" fill="#a54b47"/>
+<text x="951" y="674" fill="#fffaf4" font-size="15" font-weight="700">PG2</text>
+<text x="951" y="697" fill="#fffaf4" font-size="16" font-weight="400">1/4</text>
+</g>
+<rect x="50" y="735" width="1380" height="72" rx="10" fill="#efe7da"/>
+<text x="65" y="780" fill="#272627" font-size="22" font-weight="700">Pie y sandalia</text>
+<g data-detail="F1">
+<rect x="468" y="743" width="77" height="55" rx="8" fill="#a54b47"/>
+<text x="476" y="765" fill="#fffaf4" font-size="15" font-weight="700">F1</text>
+<text x="476" y="788" fill="#fffaf4" font-size="16" font-weight="400">1/4</text>
+</g>
+<g data-detail="F2">
+<rect x="555" y="743" width="77" height="55" rx="8" fill="#a54b47"/>
+<text x="563" y="765" fill="#fffaf4" font-size="15" font-weight="700">F2</text>
+<text x="563" y="788" fill="#fffaf4" font-size="16" font-weight="400">1/4</text>
+</g>
+<g data-detail="F3">
+<rect x="642" y="743" width="77" height="55" rx="8" fill="#a54b47"/>
+<text x="650" y="765" fill="#fffaf4" font-size="15" font-weight="700">F3</text>
+<text x="650" y="788" fill="#fffaf4" font-size="16" font-weight="400">1/4</text>
+</g>
+<g data-detail="F4">
+<rect x="729" y="743" width="77" height="55" rx="8" fill="#a54b47"/>
+<text x="737" y="765" fill="#fffaf4" font-size="15" font-weight="700">F4</text>
+<text x="737" y="788" fill="#fffaf4" font-size="16" font-weight="400">1/4</text>
+</g>
+<g data-detail="F5">
+<rect x="816" y="743" width="77" height="55" rx="8" fill="#a54b47"/>
+<text x="824" y="765" fill="#fffaf4" font-size="15" font-weight="700">F5</text>
+<text x="824" y="788" fill="#fffaf4" font-size="16" font-weight="400">1/4</text>
+</g>
+<g data-detail="F6">
+<rect x="903" y="743" width="77" height="55" rx="8" fill="#dfac62"/>
+<text x="911" y="765" fill="#2d2119" font-size="15" font-weight="700">F6</text>
+<text x="911" y="788" fill="#2d2119" font-size="16" font-weight="400">2/4</text>
+</g>
+<g data-detail="F7">
+<rect x="990" y="743" width="77" height="55" rx="8" fill="#a54b47"/>
+<text x="998" y="765" fill="#fffaf4" font-size="15" font-weight="700">F7</text>
+<text x="998" y="788" fill="#fffaf4" font-size="16" font-weight="400">1/4</text>
+</g>
+<g data-detail="F8">
+<rect x="1077" y="743" width="77" height="55" rx="8" fill="#a54b47"/>
+<text x="1085" y="765" fill="#fffaf4" font-size="15" font-weight="700">F8</text>
+<text x="1085" y="788" fill="#fffaf4" font-size="16" font-weight="400">1/4</text>
+</g>
+<g data-detail="F9">
+<rect x="1164" y="743" width="77" height="55" rx="8" fill="#a54b47"/>
+<text x="1172" y="765" fill="#fffaf4" font-size="15" font-weight="700">F9</text>
+<text x="1172" y="788" fill="#fffaf4" font-size="16" font-weight="400">1/4</text>
+</g>
+<g data-detail="F10">
+<rect x="1251" y="743" width="77" height="55" rx="8" fill="#a54b47"/>
+<text x="1259" y="765" fill="#fffaf4" font-size="15" font-weight="700">F10</text>
+<text x="1259" y="788" fill="#fffaf4" font-size="16" font-weight="400">1/4</text>
+</g>
+<g data-detail="F11">
+<rect x="1338" y="743" width="77" height="55" rx="8" fill="#dfac62"/>
+<text x="1346" y="765" fill="#2d2119" font-size="15" font-weight="700">F11</text>
+<text x="1346" y="788" fill="#2d2119" font-size="16" font-weight="400">2/4</text>
+</g>
+<rect x="50" y="826" width="1380" height="72" rx="10" fill="#f2ebe2"/>
+<text x="65" y="871" fill="#272627" font-size="22" font-weight="700">Conjunto</text>
+<g data-detail="IC">
+<rect x="468" y="834" width="85" height="55" rx="8" fill="#3f7b76"/>
+<text x="476" y="856" fill="#fffaf4" font-size="15" font-weight="700">IC</text>
+<text x="476" y="879" fill="#fffaf4" font-size="16" font-weight="400">3/4</text>
+</g>
+<g data-detail="IV">
+<rect x="563" y="834" width="85" height="55" rx="8" fill="#77747f"/>
+<text x="571" y="856" fill="#fffaf4" font-size="15" font-weight="700">IV</text>
+<text x="571" y="879" fill="#fffaf4" font-size="16" font-weight="400">—</text>
+</g>
+<text x="50" y="950" fill="#565355" font-size="19" font-weight="400">Meta: 4/4 por detalle aplicable. Ensayado no significa aprobado. Sin promedios que oculten pendientes.</text>
+</g>
+</svg>

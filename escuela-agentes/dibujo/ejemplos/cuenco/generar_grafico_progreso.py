@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Genera el PNG a partir de las filas del tablero, sin puntuaciones duplicadas."""
+"""Genera el SVG a partir de las filas del tablero, sin puntuaciones duplicadas."""
 import argparse
 import hashlib
 import re
 from collections import Counter
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageFont, PngImagePlugin
+from html import escape
 
 ROW=re.compile(r'^\|\s*([A-Z][A-Za-z0-9]+)\s*\|\s*(.*?)\s*\|\s*([0-4]/4|—)\s*\|')
 BG={"0":"#833935","1":"#a54b47","2":"#dfac62","3":"#3f7b76","4":"#28573e","—":"#77747f"}
@@ -30,44 +30,53 @@ def parse(src):
 
 def draw(src):
     groups,scores=parse(src)
-    N=sum(scores.values());good=scores["3"]+scores["4"]
+    total=sum(scores.values());good=scores["3"]+scores["4"]
     w=1480;ins=50;h=430+len(groups)*91
-    im=Image.new("RGB",(w,h),"#f9f5ef");d=ImageDraw.Draw(im)
-    f=lambda n,b=False:ImageFont.truetype("DejaVuSans"+("-Bold" if b else "")+".ttf",n)
-    tt=lambda k:"#2d2119" if k=="2" else "#fffaf4"
     ink="#272627";muted="#565355"
-    d.text((ins,32),"ESTUDIO DEL CUENCO   /   TABLERO DE CALIDAD",font=f(21,True),fill="#755943")
-    d.text((ins,74),"Correspondencia con el original",font=f(52,True),fill=ink)
-    d.text((ins,150),f"{N} detalles · {good} con correspondencia suficiente · {scores['4']} en 4/4",font=f(26),fill=muted)
+    items=[f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="name description">',
+           "<title id=\"name\">Correspondencia con el original · estudio del cuenco</title>",
+           f'<desc id="description">{total} detalles, {good} suficientes, {scores["4"]} con 4 de 4.</desc>',
+           f'<!-- tablero sha256: {hashlib.sha256(src.encode()).hexdigest()} -->']
+    def rect(x,y,width,height,fill,r=0):
+        items.append(f'<rect x="{x}" y="{y}" width="{width}" height="{height}" rx="{r}" fill="{fill}"/>')
+    def text(x,y,value,size,fill=ink,weight=400):
+        items.append(f'<text x="{x}" y="{y}" fill="{fill}" font-size="{size}" font-weight="{weight}">{escape(str(value))}</text>')
+    def tt(k):return "#2d2119" if k=="2" else "#fffaf4"
+    rect(0,0,w,h,"#f9f5ef")
+    items.append('<g font-family="system-ui, DejaVu Sans, sans-serif">')
+    text(ins,55,"ESTUDIO DEL CUENCO   /   TABLERO DE CALIDAD",21,"#755943",700)
+    text(ins,126,"Correspondencia con el original",52,ink,700)
+    text(ins,176,f"{total} detalles · {good} con correspondencia suficiente · {scores['4']} en 4/4",26,muted)
     categories=[("0","No se distingue"),("1","Lejos"),("2","Parcial"),("3","Suficiente"),("4","Meta"),("—","Sin nota")]
-    y=212
     for j,(k,label) in enumerate(categories):
         x=ins+j*229
-        d.rounded_rectangle((x,y,x+205,y+90),radius=12,fill=BG[k])
-        d.text((x+15,y+9),f"{k if k=='—' else k+'/4'}   ·   {scores[k]}",font=f(24,True),fill=tt(k))
-        d.text((x+15,y+54),label,font=f(17),fill=tt(k))
-    d.text((ins,326),"DESPIECE POR ZONA",font=f(21,True),fill=ink)
-    d.text((468,326),"Cada ficha muestra ID y nota; el tablero conserva criterio y evidencia.",font=f(19),fill=muted)
+        rect(x,212,205,90,BG[k],12)
+        text(x+15,247,f"{k if k=='—' else k+'/4'}   ·   {scores[k]}",24,tt(k),700)
+        text(x+15,285,label,17,tt(k))
+    text(ins,349,"DESPIECE POR ZONA",21,ink,700)
+    text(468,349,"Cada ficha muestra ID y nota; el tablero conserva criterio y evidencia.",19,muted)
     for i,(group,rows) in enumerate(groups):
         y=371+i*91
-        d.rounded_rectangle((ins,y,w-ins,y+72),radius=10,fill="#efe7da" if i%2==0 else "#f2ebe2")
-        d.text((ins+15,y+21),group,font=f(22,True),fill=ink)
+        rect(ins,y,w-ins*2,72,"#efe7da" if i%2==0 else "#f2ebe2",10)
+        text(ins+15,y+45,group,22,ink,700)
         x0=468;gap=10;bw=min(85,(w-ins-14-x0-(len(rows)-1)*gap)//len(rows))
         if bw<45:raise ValueError("Demasiadas fichas en un grupo; dividirlo")
         for j,(name,level) in enumerate(rows):
             x=x0+j*(bw+gap)
-            d.rounded_rectangle((x,y+8,x+bw,y+63),radius=8,fill=BG[level])
-            d.text((x+8,y+12),name,font=f(15,True),fill=tt(level))
-            d.text((x+8,y+32),level if level=="—" else level+"/4",font=f(16),fill=tt(level))
-    y=380+len(groups)*91
-    d.text((ins,y),"Meta: 4/4 por detalle aplicable. Ensayado no significa aprobado. Sin promedios que oculten pendientes.",font=f(19),fill=muted)
-    return im
+            items.append(f'<g data-detail="{escape(name,quote=True)}">')
+            rect(x,y+8,bw,55,BG[level],8)
+            text(x+8,y+30,name,15,tt(level),700)
+            text(x+8,y+53,level if level=="—" else level+"/4",16,tt(level))
+            items.append("</g>")
+    text(ins,404+len(groups)*91,"Meta: 4/4 por detalle aplicable. Ensayado no significa aprobado. Sin promedios que oculten pendientes.",19,muted)
+    items.extend(["</g>","</svg>"])
+    return "\n".join(items)+"\n"
 
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--tablero",type=Path,default=Path(__file__).with_name("TABLERO_DE_PROGRESO.md"))
-    p.add_argument("--out",type=Path,default=Path(__file__).with_name("ESTADO_PROGRESO_CUENCO.png"))
-    a=p.parse_args();source=a.tablero.read_text()
-    m=PngImagePlugin.PngInfo();m.add_text("tablero_sha256",hashlib.sha256(source.encode()).hexdigest())
-    draw(source).save(a.out,optimize=True,pnginfo=m)
+    p.add_argument("--out",type=Path,default=Path(__file__).with_name("ESTADO_PROGRESO_CUENCO.svg"))
+    a=p.parse_args()
+    source=a.tablero.read_text(encoding="utf-8")
+    a.out.write_text(draw(source),encoding="utf-8")
     print(dict(parse(source)[1]))

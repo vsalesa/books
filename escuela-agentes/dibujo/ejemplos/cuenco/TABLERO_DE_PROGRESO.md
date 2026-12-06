@@ -1,6 +1,6 @@
 # Tablero de progreso · estudio del cuenco
 
-[![Estado actual de las puntuaciones](ESTADO_PROGRESO_CUENCO.png)](ESTADO_PROGRESO_CUENCO.png)
+[![Estado actual de las puntuaciones](ESTADO_PROGRESO_CUENCO.svg)](ESTADO_PROGRESO_CUENCO.svg)
 
 [Meta 4/4, método, pruebas y evidencias por zona](PLAN_DESPIECE_MINUCIOSO_CUENCO.md#objetivo-de-calidad-44-por-detalle-aplicable).
 
@@ -97,5 +97,4 @@
 
 Después de cada pasada, actualizar **solo las filas que se hayan cotejado** y recalcular las cantidades. Si la prueba mejora un rasgo pero no cambia su nivel, conservar la nota y cambiar la evidencia o el siguiente paso. Solo subir a 3/4 o 4/4 con original, recorte comparable y escena completa sin una regresión relevante. Los elementos sin evidencia suficiente quedan con raya. Actualizar este mismo archivo, no crear un tablero nuevo por versión. Git conserva la evolución.
 
-Regenerar el PNG en este mismo directorio con `python generar_grafico_progreso.py`. Registrar con cada nota la referencia, el comparativo, el resultado y el commit; actualizar juntos el tablero y el PNG. El PNG incluye la huella SHA-256 del tablero del que salió.
-
+Regenerar el SVG en este mismo directorio con `python generar_grafico_progreso.py`. Registrar con cada nota la referencia, el comparativo, el resultado y el commit; actualizar juntos el tablero y el SVG. El SVG es texto vectorial sin JavaScript y se genera solo con Python estándar. Las notas no se editan por separado.
