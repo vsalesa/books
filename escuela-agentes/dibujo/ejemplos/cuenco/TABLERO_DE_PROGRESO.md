@@ -31,11 +31,11 @@
 
 ## Estado de trabajo y horarios
 
-**Última comprobación: domingo 6 de diciembre de 2026, 17:38 (hora peninsular).** Trabajo guardado: prueba de valores del canto C2a y actualización de este tablero. En esa comprobación no había una tanda de dibujo en curso. El primer trabajo programado es comprobar el **espesor visible del canto**, conservando la cuerda. Esto no es un calendario de entregas: son horas de inicio programadas y una tanda no equivale a trabajo continuo hasta la siguiente.
+**Domingo 6 de diciembre de 2026, 17:45 (hora peninsular).** Empezó la prueba del trenzado de la cuerda. El contraste global del dibujo se comprobará por separado.
 
 | Día | Hora peninsular | Prioridad prevista | Estado al corte |
 |---|---:|---|---|
-| Domingo 6 dic. 2026 | 17:45 | R2a · trenzado en ambas direcciones; conservar contorno, grosor y nudo. | Programada |
+| Domingo 6 dic. 2026 | 17:45 | R2a · trenzado en ambas direcciones; conservar contorno, grosor y nudo. | En curso · inicio 17:45 |
 | Domingo 6 dic. 2026 | 18:15 | Conjunto · probar reducción del contraste global sin perder volumen ni sepia. | Programada |
 | Domingo 6 dic. 2026 | 18:45 | Retomar C2a o pasar al perfil de boca C4c o al apoyo P1a según el diagnóstico. | Programada |
 | Domingo 6 dic. 2026 | 19:15 | Siguiente frente que no dependa de un ensayo descartado; registrar veredicto y acción siguiente. | Programada |
@@ -131,7 +131,7 @@ En las fichas de abajo, «comparativa» señala la mejor evidencia disponible, n
 
 El detalle está dentro del tablero. Los estudios se pueden desplegar por zona; incluyen la imagen y lo que se probó, se conservó como base o se descartó. Las notas no cambian por documentar un ensayo.
 
-<details>
+<details open>
 <summary><strong>Cuenco: disco, canto, hombros, veta y boca</strong></summary>
 
 [![Comparativa: Cuenco: disco, canto, hombros, veta y boca](CUENCO_CANTO_C2A_COMPARATIVA.jpg)](CUENCO_CANTO_C2A_COMPARATIVA.jpg)
@@ -143,7 +143,7 @@ El detalle está dentro del tablero. Los estudios se pueden desplegar por zona; 
 
 </details>
 
-<details>
+<details open>
 <summary><strong>Cuerda: caída, lazada, cabos y nudo</strong></summary>
 
 [![Comparativa: Cuerda: caída, lazada, cabos y nudo](CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg)](CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg)
@@ -154,7 +154,7 @@ El detalle está dentro del tablero. Los estudios se pueden desplegar por zona; 
 
 </details>
 
-<details>
+<details open>
 <summary><strong>Manta: perfil, valles, trama, flecos y suela</strong></summary>
 
 [![Comparativa: Manta: perfil, valles, trama, flecos y suela](MANTA_PLIEGUE_BAJO_CUERDA_COMPARATIVA.jpg)](MANTA_PLIEGUE_BAJO_CUERDA_COMPARATIVA.jpg)
@@ -166,7 +166,7 @@ El detalle está dentro del tablero. Los estudios se pueden desplegar por zona; 
 
 </details>
 
-<details>
+<details open>
 <summary><strong>Piedras y camino: caras, rugosidad, polvo y apoyos</strong></summary>
 
 [![Comparativa: Piedras y camino: caras, rugosidad, polvo y apoyos](PIEDRA_POSTERIOR_ETAPAS.jpg)](PIEDRA_POSTERIOR_ETAPAS.jpg)
@@ -177,7 +177,7 @@ El detalle está dentro del tablero. Los estudios se pueden desplegar por zona; 
 
 </details>
 
-<details>
+<details open>
 <summary><strong>Pie y sandalia: cinco dedos, empeine, tiras, suela y lazo</strong></summary>
 
 [![Comparativa: Pie y sandalia: cinco dedos, empeine, tiras, suela y lazo](CINCO_DEDOS_COMPARATIVA.jpg)](CINCO_DEDOS_COMPARATIVA.jpg)
@@ -189,7 +189,7 @@ El detalle está dentro del tablero. Los estudios se pueden desplegar por zona; 
 
 </details>
 
-<details>
+<details open>
 <summary><strong>Conjunto: sepia, contraste global y reensamblaje</strong></summary>
 
 [![Comparativa: Conjunto: sepia, contraste global y reensamblaje](CUENCO_SEPIA_COMPARATIVA.jpg)](CUENCO_SEPIA_COMPARATIVA.jpg)
