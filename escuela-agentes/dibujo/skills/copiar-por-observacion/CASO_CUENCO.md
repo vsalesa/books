@@ -78,3 +78,11 @@ Comparación RGBA: cambian **10.478 píxeles**, confinados a x951–1196, y272�
 **P5 todavía no pasa.** El encaje general ya permite comparar, pero nuestra manta es más plana y las tiras aún parecen lisas. En el original, el tejido cambia de dirección y densidad al subir un pliegue, atrapa el contacto alrededor del cuenco y la suela, y los flecos se agrupan con irregularidad. Es el retoque con más efecto para la siguiente pasada; revisar también el canto y rugosidad del cuero, el brillo regular del cuenco y el contacto de la cuerda con los relieves. No es el acabado de la escena, una prueba de transferencia ni una sustitución del arte del libro.
 
 **Rehacer:** reunir `ESCUELA_DIBUJO_CUENCO_COMPLETO.ora`, `PIE_CAPA_1320x646.png`, las dos capas `CUENCO_VOLCADO_*` y las dos `CORDEL_*` de 1320 × 646 en una carpeta. Ejecutar `python estudio_montaje_cuenco.py carpeta --out salidas` (Pillow y NumPy, DejaVu Sans para la comparación). Añadir `--reference original.png` solo para producir además la lámina de observación.
+
+### Primer pliegue bajo la suela · prueba no incorporada
+
+[Original, antes y ensayo](../../MANTA_PLIEGUE_COMPARATIVA.jpg) · [regenerador](../../estudio_pliegue_manta.py). Se probó únicamente la capa de manta: relieve tonal de un pliegue y unas marcas cortas cuya dirección y densidad cambian en la pendiente. Cambian 10.563 píxeles visibles dentro de x857–1150, y401–500. La postura y las demás capas quedan fijas. El original vuelve a mostrarse al lado y no se usa para dibujar.
+
+**Resultado:** se intuye el pliegue en el recorte, pero al volver a miniatura la manta sigue siendo demasiado plana. En el original el borde y la trama se deforman juntos; añadir contraste y marcas a una mancha plana no lo sustituye. No incorporado al montaje de trabajo. Siguiente propuesta: redibujar el perfil y la cresta del pliegue bajo la suela **sin grano**, verificar que lean peso en miniatura, y solo luego reorientar la trama. No modificar la luz del pie ni mover las piedras para ocultar el defecto.
+
+Para reproducir el ensayo: `python estudio_pliegue_manta.py CUENCO_MONTAJE_ESTUDIO.ora --out prueba_manta --reference original.png`. El argumento de referencia es opcional, solo genera la hoja comparativa.
