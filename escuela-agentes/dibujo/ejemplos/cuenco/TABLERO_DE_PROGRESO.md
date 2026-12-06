@@ -17,7 +17,7 @@
 
 **42 detalles registrados · 1 con correspondencia suficiente · 40 necesitan trabajo · 1 por puntuar.** No saco una nota media: el sepia no compensa un dedo que no apoya o una boca de cuenco mal resuelta.
 
-**En foco:** dedo gordo y unión con el segundo: **1/4**. Probé [dos anchuras de contacto](DEDO_GORDO_APOYO_LOCAL_COMPARATIVA.jpg). La variante ancha mejora algo el apoyo en el recorte, pero no pasa en conjunto. Siguiente control: reconstruir la geometría del surco y comparar alturas de ambas falanges antes de oscurecer más. El disco, canto y boca del cuenco van antes de la siguiente pasada de veta.
+**En foco:** dedo gordo y unión con el segundo: **1/4**. Ensayé [dos giros del surco](DEDO_GORDO_SURCO_GEOMETRIA_COMPARATIVA.jpg). El giro oblicuo se distingue al ampliar, pero la punta y el segundo dedo no se relacionan bien en el conjunto. Siguiente control: nueva silueta conjunta con tres anclas fijas en vez de insistir con sombras.
 
 [Mapa de recortes comparados](MAPA_MICROESCENA_COMPARADO.jpg) · [Plan de despiece completo](PLAN_DESPIECE_MINUCIOSO_CUENCO.md)
 
@@ -74,7 +74,7 @@
 
 | ID | Detalle | Nota | Estado | Qué falta o qué conservar |
 |---|---|---:|---|---|
-| F1 | Dedo gordo: forma, unión, uña | 1/4 | [ensayado sin promoción](PLAN_RECONSTRUCCION_DEDO.md#prueba-de-contacto-tras-reconstruir-el-extremo--6-de-diciembre) · [A/B](DEDO_GORDO_APOYO_LOCAL_COMPARATIVA.jpg) | Resolver geometría del surco y altura entre ambos dedos antes de insistir con sombras. |
+| F1 | Dedo gordo: forma, unión, uña | 1/4 | [ensayado sin promoción](PLAN_RECONSTRUCCION_DEDO.md#prueba-de-geometría-del-surco--6-de-diciembre) · [A/B](DEDO_GORDO_SURCO_GEOMETRIA_COMPARATIVA.jpg) | Reconstruir en pareja el perfil distal y el apoyo; no repetir el contorno viejo. |
 | F2 | Segundo dedo: punta, unión, uña | 1/4 | [ensayado](PLAN_CINCO_DEDOS.md) | Aplanar el extremo y distinguirlo del gordo por contorno, no por una raya. |
 | F3 | Tercer dedo: eje, pliegue, uña | 1/4 | [ensayado](PLAN_CINCO_DEDOS.md) | Conservar el eje oblicuo y dar a la uña un borde parcial y blando. |
 | F4 | Cuarto dedo: proporción, unión, uña | 1/4 | [ensayado](PLAN_CINCO_DEDOS.md) | Acortar y estrechar frente al tercero sin ennegrecer el contacto. |
