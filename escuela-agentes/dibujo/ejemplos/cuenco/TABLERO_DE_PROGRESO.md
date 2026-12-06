@@ -4,7 +4,7 @@
 
 [Meta 4/4, método, pruebas y evidencias por zona](PLAN_DESPIECE_MINUCIOSO_CUENCO.md#objetivo-de-calidad-44-por-detalle-aplicable).
 
-**Corte: 6 de diciembre de 2026.** Revisión del estudio respecto al original, no estado editorial del libro. Las notas son mi evaluación de la evidencia disponible, no calificaciones tuyas ni una medición automática. «Ensayado» indica que hay una prueba guardada, no que la haya integrado o dado por buena.
+**Corte: 7 de diciembre de 2026.** Revisión del estudio respecto al original, no estado editorial del libro. Las notas son mi evaluación de la evidencia disponible, no calificaciones tuyas ni una medición automática. «Ensayado» indica que hay una prueba guardada, no que la haya integrado o dado por buena.
 
 | Nivel | Qué significa | Detalles |
 |---|---|---:|
@@ -22,6 +22,14 @@
 [Mapa de recortes comparados](MAPA_MICROESCENA_COMPARADO.jpg) · [Plan de despiece completo](PLAN_DESPIECE_MINUCIOSO_CUENCO.md)
 
 ## Última evolución del dibujo
+
+**F1 · orientación cotejada, apoyo sin verificar.** El recorte anterior era del dedo pequeño (F5). En el extremo opuesto, el original deja ver una uña y un volumen parcialmente oculto; el montaje reduce esa zona a una punta lisa, sin separación ni apoyo propios bien definidos. No hay correspondencia anatómica inequívoca que permita fijar contorno y sombra del dedo gordo en el montaje. No se pintó ni se subió nota.
+
+[![Original y montaje: orientación del pie](PIE_ORIENTACION_COMPARATIVA.jpg)](PIE_ORIENTACION_COMPARATIVA.jpg)
+
+[Diagnóstico y siguiente prueba](PLAN_CINCO_DEDOS.md#orientacion-y-apoyo-f1) · [Código de la comparativa](cotejar_orientacion_pie.py).
+
+### Prueba anterior · dedo pequeño
 
 **F5 · dedo pequeño, antes rotulado como F1.** Se conserva el ensayo como evidencia de F5: la punta reconstruida todavía no se asienta bien sobre el cuero. Se mantiene el nombre histórico del archivo para no romper enlaces; el rótulo y el pie de la comparativa sí están corregidos.
 
@@ -77,7 +85,7 @@ Separación de luces y sombras antes de retocar la textura. El valle se lee algo
 
 ## Estado de trabajo y horarios
 
-**6 dic., 23:39 (Madrid).** Ensayo F5, guardado sin integración. **Siguiente tanda: lunes 7 dic., 00:10 (Madrid)**, cotejar la orientación del pie e identificar el dedo gordo real antes de pintar. PG1/PG2 se mantienen en cola y no se van a tratar a la vez.
+**7 dic., tanda de las 00:10 (Madrid).** Cotejo de orientación completado. **En pausa para pintar F1:** primero hay que fijar su silueta y su área de apoyo por separado, sin las máscaras antiguas. Gravilla y otros dedos en cola. Sin otra tanda programada en este bloque.
 
 **Domingo 6 de diciembre de 2026, 23:01 (hora peninsular).** Terminó la sexta tanda. No quedan inicios programados en esta serie; el estudio está en pausa.
 
@@ -184,7 +192,7 @@ En las fichas de abajo, «comparativa» señala la mejor evidencia disponible, n
 
 | ID | Detalle | Nota | Estado | Qué falta o qué conservar | Comparativa y selección |
 |---|---|---:|---|---|---|
-| F1 | Dedo gordo: forma, unión, uña | 1/4 | [ensayado sin promoción](PLAN_RECONSTRUCCION_DEDO.md#silueta-conjunta-f1f2-y-plano-de-apoyo--6-de-diciembre) · [A/B](DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg) | Volver a modelar los planos, no alargar la sombra ni adelantar la uña. | [Comparativa](DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg). Ninguna versión pasa. B retrae la punta, pero en conjunto ambos perfiles quedan lisos.  [Nueva prueba](DEDOS_PLANOS_DISTALES_COMPARATIVA.jpg): El reborde oscuro no reconstruye el apoyo. La comparativa antes rotulada F1 corresponde a F5 y no se usa como evidencia aquí. |
+| F1 | Dedo gordo: forma, unión, uña | 1/4 | [orientación cotejada](PLAN_CINCO_DEDOS.md#orientacion-y-apoyo-f1) | Delimitar silueta y apoyo antes del modelado tonal. | [Original y montaje](PIE_ORIENTACION_COMPARATIVA.jpg). El extremo candidato aún no tiene contorno ni apoyo propios verificables en el montaje; los mapas anteriores no validan F1. |
 | F2 | Segundo dedo: punta, unión, uña | 1/4 | [ensayado en pareja](DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg) | Ajustar el plano distal y fundir el giro hacia el tercer dedo sin un borde duro. | [Comparativa](DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg). Sin promoción. La diferencia de altura no se sostiene sin resolver la unión con el tercero.  [Nueva prueba](DEDOS_PLANOS_DISTALES_COMPARATIVA.jpg): El plano más corto sigue sin integrarse con F3. |
 | F3 | Tercer dedo: eje, pliegue, uña | 1/4 | [ensayado](PLAN_CINCO_DEDOS.md) | Conservar el eje oblicuo y dar a la uña un borde parcial y blando. | [Comparativa](CINCO_DEDOS_COMPARATIVA.jpg). Uña y eje más distinguibles en el recorte, sin aprobación del acabado. |
 | F4 | Cuarto dedo: proporción, unión, uña | 1/4 | [ensayado](PLAN_CINCO_DEDOS.md) | Acortar y estrechar frente al tercero sin ennegrecer el contacto. | [Comparativa](CINCO_DEDOS_COMPARATIVA.jpg). Sin variante aceptada; la parte anterior sigue lisa y poco diferenciada del tercero. |

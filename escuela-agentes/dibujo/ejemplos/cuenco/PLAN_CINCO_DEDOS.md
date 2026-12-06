@@ -49,3 +49,13 @@ Lección del cotejo: no obligar a los cinco puntos de apoyo a una diagonal de in
 [Original, antes y dos pruebas pintadas](DEDOS_ENCAJE_CUERO_COMPARATIVA.jpg) · [reproducción](prueba_encaje_dedos.py).
 
 Usar B como prueba de que se puede eliminar el borde doble sin dibujar otra línea de sombra. No usarlo como pie final: F3 y F4 todavía se funden en una serie de volúmenes parecidos; F5 no tiene suficiente solape; F1/F2 ganan contacto pero pierden el giro anatómico y textura del original. La mejora puntual del borde no eleva una nota de dedo completa. Próximo enfoque cuando se retome: pintar los valles desde los planos de flexión, con cinco formas distintas, y solo luego recuperar facetas y uñas. No insistir en variar solo anchuras de sombra.
+
+
+<a id="orientacion-y-apoyo-f1"></a>
+
+## Orientación y apoyo F1
+
+- [Lámina del 7 de diciembre](PIE_ORIENTACION_COMPARATIVA.jpg): original a la izquierda, montaje a la derecha; misma ventana de escena, pie y suela visibles, más ampliación local. El marcador 2 recoge el extremo F5 que señaló Víctor. El marcador 1 es el extremo candidato a F1, no una confirmación ni una máscara para pintar.
+- El original muestra en ese extremo una uña y un volumen que se solapa con el dedo contiguo. En el montaje se ve una cuña corta, sin uña ni una separación clara del canto. Las dos imágenes no permiten asignar con confianza la misma huella de contacto valiéndonos solo de esa cuña. La tira y el borde cosido sirven para situar el recorte, no para deducir automáticamente la anatomía.
+- Próxima prueba: aislar y trazar por separado en ambas imágenes el borde de la suela, la punta candidata y su unión con el segundo dedo. Si quedan delimitadas la huella y la frontera con la suela, probar primero una silueta neutra y contrastarla al tamaño de escena; solo entonces añadir sombra de contacto corta y el plano de la uña. Si la frontera sigue ambigua, no pintar.
+- Sin cambios en el montaje, la gravilla, los otros dedos ni el arte del libro. La nota F1 se mantiene en 1/4. Los rótulos F1–F5 históricos no validan la orientación.
