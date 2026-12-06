@@ -29,6 +29,12 @@
 
 [Procedimiento reproducible](prueba_trenzado_r2a.py).
 
+### Prueba adicional · lomo delantero de la manta (M2a)
+
+Separación de luces y sombras antes de retocar la textura. El valle se lee algo mejor de cerca, pero la caída todavía es demasiado uniforme. **2/4**, sin integración ni cambio de contraste global.
+
+[![Original, antes y masa de sombra ajustada](MANTA_M2A_MASAS_COMPARATIVA.jpg)](MANTA_M2A_MASAS_COMPARATIVA.jpg)
+
 ## Estado de trabajo y horarios
 
 **Domingo 6 de diciembre de 2026 (hora peninsular).** Trenzado ensayado desde las 17:45. El siguiente inicio programado, a las 18:15, corresponde al contraste del dibujo completo y no a la cuerda sola.
@@ -42,7 +48,7 @@
 
 Los focos de las últimas tres tandas son orientativos: se eligen según la evidencia de la anterior, sin elevar notas por calendario.
 
-**Aprendizaje externo:** [prueba de Resource2Skill y tutoriales de pintura](NOTA_PILOTO_RESOURCE2SKILL.md). Verificación local del flujo, sin extracción de vídeo.
+**Aprendizaje externo:** [prueba de Resource2Skill y tutoriales de pintura](NOTA_PILOTO_RESOURCE2SKILL.md). Incluye técnicas cotejadas en fuentes de los pintores y la prueba local de la manta; sin extracción de vídeo.
 
 ## Comparativos recientes y selecciones
 
@@ -52,6 +58,7 @@ Los focos de las últimas tres tandas son orientativos: se eligen según la evid
 | F1–F2 · unión de los dedos | [Dos perfiles conjuntos](DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg) · [geometría del surco](DEDO_GORDO_SURCO_GEOMETRIA_COMPARATIVA.jpg) · [anchuras de sombra](DEDO_GORDO_APOYO_LOCAL_COMPARATIVA.jpg) | Ninguna pasa en conjunto. B sirve para estudiar la retracción, no para el montaje. Se rota a otra parte. |
 | R2a · última prueba de cruces | [Original, control y A/B](CUERDA_R2A_TRENZADO_COMPARATIVA.jpg) · [código](prueba_trenzado_r2a.py) | B sirve como ensayo local; no pasa. La selección histórica del recorrido A y la nota no cambian. |
 | R2a/R2b · cuerda y nudo | [Cuerda y pie, A/B](CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg) · [ficha de evaluación](PLAN_CIERRE_CUERDA_Y_PIE.md) | A, preferida por Víctor como punto de partida. El nudo y el contraste aún no están aprobados. |
+| M2a · lomo delantero | [Original, control y variante](MANTA_M2A_MASAS_COMPARATIVA.jpg) · [método y dictamen](NOTA_PILOTO_RESOURCE2SKILL.md#prueba-m2a-lomo-delantero-de-la-manta) | B se conserva como ensayo; la caída no corresponde del todo. |
 | M1c/C3b/C4b · materiales | [Lana y madera](MANTA_Y_CUENCO_MATERIA_SEPIA_COMPARATIVA.jpg) · [extremos y grano](MANTA_PUNTAS_GRANO_COMPARATIVA.jpg) | Preservar la franja baja de manta. La veta interrumpida y la trama alta son ensayos; no se adoptan como acabado. |
 | IC · color | [Original, neutro y sepia](CUENCO_SEPIA_COMPARATIVA.jpg) · [montaje editable](CUENCO_MONTAJE_SEPIA.ora) | Sepia claro seleccionado como base cromática; **3/4**, sin que ello apruebe los demás detalles. |
 
@@ -90,7 +97,7 @@ En las fichas de abajo, «comparativa» señala la mejor evidencia disponible, n
 | M1a | Perfil alto y sucesión de puntas | 1/4 | [ensayado](PLAN_MANTA_PUNTAS_Y_GRANO.md) | Rehacer hombros desiguales; la punta sola no reproduce la cadena. | [Comparativa](MANTA_PUNTAS_GRANO_COMPARATIVA.jpg). La punta se conserva como estudio artístico. No equivale al perfil original de crestas encadenadas. |
 | M1b | Pliegue bajo la cuerda | 1/4 | [ensayado](PLAN_PLIEGUE_BAJO_CUERDA.md) | Dar continuidad y estrechar el giro; verificar los dos lados de la cuerda. | [Comparativa](MANTA_PLIEGUE_BAJO_CUERDA_COMPARATIVA.jpg). Continuidad bajo la cuerda ensayada; falta estrechar el giro y marcar la caída. |
 | M1c | Trama alta: giro y grano | 2/4 | [ensayado](PLAN_MATERIA_CUENCO_Y_MANTA.md) | Separar hilo y pelo fino; girar y comprimir los cruces con cada cara. | [Comparativa](MANTA_Y_CUENCO_MATERIA_SEPIA_COMPARATIVA.jpg). La prueba A conserva la zona baja; la trama alta aún queda demasiado uniforme. |
-| M2a | Lomo delantero y valle | 2/4 | [ensayado](PLAN_PLIEGUES_CENTRO.md) | Bajar el brillo sin perder el volumen; conservar la textura baja. | [Comparativa](MANTA_PLIEGUES_CENTRO_COMPARATIVA.jpg). Conservar la lectura del relieve como prueba y revisar su contraste. |
+| M2a | Lomo delantero y valle | 2/4 | [ensayado](PLAN_PLIEGUES_CENTRO.md) | Bajar el brillo sin perder el volumen; conservar la textura baja. | [Comparativa](MANTA_PLIEGUES_CENTRO_COMPARATIVA.jpg). Conservar la lectura del relieve como prueba. [Masas antes que trama](MANTA_M2A_MASAS_COMPARATIVA.jpg): el valle gana definición, pero sin cambio de nota. |
 | M2b | Flecos: raíces en el tejido | 1/4 | [ensayado](PLAN_FLECOS_MANTA.md) | Que algunos hilos del tejido continúen dentro del mechón. | [Comparativa](MANTA_FLECOS_DETALLE_COMPARATIVA.jpg). Se distinguen los cruces, pero no se adoptan: las raíces aún no nacen de la trama. |
 | M2c | Flecos: longitud, trenza y contacto | 2/4 | [ensayado](PLAN_FLECOS_MANTA.md) | Romper la separación uniforme entre grupos y cortar las sombras. | [Comparativa](MANTA_FLECOS_DETALLE_COMPARATIVA.jpg). Hebras largas y sombra cerca de la raíz, no puntas ennegrecidas; solo ensayo. |
 | M3a | Compresión y trama bajo la suela | 2/4 | [ensayado](PLAN_TRAMA_SUELA.md) | Separar aplastamiento, sombra corta e hilos apretados; no un rayado añadido. | [Comparativa](MANTA_TRAMA_SUELA_COMPARATIVA.jpg). El patrón irregular rompe la repetición, pero parece fibra suelta. Falta entrelazado. |
@@ -166,6 +173,11 @@ El detalle está dentro del tablero. Los estudios se pueden desplegar por zona; 
 
 <details open>
 <summary><strong>Manta: perfil, valles, trama, flecos y suela</strong></summary>
+
+**6 dic., M2a · valor antes de textura.** B oscurece un valle curvo dejando luz en la cresta, con alfa y resto de capas congelados. Cambian 17.931 píxeles de la zona local. El percentil 50 de luminancia de la ventana baja 5,2 puntos; el extremo claro apenas baja 1,1. Al reducir el grano, la caída queda más visible en el recorte, pero aún demasiado regular. **2/4**; prueba, no integración. No sustituye a la tanda de contraste de la escena completa.
+
+![Comparativa local y lectura a tamaño reducido](MANTA_M2A_MASAS_COMPARATIVA.jpg)
+
 
 [![Comparativa: Manta: perfil, valles, trama, flecos y suela](MANTA_PLIEGUE_BAJO_CUERDA_COMPARATIVA.jpg)](MANTA_PLIEGUE_BAJO_CUERDA_COMPARATIVA.jpg)
 

@@ -33,3 +33,16 @@ Resultado: reconoció dos entradas y marcó ambas `skipped`; cero extracciones. 
 2. Comparar a tamaño de página y en recorte. La forma debe leerse en miniatura incluso apagando la capa de grano. Examinar los valles y transiciones: el borde de apoyo no se difumina como el giro de la tela.
 3. Llevar la técnica a una segunda tela distinta. No guardar un patrón de picos ni asumir que reproduce la manta del ejemplo. Solo promover a la skill central si funciona en ambas y se puede repetir.
 4. Si se habilita un backend audiovisual sin coste, destilar primero un tramo corto de Nelson: minuto/fotograma, acción, finalidad, contraste entre estados, condiciones de uso y contraejemplo. Guardar reglas propias y enlaces; no incorporar vídeo, fotogramas ni transcripciones al repo.
+
+
+## Continuación sin Gemini: métodos de pintores y validación
+
+- [Thomas W. Schaller, *Shadows and Light*](https://www.thomaswschaller.com/workshop/29214/shadows-and-light): en acuarela transparente, la luminosidad máxima es la del papel reservado; los oscuros estructuran cómo se lee esa luz. Adaptación digital: fijar las zonas claras antes de pintar las sombras; no recuperar un pliegue a base de líneas blancas o de subir toda la capa.
+- [Joseph Zbukvic, declaración del artista](https://www.josephzbukvic.com/about-1/): valora el equilibrio de valores, diseño, color y ambiente. Lo uso como comprobación del conjunto: un recorte más contrastado no vale si acapara la mirada en la composición. La comprobación en miniatura es nuestra adaptación, no un procedimiento atribuido al pintor.
+- [Matthew White, demostración escrita](https://www.learntopaintwatercolor.com/blog/dappled-shadows-in-watercolor): organiza primero las luces y una forma de sombra conectada; añade los acentos después. Aplicado al relieve de lana como hipótesis, no como receta literal de follaje.
+
+### Prueba M2a: lomo delantero de la manta
+
+[Comparativa original / A / B con reducción de microdetalle](MANTA_M2A_MASAS_COMPARATIVA.jpg) · [Código](prueba_masas_m2a.py).
+
+B añade una masa tonal curvada y corta en la capa de tela; no modifica el grano, el alfa, el perímetro, el resto del dibujo ni el contraste global. En la ventana de medida, los percentiles de luminancia P10/P50/P90 pasan de 131,0/166,5/194,0 a 128,2/161,3/192,9. Se mantiene la cresta clara y mejora la distinción local del valle, pero la caída es demasiado uniforme en relación con el original, incluso al reducir el detalle. **Se conserva como ensayo, M2a sigue en 2/4.** La comprobación en una segunda tela queda pendiente antes de promover la técnica.
