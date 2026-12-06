@@ -98,3 +98,5 @@ Conseguir una recreación reconocible y fiel al original **en este estudio**, no
 **Registro por hoja:** referencia/recorte → observación → diferencia → hipótesis → ajuste único → antes/después → vecino → adoptar, revertir o pendiente. Este plan no declara que los detalles se hayan pintado ni aprobados. Se pintaron solo los cinco microensayos de dedos; la réplica restante sigue pendiente.
 
 [Tablero permanente de progreso](TABLERO_DE_PROGRESO.md). Después de la siguiente prueba, actualizar la fila cotejada, su evidencia y foco; no subir la nota sin superar su criterio visual.
+
+**Avisos de avance:** enviar solo un aviso breve con enlace al tablero cuando una mejora visual verificada, un criterio cerrado o una subida de nota queden guardados en GitHub. No enviar imágenes ni adelantos al chat. Las pruebas descartadas o las revisiones sin avance se anotan en el ejemplo, sin aviso.
