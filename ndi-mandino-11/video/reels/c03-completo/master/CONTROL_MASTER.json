@@ -1,0 +1,166 @@
+{
+  "capitulo": "Dos manos para un cesto",
+  "fuente_audio_sha256": "c2bad2c96402dc8e7a71b3c9aa8f864756b851d0b9d5414536b1c261ff66b17a",
+  "master_sha256": "2813af2cfda720e96046e048e206ffa7abf86fbf9364dfe63d7f7d22448ab540",
+  "bytes": 103864117,
+  "fotogramas": 17984,
+  "duracion_video": 749.3333333333334,
+  "ancho": 1080,
+  "alto": 1920,
+  "fps": 24,
+  "planos": 74,
+  "originales": 74,
+  "bloques": [
+    {
+      "block": 1,
+      "shots": 15,
+      "unique_sources": 15,
+      "video_frames": 3401,
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "seconds": 141.70833333333334,
+      "audio_s": 141.708,
+      "audio_lag_ms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audio_match": [
+        0.99997,
+        0.99998,
+        0.99997,
+        0.99999
+      ],
+      "first_frame": 0,
+      "last_frame_exclusive": 3401,
+      "decoded_without_errors": true
+    },
+    {
+      "block": 2,
+      "shots": 20,
+      "unique_sources": 20,
+      "video_frames": 4488,
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "seconds": 187.0,
+      "audio_s": 187.0,
+      "audio_lag_ms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audio_match": [
+        0.99998,
+        0.99998,
+        0.99998,
+        0.99998
+      ],
+      "first_frame": 3401,
+      "last_frame_exclusive": 7889,
+      "decoded_without_errors": true
+    },
+    {
+      "block": 3,
+      "shots": 27,
+      "unique_sources": 27,
+      "video_frames": 7058,
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "seconds": 294.0833333333333,
+      "audio_s": 294.083,
+      "audio_lag_ms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audio_match": [
+        0.99998,
+        0.99995,
+        0.99995,
+        0.99999
+      ],
+      "first_frame": 7889,
+      "last_frame_exclusive": 14947,
+      "decoded_without_errors": true
+    },
+    {
+      "block": 4,
+      "shots": 12,
+      "unique_sources": 12,
+      "video_frames": 3037,
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "seconds": 126.54166666666667,
+      "audio_s": 126.533,
+      "audio_lag_ms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audio_match": [
+        0.99996,
+        0.99996,
+        0.99998,
+        0.99999
+      ],
+      "first_frame": 14947,
+      "last_frame_exclusive": 17984,
+      "decoded_without_errors": true
+    }
+  ],
+  "cotejo_audio_continuo": [
+    {
+      "segundo": 26.4,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99997
+    },
+    {
+      "segundo": 126.8,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99998
+    },
+    {
+      "segundo": 204.7,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99998
+    },
+    {
+      "segundo": 257.9,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99997
+    },
+    {
+      "segundo": 336.4,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99998
+    },
+    {
+      "segundo": 475.4,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99997
+    },
+    {
+      "segundo": 549.1,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99998
+    },
+    {
+      "segundo": 631.1,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99997
+    },
+    {
+      "segundo": 734.2,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99999
+    }
+  ]
+}

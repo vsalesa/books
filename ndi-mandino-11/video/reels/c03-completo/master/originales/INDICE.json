@@ -1,0 +1,330 @@
+{
+  "lotes": [
+    {
+      "archivo": "laminas-01.zip",
+      "sha256": "9e222bd2fce4d69aa15cbc59396a8c7bf28e15218d7abcb52b65f524a40c9f15",
+      "fuentes": [
+        {
+          "archivo": "alba.png",
+          "sha256": "c5a138d49473473f727fd09d045068e4d93784e97771386b84bb70ab64bb3c64"
+        },
+        {
+          "archivo": "antes-que-panaderos.png",
+          "sha256": "f9bc03c1e6967c55e455653ae56146156a9caed7412a148d4665944d405bd8ef"
+        },
+        {
+          "archivo": "mula-manta.png",
+          "sha256": "0f073929179e5bc851d9d4a1d30efc8a8f57babf129d881b05dd5f1f5b16fe96"
+        },
+        {
+          "archivo": "daro-dobla.png",
+          "sha256": "a4fc4ea732df63f8388dede1fab7ea73e67a18831a220a601ab9b4b10a8180d6"
+        },
+        {
+          "archivo": "salma-almacen.png",
+          "sha256": "79fcf5ec23debe037f41c2f42c733a877332bcbe272daf2b34451791b2dbc641"
+        },
+        {
+          "archivo": "calle-primera-luz.png",
+          "sha256": "945ab8ee3bbb68cd9f2a85f29b4dbf92bd9f8e0c36834b1db5c671903b32059d"
+        },
+        {
+          "archivo": "daro-a-mi-lado.png",
+          "sha256": "6816b6ed47fddc3ff9a56da5eace9df6ed87b231e9b05e9b816ead1eb9745f58"
+        },
+        {
+          "archivo": "se-pone-a-su-lado.png",
+          "sha256": "aae258c17853a642457f6819c028624855246b4fe6be789488c606431915f6ce"
+        },
+        {
+          "archivo": "cuerda-cinto.png",
+          "sha256": "963ffcbfc1b28885a3b2e54663a13de9222f5bc3d2b3dca74c9a826983ce4232"
+        },
+        {
+          "archivo": "salma-cierra.png",
+          "sha256": "479dd294cafc1dc8c45ab07ba56ccc17bc959446ef2eb2f237f3da0716f38fab"
+        },
+        {
+          "archivo": "primer-paso.png",
+          "sha256": "8dfcd4790bf251a13b4454af8952a07fa0c567f44ef3de2567ee0761d490c6e9"
+        },
+        {
+          "archivo": "recodo-de-redes.png",
+          "sha256": "34a6faa5b3bf4a34cc4b13702a8b7d84e33ac8a6948d8588077b3a5fc51b428f"
+        },
+        {
+          "archivo": "elian-se-vuelve.png",
+          "sha256": "c57b4572f80e6f5cccaf63c25ae22752ce931432e60052271c930216a19cdf18"
+        },
+        {
+          "archivo": "mara-asa-suelta.png",
+          "sha256": "ccda5df295d4982304ee085444841c6db9e99141d039eec8e28fa1a233be5ab2"
+        },
+        {
+          "archivo": "daro-sigue.png",
+          "sha256": "cfb6bf0df5cea9774b9c2184dd9e48e6f9d1d3b277e2a4a4088721d1ce84216f"
+        },
+        {
+          "archivo": "mara-recoge.png",
+          "sha256": "aebd670196d49bece4eb9afb4b935fbd64bb164f5fdaa83e0d3d849dddbe3970"
+        },
+        {
+          "archivo": "alza-y-cae.png",
+          "sha256": "68b6e6ed1d730dfba5e27c8185fc178031aae691a717103f0f96c8d48f961d2f"
+        },
+        {
+          "archivo": "mula-se-adelanta.png",
+          "sha256": "501609977db642a0e291a32dfdb257e249b3a99130c799e80d2729b780ca1dec"
+        },
+        {
+          "archivo": "pa\u00f1o-polvo.png",
+          "sha256": "277626d87f9ee2e8f29bf71cd69d11d408ed6a21f3fb6bd7e5cb71c454bcda55"
+        }
+      ]
+    },
+    {
+      "archivo": "laminas-02.zip",
+      "sha256": "2992b35b2dd16acedda3ca3328a7e628963716f1daeaa2e566726d14a37af8dc",
+      "fuentes": [
+        {
+          "archivo": "elian-se-resiste.png",
+          "sha256": "8a415155da0af91ca017c8c06de77e6a4f4ebfbb1406f680b0225c2bef158d2c"
+        },
+        {
+          "archivo": "pa\u00f1o-en-dientes.png",
+          "sha256": "6061940754583e703699de4d372ddcd878298cce5cfbe0d6f0b603dbfd0551d7"
+        },
+        {
+          "archivo": "cruza-de-vuelta.png",
+          "sha256": "40cd7946cf8237274ff35e60de2e764deb089885310ee7398450835fdf5449fa"
+        },
+        {
+          "archivo": "cuerda-no-alcanza.png",
+          "sha256": "b09079a146c63d018cb091fa5064d15fd49941528e1bf4bc92b0470112816e47"
+        },
+        {
+          "archivo": "vara-que-cede.png",
+          "sha256": "a83843bdeacc198a1c41a41f23532c5c50389e2b73f0e5e451e9be171c399d8d"
+        },
+        {
+          "archivo": "hueco-en-el-borde.png",
+          "sha256": "5be2147f5a67f8341a3ad451446437ae7cd9c3b9d668190f93c9ed36ee1e6917"
+        },
+        {
+          "archivo": "nudo-menudo.png",
+          "sha256": "ddcfbbc277c63c056321b021823e0c7428283a48539e69f56dc8ef13b64f7a48"
+        },
+        {
+          "archivo": "prueba-de-peso.png",
+          "sha256": "60d83b602b42f3d807c80ecbf25f6a178a71f11cd2fa43b08890cd4fbc76e8ab"
+        },
+        {
+          "archivo": "sin-daro.png",
+          "sha256": "65b592e7ec6aba697d57715647ecb777f0c888a01cb00c7d3726dd1bdc8728ff"
+        },
+        {
+          "archivo": "devuelve-el-pano.png",
+          "sha256": "00598a96fb0d9f5e2e796a88cde83d21f627e2871f94812607291d3ed24465c9"
+        },
+        {
+          "archivo": "tablilla-plana.png",
+          "sha256": "48cbbae71ed7ba5005c9d26958de30784a89ebccdbac00cdbee1f2d1f944759e"
+        },
+        {
+          "archivo": "salma-en-los-hornos.png",
+          "sha256": "07201b218ce182452e412ed3926676d32874774a341b3df99d89f03a0f1e9ab6"
+        },
+        {
+          "archivo": "bulto-del-molino.png",
+          "sha256": "7a1124bd1e167f32d7d209fb7ed87151f82369324eab60ad737a12072ac728b5"
+        },
+        {
+          "archivo": "ajusta-costal.png",
+          "sha256": "d081f0ef18d28cbd7404bad05df6d127a23b39ce02d1471a2f67199f6894591c"
+        },
+        {
+          "archivo": "de-nuevo-en-el-brazo.png",
+          "sha256": "292d0e7edca2393d6fb639e749b2928395d446c063ffa71d8466c38df64c7b7b"
+        },
+        {
+          "archivo": "no-se-cuela.png",
+          "sha256": "0f8b646fd438bdcf86975fecb6a2a220a697cbcc706923a0f093505abbd8581c"
+        },
+        {
+          "archivo": "carro-ocupa.png",
+          "sha256": "a7ba17e8c73dc799cac167915a557bb8d824db4a6b0ab1746d583601003e5baa"
+        },
+        {
+          "archivo": "rueda-casi.png",
+          "sha256": "4b76feddd40b71059411406b4fc4cf307b2681f89dcb3365757ef30ef9ac5429"
+        }
+      ]
+    },
+    {
+      "archivo": "laminas-03.zip",
+      "sha256": "cd14371f250f510727ac58d9e3bea3896255056a22d63ad84df0cd6380d234d1",
+      "fuentes": [
+        {
+          "archivo": "daro-antes-del-cruce.png",
+          "sha256": "10bb8cb7b8c5480ce03bb0b43fd1bd0f5dcb7c54b0651384096b7c06a6889e2a"
+        },
+        {
+          "archivo": "desvio-estrecho.png",
+          "sha256": "c27024b0e835634f8e240d26b843af3b64ecdf14997ab0b4c8b2844e91ac001f"
+        },
+        {
+          "archivo": "carrera-recuerdo.png",
+          "sha256": "a3cdd25ac3bc756ec927660e631431deded465cf9564dddc74f9b1f61511fb58"
+        },
+        {
+          "archivo": "ah-escalones.png",
+          "sha256": "224ad7b586428e6573f08f4cf44d0b01711ab8a6a6c8bc364cf83cb72255ee43"
+        },
+        {
+          "archivo": "hilo-de-agua.png",
+          "sha256": "0b3409e52773e46a4b206b656539077fcd4dbd4da531dc15e07b9e8587497e94"
+        },
+        {
+          "archivo": "pie-y-cantaro.png",
+          "sha256": "ac37b9a7e1601eea6896d402e8906f4c6347e5967e0044e7098a41278272a3bb"
+        },
+        {
+          "archivo": "dos-bloqueados.png",
+          "sha256": "7e9a9b90603b6f540365cd5444ddf62853e96733dab7f1a8462d2d87c7ef3253"
+        },
+        {
+          "archivo": "brazo-a-salma.png",
+          "sha256": "ae4592ec8603726cc486ec47045aef5fcb7ebec6934598264d2fdbf5d352d48c"
+        },
+        {
+          "archivo": "marca-golpea.png",
+          "sha256": "9e708bfdf838b964a7c30f1f2146184240c6157fc8a8170506d9eac8766c6aaa"
+        },
+        {
+          "archivo": "acorta-el-hilo.png",
+          "sha256": "3a739f313d0c1b23d89d9fa162f40708b975c32e4ece1bb586420c818642d4a1"
+        },
+        {
+          "archivo": "pregunta-salma.png",
+          "sha256": "de381c3f78255d3004cc9ef06e929af324073500730870df9f4cbf07632c4f61"
+        },
+        {
+          "archivo": "raya-de-contacto.png",
+          "sha256": "70d44b9d8e43dd7b8d3fb2eb499e7be04cb74caef0988f659d8bf785af9318e7"
+        },
+        {
+          "archivo": "mara-en-el-pilon.png",
+          "sha256": "ba41752e641c13d5cfa44c4c54571ac853dd5e6da531cd24838760b40533b833"
+        },
+        {
+          "archivo": "vara-no-rueda.png",
+          "sha256": "23ca5231139fc22d0b6f82168b4141489537b8cda12a38d533670125f6bc53d2"
+        },
+        {
+          "archivo": "por-debajo-vara.png",
+          "sha256": "4d4bd16d8f0733c147578f66971bf2d45ffd6ad5fe9e70dbd994bc1302ebb9e1"
+        },
+        {
+          "archivo": "pide-mover-jarra.png",
+          "sha256": "ed34298c4c7e996f8e4703fb993c9eb31ad688d016e87ab7668cd951dc17faeb"
+        },
+        {
+          "archivo": "arrastra-el-cantaro.png",
+          "sha256": "9aa8afb67a0aa0d0914323c6d944904019f6fcfd28efd0ae641f964173812fb5"
+        },
+        {
+          "archivo": "aviso-de-mara.png",
+          "sha256": "acc0e11483c0e2252744824723b4862ad13665e21be7429ad82b25ba0a008403"
+        }
+      ]
+    },
+    {
+      "archivo": "laminas-04.zip",
+      "sha256": "163a2ce08d3ae4856674317fbb974647cedb7a3d4ec0cf1736c2820a8a304731",
+      "fuentes": [
+        {
+          "archivo": "carro-marcha-atras.png",
+          "sha256": "5e5c9e45b9afd9907ef60e91ab2b14233d918b231c5ea753eac7df4296329acc"
+        },
+        {
+          "archivo": "pasa-sin-rozar.png",
+          "sha256": "cd6be0f014076df8913d83b7d5ba4e9b35db38a3cfc1ed5ae7d906e389d8d2ca"
+        },
+        {
+          "archivo": "ultimo-escalon.png",
+          "sha256": "e7449d762313f1b8e1c9430f66aaf761c07218fe760444833f1771597f042655"
+        },
+        {
+          "archivo": "jarra-por-jarra.png",
+          "sha256": "775b3bf7edc69ceaa374fab216ffede3d11255249d856dcdb0efa98180b716f9"
+        },
+        {
+          "archivo": "devuelve-cesto.png",
+          "sha256": "c0a53352cea04fc1d676b0125fe1db89241b83feca69b31638644b74e84a45ac"
+        },
+        {
+          "archivo": "llama-a-la-mujer.png",
+          "sha256": "d6fcb007d8225621ba69419455908a05fb0e7743c80e04df7201a52e2fbfcf4c"
+        },
+        {
+          "archivo": "mujer-cruza.png",
+          "sha256": "8d9f485d2d69008d04aebb261da6ea0c468059b0dd1e7d0dbc11612a65a616ab"
+        },
+        {
+          "archivo": "ultimas-casas.png",
+          "sha256": "987e27a6362f16933062e044f08da54b543cb22d6b52734ef7464382267e4c96"
+        },
+        {
+          "archivo": "higuera-vencida.png",
+          "sha256": "4c6acf059e8897c6c20327488d0aa76dd6bc97cc54bb5ce6d699a4f56aabdc42"
+        },
+        {
+          "archivo": "mapa-de-antes.png",
+          "sha256": "c55549ac60e6cf3c5046705993f9c092a00e8ebb82932c49c17e98060a2ff4b9"
+        },
+        {
+          "archivo": "montanas-lejos.png",
+          "sha256": "27e2a0820aaa393f40069248ea0d14ec64aeeb211cc7fe8aebf5657358af3255"
+        },
+        {
+          "archivo": "mula-a-la-mata.png",
+          "sha256": "5cee80e5437949a007af3811e5566ab64ba5cfb7e88d1e2fb20478d60e08ad31"
+        },
+        {
+          "archivo": "suelta-la-rama.png",
+          "sha256": "b55228d4624bf2199d3a632bbe12e9a3600183ad440d8292ffc5c890684dbca2"
+        },
+        {
+          "archivo": "broma-del-bocado.png",
+          "sha256": "b83a85d7db7483f34bdf929f4af87f9fa0461e94c7835b439c33419e2b316ec8"
+        },
+        {
+          "archivo": "guarda-mapa.png",
+          "sha256": "b3e28d86c062a6c8621a5b165f437e578cdde0ac4da0f66415caaa8f36a349c7"
+        },
+        {
+          "archivo": "toque-en-brazo.png",
+          "sha256": "4ec35cb88d2bd0230b7348e96317fba12639eacf5ba22ce729ec5c361e123814"
+        },
+        {
+          "archivo": "vuelta-al-puerto.png",
+          "sha256": "818f9c57fa9ad8f1d643b85c381e8ed0f0cdcd08c91f82edf909abc642877240"
+        },
+        {
+          "archivo": "dos-jarras-arriba.png",
+          "sha256": "6e799b19fcd1a487d2a0d6ae39848256d36cbde393b2aa3aa47c319b9b59b06c"
+        }
+      ]
+    },
+    {
+      "archivo": "laminas-05.zip",
+      "sha256": "474f3cabc7c4f6c056e0d77986690ae683510f2c44d8624adc95d8875bb9174b",
+      "fuentes": [
+        {
+          "archivo": "asa-ultimo-instante.png",
+          "sha256": "600e7233fe93bbb9875f3c679c9dfde85dbf122ba4d3ff55d5fb4cdead3a5f6f"
+        }
+      ]
+    }
+  ]
+}

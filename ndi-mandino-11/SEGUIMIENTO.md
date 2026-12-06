@@ -1,3 +1,9 @@
+## C03 · vídeo completo de «Dos manos para un cesto»
+
+- [Máster reproducible, Blender y control](video/reels/c03-completo/master/README.md). 12:29, 1080 × 1920, 24 fps, 74 originales distintos, subtítulos y la pista H continua de Santa. Cuatro bloques y exportación completa decodificados; nueve comprobaciones de sincronía sin desfase detectable.
+- [MP4 ligero](video/reels/c03-completo/C03_REEL_COMPLETO_DESCARGA.mp4) para móvil. [GitHub Actions](https://github.com/vsalesa/books/actions/workflows/exportar-c03-master.yml) respalda el HD. Revisados el gesto de Mara con el paño y el nudo, la geometría del carro en el pilón y el cierre con una sola asa contra el cielo.
+- Siguiente: C04 «El camino roto», edición sonora de 16:03. Cinco bloques, preparando guion y arte. No cambian el manuscrito, el PDF ni las pistas del audiolibro.
+
 ## C02 · vídeo completo de «Las marcas del taller»
 
 - [Máster reproducible, Blender y control](video/reels/c02-completo/master/README.md). 22:39, 1080 × 1920, 24 fps, 128 originales distintos, subtítulos y la pista H continua de Santa. Cuatro bloques y exportación completa decodificados; nueve comprobaciones de sincronía sin desfase detectable.
