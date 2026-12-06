@@ -17,17 +17,17 @@
 
 **42 detalles registrados · 1 con correspondencia suficiente · 40 necesitan trabajo · 1 por puntuar.** No saco una nota media: el sepia no compensa un dedo que no apoya o una boca de cuenco mal resuelta.
 
-**En foco:** cotejo de las luces de las dos piedras. B reduce el casquete de brillos repetidos, pero no separa todavía las caras como el original. P1b/P2a siguen en 2/4. Serie de cuatro tandas terminada.
+**En foco:** vuelta a la geometría del pie. Ya están separados y cotejados los cinco apoyos; falta pintarlos sobre el cuero sin crear rebordes. Las notas no cambian.
 
 [Mapa de recortes comparados](MAPA_MICROESCENA_COMPARADO.jpg) · [Plan de despiece completo](PLAN_DESPIECE_MINUCIOSO_CUENCO.md)
 
 ## Última evolución del dibujo
 
-**Piedras · luces sin repetición regular.** Se probó relocalizar luces en caras asimétricas sin mover piedras ni apoyos. B se retiene como recorte de trabajo, no como acabado integrado. P1b/P2a **2/4**.
+**Dedos · cinco ejes y puntos de apoyo.** El nuevo mapa compara la curva de apoyo del original con el estudio y dos construcciones. Es una guía para repintar el pie, no una versión pintada del montaje.
 
-[![Original, antes y variantes de las luces de las piedras](PIEDRAS_CLAROS_ORGANICOS_COMPARATIVA.jpg)](PIEDRAS_CLAROS_ORGANICOS_COMPARATIVA.jpg)
+[![Original, antes y dos mapas de apoyo](DEDOS_MAPA_APOYOS_COMPARATIVA.jpg)](DEDOS_MAPA_APOYOS_COMPARATIVA.jpg)
 
-[Procedimiento reproducible](prueba_claros_piedras.py) · [Prueba de los dedos](DEDOS_PLANOS_DISTALES_COMPARATIVA.jpg) · [Contraste global](CONTRASTE_GLOBAL_CUENCO_COMPARATIVA.jpg).
+[Diagnóstico y próxima prueba](PLAN_CINCO_DEDOS.md#mapa-de-apoyos-f1f5) · [Código](mapa_apoyos_dedos.py) · [Luces de las piedras](PIEDRAS_CLAROS_ORGANICOS_COMPARATIVA.jpg).
 
 ### Prueba adicional · lomo delantero de la manta (M2a)
 
@@ -37,7 +37,7 @@ Separación de luces y sombras antes de retocar la textura. El valle se lee algo
 
 ## Estado de trabajo y horarios
 
-**Domingo 6 de diciembre de 2026, 19:15 (hora peninsular).** Terminó la prueba de piedras y la serie de cuatro tandas. El estudio queda en pausa, sin otra tanda de dibujo programada en esta serie. Pendientes: lectura de las caras minerales y geometría del apoyo de los dedos.
+**Domingo 6 de diciembre de 2026, 20:10 (hora peninsular).** Trabajo directo 20:10–20:10: mapa de apoyos del pie guardado. Seis nuevas tandas verificadas entre 20:30 y 23:00.
 
 | Día | Hora peninsular | Prioridad prevista | Estado al corte |
 |---|---:|---|---|
@@ -48,12 +48,25 @@ Separación de luces y sombras antes de retocar la textura. El valle se lee algo
 
 Las cuatro tandas quedan documentadas. La mejora tonal del conjunto no eleva por sí sola la nota de un detalle.
 
+| Domingo 6 dic. 2026 | Inicio peninsular | Frente previsto | Estado al corte |
+|---|---:|---|---|
+| 6 dic. | 20:30 | Pie: reconstruir cómo apoyan los cinco dedos sobre el cuero. | Programada |
+| 6 dic. | 21:00 | Piedra delantera: modelar caras antes de brillos/grano. | Programada |
+| 6 dic. | 21:30 | Cuenco: perfil del labio y apoyo. | Programada |
+| 6 dic. | 22:00 | Manta: pliegue o trama alta según la comprobación. | Programada |
+| 6 dic. | 22:30 | Cuerda: separar cabos volumétricos, sin estampado repetido. | Programada |
+| 6 dic. | 23:00 | Cotejar e integrar solo cambios que pasen; si no, continuar un frente pendiente. | Programada |
+
+Los horarios son inicios previstos, no trabajo continuo entre tandas ni garantía de cambio de nota.
+
+
 **Aprendizaje externo:** [prueba de Resource2Skill y tutoriales de pintura](NOTA_PILOTO_RESOURCE2SKILL.md). Incluye técnicas cotejadas en fuentes de los pintores y la prueba local de la manta; sin extracción de vídeo.
 
 ## Comparativos recientes y selecciones
 
 | Frente | Comparativos | Selección o descarte |
 |---|---|---|
+| F1–F5 · geometría de apoyos | [Original, control y máscaras A/B](DEDOS_MAPA_APOYOS_COMPARATIVA.jpg) · [criterio de aceptación](PLAN_CINCO_DEDOS.md#mapa-de-apoyos-f1f5) | Usar B como primera guía de encaje y A como control. Todavía no es un cambio al pie pintado. |
 | P1b/P2a · luces de piedras | [Original, control y A/B](PIEDRAS_CLAROS_ORGANICOS_COMPARATIVA.jpg) · [código](prueba_claros_piedras.py) | B reduce el casquete repetitivo, pero no acredita todavía los tres planos. No se integra. |
 | Conjunto · contraste global | [Original, control y A/B](CONTRASTE_GLOBAL_CUENCO_COMPARATIVA.jpg) · [mediciones](contraste.json) | A reduce el rango un 6,8 % y deja visibles los apoyos. B se descarta para esta pasada. |
 | C2a · canto | [Cuenco, original y A/B](CUENCO_CANTO_C2A_COMPARATIVA.jpg) · [diagnóstico](PLAN_CANTO_C2A.md) | Se descarta el doble filo inicial. A y B hacen visible la cara frontal; ninguna queda seleccionada para integrar mientras no pase el espesor. |
@@ -211,6 +224,11 @@ El detalle está dentro del tablero. Los estudios se pueden desplegar por zona; 
 
 <details open>
 <summary><strong>Pie y sandalia: cinco dedos, empeine, tiras, suela y lazo</strong></summary>
+
+**6 dic., F1–F5 · mapa de apoyos.** Se colocaron cinco anclas sobre el original y el estudio, y se dibujaron cinco perfiles distintos con dos longitudes de punta para permitir una prueba de encaje. En el original la curva de apoyos se va aplanando al llegar a F2/F1. En el estudio baja casi en diagonal hasta el último dedo. B reduce la proyección distal sin cambiar las raíces; se usa como guía. Las líneas de colores son diagnósticas, no se incorporan al dibujo.
+
+![Geometría de los apoyos, original y variantes](DEDOS_MAPA_APOYOS_COMPARATIVA.jpg)
+
 
 **6 dic., F1–F5 · planos y apoyo.** Se cotejaron los cinco dedos; se pintaron F1, F2 y F5 por tener el reborde o el solape más discordantes. A modela solo los planos distales. B añade uñas de borde incompleto, señales cortas de flexión y retracción de F1/F2. Cambian 1.232 píxeles en A y 1.431 en B, comprobados dentro del área de las puntas. No se toca el empeine, las bandas, el canto cosido ni el resto del dibujo.
 

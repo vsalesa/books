@@ -32,3 +32,10 @@ Referencia a la izquierda; el nuevo ensayo se compara con el montaje sepia sin a
 | F5 | Asoma alto por detrás de F4; la uña ocupa poco y no necesita un contorno cerrado. | B ensaya un bisel parcial, pero no recupera el suficiente solape. |
 
 **Resultado:** B no se integra. La pérdida de correspondencia viene del eje común de la fila y del apoyo de cada punta, no solo del valor de las sombras. En el siguiente enfoque aislar primero las siluetas y la superficie que las recibe; si un borde reconstruido parece una junta horizontal añadida, rechazarlo en vez de oscurecerlo.
+
+
+## Mapa de apoyos F1–F5
+
+[Original, control y máscaras](DEDOS_MAPA_APOYOS_COMPARATIVA.jpg) · [reproducción](mapa_apoyos_dedos.py). El original se usa solo como referencia visible. El panel A prueba ejes distintos con los apoyos inferiores más desplegados; B retrae cada extremo por separado y conserva su raíz.
+
+Lección del cotejo: no obligar a los cinco puntos de apoyo a una diagonal de inclinación constante. La cadencia observada aproxima la altura de F1 y F2 mientras F3–F5 retroceden de manera desigual. B se usa como guía de trabajo, no como ejecución aprobada. Antes de uñas y grano, ocultar los contornos diagnósticos y exigir que se vea el talud de cada dedo entrando en el plano del cuero sin contorno doble; comprobar en recorte y en el conjunto. Si no pasa, no añadir contraste para disimularlo.
