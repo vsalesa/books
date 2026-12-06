@@ -2,6 +2,8 @@
 
 Lee solo la ruta necesaria. Esta ficha no presupone que el agente tenga programas instalados, tableta ni generador. **Comprobado** significa que hay un artefacto reconstruible en el repositorio; **punto de partida** es una propuesta para probar en el lienzo nuevo, no un preset certificado. No ejecutar instalaciones, servicios externos ni ediciones del libro sin autorización aplicable. Trabajar con referencias visuales autorizadas sin reutilizar sus píxeles en el dibujo.
 
+Para comandos, presets, presión y evidencia por editor, consulta [Krita y GIMP: ejecución, presets y control de presión](EDITORES_Y_PRESION.md).
+
 ## 1. Selección de herramienta y entregables
 
 | Tarea | Primera opción | Comprobación antes de usarla | Salida |

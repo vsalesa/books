@@ -1,0 +1,78 @@
+---
+name: observational-illustration
+description: "Create a new illustration from visual references, or study a reference through observation, with reproducible drawing, color, and quality checks."
+---
+
+# Observational illustration
+
+This is progressive scaffolding, not model training. The starting package is **a brief for a new scene, authorized visual references, and a pinned revision of this skill**. No previous chat or worked example is needed. Distinguish an observation study from a new illustration. Never trace, import or transfer reference pixels into the artwork. Only recreate a composition when explicitly commissioned as a study. Do not replace approved art.
+
+## Brief and plan
+
+1. Record the action, focus, required traits, output, tools, and cost limits. Assign each reference a job: identity/age, framing, material, light, palette or texture. Say what to retain and what not to carry over. Separate observed facts from hypotheses about production.
+2. Check that you can inspect inputs, make and inspect an image, and export it. If not, name the missing capability; an outline, prompt or unopened file is not a verified illustration. Consult [Krita and GIMP recipes](EDITORS.en.md) for executable commands and pressure checks.
+3. Establish common frame, viewpoint, relative scale, negative spaces, ground, light and depth from a thumbnail. Record rules as `id · observation · action · test · scope · status` (hypothesis/verified here/transferred). Write a short dependency plan; block in structure, isolate elements, then integrate them on the same canvas and verify their relationships. Measurements from one view are not universal.
+
+## Tools and parameters
+
+| Route | Use it for | Check and deliver |
+|---|---|---|
+| Krita | Layered graphite/wash, masking, local edits. | Test hard/soft edges and, if used, tablet input. Save KRA and flat PNG. |
+| GIMP | Paint, composite, mask, automate native brushes via GIMP 3 / Python-Fu. | Toggle masks and reopen XCF. Record whether pressure was physical, emulated or absent. |
+| Python, Pillow, NumPy; SciPy if required | Seeded marks, geometry, masks, comparisons without a display. | Fix seeds per layer, record dependencies, output RGBA layers and flat PNG. Supersampling 3× is a study setting, not a requirement. |
+| Authorized image generator | New art or bounded edits when the brief allows, not a freehand test. | Record actual exposed controls and outputs. No external upload of private references without authorization. |
+
+Set dimensions from destination. A5 without bleed at 300 ppi is about 1748 × 2480 px; follow the printer for bleed/profile. Starting diameters below use a 1000 px short edge; multiply by actual short edge/1000. These are calibration ranges, not certified presets.
+
+| Mark | Diameter | Opacity | Flow if supported |
+|---|---:|---:|---:|
+| Construction graphite | 1–3 px | 30–55% | 25–45% |
+| Detail graphite | 1–4 px | 35–70% | 25–55% |
+| Graphite shading | 5–22 px | 20–45% | 15–35% |
+| Wash | 25–100 px | 15–40% | 10–30% |
+| Contact/accent | 2–9 px | 35–70% | 30–60% |
+
+Calibrate fine/medium/wide marks, hard/lost edges, and single/repeated wash passes. If a brush lacks flow, do not equate it with hardness. Change one parameter, compare, then combine only when each effect is understood. Structure layers: paper, surroundings, projected/contact shadows, element masses, clipped form shadows, color/light, textures, accents and hidden guides. At an overlap, mask the shadow on the receiving surface and obey actual depth. Preserve native editable files even when exchanging OpenRaster. Reopen to check which layers/masks survived. For code, fix origin and seeds, and compare the affected RGBA region before and after without JPEG recompression.
+
+## Shape and fine detail
+
+Use **structure → form and shadows → joins → microdetail**. For a sandaled foot first read the leg axis, ankle, heel, forefoot and sole plane in silhouette. Next shade the calf/ankle on a distinct layer, then model the foot, toe overlap and visible nails. Follow each strap to its junction, checking overlap, seam thickness, and skin contact. Separate form shadows on leg/foot, leather contact, and sole/ground contact. For an unfamiliar subject use the same causal order: geometry, weight/light, material, and only then the kind of small mark or join that matters for that subject. Do not invent visible lines for hidden parts. At output size details must support, not obscure, the gesture.
+
+## Color at full detail
+
+- Assign dominant, supporting and focal-accent colors. Start with about 3–5 useful families plus paper/neutrals; do not make that a quota. Distinguish persistent identity/material colors from changes caused by lighting.
+- Compare value and color thumbnails: if a required edge disappears in gray, change local value or edge treatment; then check hue, temperature and saturation separately in color.
+- For each important material save swatches: local color, light, midtone, shadow, bounce and deepest contact where visible. Set the actual light/ambient temperature first; do not assume warm light always implies cool shadows. Compare how skin, wood, pottery, leather and cloth differ in value, hue, edge and finish.
+- Change one dimension at a time: value for lost separation, saturation for distracting areas, hue/temperature for inconsistent lighting. Use subtle shifts and reflected hues at turns; do not coat the image with a uniform tint. Inspect bleed, halos, posterization, highlight roll-off and grain at 100%; at output size they should support volume.
+- Reopen the final file. Embed sRGB for screen where supported; for print, convert only a copy using the specified profile and keep the master. If print reproduction is untested, say so. Test transparent outputs against light and dark backgrounds.
+
+## Diagnose and validate
+
+Write 2–4 scene-specific risks and an observable pass condition before polishing. Work down the causal order: composition → geometry → light/contact/occlusion → material/color → microdetail. Preserve the baseline; toggle the adjustment and compare with both source and previous attempt. Change one cause per iteration. If it gets worse elsewhere, revert or freeze other layers and retest. Check the region closely **and** the whole scene. A layer pass does not approve the element, composition or transfer.
+
+| Failure | First change | Pass test |
+|---|---|---|
+| Action unreadable | Simplify silhouette and space around the gesture. | Thumbnail reads without explanation. |
+| Element deforms in montage | Check projection/anchors/scale, then rebuild dependent shadows. | Grounding and relative sizes agree. |
+| Object floats | Remove inherited shadow; place narrow contact where it bears weight and softer cast shadow separately. | Toggling shadow changes weight, not shape. |
+| Grain looks stamped | Break repetition; orient marks around the form. | Volume survives in thumbnail, material reads at 100%. |
+| Secondary color competes | Reduce its local saturation or contrast. | Focus reads in color and gray. |
+| Skin or shadow looks muddy | Compare equal-value swatches; isolate temperature/saturation. | Materials separate with common light and no added outline. |
+| Junction looks pasted on | Fix overlap, anchor, thickness, then occlusion. | Trace the form through the joint without guessing. |
+
+Deliver final image, editable or reproducible recipe, a before/after, and a crop at 100% of the main risk. Compare thumbnail, output size and 100%; reopen the delivered image. Record `risk + location · evidence · intended cause · tool/layer and before→after setting · local test · global test · decision`. Preserve canonical paths through Git; consolidate rules only after passing at the stated scope.
+
+## Transfer test and copy-ready prompt
+
+Víctor chooses an **unseen scene**. Start a fresh session with this pinned skill and its editor reference only. Do not give the new agent the bowl study, scripts/case assets, previous chats, or a finished answer. If the run consults a worked example, label it assisted. Editors and formats are not capability guarantees.
+
+> Draw a new illustration of **[scene, action, focus]**. Follow **[link to pinned SKILL.en.md]**. Use **[reference A and role; B and role; C if needed]** and preserve **[non-negotiable traits]**. Output and limits: **[format, allowed tools and cost]**. Do not trace, copy pixels or reproduce the reference composition. Extract observable rules, block in shapes/light/contact, draw and revise, then deliver the checked image with editable or reproducible material, before/after, and any unverified issues. Assess the work at thumbnail, output size and 100%; if using color, compare grayscale and final color too.
+
+Review the image before reading its author's self-evaluation. Rate **composition/action, shape/scale, light/contact, materials/finish, and selective fidelity/originality** as 0 (breaking), 1 (visible defect), or 2 (resolved), citing a region for each mark. Proposed threshold: no zero, at least 8/10, and 2 in composition, form and light. The director decides acceptance; reproducibility is rated separately. A pass establishes transfer only for that agent/tool/task. Repeat with another compatible agent and another scene to extend the claim. If a run fails, restore only the smallest missing support or correct the first failing rule. To attribute improvement to the skill, where practical compare matched fresh sessions with and without it, same references/tools and concealed condition during rating. **No independent transfer test has passed yet.**
+
+## Optional practice case, not an exam input
+
+[Reference](../../../../ndi-mandino-11/ilustraciones/C08_CUENCO_PRUEBA_V1.png) · [rejected full recreation](../../ESCUELA_DIBUJO_CUENCO_COMPLETO.jpg). The bowl was accepted in isolation for volume/support; the braided rope is the director's strongest isolated element. The leg/foot is still open: verify slant and form, then independent calf/ankle shadows, foot/toes, and sandal joins before integration. Maintain a common 1320 × 646 frame. Check shoe width vs. bowl width, rope diameter vs. sole thickness, and visible gap. Remove superseded foot shadows and rework contact/occlusion before assembly.
+[Bowl script](../../estudio_cuenco_volcado.py) (Pillow, NumPy; seed 13344, 26° study-specific projection) · [rope](../../estudio_cordel.py) (also SciPy; seeds 1391/631) · [foot](../../estudio_pie.py) (450 × 460 local, full 1320 × 646 at (870,0), seeds 863/13793, needs [layer seed file](../../pie_semilla_capas.txt); isolated PNG does not contain a separate ground shadow). Run each by filename in a writable folder with prerequisites installed. This is not approved composition or a transfer result.
+
+[Spanish edition](SKILL.md) · [English editor recipes](EDITORS.en.md).
