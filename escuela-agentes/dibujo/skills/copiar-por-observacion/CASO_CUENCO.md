@@ -151,3 +151,10 @@ Se sustituyó la piedra delantera por [la versión de hombro y luz visible](../.
 ### Control previo antes de la siguiente tanda
 
 [Análisis fino, diez comprobaciones y evidencia](ANALISIS_PREVIO_CUENCO.md). A partir de esta tanda, no empezar a pintar una zona sin cerrar su observación detallada. La hoja no cambia las capas ni acredita resultados gráficos.
+
+
+### Piedra del fondo · vuelta tras cerrar el análisis
+
+[Comparación en composición](../../CUENCO_PIEDRA_POSTERIOR_COMPARATIVA.jpg) · [etapas](../../PIEDRA_POSTERIOR_ETAPAS.jpg) · [receta](../../estudio_piedra_posterior.py). Aplicados A1–A4 de la ficha previa. Se ensayó otra versión de forma y valores, con una boca más brillante y silueta más tendida; se descartó en favor de esta, que conserva una diagonal más alta y reduce luces. Se comparó por etapas: forma/valores, grano agrupado por cara y sombra de apoyo. Los cambios visibles de cada etapa se limitaron a x112–332/y142–279, x114–330/y144–277 y x80–303/y226–309 respectivamente. La piedra delantera y el resto de capas quedan iguales. Revisión: ya no flota tanto, pero la manta todavía no llega a sostener visualmente el entorno como en el original; no declarado acabado.
+
+Guardar como montaje de trabajo, sin sustituir el original del libro. Rehacer desde el [montaje anterior fijado](https://github.com/vsalesa/books/blob/99da96e8fa17026f2f1b4e115cd8ce1af2a609cc/escuela-agentes/dibujo/CUENCO_MONTAJE_ESTUDIO.ora): `python estudio_piedra_posterior.py base.ora --out salidas --reference original.png`. La referencia no entra en el render.
