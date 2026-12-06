@@ -74,6 +74,8 @@ Check **detail off → 100% inspection → output size**. If form fails with det
 
 ## Tools and parameters
 
+After the observation gate, use [integrated painting techniques](PAINTING_TECHNIQUES.en.md) to choose one testable value, glaze, edge, graphite, grain, or color recipe for the observed issue.
+
 For an untested painting technique, consult the [reviewed external painting skills](SKILLS_PINTURA_EXTERNAS.md#english-summary). Extract one testable technique; do not load or install everything by default.
 
 | Route | Use it for | Check and deliver |

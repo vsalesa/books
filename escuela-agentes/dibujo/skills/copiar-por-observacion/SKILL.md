@@ -105,6 +105,8 @@ Comparar miniatura, tamaño de salida y 100 %. Aumentar temporalmente para diagn
 
 ## Seleccionar herramientas, parámetros y control
 
+Después del análisis, abre [técnicas pictóricas integradas](TECNICAS_PICTORICAS.md) para aplicar una receta de valores, veladura, bordes, grafito, grano o color al defecto identificado. Son reglas ejecutables de nuestra skill; un enlace externo no equivale a haberlas probado.
+
 Si una pasada necesita una técnica pictórica nueva, consultar la [selección de skills y manuales externos](SKILLS_PINTURA_EXTERNAS.md). Extraer una técnica comprobable, no cargar ni instalar el repositorio completo por defecto.
 
 Para el uso real de pinceles, consulta [Krita y GIMP: ejecución, presets y control de presión](EDITORES_Y_PRESION.md). Para ejecutar, abre [herramientas, ajustes, color y validación](HERRAMIENTAS_Y_CALIDAD.md), que incluye rutas para Krita, GIMP y dibujo reproducible por código, calibración, mandos, fuentes y alternativa si falta una capacidad. Ajusta al formato y riesgos de **esta** escena. No trates cifras de un ejercicio como óptimos universales. Si hay color, planifica paleta y valores desde la miniatura, registra luz, temperatura, materiales y rebotes, y comprueba tanto en gris como en color al exportar. Para cada riesgo, documenta qué cambiaste y una prueba local y otra global.
