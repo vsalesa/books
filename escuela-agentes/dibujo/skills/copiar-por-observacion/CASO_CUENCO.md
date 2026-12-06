@@ -102,3 +102,13 @@ Los dedos se ensayaron **sobre el mismo pie anterior, no junto al cambio de tira
 [Original, antes, planos y planos + grano](../../PIEDRA_GRANO_COMPARATIVA.jpg) · [capa transparente de prueba](../../PIEDRAS_RUGOSIDAD_CAPA_1320x646.png) · [regenerador](../../estudio_grano_piedra.py). En el recorte original (x1180–1514, y608–802) se conservaba un cuerpo redondeado, con quiebres pequeños y zonas de grano agrupado. Se ensayaron planos discretos primero y luego lascas, poros y grano fino de concentración variable. Con el grano apagado se conserva la forma. Encendido, la cara iluminada deja de verse difuminada; siguen algo blandos la transición al borde inferior y el contacto con la manta.
 
 Cotejo RGBA: 13.584 píxeles cambian entre x882–1066 e y445–550. La silueta y la sombra proyectada no cambian. Piedra posterior, gravilla, manta y montaje intactos. Regeneración: `python estudio_grano_piedra.py CUENCO_MONTAJE_ESTUDIO.ora --out prueba_piedra --reference original.png` (Pillow y NumPy, comparación opcional). La ruta general de rugosidad se guardó en ambas skills, pero no se presupone que el grano mineral sirva para cuero, tela, madera o papel. Falta probar en otra pieza; no se ha integrado esta capa.
+
+
+### Piedra delantera · forma y blancos, en dos pasadas
+
+[Original, antes y forma nueva](../../PIEDRA_FORMA_COMPARATIVA.jpg) · [original y la misma forma con/sin luces](../../PIEDRA_LUCES_COMPARATIVA.jpg) · [regenerador](../../estudio_forma_piedra.py).
+
+1. **Forma:** se quitó la punta del lado bajo y se dio altura al hombro superior, verificando el contorno relleno. La silueta pasa de 185 × 106 a 176 × 118 px en alfa >90; la base sigue en y550. El grano previo acompaña la deformación; no se repintó. Ver [capa de forma](../../PIEDRAS_FORMA_CAPA_1320x646.png).
+2. **Luz:** misma silueta. Se separó el plano iluminado amplio de cinco acentos claros selectivos en cantos orientados hacia la luz; no se reparten blancos en todos los poros ni se dibuja un filo continuo. Cambian 7.074 píxeles RGB, con alfa idéntico, dentro de x903–1053, y438–505. Ver [capa con luces](../../PIEDRAS_LUCES_CAPA_1320x646.png).
+
+Son ensayos de la piedra delantera, no cambios incorporados al montaje ni aprobación del arte final. El apoyo y la sombra proyectada en la manta siguen siendo una prueba aparte. Regenerar: `python estudio_forma_piedra.py CUENCO_MONTAJE_ESTUDIO.ora PIEDRAS_RUGOSIDAD_CAPA_1320x646.png --out prueba_forma --reference original.png`. La referencia es opcional, solo se lee en las comparativas. Criterio genérico en las dos versiones de la skill.
