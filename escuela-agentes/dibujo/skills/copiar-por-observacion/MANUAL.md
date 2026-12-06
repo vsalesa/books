@@ -22,6 +22,8 @@ Se trata de **apuntalamiento progresivo**, no de entrenamiento del LLM ni de un 
 
 ## 3. Sacar partido a las herramientas
 
+Consultar [herramientas, parámetros, color y diagnóstico](HERRAMIENTAS_Y_CALIDAD.md) para seleccionar la ruta, calibrar el pincel, ajustar una variable y validar los riesgos de cada dibujo.
+
 | Necesidad | Usar | Qué verificar |
 |---|---|---|
 | Probar tamaño, espacio y silueta | Lienzo fijo, formas simples, cajas o miniatura; no empezar con detalle. | Un objeto no invade a otro ni parece de escala distinta. |
@@ -72,6 +74,8 @@ En cada pasada: guardar antes y después en igual encuadre y escala; alternar la
 **Entregar al guardar:** vista, editable/capas, fuente y dependencias, enlace a la referencia permitida, estado y arte original sin tocar. Usar las mismas rutas para iteraciones sobre el mismo ejercicio; Git guarda las anteriores. Si la mejora aún no pasa, dejarla como intento, no promoverla a regla validada. Si el director da el visto bueno, conservar a qué alcance: capa, elemento, composición o examen.
 
 ## 5. Hoja de relevo para otro agente
+
+Esta hoja permite continuar **una práctica abierta**. Para crear una escena inédita sin contexto previo, usar en su lugar la [petición y rúbrica de transferencia](PRUEBA_TRANSFERENCIA.md). Un relevo con los archivos del ejercicio no equivale a transferencia.
 
 ```yaml
 referencia: ruta o enlace con versión

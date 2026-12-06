@@ -8,12 +8,16 @@ Si la tarea parte de una ilustración que se quiere estudiar o rehacer, abrir [c
 
 Para decidir qué herramienta usar y cómo comprobar su aportación, consultar el [manual operativo detallado](skills/copiar-por-observacion/MANUAL.md).
 
+Para pedir una ilustración **nueva** con referencias a otro agente, usar la [petición y prueba de transferencia](skills/copiar-por-observacion/PRUEBA_TRANSFERENCIA.md). No necesita este chat ni preparar primero el ejercicio del cuenco.
+
+Para herramientas, ajustes, color y revisión de calidad, usar la [guía técnica](skills/copiar-por-observacion/HERRAMIENTAS_Y_CALIDAD.md).
+
 ## Ejercicio 01 · Volumen, material y apoyo
 
 - **Ejemplo de partida:** [cuenco de madera](../../ndi-mandino-11/video/reels/pruebas/c08-cuenco/APRENDIZAJES.md). Aprendizaje: la veta sigue la curvatura y la sombra debe empezar donde el objeto toca la superficie.
 - **Práctica, no examen:** [jarra de barro](ESCUELA_DIBUJO_JARRA.jpg), [editable con cuatro capas](ESCUELA_DIBUJO_JARRA.ora) y [código](estudio_jarra.py). No se importó ni se calcó el cuenco. Se conservaron las dos reglas, se cambió el material, se añadió asa y se puso la luz a la derecha. Dibujado por código con Python, Pillow y NumPy, sin generador ni Actions. Regeneración: `python estudio_jarra.py`.
 - **Resultado interno:** el lado derecho recibe la luz, la sombra sale hacia la izquierda y el asa queda en el lado oscuro. El barro se separa de la madera con poros y estrías cortas de torno, no con vetas. El asa aún parece una cinta pegada: falta un cambio de valor en su cara interna y una sombra pequeña en las uniones. La luz y el apoyo se transfirieron; no se acredita un acabado profesional.
-- **Siguiente retirada:** cuando el acabado sea suficiente, Víctor elegirá el objeto o escena de examen. No mostrar un ejemplo ni dar la receta de marcado. Se conserva solo la consigna. Comprobar si se entiende de dónde viene la luz, dónde apoya y de qué material es antes de explicar la técnica. Registrar avances y fallos, no solo el aprobado.
+- **Siguiente retirada:** cuando el acabado sea suficiente, Víctor elegirá el objeto o escena de examen. No mostrar ejemplos de escuela ni dar la receta de marcado. El agente recibe la consigna, las referencias nuevas y la skill según el protocolo de transferencia. Comprobar si se entiende de dónde viene la luz, dónde apoya y de qué material es antes de explicar la técnica. Registrar avances y fallos, no solo el aprobado.
 
 **Criterio para consolidar una micro-skill:** repetir un acierto en otro material y encuadre, comprobarlo visualmente y documentar con qué ayuda se logró. No llamar «aprendido» a lo que solo salió una vez o requirió la plantilla del ejercicio. Si falla al retirarla, reinstaurar únicamente esa ayuda y probar de nuevo.
 

@@ -1,11 +1,16 @@
 ---
 name: copiar-por-observacion
-description: "Usar cuando haya una ilustración de referencia y se quiera recrear su composición o técnica, estudiar por qué funciona o corregir deformaciones al unir elementos dibujados por separado."
+description: "Usar cuando haya una ilustración de referencia y se quiera recrear su composición o técnica, aplicar su técnica a una escena nueva, estudiar por qué funciona o corregir deformaciones al unir elementos dibujados por separado."
 ---
 
 # Copiador por observación
 
 La referencia permite leer decisiones visuales, no trasladar píxeles. La salida son **reglas comprobables y un plan de ejecución**, no una descripción genérica del estilo. Es apuntalamiento progresivo: se guarda lo que ayuda y se retira al probar una tarea nueva. No se entrenan los pesos del modelo.
+
+## Dos modos de trabajo
+
+- **Estudio de observación:** recrea encuadre o elementos si ese es el encargo, sin trasladar píxeles. Sirve para aprender y corregir técnica.
+- **Creación desde referencias:** define qué tomar de cada imagen (identidad, luz, material, composición) y úsalo para resolver una escena nueva. No arrastres escenas ni ejercicios anteriores. Si el director quiere comprobar que otro agente puede hacerlo sin este chat, abre la [prueba de transferencia y petición lista para usar](PRUEBA_TRANSFERENCIA.md). No cargues el caso del cuenco para ese examen.
 
 ## Antes de dibujar
 
@@ -31,6 +36,10 @@ No aprobar una pieza porque se reconozca. Revisar **estructura → volumen y som
 Para figuras con calzado, comprobar por separado: **(1)** eje e inclinación de la pierna, transición al tobillo, talón y plano del pie; **(2)** sombra propia de la pierna (pantorrilla y tobillo), sombra propia del pie, sombra de contacto entre piel y correas y sombra proyectada bajo la suela; **(3)** nacimiento y separación de los dedos, pliegues y uñas visibles; **(4)** uniones de la sandalia: entrada y salida de cada correa, costura, solape y grosor de la suela. Cada sombra se verifica en su capa o ajuste independiente y en conjunto, con una sola fuente de luz. No inventar detalle en zonas ocultas.
 
 Comparar miniatura, tamaño de salida y 100 %. Aumentar temporalmente para diagnosticar, no para juzgar todo a ese tamaño. El detalle debe aportar anatomía, material o profundidad; si apenas se distingue a tamaño final, conservarlo sutil y sin ruido. No pasar al montaje con defectos visibles; que una corrección esté documentada no prueba que ya funcione. Para aplicar el orden y las comprobaciones, abrir [acabado de pierna, pie y sandalia](MANUAL.md#acabado-de-pierna-pie-y-sandalia).
+
+## Seleccionar herramientas, parámetros y control
+
+Para ejecutar, abre [herramientas, ajustes, color y validación](HERRAMIENTAS_Y_CALIDAD.md), que incluye rutas para Krita, GIMP y dibujo reproducible por código, calibración, mandos, fuentes y alternativa si falta una capacidad. Ajusta al formato y riesgos de **esta** escena. No trates cifras de un ejercicio como óptimos universales. Si hay color, planifica paleta y valores desde la miniatura, registra luz, temperatura, materiales y rebotes, y comprueba tanto en gris como en color al exportar. Para cada riesgo, documenta qué cambiaste y una prueba local y otra global.
 
 ## Ejecutar y verificar
 
