@@ -17,6 +17,7 @@ paper=layer("Papel")
 Gimp.context_set_background(col("#f3ebdb"))
 paper.fill(Gimp.FillType.BACKGROUND)
 wash=layer("Aguadas y sombras")
+cloth=layer("Manta — trama a pincel")
 wood=layer("Cuenco — pincel")
 ink=layer("Lápiz y tramas")
 Gimp.context_enable_dynamics(False)
@@ -50,22 +51,67 @@ for j in range(14):
 for j in range(9):
     y=660+j*3
     mark(wash,[(231+j*8,y),(386,y-24),(530,y-11),(594-j*4,y+6)],"#645342",nr.uniform(18,46),nr.uniform(4,10),14)
+# Trama de manta en perspectiva: las dos direcciones se quiebran en los pliegues.
+def keep_poly(points):
+    Gimp.context_set_antialias(True)
+    Gimp.context_set_feather(False)
+    assert img.select_polygon(Gimp.ChannelOps.REPLACE,[float(v) for p in points for v in p])
+fabric=[(101,617),(178,590),(290,581),(404,554),(532,563),(675,582),(721,690),(583,739),(414,753),(302,738),(173,751),(118,719),(86,665),(101,617)]
+keep_poly(curve(fabric))
+for j in range(34):
+    y=557+j*6.2
+    mark(cloth,[(76,y),(223,y-19),(341,y+11),(457,y-9),(641,y+7),(730,y-9)],"#9a9286",nr.uniform(18,38),nr.uniform(7,15),20)
+for j in range(920):
+    x=nr.uniform(82,722); y=nr.uniform(547,760)
+    offset=math.sin((x-180)/41)*math.exp(-((y-668)/31)**2)
+    if j%2:
+        ln=nr.uniform(2,13)
+        p=[(x,y),(x+ln,y+offset*2-nr.uniform(-1,4))]
+    else:
+        ln=nr.uniform(3,10)
+        p=[(x,y),(x+ln*.43+offset,y+ln)]
+    stroke(cloth,p,nr.choice(["#756c60","#b1a597","#6a6056","#ede6d9"]),nr.uniform(.8,2.4),nr.uniform(9,43),nr.uniform(61,89))
+Gimp.Selection.none(img)
+mark(cloth,[(103,618),(181,593),(222,594)],"#72685a",1.3,52,66)
+mark(cloth,[(158,742),(202,743),(265,735),(302,738),(338,746)],"#73685a",1.5,53,64)
+for j in range(71):
+    x=nr.uniform(153,625); y=741+math.sin(x/46)*8+nr.uniform(-4,4)
+    stroke(cloth,[(x,y),(x+nr.uniform(-6,5),y+nr.uniform(3,14))],nr.choice(["#65594e","#eee7d9","#999187"]),nr.uniform(.75,1.8),nr.uniform(15,48),72)
+# Contacto localizado, no una nube uniforme debajo del cuenco.
+for j in range(12):
+    y=657+j*.63
+    mark(cloth,[(359+j*3,y),(412,y+7),(449,y+4),(472-j,y-1)],"#3d342d",nr.uniform(2,14),nr.uniform(11,25),64)
+
 # Cuenco girado: borde elíptico oblicuo, casco y labio interior.
 rim=[(243,420),(274,384),(344,370),(432,392),(510,444),(561,502),(565,544),(522,567),(453,558),(373,530),(297,489),(251,450),(243,420)]
 under=[(243,420),(224,475),(235,536),(288,592),(371,632),(451,646),(504,615),(547,567),(565,544)]
 left=[(246,453),(230,479),(241,531),(292,588),(373,628),(448,640)]
-for j in range(28):
-    t=j/27
+keep_poly(curve(rim[:7]+under[-2::-1]))
+for j in range(47):
+    t=j/46
     y=474+t*155
     x0=242+130*t*t
     x1=554-75*t*t
-    mark(wood,[(x0,y-18),(x0+(x1-x0)*.33,y+15),(x0+(x1-x0)*.72,y+24),(x1,y+1)],nr.choice(["#a88663","#86694e","#9c7956","#bd9c74"]),nr.uniform(11,28),nr.uniform(26,54),36)
+    mark(wood,[(x0,y-18),(x0+(x1-x0)*.33,y+15),(x0+(x1-x0)*.72,y+24),(x1,y+1)],nr.choice(["#a88663","#86694e","#9c7956","#bd9c74"]),nr.uniform(12,24),nr.uniform(13,27),31)
+for j in range(650):
+    x=nr.uniform(220,567); y=nr.uniform(406,657)
+    t=(x-410)/180
+    ln=nr.uniform(2,24)
+    stroke(wood,[(x,y),(x+ln*.46,y+ln*t*.13),(x+ln,y+ln*t*.27)],nr.choice(["#625648","#746959","#cbbdac","#e0d6c6"]),nr.uniform(.8,2.2),nr.uniform(8,29),81)
+Gimp.Selection.none(img)
+keep_poly(curve(rim))
 for j in range(25):
     t=j/24
     x=268+265*t
     y=420+103*t
     k=math.sin(math.pi*t)
-    mark(wood,[(x,y-33*k),(x+18,y-25*k),(x+11,y+39*k),(x-3,y+43*k)],nr.choice(["#614c3a","#9b795a","#795b45"]),nr.uniform(13,27),nr.uniform(30,57),40)
+    mark(wood,[(x,y-33*k),(x+18,y-25*k),(x+11,y+39*k),(x-3,y+43*k)],nr.choice(["#614c3a","#9b795a","#795b45"]),nr.uniform(8,24),nr.uniform(18,39),43)
+for j in range(430):
+    x=nr.uniform(239,569); y=nr.uniform(368,561)
+    ln=nr.uniform(2,11)
+    slope=(x-319)*.004+nr.uniform(-.19,.25)
+    stroke(wood,[(x,y),(x+ln,y+ln*slope)],nr.choice(["#4b4035","#6a5a4a","#bdb0a0","#e7dfd1"]),nr.uniform(.8,1.7),nr.uniform(9,38),77)
+Gimp.Selection.none(img)
 # La luz toca el canto. Los tramos cortos no se cierran con una línea mecánica.
 mark(ink,rim[:7],"#46392d",3.1,77,64)
 mark(ink,rim[6:],"#49392d",3.5,73,53)
@@ -106,7 +152,7 @@ for j in range(122):
 for ps in [[(597,526),(609,520),(624,518)],[(605,532),(616,529),(637,527)],[(173,570),(186,565),(201,560)]]:
     mark(ink,ps,"#7c6452",1.15,47,63)
 n=img.get_layers()
-assert len(n)==4 and count>280,(len(n),count)
+assert len(n)==5 and count>2200,(len(n),count)
 out=os.environ["ARTE_OUT"]
 mode=Gimp.RunMode.NONINTERACTIVE
 assert Gimp.file_save(mode,img,Gio.File.new_for_path(out+"/PINCEL_GIMP_C08.xcf"))
