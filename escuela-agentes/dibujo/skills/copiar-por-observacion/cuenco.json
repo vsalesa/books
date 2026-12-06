@@ -47,7 +47,14 @@
       "accion": "Resolver la proyección y la sombra en contacto primero; dibujar vetas discontinuas orientadas de modo distinto en el casco y en el pie.",
       "comprobacion": "Borde apoyado, luz legible y madera no repetitiva a dos escalas.",
       "estado": "probada en este ejercicio",
-      "alcance": "Nuevo cuenco aislado; acabado todavía por debajo del cordel."
+      "alcance": "Nuevo cuenco aislado; acabado todavía por debajo del cordel.",
+      "revision": {
+        "nivel": "elemento",
+        "estado": "aceptado por Víctor",
+        "alcance": "cuenco volcado aislado, no montaje ni transferencia",
+        "evidencia_anterior": "escuela-agentes/dibujo/ESCUELA_DIBUJO_CUENCO_COMPLETO.jpg",
+        "evidencia_actual": "escuela-agentes/dibujo/CUENCO_VOLCADO_ESTUDIO.jpg"
+      }
     }
   ],
   "plan": [
@@ -123,5 +130,11 @@
   "transferencia": {
     "estado": "no evaluada",
     "elige_caso": "Víctor"
+  },
+  "revisiones": {
+    "capa": "iterar y comparar con referencia y versión anterior",
+    "elemento": "comprobar al tamaño final y en detalle",
+    "composicion": "comprobar escala, entorno, luz, apoyo y oclusión tras reunir las partes",
+    "regla": "consolidar solo tras pasar la revisión del alcance correspondiente"
   }
 }

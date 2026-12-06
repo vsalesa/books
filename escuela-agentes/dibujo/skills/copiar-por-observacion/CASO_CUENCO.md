@@ -18,3 +18,7 @@
 - **P5-lectura · pendiente** (después de P4-montaje). Comparativa de conjunto. Se entiende la escena en miniatura y se distinguen materiales de cerca.
 
 Orden actualizado por Víctor: **elevar cuenco, revisar pie, cotejar proporciones y solo después montar**. La cuerda se conserva. [Nuevo cuenco aislado](../../CUENCO_VOLCADO_ESTUDIO.jpg): comprobado su volumen y apoyo, aún no igualado el acabado del cordel. Queda para Víctor elegir una escena nueva cuando considere que el estudio ya basta. [Reglas y plan como datos](cuenco.json).
+
+## Registro de revisión · cuenco aislado
+
+Víctor dio el visto bueno al **cuenco volcado aislado**, no al pie ni al montaje. La vuelta de comprobación se cerró con el [cuenco corregido](../../CUENCO_VOLCADO_ESTUDIO.jpg): primero la forma y el plano de apoyo, después el contacto bajo el borde y las vetas discontinuas, con orientación diferente en casco y en pie de madera. La [lámina anterior](../../ESCUELA_DIBUJO_CUENCO_COMPLETO.jpg) muestra el problema de partida. Para conservar el volumen al integrarlo, mantener su sombra como capa separada y ajustarla a la manta. **Aprendizaje consolidado para esta pieza; composición y transferencia pendientes.** La siguiente tarea independiente sigue siendo elevar el pie humano.
