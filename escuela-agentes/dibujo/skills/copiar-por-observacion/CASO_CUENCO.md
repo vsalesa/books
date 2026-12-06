@@ -196,3 +196,10 @@ Regenerar desde el [montaje fijado de 18 capas](https://github.com/vsalesa/books
 ### Preparación de la cresta alta de la manta
 
 [Plan previo de técnicas y comprobaciones](PLAN_TECNICAS.md#aplicación-antes-de-pintar--cresta-alta-detrás-del-cuenco). Cotejar primero los valores que llegan a la punta, sin modificar contorno ni trama; no se declara resultado solo por preparar la ficha.
+
+
+### La luz se estrecha al llegar a la punta del pliegue alto
+
+[Original, antes, ancho fijo y decreciente](../../MANTA_LUZ_PUNTA_COMPARATIVA.jpg) · [capa de ensayo](../../MANTA_LUZ_PUNTA_CAPA_1320x646.png) · [regenerador](../../estudio_luz_punta_manta.py). Se aplicó la [ficha de técnicas cerrada antes de pintar](PLAN_TECNICAS.md). El control usa radio constante de 12 px; el ensayo modifica el radio de 4,8 a 18,6 px desde la punta a la parte ancha, y varía el claro y la media tinta de los dos flancos. La silueta y la trama se conservan; no se añaden líneas, blancos puros ni otra sombra en el suelo. Cambian 9.999 píxeles visibles con ancho fijo y 10.496 con el gradiente afilado frente al mismo punto de partida; el cambio principal queda entre x453–603 e y101–227 y el alfa es idéntico.
+
+**Lectura:** la cresta ya se separa de la cara que gira sin depender de un mapa, y el cambio de ancho se lee en el recorte. No se acerca aún a los pliegues encadenados y más orgánicos del original: la silueta propia sigue demasiado alta y simple. No usar la franja clara como receta universal ni incorporar al montaje por ahora. Rehacer desde el [montaje base fijado](https://github.com/vsalesa/books/blob/30e1717b7d28f7c264270852b6bb8d246e3332ad/escuela-agentes/dibujo/CUENCO_MONTAJE_ESTUDIO.ora) con `python estudio_luz_punta_manta.py base.ora --out salidas --reference original.png`; la referencia solo alimenta la comparativa.

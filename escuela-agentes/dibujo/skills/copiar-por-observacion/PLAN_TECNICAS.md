@@ -31,3 +31,5 @@
 ## English template
 
 Before painting, record: `brief/baseline · crop/anchor · visible risk · named local technique or source section/revision · why it fits · layer and order · one variable/settings · what stays fixed · crop and output-size acceptance checks · deliberately omitted/deferred methods`. Cover shape/perspective, light/shadow/support, and surface only where relevant. Load the targeted section, not all references. Return after each pass; record adopted, reverted, or open, and update the plan if the cause changes. For the upper fabric fold, work on tapering value transitions only: dark and light should describe its narrow peak at equal outline and unchanged weave. Keep the primary reference beside the work.
+
+**Comprobación de esta vuelta:** [comparativa sin mapa](../../MANTA_LUZ_PUNTA_COMPARATIVA.jpg). La separación de las caras mejora; esta prueba es local y no resuelve ni aprueba la silueta de la manta. Ver medidas y receta en [caso del cuenco](CASO_CUENCO.md).
