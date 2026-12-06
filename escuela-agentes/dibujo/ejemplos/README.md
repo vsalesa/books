@@ -4,7 +4,3 @@ Se consulta esta carpeta **solo** para ver una aplicación concreta de una técn
 
 - [Escena del cuenco](cuenco/README.md): referencia original, recortes, bitácora, pruebas, código y montajes de práctica.
 - [Jarra de barro](jarra/README.md): ejemplo independiente de volumen y apoyo con otro material.
-
-## Tableros de ejercicios
-
-- [Tablero del cuenco](cuenco/TABLERO_DE_PROGRESO.md): puntuaciones **exclusivas de esta imagen de referencia**. No son las notas de la skill ni un tablero de todos los dibujos.
