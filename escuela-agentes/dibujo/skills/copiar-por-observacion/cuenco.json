@@ -91,11 +91,18 @@
       "depende_de": [
         "P2b-cuenco"
       ],
-      "salida": "Segunda práctica del pie",
+      "salida": "Iteraciones aisladas de estructura, sombras propias, dedos y uniones de la sandalia",
       "estado": "pendiente",
-      "criterio": "Alinear calado de dedos y cuero a la escala del encuadre.",
+      "criterio": "Comprobar eje y escorzo; modelar sombra de pierna aparte de pie, cuero y suelo; verificar anatomía, dedos y anclajes en detalle y a tamaño de salida antes de cerrar el elemento.",
       "regla": "R2-pie",
-      "observacion": "Iteración localizada de dedos: verificados 10020 píxeles distintos dentro de [895,303,1058,402], sin cambios fuera. Pendiente de visto bueno de elemento."
+      "observacion": "La vuelta anterior cambió 10020 píxeles en los dedos, sin cambios fuera. Víctor pidió mejorar inclinación y forma de pierna y pie, dedos, uniones y sombras; destacó la sombra de la pierna como revisión separada.",
+      "pasadas_pendientes": [
+        "Ejes y postura: pierna, tobillo, talón y plano de suela",
+        "Sombra propia de pantorrilla y tobillo, separada del pie",
+        "Sombra propia del pie y detalle de dedos",
+        "Uniones y sombras de contacto de correas",
+        "Contacto y sombra proyectada de la suela"
+      ]
     },
     {
       "id": "P3-proporciones",

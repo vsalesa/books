@@ -46,6 +46,20 @@ python estudio_pie.py
 - **Jarra:** [fuente](../../estudio_jarra.py) y [editable](../../ESCUELA_DIBUJO_JARRA.ora). Ensayo de barro: trama de torno corta, poros, reflejo interior del asa y sombra en cada unión. No reutilizar la veta de madera para representar barro.
 - **Cautelas sobre Krita y GIMP.** Se comprobó edición y exportación por capas, y un dibujo aislado con pincel nativo de GIMP. Una exportación idéntica no verifica estilo. La prueba de presión nativa de Krita no quedó validada; no contarla como técnica dominada. No relanzar Actions de esta práctica ni depender de una descarga grande para poder dibujar. El flujo local verificado permite practicar mientras otro método está bloqueado.
 
+
+### Acabado de pierna, pie y sandalia
+
+| Pasada | Intervención aislada | Qué debe poder señalar el revisor |
+|---|---|---|
+| A · Ejes y apoyo | Sobre una guía descartable, unir centro de pantorrilla, tobillo y talón; marcar la dirección del antepié y el plano de suela. Comparar inclinaciones en idéntico encuadre. | La pierna continúa en el tobillo sin quiebro o pinzamiento artificial; talón, empeine y dedos pertenecen al mismo pie y respetan el escorzo. Leer primero en silueta sin textura. |
+| B · Sombra propia de la pierna | Separar la media tinta que envuelve la pantorrilla, el paso hacia la tibia y el giro de los maléolos. Probar primero en escala de grises; mantener suave el giro de la forma y endurecer el borde solo si hay oclusión o un plano que lo justifique. Proteger el contorno. | Al apagar la capa, se pierde volumen, no la pose; al encenderla, la sombra sigue la luz común y no parece una raya pegada ni ennegrece toda la pierna. Mirar en especial el cambio de plano antes del tobillo. |
+| C · Sombra propia del pie | Modelar empeine, talón y dedos con la misma luz. Distinguir volumen de la piel de los oscuros estrechos que proyectan o causan las correas. | El pie no parece plano; el sombreado no separa los dedos en cinco piezas y no se confunde con la sombra de la pierna. |
+| D · Dedos | Partir de una sola masa del antepié. Revisar el solape visible de las falanges, ancho y largo aparentes, pliegues y dirección de las uñas; perder algunos bordes. | No hay dedos clonados, ranuras negras uniformes, uñas pegadas como placas ni contornos de partes ocultas. |
+| E · Uniones de sandalia | Seguir cada tira hasta su anclaje; resolver antes qué cruza por arriba, dónde entra en la suela y con qué espesor. Añadir costura, luz de canto y sombra de contacto en capas separadas. | Ninguna tira acaba en el aire ni se funde con la piel. Los cruces tienen orden y el cuero mantiene volumen sin dibujar un borde oscuro alrededor de todo. |
+| F · Contacto con el suelo | En una capa aparte, rehacer el contacto bajo los puntos que soportan el pie y separar la proyección más blanda. Si cambia la postura, invalidar la sombra anterior. | No se ve una línea de luz bajo los apoyos ni una sombra doble. El borde se suaviza al alejarse del suelo o del apoyo inmediato, según la luz. |
+
+En cada pasada: guardar antes y después en igual encuadre y escala; alternar la capa; revisar al 100 % y al tamaño real. Si la zona del fallo está en el tobillo, no compensar oscureciendo todo el pie. Si se cambia por código, fijar encuadre y semilla de las capas no intervenidas y comparar los RGBA: declarar qué región debía cambiar; fuera de ella solo admitir cambios de suavizado previamente esperados. Si se cambia el eje, volver a verificar las sombras, los anclajes y el apoyo que dependen de él. Guardar editable por capas, vista plana y decisión. Esta lista prescribe una revisión; no acredita que el pie del cuenco haya pasado.
+
 ## 4. Iteración y prueba de aceptación
 
 | Nivel | Comparar | Falla típica | Corrección |

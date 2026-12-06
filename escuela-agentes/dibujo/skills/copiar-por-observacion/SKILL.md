@@ -24,6 +24,14 @@ La referencia permite leer decisiones visuales, no trasladar píxeles. La salida
 
 **Cuándo se convierte en aprendizaje.** Al pasar su revisión, archivar una regla breve con evidencia anterior y posterior, qué cambió y dónde aplica. Si solo pasó en una pieza, consolidar la regla para esa pieza con ese alcance. Si el director da el visto bueno, registrar exactamente a qué se refiere. La mejora observada que aún no pasa se queda en el registro de intentos; no se promueve a regla validada. Para declarar transferencia, tiene que pasar en otra escena elegida por el evaluador, retirando una ayuda a la vez.
 
+## Acabado: llegar al mínimo detalle sin perder la forma
+
+No aprobar una pieza porque se reconozca. Revisar **estructura → volumen y sombras → uniones → microdetalle**. Corregir una capa a la vez. Ante un fallo de silueta, inclinación o perspectiva, volver a la estructura; añadir textura o subir el contraste no lo resuelve.
+
+Para figuras con calzado, comprobar por separado: **(1)** eje e inclinación de la pierna, transición al tobillo, talón y plano del pie; **(2)** sombra propia de la pierna (pantorrilla y tobillo), sombra propia del pie, sombra de contacto entre piel y correas y sombra proyectada bajo la suela; **(3)** nacimiento y separación de los dedos, pliegues y uñas visibles; **(4)** uniones de la sandalia: entrada y salida de cada correa, costura, solape y grosor de la suela. Cada sombra se verifica en su capa o ajuste independiente y en conjunto, con una sola fuente de luz. No inventar detalle en zonas ocultas.
+
+Comparar miniatura, tamaño de salida y 100 %. Aumentar temporalmente para diagnosticar, no para juzgar todo a ese tamaño. El detalle debe aportar anatomía, material o profundidad; si apenas se distingue a tamaño final, conservarlo sutil y sin ruido. No pasar al montaje con defectos visibles; que una corrección esté documentada no prueba que ya funcione. Para aplicar el orden y las comprobaciones, abrir [acabado de pierna, pie y sandalia](MANUAL.md#acabado-de-pierna-pie-y-sandalia).
+
 ## Ejecutar y verificar
 
 | Paso | Salida mínima | Si falla |

@@ -26,3 +26,11 @@ Víctor dio el visto bueno al **cuenco volcado aislado**, no al pie ni al montaj
 ## Iteración controlada · dedos y luz del pie
 
 [Antes](https://github.com/vsalesa/books/blob/2d8edc42e75a1bc0790d6a2b252c21e39d8d0113/escuela-agentes/dibujo/PIE_SANDALIA_ESTUDIO.jpg) · [siguiente intento](../../PIE_SANDALIA_ESTUDIO.jpg). Se suavizó el borde de las uñas y se cambió la sombra bajo los dedos sin recolocar la suela ni redibujar el cuero. Se verificó una diferencia de 10.020 píxeles RGBA dentro de x895–1058, y303–402 en el encuadre 1320 × 646; no cambió ningún píxel fuera de esa región. Mejora observada, no aprobación del elemento ni de la composición. Véase [cómo repetir la prueba](MANUAL.md).
+
+## Revisión abierta · pierna y sandalia
+
+Víctor señaló que todavía hay que mejorar la inclinación y la forma de la pierna y el pie, el detalle de los dedos, las uniones de la sandalia y las sombras de ambos. Destacó **las sombras de la pierna** por separado. La segunda iteración de dedos no resuelve este diagnóstico.
+
+Orden para continuar, una pasada cada vez: **comprobar ejes de pierna, tobillo y pie** y fijar la postura; **modelar la sombra propia de la pierna** en una capa distinta, con prioridad para el giro de pantorrilla y tobillo; después revisar el pie y sus dedos, las uniones del cuero y el apoyo de la suela. No alterar el cuenco ni el cordel en estas pasadas. Comparar al 100 % y a tamaño de salida. Véase [lista operativa y criterios](MANUAL.md#acabado-de-pierna-pie-y-sandalia).
+
+**Estado:** pie abierto, composición en espera. P3 puede medir un encuadre provisional, pero no sustituye la revisión de la postura ni habilita el montaje. No se da ninguna corrección gráfica nueva por ejecutada.
