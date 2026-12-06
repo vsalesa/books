@@ -37,12 +37,12 @@ Separación de luces y sombras antes de retocar la textura. El valle se lee algo
 
 ## Estado de trabajo y horarios
 
-**Domingo 6 de diciembre de 2026 (hora peninsular).** Trenzado ensayado desde las 17:45. El siguiente inicio programado, a las 18:15, corresponde al contraste del dibujo completo y no a la cuerda sola.
+**Domingo 6 de diciembre de 2026, 18:16 (hora peninsular).** En curso: prueba del contraste en el dibujo completo, midiendo las masas tonales sin cambiar el sepia ni retocar elementos.
 
 | Día | Hora peninsular | Prioridad prevista | Estado al corte |
 |---|---:|---|---|
 | Domingo 6 dic. 2026 | 17:45 | R2a · trenzado en ambas direcciones; conservar contorno, grosor y nudo. | Ensayo concluido · 17:45–17:47 · sin promoción |
-| Domingo 6 dic. 2026 | 18:15 | Conjunto · probar reducción del contraste global sin perder volumen ni sepia. | Programada |
+| Domingo 6 dic. 2026 | 18:15 | Conjunto · probar reducción del contraste global sin perder volumen ni sepia. | En curso · inicio 18:16 |
 | Domingo 6 dic. 2026 | 18:45 | Dedos · cotejo uno a uno: forma retraída, falanges, uñas y sombras cortas. | Programada |
 | Domingo 6 dic. 2026 | 19:15 | Piedras · eliminar la repetición de brillos; seguir las caras con claros desiguales. | Programada |
 
