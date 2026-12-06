@@ -10,3 +10,5 @@
 **Regla de trabajo:** si la referencia es más oscura y menos brillante, corregir la escala de valores antes de acentuar sombras. Recuperar definición con cruces cortos y localizados, no con blancos. No forzar que todas las zonas tengan el mismo contraste.
 
 Regenerar desde el montaje fijado en `30e1717b7d28f7c264270852b6bb8d246e3332ad` y la capa `MANTA_PLIEGUE_BAJO_CUERDA_CAPA.png` de `a8135e396619a3e52c8dd9e53e98e897715e1d73`: `python estudio_manta_valores_y_trama.py base.ora --prior manta-previa.png --reference original.png --out prueba`.
+
+[Continuación: puntas más suaves y grano de lana](PLAN_MANTA_PUNTAS_Y_GRANO.md). No asumir que una trama matemática coincide con el tejido: comparar cuerpo, escala, orientación y acabado de los hilos en el recorte.
