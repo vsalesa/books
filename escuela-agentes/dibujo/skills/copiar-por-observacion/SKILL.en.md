@@ -29,6 +29,15 @@ Start with the intact reference to establish light, gesture and focus. Then make
 | Facial shadows | Dark outlines around nose and jaw; equal soft smudges on both cheeks. | Inspect nose and cheek in one crop. Distinguish form shadow from cast shadow; edge quality changes with contact and distance. Light direction still reads at thumbnail size. |
 | Expression lines | Wrinkles added everywhere to signal detail. | Inspect eyelid, brow and mouth corner in context. Place a short compression fold where the gesture pushes the skin; let it fade where the skin stretches. Use age-appropriate restraint for children. |
 
+### Observation grid and zoom
+
+Use a separate guide layer to compare position and size, not to trace outlines or transfer source pixels. First fix the comparable frame, origin and axes. If ratios differ, choose corresponding framing without stretching either image and record excluded margins. Keep the same numbered rows and columns in reference and study.
+
+- **Distant view / small on-screen cells:** compare major masses, relative scale, grounds and gaps. Locate where an edge enters or leaves a cell. Do not review grain in a thumbnail.
+- **Close view / large on-screen cells:** zoom the same grid along with the image. An object keeps its cell ID. With an 8 × 5 grid on a 1200 × 750 canvas, each cell spans 150 canvas pixels: roughly 75 screen pixels at 50% and 300 at 200%, with no change to the coordinate frame.
+- **Fine inspection:** subdivide the one cell into 2 × 2 or 4 × 4 only when it contains more than one visual question. Use another guide layer and keep the parent ID, e.g. D3-b. Compare shape, slope, tonal turning and contact while keeping a neighboring edge visible. Hide the subgrid when stepping back.
+- **Return to the whole:** check adjacent cells and follow edges and gradients across boundaries. Hide all construction grids before judging the drawing. The flat observation grid locates features; it does not replace perspective, vanishing lines or volume modeling.
+
 ### Shrink the region: perspective, form, shadows, surface
 
 Use nested crops: scene → element → one join, plane or mark. Pick the smallest crop that still shows a nearby plane, an anchor or the receiving surface. If the crop removes the relation needed to answer the question, widen it. Compare projected width perpendicular to the local axis against a shared visible anchor, not raw pixels from unmatched views. Solve placement, scale, foreshortening and overlaps first. Turn off grain, construct the planes and fix roots and supports.

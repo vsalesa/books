@@ -30,6 +30,15 @@ La referencia permite leer decisiones visuales, no trasladar píxeles. La salida
 | Sombras faciales | Contorno negro en nariz y mandíbula, con dos manchas ahumadas idénticas. | Recortar nariz y mejilla juntas: separar sombra que modela el plano de la sombra que proyecta la nariz. El borde cambia con distancia y oclusión. En miniatura se entiende de dónde viene la luz; no se ha envejecido artificialmente al niño. |
 | Líneas de expresión | Añadir arrugas por toda la cara para que parezca detallada. | Recortar ojo, ceja y comisura con su contexto. Colocar un pliegue corto donde el gesto comprime; perderlo donde la piel se estira. En un niño usar pocas marcas, suaves y coherentes con su edad. Al reducir se lee la emoción, no el rayado. |
 
+### Cuadrícula de observación y zoom
+
+Usa una cuadrícula guía en capa aparte para comparar posiciones y tamaños, no para pasar píxeles o calcar contornos. Fija primero el encuadre, el origen y los ejes. Si original y estudio no comparten proporción de imagen, elige un marco de observación comparable sin estirar ninguno y registra qué márgenes quedaron fuera. Numera columnas y filas y conserva las mismas en el original y en el estudio.
+
+- **Vista lejana / casillas pequeñas en pantalla:** comprueba masas, escala relativa, puntos de apoyo y espacios entre objetos. Localiza en qué casilla entra o sale un contorno; no persigas el grano en la miniatura.
+- **Vista cercana / casillas grandes en pantalla:** amplía la misma cuadrícula junto con el dibujo. Así el objeto no cambia de casilla al cambiar de zoom. En un lienzo de 1200 × 750 con 8 × 5 casillas, cada casilla ocupa 150 px de lienzo: equivale a unos 75 px en pantalla al 50 % y a 300 px al 200 %, sin cambiar el marco de referencia.
+- **Microdetalle:** si una sola casilla todavía abarca varias preguntas, subdivídela en 2 × 2 o 4 × 4, en otra capa, con nombres que conserven su casilla madre (por ejemplo, D3-b). Coteja forma, inclinación, giro tonal y contacto en la subcasilla, pero conserva a la vista un borde vecino. Al bajar el zoom, apaga la subcuadrícula.
+- **Vuelta al conjunto:** comprueba las casillas vecinas y sigue los contornos o degradados a través de sus límites; el dibujo no debe verse hecho a trozos. Apaga todas las guías para evaluar la lámina. La cuadrícula plana ayuda a ubicar, pero no sustituye la perspectiva ni el volumen: las líneas de fuga y los planos se revisan aparte.
+
 ### Reducir el recorte: perspectiva, forma y sombras
 
 Trabaja de fuera hacia dentro: **escena → elemento → unión, plano o marca**. El microrecorte correcto responde una sola pregunta, pero conserva un borde vecino, punto de apoyo o plano que permita responderla. Si lo has reducido tanto que ya no sabes qué gira, dónde apoya o de dónde viene la luz, amplíalo un poco. Anota el ancho respecto a un ancla visible y la posición sobre el eje común; no compares dos anchos de píxel si los recortes tienen escala o perspectiva distintas.

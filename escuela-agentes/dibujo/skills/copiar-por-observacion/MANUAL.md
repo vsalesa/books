@@ -14,6 +14,8 @@ Se trata de **apuntalamiento progresivo**, no de entrenamiento del LLM ni de un 
 
 ## 2. Cómo mirar antes de tocar la herramienta
 
+Cuando haya que comparar proporciones o una posición difícil, añade una [cuadrícula guía que se amplía con el lienzo](SKILL.md#cuadrícula-de-observación-y-zoom). Identifica la misma casilla en ambas imágenes, subdivide solo si lo exige el detalle, vuelve a comparar casillas vecinas y apaga la guía antes de exportar.
+
 Aplica el [protocolo de recortes y detalle útil](SKILL.md#trocear-la-referencia-para-entender-el-detalle). Para cada motivo, conserva un recorte con contexto y otro más cerrado si responde una pregunta distinta. Revisa el microrecorte en este orden: perspectiva y tamaño relativo, forma y solapes, sombra propia/contacto/proyectada, rugosidad específica. Vuelve al entorno entre pasadas. Si en el recorte no se ve el plano receptor, no cierres la sombra todavía. Obsérvalos con la imagen completa: un borde perfecto aislado puede ser incorrecto al volver a la pose o a la zona que lo sostiene.
 
 1. **Tamaño de salida.** Abrir la referencia completa y localizar el punto focal, lo que pasa en la escena y qué partes no debería competir con él. Usar miniatura sin herramienta de detalle para analizar las masas de luz y sombra.
