@@ -14,6 +14,8 @@ Se trata de **apuntalamiento progresivo**, no de entrenamiento del LLM ni de un 
 
 ## 2. Cómo mirar antes de tocar la herramienta
 
+Si faltan referencias para resolver una pregunta concreta, consultar [cómo buscarlas y sintetizarlas](REFERENCIAS_WEB.md) antes de cerrar la ficha.
+
 La [puerta de análisis fino](SKILL.md#puerta-de-arranque-análisis-fino-antes-de-pintar) es un requisito de arranque. No sustituirla por «luego ya afinaré». La hoja de observación, las mediciones y las preguntas se preparan antes de pintar.
 
 Cuando haya que comparar proporciones o una posición difícil, añade una [cuadrícula guía que se amplía con el lienzo](SKILL.md#cuadrícula-de-observación-y-zoom). Identifica la misma casilla en ambas imágenes, subdivide solo si lo exige el detalle, vuelve a comparar casillas vecinas y apaga la guía antes de exportar.

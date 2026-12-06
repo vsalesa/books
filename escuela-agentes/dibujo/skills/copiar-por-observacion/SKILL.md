@@ -66,6 +66,8 @@ Comprueba primero con la sombra proyectada apagada: ¿se entiende qué cara mira
 
 ## Puerta de arranque: análisis fino antes de pintar
 
+Si una fuente no resuelve una pregunta del análisis, abrir [búsqueda y síntesis de referencias](REFERENCIAS_WEB.md): obtener de cada una una observación concreta y recomponer con cámara, escala y luz coherentes. No pegar fragmentos de distintas imágenes.
+
 **El aprendizaje se aplica desde el momento cero**, no se deja para una revisión tardía. Antes del primer trazo de ilustración, cotejar el encuadre completo y abrir una cuadrícula con microrecortes de las zonas relevantes. Se permiten marcas de medición **solo en una hoja de observación aparte**, no pintar el arte todavía. El análisis se considera listo cuando cada zona crítica tiene: referencia/recorte y ancla; forma y perspectiva; planos de luz, medias tintas, sombras y apoyos; material/grano; diferencia visible frente al punto de partida; corrección propuesta; y una prueba de aceptación tanto en recorte como en conjunto. Identificar incertidumbres: si falta observar una forma o relación decisiva, no pintar esa zona hasta resolverla; si una región no es determinante, documentar la duda sin inventar detalle.
 
 En una práctica se descubre y prueba una regla. En un encargo nuevo se cargan desde el inicio solo las reglas que apliquen al medio, material y escena, con su alcance y evidencia. Si no han pasado una segunda escena, úsalas como hipótesis, no como garantías. Después de pintar vuelve al mismo mapa de observación: mejora demostrada, pendiente o no que aplicar. [Ejemplo de ficha cerrada antes de pintar: piedra, manta y pedregal](ANALISIS_PREVIO_CUENCO.md).
