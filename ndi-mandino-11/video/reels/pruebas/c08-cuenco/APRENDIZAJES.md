@@ -27,3 +27,9 @@ Referencia concreta para estudiar materiales: [cuenco generado](../../../../ilus
 Stable Diffusion 1.5 cargó con el ejecutable compatible de stable-diffusion.cpp `e92e86f` (compilación Ubuntu 24.04) y llegó a iterar en CPU: 2 de 20 pasos, en torno a 19 s por paso. El peso de 4 GB se verificó por SHA-256. El ejecutable más nuevo, compilado para Ubuntu 26.04, no se usa en el ordenador actual.
 
 La sesión de cálculo no sobrevivió al siguiente arranque del entorno y no quedó un PNG recuperable; fue la segunda interrupción de la vía local. **Compatibilidad del motor demostrada, imagen no evaluada.** No volver a descargar y ejecutar en el mismo esquema esperando otro resultado. Para retomar, hace falta una máquina que conserve el proceso hasta la salida o una variante CPU más rápida que quepa en una ejecución; comprobar que abre la imagen al terminar y persistirla inmediatamente. No usar GitHub Actions para estas pruebas.
+
+## Nueva práctica directa: veta y sombra (sin Actions)
+
+[Estudio nuevo](C08_ESTUDIO_VETA.jpg) · [OpenRaster de cinco capas](C08_ESTUDIO_VETA.ora) · [fuente reproducible](estudio_veta.py). No es el retoque del dibujo volcado: es otro cuenco, visto desde arriba, para aislar el material. Se dibujó por código directamente, con Python, Pillow y NumPy, sin SVG importado, generador ni una aplicación de pincel nativo. Ejecutar `python estudio_veta.py` para regenerar.
+
+La prueba separa las pinceladas casi concéntricas de la cara interior y las que siguen el casco por fuera. La franja de sombra pegada al pie lo apoya mejor que una mancha uniforme. Al verla al 100 %, el canto aún tiene un brillo demasiado continuo y la pared un acabado más digital que el dibujo de referencia. Próxima corrección de dibujo: interrumpir el brillo, darle un par de mellas al canto y trabajar una veta irregular en lugar de aumentar el número de rayas. No se incorpora al capítulo.
