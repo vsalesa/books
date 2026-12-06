@@ -3,7 +3,7 @@
 Se consulta esta carpeta **solo** para ver una aplicación concreta de una técnica, cuando sea pertinente al nuevo encargo. No es una parte obligatoria de la skill. No usar estos estudios como referencias por defecto ni cargarlos en una prueba de transferencia sin ejemplos. En un dibujo nuevo mandan el encargo y sus propias referencias.
 
 - [Escena del cuenco](cuenco/README.md): referencia original, recortes, bitácora, pruebas, código y montajes de práctica.
-- [Jarra de barro](../ESCUELA_DIBUJO_JARRA.jpg): segundo ejemplo de volumen y apoyo con otro material.
+- [Jarra de barro](jarra/README.md): ejemplo independiente de volumen y apoyo con otro material.
 
 ## Tableros de ejercicios
 

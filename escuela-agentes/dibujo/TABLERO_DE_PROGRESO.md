@@ -1,5 +1,3 @@
-# Tablero del estudio del cuenco
+# Acceso a los tableros
 
-El tablero es exclusivo de este ejemplo. Se conserva este enlace permanente; las puntuaciones y el plan activo se mantienen en el archivo de la carpeta del caso.
-
-[Ir a la nueva ubicación](ejemplos/cuenco/TABLERO_DE_PROGRESO.md).
+[Consultar los tableros de los ejercicios](ejemplos/README.md#tableros-de-ejercicios). Cada tablero se actualiza en su propia carpeta; esta página es solo un enlace de navegación.
