@@ -21,3 +21,9 @@ Fecha: 6 de diciembre de 2026. **Prueba de método; ningún resultado de esta ca
 5. **Dos aprobaciones distintas.** La técnica pasa si se puede repetir, editar y exportar. El arte pasa si el cuenco, el cordel y la manta se entienden sin explicación y la lámina puede ponerse al lado de la referencia sin que salte el cambio de acabado. Revisar coherencia de los niños en una escena con rostros antes de extender el método a toda la serie. Si solo pasa el primer filtro, rotular «prueba», no «arte final».
 
 Referencia concreta para estudiar materiales: [cuenco generado](../../../../ilustraciones/C08_CUENCO_PRUEBA_V1.png), no aprobado para insertarse en el libro. Estilo de familia y decisiones válidas: [inventario visual](../../../../ilustraciones/INVENTARIO.md). Confirmar que no se repiten dibujos entre planos del montaje.
+
+## Límite operativo detectado en la generación local
+
+Stable Diffusion 1.5 cargó con el ejecutable compatible de stable-diffusion.cpp `e92e86f` (compilación Ubuntu 24.04) y llegó a iterar en CPU: 2 de 20 pasos, en torno a 19 s por paso. El peso de 4 GB se verificó por SHA-256. El ejecutable más nuevo, compilado para Ubuntu 26.04, no se usa en el ordenador actual.
+
+La sesión de cálculo no sobrevivió al siguiente arranque del entorno y no quedó un PNG recuperable; fue la segunda interrupción de la vía local. **Compatibilidad del motor demostrada, imagen no evaluada.** No volver a descargar y ejecutar en el mismo esquema esperando otro resultado. Para retomar, hace falta una máquina que conserve el proceso hasta la salida o una variante CPU más rápida que quepa en una ejecución; comprobar que abre la imagen al terminar y persistirla inmediatamente. No usar GitHub Actions para estas pruebas.
