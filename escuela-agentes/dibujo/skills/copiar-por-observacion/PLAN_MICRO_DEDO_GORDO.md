@@ -1,0 +1,16 @@
+# Microestudio · el dedo gordo junto a la tira de la sandalia
+
+**Recorte observado antes de intervenir:** original x1290–1490 / y450–569; estudio x966–1043 / y327–400. Son recortes de contexto, no medidas fisiológicas: las dos ilustraciones tienen distinta proyección. Tomar como anclas el dedo vecino, la tira y el borde de la suela.
+
+| Variable | Qué se ve en el original y qué falla en el estudio |
+|---|---|
+| F1 · forma | El dedo se arquea desde el empeine y el extremo se retrae bajo el dorso. La punta conserva un pequeño plano redondeado, no una esfera. En el estudio el extremo es más ancho, redondo y proyectado que en la referencia. |
+| F2 · unión | El surco con el dedo vecino se oscurece donde se juntan abajo y se pierde al subir. En el estudio parece una línea arqueada larga. Mantener el dedo vecino como ancla. |
+| L2 · falange | El cambio de plano se lee con una media tinta angosta y pliegues cortos donde se flexiona. No dibujar bandas alrededor del dedo ni extender la sombra al empeine. |
+| M1/L2 · uña | La uña es pequeña y asimétrica, desplazada hacia el borde que mira al dedo vecino. Tiene un claro propio y un borde corto en sombra, no un óvalo brillante con contorno completo. |
+
+**Orden:** primero retraer y curvar solo este dedo; comparar con el anterior. Solo después, en una segunda capa lógica, añadir la oscuridad de unión, dos marcas cortas de falange y un contraste leve de uña. Conservar tira, empeine, dedo vecino y borde de la suela. No extrapolar las mismas medidas a los otros dedos. Reutilizar [bucle de revisión](BUCLE_REVISION_VISUAL.md), F1/F2 antes de L2 y M1.
+
+**Resultado de la microprueba:** la forma A retrae visualmente la punta, pero deja un reborde claro artificial junto a la suela. B distingue mejor la uña, pero no corrige ese reborde. No se adopta el retoque. Para la próxima prueba, reconstruir explícitamente el contorno conjunto dedo–suela en vez de deformar la mancha de luz existente; luego repetir las tres marcas pequeñas con la forma ya resuelta. No propagar este fallo a otros dedos. En A cambian 1.493 píxeles de la zona; en B, 859 respecto a A. El alfa del montaje y todos los píxeles fuera de la zona delimitada se mantienen. No se integra ninguna capa.
+
+Regenerar desde el montaje sepia fijado en `3c08de5f1df80d54031f039529b3152bcd3b2790`: `python estudio_un_dedo.py CUENCO_MONTAJE_SEPIA.ora --reference original.png --out prueba`. Usa los ensayos previos de `estudio_nudo_y_dedos.py` y `estudio_cuerda_pie_sepia.py`.
