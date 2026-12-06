@@ -25,7 +25,7 @@ Víctor dio el visto bueno al **cuenco volcado aislado**, no al pie ni al montaj
 
 ## Iteración controlada · dedos y luz del pie
 
-[Antes](https://github.com/vsalesa/books/blob/2d8edc42e75a1bc0790d6a2b252c21e39d8d0113/escuela-agentes/dibujo/PIE_SANDALIA_ESTUDIO.jpg) · [siguiente intento](../../PIE_SANDALIA_ESTUDIO.jpg). Se suavizó el borde de las uñas y se cambió la sombra bajo los dedos sin recolocar la suela ni redibujar el cuero. Se verificó una diferencia de 10.020 píxeles RGBA dentro de x895–1058, y303–402 en el encuadre 1320 × 646; no cambió ningún píxel fuera de esa región. Mejora observada, no aprobación del elemento ni de la composición. Véase [cómo repetir la prueba](MANUAL.md).
+[Antes](https://github.com/vsalesa/books/blob/2d8edc42e75a1bc0790d6a2b252c21e39d8d0113/escuela-agentes/dibujo/PIE_SANDALIA_ESTUDIO.jpg) · [siguiente intento](https://github.com/vsalesa/books/blob/08635bb2ffc4a4e94e6e205a6c8ccca234802554/escuela-agentes/dibujo/PIE_SANDALIA_ESTUDIO.jpg). Se suavizó el borde de las uñas y se cambió la sombra bajo los dedos sin recolocar la suela ni redibujar el cuero. Se verificó una diferencia de 10.020 píxeles RGBA dentro de x895–1058, y303–402 en el encuadre 1320 × 646; no cambió ningún píxel fuera de esa región. Mejora observada, no aprobación del elemento ni de la composición. Véase [cómo repetir la prueba](MANUAL.md).
 
 ## Revisión abierta · pierna y sandalia
 
@@ -48,3 +48,10 @@ Orden para continuar, una pasada cada vez: **comprobar ejes de pierna, tobillo y
 **Control**: 17.027 píxeles cambian entre x1139–1276 e y0–159; el canal alfa es idéntico. Correas, suela y dedos quedan fuera. El cambio da algo más de volumen sin oscurecer toda la pierna; todavía no acredita acabado ni aprobación de elemento. La sombra se guarda como capa de ensayo; el pie canónico, cordel, cuenco y arte del libro quedan intactos.
 
 Regenerar desde la [capa canónica del pie](https://github.com/vsalesa/books/blob/08635bb2ffc4a4e94e6e205a6c8ccca234802554/escuela-agentes/dibujo/PIE_CAPA_1320x646.png): `python estudio_sombra_pierna.py PIE_CAPA_1320x646.png` (Pillow y NumPy).
+
+
+### Anatomía de los dedos · nuevo ensayo
+
+[Antes y después](../../DEDOS_COMPARATIVA.jpg) · [estudio actualizado](../../PIE_SANDALIA_ESTUDIO.jpg) · [fuente](../../estudio_pie.py). Se redibujaron los dedos en perspectiva partiendo del antepié común: formas y largos visibles diferentes, oclusiones cortas, uñas con un borde perdido y pliegues ligados al giro de la falange. La sombra de apoyo previa se mantuvo al aislar el cambio. Frente a la versión 08635bb cambian 10.176 píxeles RGBA, todos en x895–1058, y305–402 (1320 × 646). No se movieron las correas ni la suela; tampoco se incorporaron los ensayos de inclinación o sombra de la pierna.
+
+Al ampliar se ven mejor la dirección de cada dedo y los pliegues; al reducir el grupo se lee como parte del pie. Algunas separaciones aún reclaman un borde más sutil: no es aprobación del elemento completo. El criterio reutilizable de detalle está en [la skill](SKILL.md) y [el manual](MANUAL.md#dedos-resolver-forma-antes-que-uñas). Cuenco, cordel, montaje y arte del libro intactos.
