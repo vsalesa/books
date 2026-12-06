@@ -34,3 +34,9 @@ Víctor detectó deformación en el pie, poca definición, proporciones relativa
 [Estudio aislado](PIE_SANDALIA_ESTUDIO.jpg) · [capa transparente posicionada respecto al encuadre 1320 × 646](PIE_CAPA_1320x646.png) · [fuente](estudio_pie.py). La vista aislada se amplía para juzgar definición; la capa conserva las proporciones para una futura composición, con ancho útil de aproximadamente un tercio del cuadro, similar a la referencia. Ejecutar `python estudio_pie.py` con Pillow y NumPy.
 
 **Aprendizaje de esta pasada:** los dedos pierden naturalidad cuando se dibujan como cinco círculos aislados. Deben salir de un mismo empeine, tener anchos distintos y solaparse en perspectiva. La sandalia gana definición con la suela afinada, sus puntadas y la sombra que dejan las correas sobre la piel. Todavía hay demasiado orden en las puntadas y las uñas; el pie no está aceptado como acabado final. No se rehízo aquí el cordel ni se ensambló una nueva lámina.
+
+### 02b · Cordel de tres cabos
+
+[Estudio aislado, recorrido y detalle](CORDEL_ESTUDIO.jpg) · [cordel a escala](CORDEL_CAPA_1320x646.png) · [sombra separada](CORDEL_SOMBRA_1320x646.png) · [fuente](estudio_cordel.py). Reproducir con `python estudio_cordel.py` (Pillow, NumPy y SciPy). Sin importar imágenes, sin generador ni Actions.
+
+La primera lámina sugería el trenzado con rayas superpuestas a un trazo uniforme. Aquí cada cabo pasa por delante y luego queda parcialmente tapado por el siguiente. El giro se orienta a lo largo de la curva; una punta muestra fibras sueltas. Se comprobó a tamaño del encuadre 1320 × 646 y en un detalle a la resolución de dibujo: el cuerpo queda en torno a 10 píxeles de ancho y sigue reconociéndose. Ese grosor es provisional hasta contrastar todas las proporciones. La sombra está separada para que en montaje se puedan distinguir los tramos apoyados en la manta de los que rodean el pie del cuenco. El pie y la lámina completa no cambiaron.
