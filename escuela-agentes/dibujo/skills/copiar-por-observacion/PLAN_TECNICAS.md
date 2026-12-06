@@ -41,3 +41,5 @@ Before painting, record: `brief/baseline · crop/anchor · visible risk · named
 ## Aplicación · romper una trama demasiado periódica
 
 [Ficha de observación y prueba bajo la suela](PLAN_TRAMA_SUELA.md). Limit the trial to the thread pattern; preserve broad lighting and silhouette. When reducing an overly regular pattern, replace it with coherent, interrupted directions rather than simply blurring it. Compare the thread grouping with the original at the same scale.
+
+[Prueba controlada de pendiente tonal](PLAN_PENDIENTE_GRADIENTE.md): distinguir la diferencia de valor de la distancia de transición; cotejar en la tela misma, a idéntica amplitud y contorno.
