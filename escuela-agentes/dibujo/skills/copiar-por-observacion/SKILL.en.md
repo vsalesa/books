@@ -145,3 +145,6 @@ Review the image before reading its author's self-evaluation. Rate **composition
 [Bowl script](../../estudio_cuenco_volcado.py) (Pillow, NumPy; seed 13344, 26° study-specific projection) · [rope](../../estudio_cordel.py) (also SciPy; seeds 1391/631) · [foot](../../estudio_pie.py) (450 × 460 local, full 1320 × 646 at (870,0), seeds 863/13793, needs [layer seed file](../../pie_semilla_capas.txt); isolated PNG does not contain a separate ground shadow). Run each by filename in a writable folder with prerequisites installed. This is not approved composition or a transfer result.
 
 [Spanish edition](SKILL.md) · [English editor recipes](EDITORS.en.md).
+
+
+**Mandatory recursive breakdown.** Use the [recursive micro-review](BUCLE_REVISION_VISUAL.md#despiece-recursivo-obligatorio--del-grupo-a-la-microforma) before corrective passes, from scene to object to feature, until further subdivision no longer changes a visible drawing decision. See the worked toe and complete-scene examples.

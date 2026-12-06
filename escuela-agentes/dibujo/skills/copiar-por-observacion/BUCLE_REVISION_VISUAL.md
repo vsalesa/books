@@ -38,3 +38,15 @@ Ejes de iteración, no notas de calidad: una variable puede estar `pasa`, `itera
 ## English summary
 
 Inventory all visible zones, then cycle through intent/composition, shape and perspective, value/light/contact, color, material/grain, edges, and final integration. In each pass test one cause; state the invariant and a visible acceptance check before drawing. Compare at matched crop scale and in the whole image. Adopt only without relevant regressions; after two failures with the same cause, re-observe or change the technique, rather than adding detail. Re-open downstream checks whenever an upstream variable changes. Document rejected or pending passes. The coverage script checks that the review has no skipped inventory entries; it neither sees the picture nor certifies visual quality.
+
+
+## Despiece recursivo obligatorio · del grupo a la microforma
+
+Un recorte no es una hoja terminal si contiene dos rasgos visibles que requieren decisiones distintas: por ejemplo, un dedo contiene punta, unión, uña y marcas de flexión. Recorrer **escena → objeto → subpieza → microforma**; a cada nivel dar un nombre y un recorte con anclas que incluyan parte de la pieza vecina. En cada hoja, registrar contorno/posición, materia/dirección, claro–media tinta–sombra/contacto y qué no se alcanza a observar. Seguir dividiendo mientras el **detalle visible cambie lo que hay que dibujar**; no inventar poros o partes tapadas para completar la tabla. Antes de cerrar el grupo, comprobar que ningún hijo visible quede sin veredicto; un veredicto del grupo no da por resueltos los hijos. Si hay incertidumbre real, dejarla abierta con el motivo.
+
+**Ciclo por hoja:** observar ampliado con el vecino → escribir dónde difiere → una microprueba (forma antes de sombra y materia) → comprobar en recorte con el vecino → reensamblar y volver a tamaño final. Si al retocar aparece un borde artificial al reintegrar, no adoptar aunque la ampliación aislada parezca mejor.
+
+- [Ejemplo 1: cinco dedos](PLAN_CINCO_DEDOS.md). Un recorte y un juicio por dedo; el caso del dedo gordo se desciende a [punta, unión, pliegue y uña](PLAN_MICRO_DEDO_GORDO.md).
+- [Ejemplo 2: despiece de toda la escena](PLAN_DESPIECE_MINUCIOSO_CUENCO.md). El cuenco se divide en disco, canto, hombros, vetas y boca de apoyo; el mismo árbol se usa para cuerda, manta, gravilla y calzado.
+
+**English:** Recursively split scene → object → part → feature while a visible distinction would change the drawing. A parent review never substitutes for the visible children. Preserve adjacent anchors in every crop, record unavailable evidence explicitly, make one change, and check the reintegration at output size. The examples audit each toe and then break down every region of the full bowl scene.

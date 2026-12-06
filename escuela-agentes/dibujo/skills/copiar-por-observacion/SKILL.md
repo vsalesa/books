@@ -130,3 +130,6 @@ Para el uso real de pinceles, consulta [Krita y GIMP: ejecución, presets y cont
 Entregar el plan junto al estado real: distinguir lo observado, dibujado, probado y pendiente. En Books los estudios quedan fuera del libro a menos que su director apruebe esa incorporación.
 
 **Formato de entrega:** referencia y propósito; reglas `id · observación · acción · comprobación · estado`; pasos `id · depende de · salida · aceptación`; evidencias y límites. Consultar el [manual detallado de uso de la herramienta y relevo](MANUAL.md) cuando se vaya a dibujar o entregar el proceso a otro agente. Abrir [el caso del cuenco](CASO_CUENCO.md) solo si se necesita un ejemplo. No cargar todo el manual de Books.
+
+
+**Despiece al mínimo detalle observable.** Aplica el [despiece recursivo del bucle de revisión](BUCLE_REVISION_VISUAL.md#despiece-recursivo-obligatorio--del-grupo-a-la-microforma) antes de corregir: escena, objeto, parte y microforma. Mira los ejemplos de dedos y de escena completa si el primer recorte oculta causas distintas. Cierra cada hoja y revisa cómo encaja con la vecina.
