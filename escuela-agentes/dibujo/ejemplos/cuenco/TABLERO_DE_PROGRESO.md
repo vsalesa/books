@@ -1,5 +1,9 @@
 # Tablero de progreso · estudio del cuenco
 
+[![Estado actual de las puntuaciones](ESTADO_PROGRESO_CUENCO.png)](ESTADO_PROGRESO_CUENCO.png)
+
+[Meta 4/4, método, pruebas y evidencias por zona](PLAN_DESPIECE_MINUCIOSO_CUENCO.md#objetivo-de-calidad-44-por-detalle-aplicable).
+
 **Corte: 6 de diciembre de 2026.** Revisión del estudio respecto al original, no estado editorial del libro. Las notas son mi evaluación de la evidencia disponible, no calificaciones tuyas ni una medición automática. «Ensayado» indica que hay una prueba guardada, no que la haya integrado o dado por buena.
 
 | Nivel | Qué significa | Detalles |
@@ -92,3 +96,6 @@
 ## Cómo se mantiene
 
 Después de cada pasada, actualizar **solo las filas que se hayan cotejado** y recalcular las cantidades. Si la prueba mejora un rasgo pero no cambia su nivel, conservar la nota y cambiar la evidencia o el siguiente paso. Solo subir a 3/4 o 4/4 con original, recorte comparable y escena completa sin una regresión relevante. Los elementos sin evidencia suficiente quedan con raya. Actualizar este mismo archivo, no crear un tablero nuevo por versión. Git conserva la evolución.
+
+Regenerar el PNG en este mismo directorio con `python generar_grafico_progreso.py`. Registrar con cada nota la referencia, el comparativo, el resultado y el commit; actualizar juntos el tablero y el PNG. El PNG incluye la huella SHA-256 del tablero del que salió.
+

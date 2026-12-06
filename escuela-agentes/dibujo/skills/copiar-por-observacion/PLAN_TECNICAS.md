@@ -6,6 +6,8 @@
 
 | Campo | Escribir antes de empezar |
 |---|---|
+| Objetivo de calidad | Qué debe poder verse en el mejor resultado, cómo se decide que ha pasado, y qué defecto obliga a repetir. Separar meta y nivel actual. |
+| Evidencia | Vincular referencia, punto de partida y prueba antes/después; explicar criterio, resultado observado e invariantes. Conservar evidencia de regresiones o descartes. |
 | Encargo y versión | Escena, tamaño de salida, material, luz, referencias comparables, versión de partida. |
 | Riesgos por zona | Cuadrícula/recorte, ancla, diferencia decisiva, por qué importa al conjunto. |
 | Técnica y procedencia | Regla local o apartado de una skill, enlace o revisión y alcance de su evidencia. No traer técnicas incompatibles con la herramienta o el encargo. |
