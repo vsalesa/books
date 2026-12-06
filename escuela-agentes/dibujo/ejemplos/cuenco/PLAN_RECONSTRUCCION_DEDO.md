@@ -11,3 +11,9 @@ Partida: [observación individual](PLAN_MICRO_DEDO_GORDO.md) y [los otros cuatro
 **Siguiente ensayo:** redibujar el punto oscuro de la unión con el vecino y dos caras de la falange, manteniendo el empeine. Uña solo después de comprobar el apoyo y la punta; no extender el mismo método a los otros dedos hasta que se sostenga en el conjunto. Regeneración: `python reconstruir_dedo_apoyo.py base.ora --reference original.png --out prueba`, con base sepia fijada en `3c08de5f1df80d54031f039529b3152bcd3b2790` y los dos scripts anteriores de cuerda y dedos en el mismo directorio.
 
 [Tablero permanente de progreso](TABLERO_DE_PROGRESO.md). Después de la siguiente prueba, actualizar la fila cotejada, su evidencia y foco; no subir la nota sin superar su criterio visual.
+
+## Prueba de contacto tras reconstruir el extremo · 6 de diciembre
+
+**Hipótesis:** separando el surco del vecino de la sombra corta bajo la punta se reduce la pestaña clara sin oscurecer toda la falange. [Original / antes / sombra estrecha / caída ancha](DEDO_GORDO_APOYO_LOCAL_COMPARATIVA.jpg). A y B tienen el mismo recorrido y niveles máximos; solo cambia el ancho transversal de la sombra principal. A cambia 364 píxeles y B 471, ambos en x988–1025 / y376–395; el alfa y el resto de la escena no cambian. [Regeneración](prueba_contacto_f1.py).
+
+**Decisión: no promover; F1 sigue en 1/4.** La caída ancha asienta un poco mejor el dedo en el recorte, pero el reborde estrecho de la unión no desaparece de forma natural. Sigue faltando el giro oblicuo de la falange y la diferencia no se sostiene a tamaño de salida. No retocar uñas o grano para taparlo. Tras probar dos anchuras, volver a comprobar el contorno y la relación de alturas con el segundo dedo antes de otra sombra.
