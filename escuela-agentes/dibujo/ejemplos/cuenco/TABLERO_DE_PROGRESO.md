@@ -17,15 +17,15 @@
 
 **42 detalles registrados · 1 con correspondencia suficiente · 40 necesitan trabajo · 1 por puntuar.** No saco una nota media: el sepia no compensa un dedo que no apoya o una boca de cuenco mal resuelta.
 
-**En foco: F1, dedo gordo.** El usuario pide ir de uno en uno. El nuevo perfil elimina parte del borde antiguo, pero el pie aún no asienta de forma natural. Se mantiene **1/4**. Gravilla pendiente y sin cambios en esta prueba.
+**Identificación corregida.** Víctor señaló que el recorte ensayado corresponde al dedo pequeño (F5), no al dedo gordo (F1). No se acredita ningún avance para F1. Gravilla y otros dedos no intervenidos en esta prueba.
 
 [Mapa de recortes comparados](MAPA_MICROESCENA_COMPARADO.jpg) · [Plan de despiece completo](PLAN_DESPIECE_MINUCIOSO_CUENCO.md)
 
 ## Última evolución del dibujo
 
-**F1 · silueta y cuero receptor.** A redibuja la punta sin deformar la mancha anterior; B añade una uña parcial y una marca de flexión. Queda una franja lisa entre la punta y el cuero: el apoyo sigue sin pasar.
+**F5 · dedo pequeño, antes rotulado como F1.** Se conserva el ensayo como evidencia de F5: la punta reconstruida todavía no se asienta bien sobre el cuero. Se mantiene el nombre histórico del archivo para no romper enlaces; el rótulo y el pie de la comparativa sí están corregidos.
 
-[![Original y dos variantes de F1](DEDO_GORDO_FORMA_APOYO_COMPARATIVA.jpg)](DEDO_GORDO_FORMA_APOYO_COMPARATIVA.jpg)
+[![Original y dos variantes del dedo pequeño (F5)](DEDO_GORDO_FORMA_APOYO_COMPARATIVA.jpg)](DEDO_GORDO_FORMA_APOYO_COMPARATIVA.jpg)
 
 [Procedimiento reproducible](prueba_f1_forma_apoyo.py).
 
@@ -77,7 +77,7 @@ Separación de luces y sombras antes de retocar la textura. El valle se lee algo
 
 ## Estado de trabajo y horarios
 
-**6 dic., 23:39 (Madrid).** Ensayo solo F1, guardado sin integración. **Siguiente tanda: lunes 7 dic., 00:10 (Madrid)**, F1 en sección: morfología, dos apoyos cortos y continuidad con el cuero. PG1/PG2 se mantienen en cola y no se van a tratar a la vez.
+**6 dic., 23:39 (Madrid).** Ensayo F5, guardado sin integración. **Siguiente tanda: lunes 7 dic., 00:10 (Madrid)**, cotejar la orientación del pie e identificar el dedo gordo real antes de pintar. PG1/PG2 se mantienen en cola y no se van a tratar a la vez.
 
 **Domingo 6 de diciembre de 2026, 23:01 (hora peninsular).** Terminó la sexta tanda. No quedan inicios programados en esta serie; el estudio está en pausa.
 
@@ -184,11 +184,11 @@ En las fichas de abajo, «comparativa» señala la mejor evidencia disponible, n
 
 | ID | Detalle | Nota | Estado | Qué falta o qué conservar | Comparativa y selección |
 |---|---|---:|---|---|---|
-| F1 | Dedo gordo: forma, unión, uña | 1/4 | [ensayado sin promoción](PLAN_RECONSTRUCCION_DEDO.md#silueta-conjunta-f1f2-y-plano-de-apoyo--6-de-diciembre) · [A/B](DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg) | Volver a modelar los planos, no alargar la sombra ni adelantar la uña. | [Comparativa](DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg). Ninguna versión pasa. B retrae la punta, pero en conjunto ambos perfiles quedan lisos.  [Nueva prueba](DEDOS_PLANOS_DISTALES_COMPARATIVA.jpg): El reborde oscuro no reconstruye el apoyo. [Ensayo aislado F1](DEDO_GORDO_FORMA_APOYO_COMPARATIVA.jpg): queda una franja impropia sobre el cuero. |
+| F1 | Dedo gordo: forma, unión, uña | 1/4 | [ensayado sin promoción](PLAN_RECONSTRUCCION_DEDO.md#silueta-conjunta-f1f2-y-plano-de-apoyo--6-de-diciembre) · [A/B](DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg) | Volver a modelar los planos, no alargar la sombra ni adelantar la uña. | [Comparativa](DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg). Ninguna versión pasa. B retrae la punta, pero en conjunto ambos perfiles quedan lisos.  [Nueva prueba](DEDOS_PLANOS_DISTALES_COMPARATIVA.jpg): El reborde oscuro no reconstruye el apoyo. La comparativa antes rotulada F1 corresponde a F5 y no se usa como evidencia aquí. |
 | F2 | Segundo dedo: punta, unión, uña | 1/4 | [ensayado en pareja](DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg) | Ajustar el plano distal y fundir el giro hacia el tercer dedo sin un borde duro. | [Comparativa](DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg). Sin promoción. La diferencia de altura no se sostiene sin resolver la unión con el tercero.  [Nueva prueba](DEDOS_PLANOS_DISTALES_COMPARATIVA.jpg): El plano más corto sigue sin integrarse con F3. |
 | F3 | Tercer dedo: eje, pliegue, uña | 1/4 | [ensayado](PLAN_CINCO_DEDOS.md) | Conservar el eje oblicuo y dar a la uña un borde parcial y blando. | [Comparativa](CINCO_DEDOS_COMPARATIVA.jpg). Uña y eje más distinguibles en el recorte, sin aprobación del acabado. |
 | F4 | Cuarto dedo: proporción, unión, uña | 1/4 | [ensayado](PLAN_CINCO_DEDOS.md) | Acortar y estrechar frente al tercero sin ennegrecer el contacto. | [Comparativa](CINCO_DEDOS_COMPARATIVA.jpg). Sin variante aceptada; la parte anterior sigue lisa y poco diferenciada del tercero. |
-| F5 | Dedo pequeño: visibilidad y apoyo | 1/4 | [ensayado](PLAN_CINCO_DEDOS.md) | Separarlo del vecino con un contacto pequeño y una uña discreta. | [Comparativa](CINCO_DEDOS_COMPARATIVA.jpg). No se distingue bien del vecino. La prueba no cambia el punto de partida.  [Nueva prueba](DEDOS_PLANOS_DISTALES_COMPARATIVA.jpg): La uña discreta no arregla por sí sola el solape. |
+| F5 | Dedo pequeño: visibilidad y apoyo | 1/4 | [ensayado](PLAN_CINCO_DEDOS.md) | Separarlo del vecino con un contacto pequeño y una uña discreta. | [Comparativa](CINCO_DEDOS_COMPARATIVA.jpg). No se distingue bien del vecino. La prueba no cambia el punto de partida.  [Nueva prueba](DEDOS_PLANOS_DISTALES_COMPARATIVA.jpg): La uña discreta no arregla por sí sola el solape. [Ensayo F5 corregido](DEDO_GORDO_FORMA_APOYO_COMPARATIVA.jpg): sigue sin asentarse bien. |
 | F6 | Empeine: piel y textura fina | 2/4 | [ensayado](PLAN_CIERRE_CUERDA_Y_PIE.md) | Quitar el rayado sin aplanar la piel ni extender la sombra del pie. | [Comparativa](CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg). Se atenúa el rayado sin sombrear todo el empeine. El granulado se revisará en su escala. |
 | F7 | Tiras: arco, cruce, costura y cuero | 1/4 | [observado](PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Corregir recorrido y anchos antes del desgaste. | [Comparativa](TIRAS_DIMENSION_COMPARATIVA.jpg). Pruebas de proporciones registradas; no hay un cruce y una costura aceptados en conjunto. |
 | F8 | Suela: perfil, canto, costura y apoyo | 1/4 | [observado](PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Separar los planos y comprobar que apoyan antes de marcar costura. | [Comparativa](PIE_SANDALIA_ESTUDIO.jpg). Hay un canto de trabajo; falta un control separado de sus planos, costura y apoyo. |
@@ -304,11 +304,11 @@ El detalle está dentro del tablero. Los estudios se pueden desplegar por zona; 
 <details open>
 <summary><strong>Pie y sandalia: cinco dedos, empeine, tiras, suela y lazo</strong></summary>
 
-**6 dic., F1 · una corrección cada vez.** El original gira hacia F2 y apoya en una franja corta, no en un casquete sobre la suela. Se fijó un recorte y la intervención se limitó a F1: A recompone la silueta y pinta solo el cuero que deja libre; B conserva esa forma y ensaya uña y flexión. No se añadió sombra al empeine ni se cambió la costura, el contraste global o los vecinos. En el recorte, 2.273 y 2.265 píxeles cambian respectivamente; no se usó ningún píxel del original para pintar.
+**6 dic., F5 · identificación corregida por Víctor.** El recorte marcado como F1 era el del dedo pequeño. La intervención se conserva sin atribuirla al dedo gordo: A recompone la silueta y pinta solo el cuero que deja libre; B conserva esa forma y ensaya uña y flexión. No se añadió sombra al empeine ni se cambió la costura, el contraste global o los vecinos. En el recorte, 2.273 y 2.265 píxeles cambian respectivamente; no se usó ningún píxel del original para pintar.
 
-[![Original y dos variantes de F1](DEDO_GORDO_FORMA_APOYO_COMPARATIVA.jpg)](DEDO_GORDO_FORMA_APOYO_COMPARATIVA.jpg)
+[![Original y dos variantes del dedo pequeño (F5)](DEDO_GORDO_FORMA_APOYO_COMPARATIVA.jpg)](DEDO_GORDO_FORMA_APOYO_COMPARATIVA.jpg)
 
-**Dictamen:** la uña se distingue mejor en B, pero todavía parece una placa y la franja debajo del dedo, un parche. No se integra ni sube nota. En lugar de volver a pintar el óvalo entero, aislar en sección la cara superior, el giro al lado de F2 y el plano inferior antes de reconstruir sus dos contactos. La prueba de transferencia se reserva para cuando se acredite una corrección en el caso, no se declara aprendizaje validado. [Código](prueba_f1_forma_apoyo.py).
+**Dictamen:** la uña se distingue en B, pero la franja debajo del dedo parece un parche. No se integra ni sube nota. Antes de continuar con F1, cotejar el pie completo, el lado medial y el extremo del dedo pequeño; no reutilizar sin cotejo la numeración ni las coordenadas de mapas previos. [Código](prueba_f1_forma_apoyo.py).
 
 **6 dic., segunda serie · encaje sobre el cuero.** Se reemplazó el reborde previo por cuero muestreado debajo de los apoyos en el estudio; encima se repintaron las cinco siluetas del mapa, sin usar píxeles del original. A aísla el plano receptor y B añade giro y sombra breve debajo de cada punta. Las diferencias respecto al control se limitaron a 4.051 píxeles en A y 4.041 en B, en el rectángulo x889–1038, y333–400. No se repintó el empeine ni se añadieron uñas.
 

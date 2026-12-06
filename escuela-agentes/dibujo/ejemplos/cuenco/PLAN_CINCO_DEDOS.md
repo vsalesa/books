@@ -1,5 +1,8 @@
 # Cinco microrecortes, del dedo pequeño al gordo
 
+**Corrección de orientación, 6 dic.** Víctor identificó como dedo pequeño (F5) el recorte rotulado F1 en la prueba de forma y apoyo. No usar esa comparativa, su máscara ni sus coordenadas para pintar el dedo gordo. Antes de reusar los mapas previos, identificar ambos extremos anatómicos en el original y alinearlos con el montaje a la misma escala. Las notas no cambian por corregir el rótulo.
+
+
 Anclas: línea de la suela, tira y hueco entre dedos. Los recortes se solapan para ver los apoyos, pero cada intervención se limita a su dedo. El orden numérico anatómico va del 1 (gordo) al 5 (pequeño). Estos valores son observaciones de una proyección dibujada, no medidas anatómicas; cuando una marca apenas se ve, no completar lo que no se ve.
 
 | Dedo | Forma y posición | Unión y falange | Uña y grano | Prueba concreta |

@@ -1,4 +1,4 @@
-"""F1: reconstruct one toe's distal shape; original appears only in the comparison."""
+"""F5 (historical filename F1): reconstruct one toe's distal shape; original appears only in the comparison."""
 import argparse
 from io import BytesIO
 from zipfile import ZipFile
@@ -30,7 +30,7 @@ outer=poly([(1055,339),(1043,337),(1023,340),(1005,350),(992,363),(990,377),
             (995,388),(1008,395),(1024,396),(1038,391),(1051,380),(1058,365),(1061,350)])
 shape=poly([(1054,340),(1043,337),(1025,340),(1008,351),(998,363),(994,373),
             (998,384),(1008,391),(1021,391),(1032,387),(1043,376),(1052,358),(1058,347)])
-# Work area fades toward the live toe roots, and locks F2 and sandal side stitching.
+# Work area fades toward the live toe roots, and excludes the neighboring toe and sandal side stitching.
 gate=sm((X-988)/10)*sm((Y-345)/11)*sm((1059-X)/8)*sm((399-Y)/7)
 rng=np.random.default_rng(16); n=rng.normal(size=Y.shape)
 g=gaussian_filter(n,2.4); g/=g.std()
@@ -77,6 +77,6 @@ for i,(im,lab) in enumerate(zip((ref,base,draw(False),draw(True)),('Original','A
     u=12+i*313;pen.text((u,10),lab,fill='#282119')
     out.paste(im.resize((300,147),Image.Resampling.LANCZOS),(u,31))
     out.paste(im.crop((921,322,1091,408)).resize((300,152),Image.Resampling.LANCZOS),(u,210))
-pen.text((12,188),'Recorte del dedo gordo y su vecino · misma escala',fill='#282119')
-pen.text((12,378),'Estudio F1 · sin modificar los dedos vecinos, la costura, el empeine ni el color global.',fill='#282119')
+pen.text((12,188),'Recorte del dedo pequeño (F5) y su vecino · misma escala',fill='#282119')
+pen.text((12,378),'Estudio F5 · sin modificar los dedos vecinos, la costura, el empeine ni el color global.',fill='#282119')
 out.save(a.output,quality=92,optimize=True)
