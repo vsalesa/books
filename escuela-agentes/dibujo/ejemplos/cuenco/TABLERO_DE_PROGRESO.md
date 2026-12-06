@@ -37,14 +37,14 @@ Separación de luces y sombras antes de retocar la textura. El valle se lee algo
 
 ## Estado de trabajo y horarios
 
-**Domingo 6 de diciembre de 2026, 18:47 (hora peninsular).** Terminó la prueba de dedos sin promoción. Próxima tanda programada a las 19:15: luces orgánicas de las piedras.
+**Domingo 6 de diciembre de 2026, 19:15 (hora peninsular).** En curso: comprobación de luces irregulares en las dos piedras sin retocar sus siluetas ni apoyos.
 
 | Día | Hora peninsular | Prioridad prevista | Estado al corte |
 |---|---:|---|---|
 | Domingo 6 dic. 2026 | 17:45 | R2a · trenzado en ambas direcciones; conservar contorno, grosor y nudo. | Ensayo concluido · 17:45–17:47 · sin promoción |
 | Domingo 6 dic. 2026 | 18:15 | Conjunto · probar reducción del contraste global sin perder volumen ni sepia. | Ensayo concluido · 18:16–18:17 · A como referencia |
 | Domingo 6 dic. 2026 | 18:45 | Dedos · cotejo uno a uno: forma retraída, falanges, uñas y sombras cortas. | Ensayo concluido · 18:45–18:47 · sin promoción |
-| Domingo 6 dic. 2026 | 19:15 | Piedras · eliminar la repetición de brillos; seguir las caras con claros desiguales. | Programada |
+| Domingo 6 dic. 2026 | 19:15 | Piedras · eliminar la repetición de brillos; seguir las caras con claros desiguales. | En curso · inicio 19:15 |
 
 Los focos de las últimas tres tandas son orientativos: se eligen según la evidencia de la anterior, sin elevar notas por calendario.
 
