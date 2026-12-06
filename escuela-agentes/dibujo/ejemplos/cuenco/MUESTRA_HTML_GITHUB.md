@@ -81,3 +81,84 @@ Aquí se combinan etiquetas HTML con Markdown dentro del desplegable. Las línea
 | Código literal | Mostrar etiquetas como `<script>`, `<style>` e `<iframe>` entre comillas de código. | Ejecutar o incrustar esos objetos en el Markdown renderizado. |
 
 No hay JavaScript, CSS personalizado, iframes, servicios externos ni despliegue. Fuentes: [HTML complementario en Markdown de GitHub](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github), [secciones plegables](https://docs.github.com/es/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-collapsed-sections) y [filtrado de HTML en GFM](https://github.github.com/gfm/#disallowed-raw-html-extension).
+
+
+## 5. Texto, medidas y estructura semántica
+
+<p><strong>Negrita</strong> · <em>cursiva</em> · <ins>subrayado</ins> · <del>descartado</del> · <mark>resaltado</mark> · A<sub>base</sub> → B<sup>2</sup> · <small>nota pequeña</small>.</p>
+
+<p><kbd>⌘</kbd> + <kbd>F</kbd> · <samp>Prueba guardada</samp> · <var>nivel</var> · <code>F1</code> · <abbr title="GitHub Flavored Markdown">GFM</abbr> · <time datetime="2026-12-06">6 de diciembre</time>.</p>
+
+<blockquote><p><q>La nota solo sube si pasa la prueba en el recorte y en el conjunto.</q> <cite>Plan del estudio</cite></p></blockquote>
+
+<dl>
+  <dt>Ensayado</dt><dd>Hay evidencia publicada. No equivale a aprobación.</dd>
+  <dt>Correspondencia suficiente</dt><dd>Se comprueba en el recorte comparable y a escala de salida.</dd>
+</dl>
+
+<ol start="2">
+  <li>Probar una causa.</li>
+  <li>Revisar el recorte y la escena.</li>
+</ol>
+
+HTML de esta sección: párrafos, citas, lista ordenada con inicio, lista de definiciones, énfasis, abreviatura, fecha y teclas. La apariencia de los elementos más pequeños depende del navegador y del tema.
+
+## 6. Tabla con celdas combinadas y secciones anidadas
+
+<table>
+  <caption>Cabecera agrupada, no una tabla Markdown corriente</caption>
+  <thead>
+    <tr><th rowspan="2" scope="col">Zona</th><th colspan="2" scope="colgroup">Pruebas emparejadas</th></tr>
+    <tr><th scope="col">Forma y luz</th><th scope="col">Materia</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">Cuenco</th><td><a href="./CUENCO_SOMBRA_APOYO_COMPARATIVA.jpg">Apoyo</a></td><td><a href="./MANTA_Y_CUENCO_MATERIA_SEPIA_COMPARATIVA.jpg">Veta</a></td></tr>
+    <tr><th scope="row">Manta</th><td><a href="./MANTA_PLIEGUE_BAJO_CUERDA_COMPARATIVA.jpg">Pliegues</a></td><td><a href="./MANTA_PUNTAS_GRANO_COMPARATIVA.jpg">Trama</a></td></tr>
+  </tbody>
+</table>
+
+<details open>
+  <summary>Prueba con el desplegable exterior abierto</summary>
+  <p>Dentro cabe otro desplegable. No es un conjunto de pestañas ni un filtro.</p>
+  <details>
+    <summary>Abrir el desplegable interior</summary>
+    <p><a href="./TABLERO_DE_PROGRESO.md#pie-y-sandalia">Ir a la zona del pie en el tablero</a>.</p>
+  </details>
+</details>
+
+## 7. Imagen según el tema, figura y accesibilidad
+
+<figure>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./EJEMPLO_GRAFICO.svg">
+    <img src="./ESTADO_PROGRESO_CUENCO.svg" alt="Vista de muestra en oscuro o tablero completo en claro" width="650">
+  </picture>
+  <figcaption>Prueba de cambio según el tema del sistema: en oscuro se solicita el SVG compacto; en claro, el gráfico completo. No implica que un tema recalculase notas.</figcaption>
+</figure>
+
+Prueba de enlace con salto a una explicación: <a href="#8-controles-y-multimedia-pruebas-de-frontera">ir a los controles</a>. Las imágenes incluyen texto alternativo.
+
+## 8. Controles y multimedia: pruebas de frontera
+
+No son controles del tablero. Los ejemplos no envían nada ni exponen un reproductor real: sirven para comprobar qué etiquetas conserva el HTML servido por GitHub.
+
+<p>Indicador de ejemplo: <progress max="4" value="2">2 de 4</progress>. Medidor de ejemplo: <meter min="0" max="4" value="2">2 de 4</meter>.</p>
+
+<form>
+  <label>Entrada de muestra <input type="text" value="No editable" disabled></label>
+  <button type="button" disabled>Botón de muestra</button>
+</form>
+
+<p>Objeto de audio sin pista: <audio controls aria-label="Prueba sin pista">Alternativa de audio.</audio></p>
+
+<p>Objeto de vídeo sin pista: <video controls width="180" aria-label="Prueba sin pista">Alternativa de vídeo.</video></p>
+
+<p>SVG escrito como etiqueta: <svg width="30" height="22" aria-label="Prueba de SVG en línea"><rect width="30" height="22" fill="#397c72"></rect></svg> · SVG como archivo externo: <img src="./EJEMPLO_GRAFICO.svg" width="145" alt="Muestra en SVG externo">.</p>
+
+<p><span style="color:#a5162b">Prueba inocua de estilo en línea: si el atributo se elimina, este texto usa el color normal.</span></p>
+
+`<script>`, `<iframe>` y `<style>` se muestran solo como código. El laboratorio no intenta ejecutar código ni cargar un marco. Que GitHub admita vídeos adjuntos por otro mecanismo no garantiza que preserve una etiqueta `<video>` escrita a mano.
+
+## 9. Cómo leer la prueba
+
+Abrir **Preview** y comparar con **Code**. Una etiqueta puede conservar el texto pero perder el elemento o uno de sus atributos. Por eso este es un catálogo reproducible de familias y pruebas, **no una lista oficial exhaustiva e inmutable**. En particular, el documento no promete filtros, formularios funcionales o gráficos que se recalculen dentro del visor. El [SVG principal](ESTADO_PROGRESO_CUENCO.svg) y el [tablero de notas](TABLERO_DE_PROGRESO.md) no cambian.
