@@ -22,7 +22,7 @@ jobs:
         run: |
           set -euo pipefail
           sudo apt-get update -qq
-          sudo apt-get install -y --no-install-recommends xvfb xauth libxcb-cursor0 libgl1 libxkbcommon-x11-0 python3-pil
+          sudo apt-get install -y --no-install-recommends xvfb xauth libxcb-cursor0 libgl1 libegl1 libegl-mesa0 libopengl0 libxcb-xinerama0 libxcb-keysyms1 libxcb-icccm4 libxkbcommon-x11-0 python3-pil
           cd "$RUNNER_TEMP"
           curl -fL --retry 2 --max-time 180 'https://download.kde.org/stable/krita/6.0.4/krita-6.0.4-x86_64.AppImage' -o krita.AppImage
           printf '%s  %s\n' 4ec9a45892308134b0ff5410f30aa9e68ae58d0dae5fb122666cfd27dfd6de9f krita.AppImage | sha256sum --check
@@ -47,7 +47,7 @@ jobs:
           trap 'kill "$app" 2>/dev/null || true' EXIT
           cd "$KRITA_ARTE_OUT"
           for i in {1..75}; do
-            if [[ -f krita-ok.json || -f krita-error.txt ]]; then break; fi
+            if [[ -f krita-ok.json || -f krita-error.txt ]] || ! kill -0 "$app" 2>/dev/null; then break; fi
             sleep 2
           done
           if [[ -f krita-error.txt ]]; then cat krita-error.txt; exit 1; fi
