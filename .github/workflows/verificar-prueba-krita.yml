@@ -1,0 +1,39 @@
+name: Verificar lámina de prueba en Krita
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/verificar-prueba-krita.yml'
+      - 'ndi-mandino-11/video/reels/pruebas/c08-cuenco/C08_CUENCO.ora'
+permissions:
+  contents: read
+jobs:
+  abrir-y-exportar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends krita xvfb xauth
+      - env:
+          SRC: 'ndi-mandino-11/video/reels/pruebas/c08-cuenco/C08_CUENCO.ora'
+        run: |
+          set -euo pipefail
+          krita --version 2>/dev/null || xvfb-run -a krita --version
+          timeout 90 xvfb-run -a krita --export --export-filename "$RUNNER_TEMP/cuenco.kra" "$GITHUB_WORKSPACE/$SRC"
+          timeout 90 xvfb-run -a krita --export --export-filename "$RUNNER_TEMP/cuenco.png" "$RUNNER_TEMP/cuenco.kra"
+          python - <<'PY'
+          import os, pathlib, struct, zipfile
+          from xml.etree import ElementTree as ET
+          out = pathlib.Path(os.environ["RUNNER_TEMP"])
+          with zipfile.ZipFile(out/"cuenco.kra") as z:
+              root = ET.fromstring(z.read("maindoc.xml"))
+              names = [e.get("name","") for e in root.iter() if e.tag.lower().endswith("layer")]
+              assert len(names) == 6 and any("Cuenco de madera" in n for n in names), names
+          with (out/"cuenco.png").open("rb") as f:
+              header = f.read(24)
+          assert header[:8] == b"\x89PNG\r\n\x1a\n" and struct.unpack(">II", header[16:24])==(720,1080)
+          print("OK: Krita abrió, guardó seis capas y exportó 720×1080.")
+          PY
