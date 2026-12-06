@@ -42,6 +42,8 @@
 
 Los focos de las últimas tres tandas son orientativos: se eligen según la evidencia de la anterior, sin elevar notas por calendario.
 
+**Aprendizaje externo:** [prueba de Resource2Skill y tutoriales de pintura](NOTA_PILOTO_RESOURCE2SKILL.md). Verificación local del flujo, sin extracción de vídeo.
+
 ## Comparativos recientes y selecciones
 
 | Frente | Comparativos | Selección o descarte |
