@@ -52,8 +52,8 @@
         "nivel": "elemento",
         "estado": "aceptado por Víctor",
         "alcance": "cuenco volcado aislado, no montaje ni transferencia",
-        "evidencia_anterior": "escuela-agentes/dibujo/ESCUELA_DIBUJO_CUENCO_COMPLETO.jpg",
-        "evidencia_actual": "escuela-agentes/dibujo/CUENCO_VOLCADO_ESTUDIO.jpg"
+        "evidencia_anterior": "escuela-agentes/dibujo/ejemplos/cuenco/ESCUELA_DIBUJO_CUENCO_COMPLETO.jpg",
+        "evidencia_actual": "escuela-agentes/dibujo/ejemplos/cuenco/CUENCO_VOLCADO_ESTUDIO.jpg"
       }
     }
   ],

@@ -1,6 +1,6 @@
 # Despiece minucioso del original · cuenco, cuerda, manta, piedras, pie y camino
 
-Base de referencia: original RGB 1820×864 frente al montaje sepia reconstruido para el estudio. Las cajas de la [lámina por parejas](../../MAPA_MICROESCENA_COMPARADO.jpg) localizan las zonas, no son capas para calcar. Solo se observan. Cada rasgo de abajo abre una pasada si aún no pasa la prueba. Si un detalle queda oculto, marcar «no observable» y no inventar una continuación. Las prioridades se basan en la forma y el apoyo, no en qué textura es más fácil de dibujar.
+Base de referencia: original RGB 1820×864 frente al montaje sepia reconstruido para el estudio. Las cajas de la [lámina por parejas](MAPA_MICROESCENA_COMPARADO.jpg) localizan las zonas, no son capas para calcar. Solo se observan. Cada rasgo de abajo abre una pasada si aún no pasa la prueba. Si un detalle queda oculto, marcar «no observable» y no inventar una continuación. Las prioridades se basan en la forma y el apoyo, no en qué textura es más fácil de dibujar.
 
 ## C1–C4 · cuenco de madera
 
@@ -72,4 +72,4 @@ Base de referencia: original RGB 1820×864 frente al montaje sepia reconstruido 
 
 **Registro por hoja:** referencia/recorte → observación → diferencia → hipótesis → ajuste único → antes/después → vecino → adoptar, revertir o pendiente. Este plan no declara que los detalles se hayan pintado ni aprobados. Se pintaron solo los cinco microensayos de dedos; la réplica restante sigue pendiente.
 
-[Tablero permanente de progreso](../../TABLERO_DE_PROGRESO.md). Después de la siguiente prueba, actualizar la fila cotejada, su evidencia y foco; no subir la nota sin superar su criterio visual.
+[Tablero permanente de progreso](TABLERO_DE_PROGRESO.md). Después de la siguiente prueba, actualizar la fila cotejada, su evidencia y foco; no subir la nota sin superar su criterio visual.

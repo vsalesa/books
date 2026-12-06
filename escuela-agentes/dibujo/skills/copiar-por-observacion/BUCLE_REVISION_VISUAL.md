@@ -46,7 +46,7 @@ Un recorte no es una hoja terminal si contiene dos rasgos visibles que requieren
 
 **Ciclo por hoja:** observar ampliado con el vecino → escribir dónde difiere → una microprueba (forma antes de sombra y materia) → comprobar en recorte con el vecino → reensamblar y volver a tamaño final. Si al retocar aparece un borde artificial al reintegrar, no adoptar aunque la ampliación aislada parezca mejor.
 
-- [Ejemplo 1: cinco dedos](PLAN_CINCO_DEDOS.md). Un recorte y un juicio por dedo; el caso del dedo gordo se desciende a [punta, unión, pliegue y uña](PLAN_MICRO_DEDO_GORDO.md).
-- [Ejemplo 2: despiece de toda la escena](PLAN_DESPIECE_MINUCIOSO_CUENCO.md). El cuenco se divide en disco, canto, hombros, vetas y boca de apoyo; el mismo árbol se usa para cuerda, manta, gravilla y calzado.
 
-**English:** Recursively split scene → object → part → feature while a visible distinction would change the drawing. A parent review never substitutes for the visible children. Preserve adjacent anchors in every crop, record unavailable evidence explicitly, make one change, and check the reintegration at output size. The examples audit each toe and then break down every region of the full bowl scene.
+**English:** Recursively split scene → object → part → feature while a visible distinction would change the drawing. A parent review never substitutes for the visible children. Preserve adjacent anchors in every crop, record unavailable evidence explicitly, make one change, and check the reintegration at output size.
+
+**Ejemplos opcionales:** consulta el [archivo de ejemplos](../../ejemplos/README.md) solo si necesitas un precedente comparable. No lo cargues por defecto ni en una prueba de transferencia sin ejemplos.

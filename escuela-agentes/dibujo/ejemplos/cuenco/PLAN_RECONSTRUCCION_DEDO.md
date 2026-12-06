@@ -10,4 +10,4 @@ Partida: [observación individual](PLAN_MICRO_DEDO_GORDO.md) y [los otros cuatro
 
 **Siguiente ensayo:** redibujar el punto oscuro de la unión con el vecino y dos caras de la falange, manteniendo el empeine. Uña solo después de comprobar el apoyo y la punta; no extender el mismo método a los otros dedos hasta que se sostenga en el conjunto. Regeneración: `python reconstruir_dedo_apoyo.py base.ora --reference original.png --out prueba`, con base sepia fijada en `3c08de5f1df80d54031f039529b3152bcd3b2790` y los dos scripts anteriores de cuerda y dedos en el mismo directorio.
 
-[Tablero permanente de progreso](../../TABLERO_DE_PROGRESO.md). Después de la siguiente prueba, actualizar la fila cotejada, su evidencia y foco; no subir la nota sin superar su criterio visual.
+[Tablero permanente de progreso](TABLERO_DE_PROGRESO.md). Después de la siguiente prueba, actualizar la fila cotejada, su evidencia y foco; no subir la nota sin superar su criterio visual.

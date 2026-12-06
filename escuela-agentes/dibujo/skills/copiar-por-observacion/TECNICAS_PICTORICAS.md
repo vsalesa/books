@@ -24,7 +24,7 @@ Esta ficha transforma patrones útiles de las [skills y manuales externos](SKILL
 - En código, usa semilla por componente, máscara según material y exportación intermedia. Ajusta amplitud, tamaño, densidad y dirección por separado; comprueba el 100 % y tamaño de uso. No confundir grosor variable por código con presión de lápiz. En acuarela, comparar dos manchas con y sin grano para evitar reducir todo a una textura homogénea.
 - **Pasa si** cuero, lana, piedra o madera se distinguen en pequeño sin notas, y el detalle fino no produce moiré, estampado ni borde borroso idéntico alrededor de todo.
 
-## 4. Personajes y color · aplicar cuando toque, no en la manta
+## 4. Personajes y color · aplicar cuando toque
 
 - Alinea primero eje craneal, alturas de ojos/nariz/boca y dos anclas verticales en la misma perspectiva; no mezclar literal posiciones de referencias con cabezas giradas distinto. Modela sien, pómulo y mandíbula con transiciones; pinta las masas de pelo antes de las hebras. Reserva marcas pequeñas para la mirada, una unión o una línea de expresión coherente con la edad. Apaga el detalle: identidad, edad y gesto deben seguir leyéndose.
 - Haz una pequeña tira de muestras antes de colorear un área: color local, transición, sombra propia, contacto y rebote. En Krita prueba tipo de mezcla, opacidad y flujo por separado; si hay motor de pigmentos, evalúa una mezcla frente a alternar veladuras, no adoptar el motor entero por defecto. Comprueba en gris para valores y en color para temperatura y saturación. Los porcentajes de papel reservado o concentración de cada simulador son ejemplos, no objetivos universales de la piel ni del libro.
@@ -33,12 +33,3 @@ Esta ficha transforma patrones útiles de las [skills y manuales externos](SKILL
 ## 5. Qué queda aprendido
 
 Una vuelta termina con elección de qué mantener y qué retirar, no solo con una imagen. Registro: técnica, material, fuente, observación concreta, una variable, herramienta y valores reales, antes/primera vuelta/segunda vuelta, recorte comparable junto al original, lectura a tamaño de uso, diagnóstico y alcance. Si el nivel visual no pasa, no imponer un aprobado ni extrapolar desde una prueba técnica. Esta ficha es un mapa de recetas de trabajo, no un sustituto de la especificación artística ni una instalación.
-
-## Microprueba prevista · manta del cuenco, fase de observación cerrada
-
-Original del proyecto: recorte B, x1080–1740, y505–831 (1820 × 864), al lado de nuestro montaje. En el original el claro superior baja con suavidad, el valle junto al borde conserva sombra y la trama cambia de densidad con el giro; en nuestro montaje queda una alternancia de hilos demasiado regular. Referencia secundaria consultada: [fragmento de lana 90.5.159, Met](https://www.metmuseum.org/art/collection/search/443645), Public Domain en la ficha. En su fotografía se leen dos familias de hilos y espaciado variable cerca de zonas gastadas. Es un fragmento extendido: **no** prueba la caída del paño, una iluminación en escena ni la época del libro. La caída se toma únicamente del original del proyecto.
-
-**Prueba elegida antes de pintar:** solo un recorte bajo la suela. Limitar a una veladura amplia y otra localizada aplicada a la sombra del valle, con una reserva en la cresta. Mantener el hilo ya dibujado, la silueta, las sombras de apoyo, la grava y todos los objetos. Comparar antes/pasada suave/pasada selectiva al tamaño de salida y en recorte. Criterio: la cresta y el valle deben separarse sin raya oscura, sin perder tejido ni ensuciar el claro. No trasladar ningún píxel de ambas referencias a las capas. Si gana contraste pero se vuelve banda, no promover la pasada.
-
-
-**Resultado de la microprueba:** la veladura amplia sí separa la cresta del valle sin borrar la trama; el efecto no exige blanco añadido. Una primera veladura selectiva demasiado ancha dejaba una mancha oscura. Se descartó y se acotó al arco del valle, preservando la cresta. La segunda queda más limpia, pero es una mejora pequeña al reducir y no resuelve la regularidad de la trama. Se guarda como ensayo, no como aprobación ni cambio del montaje. [Comparación original/antes/veladuras](../../MANTA_VELADURA_COMPARATIVA.jpg).

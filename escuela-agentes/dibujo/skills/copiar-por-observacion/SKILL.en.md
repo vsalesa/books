@@ -13,7 +13,7 @@ When the primary reference cannot answer an observation question, use [web refer
 
 **Use previous learning from moment zero**, not as a late repair step. Before making any illustration marks, read the whole frame and make a grid and native-resolution micro-crops of critical areas. Measurement marks belong only on a separate observation sheet. Each critical area needs a reference crop and anchor, shape and perspective, light planes/halftones/shadows/support, material and grain, discrepancy from the baseline, a proposed correction, and an acceptance test both in crop and at output size. If a necessary form or relationship is still unclear, do not paint that area yet. Record non-blocking uncertainties without inventing detail.
 
-A practice discovers and tests a rule. On a new commission, load the rules relevant to the material and scene up front, with scope and evidence. Use untransferred rules as hypotheses, not guarantees. After painting return to the same observation map and mark improvement shown, still open, or not applicable. [A documented practice plan](ANALISIS_PREVIO_CUENCO.md) is available when a worked example is allowed.
+A practice discovers and tests a rule. On a new commission, load the rules relevant to the material and scene up front, with scope and evidence. Use untransferred rules as hypotheses, not guarantees. After painting return to the same observation map and mark improvement shown, still open, or not applicable.
 
 **Required loop: observe → note → correct → observe again.** Revisit the reference and current work at the same scale; note the most consequential visible discrepancy, likely cause, and acceptance test; change one testable variable; compare again in the crop and full scene. If it does not improve the test, introduces a regression, or only appears in an exaggerated diagnostic, revert and observe again. Record whether the attempt was adopted, kept only as an experiment, or remains open. Repeat until the area meets its stated criterion; more iterations do not mean a pass.
 
@@ -133,18 +133,17 @@ Deliver final image, editable or reproducible recipe, a before/after, and a crop
 
 ## Transfer test and copy-ready prompt
 
-Víctor chooses an **unseen scene**. Start a fresh session with this pinned skill and its editor reference only. Do not give the new agent the bowl study, scripts/case assets, previous chats, or a finished answer. If the run consults a worked example, label it assisted. Editors and formats are not capability guarantees.
+Víctor chooses an **unseen scene**. Start a fresh session with this pinned skill and its editor reference only. Do not give the new agent previous studies, scripts/case assets, previous chats, or a finished answer. If the run consults a worked example, label it assisted. Editors and formats are not capability guarantees.
 
 > Draw a new illustration of **[scene, action, focus]**. Follow **[link to pinned SKILL.en.md]**. Use **[reference A and role; B and role; C if needed]** and preserve **[non-negotiable traits]**. Output and limits: **[format, allowed tools and cost]**. Do not trace, copy pixels or reproduce the reference composition. Extract observable rules, block in shapes/light/contact, draw and revise, then deliver the checked image with editable or reproducible material, before/after, and any unverified issues. Assess the work at thumbnail, output size and 100%; if using color, compare grayscale and final color too.
 
 Review the image before reading its author's self-evaluation. Rate **composition/action, shape/scale, light/contact, materials/finish, and selective fidelity/originality** as 0 (breaking), 1 (visible defect), or 2 (resolved), citing a region for each mark. Proposed threshold: no zero, at least 8/10, and 2 in composition, form and light. The director decides acceptance; reproducibility is rated separately. A pass establishes transfer only for that agent/tool/task. Repeat with another compatible agent and another scene to extend the claim. If a run fails, restore only the smallest missing support or correct the first failing rule. To attribute improvement to the skill, where practical compare matched fresh sessions with and without it, same references/tools and concealed condition during rating. **No independent transfer test has passed yet.**
 
-## Optional practice case, not an exam input
-
-[Reference](../../../../ndi-mandino-11/ilustraciones/C08_CUENCO_PRUEBA_V1.png) · [rejected full recreation](../../ESCUELA_DIBUJO_CUENCO_COMPLETO.jpg). The bowl was accepted in isolation for volume/support; the braided rope is the director's strongest isolated element. The leg/foot is still open: verify slant and form, then independent calf/ankle shadows, foot/toes, and sandal joins before integration. Maintain a common 1320 × 646 frame. Check shoe width vs. bowl width, rope diameter vs. sole thickness, and visible gap. Remove superseded foot shadows and rework contact/occlusion before assembly.
-[Bowl script](../../estudio_cuenco_volcado.py) (Pillow, NumPy; seed 13344, 26° study-specific projection) · [rope](../../estudio_cordel.py) (also SciPy; seeds 1391/631) · [foot](../../estudio_pie.py) (450 × 460 local, full 1320 × 646 at (870,0), seeds 863/13793, needs [layer seed file](../../pie_semilla_capas.txt); isolated PNG does not contain a separate ground shadow). Run each by filename in a writable folder with prerequisites installed. This is not approved composition or a transfer result.
-
 [Spanish edition](SKILL.md) · [English editor recipes](EDITORS.en.md).
 
 
-**Mandatory recursive breakdown.** Use the [recursive micro-review](BUCLE_REVISION_VISUAL.md#despiece-recursivo-obligatorio--del-grupo-a-la-microforma) before corrective passes, from scene to object to feature, until further subdivision no longer changes a visible drawing decision. See the worked toe and complete-scene examples.
+**Mandatory recursive breakdown.** Use the [recursive micro-review](BUCLE_REVISION_VISUAL.md#despiece-recursivo-obligatorio--del-grupo-a-la-microforma) before corrective passes, from scene to object to feature, until further subdivision no longer changes a visible drawing decision.
+
+**Optional examples:** open the [example library](../../ejemplos/README.md) only for a comparable precedent. Do not load it by default or in an unassisted transfer test.
+
+**General correction rules:** use [transferable drawing rules](REGLAS_TRANSFERIBLES.md) when diagnosing shape, contact, value, color, or material. Their tests do not require a previous drawing.

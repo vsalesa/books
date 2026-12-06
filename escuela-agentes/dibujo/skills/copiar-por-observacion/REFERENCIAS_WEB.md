@@ -9,14 +9,3 @@ Usar esta ruta antes de pintar cuando la referencia principal no explique una fo
 5. **Convertir lo observado en una decisión.** Recorte → observación → causa probable → regla para esta escena → prueba de salida. Rechazar fuentes que no dejan ver el detalle, llevan a un anacronismo o contradicen la escena sin justificación. Volver a consultar o buscar una mejor fuente solo si hay una diferencia concreta por resolver.
 
 **Registro por referencia:** `id · pregunta · enlace/autor/institución · fecha/derechos · zona o recorte · qué tomo · qué no tomo · prueba de aceptación`. Registra también las descartadas que enseñaron algo (p. ej., ficha sin imagen). La ficha debe quedar lista antes del primer trazo.
-
-## Ejemplos comprobados para próximos estudios · consulta 2026-12-06
-
-| Pregunta | Fuente y estado | Qué se puede estudiar · qué no se traslada |
-|---|---|---|
-| Cuero, suela y sistema de tiras | [Pair of sandals, The Met, 36.3.235a,b](https://www.metmuseum.org/art/collection/search/548949). La ficha tiene imagen, descarga y marca Public Domain. | Usar como candidata para observar cómo una pieza de cuero construye el calzado y cómo se ve en vista de catálogo. No usar dimensiones como talla de Elian ni como evidencia directa de calzado de su periodo: la ficha la sitúa ca. 1473–1458 a. C. |
-| Diferenciar lana tejida de grano mineral | [Textile Fragment, The Met, 90.5.159](https://www.metmuseum.org/art/collection/search/443645). Ficha visual Public Domain, lana de ligamento tafetán, siglos IV–V. | Buscar dirección estructural y escala de hilos en el detalle. No adoptar decoración, fecha ni luz de la toma para afirmar que esta manta se usó en el periodo de la novela. Para caída del paño, buscar además un tejido visible en perspectiva. |
-| Grava hundida y tierra | [Gravel road with gravel beaten into dirt, Mateusz Konieczny](https://commons.wikimedia.org/wiki/File:Gravel_road_with_gravel_beaten_into_dirt.jpg), archivo publicado por el autor con CC0. | Ver agrupación de gravilla y relación entre partículas y suelo; no tomar la carretera moderna como escenario ni transferir sus píxeles. |
-| Descarte útil | [Sole of a Sandal, The Met, 90.5.38a](https://www.metmuseum.org/art/collection/search/443623). Tiene ficha descriptiva, pero no imagen. | No usar el texto como si probara un detalle visual de la unión o la costura. |
-
-Son referencias candidatas para la siguiente observación, no materiales usados en la lámina actual ni prueba histórica de que los objetos del libro coincidan con esos ejemplares.

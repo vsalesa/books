@@ -1,6 +1,6 @@
 # Skills y manuales externos de pintura: qué aprovechar
 
-Revisión de fuentes originales, 2026-12-06. **Consultadas, no instaladas ni ejecutadas.** Los ejemplos de sus autores no prueban que resuelvan la lámina del cuenco. La habilidad local sigue a cargo de la observación, las referencias autorizadas, la comparación y la decisión sobre calidad.
+Revisión de fuentes originales, 2026-12-06. **Consultadas, no instaladas ni ejecutadas.** Los ejemplos de sus autores no prueban que resuelvan una escena nueva. La habilidad local sigue a cargo de la observación, las referencias autorizadas, la comparación y la decisión sobre calidad.
 
 | Fuente | Aporta | Qué no importar |
 |---|---|---|
@@ -9,7 +9,7 @@ Revisión de fuentes originales, 2026-12-06. **Consultadas, no instaladas ni eje
 | [Claude Painting · bosphorify](https://github.com/bosphorify/claude-painting-skill) | Método de miniaturas, valores, capas, revisión y A/B; útil como contraste del ciclo propio. Trae motores de medios secos y óleo. | Su diseño no trabaja desde imágenes de referencia; no sustituye nuestro control del original al lado. El motor y sus dependencias son más de lo necesario para la primera prueba. No copiar éxitos declarados como resultados propios. |
 | [Krita · Color Smudge](https://docs.krita.org/en/reference_manual/brushes/brush_engines/color_smudge_engine.html) | Documentación de herramienta, no skill de pintura. Buen puente para contrastar mezcla, bordes y aguada al seguir con Krita. | El comportamiento de un pincel y sus ajustes no prueban calidad ni presión de tableta. |
 
-Ver [las técnicas ya convertidas en recetas de la skill](TECNICAS_PICTORICAS.md). **Próximo ensayo con valor:** en un solo recorte del pliegue, comparar el método vigente con una aguada delgada que reserve el papel en la cresta y una segunda capa solo en los valles. Misma geometría, luz, escala y fuente de observación; sin variar simultáneamente trama y grosor de flecos. Mirar en gris, a tamaño de salida y al 100 %. Si el material gana relieve sin perder el tejido, registrar el resultado y el parámetro real del editor; en caso contrario, revertir. No introducir ningún motor completo si basta con probar una técnica aislada.
+Ver [las técnicas ya convertidas en recetas de la skill](TECNICAS_PICTORICAS.md).
 
 ## English summary
 

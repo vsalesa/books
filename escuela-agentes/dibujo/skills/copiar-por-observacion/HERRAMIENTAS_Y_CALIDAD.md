@@ -18,7 +18,7 @@ Si una ruta no permite **ver la salida**, no pasa el control. Si no permite edit
 
 ## 2. Preparar el documento y los pinceles
 
-- **Tamaño:** fijar destino, relación de aspecto, recorte y márgenes en el encargo. Para un A5 de 148 × 210 mm, 300 ppp corresponden aproximadamente a **1748 × 2480 px** sin sangrado; si va a imprenta, aplicar el sangrado y perfil que indique esa imprenta. Para pantalla, manda el tamaño de píxel del destino. Las pruebas de cuenco usan 1320 × 646; no son un formato universal.
+- **Tamaño:** fijar destino, relación de aspecto, recorte y márgenes en el encargo. Para un A5 de 148 × 210 mm, 300 ppp corresponden aproximadamente a **1748 × 2480 px** sin sangrado; si va a imprenta, aplicar el sangrado y perfil que indique esa imprenta. Para pantalla, manda el tamaño de píxel del destino.
 - **Unidades:** si se parte de las cifras de pincel de abajo, asumir lado corto de **1000 px** y multiplicar los tamaños por `lado_corto_px / 1000`. La anchura del contorno y la densidad de textura siguen siendo decisiones visuales, no requisitos matemáticos.
 - **Capas, de abajo arriba:** papel/fondo; escenario; sombras proyectadas y de contacto; masas de cada elemento; sombras propias por elemento recortadas a su máscara; color y luz; texturas de cada material; acentos. Guía de escala, ejes y perspectiva arriba, apagada al exportar. Si un elemento proyecta sombra sobre otro, esa sombra debe quedar por encima del receptor y por debajo del que la proyecta, con su máscara; no imponer el orden genérico contra la profundidad de la escena.
 - **Prueba antes de una escena:** tres trazos equivalentes (fino, medio, ancho), tres manchas que muestren una pasada y varias superpuestas, y un borde duro junto a uno suave. Hacerla con el perfil que se usará, no con el zoom como sustituto del tamaño real. Si no hay presión física verificada, usar tamaño/opacidad elegidos por pasada o ancho programado. No dar por verificado el soporte de presión nativa.
@@ -35,19 +35,11 @@ En Krita empezar con modo de capa Normal, una punta seca para grafito y una suav
 
 ## 3. Ruta por código: qué parámetro toca qué problema
 
-- **Lienzo:** `W,H` son el marco o recorte de trabajo y `S` el factor de sobremuestreo donde el script lo use; los estudios usan `S=3`. Reescalar una sola vez al final cuando proceda y revisar si se pierde el grafito fino. No confundir un JPEG de presentación con una capa a tamaño final.
+- **Lienzo:** `W,H` son el marco o recorte de trabajo y `S` el factor de sobremuestreo donde el script lo use; registra el valor usado. Reescalar una sola vez al final cuando proceda y revisar si se pierde el grafito fino. No confundir un JPEG de presentación con una capa a tamaño final.
 - **Geometría:** controlar puntos de la curva y posición, escala y orden de oclusión antes de color o grano. Normalizar coordenadas al marco para documentar otro formato, pero no estirar una figura no uniforme para adaptarla.
 - **Tono:** anotar nivel base, amplitud del cambio, centro y escala espacial de la luz/sombra en la capa. Repartir valores gruesos antes de detalles. Ajustar el radio de borde en unidades del lienzo final y preservar contornos con máscaras. No oscurecer con un incremento global cuando falla solo el tobillo.
 - **Material:** orientar el trazo al volumen. Dejar grano grueso y fino en capas distintas; calibrar amplitud, espaciamiento y dirección por separado. Si se ve un patrón, deshacer la periodicidad y comprobar miniatura, no sumar ruido indiscriminado.
 - **Regeneración:** guardar versión de Python, de librerías, semilla y hashes de entradas/versiones. Los scripts de ejemplo tienen valores embebidos; **no** interpretarlos como argumentos CLI. Los mandos de un generador, como fuerza de referencia, semilla o pasos, solo se anotan si esa herramienta los expone; probar un incremento o decremento sobre el valor inicial manteniendo el resto fijo. No simular parámetros que no existen.
-
-Ejemplos guardados, consultables para practicar pero excluidos de la prueba sin ejemplos:
-
-| Código | Valores que están en la fuente | Qué verificar |
-|---|---|---|
-| [Cuenco](../../estudio_cuenco_volcado.py) | 1320 × 646, S=3, semilla NumPy 13344, proyección de 26° para este casco. | Volumen antes de veta, sombra y objeto separados. No copiar los 26° de oficio. |
-| [Cordel](../../estudio_cordel.py) | 1320 × 646, S=3, semillas 1391 y 631; trayectoria definida por puntos, tres cabos. | Alternancia de oclusión y fibras a lo largo del eje. Cuerpo de unos 10 px en este estudio, no medida general. |
-| [Pie](../../estudio_pie.py) | Trabajo local 450 × 460, S=3, capas RGBA al marco 1320 × 646 con origen local (870,0); semillas 863 y 13793 más el [estado de continuidad](../../pie_semilla_capas.txt). | Cambiar una zona sin mutar el cuero ni la suela. El PNG de objeto actual **no** incluye sombra de suelo independiente. |
 
 Para congelar un render, guardar `python --version` y `python -m pip freeze` junto a la receta del entorno que **de verdad** se usó. Para comparar, alinear los PNG RGBA del antes y el después (si no comparten origen/tamaño, parar), obtener la caja de píxeles distintos y contrastarla con la región declarada. JPEG y PNG no sirven para verificar identidad de píxeles entre sí. Si se trabaja a mano, superponer capturas exportadas de la misma escena y encuadre y alternar la capa de ajuste.
 
@@ -63,7 +55,7 @@ Para congelar un render, guardar `python --version` y `python -m pip freeze` jun
 ## 5. Diagnóstico que se adapta a cada dibujo
 
 1. **Definir qué intenta conseguir este dibujo**: acción, foco, destino y rasgos imprescindibles. Elegir 2–4 riesgos propios, p. ej., personaje en escorzo, tres planos sin contorno, madera frente a barro, luz nocturna o similitud de un rostro. Para cada riesgo escribir síntoma observable, prueba y condición de aceptación **antes** del retoque.
-2. **Encontrar el primer fallo en orden causal:** composición/cámara → geometría y escala → luz/apoyo/oclusiones → color y materiales → microdetalle. Si un riesgo no existe en la escena, marcarlo «no aplica» con razón, no copiar la lista del cuenco.
+2. **Encontrar el primer fallo en orden causal:** composición/cámara → geometría y escala → luz/apoyo/oclusiones → color y materiales → microdetalle. Si un riesgo no existe en la escena, marcarlo «no aplica» con razón, no copiar la lista de otra escena.
 3. **Intervenir lo mínimo:** elegir una causa y una capa, congelar las demás, registrar ajuste inicial y nuevo. Volver a mirar **la región** y **el conjunto**. Si no mejora el criterio o causa una regresión, revertir ese intento y ensayar la siguiente hipótesis; no encadenar retoques a ciegas.
 4. **Cerrar con evidencia:** miniatura sin rótulos, tamaño de salida para lectura, recorte al 100 % del riesgo dominante, y abrir el archivo final. Si hubo color, cotejar también valores en gris y salida en color. Guardar qué pasó y qué sigue pendiente. No subir una nota solo por cantidad de detalle ni marcar transferencia sin examen.
 

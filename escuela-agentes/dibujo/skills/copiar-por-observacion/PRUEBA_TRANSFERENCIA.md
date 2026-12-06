@@ -1,14 +1,14 @@
 # Prueba de transferencia: ilustrar una escena nueva
 
-**Estado: protocolo definido; examen no ejecutado.** El cuenco, el cordel, el pie y la jarra son ejercicios de escuela. No prueban que otro agente, sin este chat y sin sus archivos de trabajo, produzca una ilustración de calidad.
+**Estado: protocolo definido; examen no ejecutado.** Las prácticas anteriores son ejercicios de escuela. No prueban que otro agente, sin este chat y sin sus archivos de trabajo, produzca una ilustración de calidad.
 
 ## 1. Qué aporta el director
 
-- **Una escena inédita para la prueba.** Basta una frase que diga qué ocurre y qué debe entenderse o sentirse. Elegirla cuando considere suficiente la práctica actual. No escoger otra vista del cuenco como primera prueba de transferencia.
+- **Una escena inédita para la prueba.** Basta una frase que diga qué ocurre y qué debe entenderse o sentirse. Elegirla cuando considere suficiente la práctica actual. No escoger otra vista de una escena ya practicada para la primera prueba de transferencia.
 - **Un conjunto pequeño de referencias autorizadas**, con una indicación de lo que se quiere tomar de cada una: p. ej., encuadre y luz, aspecto de un personaje, grafito y aguada. Dos o tres suelen bastar; si una imagen contiene todo lo necesario, no añadir más por cumplir un número. Indicar lo que debe mantenerse (edad, vestuario, material) y lo que no debe trasladarse (pose, objetos, distribución). No tratar una imagen de estilo como fuente de anatomía o identidad si el encargo no lo pide.
 - **Destino y restricciones**, si importan: formato, color, reproducción, herramientas o coste. Si dos referencias discrepan, que prevalezca lo asignado a cada una y lo explícito del encargo.
 
-El paquete de arranque es **encargo + referencias + un enlace a la revisión de la skill**. En una sesión nueva se abre `SKILL.md` y solo los apartados técnicos pertinentes que la propia skill indique. Para la primera prueba sin apuntalamientos del caso, no se entregan el cuenco, sus guías, scripts, capas, plantillas, correcciones de chat ni archivos generados anteriormente. Se pueden usar herramientas generales autorizadas. Si una ejecución sí consulta un ejemplo de escuela, se registra como **asistida por ejemplo**, no como prueba de skill y referencias solas.
+El paquete de arranque es **encargo + referencias + un enlace a la revisión de la skill**. En una sesión nueva se abre `SKILL.md` y solo los apartados técnicos pertinentes que la propia skill indique. Para la primera prueba sin apuntalamientos del caso, no se entregan escenas de práctica, sus guías, scripts, capas, plantillas, correcciones de chat ni archivos generados anteriormente. Se pueden usar herramientas generales autorizadas. Si una ejecución sí consulta un ejemplo de escuela, se registra como **asistida por ejemplo**, no como prueba de skill y referencias solas.
 
 ## 2. Petición para copiar y pegar
 

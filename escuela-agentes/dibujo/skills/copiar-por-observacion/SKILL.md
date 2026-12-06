@@ -1,9 +1,9 @@
 ---
 name: copiar-por-observacion
-description: "Usar cuando haya una ilustración de referencia y se quiera recrear su composición o técnica, aplicar su técnica a una escena nueva, estudiar por qué funciona o corregir deformaciones al unir elementos dibujados por separado."
+description: "Pintar una escena nueva o estudiar una referencia por observación, con un proceso adaptable de forma, luz, color, materiales y revisión visual."
 ---
 
-# Copiador por observación
+# Ilustración por observación
 
 [English edition](SKILL.en.md)
 
@@ -12,7 +12,7 @@ La referencia permite leer decisiones visuales, no trasladar píxeles. La salida
 ## Dos modos de trabajo
 
 - **Estudio de observación:** recrea encuadre o elementos si ese es el encargo, sin trasladar píxeles. Sirve para aprender y corregir técnica.
-- **Creación desde referencias:** define qué tomar de cada imagen (identidad, luz, material, composición) y úsalo para resolver una escena nueva. No arrastres escenas ni ejercicios anteriores. Si el director quiere comprobar que otro agente puede hacerlo sin este chat, abre la [prueba de transferencia y petición lista para usar](PRUEBA_TRANSFERENCIA.md). No cargues el caso del cuenco para ese examen.
+- **Creación desde referencias:** define qué tomar de cada imagen (identidad, luz, material, composición) y úsalo para resolver una escena nueva. No arrastres escenas ni ejercicios anteriores. Si el director quiere comprobar que otro agente puede hacerlo sin este chat, abre la [prueba de transferencia y petición lista para usar](PRUEBA_TRANSFERENCIA.md). No cargues prácticas anteriores para ese examen.
 
 ## Trocear la referencia para entender el detalle
 
@@ -70,7 +70,7 @@ Si una fuente no resuelve una pregunta del análisis, abrir [búsqueda y síntes
 
 **El aprendizaje se aplica desde el momento cero**, no se deja para una revisión tardía. Antes del primer trazo de ilustración, cotejar el encuadre completo y abrir una cuadrícula con microrecortes de las zonas relevantes. Se permiten marcas de medición **solo en una hoja de observación aparte**, no pintar el arte todavía. El análisis se considera listo cuando cada zona crítica tiene: referencia/recorte y ancla; forma y perspectiva; planos de luz, medias tintas, sombras y apoyos; material/grano; diferencia visible frente al punto de partida; corrección propuesta; y una prueba de aceptación tanto en recorte como en conjunto. Identificar incertidumbres: si falta observar una forma o relación decisiva, no pintar esa zona hasta resolverla; si una región no es determinante, documentar la duda sin inventar detalle.
 
-En una práctica se descubre y prueba una regla. En un encargo nuevo se cargan desde el inicio solo las reglas que apliquen al medio, material y escena, con su alcance y evidencia. Si no han pasado una segunda escena, úsalas como hipótesis, no como garantías. Después de pintar vuelve al mismo mapa de observación: mejora demostrada, pendiente o no que aplicar. [Ejemplo de ficha cerrada antes de pintar: piedra, manta y pedregal](ANALISIS_PREVIO_CUENCO.md).
+En una práctica se descubre y prueba una regla. En un encargo nuevo se cargan desde el inicio solo las reglas que apliquen al medio, material y escena, con su alcance y evidencia. Si no han pasado una segunda escena, úsalas como hipótesis, no como garantías. Después de pintar vuelve al mismo mapa de observación: mejora demostrada, pendiente o no que aplicar.
 
 **Ciclo obligatorio: observar → apuntar → corregir → volver a observar.** En cada vuelta, mirar de nuevo el original y la versión vigente a la misma escala; apuntar la diferencia más importante, su causa probable y un criterio visible; corregir solo una variable comprobable; volver a comparar en el recorte y en el conjunto. Si no mejora el criterio, crea regresión o solo se ve en un mapa amplificado, revertir y volver a observar. Registrar la decisión como «adoptar», «ensayo no incorporado» o «pendiente». Repetir hasta que la zona pase su criterio documentado; no declarar empate por número de iteraciones, ni encadenar capas finas sobre una base que aún falla.
 
@@ -87,7 +87,7 @@ En una práctica se descubre y prueba una regla. En un encargo nuevo se cargan d
 1. **Fijar intención.** Registrar enlace, versión y alcance: recrear esa composición como ejercicio o aprender su técnica para otra escena. Usar material permitido; no calcar, importar, transformar ni reutilizar píxeles de la referencia en el dibujo de estudio. Si falta la referencia, marcar lo no observado.
 2. **Observar a dos tamaños.** En miniatura, identificar tamaños relativos, huecos, punto de vista, luz, apoyos y qué objeto tapa a cuál. En detalle, distinguir trazo por material: dirección, presión aparente, densidad y borde. Separar siempre **lo que se ve** de **cómo se cree que se hizo**. «Grafito» por sí solo no es una técnica.
 3. **Guardar reglas.** Cada regla lleva identificador, observación y ubicación, acción, comprobación, alcance y estado: hipótesis, probada en ese ejercicio o transferida. Una medida visual es aproximada. No presentar cambios de grosor por código como presión física. No convertir proporciones de una vista en normas universales.
-4. **Preparar el plan.** Definir el marco común: dimensiones, unidad ancla (p. ej., ancho del cuenco), posiciones, luz, suelo y orden de capas. Trazar las dependencias, la salida de cada paso y qué autoriza a avanzar. Una variable o una pieza por pasada. Reservar la escala común incluso al dibujar a gran aumento.
+4. **Preparar el plan.** Definir el marco común: dimensiones, unidad ancla (p. ej., ancho del objeto dominante), posiciones, luz, suelo y orden de capas. Trazar las dependencias, la salida de cada paso y qué autoriza a avanzar. Una variable o una pieza por pasada. Reservar la escala común incluso al dibujar a gran aumento.
 
 ## Núcleo de la escuela: iterar por capas
 
@@ -129,7 +129,11 @@ Para el uso real de pinceles, consulta [Krita y GIMP: ejecución, presets y cont
 
 Entregar el plan junto al estado real: distinguir lo observado, dibujado, probado y pendiente. En Books los estudios quedan fuera del libro a menos que su director apruebe esa incorporación.
 
-**Formato de entrega:** referencia y propósito; reglas `id · observación · acción · comprobación · estado`; pasos `id · depende de · salida · aceptación`; evidencias y límites. Consultar el [manual detallado de uso de la herramienta y relevo](MANUAL.md) cuando se vaya a dibujar o entregar el proceso a otro agente. Abrir [el caso del cuenco](CASO_CUENCO.md) solo si se necesita un ejemplo. No cargar todo el manual de Books.
+**Formato de entrega:** referencia y propósito; reglas `id · observación · acción · comprobación · estado`; pasos `id · depende de · salida · aceptación`; evidencias y límites. Consultar el [manual detallado de uso de la herramienta y relevo](MANUAL.md) cuando se vaya a dibujar o entregar el proceso a otro agente. No cargar todo el manual de Books.
 
 
 **Despiece al mínimo detalle observable.** Aplica el [despiece recursivo del bucle de revisión](BUCLE_REVISION_VISUAL.md#despiece-recursivo-obligatorio--del-grupo-a-la-microforma) antes de corregir: escena, objeto, parte y microforma. Mira los ejemplos de dedos y de escena completa si el primer recorte oculta causas distintas. Cierra cada hoja y revisa cómo encaja con la vecina.
+
+**Ejemplos opcionales:** consulta el [archivo de ejemplos](../../ejemplos/README.md) solo si necesitas un precedente comparable. No lo cargues por defecto ni en una prueba de transferencia sin ejemplos.
+
+**Reglas para decidir qué corregir:** consulta [reglas transferibles](REGLAS_TRANSFERIBLES.md) cuando el diagnóstico apunte a forma, apoyo, valor, color o material. Sus pruebas no requieren cargar un dibujo anterior.
