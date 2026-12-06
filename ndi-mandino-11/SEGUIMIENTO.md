@@ -1,3 +1,8 @@
+## Serie ilustrada · preparación de C08–C15
+
+- C01–C07 entregados. [Escaleta y puntos de control de los ocho capítulos restantes](video/reels/PLAN_SERIE_CAPITULOS.md#preparación-verificada-de-c08c15--6-de-diciembre): 525 planos definidos sobre la narración Santa H.
+- C08 tiene una prueba técnica íntegra de 7:59, no publicada. Quedan doce ilustraciones definitivas para que mantenga la estética de los siete capítulos entregados. No se modificaron manuscrito, PDF, pistas, vídeos publicados ni carpetas de versiones.
+
 ## C07 · vídeo completo de «Una palabra de más»
 
 - [Máster reproducible, Blender y control](video/reels/c07-completo/master/README.md). 9:06, 1080 × 1920, 24 fps, 52 originales distintos, subtítulos y la pista H continua de Santa. 3 bloques y exportación completa decodificados; 10 cotejos de sincronía.

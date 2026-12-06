@@ -13,14 +13,14 @@
 | C05 | Lo que otros no ven | Profundidad entre dos árboles; mirar de nuevo y entregar el fragmento de barro. | [Capítulo íntegro, 12:06, 81 imágenes únicas, controles y proyecto](c05-completo/master/README.md). |
 | C06 | El día que nos queda | Mara abre la bolsa; Elian mira las monedas y sostiene el pellejo de agua. | [Capítulo íntegro, 17:09, 103 imágenes únicas, controles y proyecto](c06-completo/master/README.md). |
 | C07 | Una palabra de más | Mara recoge el cesto; Elian inicia un paso que no termina. | [Capítulo íntegro, 9:06, 52 imágenes únicas, controles y proyecto](c07-completo/master/README.md). |
-| C08 | La demostración del siglo | Prueba del cuenco y la huella; Mara señala y Elian le cede el mérito. | Pendiente de guion de planos. |
-| C09 | Volver a hablar | Mara decide si sostiene el cuenco; la tablilla queda entre los dos. | Pendiente de guion de planos. |
-| C10 | El dibujo que todos entendían | La moneda rueda hasta la rodilla y Elian la devuelve con el dedo. | Pendiente de guion de planos. |
-| C11 | Antes de que cierre la feria | Daro marca el reverso; Elian deja el mapa sin dibujar el tramo desconocido. | Pendiente de guion de planos. |
-| C12 | El primer paso | Cruce de la primera mula y señal de mano de Elian tras el toque de Mara. | Pendiente de guion de planos. |
-| C13 | Cuando no sabes qué elegir | Harina que cae, cesta que se va vacía y presión de la punta en la mano. | Pendiente de guion de planos. |
-| C14 | La entrega | Iria toma el bulto; Mara deja la moneda en la bolsa, se inclina y sujeta la caja. | Pendiente de guion de planos. |
-| C15 | Una mesa más grande | El muchacho carga la jarra sin ayuda; Elian da la vuelta al mapa. | Pendiente de guion de planos. |
+| C08 | La demostración del siglo | Prueba del cuenco y la huella; Mara señala y Elian le cede el mérito. | Montaje de prueba completo; 12 ilustraciones definitivas pendientes. |
+| C09 | Volver a hablar | Mara decide si sostiene el cuenco; la tablilla queda entre los dos. | Escaleta de 80 planos ajustada a la pista; ilustraciones pendientes. |
+| C10 | El dibujo que todos entendían | La moneda rueda hasta la rodilla y Elian la devuelve con el dedo. | Escaleta de 52 planos ajustada a la pista; ilustraciones pendientes. |
+| C11 | Antes de que cierre la feria | Daro marca el reverso; Elian deja el mapa sin dibujar el tramo desconocido. | Escaleta de 47 planos ajustada a la pista; ilustraciones pendientes. |
+| C12 | El primer paso | Cruce de la primera mula y señal de mano de Elian tras el toque de Mara. | Escaleta de 42 planos ajustada a la pista; ilustraciones pendientes. |
+| C13 | Cuando no sabes qué elegir | Harina que cae, cesta que se va vacía y presión de la punta en la mano. | Escaleta de 71 planos ajustada a la pista; ilustraciones pendientes. |
+| C14 | La entrega | Iria toma el bulto; Mara deja la moneda en la bolsa, se inclina y sujeta la caja. | Escaleta de 109 planos ajustada a la pista; ilustraciones pendientes. |
+| C15 | Una mesa más grande | El muchacho carga la jarra sin ayuda; Elian da la vuelta al mapa. | Escaleta de 71 planos ajustada a la pista; ilustraciones pendientes. |
 
 **Validación de cadencia:** Víctor eligió **A · Marcada**. Referencia: la toma de 5:35 en [C01 A](c01-completo/comparativa-ab/README.md), 8 exposiciones/s en una línea de tiempo de 24 fps. Mantener el dibujo tres fotogramas de vídeo por exposición como pauta de partida, con pausas justificadas por el gesto. La elección no aprueba la calidad de imagen de la copia de prueba.
 
@@ -39,3 +39,20 @@
 Para cada capítulo: **(a)** fijar pista y versión, duración, cortes y texto; **(b)** guardar guion de planos e ilustraciones, y nombrar dibujos, poses y sus tiempos; **(c)** animar y exportar, primero revisar planos aislados; **(d)** verificar que la duración y el cierre coinciden con la pista, subtítulos legibles en teléfono y MP4 descargable desde el repositorio; **(e)** actualizar la fila con enlaces y guardar un commit de hito verificable. Conservar archivo máster y copia ligera, sin que Pages sea la única vía. No gastar créditos ni declarar un capítulo terminado si solo están su texto o planos.
 
 **Ubicación:** `ndi-mandino-11/video/reels/`. [C01 completo y fuentes](c01-completo/README.md). Este plan no cambia las pistas ni el manuscrito.
+
+## Preparación verificada de C08–C15 · 6 de diciembre
+
+Los ocho capítulos restantes tienen **525 planos definidos**, con límites de escena y tiempos comprobados contra la pista Santa H. Son planos previstos, no 525 ilustraciones generadas ni ocho nuevos vídeos. No se repiten dibujos entre escenas. Para C08, la prueba técnica tiene 53 planos y la pista íntegra; 12 posiciones siguen con alternativas de prueba que no conservan el grafito y la aguada de la serie. No se publican como capítulo final.
+
+| Episodio | Planos | Bloques | Duración | Control visual que no puede perderse |
+|---|---:|---:|---:|---|
+| C08 | 53 | 3 | 7:59 | Pruebas del cuenco: la piedra gira sin arrastrar el fondo. Después el trapo aguanta el pie; se ve el traslado del bulto entre las mulas. |
+| C09 | 80 | 4 | 13:22 | Quitan arena del tapón y vuelven a hablar. La última tablilla, desportillada, queda entre los dos niños. |
+| C10 | 52 | 4 | 9:37 | Distinguir las seis jarras reservadas, la moneda que vuelve y el cuadro de recepción en blanco. |
+| C11 | 47 | 3 | 8:29 | Dos paredes ocultan el final de la vereda. El mapa de barro se queda sin línea hasta que Daro compruebe el paso. |
+| C12 | 42 | 3 | 6:55 | Una mula por vez; Mara ve a Daro y Elian hace de enlace visual con Salma. No confundir las dos marcas de retorno con una entrega. |
+| C13 | 71 | 4 | 14:05 | Cuatro jarras verdes, cesta de dos mellas y bulto no entregado. Oración íntima, confesión y cuadro todavía vacío. |
+| C14 | 109 | 5 | 22:10 | Iria sostiene todo el peso antes de que Elian suelte. En la balanza, tras intercambiar los platos, baja el mismo plato remendado al lado contrario. |
+| C15 | 71 | 3 | 13:03 | El sobrino prueba dos jarras con la misma agua y elige. Último plano: Elian da la vuelta al barro y deja la cara del camino real arriba. |
+
+**Siguiente entrega:** completar las ilustraciones de C08 al estándar de C01–C07, comprobar Blender y exportación con audio continuo, y solo entonces publicar un commit de la versión final. C09–C15 ya pueden entrar en producción visual por bloques sin rehacer el guion ni volver a sintetizar la voz.
