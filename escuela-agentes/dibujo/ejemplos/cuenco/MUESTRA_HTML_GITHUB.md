@@ -162,3 +162,15 @@ No son controles del tablero. Los ejemplos no envían nada ni exponen un reprodu
 ## 9. Cómo leer la prueba
 
 Abrir **Preview** y comparar con **Code**. Una etiqueta puede conservar el texto pero perder el elemento o uno de sus atributos. Por eso este es un catálogo reproducible de familias y pruebas, **no una lista oficial exhaustiva e inmutable**. En particular, el documento no promete filtros, formularios funcionales o gráficos que se recalculen dentro del visor. El [SVG principal](ESTADO_PROGRESO_CUENCO.svg) y el [tablero de notas](TABLERO_DE_PROGRESO.md) no cambian.
+
+## 10. Resultado observado en el HTML que sirve GitHub
+
+Comprobación de la vista `Preview`, inspeccionando el cuerpo `article.markdown-body` del [commit de la muestra](https://github.com/vsalesa/books/blob/1fe400215c453f60a8db0fb0e3c21e225e987a8b/escuela-agentes/dibujo/ejemplos/cuenco/MUESTRA_HTML_GITHUB.md). Esto comprueba qué etiquetas y atributos llegan al navegador, no la apariencia en todos los clientes.
+
+| Resultado | Ejemplos |
+|---|---|
+| **Conservados** | Tabla con `rowspan` y `colspan`; secciones `details` anidadas y el atributo `open`; `picture` con `source media`; ancho de `img`; `mark`, `kbd` y lista de definiciones. |
+| **Eliminados como etiquetas en esta prueba** | `caption`, `figure`, `figcaption`, `abbr`, `time`, `progress`, `meter`, `form`, `input`, `button`, `audio` y `video` escritos a mano. El texto alternativo puede quedar aunque no quede el elemento. |
+| **Filtrados** | El atributo `style` del texto de prueba y el dibujo SVG en línea (los únicos SVG en línea restantes son iconos añadidos por GitHub). El archivo SVG externo mediante `img` sí es el método recomendado aquí. |
+
+Para imitar un tablero sin HTML libre: tabla con celdas combinadas, enlaces, evidencias plegables y SVG externo. Los indicadores y botones son recursos visuales estáticos, no controles reales.
