@@ -15,3 +15,5 @@ Anclas: línea de la suela, tira y hueco entre dedos. Los recortes se solapan pa
 **Resultado de las pruebas, una por dedo:** la deformación es pequeña y verificable (5: 446 píxeles, 4: 608, 3: 648, 2: 733, 1: 932). Las sombras quedan en las puntas y uniones, no en el empeine. La nueva placa se distingue, sobre todo en 3 y 4, pero en los cinco aún es más lisa que la original. El dedo 5 sigue confundido con la piel contigua; 2 necesita un extremo más plano y 1 todavía acusa un reborde que no se debe tapar con sombra. El recorte deja ver una limitación: al distorsionar el casquete viejo se conserva su aspecto de mancha; hará falta reconstruir primero el borde dedo–cuero. No se integra la prueba al máster.
 
 Regenerar desde la base sepia fijada en `3c08de5f1df80d54031f039529b3152bcd3b2790`: `python estudio_cinco_dedos.py CUENCO_MONTAJE_SEPIA.ora --reference original.png --out prueba`. La regla cambia zona a zona; no se copia un dedo cinco veces.
+
+[Reconstrucción del dedo gordo y su apoyo](PLAN_RECONSTRUCCION_DEDO.md). Probar contacto receptor antes de reutilizar la deformación local. No incorporado.
