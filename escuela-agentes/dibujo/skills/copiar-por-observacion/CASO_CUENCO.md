@@ -34,3 +34,9 @@ Víctor señaló que todavía hay que mejorar la inclinación y la forma de la p
 Orden para continuar, una pasada cada vez: **comprobar ejes de pierna, tobillo y pie** y fijar la postura; **modelar la sombra propia de la pierna** en una capa distinta, con prioridad para el giro de pantorrilla y tobillo; después revisar el pie y sus dedos, las uniones del cuero y el apoyo de la suela. No alterar el cuenco ni el cordel en estas pasadas. Comparar al 100 % y a tamaño de salida. Véase [lista operativa y criterios](MANUAL.md#acabado-de-pierna-pie-y-sandalia).
 
 **Estado:** pie abierto, composición en espera. P3 puede medir un encuadre provisional, pero no sustituye la revisión de la postura ni habilita el montaje. No se da ninguna corrección gráfica nueva por ejecutada.
+
+### Comparativa de postura · dos cambios de inclinación
+
+[Vista A/B/C](../../PIERNA_EJE_COMPARATIVA.jpg) · [regenerador](../../estudio_eje_pierna.py). A es el punto de partida; B y C cambian el desplazamiento del eje de la parte alta de la pierna (amplitudes **7 y 14 px** en el marco original). El desplazamiento vuelve a cero en el borde y antes de la correa. Es una variación geométrica sobre el dibujo propio, no sobre los píxeles de la referencia. La comparación RGBA acota ambos cambios a x1139–1317, y1–149, sin alterar pie ni sandalia. Las sombras existentes viajan con la geometría: **no se han vuelto a pintar**.
+
+**Diagnóstico:** B conserva una transición más natural, aunque el cambio es pequeño. C exagera la curva lateral y crea una inflexión que no conviene adoptar. No sustituir el pie canónico por estos ensayos. La forma y luz de pantorrilla/tobillo se deben probar por separado; el cordel y el cuenco se mantienen intactos. Regenerar: `python estudio_eje_pierna.py PIE_CAPA_1320x646.png` usando [la capa de partida](https://github.com/vsalesa/books/blob/08635bb2ffc4a4e94e6e205a6c8ccca234802554/escuela-agentes/dibujo/PIE_CAPA_1320x646.png).
