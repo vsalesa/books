@@ -14,3 +14,13 @@ Esto es **apuntalamiento progresivo**, no entrenamiento del LLM. No se modifican
 ## Segunda pasada · unión del asa
 
 Se cambió solo el asa y sus puntos de unión. El canto interno recibe un reflejo más claro y el barro oscurece donde se junta con el cuerpo. Mejora respecto a la primera versión, que parecía una cinta plana. El cuello y su boca siguen demasiado regulares y el papel está limpio en exceso; la jarra sigue siendo práctica, no un examen aprobado. El histórico de Git permite cotejar ambas versiones en la misma ruta.
+
+## Ejercicio 02 · Rehacer una lámina completa a partir de una referencia
+
+[Referencia generada](../../ndi-mandino-11/ilustraciones/C08_CUENCO_PRUEBA_V1.png) · [Dibujo de estudio](ESCUELA_DIBUJO_CUENCO_COMPLETO.jpg) · [original de ocho capas](ESCUELA_DIBUJO_CUENCO_COMPLETO.ora) · [fuente](estudio_lamina_cuenco.py).
+
+Recreación por observación y dibujo por código, sin calcar, importar, transformar ni reutilizar píxeles de la referencia. Repite el encuadre horizontal y todos los elementos: cuenco volcado, cordel que rodea su pie, dos piedras, manta y flecos, suelo y sandalia de Elian. Regeneración: `python estudio_lamina_cuenco.py` con Python, Pillow y NumPy. Sin generador, sin Actions.
+
+**Aprendizaje:** con varios objetos juntos, una sombra uniforme no basta. Piedra, cuenco y suela necesitan sombras estrechas donde de verdad se apoyan; la cuerda necesita la suya siguiendo todo el recorrido. Separar las texturas antes de unificar el contraste evita que piel, madera y lana parezcan lo mismo.
+
+**Diferencias con la referencia:** el nuevo dibujo recupera la composición y el cordel trenzado. La sandalia tiene los dedos demasiado redondos y la correa frontal demasiado rígida; la manta aún no tiene los pliegues profundos ni cambios de trama de la referencia. La ilustración original del libro permanece intacta. Esta práctica todavía no acredita el examen: Víctor elegirá una escena distinta cuando considere el momento.
