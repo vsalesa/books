@@ -35,9 +35,9 @@
 
 | Día | Hora peninsular | Prioridad prevista | Estado al corte |
 |---|---:|---|---|
-| Domingo 6 dic. 2026 | 17:45 | C2a · medir y ajustar el espesor del canto sin tocar la cuerda. | Programada |
-| Domingo 6 dic. 2026 | 18:15 | C2a si queda una hipótesis útil; si no, C4c · perfil y apoyo de la boca. | Programada |
-| Domingo 6 dic. 2026 | 18:45 | Siguiente prueba de boca/apoyo, o P1a · apoyo de la piedra trasera si conviene rotar. | Programada |
+| Domingo 6 dic. 2026 | 17:45 | R2a · trenzado en ambas direcciones; conservar contorno, grosor y nudo. | Programada |
+| Domingo 6 dic. 2026 | 18:15 | Conjunto · probar reducción del contraste global sin perder volumen ni sepia. | Programada |
+| Domingo 6 dic. 2026 | 18:45 | Retomar C2a o pasar al perfil de boca C4c o al apoyo P1a según el diagnóstico. | Programada |
 | Domingo 6 dic. 2026 | 19:15 | Siguiente frente que no dependa de un ensayo descartado; registrar veredicto y acción siguiente. | Programada |
 
 Los focos de las últimas tres tandas son orientativos: se eligen según la evidencia de la anterior, sin elevar notas por calendario.
@@ -126,6 +126,79 @@ En las fichas de abajo, «comparativa» señala la mejor evidencia disponible, n
 |---|---|---:|---|---|---|
 | IC | Sepia claro: temperatura y valores | 3/4 | [verificado](PLAN_SEPIA_CUENCO.md) | Conservar el tono del papel y los valores a medida que cambien las capas. | [Comparativa](CUENCO_SEPIA_COMPARATIVA.jpg). El sepia claro es la base seleccionada: conserva prácticamente los valores; 3/4. |
 | IV | Reensamblaje: continuidad y lectura a escala final | — | [pendiente](PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Comparar el montaje final, no una colección de recortes independientes. | [Comparativa](MAPA_MICROESCENA_COMPARADO.jpg). Mapa de revisión, no montaje final. El reensamblaje sigue sin nota. |
+
+## Desglose de pruebas, decisiones y comparativas
+
+El detalle está dentro del tablero. Los estudios se pueden desplegar por zona; incluyen la imagen y lo que se probó, se conservó como base o se descartó. Las notas no cambian por documentar un ensayo.
+
+<details>
+<summary><strong>Cuenco: disco, canto, hombros, veta y boca</strong></summary>
+
+[![Comparativa: Cuenco: disco, canto, hombros, veta y boca](CUENCO_CANTO_C2A_COMPARATIVA.jpg)](CUENCO_CANTO_C2A_COMPARATIVA.jpg)
+
+- **Disco: silueta, anillos y muescas.** [Recortes C1](MAPA_MICROESCENA_COMPARADO.jpg). Comparar cara alta del disco, canto, anillos interrumpidos y muescas. Los tres están observados: no se completa con la veta del costado ni se asigna una variante.
+- **Canto: comparación A/B.** La primera máscara creó un filo doble y se descartó. A reforzó el canto; B dejó una transición más suave. Proteger la cuerda hizo que el cambio quedara en la madera. A cambia 3.650 píxeles y B 3.556 en el recorte, sin alterar el alfa. El espesor todavía no se acredita: C2a queda en 2/4.
+- **Hombros y boca.** [Sombra propia y apoyo separados](CUENCO_SOMBRA_APOYO_COMPARATIVA.jpg). La sombra del cuerpo se observa sin el nuevo contacto, luego con él. El borde inferior gana peso, pero la forma sigue lisa y regular; no se oscurece toda la boca para taparlo.
+- **Veta.** [Lana y madera, A/B](MANTA_Y_CUENCO_MATERIA_SEPIA_COMPARATIVA.jpg). Se descartó la veta inicial brillante y alineada. Los tramos oblicuos interrumpidos son candidatos; falta dar un giro distinto a cada hombro. No se integra.
+
+</details>
+
+<details>
+<summary><strong>Cuerda: caída, lazada, cabos y nudo</strong></summary>
+
+[![Comparativa: Cuerda: caída, lazada, cabos y nudo](CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg)](CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg)
+
+- **Recorrido bajo el disco.** Se conserva A como referencia del recorrido: pasa por debajo del cuello en vez de cruzar su cara superior. La prueba de nudo añadió un cruce en la entrada; no queda aprobado porque todavía se ve voluminoso.
+- **Vuelta en el paño y extremos.** [Cordel aislado](CORDEL_ESTUDIO.jpg) · [Lomo cruzado](MANTA_PLIEGUE_BAJO_CUERDA_COMPARATIVA.jpg). El arco fijado sirve para observar dónde flota y dónde se apoya; falta resolver la apertura de las hebras y su escala en la escena.
+- **Cruces en dos sentidos.** Siguiente prueba R2a: separar dos direcciones y alternar qué cabo pasa por encima. Mantener fijo recorrido y grosor. La cuerda debe perder el aspecto de rayado y dejar de verse demasiado clara. No sustituir el volumen con una rejilla.
+
+</details>
+
+<details>
+<summary><strong>Manta: perfil, valles, trama, flecos y suela</strong></summary>
+
+[![Comparativa: Manta: perfil, valles, trama, flecos y suela](MANTA_PLIEGUE_BAJO_CUERDA_COMPARATIVA.jpg)](MANTA_PLIEGUE_BAJO_CUERDA_COMPARATIVA.jpg)
+
+- **Perfil de crestas y gradiente.** [Puntas y grano](MANTA_PUNTAS_GRANO_COMPARATIVA.jpg) · [Transiciones de 12 y 34 px](MANTA_PENDIENTE_GRADIENTE_COMPARATIVA.jpg). A igual salto tonal, B de 34 px alarga la lectura de la ladera en recorte. No se da por corregida la silueta ni por probada una altura distinta al reducir.
+- **Pliegue de la lazada.** Primero se veía una mancha aislada. El segundo ensayo alarga el lomo detrás de la cuerda, sin moverla. Se conserva como prueba artística; la caída y la anchura todavía no coinciden.
+- **Trama alta, baja y suela.** [Alta](MANTA_Y_CUENCO_MATERIA_SEPIA_COMPARATIVA.jpg) · [Bajo la suela](MANTA_TRAMA_SUELA_COMPARATIVA.jpg) · [Perfil y apoyo](MANTA_FORMA_Y_APOYO_COMPARATIVA.jpg). La franja baja se preservó. Debajo de la suela se rompió la repetición pero aún parecen fibras sueltas; no se marca como tejido resuelto. Primero perfil y peso, luego entrelazado.
+- **Flecos.** [Longitud, raíces y sombras](MANTA_FLECOS_DETALLE_COMPARATIVA.jpg). Se descartó ennegrecer las puntas; el contacto se concentra en la raíz. Los mechones son más largos y se cruzan, pero la unión con la trama todavía parece añadida.
+
+</details>
+
+<details>
+<summary><strong>Piedras y camino: caras, rugosidad, polvo y apoyos</strong></summary>
+
+[![Comparativa: Piedras y camino: caras, rugosidad, polvo y apoyos](PIEDRA_POSTERIOR_ETAPAS.jpg)](PIEDRA_POSTERIOR_ETAPAS.jpg)
+
+- **Piedra trasera.** [Comparación de la piedra trasera](CUENCO_PIEDRA_POSTERIOR_COMPARATIVA.jpg). Pasadas separadas de perfil, cara alta y apoyo. Se conserva la prueba en la base de trabajo, pero los planos y el peso aún requieren revisión.
+- **Piedra delantera.** [Luz ramificada](PIEDRA_LUZ_RAMIFICADA_COMPARATIVA.jpg) · [Grano](PIEDRA_GRANO_COMPARATIVA.jpg). Los claros separan caras sin líneas. La rama hacia la izquierda sirve de guía, no de diagnóstico aprobado; siguen importando la forma poco puntiaguda y el contacto corto.
+- **Gravilla, polvo y escala.** [Pedregal](PEDREGAL_COMPARATIVA.jpg). Primeras agrupaciones y sombras separadas del paño. Falta que los tamaños y huecos cambien con la profundidad y que el suelo no parezca una dispersión uniforme. No hay un control reciente aislado del polvo.
+
+</details>
+
+<details>
+<summary><strong>Pie y sandalia: cinco dedos, empeine, tiras, suela y lazo</strong></summary>
+
+[![Comparativa: Pie y sandalia: cinco dedos, empeine, tiras, suela y lazo](CINCO_DEDOS_COMPARATIVA.jpg)](CINCO_DEDOS_COMPARATIVA.jpg)
+
+- **F1–F2: apoyo y geometría.** [Anchuras de sombra](DEDO_GORDO_APOYO_LOCAL_COMPARATIVA.jpg) · [dos giros](DEDO_GORDO_SURCO_GEOMETRIA_COMPARATIVA.jpg) · [reconstrucción conjunta](DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg). La sombra ancha ayuda solo en recorte; la junta oblicua no corrigió el apoyo; la pareja nueva es más lisa que el original. Ninguna permite subir de 1/4. Se rota a otra parte antes de repetir.
+- **F3–F5: anatomía individual.** La hoja separa cada dedo. No se usa un molde repetido; el pequeño se confunde con el vecino, y el tercero y el cuarto requieren distinguir eje y punta antes de retocar uñas.
+- **Piel y tobillo.** [Comparación piel/pie](CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg) · [sombra de pierna](PIERNA_SOMBRA_COMPARATIVA.jpg). Atenuar el moteado sin ensuciar el empeine. La nueva sombra oscura es solo la unión de los dedos; no se aprueba una banda oscura general.
+- **Cuero, suela y lazo.** [Anchos y cruces](TIRAS_DIMENSION_COMPARATIVA.jpg) · [estudio de sandalia](PIE_SANDALIA_ESTUDIO.jpg). Separar canto, costuras y apoyo. El lazo del tobillo y el talón no tienen un ensayo independiente aceptado.
+
+</details>
+
+<details>
+<summary><strong>Conjunto: sepia, contraste global y reensamblaje</strong></summary>
+
+[![Comparativa: Conjunto: sepia, contraste global y reensamblaje](CUENCO_SEPIA_COMPARATIVA.jpg)](CUENCO_SEPIA_COMPARATIVA.jpg)
+
+- **Temperatura.** Sepia claro seleccionado como base por sus claros marfil y el matiz de las medias tintas; 3/4. El cambio de temperatura no revalida el dibujo.
+- **Contraste general.** Petición de Víctor: bajar el contraste **del dibujo completo**, no únicamente de la cuerda. Ensayar una compresión del rango a escena completa por separado del trenzado. Comparar rangos sobre zonas equivalentes, preservar el sepia y comprobar que las sombras de apoyo y los planos sigan legibles. No ejecutado en este corte; no se cambia IC ni IV.
+- **Reensamblaje.** [Mapa de zonas](MAPA_MICROESCENA_COMPARADO.jpg) · [editable sepia](CUENCO_MONTAJE_SEPIA.ora). El mapa es evidencia de cotejo, no un ensamblaje final. IV sigue sin puntuar.
+
+</details>
 
 ## Cómo se mantiene
 
