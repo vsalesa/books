@@ -14,6 +14,22 @@ La referencia permite leer decisiones visuales, no trasladar píxeles. La salida
 - **Estudio de observación:** recrea encuadre o elementos si ese es el encargo, sin trasladar píxeles. Sirve para aprender y corregir técnica.
 - **Creación desde referencias:** define qué tomar de cada imagen (identidad, luz, material, composición) y úsalo para resolver una escena nueva. No arrastres escenas ni ejercicios anteriores. Si el director quiere comprobar que otro agente puede hacerlo sin este chat, abre la [prueba de transferencia y petición lista para usar](PRUEBA_TRANSFERENCIA.md). No cargues el caso del cuenco para ese examen.
 
+## Trocear la referencia para entender el detalle
+
+**No te quedes en la superficie.** Abre el original completo, sitúa la dirección de luz, el gesto y el foco y luego haz recortes **de observación**, a resolución nativa. Toma un recorte por pregunta: ¿dónde se dobla el cuero?, ¿cómo gira un pómulo?, ¿dónde se esconde un rizo?, ¿qué parte de la expresión se lee en una comisura? Incluye alrededor suficiente para ver el anclaje, el plano vecino o la sombra. Conserva un mapa de recortes (fuente, coordenadas y propósito); no uses el recorte como fondo, textura o calco. No publiques recortes de una fuente no autorizada para compartir.
+
+**Forma de base sí; geometría perfecta como acabado, no.** Una curva no se vuelve orgánica al añadir ruido al borde. En el recorte identifica **qué causa** el cambio: tensión, giro, apoyo, superposición, dirección de crecimiento o gesto. Registra `lo que veo → causa probable → qué voy a dibujar → cómo lo voy a comprobar`. Si el original no resuelve el detalle, márcalo como incierto; no inventes por haber ampliado. Redibuja una causa a la vez en una capa editable. Compara el recorte a 100 % y el conjunto a tamaño de salida; conservar solo los detalles que mejoran la lectura.
+
+| Motivo | Insuficiente: copiar superficie o forma ideal | Detalle útil y control |
+|---|---|---|
+| Tira de cuero | Arco perfecto con el mismo ancho, brillo continuo y puntadas equidistantes. | Recortar arco, cruce y entrada en la suela. El canto se estrecha al girar, el pliegue nace donde cambia la tensión y la costura pierde fuerza al entrar en sombra. Sin puntadas todavía se distingue qué tira está encima y dónde se apoya. |
+| Rostro | Óvalo simétrico con ojos iguales y una sombra uniforme alrededor. | Recortar frente/pómulo/mandíbula sin perder el eje. Dar peso diferente a los planos cerca/lejos según la vista y conservar edad e identidad. Al apagar las líneas finas, el giro de la cabeza y el gesto siguen claros. |
+| Pelo liso, ondulado o rizado | Muchos pelos iguales, ondas repetidas o espirales idénticas. | Recortar nacimiento, cresta y solape. Dibujar masas y dirección de crecimiento; alternar diámetro y ritmo según perspectiva. La luz recorre crestas y se corta detrás de un rizo vecino. El pelo se lee con las hebras finas apagadas. |
+| Sombras faciales | Contorno negro en nariz y mandíbula, con dos manchas ahumadas idénticas. | Recortar nariz y mejilla juntas: separar sombra que modela el plano de la sombra que proyecta la nariz. El borde cambia con distancia y oclusión. En miniatura se entiende de dónde viene la luz; no se ha envejecido artificialmente al niño. |
+| Líneas de expresión | Añadir arrugas por toda la cara para que parezca detallada. | Recortar ojo, ceja y comisura con su contexto. Colocar un pliegue corto donde el gesto comprime; perderlo donde la piel se estira. En un niño usar pocas marcas, suaves y coherentes con su edad. Al reducir se lee la emoción, no el rayado. |
+
+**Prueba de detalle en tres pasos:** (1) sin textura ni microtrazo, comprobar que el volumen, el gesto y las uniones funcionan; (2) activar el detalle y comprobar a 100 % que explica una diferencia visible en el recorte; (3) reducir al tamaño real y comprobar que el conjunto sigue natural. Si falla 1, corregir la estructura; si falla 2, quitar o redibujar el rasgo; si falla 3, bajar contraste, espaciar o simplificar el borde. El criterio se ha ensayado en cuero; los ejemplos de personajes son guías de aplicación, no una prueba de transferencia ya realizada.
+
 ## Antes de dibujar
 
 1. **Fijar intención.** Registrar enlace, versión y alcance: recrear esa composición como ejercicio o aprender su técnica para otra escena. Usar material permitido; no calcar, importar, transformar ni reutilizar píxeles de la referencia en el dibujo de estudio. Si falta la referencia, marcar lo no observado.

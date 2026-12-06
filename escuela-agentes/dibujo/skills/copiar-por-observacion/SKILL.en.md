@@ -13,6 +13,22 @@ This is progressive scaffolding, not model training. The starting package is **a
 2. Check that you can inspect inputs, make and inspect an image, and export it. If not, name the missing capability; an outline, prompt or unopened file is not a verified illustration. Consult [Krita and GIMP recipes](EDITORS.en.md) for executable commands and pressure checks.
 3. Establish common frame, viewpoint, relative scale, negative spaces, ground, light and depth from a thumbnail. Record rules as `id · observation · action · test · scope · status` (hypothesis/verified here/transferred). Write a short dependency plan; block in structure, isolate elements, then integrate them on the same canvas and verify their relationships. Measurements from one view are not universal.
 
+## Crop the reference to understand detail
+
+Start with the intact reference to establish light, gesture and focus. Then make **inspection crops at native resolution**, one per question, leaving enough surrounding context to see the join, neighboring plane or cast shadow. Record source, crop bounds, purpose, what you see, likely cause, drawing action and acceptance test. Do not use any crop as a tracing guide, texture or image layer; do not distribute crops from sources you cannot share. If the resolution does not show a detail, mark it unknown rather than inventing it.
+
+**Use simple geometry to construct, not to finish.** Random edge wobble is not organic detail. Bend, taper and lose edges where tension, form, growth, occlusion or gesture explains them. Change one cause at a time, then inspect both the crop and the full output.
+
+| Subject | Surface-only shortcut | Useful detail and check |
+|---|---|---|
+| Leather strap | Perfect constant-width arc with uniform stitching. | Inspect crown, crossing and anchor. The edge narrows on the turn and the seam fades in shadow. Without stitching, the crossing and contact remain clear. |
+| Face shape | Symmetric oval, mirrored eyes and one outline shadow. | Inspect forehead, cheekbone and jaw with the head axis in view. Near and far planes differ with viewpoint; age, identity and gesture must survive without small lines. |
+| Hair waves and curls | Identical strands or repeated spirals. | Inspect roots, crests and overlaps. Block in masses and growth, then vary rhythm and diameter; highlights break where another lock covers the curl. Hide fine strands to check the silhouette and flow. |
+| Facial shadows | Dark outlines around nose and jaw; equal soft smudges on both cheeks. | Inspect nose and cheek in one crop. Distinguish form shadow from cast shadow; edge quality changes with contact and distance. Light direction still reads at thumbnail size. |
+| Expression lines | Wrinkles added everywhere to signal detail. | Inspect eyelid, brow and mouth corner in context. Place a short compression fold where the gesture pushes the skin; let it fade where the skin stretches. Use age-appropriate restraint for children. |
+
+Check **detail off → 100% inspection → output size**. If form fails with detail off, fix construction. If a mark explains no visible feature at 100%, remove it. If the scene or expression is lost after reduction, soften or simplify the mark. Tested here on leather; the portrait examples are instructions to test, not verified transfer.
+
 ## Tools and parameters
 
 | Route | Use it for | Check and deliver |

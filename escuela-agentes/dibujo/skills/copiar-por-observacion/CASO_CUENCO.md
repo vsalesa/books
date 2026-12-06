@@ -52,6 +52,16 @@ Regenerar desde la [capa canónica del pie](https://github.com/vsalesa/books/blo
 
 ### Anatomía de los dedos · nuevo ensayo
 
-[Antes y después](../../DEDOS_COMPARATIVA.jpg) · [estudio actualizado](../../PIE_SANDALIA_ESTUDIO.jpg) · [fuente](../../estudio_pie.py). Se redibujaron los dedos en perspectiva partiendo del antepié común: formas y largos visibles diferentes, oclusiones cortas, uñas con un borde perdido y pliegues ligados al giro de la falange. La sombra de apoyo previa se mantuvo al aislar el cambio. Frente a la versión 08635bb cambian 10.176 píxeles RGBA, todos en x895–1058, y305–402 (1320 × 646). No se movieron las correas ni la suela; tampoco se incorporaron los ensayos de inclinación o sombra de la pierna.
+[Antes y después](../../DEDOS_COMPARATIVA.jpg) · [estudio actualizado](https://github.com/vsalesa/books/blob/586cb7117549d222a2105a55e8eca03baafb2c66/escuela-agentes/dibujo/PIE_SANDALIA_ESTUDIO.jpg) · [fuente](../../estudio_pie.py). Se redibujaron los dedos en perspectiva partiendo del antepié común: formas y largos visibles diferentes, oclusiones cortas, uñas con un borde perdido y pliegues ligados al giro de la falange. La sombra de apoyo previa se mantuvo al aislar el cambio. Frente a la versión 08635bb cambian 10.176 píxeles RGBA, todos en x895–1058, y305–402 (1320 × 646). No se movieron las correas ni la suela; tampoco se incorporaron los ensayos de inclinación o sombra de la pierna.
 
 Al ampliar se ven mejor la dirección de cada dedo y los pliegues; al reducir el grupo se lee como parte del pie. Algunas separaciones aún reclaman un borde más sutil: no es aprobación del elemento completo. El criterio reutilizable de detalle está en [la skill](SKILL.md) y [el manual](MANUAL.md#dedos-resolver-forma-antes-que-uñas). Cuenco, cordel, montaje y arte del libro intactos.
+
+
+### Detalle orgánico del cuero · dos tiras del empeine
+
+[Comparativa](../../TIRAS_COMPARATIVA.jpg) · [estudio](../../PIE_SANDALIA_ESTUDIO.jpg) · [fuente](../../estudio_pie.py). Se troceó la referencia solo para observar: ventana nativa `x=1215–1769, y=245–594` del original de 1820 × 864; se contrasta con la imagen completa. No se usan sus píxeles en el dibujo. En la tira delantera se aprecia el paso entre un tramo luminoso sobre el pie y una cara oscura donde gira y entra en la suela; en la cruzada se pierde un trozo bajo la primera y las marcas de costura se interrumpen. La hipótesis de dibujo no es que la referencia se hiciera con esta técnica.
+
+- **Tira delantera:** redistribuí el ancho visible en la curva y añadí cambios graduados de valor y pliegues cortos donde la tira dobla y se acerca al anclaje.
+- **Tira cruzada:** afiné el canto hacia la suela, perdí el borde en el solape y rompí la repetición de puntadas. No se añadieron irregularidades al azar por todo el perfil.
+
+Comparación RGBA: cambian **10.478 píxeles**, confinados a x951–1196, y272–387; la pierna, los dedos expuestos, suela, correa alta y talonera no se redibujan. La textura y el perfil son menos mecánicos; el empalme con la suela aún se puede reforzar. Ensayo, no aprobación del elemento. La [regla bilingüe de recortes y detalle](SKILL.md#trocear-la-referencia-para-entender-el-detalle) da ejemplos análogos para rostro, pelo, sombras y expresión; esos motivos todavía no se han probado en otro dibujo.

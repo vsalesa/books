@@ -14,6 +14,8 @@ Se trata de **apuntalamiento progresivo**, no de entrenamiento del LLM ni de un 
 
 ## 2. Cómo mirar antes de tocar la herramienta
 
+Aplica el [protocolo de recortes y detalle útil](SKILL.md#trocear-la-referencia-para-entender-el-detalle). Para cada motivo, conserva un recorte con contexto y otro más cerrado si responde una pregunta distinta. Obsérvalos con la imagen completa: un borde perfecto aislado puede ser incorrecto al volver a la pose o a la zona que lo sostiene.
+
 1. **Tamaño de salida.** Abrir la referencia completa y localizar el punto focal, lo que pasa en la escena y qué partes no debería competir con él. Usar miniatura sin herramienta de detalle para analizar las masas de luz y sombra.
 2. **Escala relativa.** Anclar una medida útil, como el ancho del cuenco. Cocientes interesantes: ancho proyectado de suela/ancho de cuenco; ancho de cordel/espesor de cuero; hueco entre cuenco y pie/ancho de cuenco. Comparar vistas desde la misma perspectiva, no confundir banda visible con diámetro real. Anotar rangos o «aproximado». Una cifra en píxeles sirve solo para ese lienzo.
 3. **Volumen y contacto.** Señalar qué toca la superficie, qué se despega y qué queda detrás. Mirar el contacto en pequeño; si da sensación de flotar, una textura más bonita no lo arregla. Calibrar una luz común, decidir dónde hay sombra de contacto frente a la más blanda y dejar espacio visual donde la referencia lo deja.
