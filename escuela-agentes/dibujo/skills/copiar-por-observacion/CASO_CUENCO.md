@@ -1,0 +1,20 @@
+# Caso del cuenco · ficha del copiador
+
+[Referencia visual](../../../../ndi-mandino-11/ilustraciones/C08_CUENCO_PRUEBA_V1.png) · [recreación de conjunto anterior](../../ESCUELA_DIBUJO_CUENCO_COMPLETO.jpg) · [pie aislado](../../PIE_SANDALIA_ESTUDIO.jpg) · [cordel aislado](../../CORDEL_ESTUDIO.jpg). La recreación de conjunto se hizo antes de este método: deformó el pie y abusó de un trazo uniforme en el cordel. Es la línea de partida observada, no una prueba independiente. El original del libro permanece intacto.
+
+## Reglas extraídas
+
+- **R1-proporciones (hipótesis).** Visto: Tamaños relativos del cuenco, pie y dos piedras. Hacer: Usar el ancho del cuenco como unidad; medir huellas y huecos antes del trazo fino. Probar: Se leen la proporción pie/cuenco, el grosor cordel/suela y la separación cuenco–pie en miniatura.
+- **R2-pie (probada en este ejercicio).** Visto: Los dedos nacen del mismo empeine; cuero y suela tienen espesor. Hacer: Dibujar el antepié como una sola masa, graduar los anchos y sombrear el cuero donde toca la piel. Probar: En detalle y a tamaño de salida se distinguen los dedos, la correa y la suela.
+- **R3-cordel (probada en este ejercicio).** Visto: Los cabos cambian de cara al girar y unos tapan a otros. Hacer: Hacer que tres hebras se alternen siguiendo el eje, dibujar fibras sueltas y guardar la sombra aparte. Probar: Se lee el giro ampliado y a tamaño de salida no parece una raya ni una manguera.
+- **R4-apoyo (hipótesis).** Visto: El pie aislado sale sin sombra de suelo; la vieja lámina agrupa las sombras. Hacer: Retirar la vieja sombra del pie al reemplazarlo, recalcular contacto bajo suela y ajustar la sombra del cordel al plano que toque. Probar: No aparece doble sombra ni hueco bajo la suela; la sombra cae en manta o cuenco según el tramo.
+
+## Plan y dependencias
+
+- **P1-pie · hecho**. Vista aislada y capa 1320x646. Se leen empeine, correas y dedos.
+- **P2-cordel · hecho** (después de P1-pie). Vista aislada, capa posicionada y sombra separada. Se lee el giro a dos escalas.
+- **P3-proporciones · pendiente** (después de P2-cordel). Miniatura de siluetas y guía de relaciones. Cotejar cuenco/suela, cordel/canto de suela y hueco entre pie y cuenco.
+- **P4-montaje · pendiente** (después de P3-proporciones). Montaje identificado como prueba. Reemplazar solo las capas estudiadas y ajustar apoyo y oclusión. Mantener el original.
+- **P5-lectura · pendiente** (después de P4-montaje). Comparativa de conjunto. Se entiende la escena en miniatura y se distinguen materiales de cerca.
+
+La siguiente pasada es **solo proporciones**. No ensamblar hasta verificar esa miniatura. Queda para Víctor elegir una escena nueva cuando considere que el estudio ya basta. [Reglas y plan como datos](cuenco.json).

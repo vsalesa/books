@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "referencia": "ndi-mandino-11/ilustraciones/C08_CUENCO_PRUEBA_V1.png",
+  "alcance": "Aprendizaje, no arte final",
+  "marco": {
+    "ancho": 1320,
+    "alto": 646,
+    "unidad": "ancho del cuenco observado",
+    "cordel_px_provisional": 10
+  },
+  "reglas": [
+    {
+      "id": "R1-proporciones",
+      "observacion": "Tamaños relativos del cuenco, pie y dos piedras.",
+      "accion": "Usar el ancho del cuenco como unidad; medir huellas y huecos antes del trazo fino.",
+      "comprobacion": "Se leen la proporción pie/cuenco, el grosor cordel/suela y la separación cuenco–pie en miniatura.",
+      "estado": "hipótesis",
+      "alcance": "Medidas de esta escena; procedimiento reutilizable."
+    },
+    {
+      "id": "R2-pie",
+      "observacion": "Los dedos nacen del mismo empeine; cuero y suela tienen espesor.",
+      "accion": "Dibujar el antepié como una sola masa, graduar los anchos y sombrear el cuero donde toca la piel.",
+      "comprobacion": "En detalle y a tamaño de salida se distinguen los dedos, la correa y la suela.",
+      "estado": "probada en este ejercicio",
+      "alcance": "Este escorzo. No es una regla universal de anatomía."
+    },
+    {
+      "id": "R3-cordel",
+      "observacion": "Los cabos cambian de cara al girar y unos tapan a otros.",
+      "accion": "Hacer que tres hebras se alternen siguiendo el eje, dibujar fibras sueltas y guardar la sombra aparte.",
+      "comprobacion": "Se lee el giro ampliado y a tamaño de salida no parece una raya ni una manguera.",
+      "estado": "probada en este ejercicio",
+      "alcance": "Cordel torcido. No generalizar a tiras planas o nudos."
+    },
+    {
+      "id": "R4-apoyo",
+      "observacion": "El pie aislado sale sin sombra de suelo; la vieja lámina agrupa las sombras.",
+      "accion": "Retirar la vieja sombra del pie al reemplazarlo, recalcular contacto bajo suela y ajustar la sombra del cordel al plano que toque.",
+      "comprobacion": "No aparece doble sombra ni hueco bajo la suela; la sombra cae en manta o cuenco según el tramo.",
+      "estado": "hipótesis",
+      "alcance": "Montaje pendiente."
+    }
+  ],
+  "plan": [
+    {
+      "id": "P1-pie",
+      "depende_de": [],
+      "salida": "Vista aislada y capa 1320x646",
+      "estado": "hecho",
+      "criterio": "Se leen empeine, correas y dedos.",
+      "regla": "R2-pie"
+    },
+    {
+      "id": "P2-cordel",
+      "depende_de": [
+        "P1-pie"
+      ],
+      "salida": "Vista aislada, capa posicionada y sombra separada",
+      "estado": "hecho",
+      "criterio": "Se lee el giro a dos escalas.",
+      "regla": "R3-cordel"
+    },
+    {
+      "id": "P3-proporciones",
+      "depende_de": [
+        "P2-cordel"
+      ],
+      "salida": "Miniatura de siluetas y guía de relaciones",
+      "estado": "pendiente",
+      "criterio": "Cotejar cuenco/suela, cordel/canto de suela y hueco entre pie y cuenco.",
+      "regla": "R1-proporciones"
+    },
+    {
+      "id": "P4-montaje",
+      "depende_de": [
+        "P3-proporciones"
+      ],
+      "salida": "Montaje identificado como prueba",
+      "estado": "pendiente",
+      "criterio": "Reemplazar solo las capas estudiadas y ajustar apoyo y oclusión. Mantener el original.",
+      "regla": "R4-apoyo"
+    },
+    {
+      "id": "P5-lectura",
+      "depende_de": [
+        "P4-montaje"
+      ],
+      "salida": "Comparativa de conjunto",
+      "estado": "pendiente",
+      "criterio": "Se entiende la escena en miniatura y se distinguen materiales de cerca.",
+      "regla": "R1-proporciones"
+    }
+  ],
+  "transferencia": {
+    "estado": "no evaluada",
+    "elige_caso": "Víctor"
+  }
+}
