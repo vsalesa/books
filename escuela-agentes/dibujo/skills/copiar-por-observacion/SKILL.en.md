@@ -74,6 +74,8 @@ Check **detail off → 100% inspection → output size**. If form fails with det
 
 ## Tools and parameters
 
+For an untested painting technique, consult the [reviewed external painting skills](SKILLS_PINTURA_EXTERNAS.md#english-summary). Extract one testable technique; do not load or install everything by default.
+
 | Route | Use it for | Check and deliver |
 |---|---|---|
 | Krita | Layered graphite/wash, masking, local edits. | Test hard/soft edges and, if used, tablet input. Save KRA and flat PNG. |
