@@ -1,0 +1,145 @@
+{
+  "capitulo": "Una palabra de más",
+  "fuente_audio_sha256": "4ca0dd25842403776272ea1b439ef7a007620a0411fb9ec66de13da64a82f006",
+  "master_sha256": "ab10d3b6f6b1be04cf8a955400a8a0fbe49ec185ba18ef5eb24ae4569947175f",
+  "bytes": 87558097,
+  "fotogramas": 13100,
+  "duracion_video": 545.8333333333334,
+  "ancho": 1080,
+  "alto": 1920,
+  "fps": 24,
+  "planos": 52,
+  "originales": 52,
+  "bloques": [
+    {
+      "block": 1,
+      "shots": 17,
+      "unique_sources": 17,
+      "video_frames": 3988,
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "seconds": 166.16666666666666,
+      "audio_s": 166.167,
+      "audio_lag_ms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audio_match": [
+        0.99997,
+        0.99999,
+        0.99998,
+        0.99999
+      ],
+      "first_frame": 0,
+      "last_frame_exclusive": 3988,
+      "decoded_without_errors": true
+    },
+    {
+      "block": 2,
+      "shots": 26,
+      "unique_sources": 26,
+      "video_frames": 6963,
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "seconds": 290.125,
+      "audio_s": 290.125,
+      "audio_lag_ms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audio_match": [
+        0.99998,
+        0.99997,
+        0.99998,
+        0.99998
+      ],
+      "first_frame": 3988,
+      "last_frame_exclusive": 10951,
+      "decoded_without_errors": true
+    },
+    {
+      "block": 3,
+      "shots": 9,
+      "unique_sources": 9,
+      "video_frames": 2149,
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "seconds": 89.54166666666667,
+      "audio_s": 89.542,
+      "audio_lag_ms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audio_match": [
+        0.99998,
+        0.99997,
+        0.99998,
+        0.99999
+      ],
+      "first_frame": 10951,
+      "last_frame_exclusive": 13100,
+      "decoded_without_errors": true
+    }
+  ],
+  "cotejo_audio_continuo": [
+    {
+      "segundo": 18.2,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99997
+    },
+    {
+      "segundo": 96.3,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99999
+    },
+    {
+      "segundo": 154.0,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99998
+    },
+    {
+      "segundo": 197.9,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99998
+    },
+    {
+      "segundo": 245.3,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99997
+    },
+    {
+      "segundo": 300.0,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99998
+    },
+    {
+      "segundo": 379.8,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99997
+    },
+    {
+      "segundo": 426.1,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99998
+    },
+    {
+      "segundo": 490.4,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99998
+    },
+    {
+      "segundo": 538.3,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99997
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "lotes": [
+    {
+      "archivo": "laminas-01.zip",
+      "sha256": "3b8a157572a4baa43a9a8fb6bd84e02a143074733b2126d296fe65789a91f6e0",
+      "fuentes": [
+        {
+          "archivo": "la-cuerda-del-brocal.png",
+          "sha256": "d975a99862843e138e921cea58e46619d1837f5f113021136dbc83377db9bf4f"
+        },
+        {
+          "archivo": "el-descenso-a-la-piedra.png",
+          "sha256": "a325b0b7a94a65795f0b355053d718a18ddb0f342dd81956c8ae98c782f38a16"
+        },
+        {
+          "archivo": "dos-manchas-de-tejados.png",
+          "sha256": "1039a0dbd6352ce01dbea28c09ca2cca81face8b927a937b7284c5ace06c4875"
+        },
+        {
+          "archivo": "la-sombra-de-las-mulas.png",
+          "sha256": "803af771bfc008cf6fafc327162e6822fe0aabfcf8ec22cefd7f0a0d52a19aef"
+        },
+        {
+          "archivo": "el-hombre-de-la-cesta.png",
+          "sha256": "8052a6360dd402a7078faf56c1c6a8f9e92cb7fe6434ef8a84019c790be7df89"
+        },
+        {
+          "archivo": "bajas-al-valle.png",
+          "sha256": "8a960a12a21ed07248ca2704e1f67591fedeaf8f0eb0505718acbb361a9b48ec"
+        },
+        {
+          "archivo": "donde-puso-la-tablilla.png",
+          "sha256": "bd9a96cb0115f30ef05b927dde4aeb1715eb2972a2d65146bce197b25c2b6d59"
+        },
+        {
+          "archivo": "sin-promesa-de-hora.png",
+          "sha256": "2b3afaa407ed92c790e8a0fe7cd94800682532020ad90ef77993985117faa1f3"
+        },
+        {
+          "archivo": "aviso-de-la-vereda-alta.png",
+          "sha256": "3667daae9bbf747c9b2b3e82a50e52cce5f837181b10fc2b0b925be3fffad893"
+        },
+        {
+          "archivo": "cesta-al-hombro.png",
+          "sha256": "1cbfdc484262afdd79862f73bc68b53e549e4a090055c56fa5bbbabaeb752070"
+        },
+        {
+          "archivo": "iria-junto-al-nudo.png",
+          "sha256": "2d8696c62e62f35b7e9b2921f0ebdfdfc0238fdaf635436c514684ab4544b8bc"
+        },
+        {
+          "archivo": "tiron-en-el-brocal.png",
+          "sha256": "ecf6cf83f2673c699d8f8fd7daeaf3972fadf9789bf084e2cb3e144e79010793"
+        },
+        {
+          "archivo": "a-iria.png",
+          "sha256": "3bed9d8118a66c37dd4c5bb6e1672060ceb9ed228f7e5df7c9d7d78a7944500c"
+        },
+        {
+          "archivo": "que-taller-es.png",
+          "sha256": "69eb3fb71e4d394bc7aa771e4bd0ae94c735adb0f3672caff082c118d643bccb"
+        },
+        {
+          "archivo": "del-puerto.png",
+          "sha256": "60290f52702c93d65f61ecde22d1a2adc72aae3152a493778fc9798b9299ea28"
+        },
+        {
+          "archivo": "manos-en-el-pellejo.png",
+          "sha256": "6bb3ca0b75568af301e3915aef70e97f82eaf25d45157599fcf65d52c0985320"
+        },
+        {
+          "archivo": "cesta-baja-por-la-vuelta.png",
+          "sha256": "b098284af9ebae6a71666cdc891990f12e2934c9ead2362ffd91462874758eba"
+        }
+      ]
+    },
+    {
+      "archivo": "laminas-02.zip",
+      "sha256": "b4575e779033d64a8e5df6055357e1baec8c17a061be68842ffd93f5f4e3b171",
+      "fuentes": [
+        {
+          "archivo": "vuelve-por-la-cuerda.png",
+          "sha256": "4fb6cf09a7efcd115911ed86180430ad50d637ee895fb693f40e37dfb2ff6b81"
+        },
+        {
+          "archivo": "salta-la-arena.png",
+          "sha256": "da724bcbe4e27f7bfcef57cb200c5278384e538b007f968693fc65187dc39e52"
+        },
+        {
+          "archivo": "no-es-ese-taller.png",
+          "sha256": "165a935d1496bd27c2a70cc391f7c30a9f5052f3e91690d767e637d8dd4dfe2e"
+        },
+        {
+          "archivo": "lo-que-acaba-de-beber.png",
+          "sha256": "e6348537423f5f17d42709579112083dada692b3b1e46cb83750ea945f2a6411"
+        },
+        {
+          "archivo": "nudo-doble-de-tela.png",
+          "sha256": "f9f685fd0043df4e726df50ae5f71aa34c605ed8024ff3743d7ff8a14bfe5128"
+        },
+        {
+          "archivo": "piezas-del-otro-taller.png",
+          "sha256": "d9665ca1ca4380788908227f2840790711bc84a3a6abd2f3d015f7d8f1a85336"
+        },
+        {
+          "archivo": "muchacha-del-capazo.png",
+          "sha256": "2378732567a4a914a843c27fd5d0be5df11a0bc91122e18039b08f7b859c4ecd"
+        },
+        {
+          "archivo": "primera-vuelta-unica.png",
+          "sha256": "967d41beb608b285cafb15050952e0955cfe7155409da60452e0113a0e1b6720"
+        },
+        {
+          "archivo": "no-se-oye-desde-abajo.png",
+          "sha256": "46763d709c820726b8c71ce2d1a1d13ca2c00201e4aa32c59a0a6594a50397b5"
+        },
+        {
+          "archivo": "mensaje-que-ya-no-alcanza.png",
+          "sha256": "9293b223f9810b1a5058d508fe90a85bfc60b67c55d63ef421960b8614c441ca"
+        },
+        {
+          "archivo": "tapon-a-daro.png",
+          "sha256": "829705663e139d480b4f1349c28985850ca1dc5ef04c498882eb9c587e2bbf0c"
+        },
+        {
+          "archivo": "el-aviso-entero.png",
+          "sha256": "5374a23c7283cea2cf9f219a7514b8a5dd22798f2c3f8280f2434ec6cfdf13c7"
+        },
+        {
+          "archivo": "pretil-con-jarras-boca-abajo.png",
+          "sha256": "7d2f61448de491a3db596b18ff523936c456c34431d57febd75bbba5c11e2b1c"
+        },
+        {
+          "archivo": "quisiera-detenerlo.png",
+          "sha256": "05cfde5fdc6975edbae1384b57747623d39008dab719b05d8b135848198dd3f5"
+        },
+        {
+          "archivo": "si-no-la-encuentra.png",
+          "sha256": "dfec08a870812451db6ec27565bea985b8c9d5002b9ef2555a1f77f84a6ec0b8"
+        },
+        {
+          "archivo": "esta-vez-no-deja-nada.png",
+          "sha256": "35dede4eeec0243c426892c9ee9f247bbca51547f3bfee4c3b356671e8752030"
+        }
+      ]
+    },
+    {
+      "archivo": "laminas-03.zip",
+      "sha256": "23722304082a8a458bf4682b1b7ff488a4a1f22d4f1f213aeb95de18dfc75a07",
+      "fuentes": [
+        {
+          "archivo": "mas-de-uno-en-el-puerto.png",
+          "sha256": "2b1df71db3c190f4faad11af7e5fbae90b309fafcb745c8f04fd600cae706c57"
+        },
+        {
+          "archivo": "mara-mira-la-tablilla.png",
+          "sha256": "06952516b3fc6468a270e5a8db842289302e9ae95bb002e4664894c7f9e7516f"
+        },
+        {
+          "archivo": "hebilla-que-deja-de-sonar.png",
+          "sha256": "f17ebf669e95be81d54ac810c1dfabb68a4b4befa0cfd8e27e6470d1ea30f60b"
+        },
+        {
+          "archivo": "tu-tambien-estabas-ahi.png",
+          "sha256": "57451e6f4e8d861f8c3c0c014e3d4709e1283c22dd1f6dddbfcb5d63eee6ee86"
+        },
+        {
+          "archivo": "te-dije-el-nombre.png",
+          "sha256": "5445bedf318c022a58baa77bffda2d9fecd4938397018d17d488647f80a60f31"
+        },
+        {
+          "archivo": "terminar-lo-que-empiezo.png",
+          "sha256": "76deb7896c8c44639b0fdab696be252b89ff6cb381dd5cff693caae0fdd03d1d"
+        },
+        {
+          "archivo": "dedos-en-el-asa.png",
+          "sha256": "e7b2c584ea951fdc27b7b1cbafe6c28fe7f219e28d4154bab621bfb4473d3725"
+        },
+        {
+          "archivo": "pues-termina-tu.png",
+          "sha256": "f0acd08231f2f9a1eed3d9574da1b8bd676654a63e2298274989808213e1b7d5"
+        },
+        {
+          "archivo": "medio-paso-interrumpido.png",
+          "sha256": "fd4c03b3524105369ce4386994d7cbbd01e70c1dac628771ca56f2f8b3568368"
+        },
+        {
+          "archivo": "hasta-que-quede-marca.png",
+          "sha256": "268522269b9c7154193e0cd62575738ddee5d9d197a45cdee88065babf5d3fc8"
+        },
+        {
+          "archivo": "se-lo-dire-luego.png",
+          "sha256": "0d87e53b2d0f0e8f4ece4fff747b84f729c9726e7d9db77188ad5e00ede91f12"
+        },
+        {
+          "archivo": "el-aviso-para-la-proxima.png",
+          "sha256": "17f34026ad0b3bf5ddec6d02d436f729955d19983089c99b95d1eac980672be0"
+        },
+        {
+          "archivo": "tres-pistas-sin-taller.png",
+          "sha256": "f326dd50e2232bdefdb5f6712682787b5405ffc769c46bda4fdca82c77cfeacd"
+        },
+        {
+          "archivo": "todo-empezaba-en-esa-puerta.png",
+          "sha256": "2522d2995cb056b0d4144e4cc0d7a2534c797281f3a1aa88336d548c45983dc6"
+        },
+        {
+          "archivo": "quiso-decir-lo-otro.png",
+          "sha256": "d951560fb927812821825cc745cf1eaf5ccd3e72a82ec1136c17857eb315da82"
+        },
+        {
+          "archivo": "no-levanta-la-voz.png",
+          "sha256": "f1d39e24160a64959d7ab5050cd215f5cedf9eeb0502aeda2e3cadd2e891a2cf"
+        }
+      ]
+    },
+    {
+      "archivo": "laminas-04.zip",
+      "sha256": "50523ff95b6452345b8b9855d3e3011cf387437159dd0d48c2982ca2bceca873",
+      "fuentes": [
+        {
+          "archivo": "escribe-salma.png",
+          "sha256": "77f8aaef15d8b95e80d7da117ebd13945b3aae0c2f3ea0b6cc5b30403a469a7b"
+        },
+        {
+          "archivo": "guarda-seca-la-tablilla.png",
+          "sha256": "b76f75fa5692f210b9555906157bd1a74f458411440bda85ed47f906c12dc40f"
+        },
+        {
+          "archivo": "al-otro-lado-de-salma.png",
+          "sha256": "7861ab6a9193a93227b4c02a284c12adca707fba786828f911a15d727c12cb08"
+        }
+      ]
+    }
+  ]
+}

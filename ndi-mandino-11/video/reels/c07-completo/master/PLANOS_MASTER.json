@@ -1,0 +1,366 @@
+[
+  {
+    "key": "la-cuerda-del-brocal",
+    "start_frame": 0,
+    "frames": 296,
+    "description": "Título: cuerda atraviesa escalón hacia brocal casi a ras de suelo, luz de mañana.",
+    "sha256": "d975a99862843e138e921cea58e46619d1837f5f113021136dbc83377db9bf4f"
+  },
+  {
+    "key": "el-descenso-a-la-piedra",
+    "start_frame": 296,
+    "frames": 286,
+    "description": "Elian de 11 reconoce el brocal al verla y se asoma sin inclinarse sobre el agua.",
+    "sha256": "a325b0b7a94a65795f0b355053d718a18ddb0f342dd81956c8ae98c782f38a16"
+  },
+  {
+    "key": "dos-manchas-de-tejados",
+    "start_frame": 582,
+    "frames": 269,
+    "description": "Desde ladera, valle y dos agrupaciones mínimas de tejados. No identificar el molino.",
+    "sha256": "1039a0dbd6352ce01dbea28c09ca2cca81face8b927a937b7284c5ace06c4875"
+  },
+  {
+    "key": "la-sombra-de-las-mulas",
+    "start_frame": 851,
+    "frames": 190,
+    "description": "Daro lleva precisamente dos mulas ya cargadas a una sombra al lado del claro.",
+    "sha256": "803af771bfc008cf6fafc327162e6822fe0aabfcf8ec22cefd7f0a0d52a19aef"
+  },
+  {
+    "key": "el-hombre-de-la-cesta",
+    "start_frame": 1041,
+    "frames": 185,
+    "description": "Mensajero adulto recoge cuerda; cesta colgada al hombro y palo corto y gastado debajo del brazo.",
+    "sha256": "8052a6360dd402a7078faf56c1c6a8f9e92cb7fe6434ef8a84019c790be7df89"
+  },
+  {
+    "key": "bajas-al-valle",
+    "start_frame": 1226,
+    "frames": 219,
+    "description": "Daro pregunta; mensajero gira la cabeza y mantiene la mano sobre cuerda.",
+    "sha256": "8a960a12a21ed07248ca2704e1f67591fedeaf8f0eb0505718acbb361a9b48ec"
+  },
+  {
+    "key": "donde-puso-la-tablilla",
+    "start_frame": 1445,
+    "frames": 250,
+    "description": "Las manos de Elian extraen sin rebuscar el paño que envuelve la tablilla.",
+    "sha256": "bd9a96cb0115f30ef05b927dde4aeb1715eb2972a2d65146bce197b25c2b6d59"
+  },
+  {
+    "key": "sin-promesa-de-hora",
+    "start_frame": 1695,
+    "frames": 156,
+    "description": "Salma de perfil le da paso hacia el mensajero, mano indica acércate.",
+    "sha256": "2b3afaa407ed92c790e8a0fe7cd94800682532020ad90ef77993985117faa1f3"
+  },
+  {
+    "key": "aviso-de-la-vereda-alta",
+    "start_frame": 1851,
+    "frames": 237,
+    "description": "Elian habla de pie, Mara cerca, mensajero escucha; todavía no promete nada.",
+    "sha256": "3667daae9bbf747c9b2b3e82a50e52cce5f837181b10fc2b0b925be3fffad893"
+  },
+  {
+    "key": "cesta-al-hombro",
+    "start_frame": 2088,
+    "frames": 152,
+    "description": "El mensajero se acomoda la correa y pide a quién debe avisar.",
+    "sha256": "1cbfdc484262afdd79862f73bc68b53e549e4a090055c56fa5bbbabaeb752070"
+  },
+  {
+    "key": "iria-junto-al-nudo",
+    "start_frame": 2240,
+    "frames": 186,
+    "description": "Dedo de niño cerca de nombre muy corto y signo de nudo doble en tablilla de cera.",
+    "sha256": "2d8696c62e62f35b7e9b2921f0ebdfdfc0238fdaf635436c514684ab4544b8bc"
+  },
+  {
+    "key": "tiron-en-el-brocal",
+    "start_frame": 2426,
+    "frames": 257,
+    "description": "Una mula tira hacia atrás, Daro se afirma a un lado de la cabeza y avisa. Nadie detrás del animal.",
+    "sha256": "ecf6cf83f2673c699d8f8fd7daeaf3972fadf9789bf084e2cb3e144e79010793"
+  },
+  {
+    "key": "a-iria",
+    "start_frame": 2683,
+    "frames": 265,
+    "description": "Se adelanta solo la voz de Mara: cerca de la mejilla de Elian, él no había soltado el nombre.",
+    "sha256": "3bed9d8118a66c37dd4c5bb6e1672060ceb9ed228f7e5df7c9d7d78a7944500c"
+  },
+  {
+    "key": "que-taller-es",
+    "start_frame": 2948,
+    "frames": 230,
+    "description": "Adulto hace la pregunta; niña toma aire al fondo, poca profundidad.",
+    "sha256": "69eb3fb71e4d394bc7aa771e4bd0ae94c735adb0f3672caff082c118d643bccb"
+  },
+  {
+    "key": "del-puerto",
+    "start_frame": 3178,
+    "frames": 206,
+    "description": "Elian se adelanta con una respuesta demasiado corta. El hombre ya se gira hacia Salma.",
+    "sha256": "60290f52702c93d65f61ecde22d1a2adc72aae3152a493778fc9798b9299ea28"
+  },
+  {
+    "key": "manos-en-el-pellejo",
+    "start_frame": 3384,
+    "frames": 266,
+    "description": "Salma quiere enderezarse, aún pega ambas manos al pellejo bajo junto al brocal.",
+    "sha256": "6bb3ca0b75568af301e3915aef70e97f82eaf25d45157599fcf65d52c0985320"
+  },
+  {
+    "key": "cesta-baja-por-la-vuelta",
+    "start_frame": 3650,
+    "frames": 338,
+    "description": "El mensajero se pierde a pie por la pendiente con cesta; se queda la cuerda pequeña en piedra.",
+    "sha256": "b098284af9ebae6a71666cdc891990f12e2934c9ead2362ffd91462874758eba"
+  },
+  {
+    "key": "vuelve-por-la-cuerda",
+    "start_frame": 3988,
+    "frames": 212,
+    "description": "Aparece de nuevo el mensajero y recupera cuerda corta antes de que llenen el pellejo.",
+    "sha256": "4fb6cf09a7efcd115911ed86180430ad50d637ee895fb693f40e37dfb2ff6b81"
+  },
+  {
+    "key": "salta-la-arena",
+    "start_frame": 4200,
+    "frames": 189,
+    "description": "Detalle nuevo: su puño tira del cordel y granos pequeños saltan sobre la piedra.",
+    "sha256": "da724bcbe4e27f7bfcef57cb200c5278384e538b007f968693fc65187dc39e52"
+  },
+  {
+    "key": "no-es-ese-taller",
+    "start_frame": 4389,
+    "frames": 360,
+    "description": "Elian niega y precisa Salma; en el adulto cuelgan extremos de cuerda.",
+    "sha256": "165a935d1496bd27c2a70cc391f7c30a9f5052f3e91690d767e637d8dd4dfe2e"
+  },
+  {
+    "key": "lo-que-acaba-de-beber",
+    "start_frame": 4749,
+    "frames": 229,
+    "description": "Niño se queda con la mano junto al vientre, sin caricatura. Al fondo el tapón y agua.",
+    "sha256": "e6348537423f5f17d42709579112083dada692b3b1e46cb83750ea945f2a6411"
+  },
+  {
+    "key": "nudo-doble-de-tela",
+    "start_frame": 4978,
+    "frames": 293,
+    "description": "Salma explica el bulto de tela, muestra los dos bucles del nudo del encargo, no desata.",
+    "sha256": "f9f685fd0043df4e726df50ae5f71aa34c605ed8024ff3743d7ff8a14bfe5128"
+  },
+  {
+    "key": "piezas-del-otro-taller",
+    "start_frame": 5271,
+    "frames": 267,
+    "description": "Mensajero atento repite sin equivocarse; la mujer baja la mano y deja que acabe.",
+    "sha256": "d9665ca1ca4380788908227f2840790711bc84a3a6abd2f3d015f7d8f1a85336"
+  },
+  {
+    "key": "muchacha-del-capazo",
+    "start_frame": 5538,
+    "frames": 313,
+    "description": "Recuerdo del mensajero: muchacha con capazo muy cuesta abajo, solo ellos en otro lugar.",
+    "sha256": "2378732567a4a914a843c27fd5d0be5df11a0bc91122e18039b08f7b859c4ecd"
+  },
+  {
+    "key": "primera-vuelta-unica",
+    "start_frame": 5851,
+    "frames": 307,
+    "description": "Plano desde Elian: vegetación oculta el camino tras primera revuelta; nadie visible.",
+    "sha256": "967d41beb608b285cafb15050952e0955cfe7155409da60452e0113a0e1b6720"
+  },
+  {
+    "key": "no-se-oye-desde-abajo",
+    "start_frame": 6158,
+    "frames": 236,
+    "description": "Mensajero al borde oye el arroyo; agua blanca solo al fondo, no alta crecida en el brocal.",
+    "sha256": "46763d709c820726b8c71ce2d1a1d13ca2c00201e4aa32c59a0a6594a50397b5"
+  },
+  {
+    "key": "mensaje-que-ya-no-alcanza",
+    "start_frame": 6394,
+    "frames": 342,
+    "description": "Perspectiva desde abajo del recodo en el pensamiento de Elian, figura distante fuera de alcance.",
+    "sha256": "9293b223f9810b1a5058d508fe90a85bfc60b67c55d63ef421960b8614c441ca"
+  },
+  {
+    "key": "tapon-a-daro",
+    "start_frame": 6736,
+    "frames": 222,
+    "description": "Salma pasa el tapón a la mano de Daro, libera las dos suyas para hablar.",
+    "sha256": "829705663e139d480b4f1349c28985850ca1dc5ef04c498882eb9c587e2bbf0c"
+  },
+  {
+    "key": "el-aviso-entero",
+    "start_frame": 6958,
+    "frames": 270,
+    "description": "La mujer se queda frente al mensajero y habla despacio, un gesto sencillo, no señalar a Elian.",
+    "sha256": "5374a23c7283cea2cf9f219a7514b8a5dd22798f2c3f8280f2434ec6cfdf13c7"
+  },
+  {
+    "key": "pretil-con-jarras-boca-abajo",
+    "start_frame": 7228,
+    "frames": 273,
+    "description": "Corte mental al taller correcto: jarras boca abajo en pared baja. No mostrar jarras verdes de rival.",
+    "sha256": "7d2f61448de491a3db596b18ff523936c456c34431d57febd75bbba5c11e2b1c"
+  },
+  {
+    "key": "quisiera-detenerlo",
+    "start_frame": 7501,
+    "frames": 311,
+    "description": "Elian entreabre la mano sin tocarle la ropa, pendiente detrás.",
+    "sha256": "05cfde5fdc6975edbae1384b57747623d39008dab719b05d8b135848198dd3f5"
+  },
+  {
+    "key": "si-no-la-encuentra",
+    "start_frame": 7812,
+    "frames": 199,
+    "description": "Salma no promete que la muchacha llegue; plano bajo del niño a la mujer con camino al borde.",
+    "sha256": "dfec08a870812451db6ec27565bea985b8c9d5002b9ef2555a1f77f84a6ec0b8"
+  },
+  {
+    "key": "esta-vez-no-deja-nada",
+    "start_frame": 8011,
+    "frames": 258,
+    "description": "Mensajero rehace vueltas de cuerda al cinto. Piedra del brocal queda vacía.",
+    "sha256": "35dede4eeec0243c426892c9ee9f247bbca51547f3bfee4c3b356671e8752030"
+  },
+  {
+    "key": "mas-de-uno-en-el-puerto",
+    "start_frame": 8269,
+    "frames": 277,
+    "description": "Salma contesta sin subir el tono. Daro sigue de espaldas fuera de foco.",
+    "sha256": "2b1df71db3c190f4faad11af7e5fbae90b309fafcb745c8f04fd600cae706c57"
+  },
+  {
+    "key": "mara-mira-la-tablilla",
+    "start_frame": 8546,
+    "frames": 198,
+    "description": "La chica no se defiende todavía, dirige la mirada a la tablilla de Elian; cesto a sus pies.",
+    "sha256": "06952516b3fc6468a270e5a8db842289302e9ae95bb002e4664894c7f9e7516f"
+  },
+  {
+    "key": "hebilla-que-deja-de-sonar",
+    "start_frame": 8744,
+    "frames": 297,
+    "description": "Detalle nuevo de la mano de Daro sobre hebilla antigua; el movimiento se suspende en un punto.",
+    "sha256": "f17ebf669e95be81d54ac810c1dfabb68a4b4befa0cfd8e27e6470d1ea30f60b"
+  },
+  {
+    "key": "tu-tambien-estabas-ahi",
+    "start_frame": 9041,
+    "frames": 187,
+    "description": "Elian mira a otro lado antes de dirigir la frase a Mara, encuadre que deja espacio entre ambos.",
+    "sha256": "57451e6f4e8d861f8c3c0c014e3d4709e1283c22dd1f6dddbfcb5d63eee6ee86"
+  },
+  {
+    "key": "te-dije-el-nombre",
+    "start_frame": 9228,
+    "frames": 227,
+    "description": "Mara se sostiene la mirada sin gesto explicativo; Elian a contraluz del otro lado.",
+    "sha256": "5445bedf318c022a58baa77bffda2d9fecd4938397018d17d488647f80a60f31"
+  },
+  {
+    "key": "terminar-lo-que-empiezo",
+    "start_frame": 9455,
+    "frames": 228,
+    "description": "Elian se fija un instante en Daro, vuelve a donde está Mara, mayor distancia.",
+    "sha256": "76deb7896c8c44639b0fdab696be252b89ff6cb381dd5cff693caae0fdd03d1d"
+  },
+  {
+    "key": "dedos-en-el-asa",
+    "start_frame": 9683,
+    "frames": 433,
+    "description": "Dedos de Mara se tensan sobre asa trenzada y el cesto sube sin mirar su tablilla.",
+    "sha256": "e7b2c584ea951fdc27b7b1cbafe6c28fe7f219e28d4154bab621bfb4473d3725"
+  },
+  {
+    "key": "pues-termina-tu",
+    "start_frame": 10116,
+    "frames": 255,
+    "description": "Mara se lo dice solo a Elian; mueve el cesto hacia su lado y empieza a volver el hombro.",
+    "sha256": "f0acd08231f2f9a1eed3d9574da1b8bd676654a63e2298274989808213e1b7d5"
+  },
+  {
+    "key": "medio-paso-interrumpido",
+    "start_frame": 10371,
+    "frames": 222,
+    "description": "Sandalia de niño avanza al margen y se queda antes de alcanzarla; ella sigue hacia sombra.",
+    "sha256": "fd4c03b3524105369ce4386994d7cbbd01e70c1dac628771ca56f2f8b3568368"
+  },
+  {
+    "key": "hasta-que-quede-marca",
+    "start_frame": 10593,
+    "frames": 358,
+    "description": "Elian se agacha junto al brocal, coge el tapón y lo aprieta; no sangre ni ruptura.",
+    "sha256": "268522269b9c7154193e0cd62575738ddee5d9d197a45cdee88065babf5d3fc8"
+  },
+  {
+    "key": "se-lo-dire-luego",
+    "start_frame": 10951,
+    "frames": 222,
+    "description": "Reflexión aparte: Elian en silencio en el borde, de espaldas a los demás, tapón fuera de cuadro.",
+    "sha256": "0d87e53b2d0f0e8f4ece4fff747b84f729c9726e7d9db77188ad5e00ede91f12"
+  },
+  {
+    "key": "el-aviso-para-la-proxima",
+    "start_frame": 11173,
+    "frames": 260,
+    "description": "Salma le pide repetir el aviso para más adelante mientras terminan de preparar el viaje.",
+    "sha256": "17f34026ad0b3bf5ddec6d02d436f729955d19983089c99b95d1eac980672be0"
+  },
+  {
+    "key": "tres-pistas-sin-taller",
+    "start_frame": 11433,
+    "frames": 256,
+    "description": "Tabla ya abierta: Iria, molino y nudo; espacio donde no apuntó quién se lo encargaba.",
+    "sha256": "f326dd50e2232bdefdb5f6712682787b5405ffc769c46bda4fdca82c77cfeacd"
+  },
+  {
+    "key": "todo-empezaba-en-esa-puerta",
+    "start_frame": 11689,
+    "frames": 187,
+    "description": "Imagen mental del umbral del taller desde altura de niño; luz junto a jarras boca abajo.",
+    "sha256": "2522d2995cb056b0d4144e4cc0d7a2534c797281f3a1aa88336d548c45983dc6"
+  },
+  {
+    "key": "quiso-decir-lo-otro",
+    "start_frame": 11876,
+    "frames": 297,
+    "description": "Elian sabe qué falta, vuelve la cabeza hacia Mara que aún está a distancia.",
+    "sha256": "d951560fb927812821825cc745cf1eaf5ccd3e72a82ec1136c17857eb315da82"
+  },
+  {
+    "key": "no-levanta-la-voz",
+    "start_frame": 12173,
+    "frames": 161,
+    "description": "Mara lejos, Daro habla con las dos mulas; no hay otro niño. Elian no llama.",
+    "sha256": "f1d39e24160a64959d7ab5050cd215f5cedf9eeb0502aeda2e3cadd2e891a2cf"
+  },
+  {
+    "key": "escribe-salma",
+    "start_frame": 12334,
+    "frames": 218,
+    "description": "Estilete deja breve nombre junto al de Iria. La mano escribe, no se corrige lo de Mara.",
+    "sha256": "77f8aaef15d8b95e80d7da117ebd13945b3aae0c2f3ea0b6cc5b30403a469a7b"
+  },
+  {
+    "key": "guarda-seca-la-tablilla",
+    "start_frame": 12552,
+    "frames": 277,
+    "description": "Frota con paño y envuelve borde de cera; Salma y Daro apartan los animales sin acercarse al brocal.",
+    "sha256": "b76f75fa5692f210b9555906157bd1a74f458411440bda85ed47f906c12dc40f"
+  },
+  {
+    "key": "al-otro-lado-de-salma",
+    "start_frame": 12829,
+    "frames": 271,
+    "description": "Cierre. Elian va junto a Mara, ella cambia el cesto al brazo opuesto y cruza al otro lado de Salma, sin reconciliación.",
+    "sha256": "7861ab6a9193a93227b4c02a284c12adca707fba786828f911a15d727c12cb08"
+  }
+]

@@ -12,7 +12,7 @@
 | C04 | El camino roto | Elian deja ver la tablilla sin soltarla; tanteo junto al camino cortado. | [Capítulo íntegro, 16:03, 97 imágenes únicas, controles y proyecto](c04-completo/master/README.md). |
 | C05 | Lo que otros no ven | Profundidad entre dos árboles; mirar de nuevo y entregar el fragmento de barro. | [Capítulo íntegro, 12:06, 81 imágenes únicas, controles y proyecto](c05-completo/master/README.md). |
 | C06 | El día que nos queda | Mara abre la bolsa; Elian mira las monedas y sostiene el pellejo de agua. | [Capítulo íntegro, 17:09, 103 imágenes únicas, controles y proyecto](c06-completo/master/README.md). |
-| C07 | Una palabra de más | Mara recoge el cesto; Elian inicia un paso que no termina. | Pendiente de guion de planos. |
+| C07 | Una palabra de más | Mara recoge el cesto; Elian inicia un paso que no termina. | [Capítulo íntegro, 9:06, 52 imágenes únicas, controles y proyecto](c07-completo/master/README.md). |
 | C08 | La demostración del siglo | Prueba del cuenco y la huella; Mara señala y Elian le cede el mérito. | Pendiente de guion de planos. |
 | C09 | Volver a hablar | Mara decide si sostiene el cuenco; la tablilla queda entre los dos. | Pendiente de guion de planos. |
 | C10 | El dibujo que todos entendían | La moneda rueda hasta la rodilla y Elian la devuelve con el dedo. | Pendiente de guion de planos. |

@@ -1,3 +1,9 @@
+## C07 · vídeo completo de «Una palabra de más»
+
+- [Máster reproducible, Blender y control](video/reels/c07-completo/master/README.md). 9:06, 1080 × 1920, 24 fps, 52 originales distintos, subtítulos y la pista H continua de Santa. 3 bloques y exportación completa decodificados; 10 cotejos de sincronía.
+- [MP4 ligero](video/reels/c07-completo/C07_REEL_COMPLETO_DESCARGA.mp4) para móvil. [GitHub Actions](https://github.com/vsalesa/books/actions/workflows/exportar-c07-master.yml) respalda el HD. Las fuentes y el proyecto Blender quedan en sus rutas canónicas.
+- Siguiente: montar C08 «La demostración del siglo», con dos pruebas diferenciadas del cuenco de madera. No cambian el manuscrito, el PDF ni las pistas del audiolibro.
+
 ## C06 · vídeo completo de «El día que nos queda»
 
 - [Máster reproducible, Blender y control](video/reels/c06-completo/master/README.md). 17:09, 1080 × 1920, 24 fps, 103 originales distintos, subtítulos y la pista H continua de Santa. 5 bloques y exportación completa decodificados; 10 cotejos de sincronía.
