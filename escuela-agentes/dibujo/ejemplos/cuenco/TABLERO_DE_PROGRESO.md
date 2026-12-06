@@ -17,17 +17,17 @@
 
 **42 detalles registrados · 1 con correspondencia suficiente · 40 necesitan trabajo · 1 por puntuar.** No saco una nota media: el sepia no compensa un dedo que no apoya o una boca de cuenco mal resuelta.
 
-**En foco:** cerrada la prueba R2a de cruces y pendiente el contraste de la escena completa. El trenzado sigue en **2/4**; ambas direcciones aparecen en el recorte, pero aún no se leen como cabos entrelazados a tamaño de escena.
+**En foco:** contraste de la escena completa cotejado. La compresión suave A baja el rango sin aclarar las sombras de apoyo. Es un ajuste de trabajo, no una aprobación del montaje. La próxima tanda retoma los dedos.
 
 [Mapa de recortes comparados](MAPA_MICROESCENA_COMPARADO.jpg) · [Plan de despiece completo](PLAN_DESPIECE_MINUCIOSO_CUENCO.md)
 
 ## Última evolución del dibujo
 
-**R2a · trenzado en la vuelta del cuello.** Original, antes, cruce ancho A y cruce fino B. La alternativa B oscurece ligeramente el tramo; no se adopta porque las hebras todavía se leen como una textura continua.
+**Conjunto · contraste del dibujo completo.** La variante A contiene el papel y las superficies claras sin aplanar tanto la escena como B. A queda como referencia de trabajo. No cambia la ilustración publicada ni la puntuación del tablero.
 
-[![Original, antes y variantes de la cuerda](CUERDA_R2A_TRENZADO_COMPARATIVA.jpg)](CUERDA_R2A_TRENZADO_COMPARATIVA.jpg)
+[![Original, antes y variantes de contraste global](CONTRASTE_GLOBAL_CUENCO_COMPARATIVA.jpg)](CONTRASTE_GLOBAL_CUENCO_COMPARATIVA.jpg)
 
-[Procedimiento reproducible](prueba_trenzado_r2a.py).
+[Procedimiento reproducible](prueba_contraste_global.py) · [Mediciones](contraste.json).
 
 ### Prueba adicional · lomo delantero de la manta (M2a)
 
@@ -37,12 +37,12 @@ Separación de luces y sombras antes de retocar la textura. El valle se lee algo
 
 ## Estado de trabajo y horarios
 
-**Domingo 6 de diciembre de 2026, 18:16 (hora peninsular).** En curso: prueba del contraste en el dibujo completo, midiendo las masas tonales sin cambiar el sepia ni retocar elementos.
+**Domingo 6 de diciembre de 2026, 18:17 (hora peninsular).** Terminó la prueba de contraste global. Próximo inicio programado, a las 18:45: cotejo de dedos uno a uno. A las 19:15: luces orgánicas de las piedras.
 
 | Día | Hora peninsular | Prioridad prevista | Estado al corte |
 |---|---:|---|---|
 | Domingo 6 dic. 2026 | 17:45 | R2a · trenzado en ambas direcciones; conservar contorno, grosor y nudo. | Ensayo concluido · 17:45–17:47 · sin promoción |
-| Domingo 6 dic. 2026 | 18:15 | Conjunto · probar reducción del contraste global sin perder volumen ni sepia. | En curso · inicio 18:16 |
+| Domingo 6 dic. 2026 | 18:15 | Conjunto · probar reducción del contraste global sin perder volumen ni sepia. | Ensayo concluido · 18:16–18:17 · A como referencia |
 | Domingo 6 dic. 2026 | 18:45 | Dedos · cotejo uno a uno: forma retraída, falanges, uñas y sombras cortas. | Programada |
 | Domingo 6 dic. 2026 | 19:15 | Piedras · eliminar la repetición de brillos; seguir las caras con claros desiguales. | Programada |
 
@@ -54,6 +54,7 @@ Los focos de las últimas tres tandas son orientativos: se eligen según la evid
 
 | Frente | Comparativos | Selección o descarte |
 |---|---|---|
+| Conjunto · contraste global | [Original, control y A/B](CONTRASTE_GLOBAL_CUENCO_COMPARATIVA.jpg) · [mediciones](contraste.json) | A reduce el rango un 6,8 % y deja visibles los apoyos. B se descarta para esta pasada. |
 | C2a · canto | [Cuenco, original y A/B](CUENCO_CANTO_C2A_COMPARATIVA.jpg) · [diagnóstico](PLAN_CANTO_C2A.md) | Se descarta el doble filo inicial. A y B hacen visible la cara frontal; ninguna queda seleccionada para integrar mientras no pase el espesor. |
 | F1–F2 · unión de los dedos | [Dos perfiles conjuntos](DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg) · [geometría del surco](DEDO_GORDO_SURCO_GEOMETRIA_COMPARATIVA.jpg) · [anchuras de sombra](DEDO_GORDO_APOYO_LOCAL_COMPARATIVA.jpg) | Ninguna pasa en conjunto. B sirve para estudiar la retracción, no para el montaje. Se rota a otra parte. |
 | R2a · última prueba de cruces | [Original, control y A/B](CUERDA_R2A_TRENZADO_COMPARATIVA.jpg) · [código](prueba_trenzado_r2a.py) | B sirve como ensayo local; no pasa. La selección histórica del recorrido A y la nota no cambian. |
@@ -217,7 +218,10 @@ El detalle está dentro del tablero. Los estudios se pueden desplegar por zona; 
 [![Comparativa: Conjunto: sepia, contraste global y reensamblaje](CUENCO_SEPIA_COMPARATIVA.jpg)](CUENCO_SEPIA_COMPARATIVA.jpg)
 
 - **Temperatura.** Sepia claro seleccionado como base por sus claros marfil y el matiz de las medias tintas; 3/4. El cambio de temperatura no revalida el dibujo.
-- **Contraste general.** Petición de Víctor: bajar el contraste **del dibujo completo**, no únicamente de la cuerda. Ensayar una compresión del rango a escena completa por separado del trenzado. Comparar rangos sobre zonas equivalentes, preservar el sepia y comprobar que las sombras de apoyo y los planos sigan legibles. No ejecutado en este corte; no se cambia IC ni IV.
+- **Contraste general (6 dic.).** Se comparó el montaje entero con dos curvas sobre las masas de luz; el grano y los bordes finos no se usaron como mando de contraste. Se conservó el matiz sepia: diferencia de `R−B` de como máximo un nivel por píxel fuera de saturación, sin cambiar capas ni formas. Original / antes / A / B: rango P5–P95 de **123,6 / 108,7 / 101,2 / 93,2**. El original abarca más rango en esta medida y tiene medios más oscuros; sus proporciones de fondo tampoco son idénticas. La decisión es contener las luces del estudio, no perseguir el histograma del original ni aclarar todas las sombras.
+- **Decisión.** A reduce el rango global un 6,8 %. En el recorte de piel y suela el P5 pasa de 107,0 a 106,0; en madera y manta pasa de 131,2 a 128,2, no se levantan esas sombras. Visualmente se mantienen el apoyo de la suela y el del cuenco. B oscurece más el papel y agrisa la separación de planos, en especial madera y manta: no se adopta. A queda como referencia para corregir otras partes comparando a escala de escena. No se toca el ORA base ni el arte del libro, IC sigue en 3/4 e IV pendiente.
+
+![Original, control y A/B para la escena entera](CONTRASTE_GLOBAL_CUENCO_COMPARATIVA.jpg)
 - **Reensamblaje.** [Mapa de zonas](MAPA_MICROESCENA_COMPARADO.jpg) · [editable sepia](CUENCO_MONTAJE_SEPIA.ora). El mapa es evidencia de cotejo, no un ensamblaje final. IV sigue sin puntuar.
 
 </details>
