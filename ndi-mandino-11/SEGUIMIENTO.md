@@ -1,3 +1,9 @@
+## C04 · vídeo completo de «El camino roto»
+
+- [Máster reproducible, Blender y control](video/reels/c04-completo/master/README.md). 16:03, 1080 × 1920, 24 fps, 97 originales distintos, subtítulos y la pista H continua de Santa. 5 bloques y exportación completa decodificados; 10 cotejos de sincronía.
+- [MP4 ligero](video/reels/c04-completo/C04_REEL_COMPLETO_DESCARGA.mp4) para móvil. [GitHub Actions](https://github.com/vsalesa/books/actions/workflows/exportar-c04-master.yml) respalda el HD. Las fuentes y el proyecto Blender quedan en sus rutas canónicas.
+- Siguiente: C05 «Lo que otros no ven», 12:06. Escaleta íntegra y encuadres de los dos árboles en preparación. No cambian el manuscrito, el PDF ni las pistas del audiolibro.
+
 ## C03 · vídeo completo de «Dos manos para un cesto»
 
 - [Máster reproducible, Blender y control](video/reels/c03-completo/master/README.md). 12:29, 1080 × 1920, 24 fps, 74 originales distintos, subtítulos y la pista H continua de Santa. Cuatro bloques y exportación completa decodificados; nueve comprobaciones de sincronía sin desfase detectable.

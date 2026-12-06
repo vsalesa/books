@@ -1,0 +1,681 @@
+[
+  {
+    "key": "senda-sin-agua",
+    "start_frame": 0,
+    "frames": 293,
+    "description": "Título sobre camino alto, no revelar cauce ni corte aún.",
+    "sha256": "316d2de64c9340703c4a1d12a180b5289c0edd4b98f899de79446c4503399661"
+  },
+  {
+    "key": "oye-agua",
+    "start_frame": 293,
+    "frames": 224,
+    "description": "Elian se vuelve a un ruido fuera de campo; dibujar el paisaje seco en su mirada, no un río que no existe.",
+    "sha256": "1f4f749686f641ef74311d60b8a4d220d112eacc7ced6dcd3ede82040fae44d1"
+  },
+  {
+    "key": "hilo-pardo",
+    "start_frame": 517,
+    "frames": 178,
+    "description": "Agua parda estrecha al fondo, aún no equivale a paso seguro.",
+    "sha256": "8ee5183bc565e9c1c36b349c629b712bc18d189f34318e6748509efdc8efcf78"
+  },
+  {
+    "key": "daro-frena",
+    "start_frame": 695,
+    "frames": 152,
+    "description": "Brazo abierto de Daro; las dos mulas y los niños se detienen.",
+    "sha256": "6cd560a47d5161c5e79b6b7c009f31d11e353723f8b66206db0a30572a995a62"
+  },
+  {
+    "key": "borde-con-raices",
+    "start_frame": 847,
+    "frames": 190,
+    "description": "La mata oculta parte del corte de tierra; raíces quedan suspendidas.",
+    "sha256": "bf579985de1230e6e574c38a6cdabd78a28d564150aa3c94a0a6c77f38aeb0ac"
+  },
+  {
+    "key": "sigue-al-otro-lado",
+    "start_frame": 1037,
+    "frames": 308,
+    "description": "Perfil amplio: la senda sigue al otro lado a la misma altura; no hay puente.",
+    "sha256": "66dc1b3c737992d3cc80fb13e4e02e6c733f2051d9db84058efe43f191e4ed34"
+  },
+  {
+    "key": "dos-horas-molino",
+    "start_frame": 1345,
+    "frames": 228,
+    "description": "Daro señala con la barbilla piedras hundidas al pie del corte.",
+    "sha256": "52c467b0cccdb6a2f9d60430954c7806322b7178dd41e9eb97f8ba23ab9bdd91"
+  },
+  {
+    "key": "huella-antigua",
+    "start_frame": 1573,
+    "frames": 254,
+    "description": "Una sola huella vieja bien marcada en tierra que aguanta, no huella de esta expedición.",
+    "sha256": "39f5c8e3b04f81377e48217379b810cf332b9510c8bcc4d667238614bea8dbb6"
+  },
+  {
+    "key": "elian-por-abajo",
+    "start_frame": 1827,
+    "frames": 294,
+    "description": "Elian dice que por abajo cabrían, pero mira terreno y carga con duda.",
+    "sha256": "2f48c27532f5ae3ce5126f1b8ef82bb10690b816f1322367567a1d22f95d093e"
+  },
+  {
+    "key": "dos-pasos-laterales",
+    "start_frame": 2121,
+    "frames": 246,
+    "description": "Daro da dos pasos laterales solo en firme. Levanta poco un pie, no se acerca al derrumbe.",
+    "sha256": "205c0f73ac20c3bb809f55565d01defa2a39ea57904f31589d0ff0ebfab253e5"
+  },
+  {
+    "key": "lengua-de-barro",
+    "start_frame": 2367,
+    "frames": 278,
+    "description": "Vista descubierta detrás de la mata: barro baja y termina debajo del borde, no pasarela.",
+    "sha256": "0195fed52e9d739327a4b367e3773b2d99d5fc007b70d10f3427a1ba4203a76c"
+  },
+  {
+    "key": "orejas-susto",
+    "start_frame": 2645,
+    "frames": 198,
+    "description": "Primera mula agita orejas; Salma toma el segundo ramal.",
+    "sha256": "41053ee5a7c80ddde42270b765df0d5d2adb33a2dea90906a25ba603d42493fb"
+  },
+  {
+    "key": "retirada-al-claro",
+    "start_frame": 2843,
+    "frames": 164,
+    "description": "Ambas mulas dan marcha atrás al claro y nunca pisan el corte.",
+    "sha256": "8d143a1b0cc97aa00bb7222242e9e2c969afce893f27658c59a7f8b42295c570"
+  },
+  {
+    "key": "mano-en-cincha",
+    "start_frame": 3007,
+    "frames": 232,
+    "description": "Daro comprueba la cincha de la carga sin mover bultos.",
+    "sha256": "c09642c8a653656f0d526bff67090d5eefbaebc4efdfd698ddc23e3e6a36fdec"
+  },
+  {
+    "key": "mara-camino-alto",
+    "start_frame": 3239,
+    "frames": 359,
+    "description": "Mara pregunta. La senda alta asoma estrecha sin probar que se pueda pasar con mulas.",
+    "sha256": "ef6777982abbbc567d0eec33381cab18a97db35ab2540b0051305b52a90f1a63"
+  },
+  {
+    "key": "cielo-y-hierbas",
+    "start_frame": 3598,
+    "frames": 209,
+    "description": "Salma mira luz baja detrás del lomo; brisa sobre hierbas calientes.",
+    "sha256": "6ce4781af47f17db56b8b46cbfdcfcf3e0c4f02369c25723d3c735b44ce5558c"
+  },
+  {
+    "key": "pañuelo-frente",
+    "start_frame": 3807,
+    "frames": 325,
+    "description": "Elian se seca la frente, el viaje ya pesa. No mano de Salma.",
+    "sha256": "9119e5484418d1196ded13f8630311b42b4bd496d81036e1113c5813713aebe2"
+  },
+  {
+    "key": "salma-a-la-sombra",
+    "start_frame": 4132,
+    "frames": 289,
+    "description": "Salma indica el extremo del claro que está en sombra; corte de cauce ya queda fuera de campo.",
+    "sha256": "c7c2cac7595c5dd0799f9dd7f292e8b3e8c55f180b603b4a171d435f97f87ba5"
+  },
+  {
+    "key": "desata-el-registro",
+    "start_frame": 4421,
+    "frames": 87,
+    "description": "Manos de Elian aflojan el paño que protege la tablilla de encargos.",
+    "sha256": "3f1aef7f088a755e0ac724793ff0e542811a643cc298063752faf17fc9e18c4e"
+  },
+  {
+    "key": "piedra-tres-miradas",
+    "start_frame": 4508,
+    "frames": 136,
+    "description": "Deja la tablilla plana sobre una piedra ancha; pueden verla los tres.",
+    "sha256": "8c61a263b7db73b299e45b9e767a079aa95cd153111593a3cfc233864f46c9b7"
+  },
+  {
+    "key": "mano-arriba-sol-debajo",
+    "start_frame": 4644,
+    "frames": 289,
+    "description": "Vista cenital de dos hileras: una mano arriba, sol abajo y tres rayas en cada una.",
+    "sha256": "c378ecd340c2cf3829a024a883bbc2cf3e1b3bad02135bc5b8e3cf835a4694fc"
+  },
+  {
+    "key": "dedo-en-la-mano",
+    "start_frame": 4933,
+    "frames": 230,
+    "description": "Salma deja el índice sobre el dibujo de la mano al preguntar por lo anterior a la feria.",
+    "sha256": "2fbabd4a222a71f4b3e165ba86d31ef86ec86a98f751207af596a627030a2169"
+  },
+  {
+    "key": "una-raya-sola",
+    "start_frame": 5163,
+    "frames": 107,
+    "description": "La línea extra debajo del sol no tiene símbolo ni lugar de entrega.",
+    "sha256": "2ec2d08ff76789746e8da735e437b0562cc0e6373dd7e870cef1ff314a4a2f85"
+  },
+  {
+    "key": "recuerdo-de-la-raya",
+    "start_frame": 5270,
+    "frames": 157,
+    "description": "Flashback breve, nueva vista por encima del banco del taller al dibujar la línea, Daro llama fuera de cuadro.",
+    "sha256": "a56d285e9f6d008af0f36f629e26613a38e66f935ad3c8ae8a658636613c9d4f"
+  },
+  {
+    "key": "mara-aparta-costal",
+    "start_frame": 5427,
+    "frames": 174,
+    "description": "Mara levanta el borde del costal de la segunda mula, sin desatar la carga.",
+    "sha256": "d249e04db84b7c61d641853697614beba1e7ddbae8cfefa4518db80ca4d331f3"
+  },
+  {
+    "key": "nudo-gordo-visible",
+    "start_frame": 5601,
+    "frames": 151,
+    "description": "Asoma el nudo gordo del bulto del molino, no la manta de la primera mula.",
+    "sha256": "380502ee7defe875b10789365ee9f8d6ac2404fa25f388da133b95a0e60aff04"
+  },
+  {
+    "key": "recuerdo-iria",
+    "start_frame": 5752,
+    "frames": 296,
+    "description": "Otro encuadre del encargo anterior: Iria señala agujero en tela; no usar la lámina de C02.",
+    "sha256": "148d4f4d5e5148eb2ddd0430f9daf16cc15f9c3d7468366da4732b30937af361"
+  },
+  {
+    "key": "defiende-la-raya",
+    "start_frame": 6048,
+    "frames": 221,
+    "description": "Elian se precipita a decir que sí anotó la raya, manos cerca de la piedra.",
+    "sha256": "b35bf5b40bc794c308948e274e48b2c9d1c90e0e1090fc3d3e28949a9b86442f"
+  },
+  {
+    "key": "pregunta-por-la-parada",
+    "start_frame": 6269,
+    "frames": 215,
+    "description": "Salma pregunta dónde puso la parada; sostener su mirada y dedo en piedra, sin fingir enfado.",
+    "sha256": "1fad189788e13ced3aa3e84d44d7df5276427f07ecdfd313a68ca4afb483cff7"
+  },
+  {
+    "key": "excusa-no-dicha",
+    "start_frame": 6484,
+    "frames": 276,
+    "description": "La boca de Elian casi arranca una excusa; gesto se queda incompleto.",
+    "sha256": "c05b8bcd9be2e1189789164691058b37074da8e4c6f31a792349fbdd3ee96acd"
+  },
+  {
+    "key": "admite-ningun-lugar",
+    "start_frame": 6760,
+    "frames": 139,
+    "description": "Elian admite que no apuntó dónde había que dejarlo, mira a Salma un instante.",
+    "sha256": "b4f5438b2d45bde36f30f4ab673a92773b08268f0be45e27418ddedd3cf7dca4"
+  },
+  {
+    "key": "protege-la-tablilla",
+    "start_frame": 6899,
+    "frames": 175,
+    "description": "Mara lleva una mano hacia la piedra; él cierra los dedos sobre el borde de madera.",
+    "sha256": "4bfe15f3be7df22c410d4634728167f71fc956f5691bdb57ecd7ba6ce80113d2"
+  },
+  {
+    "key": "rescata-el-pano",
+    "start_frame": 7074,
+    "frames": 273,
+    "description": "Mara extrae solo el paño húmedo de la tierra y lo pliega lejos de la tablilla.",
+    "sha256": "1ecbb78253300d71ea0d56a831b0b9e9060524423c7f490a1e6791958ceac95f"
+  },
+  {
+    "key": "afloja-los-dedos",
+    "start_frame": 7347,
+    "frames": 328,
+    "description": "Elian afloja presión, la tablilla sigue donde estaba.",
+    "sha256": "48c453cb230f0ad29400795cb9322cdad99cded3ed34fd4093a946b6b24c059a"
+  },
+  {
+    "key": "cesto-imaginado",
+    "start_frame": 7675,
+    "frames": 383,
+    "description": "Contraste imaginado sin ejecutar: el cesto reparado de Mara vacío, Elian imagina perder el control. No poner la tablilla dentro en la acción real.",
+    "sha256": "3dee135bd5192f2ce29b3015f88b43faebc730f5160897cb350fff5f8795b77d"
+  },
+  {
+    "key": "muestra-la-raya",
+    "start_frame": 8058,
+    "frames": 130,
+    "description": "Mueve solo su mano al borde y deja ver la raya entera. Acción central, no entregar aún.",
+    "sha256": "49f6050b6a5af4b6222cb7fc8a4d5fbc359ccd828806e6424425608dfcd33b0c"
+  },
+  {
+    "key": "se-oye-roer",
+    "start_frame": 8188,
+    "frames": 94,
+    "description": "Una mula mordisquea un manojo al lado del claro sin distraer a los niños.",
+    "sha256": "2f8e8d56a64933a47d66ad8444211df52f1d199d7464b9d596be5a56d5807097"
+  },
+  {
+    "key": "banco-imaginado",
+    "start_frame": 8282,
+    "frames": 321,
+    "description": "Recuerdo cálido de su banco de trabajo a la sombra, jarras reconocibles, dibujo nuevo.",
+    "sha256": "b9968bbf12ec1ec90818c524698492103dc0e57b375ebca5327e52af157de192"
+  },
+  {
+    "key": "queda-ahi",
+    "start_frame": 8603,
+    "frames": 229,
+    "description": "Elian en el claro soporta el silencio mientras la leen, no se aparta todavía.",
+    "sha256": "407f901b3893028e96e48792db12e4816d8a835f0cffc62866578c908a64ac04"
+  },
+  {
+    "key": "antes-de-la-feria",
+    "start_frame": 8832,
+    "frames": 368,
+    "description": "Salma y Daro consideran camino alto, sin gesto de decisión final.",
+    "sha256": "1795dea5307bfe06b02d83d2714404cd51ee9ccdf610f0d042df5ec0fdbbaa50"
+  },
+  {
+    "key": "oculta-el-nudo",
+    "start_frame": 9200,
+    "frames": 203,
+    "description": "Mara vuelve a cubrir el bulto con el borde del costal sin moverlo.",
+    "sha256": "82040fda9bc49232e67db60438426d4510e03a6bc13989d91f1fb231b5d19c76"
+  },
+  {
+    "key": "en-el-molino-esperan",
+    "start_frame": 9403,
+    "frames": 332,
+    "description": "Se ve la marca de cera y, al fondo, la mano de Elian detenida: no hacer que la raya contenga información nueva.",
+    "sha256": "fc49934929ac65119e518bc51acf821f9caf5735b2013189bf6cc64a2f3e7b70"
+  },
+  {
+    "key": "hombre-cesto-vacio",
+    "start_frame": 9735,
+    "frames": 192,
+    "description": "Un hombre sube deprisa por la senda del puerto. Cesto vacío al hombro.",
+    "sha256": "624dff04a5864a5fc5c18a7dbb7e7e22a5e9f6ac5ef0a69571d7e517c55bcba8"
+  },
+  {
+    "key": "se-sienta-en-cesto",
+    "start_frame": 9927,
+    "frames": 331,
+    "description": "Se quita el cesto, lo coloca boca abajo y se sienta frente a las mulas.",
+    "sha256": "9576c7372be89d23cf23697681e6613e8f3566909a962aa3d54f835a35177817"
+  },
+  {
+    "key": "daro-senala-claro",
+    "start_frame": 10258,
+    "frames": 214,
+    "description": "Daro indica el claro, no el borde por el que deban moverse las mulas.",
+    "sha256": "55b4bc171f13dc92138c2ac6eefbf35915f205b81d6b9623dc0bed2962dceb66"
+  },
+  {
+    "key": "miran-otra-orilla",
+    "start_frame": 10472,
+    "frames": 190,
+    "description": "Vistos desde las mulas, los dos adultos inclinan cabeza a la vez desde suelo firme.",
+    "sha256": "60b8d8466e2746c9dcfc89b21ed91d0f93eb7fd4c8bada2a16190e76f6838c53"
+  },
+  {
+    "key": "mano-aranada",
+    "start_frame": 10662,
+    "frames": 242,
+    "description": "A la vuelta sujeta el cesto por debajo: arañazos superficiales en una mano.",
+    "sha256": "885b267322d0765f31fa772ebaaa8eb27abff63bcf85c1dfa07de07c0442780c"
+  },
+  {
+    "key": "puede-ir-corrales",
+    "start_frame": 10904,
+    "frames": 144,
+    "description": "El hombre indica otra senda que alcanza solo si sigue sin carga.",
+    "sha256": "a290d8c96d7688231ffbba068d5b922915830cc2531a150cc14a40dad038a496"
+  },
+  {
+    "key": "cabe-iria",
+    "start_frame": 11048,
+    "frames": 239,
+    "description": "Elian fija la vista en el bulto de Iria, que sigue atado a su mula.",
+    "sha256": "339f1b0db45053b8348e572d3cc4463a251c258bd67a9520f4c40e67cafe5676"
+  },
+  {
+    "key": "casi-se-adelanta",
+    "start_frame": 11287,
+    "frames": 212,
+    "description": "Se apresta a ofrecer el remedio antes de que Salma lo oiga.",
+    "sha256": "cacb2c3db7080168f88f43aeaa8efb1b8cb7558b751c7b2e0712bc779318ad2d"
+  },
+  {
+    "key": "conoce-la-puerta",
+    "start_frame": 11499,
+    "frames": 300,
+    "description": "Corto gesto de conversación con el hombre, quien matiza qué conoce del molino.",
+    "sha256": "a15f80653d529be0df7a9542bef94c312062eb4fe08ede0a6142423cc5c2f657"
+  },
+  {
+    "key": "podria-llevar-bulto",
+    "start_frame": 11799,
+    "frames": 135,
+    "description": "Elian pregunta si lo llevaría. Mantener el bulto en su sitio.",
+    "sha256": "56f895b3b2a780a24705d4f88aa9d6d6d0eca8b9c4479126e50162f8950a7301"
+  },
+  {
+    "key": "dos-varas-rotas",
+    "start_frame": 11934,
+    "frames": 232,
+    "description": "Cesto apoyado en rodilla: el hombre mete mano por hueco que dejan dos varas.",
+    "sha256": "7dc5640f5b10e5f9dd73b2419bbc56ee64389aea1988befeaad79e6914ca1d2a"
+  },
+  {
+    "key": "muestra-agujero",
+    "start_frame": 12166,
+    "frames": 249,
+    "description": "Se acerca Salma y el hombre le muestra el hueco, no se lo entrega.",
+    "sha256": "b6226c8bedbf13d8c660ef69f57f513a6a956595c6f40c52e16395f6016e3ced"
+  },
+  {
+    "key": "solo-si-baja-hermana",
+    "start_frame": 12415,
+    "frames": 269,
+    "description": "Aclaración: el problema es llegar, no que el bulto quepa.",
+    "sha256": "b90e568b0e94f4e24a2ddf9fadd649aa9177d102a9dbb7a058cee1fc6f651d16"
+  },
+  {
+    "key": "corrales-no-molino",
+    "start_frame": 12684,
+    "frames": 126,
+    "description": "Elian tarda un segundo en deshacer la conclusión errónea.",
+    "sha256": "aef47c6a441b6db5979ecd8e066115ec68f732ab7ac7690b737f60b460d16f12"
+  },
+  {
+    "key": "recuerdo-pilon",
+    "start_frame": 12810,
+    "frames": 197,
+    "description": "Alusión breve al cruce: fragmento nuevo de escalón visto desde arriba; no reciclar C03.",
+    "sha256": "54594eda753576e93fa92bd1031870ada5870485c949701d42c3084c8707df0f"
+  },
+  {
+    "key": "preguntar-por-iria",
+    "start_frame": 13007,
+    "frames": 266,
+    "description": "Salma pregunta si puede recabar noticias en corrales, no le encarga el bulto.",
+    "sha256": "e5dd0eaa41816d036db987966a954fb68149283f2d3b9ee2e2b0850143d60baf"
+  },
+  {
+    "key": "perros-no-cuentan",
+    "start_frame": 13273,
+    "frames": 185,
+    "description": "Remate del hombre ríe Daro, no mostrar perros que en la escena no están.",
+    "sha256": "97ce5300dc8aadd58cd5771e31c2ef996b0485c2263a783bf45bf9d4e58ad047"
+  },
+  {
+    "key": "hilo-palido",
+    "start_frame": 13458,
+    "frames": 426,
+    "description": "Señala veta de tierra clara sobre piedras blancas, posible rastro de agua pasada.",
+    "sha256": "fa6364596694c704030fa2b8ab8ae9f5429bac3bcf2c6ccf1fc998492e411bfd"
+  },
+  {
+    "key": "marcha-sin-el-bulto",
+    "start_frame": 13884,
+    "frames": 272,
+    "description": "Él se aleja con el cesto vacío; dobla entre dos matas y baja con paso ágil.",
+    "sha256": "0f84ba4e99e90ed5e0c8c8e78568779d0dd6b4d5e0a4c93511b4978a4e3d648f"
+  },
+  {
+    "key": "quizas-por-la-tarde",
+    "start_frame": 14156,
+    "frames": 313,
+    "description": "Elian mira hueco en la senda. Salma no afirma que certeza y esperanza sean lo mismo.",
+    "sha256": "c45715f3d66f9ce3dc942329a1b61944a1e5e06f47292a47ef791121b6b1fb93"
+  },
+  {
+    "key": "afloja-correa",
+    "start_frame": 14469,
+    "frames": 230,
+    "description": "Salma mete dos dedos bajo la correa y la afloja sin desatar la carga.",
+    "sha256": "84a467f3e9bed105ab6a827315b93d430145f845d212826a656d5e6e5e327cec"
+  },
+  {
+    "key": "raya-sigue-igual",
+    "start_frame": 14699,
+    "frames": 401,
+    "description": "Elian desenrolla paño junto a mula; pesa que la raya seguiría idéntica.",
+    "sha256": "ce0efb1e63c6dcf55dfd6867d33eb14b02c8fd7f4256bfcc20a98ac945146a56"
+  },
+  {
+    "key": "daro-vuelve",
+    "start_frame": 15100,
+    "frames": 146,
+    "description": "Daro vuelve del borde del claro en dirección segura, paso desigual de la sandalia.",
+    "sha256": "1acebe4bbecc19ff6149f4404590fc5edb89aaa2943464cdc6794e43c9210d79"
+  },
+  {
+    "key": "piedra-sandalia",
+    "start_frame": 15246,
+    "frames": 216,
+    "description": "Se extrae una piedra pequeña, se sienta en vez de seguir.",
+    "sha256": "cd1a0528ca7ff100ac75e4bc3b1056e70fd65abe5d8e9afcf4958ff20c420a10"
+  },
+  {
+    "key": "mira-regreso",
+    "start_frame": 15462,
+    "frames": 186,
+    "description": "Salma contempla dirección al puerto, Elian espera una respuesta que no llega.",
+    "sha256": "6dc3823cd9f512be64f76a4d39bb3988b83510b6f4791f4ae665305e1fffdf09"
+  },
+  {
+    "key": "mulas-aflojan",
+    "start_frame": 15648,
+    "frames": 112,
+    "description": "Dos mulas a la sombra, cuerda ya floja. No se han dado todavía la vuelta.",
+    "sha256": "cf9cb83b4469c318245a250681174fae39a081b6481dca6816aebff4b80f5cc2"
+  },
+  {
+    "key": "primero-volver-bien",
+    "start_frame": 15760,
+    "frames": 287,
+    "description": "Salma pregunta qué dirían a Iria; Daro antepone volver sin lastimarse.",
+    "sha256": "84f8fbca5b012f7f5e3054e9a1db61be9132842603515c6684a467f994c52484"
+  },
+  {
+    "key": "las-bolsas-quedan",
+    "start_frame": 16047,
+    "frames": 231,
+    "description": "Silencio Daro tras recordar Salma la pregunta por bolsas.",
+    "sha256": "73732d08bafedd11fbd66bdf43bebd1ad678839a682be1c62a1d503322cbe266"
+  },
+  {
+    "key": "recuerdo-acuerdos",
+    "start_frame": 16278,
+    "frames": 345,
+    "description": "Nuevo recuerdo del patio: Daro mueve una carga mientras Salma retira un cesto. No ilustrar las dos acciones a la vez si no se leen.",
+    "sha256": "fe97f2f481447296b296cf2195d31c125b3f8d5c47de3d89b5feee806cfd66d0"
+  },
+  {
+    "key": "silencio-del-claro",
+    "start_frame": 16623,
+    "frames": 112,
+    "description": "Los adultos no se dan pie en el presente; claridad de contraste sin volver al plano anterior.",
+    "sha256": "e9056626a9e8334d86770aa4ffb93eb3046d31095c6afb6115f9d18958d8a72b"
+  },
+  {
+    "key": "mara-se-sienta",
+    "start_frame": 16735,
+    "frames": 234,
+    "description": "Mara se sienta junto al cesto, Elian se coloca a su lado; dos niños, no adultos.",
+    "sha256": "ec33e23c91201ec851a0b5e2659bd5b1a533a668700750e354cc24df0dd3df10"
+  },
+  {
+    "key": "tu-tambien",
+    "start_frame": 16969,
+    "frames": 222,
+    "description": "Mara contesta sin prometer que otra feria arregle este viaje.",
+    "sha256": "914fd54fedfeb6571079ec8fce927b5d2ea9540245a0957e4dd9e334e8f55f6c"
+  },
+  {
+    "key": "salma-pide-registrar",
+    "start_frame": 17191,
+    "frames": 191,
+    "description": "Salma tiende la mano y pide ver qué llevan; no se acerca a arrebatársela.",
+    "sha256": "ca960e00f994830d4c235fc6d42b041f7429a4803a67b0bdaac87dc65db6637f"
+  },
+  {
+    "key": "dos-vueltas",
+    "start_frame": 17382,
+    "frames": 327,
+    "description": "Elian le da la vuelta dos veces sobre las manos antes de pasarla.",
+    "sha256": "032fd3fbaba4a33b0b71e1347a8b12a195a6f6fb8be8ceaaf81b0595d3243e6f"
+  },
+  {
+    "key": "casi-la-guarda",
+    "start_frame": 17709,
+    "frames": 202,
+    "description": "Imagina que podría ocultarla bajo la túnica; mantener la decisión real de enseñarla.",
+    "sha256": "866741e469aa5fe1ef855137ced39ddd4831200e9f9ade0e1512826b581d6db2"
+  },
+  {
+    "key": "salma-lee-y-mira",
+    "start_frame": 17911,
+    "frames": 330,
+    "description": "Lee el registro y mira a Mara; razón para que pueda leerlo ella también.",
+    "sha256": "1ff310900214af95c97c3ca5016607c1f3e32f26f6075b6839fd9be41d050c22"
+  },
+  {
+    "key": "mara-no-estira-mano",
+    "start_frame": 18241,
+    "frames": 146,
+    "description": "Mara pregunta quién se la dará sin alargar la mano.",
+    "sha256": "f8f06fe804db9e500a482c8ca109b413be63a6dece0e80e97ba570800fd9dc2a"
+  },
+  {
+    "key": "piedra-entre-dos",
+    "start_frame": 18387,
+    "frames": 273,
+    "description": "Salma deja la tablilla sobre una piedra ENTRE los niños.",
+    "sha256": "3562c4ff124a0a5c3796a427186e7292a9d8911ca28683d2ace2c76cea8f7a33"
+  },
+  {
+    "key": "arrima-sin-ceder",
+    "start_frame": 18660,
+    "frames": 188,
+    "description": "Elian la arrima hacia Mara, se detiene antes de empujarla hasta su cesto.",
+    "sha256": "eba8eecffcc0f056336570d76b66a572223c1589904c388119716ca2a1c591f1"
+  },
+  {
+    "key": "mirar-juntos",
+    "start_frame": 18848,
+    "frames": 263,
+    "description": "Se ponen lado a lado; acuerdo no altera lo que falta.",
+    "sha256": "5e64d9bf678f77020483b5d94d81f51a17fb7f08e07479f420ce5372119199b9"
+  },
+  {
+    "key": "mulas-hacia-puerto",
+    "start_frame": 19111,
+    "frames": 293,
+    "description": "Daro las lleva a la sombra y las orienta hacia el puerto.",
+    "sha256": "74f3009c83937504e73e32d7c3d4f4956084788f92e0ad96e1af27702bed70e9"
+  },
+  {
+    "key": "encuentra-raya",
+    "start_frame": 19404,
+    "frames": 291,
+    "description": "La tablilla no se recoge: Mara encuentra finalmente con el dedo la raya suelta.",
+    "sha256": "6240c2c2b8b97beec569dd91c2b6b0a6954ab51c664fe0a4ae778f5601516c1f"
+  },
+  {
+    "key": "piedras-blancas",
+    "start_frame": 19695,
+    "frames": 243,
+    "description": "Se aparta a las piedras blancas, de pie a la vista de los demás.",
+    "sha256": "487cad1b25c3315b72aa724c831faf396ae71dbec7bf717c7aa36e0816a6775e"
+  },
+  {
+    "key": "mapa-de-ceramica",
+    "start_frame": 19938,
+    "frames": 256,
+    "description": "Manos: fragmento de cerámica con puerto grande y montes encogidos, no tablilla rectangular.",
+    "sha256": "eefc5da23a81349d5f0639dc99abb34225f7bbade35a25da7009c60494d54071"
+  },
+  {
+    "key": "pensar-en-volver",
+    "start_frame": 20194,
+    "frames": 258,
+    "description": "Elian mira abajo o hacia el puerto al pensar en descansar; no dibujar una vuelta real.",
+    "sha256": "cb1805e078abb786e1cadfd4cc02205c63e5923ce7e128fc6c46fa6b52e01368"
+  },
+  {
+    "key": "que-le-digo-a-iria",
+    "start_frame": 20452,
+    "frames": 304,
+    "description": "Sostiene el mapa, se abre el dilema, rostro de niño sin énfasis trágico.",
+    "sha256": "956d42285b45704a09b46bb5971e2fcd191ee77b066780eb60fa83d022b2fd68"
+  },
+  {
+    "key": "daro-manos-vacias",
+    "start_frame": 20756,
+    "frames": 375,
+    "description": "Daro sentado en piedra, manos vacías y ojos al monte; sin ramal entre dedos.",
+    "sha256": "3002ab4ddbdfe9e5eb337dc9a9b271f81fabaf14585206387d081da33bbb4196"
+  },
+  {
+    "key": "aprieta-el-mapa",
+    "start_frame": 21131,
+    "frames": 265,
+    "description": "Elian aprieta el fragmento, agua y bulto quedan fuera de alcance sin escapismo visual.",
+    "sha256": "76b215ed20e841b5d991e0a93f7db12a37027c7dff16295236e284d06b11e9d7"
+  },
+  {
+    "key": "dar-el-paso",
+    "start_frame": 21396,
+    "frames": 345,
+    "description": "Entiende que el siguiente paso es comprobar. La voz dice la frase de persistencia una sola vez; sin rótulos propios.",
+    "sha256": "8e76170cd1288c872faf61ca45514cf10c4560e4a97750842e4351fa619ff444"
+  },
+  {
+    "key": "va-hacia-daro",
+    "start_frame": 21741,
+    "frames": 288,
+    "description": "Guarda el mapa y camina hasta la piedra, gesto discreto.",
+    "sha256": "10e9be14e5c5c5356f2ad18d75c8316579f35fea6107d0a885e4b1b5a46548c8"
+  },
+  {
+    "key": "mira-puerto-y-loma",
+    "start_frame": 22029,
+    "frames": 265,
+    "description": "Daro sopesa puerto y loma; no decide arriesgar la carga.",
+    "sha256": "1d0754883564c4a33f9257c3336d2784e214368f7fe2b56583982a6fc499103f"
+  },
+  {
+    "key": "ajusta-su-sandalia",
+    "start_frame": 22294,
+    "frames": 262,
+    "description": "Se inclina para apretar la correa, preparación no partida.",
+    "sha256": "2ec0ccaabc449fef931a1e8d5fb80d8d691160cc0e4a946ff4c5c8dac798acaf"
+  },
+  {
+    "key": "dos-arboles-en-sombra",
+    "start_frame": 22556,
+    "frames": 154,
+    "description": "Sombra de dos árboles en hondonada, vistos de lejos; no repetir después como otro dibujo.",
+    "sha256": "0b5d6d39cc26ab616445c9bee1c8c6c8e55d52256cef25a867f0c232bfcb95b9"
+  },
+  {
+    "key": "regresa-con-salma",
+    "start_frame": 22710,
+    "frames": 204,
+    "description": "Vuelve junto a Salma, se sienta sin volver a dejar el registro en la piedra.",
+    "sha256": "1bb71e9d708fc882d2f43522968ff2c94ed76bd28b8cd6f17b45a59d3cafba71"
+  },
+  {
+    "key": "encima-de-mano-y-sol",
+    "start_frame": 22914,
+    "frames": 189,
+    "description": "Primer plano final: tablero en su regazo, su mano deja sitio para molino POR ENCIMA de mano y sol.",
+    "sha256": "3707273912d86f7f487ab1e751269cd463a10e0e91acf2f86868a89e06e886e2"
+  }
+]

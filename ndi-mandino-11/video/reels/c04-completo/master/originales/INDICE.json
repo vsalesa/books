@@ -1,0 +1,440 @@
+{
+  "lotes": [
+    {
+      "archivo": "laminas-01.zip",
+      "sha256": "9d5b48416c3784ce40cce98b7740a4006e7c95b31224e37589a8374f6b5bdf08",
+      "fuentes": [
+        {
+          "archivo": "senda-sin-agua.png",
+          "sha256": "316d2de64c9340703c4a1d12a180b5289c0edd4b98f899de79446c4503399661"
+        },
+        {
+          "archivo": "oye-agua.png",
+          "sha256": "1f4f749686f641ef74311d60b8a4d220d112eacc7ced6dcd3ede82040fae44d1"
+        },
+        {
+          "archivo": "hilo-pardo.png",
+          "sha256": "8ee5183bc565e9c1c36b349c629b712bc18d189f34318e6748509efdc8efcf78"
+        },
+        {
+          "archivo": "daro-frena.png",
+          "sha256": "6cd560a47d5161c5e79b6b7c009f31d11e353723f8b66206db0a30572a995a62"
+        },
+        {
+          "archivo": "borde-con-raices.png",
+          "sha256": "bf579985de1230e6e574c38a6cdabd78a28d564150aa3c94a0a6c77f38aeb0ac"
+        },
+        {
+          "archivo": "sigue-al-otro-lado.png",
+          "sha256": "66dc1b3c737992d3cc80fb13e4e02e6c733f2051d9db84058efe43f191e4ed34"
+        },
+        {
+          "archivo": "dos-horas-molino.png",
+          "sha256": "52c467b0cccdb6a2f9d60430954c7806322b7178dd41e9eb97f8ba23ab9bdd91"
+        },
+        {
+          "archivo": "huella-antigua.png",
+          "sha256": "39f5c8e3b04f81377e48217379b810cf332b9510c8bcc4d667238614bea8dbb6"
+        },
+        {
+          "archivo": "elian-por-abajo.png",
+          "sha256": "2f48c27532f5ae3ce5126f1b8ef82bb10690b816f1322367567a1d22f95d093e"
+        },
+        {
+          "archivo": "dos-pasos-laterales.png",
+          "sha256": "205c0f73ac20c3bb809f55565d01defa2a39ea57904f31589d0ff0ebfab253e5"
+        },
+        {
+          "archivo": "lengua-de-barro.png",
+          "sha256": "0195fed52e9d739327a4b367e3773b2d99d5fc007b70d10f3427a1ba4203a76c"
+        },
+        {
+          "archivo": "orejas-susto.png",
+          "sha256": "41053ee5a7c80ddde42270b765df0d5d2adb33a2dea90906a25ba603d42493fb"
+        },
+        {
+          "archivo": "retirada-al-claro.png",
+          "sha256": "8d143a1b0cc97aa00bb7222242e9e2c969afce893f27658c59a7f8b42295c570"
+        }
+      ]
+    },
+    {
+      "archivo": "laminas-02.zip",
+      "sha256": "5766d664aee47595206057d96e1a9ada0c4a6ac428cda5434e76266082be8459",
+      "fuentes": [
+        {
+          "archivo": "mano-en-cincha.png",
+          "sha256": "c09642c8a653656f0d526bff67090d5eefbaebc4efdfd698ddc23e3e6a36fdec"
+        },
+        {
+          "archivo": "mara-camino-alto.png",
+          "sha256": "ef6777982abbbc567d0eec33381cab18a97db35ab2540b0051305b52a90f1a63"
+        },
+        {
+          "archivo": "cielo-y-hierbas.png",
+          "sha256": "6ce4781af47f17db56b8b46cbfdcfcf3e0c4f02369c25723d3c735b44ce5558c"
+        },
+        {
+          "archivo": "pa\u00f1uelo-frente.png",
+          "sha256": "9119e5484418d1196ded13f8630311b42b4bd496d81036e1113c5813713aebe2"
+        },
+        {
+          "archivo": "salma-a-la-sombra.png",
+          "sha256": "c7c2cac7595c5dd0799f9dd7f292e8b3e8c55f180b603b4a171d435f97f87ba5"
+        },
+        {
+          "archivo": "desata-el-registro.png",
+          "sha256": "3f1aef7f088a755e0ac724793ff0e542811a643cc298063752faf17fc9e18c4e"
+        },
+        {
+          "archivo": "piedra-tres-miradas.png",
+          "sha256": "8c61a263b7db73b299e45b9e767a079aa95cd153111593a3cfc233864f46c9b7"
+        },
+        {
+          "archivo": "mano-arriba-sol-debajo.png",
+          "sha256": "c378ecd340c2cf3829a024a883bbc2cf3e1b3bad02135bc5b8e3cf835a4694fc"
+        },
+        {
+          "archivo": "dedo-en-la-mano.png",
+          "sha256": "2fbabd4a222a71f4b3e165ba86d31ef86ec86a98f751207af596a627030a2169"
+        },
+        {
+          "archivo": "una-raya-sola.png",
+          "sha256": "2ec2d08ff76789746e8da735e437b0562cc0e6373dd7e870cef1ff314a4a2f85"
+        },
+        {
+          "archivo": "recuerdo-de-la-raya.png",
+          "sha256": "a56d285e9f6d008af0f36f629e26613a38e66f935ad3c8ae8a658636613c9d4f"
+        },
+        {
+          "archivo": "mara-aparta-costal.png",
+          "sha256": "d249e04db84b7c61d641853697614beba1e7ddbae8cfefa4518db80ca4d331f3"
+        },
+        {
+          "archivo": "nudo-gordo-visible.png",
+          "sha256": "380502ee7defe875b10789365ee9f8d6ac2404fa25f388da133b95a0e60aff04"
+        }
+      ]
+    },
+    {
+      "archivo": "laminas-03.zip",
+      "sha256": "503eb900a5138c0d243e316836fc245f29dcbdf1c3139858fce4100c7108f243",
+      "fuentes": [
+        {
+          "archivo": "recuerdo-iria.png",
+          "sha256": "148d4f4d5e5148eb2ddd0430f9daf16cc15f9c3d7468366da4732b30937af361"
+        },
+        {
+          "archivo": "defiende-la-raya.png",
+          "sha256": "b35bf5b40bc794c308948e274e48b2c9d1c90e0e1090fc3d3e28949a9b86442f"
+        },
+        {
+          "archivo": "pregunta-por-la-parada.png",
+          "sha256": "1fad189788e13ced3aa3e84d44d7df5276427f07ecdfd313a68ca4afb483cff7"
+        },
+        {
+          "archivo": "excusa-no-dicha.png",
+          "sha256": "c05b8bcd9be2e1189789164691058b37074da8e4c6f31a792349fbdd3ee96acd"
+        },
+        {
+          "archivo": "admite-ningun-lugar.png",
+          "sha256": "b4f5438b2d45bde36f30f4ab673a92773b08268f0be45e27418ddedd3cf7dca4"
+        },
+        {
+          "archivo": "protege-la-tablilla.png",
+          "sha256": "4bfe15f3be7df22c410d4634728167f71fc956f5691bdb57ecd7ba6ce80113d2"
+        },
+        {
+          "archivo": "rescata-el-pano.png",
+          "sha256": "1ecbb78253300d71ea0d56a831b0b9e9060524423c7f490a1e6791958ceac95f"
+        },
+        {
+          "archivo": "afloja-los-dedos.png",
+          "sha256": "48c453cb230f0ad29400795cb9322cdad99cded3ed34fd4093a946b6b24c059a"
+        },
+        {
+          "archivo": "cesto-imaginado.png",
+          "sha256": "3dee135bd5192f2ce29b3015f88b43faebc730f5160897cb350fff5f8795b77d"
+        },
+        {
+          "archivo": "muestra-la-raya.png",
+          "sha256": "49f6050b6a5af4b6222cb7fc8a4d5fbc359ccd828806e6424425608dfcd33b0c"
+        },
+        {
+          "archivo": "se-oye-roer.png",
+          "sha256": "2f8e8d56a64933a47d66ad8444211df52f1d199d7464b9d596be5a56d5807097"
+        },
+        {
+          "archivo": "banco-imaginado.png",
+          "sha256": "b9968bbf12ec1ec90818c524698492103dc0e57b375ebca5327e52af157de192"
+        },
+        {
+          "archivo": "queda-ahi.png",
+          "sha256": "407f901b3893028e96e48792db12e4816d8a835f0cffc62866578c908a64ac04"
+        }
+      ]
+    },
+    {
+      "archivo": "laminas-04.zip",
+      "sha256": "b1f9959b766b66dc4f444d0a0cc52fe617c218637cedceef8a78e51036f90c3f",
+      "fuentes": [
+        {
+          "archivo": "antes-de-la-feria.png",
+          "sha256": "1795dea5307bfe06b02d83d2714404cd51ee9ccdf610f0d042df5ec0fdbbaa50"
+        },
+        {
+          "archivo": "oculta-el-nudo.png",
+          "sha256": "82040fda9bc49232e67db60438426d4510e03a6bc13989d91f1fb231b5d19c76"
+        },
+        {
+          "archivo": "en-el-molino-esperan.png",
+          "sha256": "fc49934929ac65119e518bc51acf821f9caf5735b2013189bf6cc64a2f3e7b70"
+        },
+        {
+          "archivo": "hombre-cesto-vacio.png",
+          "sha256": "624dff04a5864a5fc5c18a7dbb7e7e22a5e9f6ac5ef0a69571d7e517c55bcba8"
+        },
+        {
+          "archivo": "se-sienta-en-cesto.png",
+          "sha256": "9576c7372be89d23cf23697681e6613e8f3566909a962aa3d54f835a35177817"
+        },
+        {
+          "archivo": "daro-senala-claro.png",
+          "sha256": "55b4bc171f13dc92138c2ac6eefbf35915f205b81d6b9623dc0bed2962dceb66"
+        },
+        {
+          "archivo": "miran-otra-orilla.png",
+          "sha256": "60b8d8466e2746c9dcfc89b21ed91d0f93eb7fd4c8bada2a16190e76f6838c53"
+        },
+        {
+          "archivo": "mano-aranada.png",
+          "sha256": "885b267322d0765f31fa772ebaaa8eb27abff63bcf85c1dfa07de07c0442780c"
+        },
+        {
+          "archivo": "puede-ir-corrales.png",
+          "sha256": "a290d8c96d7688231ffbba068d5b922915830cc2531a150cc14a40dad038a496"
+        },
+        {
+          "archivo": "cabe-iria.png",
+          "sha256": "339f1b0db45053b8348e572d3cc4463a251c258bd67a9520f4c40e67cafe5676"
+        },
+        {
+          "archivo": "casi-se-adelanta.png",
+          "sha256": "cacb2c3db7080168f88f43aeaa8efb1b8cb7558b751c7b2e0712bc779318ad2d"
+        },
+        {
+          "archivo": "conoce-la-puerta.png",
+          "sha256": "a15f80653d529be0df7a9542bef94c312062eb4fe08ede0a6142423cc5c2f657"
+        },
+        {
+          "archivo": "podria-llevar-bulto.png",
+          "sha256": "56f895b3b2a780a24705d4f88aa9d6d6d0eca8b9c4479126e50162f8950a7301"
+        },
+        {
+          "archivo": "dos-varas-rotas.png",
+          "sha256": "7dc5640f5b10e5f9dd73b2419bbc56ee64389aea1988befeaad79e6914ca1d2a"
+        }
+      ]
+    },
+    {
+      "archivo": "laminas-05.zip",
+      "sha256": "15019a4a02ac5fe86951ae3b1a9fc9a33411f95f57733110e8d9a4d55ea1aedc",
+      "fuentes": [
+        {
+          "archivo": "muestra-agujero.png",
+          "sha256": "b6226c8bedbf13d8c660ef69f57f513a6a956595c6f40c52e16395f6016e3ced"
+        },
+        {
+          "archivo": "solo-si-baja-hermana.png",
+          "sha256": "b90e568b0e94f4e24a2ddf9fadd649aa9177d102a9dbb7a058cee1fc6f651d16"
+        },
+        {
+          "archivo": "corrales-no-molino.png",
+          "sha256": "aef47c6a441b6db5979ecd8e066115ec68f732ab7ac7690b737f60b460d16f12"
+        },
+        {
+          "archivo": "recuerdo-pilon.png",
+          "sha256": "54594eda753576e93fa92bd1031870ada5870485c949701d42c3084c8707df0f"
+        },
+        {
+          "archivo": "preguntar-por-iria.png",
+          "sha256": "e5dd0eaa41816d036db987966a954fb68149283f2d3b9ee2e2b0850143d60baf"
+        },
+        {
+          "archivo": "perros-no-cuentan.png",
+          "sha256": "97ce5300dc8aadd58cd5771e31c2ef996b0485c2263a783bf45bf9d4e58ad047"
+        },
+        {
+          "archivo": "hilo-palido.png",
+          "sha256": "fa6364596694c704030fa2b8ab8ae9f5429bac3bcf2c6ccf1fc998492e411bfd"
+        },
+        {
+          "archivo": "marcha-sin-el-bulto.png",
+          "sha256": "0f84ba4e99e90ed5e0c8c8e78568779d0dd6b4d5e0a4c93511b4978a4e3d648f"
+        },
+        {
+          "archivo": "quizas-por-la-tarde.png",
+          "sha256": "c45715f3d66f9ce3dc942329a1b61944a1e5e06f47292a47ef791121b6b1fb93"
+        },
+        {
+          "archivo": "afloja-correa.png",
+          "sha256": "84a467f3e9bed105ab6a827315b93d430145f845d212826a656d5e6e5e327cec"
+        },
+        {
+          "archivo": "raya-sigue-igual.png",
+          "sha256": "ce0efb1e63c6dcf55dfd6867d33eb14b02c8fd7f4256bfcc20a98ac945146a56"
+        },
+        {
+          "archivo": "daro-vuelve.png",
+          "sha256": "1acebe4bbecc19ff6149f4404590fc5edb89aaa2943464cdc6794e43c9210d79"
+        },
+        {
+          "archivo": "piedra-sandalia.png",
+          "sha256": "cd1a0528ca7ff100ac75e4bc3b1056e70fd65abe5d8e9afcf4958ff20c420a10"
+        }
+      ]
+    },
+    {
+      "archivo": "laminas-06.zip",
+      "sha256": "4298d4f9f00d65955732618081c45af221303c229cbd9c060c903bf271729542",
+      "fuentes": [
+        {
+          "archivo": "mira-regreso.png",
+          "sha256": "6dc3823cd9f512be64f76a4d39bb3988b83510b6f4791f4ae665305e1fffdf09"
+        },
+        {
+          "archivo": "mulas-aflojan.png",
+          "sha256": "cf9cb83b4469c318245a250681174fae39a081b6481dca6816aebff4b80f5cc2"
+        },
+        {
+          "archivo": "primero-volver-bien.png",
+          "sha256": "84f8fbca5b012f7f5e3054e9a1db61be9132842603515c6684a467f994c52484"
+        },
+        {
+          "archivo": "las-bolsas-quedan.png",
+          "sha256": "73732d08bafedd11fbd66bdf43bebd1ad678839a682be1c62a1d503322cbe266"
+        },
+        {
+          "archivo": "recuerdo-acuerdos.png",
+          "sha256": "fe97f2f481447296b296cf2195d31c125b3f8d5c47de3d89b5feee806cfd66d0"
+        },
+        {
+          "archivo": "silencio-del-claro.png",
+          "sha256": "e9056626a9e8334d86770aa4ffb93eb3046d31095c6afb6115f9d18958d8a72b"
+        },
+        {
+          "archivo": "mara-se-sienta.png",
+          "sha256": "ec33e23c91201ec851a0b5e2659bd5b1a533a668700750e354cc24df0dd3df10"
+        },
+        {
+          "archivo": "tu-tambien.png",
+          "sha256": "914fd54fedfeb6571079ec8fce927b5d2ea9540245a0957e4dd9e334e8f55f6c"
+        },
+        {
+          "archivo": "salma-pide-registrar.png",
+          "sha256": "ca960e00f994830d4c235fc6d42b041f7429a4803a67b0bdaac87dc65db6637f"
+        },
+        {
+          "archivo": "dos-vueltas.png",
+          "sha256": "032fd3fbaba4a33b0b71e1347a8b12a195a6f6fb8be8ceaaf81b0595d3243e6f"
+        },
+        {
+          "archivo": "casi-la-guarda.png",
+          "sha256": "866741e469aa5fe1ef855137ced39ddd4831200e9f9ade0e1512826b581d6db2"
+        },
+        {
+          "archivo": "salma-lee-y-mira.png",
+          "sha256": "1ff310900214af95c97c3ca5016607c1f3e32f26f6075b6839fd9be41d050c22"
+        },
+        {
+          "archivo": "mara-no-estira-mano.png",
+          "sha256": "f8f06fe804db9e500a482c8ca109b413be63a6dece0e80e97ba570800fd9dc2a"
+        },
+        {
+          "archivo": "piedra-entre-dos.png",
+          "sha256": "3562c4ff124a0a5c3796a427186e7292a9d8911ca28683d2ace2c76cea8f7a33"
+        }
+      ]
+    },
+    {
+      "archivo": "laminas-07.zip",
+      "sha256": "27a80b2032e3df7a2c660f38e87dc786e19490302bf1ed4045b6698a92365828",
+      "fuentes": [
+        {
+          "archivo": "arrima-sin-ceder.png",
+          "sha256": "eba8eecffcc0f056336570d76b66a572223c1589904c388119716ca2a1c591f1"
+        },
+        {
+          "archivo": "mirar-juntos.png",
+          "sha256": "5e64d9bf678f77020483b5d94d81f51a17fb7f08e07479f420ce5372119199b9"
+        },
+        {
+          "archivo": "mulas-hacia-puerto.png",
+          "sha256": "74f3009c83937504e73e32d7c3d4f4956084788f92e0ad96e1af27702bed70e9"
+        },
+        {
+          "archivo": "encuentra-raya.png",
+          "sha256": "6240c2c2b8b97beec569dd91c2b6b0a6954ab51c664fe0a4ae778f5601516c1f"
+        },
+        {
+          "archivo": "piedras-blancas.png",
+          "sha256": "487cad1b25c3315b72aa724c831faf396ae71dbec7bf717c7aa36e0816a6775e"
+        },
+        {
+          "archivo": "mapa-de-ceramica.png",
+          "sha256": "eefc5da23a81349d5f0639dc99abb34225f7bbade35a25da7009c60494d54071"
+        },
+        {
+          "archivo": "pensar-en-volver.png",
+          "sha256": "cb1805e078abb786e1cadfd4cc02205c63e5923ce7e128fc6c46fa6b52e01368"
+        },
+        {
+          "archivo": "que-le-digo-a-iria.png",
+          "sha256": "956d42285b45704a09b46bb5971e2fcd191ee77b066780eb60fa83d022b2fd68"
+        },
+        {
+          "archivo": "daro-manos-vacias.png",
+          "sha256": "3002ab4ddbdfe9e5eb337dc9a9b271f81fabaf14585206387d081da33bbb4196"
+        },
+        {
+          "archivo": "aprieta-el-mapa.png",
+          "sha256": "76b215ed20e841b5d991e0a93f7db12a37027c7dff16295236e284d06b11e9d7"
+        },
+        {
+          "archivo": "dar-el-paso.png",
+          "sha256": "8e76170cd1288c872faf61ca45514cf10c4560e4a97750842e4351fa619ff444"
+        },
+        {
+          "archivo": "va-hacia-daro.png",
+          "sha256": "10e9be14e5c5c5356f2ad18d75c8316579f35fea6107d0a885e4b1b5a46548c8"
+        },
+        {
+          "archivo": "mira-puerto-y-loma.png",
+          "sha256": "1d0754883564c4a33f9257c3336d2784e214368f7fe2b56583982a6fc499103f"
+        }
+      ]
+    },
+    {
+      "archivo": "laminas-08.zip",
+      "sha256": "3d6304e60f5f59e092ceed7f5b8ffbc573dba5d97c5ad4b5184bf4a149a602b6",
+      "fuentes": [
+        {
+          "archivo": "ajusta-su-sandalia.png",
+          "sha256": "2ec0ccaabc449fef931a1e8d5fb80d8d691160cc0e4a946ff4c5c8dac798acaf"
+        },
+        {
+          "archivo": "dos-arboles-en-sombra.png",
+          "sha256": "0b5d6d39cc26ab616445c9bee1c8c6c8e55d52256cef25a867f0c232bfcb95b9"
+        },
+        {
+          "archivo": "regresa-con-salma.png",
+          "sha256": "1bb71e9d708fc882d2f43522968ff2c94ed76bd28b8cd6f17b45a59d3cafba71"
+        },
+        {
+          "archivo": "encima-de-mano-y-sol.png",
+          "sha256": "3707273912d86f7f487ab1e751269cd463a10e0e91acf2f86868a89e06e886e2"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "capitulo": "El camino roto",
+  "fuente_audio_sha256": "d196087b54de56dabbd2de1fed36df490771b15affaa1f17e782668a861557e9",
+  "master_sha256": "13d75c290b8a1a808f38d7e7b4f2e797315280e1c8d8dec6d661ffe83be4e104",
+  "bytes": 154541271,
+  "fotogramas": 23103,
+  "duracion_video": 962.625,
+  "ancho": 1080,
+  "alto": 1920,
+  "fps": 24,
+  "planos": 97,
+  "originales": 97,
+  "bloques": [
+    {
+      "block": 1,
+      "shots": 17,
+      "unique_sources": 17,
+      "video_frames": 4132,
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "seconds": 172.16666666666666,
+      "audio_s": 172.167,
+      "audio_lag_ms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audio_match": [
+        0.99997,
+        0.99996,
+        0.99998,
+        0.99998
+      ],
+      "first_frame": 0,
+      "last_frame_exclusive": 4132,
+      "decoded_without_errors": true
+    },
+    {
+      "block": 2,
+      "shots": 25,
+      "unique_sources": 25,
+      "video_frames": 5603,
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "seconds": 233.45833333333334,
+      "audio_s": 233.458,
+      "audio_lag_ms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audio_match": [
+        0.99998,
+        0.99998,
+        0.99997,
+        0.99999
+      ],
+      "first_frame": 4132,
+      "last_frame_exclusive": 9735,
+      "decoded_without_errors": true
+    },
+    {
+      "block": 3,
+      "shots": 22,
+      "unique_sources": 22,
+      "video_frames": 5365,
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "seconds": 223.54166666666666,
+      "audio_s": 223.542,
+      "audio_lag_ms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audio_match": [
+        0.99996,
+        0.99997,
+        0.99998,
+        0.99998
+      ],
+      "first_frame": 9735,
+      "last_frame_exclusive": 15100,
+      "decoded_without_errors": true
+    },
+    {
+      "block": 4,
+      "shots": 20,
+      "unique_sources": 20,
+      "video_frames": 4595,
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "seconds": 191.45833333333334,
+      "audio_s": 191.458,
+      "audio_lag_ms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audio_match": [
+        0.99993,
+        0.99997,
+        0.99994,
+        0.99999
+      ],
+      "first_frame": 15100,
+      "last_frame_exclusive": 19695,
+      "decoded_without_errors": true
+    },
+    {
+      "block": 5,
+      "shots": 13,
+      "unique_sources": 13,
+      "video_frames": 3408,
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "seconds": 142.0,
+      "audio_s": 141.98,
+      "audio_lag_ms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audio_match": [
+        0.99998,
+        0.99999,
+        0.99997,
+        0.99998
+      ],
+      "first_frame": 19695,
+      "last_frame_exclusive": 23103,
+      "decoded_without_errors": true
+    }
+  ],
+  "cotejo_audio_continuo": [
+    {
+      "segundo": 28.9,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99998
+    },
+    {
+      "segundo": 148.8,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99998
+    },
+    {
+      "segundo": 215.3,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99997
+    },
+    {
+      "segundo": 314.2,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99997
+    },
+    {
+      "segundo": 419.2,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99998
+    },
+    {
+      "segundo": 560.2,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99997
+    },
+    {
+      "segundo": 678.6,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99997
+    },
+    {
+      "segundo": 765.5,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99998
+    },
+    {
+      "segundo": 888.4,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99998
+    },
+    {
+      "segundo": 951.3,
+      "desfase_ms": 0.0,
+      "correlacion_pcm": 0.99996
+    }
+  ]
+}
