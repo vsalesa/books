@@ -191,3 +191,8 @@ Rehacer: ejecutar primero la receta de tramo/trama de la manta con su base fijad
 - **Juicio:** la primera ayuda a leer el pliegue sin borrar la trama. La segunda aporta poco a tamaño de salida; no se integra aún en la composición. La trama sigue demasiado periódica; observar y probarla por separado antes de ensuciar el valle con más tono.
 
 Regenerar desde el [montaje fijado de 18 capas](https://github.com/vsalesa/books/blob/30e1717b7d28f7c264270852b6bb8d246e3332ad/escuela-agentes/dibujo/CUENCO_MONTAJE_ESTUDIO.ora) con `python estudio_veladura_manta.py base.ora --out salidas --reference original.png`. La referencia es opcional, solo para comparar. El ORA de ensayo se reproduce con el script; no se sobrescribe el máster.
+
+
+### Preparación de la cresta alta de la manta
+
+[Plan previo de técnicas y comprobaciones](PLAN_TECNICAS.md#aplicación-antes-de-pintar--cresta-alta-detrás-del-cuenco). Cotejar primero los valores que llegan a la punta, sin modificar contorno ni trama; no se declara resultado solo por preparar la ficha.

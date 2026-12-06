@@ -19,6 +19,8 @@ A practice discovers and tests a rule. On a new commission, load the rules relev
 
 **Build from less to more, iterating within each level.** After closing observation, lock the silhouette, placement, relative scale, tilt and support. A good silhouette is faithful and natural, not necessarily symmetrical. If it fails as a filled shape, do not compensate with grain. Model light, halftone, form shadow and contact next; on cloth, the ridge-to-valley value transition communicates relief before weave. Change one cause at a time. Only after it passes, add material, grain and selective highlights. If an edge moves, revalidate every dependent shadow, value transition and texture.
 
+**Close a [technique pull plan](PLAN_TECNICAS.md#english-template) before painting.** Record the skill sections and evidence to bring in, application order, frozen layers, omitted methods and one acceptance check per risk.
+
 ## Brief and plan
 
 1. Record the action, focus, required traits, output, tools, and cost limits. Assign each reference a job: identity/age, framing, material, light, palette or texture. Say what to retain and what not to carry over. Separate observed facts from hypotheses about production.

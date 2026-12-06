@@ -14,6 +14,8 @@ Se trata de **apuntalamiento progresivo**, no de entrenamiento del LLM ni de un 
 
 ## 2. Cómo mirar antes de tocar la herramienta
 
+Completa el [plan previo de técnicas](PLAN_TECNICAS.md) junto a la hoja de observación. No confiar en recordar secciones a mitad de una capa.
+
 Si faltan referencias para resolver una pregunta concreta, consultar [cómo buscarlas y sintetizarlas](REFERENCIAS_WEB.md) antes de cerrar la ficha.
 
 La [puerta de análisis fino](SKILL.md#puerta-de-arranque-análisis-fino-antes-de-pintar) es un requisito de arranque. No sustituirla por «luego ya afinaré». La hoja de observación, las mediciones y las preguntas se preparan antes de pintar.

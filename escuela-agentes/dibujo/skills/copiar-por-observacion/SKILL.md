@@ -76,6 +76,8 @@ En una práctica se descubre y prueba una regla. En un encargo nuevo se cargan d
 
 **De menos a más, iterando dentro de cada nivel.** Tras cerrar el análisis, fija la silueta y su colocación, escala, inclinación y apoyos. Una silueta «perfecta» aquí significa fiel, bien colocada y natural, no una curva simétrica. Si falla al verla rellena, no la maquilles con grano. Después modela luz, media tinta, sombra propia y contacto; en los pliegues, el contraste entre cresta y valle describe el relieve antes de la trama. Itera una causa cada vez. Solo al pasar añade material, grano y claros o brillos selectivos. Al mover un contorno, invalida y vuelve a comprobar luces, sombras y textura dependientes.
 
+**Cierra también un [plan previo de técnicas](PLAN_TECNICAS.md).** Deja explícitas las secciones de skill que se traen, por qué aplican, el orden por capas, qué se descarta y la prueba visible de cada una. Si falta un conocimiento esencial, recupéralo antes de pintar; si no aplica, indícalo.
+
 ## Antes de dibujar
 
 1. **Fijar intención.** Registrar enlace, versión y alcance: recrear esa composición como ejercicio o aprender su técnica para otra escena. Usar material permitido; no calcar, importar, transformar ni reutilizar píxeles de la referencia en el dibujo de estudio. Si falta la referencia, marcar lo no observado.
