@@ -4,7 +4,7 @@
 
 [Meta 4/4, método, pruebas y evidencias por zona](PLAN_DESPIECE_MINUCIOSO_CUENCO.md#objetivo-de-calidad-44-por-detalle-aplicable).
 
-**Corte: 7 de diciembre de 2026.** Revisión del estudio respecto al original, no estado editorial del libro. Las notas son mi evaluación de la evidencia disponible, no calificaciones tuyas ni una medición automática. «Ensayado» indica que hay una prueba guardada, no que la haya integrado o dado por buena.
+**Corte: 9 de diciembre de 2026.** Revisión del estudio respecto al original, no estado editorial del libro. Las notas son mi evaluación de la evidencia disponible, no calificaciones tuyas ni una medición automática. «Ensayado» indica que hay una prueba guardada, no que la haya integrado o dado por buena.
 
 | Nivel | Qué significa | Detalles |
 |---|---|---:|
@@ -22,6 +22,14 @@
 [Mapa de recortes comparados](MAPA_MICROESCENA_COMPARADO.jpg) · [Plan de despiece completo](PLAN_DESPIECE_MINUCIOSO_CUENCO.md)
 
 ## Última evolución del dibujo
+
+**F8 · Canto de la suela y sombra de contacto.** En el original, el canto tiene caras y una sombra corta que se interrumpe al encontrarse con el tejido. En el montaje se funde con una banda gris continua. Probé una sombra muy localizada: 962 píxeles cambian, todos dentro de una franja de hasta 7 px por debajo del canto trazado. Aumenta el asiento en recorte, pero a tamaño de escena apenas cambia. No se integra ni sube nota. Para volver a F8 habrá que separar cara del canto y contacto, no añadir más negro.
+
+[![Original, montaje y prueba de suela](PIE_SUELA_CONTACTO_COMPARATIVA.jpg)](PIE_SUELA_CONTACTO_COMPARATIVA.jpg) · [Código](prueba_suela_contacto.py)
+
+**Siguiente diferencia para aislar · manta:** la cresta alta del original sigue una cadena de hombros bajos y desiguales. En el montaje destaca una punta alta, con una bajada más abrupta. Probar primero a bajar y alargar ese hombro en una copia, sin tocar trama, cuerda ni piedra; comprobar la silueta a tamaño de escena antes del sombreado.
+
+### Cotejo anterior · orientación del pie
 
 **F1 · orientación cotejada, apoyo sin verificar.** El recorte anterior era del dedo pequeño (F5). En el extremo opuesto, el original deja ver una uña y un volumen parcialmente oculto; el montaje reduce esa zona a una punta lisa, sin separación ni apoyo propios bien definidos. No hay correspondencia anatómica inequívoca que permita fijar contorno y sombra del dedo gordo en el montaje. No se pintó ni se subió nota.
 
@@ -84,6 +92,9 @@ Separación de luces y sombras antes de retocar la textura. El valle se lee algo
 [![Original, antes y masa de sombra ajustada](MANTA_M2A_MASAS_COMPARATIVA.jpg)](MANTA_M2A_MASAS_COMPARATIVA.jpg)
 
 ## Estado de trabajo y horarios
+
+**9 dic., hora peninsular.** El pie y la manta pasan por delante de la gravilla, un detalle por tanda. Se guardó la prueba localizada de suela; siguiente, la cresta alta de la manta. El seguimiento está previsto cada hora a partir del 10 dic., 00:00 (hora peninsular).
+
 
 **7 dic., tanda de las 00:10 (Madrid).** Cotejo de orientación completado. **En pausa para pintar F1:** primero hay que fijar su silueta y su área de apoyo por separado, sin las máscaras antiguas. Gravilla y otros dedos en cola. Sin otra tanda programada en este bloque.
 
@@ -199,7 +210,7 @@ En las fichas de abajo, «comparativa» señala la mejor evidencia disponible, n
 | F5 | Dedo pequeño: visibilidad y apoyo | 1/4 | [ensayado](PLAN_CINCO_DEDOS.md) | Separarlo del vecino con un contacto pequeño y una uña discreta. | [Comparativa](CINCO_DEDOS_COMPARATIVA.jpg). No se distingue bien del vecino. La prueba no cambia el punto de partida.  [Nueva prueba](DEDOS_PLANOS_DISTALES_COMPARATIVA.jpg): La uña discreta no arregla por sí sola el solape. [Ensayo F5 corregido](DEDO_GORDO_FORMA_APOYO_COMPARATIVA.jpg): sigue sin asentarse bien. |
 | F6 | Empeine: piel y textura fina | 2/4 | [ensayado](PLAN_CIERRE_CUERDA_Y_PIE.md) | Quitar el rayado sin aplanar la piel ni extender la sombra del pie. | [Comparativa](CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg). Se atenúa el rayado sin sombrear todo el empeine. El granulado se revisará en su escala. |
 | F7 | Tiras: arco, cruce, costura y cuero | 1/4 | [observado](PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Corregir recorrido y anchos antes del desgaste. | [Comparativa](TIRAS_DIMENSION_COMPARATIVA.jpg). Pruebas de proporciones registradas; no hay un cruce y una costura aceptados en conjunto. |
-| F8 | Suela: perfil, canto, costura y apoyo | 1/4 | [observado](PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Separar los planos y comprobar que apoyan antes de marcar costura. | [Comparativa](PIE_SANDALIA_ESTUDIO.jpg). Hay un canto de trabajo; falta un control separado de sus planos, costura y apoyo. |
+| F8 | Suela: perfil, canto, costura y apoyo | 1/4 | [observado](PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Separar los planos y comprobar que apoyan antes de marcar costura. | [Comparativa](PIE_SANDALIA_ESTUDIO.jpg). Hay un canto de trabajo. [Prueba de contacto](PIE_SUELA_CONTACTO_COMPARATIVA.jpg): el apoyo apenas cambia a escala final; separar planos antes de insistir con el sombreado. |
 | F9 | Talón: forma y hueco | 1/4 | [observado](PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Distinguir el giro del talón de la forma de la correa. | [Comparativa](CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg). No hay una corrección independiente del talón aceptada. |
 | F10 | Lazo del tobillo | 1/4 | [observado](PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Aclarar solapes y largos desiguales sin duplicar curvas. | [Comparativa](TIRAS_COMPARATIVA.jpg). Solo observación de referencia y controles de cuero; el lazo aún no tiene selección. |
 | F11 | Tobillo y pierna: sombra y borde alto | 2/4 | [ensayado](PLAN_CIERRE_CUERDA_Y_PIE.md) | Mantener sombra leve de volumen sin oscurecer toda la pierna. | [Comparativa](PIERNA_SOMBRA_COMPARATIVA.jpg). Se conserva el criterio de sombra leve y continua, no una sombra extendida a toda la piel. |
