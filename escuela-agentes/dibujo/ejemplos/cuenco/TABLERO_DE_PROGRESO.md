@@ -4,7 +4,7 @@
 
 [Meta 4/4, método, pruebas y evidencias por zona](PLAN_DESPIECE_MINUCIOSO_CUENCO.md#objetivo-de-calidad-44-por-detalle-aplicable).
 
-**Corte: 9 de diciembre de 2026.** Revisión del estudio respecto al original, no estado editorial del libro. Las notas son mi evaluación de la evidencia disponible, no calificaciones tuyas ni una medición automática. «Ensayado» indica que hay una prueba guardada, no que la haya integrado o dado por buena.
+**Corte: 10 de diciembre de 2026.** Revisión del estudio respecto al original, no estado editorial del libro. Las notas son mi evaluación de la evidencia disponible, no calificaciones tuyas ni una medición automática. «Ensayado» indica que hay una prueba guardada, no que la haya integrado o dado por buena.
 
 | Nivel | Qué significa | Detalles |
 |---|---|---:|
@@ -23,11 +23,17 @@
 
 ## Última evolución del dibujo
 
+**M1a · Cresta alta de la manta.** En el montaje, la punta aislada y su caída abrupta atraen la mirada. Deformé únicamente la capa de la manta: bajé la punta y levanté el hombro contiguo para unirlos. Una primera variante dejaba una muesca; la segunda suaviza esa unión y el cambio se ve también en la escena entera. Se modificaron 12.356 píxeles visibles dentro del perímetro de prueba, sin cambiar el resto. Aún faltan la sucesión de pliegues y la separación de sus caras por luz; se conserva como candidato de silueta, **sin integrar ni subir nota**.
+
+[![Original, montaje y candidato de la cresta](MANTA_CRESTA_PERFIL_COMPARATIVA.jpg)](MANTA_CRESTA_PERFIL_COMPARATIVA.jpg) · [Código de la prueba](prueba_manta_cresta_perfil.py)
+
+### Prueba anterior · apoyo de la suela
+
 **F8 · Canto de la suela y sombra de contacto.** En el original, el canto tiene caras y una sombra corta que se interrumpe al encontrarse con el tejido. En el montaje se funde con una banda gris continua. Probé una sombra muy localizada: 962 píxeles cambian, todos dentro de una franja de hasta 7 px por debajo del canto trazado. Aumenta el asiento en recorte, pero a tamaño de escena apenas cambia. No se integra ni sube nota. Para volver a F8 habrá que separar cara del canto y contacto, no añadir más negro.
 
 [![Original, montaje y prueba de suela](PIE_SUELA_CONTACTO_COMPARATIVA.jpg)](PIE_SUELA_CONTACTO_COMPARATIVA.jpg) · [Código](prueba_suela_contacto.py)
 
-**Siguiente diferencia para aislar · manta:** la cresta alta del original sigue una cadena de hombros bajos y desiguales. En el montaje destaca una punta alta, con una bajada más abrupta. Probar primero a bajar y alargar ese hombro en una copia, sin tocar trama, cuerda ni piedra; comprobar la silueta a tamaño de escena antes del sombreado.
+**Siguiente diferencia para aislar · pie (F7):** la tira delantera del montaje parece una banda plana que termina en la suela; en el original su ancho cambia al pasar por el empeine y tiene una cara lateral visible. Aislar el cruce y modelar ese giro sin intervenir los dedos.
 
 ### Cotejo anterior · orientación del pie
 
@@ -92,6 +98,8 @@ Separación de luces y sombras antes de retocar la textura. El valle se lee algo
 [![Original, antes y masa de sombra ajustada](MANTA_M2A_MASAS_COMPARATIVA.jpg)](MANTA_M2A_MASAS_COMPARATIVA.jpg)
 
 ## Estado de trabajo y horarios
+
+**10 dic., tanda de las 00:00 (hora peninsular).** Cresta alta de la manta cotejada y guardada como candidato. Siguiente: giro de la tira delantera (F7); la gravilla sigue en cola.
 
 **9 dic., hora peninsular.** El pie y la manta pasan por delante de la gravilla, un detalle por tanda. Se guardó la prueba localizada de suela; siguiente, la cresta alta de la manta. El seguimiento está previsto cada hora a partir del 10 dic., 00:00 (hora peninsular).
 
@@ -179,7 +187,7 @@ En las fichas de abajo, «comparativa» señala la mejor evidencia disponible, n
 
 | ID | Detalle | Nota | Estado | Qué falta o qué conservar | Comparativa y selección |
 |---|---|---:|---|---|---|
-| M1a | Perfil alto y sucesión de puntas | 1/4 | [ensayado](PLAN_MANTA_PUNTAS_Y_GRANO.md) | Rehacer hombros desiguales; la punta sola no reproduce la cadena. | [Comparativa](MANTA_PUNTAS_GRANO_COMPARATIVA.jpg). La punta se conserva como estudio artístico. No equivale al perfil original de crestas encadenadas. |
+| M1a | Perfil alto y sucesión de puntas | 1/4 | [ensayado](PLAN_MANTA_PUNTAS_Y_GRANO.md) | Rehacer hombros desiguales; la punta sola no reproduce la cadena. | [Comparativa](MANTA_PUNTAS_GRANO_COMPARATIVA.jpg). La punta se conserva como estudio artístico. No equivale al perfil original de crestas encadenadas. [Candidato de silueta](MANTA_CRESTA_PERFIL_COMPARATIVA.jpg): punta más baja y hombro continuo; faltan planos y pliegues. |
 | M1b | Pliegue bajo la cuerda | 1/4 | [ensayado](PLAN_PLIEGUE_BAJO_CUERDA.md) | Dar continuidad y estrechar el giro; verificar los dos lados de la cuerda. | [Comparativa](MANTA_PLIEGUE_BAJO_CUERDA_COMPARATIVA.jpg). Continuidad bajo la cuerda ensayada; falta estrechar el giro y marcar la caída. |
 | M1c | Trama alta: giro y grano | 2/4 | [ensayado](PLAN_MATERIA_CUENCO_Y_MANTA.md) | Separar hilo y pelo fino; girar y comprimir los cruces con cada cara. | [Comparativa](MANTA_Y_CUENCO_MATERIA_SEPIA_COMPARATIVA.jpg). La prueba anterior conserva la zona baja. [Último ensayo de trama alta](MANTA_TRAMA_ALTA_GIRO_COMPARATIVA.jpg): giro visible, fibras todavía demasiado uniformes. |
 | M2a | Lomo delantero y valle | 2/4 | [ensayado](PLAN_PLIEGUES_CENTRO.md) | Bajar el brillo sin perder el volumen; conservar la textura baja. | [Comparativa](MANTA_PLIEGUES_CENTRO_COMPARATIVA.jpg). Conservar la lectura del relieve como prueba. [Masas antes que trama](MANTA_M2A_MASAS_COMPARATIVA.jpg): el valle gana definición, pero sin cambio de nota. |
