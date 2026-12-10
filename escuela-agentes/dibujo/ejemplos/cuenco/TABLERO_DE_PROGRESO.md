@@ -23,7 +23,21 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 10 dic., tanda 22:00 Madrid · Sombra lateral de F5 · 5 cotejos desde la última entrega.
+**Último cotejo para el SVG:** 10 dic., tanda 22:30 Madrid · Gradiente largo de F5 · 10 cotejos desde la última entrega.
+
+**F5 · Dónde empieza el giro, no solo cuánto se oscurece.** En el original la luz se pierde a lo largo del lateral, no al llegar a la punta. Probé una subida más larga de la media tinta con el contorno, el apoyo y la uña fijos. Las alternativas 6–9 parten del mismo pie sin sombra nueva; la 10 conserva la transición de borde de la prueba 5 y sustituye solo el interior. El original interviene únicamente en el cotejo.
+
+| Cotejo interno | Qué se prueba | Resultado |
+| --- | --- | --- |
+| 6 | Plano largo de pendiente regular (824 píxeles modificados) | El centro gira, pero aparece un ribete en el contacto. Descartado. |
+| 7 | Cambiar a una pendiente oblicua y acentuar la base (849 píxeles) | La pendiente se acerca al original, pero el ribete persiste. Descartado. |
+| 8 | Concentrar la transición hacia el lateral (773 píxeles) | Recorta el plano en vez de dejarlo perderse. Descartado. |
+| 9 | Dar algo de luz difusa a la cara superior (1.110 píxeles) | Se separan mejor las caras, pero el brillo del borde vuelve a delatar la máscara. Descartado. |
+| 10 | Mantener el tono anterior junto al borde y extender solo la pendiente interior (1.036 píxeles) | Menos ribete y giro más largo en recorte. A escala del pie la piel todavía se lee lisa. Capa de estudio. |
+
+[Original, variantes, cotejo al 50 % y conjunto](PIE_F5_PLANO_LARGO_COTEJO_INTERNO.jpg) · [Script](estudio_plano_largo_f5.py) · [Capa 10](PIE_F5_PLANO_LARGO_CAPA.png) en (1006, 345), **sustituye**, no se superpone a, la sombra 5. No se actualizó el máster, ni la nota, ni se envió un nuevo comparativo. **Siguiente:** probar una trama corta orientada al giro solo en las medias tintas, con tono medio constante; descartar si lee como suciedad o no es visible a escala de pie.
+
+### Prueba anterior · sombra lateral de F5
 
 **F5 · Dar volumen sin oscurecer toda la piel.** Tras enviar la selección de la uña a las 21:31 Madrid (prueba 35 en `00b48d2`), empieza un ciclo nuevo. Trabajé solo la sombra propia de la cara lateral del dedo pequeño. La primera máscara protegía tanto la zona de apoyo que dejaba una franja clara de piel. Comparé esa franja con el original al 50 % antes de afinar el límite; no se usó la referencia para pintar.
 
