@@ -23,11 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 10 dic., tanda de las 11:00 · Curvas y apoyo cotejados por superposición · Sigue en boceto.
+**Último cotejo para el SVG:** 10 dic., después de las 11:00 · Boceto de pie y sandalia completos para corregir el apoyo · Sigue en boceto.
+
+**Pie · Cotejo de forma en el conjunto.** Superpuse el boceto de pie, tobillo, suela y ejes de correas de la copia sobre el original. Hice coincidir dos anclas aproximadas de la suela con un giro y escala uniformes (sin deformación local) y luego observé el desajuste restante. Las puntas centrales de la copia quedaban visualmente más bajas tras ese registro y la correa delantera no seguía el mismo recorrido. Por eso el pie seguía pareciendo abultado aunque las uñas hubieran mejorado. Reajusté el remate de las puntas centrales y del pequeño contra el apoyo, sin cambiar raíces, uñas, correas o sombras. El cambio en la escena entera sigue siendo pequeño. La curva de la correa y la subida al tobillo aún se apartan de la referencia; no se corrigen oscureciendo los dedos.
+
+[Superposición del boceto completo](PIE_BOCETO_COMPLETO_COTEJO.jpg) · [Código del cotejo](cotejo_pie_completo.py) · [Antes, ajuste aplicado y referencia](PIE_DEDOS_APLICADOS_COMPARATIVA.jpg). En la hoja completa, las anclas de registro están marcadas en la suela. Los ejes de las correas son guías visuales, no límites exactos. La alineación es aproximada por la diferencia entre las dos sandalias. **Es un candidato, no se integra en el máster ni sube nota.** La [capa anterior](https://github.com/vsalesa/books/blob/55eb9f6150638fb208b8b8ea559fe1dbcfec7948/escuela-agentes/dibujo/ejemplos/cuenco/PIE_DEDOS_CORRECCION_CAPA.png) reconstruye el panel de control si se pasa como tercer argumento.
+
+**Siguiente comprobación:** separar el ancho del dedo del tramo realmente expuesto delante de la correa. Cotejar con el pie entero antes de volver a estrechar una punta.
+
+### Prueba anterior · curvatura en el recorte
 
 **F2–F5 · Curvatura antes que grosor.** Primero superpuse el trazado sobre el original en el mismo recorte y estudié el giro de cada separación. Bajar solo el apoyo del cuarto dedo cambió 193 píxeles de la capa y casi no se veía al reducir; queda descartado como solución por sí solo. En la variante siguiente rehice las curvas por tramos, corté su fuerza donde el borde se pierde sobre el empeine y revisé el giro inferior del cuarto dedo. El cuello del pequeño queda más recogido y el apoyo del cuarto baja levemente, sin tocar su uña. La placa del dedo gordo se conserva. No se aplicó una reducción uniforme.
 
-[Superposición de control, abajo a la derecha](PIE_BOCETO_CINCO_DEDOS_COMPARATIVA.jpg) · [Antes, variante aplicada y original, en recorte y escena](PIE_DEDOS_APLICADOS_COMPARATIVA.jpg) · [Capa aplicable](PIE_DEDOS_CORRECCION_CAPA.png) · [Script](aplicar_boceto_dedos.py). El original y el candidato comparten marco aproximado; la sandalia difiere y no se da por exacta la alineación. Las curvas se distinguen mejor al ampliar pero algunas puntas todavía parecen anchas en el conjunto. **Se guarda como candidato, sin aprobar ni pasar a sombras.** Para el panel anterior usar como tercer argumento la [capa de la tanda previa](https://github.com/vsalesa/books/blob/dac89f3149710ba280c23bb77285ea189d880eb8/escuela-agentes/dibujo/ejemplos/cuenco/PIE_DEDOS_CORRECCION_CAPA.png).
+[Superposición de esta pasada](https://github.com/vsalesa/books/blob/55eb9f6150638fb208b8b8ea559fe1dbcfec7948/escuela-agentes/dibujo/ejemplos/cuenco/PIE_BOCETO_CINCO_DEDOS_COMPARATIVA.jpg) · [Antes y variante aplicada](https://github.com/vsalesa/books/blob/55eb9f6150638fb208b8b8ea559fe1dbcfec7948/escuela-agentes/dibujo/ejemplos/cuenco/PIE_DEDOS_APLICADOS_COMPARATIVA.jpg). El original y el candidato comparten marco aproximado; la sandalia difiere y no se da por exacta la alineación. Las curvas se distinguen mejor al ampliar pero algunas puntas todavía parecen anchas en el conjunto. **Se guarda como candidato, sin aprobar ni pasar a sombras.** Para el panel anterior usar como tercer argumento la [capa de la tanda previa](https://github.com/vsalesa/books/blob/dac89f3149710ba280c23bb77285ea189d880eb8/escuela-agentes/dibujo/ejemplos/cuenco/PIE_DEDOS_CORRECCION_CAPA.png).
 
 **Siguiente:** separar ancho del cuerpo y ancho de punta en cortes perpendiculares, empezando por cuarto y pequeño, para corregir abultamientos sin acortar.
 
@@ -261,6 +269,8 @@ Separación de luces y sombras antes de retocar la textura. El valle se lee algo
 [![Original, antes y masa de sombra ajustada](MANTA_M2A_MASAS_COMPARATIVA.jpg)](MANTA_M2A_MASAS_COMPARATIVA.jpg)
 
 ## Estado de trabajo y horarios
+
+**10 dic., tras la tanda de las 11:00 peninsular.** Superposición del pie y la sandalia completos; ajuste de apoyo aplicado a la copia. Sin sombras ni cambio de nota.
 
 **10 dic., tanda de las 11:00 peninsular.** Superposición de curvas y apoyo antes y después; mejora local, puntas todavía anchas en conjunto. Sin sombras ni cambio de nota.
 
