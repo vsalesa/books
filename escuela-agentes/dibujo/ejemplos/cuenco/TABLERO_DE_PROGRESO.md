@@ -23,7 +23,20 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 10 dic., tanda 21:00 Madrid · Curva del dedo pequeño (F5) · 31 cotejos del ciclo nuevo.
+**Último cotejo para el SVG:** 10 dic., tanda 21:30 Madrid · Uña del dedo pequeño (F5) · 35 cotejos en el ciclo.
+
+**F5 · De un aro a una superficie.** En el original la uña se distingue por una cara clara y un borde más oscuro en un lado. En la copia dominaba el contorno cerrado. Probé atenuarlo sin mover el pie y reconstruir la superficie con los valores de la piel de la copia. No se usaron píxeles de la referencia para pintar.
+
+| Cotejo interno | Qué se prueba | Resultado |
+| --- | --- | --- |
+| 32 | Atenuar el contorno existente (139 píxeles modificados) | Se debilita el aro pero se pierde lectura de uña. Descartado. |
+| 33 | Añadir una placa clara suave (187 píxeles) | Da volumen, pero se lee como mancha redonda. Descartado. |
+| 34 | Placa más clara y borde corto en el extremo (187 píxeles) | Se lee como uña, pero la luz parece una mancha blanca demasiado uniforme. Descartado. |
+| 35 | Luz más contenida y canto parcial hacia el lateral (194 píxeles) | El centro se lee como superficie y no como hueco. La diferencia se distingue en recorte y a escala de pie. Seleccionada como mejora local, no como aprobación del pie completo. |
+
+[Selección: original, antes y 35](PIE_F5_UNA_SELECCION.jpg) · [Cuatro variantes, superposición al 50 % y conjunto](PIE_F5_UNA_COTEJO_INTERNO.jpg) · [Script](estudio_una_f5.py) · [Capa 35](PIE_F5_UNA_CAPA.png) en (1003, 370), sobre la curva de F5. Sin cambio de puntuación ni en el máster. **Siguiente:** comprobar el tono del lateral de F5 en el contexto de la sandalia, protegiendo la uña y la zona de apoyo.
+
+### Prueba anterior · curva exterior de F5
 
 **F5 · Diferenciar la pendiente hacia la correa de la superficie de apoyo.** En el cotejo con cuadrícula, la copia sube hacia la correa antes que el original. Alargar el dedo hacia abajo no sustituye esa curva lateral. Mantengo el hueco F4–F5, la uña, la correa y la costura, y ensayo solo el perfil exterior. La alineación es aproximada y la referencia no entra en el dibujo.
 
