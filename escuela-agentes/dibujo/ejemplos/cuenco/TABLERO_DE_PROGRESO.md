@@ -23,7 +23,15 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 10 dic., 13:00 Madrid · Borde visible de la uña F2 trasladado a la copia · Boceto.
+**Último cotejo para el SVG:** 10 dic., después de las 13:00 Madrid · Primera prueba de luz, sombra y gradiente F1 · Capa de estudio.
+
+**F1 · ¿Grosor de forma o de luz?** En el dedo gordo del original, la cara iluminada gira hacia una media sombra; la oscuridad más concentrada queda cerca de la unión con el dedo vecino y el apoyo. La copia tenía una cara casi uniforme. Primero bloqueé luz, sombra propia y contacto en una copia. El primer suavizado dejaba una orla clara alrededor de la mancha; lo descarté. En su lugar dibujé una transición más ancha sobre la cara y un acento corto en la unión. No cambié la silueta, ni el trazo de la uña ni los dedos vecinos. La máscara solo modifica 274 píxeles internos; el montaje no cambia.
+
+[Original, antes, masas, gradiente y original al 50 % encima de la prueba](PIE_F1_VALORES_COTEJO.jpg) · [Capa tonal](PIE_F1_VALORES_CAPA.png) · [Script reproducible](estudio_valores_f1.py). El original se usa solo en la hoja de cotejo, con escala uniforme y un pequeño ajuste de posición local alrededor de la uña. No se transfieren sus píxeles a la capa. Al ampliar, el lateral gana giro sin afinar el contorno. En la escena completa el efecto sigue siendo pequeño, así que **no se sube nota ni se toca el máster**. Capa de 32 × 31 px en (894, 339) sobre la copia del boceto.
+
+**Siguiente comprobación:** separar el acento de contacto entre F1 y F2 de la sombra propia de F2; no repetir la misma curva de gradiente en todos los dedos. Validar en tres escalas y con superposición.
+
+### Prueba anterior · borde de la uña F2
 
 **F2 · La forma de la uña, no un óvalo más pequeño.** Amplié el segundo dedo a partir del gordo, identificable por los dos solapes visibles. En el mismo recorte con escala uniforme, ambos anchos proyectados de uña guardan una proporción parecida respecto a su dedo (alrededor de tres cuartos; estimación visual, no medición anatómica). La diferencia más clara es el perfil: la copia cerraba el contorno con un arco redondo parecido al de las otras uñas; en el original destaca un borde distal oblicuo y se pierde el límite hacia la falange. Redibujé ese canto y dejé solo un indicio tenue atrás para que la uña no desapareciera. El tamaño del dedo, su silueta y sus pliegues no se alteraron.
 
