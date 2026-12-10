@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 10 dic., tanda 14:30 Madrid · Gradiente lateral de F1 · 10/10 cotejos internos.
+**Último cotejo para el SVG:** 10 dic., después de las 14:45 Madrid · Grano y plano de uña de F1 · 3/10 cotejos del ciclo nuevo.
+
+**F1 · Dos detalles que faltan: grano en la sombra y una uña que no sea una raya.** A las 14:45 Víctor pidió y recibió el cotejo 10 de la tanda anterior. Nuevo ciclo de entrega desde 7b7cf6ad. Las variantes de abajo se probaron por separado sobre la copia «Sombra sin ribete», sin cambiar la inclinación ni aplicar a la vez grano y uña.
+
+| Cotejo interno | Qué se prueba | Resultado |
+| --- | --- | --- |
+| 1 de 10 | Grano fino relativamente uniforme, solo en sombra (151 píxeles) | Da textura pero se lee como punteado en el recorte. Descartado. |
+| 2 de 10 | Grano agrupado a dos escalas, con caída hacia la media tinta (158 píxeles) | Más orgánico; aún no recupera la distribución de la referencia. Método prometedor, no integrar. |
+| 3 de 10 | Plano claro estrecho y transición distal leve sin remarcar el contorno (176 píxeles) | La uña sigue demasiado dependiente del trazo antiguo. Antes de subir contraste, revisar escorzo, ancho y continuidad del canto. No integrar. |
+
+[Pruebas internas: original, recorte, superposición al 50 % y conjunto](PIE_F1_MICRODETALLE_COTEJO_INTERNO.jpg) · [Script](estudio_microdetalle_f1.py). Sin cambio de máster ni puntuación; estos acabados no corrigen el apoyo. **Siguiente:** comprobar la inclinación con anclas ajenas al dedo y volver a localizar las microformas sobre la silueta que se confirme.
+
+### Prueba anterior · gradiente lateral F1
 
 **F1 · La sombra debe llegar al borde sin convertirlo en una línea.** Cuatro pruebas separadas sobre el apoyo del cotejo 3, con la geometría bloqueada. El original se superpone al 50 % para el diagnóstico (alineación local aproximada a escala uniforme), no para pintar.
 

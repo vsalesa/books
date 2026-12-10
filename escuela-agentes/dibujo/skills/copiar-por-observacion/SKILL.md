@@ -80,6 +80,8 @@ En una práctica se descubre y prueba una regla. En un encargo nuevo se cargan d
 
 **Usa el [bucle de revisión visual](BUCLE_REVISION_VISUAL.md)** para ordenar las variables de cada zona, elegir una sola causa y verificar el resultado antes de seguir.
 
+Para reproducir detalles finos o combinar fuentes, aplica [microdetalle verificable y referencias complementarias](BUCLE_REVISION_VISUAL.md#microdetalle-verificable-y-referencias-complementarias).
+
 **Control de cobertura obligatorio:** antes de dar por revisada la escena, aplica el [control de cobertura visual](CONTROL_COBERTURA.md). Inventaría cada zona visible y verifica por separado las distintas caras de cada material, incluso si el usuario no las señaló.
 
 **Cierra también un [plan previo de técnicas](PLAN_TECNICAS.md).** Deja explícitas las secciones de skill que se traen, por qué aplican, el orden por capas, qué se descarta y la prueba visible de cada una. Si falta un conocimiento esencial, recupéralo antes de pintar; si no aplica, indícalo.

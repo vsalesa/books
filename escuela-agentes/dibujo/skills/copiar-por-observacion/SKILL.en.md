@@ -21,6 +21,8 @@ A practice discovers and tests a rule. On a new commission, load the rules relev
 
 **Use the [drawing review loop](BUCLE_REVISION_VISUAL.md#english-summary)** to order the variables per zone, test one cause at a time, and check regressions.
 
+For close replication or combining sources, apply [verifiable micro-detail and complementary references](BUCLE_REVISION_VISUAL.md#verifiable-micro-detail-and-complementary-references).
+
 **Mandatory coverage gate:** Use the [visual coverage gate](CONTROL_COBERTURA.md) before calling a scene reviewed. Inventory every visible zone and assess different faces of a material separately, including zones the user never mentioned.
 
 **Close a [technique pull plan](PLAN_TECNICAS.md#english-template) before painting.** Record the skill sections and evidence to bring in, application order, frozen layers, omitted methods and one acceptance check per risk.
