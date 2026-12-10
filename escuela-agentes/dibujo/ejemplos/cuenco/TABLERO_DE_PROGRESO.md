@@ -23,11 +23,18 @@
 
 ## Última evolución del dibujo
 
+**F5 · Apoyo del dedo pequeño en la plantilla.** En el original el dedo se apoya en una sombra corta pegada al borde; en el montaje acaba en un reborde claro y esa franja parece parte del propio dedo. Tracé el borde de nuevo sobre el recorte identificado por Víctor, sin cargar las máscaras antiguas. Probé una sombra corta solo en el cuero, sin alterar dedos, costura ni suela. Cambiaron 193 píxeles visibles dentro del perímetro. Se percibe la sombra en detalle, pero no elimina el reborde claro ni mejora la lectura del pie a tamaño de escena. **No se integra ni sube nota.** La diferencia que queda es la transición del plano inferior del dedo, no la intensidad de la sombra sobre el cuero.
+
+[![Original, montaje de control y prueba del apoyo del dedo pequeño](PIE_DEDO_PEQUENO_CONTACTO_COMPARATIVA.jpg)](PIE_DEDO_PEQUENO_CONTACTO_COMPARATIVA.jpg) · [Código de la prueba](prueba_contacto_f5.py)
+
+**Siguiente diferencia para aislar · manta (M1b):** ubicar el lomo de tela que cruza por detrás del cordel; cotejar si las dos caras se leen con una luz ancha sobre el lomo, sin volver a oscurecer el valle ni tocar la cuerda.
+
+### Prueba anterior · valle bajo la cuerda
+
 **M1b · Valle de la manta bajo la cuerda.** En el original, a la derecha del lomo de tela, la depresión se estrecha al cruzar el cordel y se abre al otro lado; el montaje no conecta bien la sombra de ambas caras. En una copia apliqué solo una veladura asimétrica de ancho variable, siguiendo el eje del valle en lugar del arco del cordel. Cambiaron 7.426 píxeles visibles dentro del perímetro trazado; alfa, capas vecinas y cuerda intactos. Se lee mejor la caída en el recorte, pero aún parece una mancha sin el lomo que la justifica. La diferencia no basta en la escena entera. **No se integra ni sube nota.** La siguiente prueba de M1b debe partir de la colocación del lomo, no de seguir oscureciendo el valle.
 
 [![Original, montaje de control y prueba del valle](MANTA_VALLE_BAJO_CUERDA_COMPARATIVA.jpg)](MANTA_VALLE_BAJO_CUERDA_COMPARATIVA.jpg) · [Código de la prueba](prueba_valle_bajo_cuerda.py)
 
-**Siguiente diferencia para aislar · pie (F5):** comprobar el contacto del dedo pequeño confirmado con la plantilla; comparar el borde antes de tocar uñas, proporciones o los demás dedos. Si no corresponde con claridad, aislar el anclaje delantero de la tira, no reutilizar las máscaras antiguas.
 
 ### Prueba anterior · giro de la tira
 
@@ -112,6 +119,8 @@ Separación de luces y sombras antes de retocar la textura. El valle se lee algo
 [![Original, antes y masa de sombra ajustada](MANTA_M2A_MASAS_COMPARATIVA.jpg)](MANTA_M2A_MASAS_COMPARATIVA.jpg)
 
 ## Estado de trabajo y horarios
+
+**10 dic., tanda de las 03:00 (hora peninsular).** Contacto del dedo pequeño cotejado y guardado, sin integrar ni cambiar nota. Siguiente: luz del lomo de la manta bajo el cordel (M1b).
 
 **10 dic., tanda de las 02:00 (hora peninsular).** Valle de la manta cotejado y guardado, sin integrar ni cambiar nota. Siguiente: contacto del dedo pequeño con la plantilla (F5).
 
@@ -233,7 +242,7 @@ En las fichas de abajo, «comparativa» señala la mejor evidencia disponible, n
 | F2 | Segundo dedo: punta, unión, uña | 1/4 | [ensayado en pareja](DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg) | Ajustar el plano distal y fundir el giro hacia el tercer dedo sin un borde duro. | [Comparativa](DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg). Sin promoción. La diferencia de altura no se sostiene sin resolver la unión con el tercero.  [Nueva prueba](DEDOS_PLANOS_DISTALES_COMPARATIVA.jpg): El plano más corto sigue sin integrarse con F3. |
 | F3 | Tercer dedo: eje, pliegue, uña | 1/4 | [ensayado](PLAN_CINCO_DEDOS.md) | Conservar el eje oblicuo y dar a la uña un borde parcial y blando. | [Comparativa](CINCO_DEDOS_COMPARATIVA.jpg). Uña y eje más distinguibles en el recorte, sin aprobación del acabado. |
 | F4 | Cuarto dedo: proporción, unión, uña | 1/4 | [ensayado](PLAN_CINCO_DEDOS.md) | Acortar y estrechar frente al tercero sin ennegrecer el contacto. | [Comparativa](CINCO_DEDOS_COMPARATIVA.jpg). Sin variante aceptada; la parte anterior sigue lisa y poco diferenciada del tercero. |
-| F5 | Dedo pequeño: visibilidad y apoyo | 1/4 | [ensayado](PLAN_CINCO_DEDOS.md) | Separarlo del vecino con un contacto pequeño y una uña discreta. | [Comparativa](CINCO_DEDOS_COMPARATIVA.jpg). No se distingue bien del vecino. La prueba no cambia el punto de partida.  [Nueva prueba](DEDOS_PLANOS_DISTALES_COMPARATIVA.jpg): La uña discreta no arregla por sí sola el solape. [Ensayo F5 corregido](DEDO_GORDO_FORMA_APOYO_COMPARATIVA.jpg): sigue sin asentarse bien. |
+| F5 | Dedo pequeño: visibilidad y apoyo | 1/4 | [ensayado](PLAN_CINCO_DEDOS.md) | Separarlo del vecino con un contacto pequeño y una uña discreta. | [Comparativa](CINCO_DEDOS_COMPARATIVA.jpg). No se distingue bien del vecino. La prueba no cambia el punto de partida.  [Nueva prueba](DEDOS_PLANOS_DISTALES_COMPARATIVA.jpg): La uña discreta no arregla por sí sola el solape. [Ensayo F5 corregido](DEDO_GORDO_FORMA_APOYO_COMPARATIVA.jpg): sigue sin asentarse bien. [Prueba de contacto F5](PIE_DEDO_PEQUENO_CONTACTO_COMPARATIVA.jpg): el reborde claro sigue presente. |
 | F6 | Empeine: piel y textura fina | 2/4 | [ensayado](PLAN_CIERRE_CUERDA_Y_PIE.md) | Quitar el rayado sin aplanar la piel ni extender la sombra del pie. | [Comparativa](CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg). Se atenúa el rayado sin sombrear todo el empeine. El granulado se revisará en su escala. |
 | F7 | Tiras: arco, cruce, costura y cuero | 1/4 | [observado](PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Corregir recorrido y anchos antes del desgaste. | [Comparativa](TIRAS_DIMENSION_COMPARATIVA.jpg). Pruebas de proporciones registradas; no hay un cruce y una costura aceptados en conjunto. [Prueba del ancho en el giro](PIE_TIRA_EMPEINE_COMPARATIVA.jpg): el canto cambia, pero no recupera los planos del cuero. |
 | F8 | Suela: perfil, canto, costura y apoyo | 1/4 | [observado](PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Separar los planos y comprobar que apoyan antes de marcar costura. | [Comparativa](PIE_SANDALIA_ESTUDIO.jpg). Hay un canto de trabajo. [Prueba de contacto](PIE_SUELA_CONTACTO_COMPARATIVA.jpg): el apoyo apenas cambia a escala final; separar planos antes de insistir con el sombreado. |
