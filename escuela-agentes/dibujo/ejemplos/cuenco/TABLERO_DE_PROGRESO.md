@@ -23,11 +23,18 @@
 
 ## Última evolución del dibujo
 
+**M1b · Valle de la manta bajo la cuerda.** En el original, a la derecha del lomo de tela, la depresión se estrecha al cruzar el cordel y se abre al otro lado; el montaje no conecta bien la sombra de ambas caras. En una copia apliqué solo una veladura asimétrica de ancho variable, siguiendo el eje del valle en lugar del arco del cordel. Cambiaron 7.426 píxeles visibles dentro del perímetro trazado; alfa, capas vecinas y cuerda intactos. Se lee mejor la caída en el recorte, pero aún parece una mancha sin el lomo que la justifica. La diferencia no basta en la escena entera. **No se integra ni sube nota.** La siguiente prueba de M1b debe partir de la colocación del lomo, no de seguir oscureciendo el valle.
+
+[![Original, montaje de control y prueba del valle](MANTA_VALLE_BAJO_CUERDA_COMPARATIVA.jpg)](MANTA_VALLE_BAJO_CUERDA_COMPARATIVA.jpg) · [Código de la prueba](prueba_valle_bajo_cuerda.py)
+
+**Siguiente diferencia para aislar · pie (F5):** comprobar el contacto del dedo pequeño confirmado con la plantilla; comparar el borde antes de tocar uñas, proporciones o los demás dedos. Si no corresponde con claridad, aislar el anclaje delantero de la tira, no reutilizar las máscaras antiguas.
+
+### Prueba anterior · giro de la tira
+
 **F7 · Giro de la tira sobre el empeine.** El original conserva una banda ancha cuando la tira gira hacia la suela; en el montaje el giro se estrecha. Probé ensanchar solo el canto interior hasta 10 px, manteniendo fijo el opuesto y sin repintar dedos, suela ni piel fuera de la franja. Verifiqué 1.093 píxeles modificados, todos en el recorte de prueba. En el acercamiento se lee una banda más ancha, pero el giro se vuelve más abrupto y no aparece el quiebro de luz que separa las caras del cuero. A escala completa la diferencia es pequeña. **Prueba no integrada; F7 sigue en 1/4.** Si se retoma F7, fijar dónde acaba el plano superior y empieza el lateral antes de tocar la textura o volver a ensanchar.
 
 [![Original, montaje de control y prueba de la tira](PIE_TIRA_EMPEINE_COMPARATIVA.jpg)](PIE_TIRA_EMPEINE_COMPARATIVA.jpg) · [Código de la prueba](prueba_tira_empeine.py)
 
-**Siguiente diferencia para aislar · manta (M1b):** contrastar el valle a ambos lados de la cuerda. Verificar primero el eje y el ancho en el original; tratar la continuidad del valle sin retocar la cuerda ni añadir trama.
 
 ### Prueba anterior · cresta de la manta
 
@@ -105,6 +112,8 @@ Separación de luces y sombras antes de retocar la textura. El valle se lee algo
 [![Original, antes y masa de sombra ajustada](MANTA_M2A_MASAS_COMPARATIVA.jpg)](MANTA_M2A_MASAS_COMPARATIVA.jpg)
 
 ## Estado de trabajo y horarios
+
+**10 dic., tanda de las 02:00 (hora peninsular).** Valle de la manta cotejado y guardado, sin integrar ni cambiar nota. Siguiente: contacto del dedo pequeño con la plantilla (F5).
 
 **10 dic., tanda de las 01:00 (hora peninsular).** Giro de la tira comparado y guardado, sin integración ni cambio de nota. Siguiente: valle de la manta bajo la cuerda (M1b).
 
@@ -197,7 +206,7 @@ En las fichas de abajo, «comparativa» señala la mejor evidencia disponible, n
 | ID | Detalle | Nota | Estado | Qué falta o qué conservar | Comparativa y selección |
 |---|---|---:|---|---|---|
 | M1a | Perfil alto y sucesión de puntas | 1/4 | [ensayado](PLAN_MANTA_PUNTAS_Y_GRANO.md) | Rehacer hombros desiguales; la punta sola no reproduce la cadena. | [Comparativa](MANTA_PUNTAS_GRANO_COMPARATIVA.jpg). La punta se conserva como estudio artístico. No equivale al perfil original de crestas encadenadas. [Candidato de silueta](MANTA_CRESTA_PERFIL_COMPARATIVA.jpg): punta más baja y hombro continuo; faltan planos y pliegues. |
-| M1b | Pliegue bajo la cuerda | 1/4 | [ensayado](PLAN_PLIEGUE_BAJO_CUERDA.md) | Dar continuidad y estrechar el giro; verificar los dos lados de la cuerda. | [Comparativa](MANTA_PLIEGUE_BAJO_CUERDA_COMPARATIVA.jpg). Continuidad bajo la cuerda ensayada; falta estrechar el giro y marcar la caída. |
+| M1b | Pliegue bajo la cuerda | 1/4 | [ensayado](PLAN_PLIEGUE_BAJO_CUERDA.md) | Dar continuidad y estrechar el giro; verificar los dos lados de la cuerda. | [Comparativa](MANTA_PLIEGUE_BAJO_CUERDA_COMPARATIVA.jpg). Continuidad bajo la cuerda ensayada; falta estrechar el giro y marcar la caída. [Prueba del valle estrechado](MANTA_VALLE_BAJO_CUERDA_COMPARATIVA.jpg): la veladura sola no devuelve todo el relieve. |
 | M1c | Trama alta: giro y grano | 2/4 | [ensayado](PLAN_MATERIA_CUENCO_Y_MANTA.md) | Separar hilo y pelo fino; girar y comprimir los cruces con cada cara. | [Comparativa](MANTA_Y_CUENCO_MATERIA_SEPIA_COMPARATIVA.jpg). La prueba anterior conserva la zona baja. [Último ensayo de trama alta](MANTA_TRAMA_ALTA_GIRO_COMPARATIVA.jpg): giro visible, fibras todavía demasiado uniformes. |
 | M2a | Lomo delantero y valle | 2/4 | [ensayado](PLAN_PLIEGUES_CENTRO.md) | Bajar el brillo sin perder el volumen; conservar la textura baja. | [Comparativa](MANTA_PLIEGUES_CENTRO_COMPARATIVA.jpg). Conservar la lectura del relieve como prueba. [Masas antes que trama](MANTA_M2A_MASAS_COMPARATIVA.jpg): el valle gana definición, pero sin cambio de nota. |
 | M2b | Flecos: raíces en el tejido | 1/4 | [ensayado](PLAN_FLECOS_MANTA.md) | Que algunos hilos del tejido continúen dentro del mechón. | [Comparativa](MANTA_FLECOS_DETALLE_COMPARATIVA.jpg). Se distinguen los cruces, pero no se adoptan: las raíces aún no nacen de la trama. |
