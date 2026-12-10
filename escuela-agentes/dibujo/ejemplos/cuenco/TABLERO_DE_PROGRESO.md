@@ -23,11 +23,18 @@
 
 ## Última evolución del dibujo
 
+**M1b · Luz del lomo de tela bajo el cordel.** El original muestra un hombro ancho que se curva hacia el cuenco y reaparece debajo del cordel; en el montaje hay textura, pero no se reconoce ese giro. Probé una subida de valor progresiva sobre un eje curvo, sin añadir trama ni oscurecer otra vez el valle. Cambiaron 8.410 píxeles visibles dentro del perímetro y el cordel conservó su propia capa. En recorte se distingue mejor la zona iluminada; a escala de escena no recupera el relieve del original. **No se integra ni sube nota.** La luz y el valle ensayados por separado no bastan: antes de otra veladura, dibujar el perfil transversal con tres valores (hombro, giro, valle) y comprobar que el eje coincide a ambos lados de la cuerda.
+
+[![Original, montaje de control y prueba de luz del lomo](MANTA_LOMO_BAJO_CUERDA_COMPARATIVA.jpg)](MANTA_LOMO_BAJO_CUERDA_COMPARATIVA.jpg) · [Código de la prueba](prueba_lomo_bajo_cuerda.py)
+
+**Siguiente diferencia para aislar · pie (F5):** el reborde claro de la punta del dedo pequeño sigue pareciendo un segundo contorno. Comprobar si se puede convertir en un plano de sombra del propio dedo, sin volver a oscurecer el cuero y sin tocar uñas ni dedos vecinos.
+
+### Prueba anterior · apoyo del dedo pequeño
+
 **F5 · Apoyo del dedo pequeño en la plantilla.** En el original el dedo se apoya en una sombra corta pegada al borde; en el montaje acaba en un reborde claro y esa franja parece parte del propio dedo. Tracé el borde de nuevo sobre el recorte identificado por Víctor, sin cargar las máscaras antiguas. Probé una sombra corta solo en el cuero, sin alterar dedos, costura ni suela. Cambiaron 193 píxeles visibles dentro del perímetro. Se percibe la sombra en detalle, pero no elimina el reborde claro ni mejora la lectura del pie a tamaño de escena. **No se integra ni sube nota.** La diferencia que queda es la transición del plano inferior del dedo, no la intensidad de la sombra sobre el cuero.
 
 [![Original, montaje de control y prueba del apoyo del dedo pequeño](PIE_DEDO_PEQUENO_CONTACTO_COMPARATIVA.jpg)](PIE_DEDO_PEQUENO_CONTACTO_COMPARATIVA.jpg) · [Código de la prueba](prueba_contacto_f5.py)
 
-**Siguiente diferencia para aislar · manta (M1b):** ubicar el lomo de tela que cruza por detrás del cordel; cotejar si las dos caras se leen con una luz ancha sobre el lomo, sin volver a oscurecer el valle ni tocar la cuerda.
 
 ### Prueba anterior · valle bajo la cuerda
 
@@ -119,6 +126,8 @@ Separación de luces y sombras antes de retocar la textura. El valle se lee algo
 [![Original, antes y masa de sombra ajustada](MANTA_M2A_MASAS_COMPARATIVA.jpg)](MANTA_M2A_MASAS_COMPARATIVA.jpg)
 
 ## Estado de trabajo y horarios
+
+**10 dic., tanda de las 04:00 (hora peninsular).** Luz del lomo cotejada y guardada, sin integrar ni cambiar nota. Siguiente: transición entre el reborde claro y el plano inferior del dedo pequeño (F5).
 
 **10 dic., tanda de las 03:00 (hora peninsular).** Contacto del dedo pequeño cotejado y guardado, sin integrar ni cambiar nota. Siguiente: luz del lomo de la manta bajo el cordel (M1b).
 
@@ -215,7 +224,7 @@ En las fichas de abajo, «comparativa» señala la mejor evidencia disponible, n
 | ID | Detalle | Nota | Estado | Qué falta o qué conservar | Comparativa y selección |
 |---|---|---:|---|---|---|
 | M1a | Perfil alto y sucesión de puntas | 1/4 | [ensayado](PLAN_MANTA_PUNTAS_Y_GRANO.md) | Rehacer hombros desiguales; la punta sola no reproduce la cadena. | [Comparativa](MANTA_PUNTAS_GRANO_COMPARATIVA.jpg). La punta se conserva como estudio artístico. No equivale al perfil original de crestas encadenadas. [Candidato de silueta](MANTA_CRESTA_PERFIL_COMPARATIVA.jpg): punta más baja y hombro continuo; faltan planos y pliegues. |
-| M1b | Pliegue bajo la cuerda | 1/4 | [ensayado](PLAN_PLIEGUE_BAJO_CUERDA.md) | Dar continuidad y estrechar el giro; verificar los dos lados de la cuerda. | [Comparativa](MANTA_PLIEGUE_BAJO_CUERDA_COMPARATIVA.jpg). Continuidad bajo la cuerda ensayada; falta estrechar el giro y marcar la caída. [Prueba del valle estrechado](MANTA_VALLE_BAJO_CUERDA_COMPARATIVA.jpg): la veladura sola no devuelve todo el relieve. |
+| M1b | Pliegue bajo la cuerda | 1/4 | [ensayado](PLAN_PLIEGUE_BAJO_CUERDA.md) | Dar continuidad y estrechar el giro; verificar los dos lados de la cuerda. | [Comparativa](MANTA_PLIEGUE_BAJO_CUERDA_COMPARATIVA.jpg). Continuidad bajo la cuerda ensayada; falta estrechar el giro y marcar la caída. [Prueba del valle estrechado](MANTA_VALLE_BAJO_CUERDA_COMPARATIVA.jpg): la veladura sola no devuelve todo el relieve. [Prueba del lomo iluminado](MANTA_LOMO_BAJO_CUERDA_COMPARATIVA.jpg): el claro aislado tampoco basta a escala de escena. |
 | M1c | Trama alta: giro y grano | 2/4 | [ensayado](PLAN_MATERIA_CUENCO_Y_MANTA.md) | Separar hilo y pelo fino; girar y comprimir los cruces con cada cara. | [Comparativa](MANTA_Y_CUENCO_MATERIA_SEPIA_COMPARATIVA.jpg). La prueba anterior conserva la zona baja. [Último ensayo de trama alta](MANTA_TRAMA_ALTA_GIRO_COMPARATIVA.jpg): giro visible, fibras todavía demasiado uniformes. |
 | M2a | Lomo delantero y valle | 2/4 | [ensayado](PLAN_PLIEGUES_CENTRO.md) | Bajar el brillo sin perder el volumen; conservar la textura baja. | [Comparativa](MANTA_PLIEGUES_CENTRO_COMPARATIVA.jpg). Conservar la lectura del relieve como prueba. [Masas antes que trama](MANTA_M2A_MASAS_COMPARATIVA.jpg): el valle gana definición, pero sin cambio de nota. |
 | M2b | Flecos: raíces en el tejido | 1/4 | [ensayado](PLAN_FLECOS_MANTA.md) | Que algunos hilos del tejido continúen dentro del mechón. | [Comparativa](MANTA_FLECOS_DETALLE_COMPARATIVA.jpg). Se distinguen los cruces, pero no se adoptan: las raíces aún no nacen de la trama. |
