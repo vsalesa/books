@@ -35,6 +35,8 @@ En Krita empezar con modo de capa Normal, una punta seca para grafito y una suav
 
 ## 3. Ruta por código: qué parámetro toca qué problema
 
+Para reconstruir la línea antes del tono y comparar con una superposición independiente, sigue la [receta de boceto y cotejo](BOCETO_Y_SUPERPOSICION.md). Distingue la receta de editor por calibrar de la ruta por código ejecutada.
+
 - **Lienzo:** `W,H` son el marco o recorte de trabajo y `S` el factor de sobremuestreo donde el script lo use; registra el valor usado. Reescalar una sola vez al final cuando proceda y revisar si se pierde el grafito fino. No confundir un JPEG de presentación con una capa a tamaño final.
 - **Geometría:** controlar puntos de la curva y posición, escala y orden de oclusión antes de color o grano. Normalizar coordenadas al marco para documentar otro formato, pero no estirar una figura no uniforme para adaptarla.
 - **Tono:** anotar nivel base, amplitud del cambio, centro y escala espacial de la luz/sombra en la capa. Repartir valores gruesos antes de detalles. Ajustar el radio de borde en unidades del lienzo final y preservar contornos con máscaras. No oscurecer con un incremento global cuando falla solo el tobillo.
