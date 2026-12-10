@@ -23,7 +23,20 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 10 dic., tanda 19:30 Madrid · Giro tonal de F3 · 21 cotejos del ciclo nuevo.
+**Último cotejo para el SVG:** 10 dic., tanda 20:00 Madrid · Perfil distal de F4 · 25 cotejos del ciclo nuevo.
+
+**F4 · Distinguir la almohadilla de la uña y del hueco hacia F5.** Revisé el borde con una cuadrícula local. El original baja con una curva más continua y la sombra en el hueco F4–F5 ayuda a que ambos dedos parezcan apoyados. En la copia, una franja lisa de suela bajo ambos dedos acentúa el efecto de flotación. Esta tanda solo probó geometría; la referencia se usó para comparar.
+
+| Cotejo interno | Qué se prueba | Resultado |
+| --- | --- | --- |
+| 22 | Dar más longitud en el centro (297 píxeles modificados) | Aparece una segunda marca bajo la uña porque el desplazamiento muestrea su borde. Descartado. |
+| 23 | Recoger el lateral vecino de F5 (128 píxeles) | Se afina solo una esquina y no mejora el apoyo. Descartado. |
+| 24 | Combinar un apoyo ancho y el giro lateral (329 píxeles) | Persiste la marca bajo la uña y el perfil parece ovalado a la fuerza. Descartado. |
+| 25 | Aislar una franja bajo la uña y desplazar el centro suavemente (201 píxeles) | La base se lee más curva y ya no hay segunda marca bajo la uña. La diferencia es local; no valida el pie completo. Capa de estudio. |
+
+[Original, variantes, cotejo al 50 % y conjunto](PIE_F4_PERFIL_COTEJO_INTERNO.jpg) · [Script](estudio_perfil_f4.py) · [Capa 25](PIE_F4_PERFIL_CAPA.png) en (974, 380) sobre el giro tonal de F3. No se subió la nota ni se actualizó el máster. No se envió otro comparativo. **Siguiente:** examinar el contacto F4–F5 y el tramo de suela que queda entre ambos; distinguir la sombra de contacto de un cambio de forma.
+
+### Prueba anterior · giro tonal de F3
 
 **F3 · El volumen empieza antes del borde.** Sobre el perfil 18 ya redondeado, separé el tono de la geometría. La uña y el tramo ya ensayado de la suela quedaron protegidos. La referencia entra únicamente en el panel para comparar; no se usó como relleno.
 
