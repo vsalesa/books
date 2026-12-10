@@ -23,7 +23,20 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 10 dic., tanda 22:30 Madrid · Gradiente largo de F5 · 10 cotejos desde la última entrega.
+**Último cotejo para el SVG:** 10 dic., tanda 23:00 Madrid · Trama del dedo pequeño · 14 cotejos desde la última entrega.
+
+**F5 · Probar textura sin cambiar el valor de la sombra.** Mantengo la media tinta de la prueba 10 y cambio solo la distribución de trazos dentro de esa zona. En las cuatro variantes, la media de la componente roja cambia menos de 0,02 niveles sobre 255 después del redondeo (control local de que el efecto no proviene de oscurecer toda la muestra). No se tocó uña, correa ni contacto. No se usaron píxeles del original para generar las marcas.
+
+| Cotejo interno | Qué se prueba | Resultado |
+| --- | --- | --- |
+| 11 | Grano fino sin dirección (318 píxeles modificados) | Produce un moteado regular que parece ruido. Descartado. |
+| 12 | Grano orientado en diagonal (342 píxeles) | Aparece una veta demasiado paralela, más parecida al pelo que a la piel. Descartado. |
+| 13 | Trazos cortos en grupos (300 píxeles) | Los más oscuros parecen manchas añadidas al ampliar. Descartado. |
+| 14 | Reducir la fuerza por grupos en la media tinta (284 píxeles) | Disimula la suciedad aparente, pero la diferencia no se distingue a escala del pie. Descartado. |
+
+[Original, variantes, cotejo al 50 % y conjunto](PIE_F5_TRAMA_COTEJO_INTERNO.jpg) · [Script](estudio_trama_f5.py). No se añadió otra capa ni cambió el máster o la nota. No se envió un nuevo comparativo. **Siguiente:** cambiar de problema y revisar la anchura y el asiento de la correa de cuero antes de seguir insistiendo en el grano de F5.
+
+### Prueba anterior · gradiente largo de F5
 
 **F5 · Dónde empieza el giro, no solo cuánto se oscurece.** En el original la luz se pierde a lo largo del lateral, no al llegar a la punta. Probé una subida más larga de la media tinta con el contorno, el apoyo y la uña fijos. Las alternativas 6–9 parten del mismo pie sin sombra nueva; la 10 conserva la transición de borde de la prueba 5 y sustituye solo el interior. El original interviene únicamente en el cotejo.
 
