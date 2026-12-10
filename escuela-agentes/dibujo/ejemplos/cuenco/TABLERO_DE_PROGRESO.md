@@ -23,7 +23,20 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 10 dic., tanda 17:00 Madrid · Giro tonal de la punta · 2/10 cotejos del ciclo nuevo.
+**Último cotejo para el SVG:** 10 dic., tanda 17:30 Madrid · Solape F1–F2 · 6/10 cotejos del ciclo nuevo.
+
+**F1–F2 · La unión no tiene la misma dureza de principio a fin.** Probé cómo pierde intensidad la separación entre los dos primeros dedos. En el original, la cara lateral de F2 ayuda a leer el solape; en la copia, una sola línea hacía casi todo el trabajo. Mantuve las dos uñas, el contorno externo y la suela.
+
+| Cotejo interno | Qué se prueba | Resultado |
+| --- | --- | --- |
+| 3 de 10 | Suavizar solamente la raya alta (79 píxeles) | Menos dura, pero se pierde separación en lugar de ganar volumen. Descartada. |
+| 4 de 10 | Sombra propia a un lado de F2 (128 píxeles) | El volumen empieza a leerse, pero el final de la máscara corta la sombra antes de la uña. Descartada. |
+| 5 de 10 | Combinar sombra propia y un contacto corto (186 píxeles) | El contacto enfatiza el encuentro, pero persiste el corte en la cara del dedo. Descartada. |
+| 6 de 10 | Ensanchar la media tinta y perder la sombra gradualmente antes de la uña (162 píxeles) | Menos efecto de dibujo lineal en el recorte; a escala del documento el resto del dedo sigue plano. Capa de estudio. |
+
+[Cotejo al 50 %, recorte y escena](PIE_F1_F2_UNION_COTEJO_INTERNO.jpg) · [Script](estudio_union_f1_f2.py) · [Capa 6](PIE_F1_F2_UNION_CAPA.png), aplicar en (916, 338) sobre el estudio de giro anterior. Sin cambiar el máster ni la nota. **Siguiente:** reconstruir los valores de toda la cara distal de F2 sin tocar la uña ni reforzar la línea del solape.
+
+### Prueba anterior · giro de F1
 
 **F1 · El tono del lateral se revisa con la suela ya corregida.** La selección 13 se compartió a las 16:31 Madrid; empieza otro ciclo desde c22e10e8. Evalué si la punta pierde el aspecto plano sin recurrir a un nuevo contorno oscuro. Las dos variantes parten del apoyo 13 y del plano de uña 8; se conserva la forma y no cambian suela, uña o F2. La superposición al 50 % señala diferencias, sin usar los píxeles de la referencia para pintar.
 
