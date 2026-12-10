@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 10 dic., tanda 20:30 Madrid · Contacto F4–F5 · 28 cotejos del ciclo nuevo.
+**Último cotejo para el SVG:** 10 dic., tanda 21:00 Madrid · Curva del dedo pequeño (F5) · 31 cotejos del ciclo nuevo.
+
+**F5 · Diferenciar la pendiente hacia la correa de la superficie de apoyo.** En el cotejo con cuadrícula, la copia sube hacia la correa antes que el original. Alargar el dedo hacia abajo no sustituye esa curva lateral. Mantengo el hueco F4–F5, la uña, la correa y la costura, y ensayo solo el perfil exterior. La alineación es aproximada y la referencia no entra en el dibujo.
+
+| Cotejo interno | Qué se prueba | Resultado |
+| --- | --- | --- |
+| 29 | Desplazar hacia fuera únicamente el lateral (465 píxeles modificados) | Se aproxima a la curva, pero la base queda alta. Descartado. |
+| 30 | Bajar la base sin desplazar el lateral (264 píxeles) | Deja una esquina visible al encontrarse con el lateral; no se lee como una misma curva. Descartado. |
+| 31 | Desplazar en oblicuo y bajar la base con menor amplitud (490 píxeles) | El perfil gira con más continuidad en recorte. A escala del pie la uña aún es un contorno ovalado y plano. Capa de estudio. |
+
+[Original, variantes, cotejo al 50 % y conjunto](PIE_F5_CURVA_COTEJO_INTERNO.jpg) · [Script](estudio_curva_f5.py) · [Capa 31](PIE_F5_CURVA_CAPA.png) en (1015, 369), sobre la prueba de contacto F4–F5. Sin cambio de nota o actualización del máster. No se envió otro comparativo. **Siguiente:** reconstruir la uña de F5 como placa pequeña con luz y un canto parcial; conservar fijo el perfil de esta tanda.
+
+### Prueba anterior · contacto F4–F5
 
 **F4–F5 · Oscurecer el hueco sin contornear los dedos.** En el original, la sombra más profunda nace en el encuentro de los dedos y se pierde bajo las almohadillas. La copia tenía una franja lisa y continua sin ese giro. Las pruebas cambian solo los valores de la suela cercana, sin retocar la silueta, las uñas ni la costura. La referencia entra únicamente en el cotejo.
 
