@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 10 dic., tanda 23:30 Madrid · Asiento de la correa · 17 cotejos desde la última entrega.
+**Último cotejo para el SVG:** 11 dic., tanda 00:00 Madrid · Sombra de contacto de la correa · 20 cotejos desde la última entrega.
+
+**F7 · El apoyo no se resuelve oscureciendo.** Probé solo la sombra bajo el candidato 17, sin mover el contorno. Aplicada sobre el tramo visible de plantilla, antes del pespunte. El original a 50 % orienta la lectura, no se usa como capa de pintura.
+
+| Cotejo | Sombra | Resultado |
+| --- | --- | --- |
+| 18 | Difusa, 207 px, máxima bajada de rojo 16/255 | Reduce algo la franja clara ampliada; no cambia el asiento en el pie. |
+| 19 | Continua, 196 px, máxima bajada 33/255 | Hace más evidente el borde de la tira; sigue pareciendo superpuesta. |
+| 20 | Por tramos, 154 px, máxima bajada 33/255 | Evita dibujar un borde oscuro continuo, pero el encuentro sigue plano al reducir. |
+
+[Cotejo a tres escalas con original al 50 %](PIE_CORREA_CONTACTO_COTEJO_INTERNO.jpg) · [Script](estudio_contacto_correa.py). Ninguna variante integrada; máster y nota intactos. **Siguiente:** dejar en espera el contacto y aislar el cruce alto de las tiras para comprobar qué borde se pierde al pasar uno por encima del otro. No aplicar todavía vetas.
+
+### Tanda anterior · Asiento de la correa
 
 **F7 · El ancho debe llegar al apoyo, no concentrarse en el giro.** Probé tres formas del tramo final sobre el mismo montaje experimental. El registro usa dos anclas aproximadas de la suela; la superposición orienta, pero no alinea cada zona de las dos sandalias. Los píxeles de la referencia solo aparecen en el panel de cotejo. El cambio no toca los dedos ni baja al pespunte.
 
