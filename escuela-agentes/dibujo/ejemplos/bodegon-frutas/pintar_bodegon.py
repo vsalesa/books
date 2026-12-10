@@ -6,6 +6,7 @@ import sys
 W,H=1100,830
 Y,X=np.mgrid[:H,:W].astype(float)
 rng=np.random.default_rng(1284)
+color_rng=np.random.default_rng(1748)
 def smooth(a,b,z):
     t=np.clip((z-a)/(b-a),0,1); return t*t*(3-2*t)
 def ga(x,y,w,h):
@@ -70,21 +71,54 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment):
     lift=np.clip(.39*u+.29*vv+.25*z,0,1)
     intensity=.43+.53*diffuse+.095*lift
     broad=grad_noise(4,6); mottled=grad_noise(1.6,2.4)
-    colors=v(pigment)*intensity[...,None]
+    # First paint colour intrinsic to the skin, before applying one shared light.
+    local=np.broadcast_to(v(pigment),(H,W,3)).copy().astype(float)
+    cloud=gaussian_filter(color_rng.normal(size=(H,W)),(15,13))
+    cloud=cloud/(cloud.std()+1e-8)
+    def stain(color,weight,cx,cy,sw,sh):
+        nonlocal local
+        field=ga(cx,cy,sw,sh)*np.clip(.77+.21*cloud+.055*broad,0,1.18)
+        local=veil(local,color,weight*field)
     if kind=='apple':
-        colors=veil(colors,(215,148,65),.37*ga(x-59,y-38,43,78)*diffuse)
-        colors+=(3.6*broad+2.35*mottled+1.4*grain)[...,None]
-        colors=veil(colors,(77,46,31),.42*ga(x+9,y-ry*.86,19,7))
+        stain((235,177,70),.96,x-48,y+31,41,85)
+        stain((153,171,66),.87,x+36,y-58,35,27)
+        stain((152,40,32),.58,x+52,y+53,48,41)
+        # Fine russet streaks run around the curved surface rather than screen-vertical.
+        streak=.5+.5*np.sin(34*u+6*vv*vv+cloud*.48)
+        local=veil(local,(145,60,44),.17*streak*ga(x-14,y+3,88,84))
     elif kind=='pear':
-        colors=veil(colors,(204,177,93),.26*ga(x-23,y,40,69)*diffuse)
-        colors=veil(colors,(145,92,50),.50*ga(x+62,y+20,42,37))
-        colors+=(3.2*broad+2.3*mottled+1.55*grain)[...,None]
+        stain((232,185,69),.93,x-45,y+12,42,71)
+        stain((114,148,58),.89,x+17,y-49,34,63)
+        stain((155,96,59),.74,x+64,y+34,39,44)
+        stain((204,130,73),.52,x-24,y-37,29,36)
     else:
-        colors=veil(colors,(212,163,66),.22*ga(x+60,y+41,49,20))
-        dimples=np.clip(mottled-1.14,0,2.2)*(-4.2)
-        colors+=(1.2*broad+1.4*grain+dimples)[...,None]
-    shine=ga(x-.33*rx,y-.37*ry,.15*rx,.15*ry)*diffuse
-    colors=veil(colors,(238,218,162),shine*(.14 if kind=='lemon' else .22))
+        stain((170,174,70),.82,x-68,y+3,25,26)
+        stain((251,220,75),.94,x-19,y-27,45,30)
+        stain((174,126,56),.48,x+49,y+32,36,22)
+    # Smaller diffuse highlights in the matte fruit; never the same white dot everywhere.
+    colors=local*intensity[...,None]
+    colormod=v((7,3,-4))*diffuse[...,None]+v((-4,1,7))*(1-diffuse)[...,None]
+    colors+=colormod
+    colors+=(2.3*broad+1.6*grain+1.6*mottled)[...,None]
+    if kind=='lemon':
+        colors-=(np.clip(mottled-.64,0,2.2)*5.0)[...,None]
+    shine=ga(x-.37*rx,y-.35*ry,.22*rx,.19*ry)*diffuse
+    hot=ga(x-.39*rx,y-.43*ry,.087*rx,.064*ry)*diffuse
+    colors=veil(colors,(234,207,148),shine*(.19 if kind=='lemon' else .28))
+    colors=veil(colors,(255,239,197),hot*(.15 if kind=='lemon' else (.52 if kind=='apple' else .28)))
+    # A few broken pits: brown oxidized skin, almost dark core and a lit lip.
+    # Centres are deliberate and vary in size, spacing and shape.
+    pits={'apple':[(x+47,y+35,5.4,3.8)],
+          'pear':[(x+25,y+32,6.6,4.0),(x+34,y+39,2.4,1.8)],
+          'lemon':[(x+41,y+10,4.1,2.7)]}
+    for px,py,ax,ay in pits[kind]:
+        xx=(X-px)/ax; yy=(Y-py)/ay
+        angle=np.arctan2(yy,xx)
+        r=np.hypot(xx,yy)/(1+.17*np.sin(3*angle+.8)+.09*np.cos(5*angle))
+        colors=veil(colors,(126,83,47),.51*(1-smooth(.34,1.47,r)))
+        colors=veil(colors,(50,36,27),.81*(1-smooth(.15,.83,r)))
+        lip=(smooth(.57,.84,r)*(1-smooth(.94,1.27,r)))*smooth(-.2,.9,xx+yy)
+        colors=veil(colors,(193,145,86),.31*lip)
     # Keep the illuminated shoulder visible, and add sparse drawing marks grouped by plane.
     shoulder=np.clip(.20+diffuse,0,1)*ga(x-28,y-27,rx*.75,ry*.65)
     colors=veil(colors,(234,207,146),.09*shoulder)
@@ -111,9 +145,9 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment):
         s=np.asarray(stem.filter(ImageFilter.GaussianBlur(.62)));alpha=s[...,3:]/255
         c=c*(1-alpha)+s[...,:3]*alpha
     return c
-bg=fruit(bg,'apple',524,463,114,106,-3,(195,86,59))
-bg=fruit(bg,'pear',383,521,103,135,13,(190,166,83))
-bg=fruit(bg,'lemon',671,572,98,60,-11,(218,177,68))
+bg=fruit(bg,'apple',524,463,114,106,-3,(215,84,48))
+bg=fruit(bg,'pear',383,521,103,135,13,(184,166,68))
+bg=fruit(bg,'lemon',671,572,98,60,-11,(229,187,57))
 # Tinted paper tooth and wash modulation shared by all planes, without using reference files.
 pigment=(.83*grain+.51*grad_noise(2.2,3.8))*np.clip((233-bg.mean(axis=2))/94,.28,1.3)
 bg+=pigment[...,None]

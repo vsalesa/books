@@ -4,6 +4,13 @@ Estudio original en color: pera verde inclinada en primer plano, manzana roja de
 
 ![Bodegón de pera, manzana y limón](BODEGON_ESTUDIO.jpg)
 
+## Revisión de color
+
+- [Chardin, *Still Life with a White Mug*, National Gallery of Art](https://www.nga.gov/artworks/53124-still-life-white-mug): observé amarillos y verdes dentro de las manzanas rojas, y brillos en la zona que recibe luz de la izquierda. Lo trasladé a manchas de color propio, no a tres gradientes monocolor.
+- [Cézanne, *Still Life with Apples and Pears*, The Met](https://www.metmuseum.org/art/collection/search/435883): referencia complementaria de color quebrado sin reproducir su composición. [National Gallery, *Still Life with Apples and a Pomegranate*](https://www.nationalgallery.org.uk/paintings/catalogues/herring-2019/still-life-with-apples-and-a-pomegranate): el catálogo distingue piel sana de marcas por deterioro o insectos. Las marcas que pinté sugieren pequeñas picaduras, no pretenden identificar su causa.
+- Apliqué tres cosas separadas: color propio verde, amarillo, rojo o pardo según la fruta; valores y brillo de una única luz alta a la izquierda; pocas picaduras con centro oscuro y contorno pardo irregular. La manzana recibe el reflejo más marcado; el limón queda más mate. No se usaron píxeles de los cuadros.
+- Mejoran la variedad cromática y la lectura de la piel. La tela y el contacto del limón no se corrigieron en esta revisión; quedan para otra pasada. La versión anterior queda en el historial Git.
+
 ## Qué se tomó de cada referencia
 
 | Fuente | Pregunta | Decisión propia |
