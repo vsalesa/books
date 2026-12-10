@@ -1,0 +1,53 @@
+{
+  "source_commit": "65f681d0bb2df40b12a9ec27cfbfecc3ec840cf1",
+  "version": "V5.16",
+  "words": 27756,
+  "chapters": [
+    {
+      "path": "ndi-mandino-11/manuscrito/C01_EMOCION_V3_1.md"
+    },
+    {
+      "path": "ndi-mandino-11/manuscrito/C02_LAS_BOLSAS_V5_2.md"
+    },
+    {
+      "path": "ndi-mandino-11/manuscrito/C03_EMOCION_V3_2.md"
+    },
+    {
+      "path": "ndi-mandino-11/manuscrito/C04_DECISION_V4_2.md"
+    },
+    {
+      "path": "ndi-mandino-11/manuscrito/C05_REFUGIO_V3_2.md"
+    },
+    {
+      "path": "ndi-mandino-11/manuscrito/C06_NOCHE_V4_4.md"
+    },
+    {
+      "path": "ndi-mandino-11/manuscrito/C07_EMOCION_V3_2_1.md"
+    },
+    {
+      "path": "ndi-mandino-11/manuscrito/C08_CONSECUENCIA_V4_2.md"
+    },
+    {
+      "path": "ndi-mandino-11/manuscrito/C09_CONSECUENCIA_V5_3.md"
+    },
+    {
+      "path": "ndi-mandino-11/manuscrito/C10_LA_OFERTA_V4.md"
+    },
+    {
+      "path": "ndi-mandino-11/manuscrito/C11_EMOCION_V4_2.md"
+    },
+    {
+      "path": "ndi-mandino-11/manuscrito/C12_EMOCION_V3_5.md"
+    },
+    {
+      "path": "ndi-mandino-11/manuscrito/C13_LA_ESPERA_V4_4.md"
+    },
+    {
+      "path": "ndi-mandino-11/manuscrito/C14_DECISION_V5_6.md"
+    },
+    {
+      "path": "ndi-mandino-11/manuscrito/C15_EMOCION_V5_2.md"
+    }
+  ],
+  "normalization": "Remove Markdown heading and bold delimiters; preserve prose and order"
+}
