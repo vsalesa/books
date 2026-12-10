@@ -23,7 +23,15 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 10 dic., tanda de las 11:30 · Giro lateral del dedo pequeño aplicado a la copia · Sigue en boceto.
+**Último cotejo para el SVG:** 10 dic., 12:00 Madrid · Contraste de alineación y prueba de separación F4 · No se integra.
+
+**F4 · Antes de estrechar, comprobar el encaje.** La referencia nativa mide 1820 × 864 y el montaje 1320 × 646. Redimensionar la primera a todo el segundo lienzo, como hacía el cotejo anterior, comprimía el ancho relativo alrededor de un 3 %. Repetí el registro con giro, traslación y escala uniforme desde el original. Usé dos anclas aproximadas de la suela para encajar y dejé fuera el nudo del tobillo como testigo: su centro no coincide, con un desfase visual aproximado de 27 px en unidades del montaje. Puede deberse tanto al distinto dibujo de la correa como a la perspectiva; no sirve para deducir que un dedo deba moverse 27 px. El eje de la correa no se tomó como borde del cuero.
+
+[Recorte de proporciones locales con escala uniforme](PIE_COTEJO_PROPORCION_LOCAL.jpg) · [Script de diagnóstico](cotejo_proporcion_local_pie.py). Vi un ancho distal comparable entre los dos solapes y una diferencia más clara en cómo acaba la separación entre el tercero y el cuarto: en el original se curva y pierde nitidez antes del apoyo. Probé una sola corrección en la copia: cambié los cinco controles finales del borde F4 a `(975.9,371.8),(974.8,377.0),(974.1,380.4),(974.7,383.0),(976.5,384.0)`, sin cambiar silueta, uña, pliegues, correa ni sombra.
+
+[Antes, prueba aplicada y original a dos escalas](PIE_F4_PRUEBA_SEPARACION.jpg). Cambiaron 154 píxeles en el entorno de la separación. El giro se lee al ampliar, pero se crea un pequeño corte junto a la uña y el volumen del cuarto dedo sigue sin resolverse en la escena. **No se incorpora esta prueba ni se modifica la puntuación.** Sigue vigente la capa anterior. Para el próximo boceto: localizar el borde visible de la correa, como elemento de oclusión, antes de volver a redibujar el interior.
+
+### Prueba anterior · giro lateral del dedo pequeño
 
 **F5 · Curva del dedo pequeño junto a la correa.** Registré el boceto del pie completo sobre el original con las dos anclas de la suela y amplié el encuentro con la banda. En la referencia el borde inferior gira hacia arriba antes de acercarse al cuero; en la copia seguía casi horizontal y se doblaba tarde. La distancia a la correa mezcla dos cosas: forma del dedo y posición del cuero. No la usé para estrechar todo el dedo ni para inventar su raíz oculta. Rehice solo el tramo que une la punta con el lateral, conservando el apoyo central, la uña, los pliegues y la correa, y apliqué esa curva a una copia del dibujo.
 
