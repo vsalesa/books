@@ -132,7 +132,7 @@ if len(sys.argv)>3:
     assert prior.size==(w,h)
     before.paste(prior,(x0,y0),prior)
     assert np.any(np.asarray(before)!=out)
-labels=['ANTES · VERSIÓN MÁS ESTRECHA' if len(sys.argv)>3 else 'ANTES · MONTAJE VIGENTE',
-        'DESPUÉS · EJES Y PUNTAS REVISADOS','REFERENCIA ORIGINAL']
+labels=['ANTES · REVISIÓN DE EJES' if len(sys.argv)>3 else 'ANTES · MONTAJE VIGENTE',
+        'DESPUÉS · UÑAS Y LATERAL REVISADOS','REFERENCIA ORIGINAL']
 render([before,candidate,ref],labels,420).save(
     'PIE_DEDOS_APLICADOS_COMPARATIVA.jpg',quality=90,optimize=True)
