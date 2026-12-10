@@ -1,0 +1,10 @@
+{
+  "source_commit": "5e2cde2c656186aeb903ffbef9d1db771259dd9e",
+  "source": "cuanto-mejor-peor/fuentes/MANUSCRITO_REV03_1_CIERRES_Y_REFERENCIAS_CORREGIDOS.md",
+  "source_blob": "0bc0c94edea33a779f3b60549cf47190078ad2fb",
+  "version": "REV03.1",
+  "words": 32882,
+  "sections": 16,
+  "characters": 42,
+  "normalization": "Remove Markdown heading and bold delimiters"
+}
