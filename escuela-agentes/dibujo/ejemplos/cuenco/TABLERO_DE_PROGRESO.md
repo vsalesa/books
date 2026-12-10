@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 10 dic., tanda 19:00 Madrid · Perfil distal de F3 · 18 cotejos del ciclo nuevo.
+**Último cotejo para el SVG:** 10 dic., tanda 19:30 Madrid · Giro tonal de F3 · 21 cotejos del ciclo nuevo.
+
+**F3 · El volumen empieza antes del borde.** Sobre el perfil 18 ya redondeado, separé el tono de la geometría. La uña y el tramo ya ensayado de la suela quedaron protegidos. La referencia entra únicamente en el panel para comparar; no se usó como relleno.
+
+| Cotejo interno | Qué se prueba | Resultado |
+| --- | --- | --- |
+| 19 | Degradado de eje inclinado (249 píxeles modificados) | La transición aparece demasiado abajo; todavía se lee plano. Descartado. |
+| 20 | Giro más oscuro y asimétrico (274 píxeles) | Se marca un extremo que parece otra raya junto a F2. Descartado. |
+| 21 | Media tinta más ancha que empieza antes del borde (283 píxeles) | Debilita el canto plano sin reponer una línea. Se lee mejor en recorte, pero el pie entero aún no transmite el apoyo del original. Capa de estudio. |
+
+[Original, variantes, cotejo al 50 % y conjunto](PIE_F3_GIRO_COTEJO_INTERNO.jpg) · [Script](estudio_giro_f3.py) · [Capa 21](PIE_F3_GIRO_CAPA.png) en (940, 373) sobre el perfil 18. Sin cambio de nota o actualización del máster. No se envió otro comparativo. **Siguiente:** pasar al perfil de F4; comparar sus anclas y su solape con F3, sin repetir esta máscara ni corregir los dos dedos a la vez.
+
+### Prueba anterior · perfil distal de F3
 
 **F3 · Corregir el contorno sin tocar la uña ni sumar sombras.** En la cuadrícula, la copia termina en una franja casi plana, mientras el original tiene una almohadilla más redondeada y una transición más oscura bajo el pie. Contrasté cuatro deformaciones locales de la copia con anclas propias para este dedo. La comparación usa escala uniforme y alineación aproximada: permite localizar diferencias, no medir un error exacto en píxeles. La lámina de Shirlaw consultada en la tanda anterior sigue siendo auxiliar, no referencia de pose.
 
