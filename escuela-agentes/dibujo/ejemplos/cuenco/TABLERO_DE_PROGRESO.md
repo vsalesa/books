@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 00:00 Madrid · Sombra de contacto de la correa · 20 cotejos desde la última entrega.
+**Último cotejo para el SVG:** 11 dic., tanda 00:30 Madrid · Cruce alto de las tiras · 23 cotejos desde la última entrega.
+
+**F7 · El cruce necesita una cara de cuero más ancha, no un borde más marcado.** En el recorte original el borde de la tira cercana continúa al pasar por delante; el borde de la segunda se interrumpe. La superposición muestra una diferencia grande de recorrido y anchura en esta zona, aunque no calibra la posición exacta del cuero porque el registro se apoya en la suela. Aislé el cruce en la copia y mantuve todos los contornos exteriores.
+
+| Cotejo | Cambio | Resultado |
+| --- | --- | --- |
+| 21 | Corte oscuro estrecho, 158 px | Refuerza una raya existente, no aclara el solape. |
+| 22 | Caída de sombra ancha y suave hacia la tira trasera, 439 px | Separa mejor los planos en el recorte, pero el recorrido y la unión se leen igual en el pie. |
+| 23 | Cara clara delante y caída oscura detrás, 355 px | El claro devuelve una costura demasiado uniforme. No imita el giro del cuero. |
+
+[Cotejo al 50 % y conjunto](PIE_CORREA_CRUCE_COTEJO_INTERNO.jpg) · [Script](estudio_cruce_correa.py). Ninguna variante integrada; máster y nota intactos. **Siguiente:** reconstruir el contorno de la cara ancha en la cima de la tira delantera; cotejar proporción y oclusión antes de volver a la luz o a la textura.
+
+### Tanda anterior · Sombra de contacto
 
 **F7 · El apoyo no se resuelve oscureciendo.** Probé solo la sombra bajo el candidato 17, sin mover el contorno. Aplicada sobre el tramo visible de plantilla, antes del pespunte. El original a 50 % orienta la lectura, no se usa como capa de pintura.
 
