@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 10 dic., tanda 23:00 Madrid · Trama del dedo pequeño · 14 cotejos desde la última entrega.
+**Último cotejo para el SVG:** 10 dic., tanda 23:30 Madrid · Asiento de la correa · 17 cotejos desde la última entrega.
+
+**F7 · El ancho debe llegar al apoyo, no concentrarse en el giro.** Probé tres formas del tramo final sobre el mismo montaje experimental. El registro usa dos anclas aproximadas de la suela; la superposición orienta, pero no alinea cada zona de las dos sandalias. Los píxeles de la referencia solo aparecen en el panel de cotejo. El cambio no toca los dedos ni baja al pespunte.
+
+| Cotejo | Cambio | Resultado |
+| --- | --- | --- |
+| 15 | Ensanchar el giro sin prolongar el pie de la tira (1.631 px) | Aparece un abultamiento y el extremo sigue en punta. Descartado. |
+| 16 | Llevar la anchura hasta la plantilla (1.744 px) | La base deja de pinchar tanto, pero el cierre plano parece una pieza pegada. No integrado. |
+| 17 | Abrir la cara iluminada con menos anchura y recomponer el apoyo (1.780 px) | Mejor transición en el recorte; a escala del pie aún queda una línea clara bajo el cuero. No integrado. |
+
+[Original, pruebas, superposición al 50 % y conjunto](PIE_CORREA_ASIENTO_COTEJO_INTERNO.jpg) · [Script](estudio_asiento_correa.py). Sin cambio de capa, máster ni nota. **Siguiente:** diagnosticar la franja clara de contacto. Probar sombra corta y discontinua con el contorno fijo, antes de pintar vetas. No oscurecer dedos ni costura.
+
+### Tanda anterior · Trama del dedo pequeño
 
 **F5 · Probar textura sin cambiar el valor de la sombra.** Mantengo la media tinta de la prueba 10 y cambio solo la distribución de trazos dentro de esa zona. En las cuatro variantes, la media de la componente roja cambia menos de 0,02 niveles sobre 255 después del redondeo (control local de que el efecto no proviene de oscurecer toda la muestra). No se tocó uña, correa ni contacto. No se usaron píxeles del original para generar las marcas.
 
