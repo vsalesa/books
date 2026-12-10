@@ -23,7 +23,21 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 10 dic., tanda 21:30 Madrid · Uña del dedo pequeño (F5) · 35 cotejos en el ciclo.
+**Último cotejo para el SVG:** 10 dic., tanda 22:00 Madrid · Sombra lateral de F5 · 5 cotejos desde la última entrega.
+
+**F5 · Dar volumen sin oscurecer toda la piel.** Tras enviar la selección de la uña a las 21:31 Madrid (prueba 35 en `00b48d2`), empieza un ciclo nuevo. Trabajé solo la sombra propia de la cara lateral del dedo pequeño. La primera máscara protegía tanto la zona de apoyo que dejaba una franja clara de piel. Comparé esa franja con el original al 50 % antes de afinar el límite; no se usó la referencia para pintar.
+
+| Cotejo interno | Qué se prueba | Resultado |
+| --- | --- | --- |
+| 1 | Oscurecer solo el plano lateral (783 píxeles modificados) | Gana algo de giro, pero la punta sigue plana. Descartado. |
+| 2 | Oscurecer solo la curva distal (430 píxeles) | La sombra termina antes del borde y deja una franja clara. Descartado. |
+| 3 | Unir el giro lateral y la punta con media tinta oblicua (710 píxeles) | Explica mejor dónde gira, pero conserva la franja. Descartado. |
+| 4 | Añadir un pequeño reflejo lateral (684 píxeles) | Refuerza el filo claro y separa el dedo de la suela. Descartado. |
+| 5 | Limitar el cambio al lado de piel del apoyo en lugar de bloquear toda la franja (711 píxeles) | Menos banda clara y más continuidad en recorte. Falta aún gradación y grano de sombra para acercarse al original. Capa de estudio. |
+
+[Original, variantes, cotejo al 50 % y conjunto](PIE_F5_SOMBRA_COTEJO_INTERNO.jpg) · [Script](estudio_sombra_f5.py) · [Capa 5](PIE_F5_SOMBRA_CAPA.png) en (1006, 352) sobre la uña de F5. Sin ajuste de nota ni cambio del máster. No se envió otro comparativo. **Siguiente:** probar la sombra como plano continuo, con pérdida más lenta hacia arriba y sin textura hasta que deje de leerse como una mancha.
+
+### Prueba anterior · uña del dedo pequeño
 
 **F5 · De un aro a una superficie.** En el original la uña se distingue por una cara clara y un borde más oscuro en un lado. En la copia dominaba el contorno cerrado. Probé atenuarlo sin mover el pie y reconstruir la superficie con los valores de la piel de la copia. No se usaron píxeles de la referencia para pintar.
 
