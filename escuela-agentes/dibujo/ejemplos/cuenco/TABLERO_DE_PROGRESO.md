@@ -23,7 +23,20 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 10 dic., tanda 18:30 Madrid · Transición F2–F3 · 14 cotejos del ciclo nuevo.
+**Último cotejo para el SVG:** 10 dic., tanda 19:00 Madrid · Perfil distal de F3 · 18 cotejos del ciclo nuevo.
+
+**F3 · Corregir el contorno sin tocar la uña ni sumar sombras.** En la cuadrícula, la copia termina en una franja casi plana, mientras el original tiene una almohadilla más redondeada y una transición más oscura bajo el pie. Contrasté cuatro deformaciones locales de la copia con anclas propias para este dedo. La comparación usa escala uniforme y alineación aproximada: permite localizar diferencias, no medir un error exacto en píxeles. La lámina de Shirlaw consultada en la tanda anterior sigue siendo auxiliar, no referencia de pose.
+
+| Cotejo interno | Qué se prueba | Resultado |
+| --- | --- | --- |
+| 15 | Alargar la zona de apoyo (356 píxeles modificados) | Añade altura a la punta, pero arrastra un extremo de la uña. Descartado. |
+| 16 | Redondear el borde cerca de F4 (291 píxeles) | La unión se vuelve una muesca demasiado marcada. Descartado. |
+| 17 | Cerrar además la curva lateral (315 píxeles) | La muesca persiste y la punta se lee más estrecha de lo necesario. Descartado. |
+| 18 | Prolongar suavemente el centro y dejar intacta la franja de la uña (206 píxeles) | Redondea el apoyo en el recorte sin muesca ni deformación de uña. En el conjunto todavía no se distingue el giro de la punta. Capa de estudio. |
+
+[Original, variantes, cotejo al 50 % y conjunto](PIE_F3_PERFIL_COTEJO_INTERNO.jpg) · [Script](estudio_perfil_f3.py) · [Capa 18](PIE_F3_PERFIL_CAPA.png) en (941, 378), sobre el plano de F2. Sin cambio de nota o actualización del máster. No se envió otro comparativo. **Siguiente:** probar el giro tonal sobre el perfil 18 conservando la uña, y comprobar que la transición inferior no parezca una línea dibujada.
+
+### Prueba anterior · transición F2–F3
 
 **F2–F3 · La media tinta sola no corrige el perfil.** El original muestra un lateral sombreado que desemboca en el apoyo; la copia conserva un frente más plano. Consulté [Studies of Feet, Walter Shirlaw (National Gallery of Art)](https://www.nga.gov/artworks/184354-studies-feet) para distinguir la sombra que modela cada dedo de la sombra proyectada bajo el pie. La postura y la luz que hay que igualar siguen siendo las del original del cuenco. Ningún píxel de la referencia ni de la lámina externa se incorporó al dibujo.
 
