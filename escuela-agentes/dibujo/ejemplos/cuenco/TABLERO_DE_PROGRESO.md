@@ -23,7 +23,18 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 10 dic., después de las 14:45 Madrid · Grano y plano de uña de F1 · 3/10 cotejos del ciclo nuevo.
+**Último cotejo para el SVG:** 10 dic., tanda 15:00 Madrid · Eje del dedo y relación con la suela · 5/10 cotejos del ciclo nuevo.
+
+**F1 · No corregir el apoyo solo estirando la punta.** Abrí el recorte hasta incluir la costura, el canto de la suela y el resto de dedos. La referencia tiene una zona de apoyo más plana y contacto más seguidos; la copia muestra un arco de plantilla visible más ancho delante del dedo. Los cantos no coinciden al escalar sin deformar. La cuadrícula usa la alineación aproximada anterior, sin encajar por el extremo del dedo: sirve para señalar la diferencia, no para dictar un desplazamiento exacto. No se cuenta como cotejo extra.
+
+| Cotejo interno | Qué se prueba | Resultado |
+| --- | --- | --- |
+| 4 de 10 | Alargar la zona distal siguiendo el eje, sin mover uña, F2 ni suela (118 píxeles) | La punta baja, pero demasiado localizada: se lee como lóbulo y no como apoyo. Descartado. |
+| 5 de 10 | Repartir la flexión hacia el lateral en vez de estirar el centro (115 píxeles) | Mejor transición lateral que la prueba 4, pero persiste un hueco ante el canto y la escena completa no mejora de forma inequívoca. Descartado. |
+
+[Original al 50 %, recorte y escena](PIE_F1_EJE_COTEJO_INTERNO.jpg) · [Retícula de contexto de la suela](PIE_F1_EJE_CONTEXTO.jpg) · [Script](estudio_eje_f1.py). Sin cambio de máster, nota ni capa vigente. **Siguiente:** examinar perfil, plano y canto libre de la uña por separado (sin volver a forzar el apoyo); queda pendiente cotejar el plano receptor de la suela con anclas locales independientes antes de cambiarlo.
+
+### Prueba anterior · microdetalle F1
 
 **F1 · Dos detalles que faltan: grano en la sombra y una uña que no sea una raya.** A las 14:45 Víctor pidió y recibió el cotejo 10 de la tanda anterior. Nuevo ciclo de entrega desde 7b7cf6ad. Las variantes de abajo se probaron por separado sobre la copia «Sombra sin ribete», sin cambiar la inclinación ni aplicar a la vez grano y uña.
 
