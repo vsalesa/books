@@ -34,6 +34,9 @@ def cubic(points):
 # Use the exact same visible footprint as the sketch, not a second wider contour.
 sole_edge=next(ast.literal_eval(n.value) for n in tree.body if isinstance(n,ast.Assign)
                and any(isinstance(t,ast.Name) and t.id=='footprint' for t in n.targets))
+def geometry(name):
+    return next(ast.literal_eval(n.value) for n in tree.body if isinstance(n,ast.Assign)
+                and any(isinstance(t,ast.Name) and t.id==name for t in n.targets))
 def at(p):
     return ((p[0]-x0)*S,(p[1]-y0)*S)
 mask=Image.new('L',(w*S,h*S))
@@ -79,8 +82,10 @@ for j,toe in enumerate(digits):
     edge=toe['edge']
     # Preserve the shape that came from the sketch. Start under the group root.
     if j in (1,2,3,4):
-        mark(edge[:-3],(94,82,73,125),1.37)
-    mark(toe['nail'],(106,94,83,137),1.08)
+        mark(edge[:-3],(94,82,73,[0,117,112,119,107][j]),[0,1.10,1.18,1.16,1.06][j])
+    mark(toe['nail'],(106,94,83,178 if j==0 else 132),1.15 if j==0 else 1.02)
+    if j==0:
+        mark(geometry('large_nail_upper'),(112,96,83,129),.95)
     for f in toe['folds']:
         mark(f,(112,100,90,125),.96)
 m=np.asarray(stroke.resize((w,h),Image.Resampling.LANCZOS)).astype(float)
@@ -93,6 +98,12 @@ alpha=extent[:,:,None]
 base=roi*(1-alpha)+(mask[:,:,None]*skin+(1-mask[:,:,None])*insole)*alpha
 upper_skin=smoothstep((roi.mean(axis=2)-151)/39) * smoothstep((x-908)/14)*smoothstep((1049-x)/9)
 sup=np.maximum(extent,.64*upper_skin)
+# One pale flat value shows the nail plane while the hidden side stays unlined.
+# This is a material swatch on the sketch, not a pass of shadows or gradients.
+plate=Image.new('L',(w*S,h*S))
+ImageDraw.Draw(plate).polygon([at(p) for p in geometry('large_nail_plane')],fill=255)
+plate_alpha=np.asarray(plate.resize((w,h),Image.Resampling.LANCZOS)).astype(float)/255*mask*sup
+base+=plate_alpha[:,:,None]*[34.0,31.0,27.0]
 line_strength=(m[:,:,3]/255*mask*sup)[:,:,None]
 flattened=np.rint(np.clip(base*(1-line_strength)+m[:,:,:3]*line_strength,0,255)).astype('uint8')
 out=np.asarray(master).copy()
@@ -132,7 +143,7 @@ if len(sys.argv)>3:
     assert prior.size==(w,h)
     before.paste(prior,(x0,y0),prior)
     assert np.any(np.asarray(before)!=out)
-labels=['ANTES · REVISIÓN DE EJES' if len(sys.argv)>3 else 'ANTES · MONTAJE VIGENTE',
-        'DESPUÉS · UÑAS Y LATERAL REVISADOS','REFERENCIA ORIGINAL']
+labels=['ANTES · REVISIÓN DE UÑAS' if len(sys.argv)>3 else 'ANTES · MONTAJE VIGENTE',
+        'DESPUÉS · UÑA DEL GORDO Y PERFIL','REFERENCIA ORIGINAL']
 render([before,candidate,ref],labels,420).save(
     'PIE_DEDOS_APLICADOS_COMPARATIVA.jpg',quality=90,optimize=True)

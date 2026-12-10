@@ -23,7 +23,15 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 10 dic., tras la revisión de las 10:51 · Uñas individuales y giro exterior del pequeño · Boceto en curso, sin sombras.
+**Último cotejo para el SVG:** 10 dic., tras la revisión de uñas · Uña del gordo restituida y contorno afinado · Solo boceto.
+
+**F1–F5 · Recuperación de la uña ancha y afinado del perfil.** El intento anterior dejó una sola raya donde la referencia todavía muestra una placa triangular en escorzo. En la copia corregida recuperé dos tramos de borde de distinta fuerza y una pequeña forma de valor plano; el lado que queda debajo del dedo vecino no se cerró con una línea. En el conjunto de los dedos ajusté a mano los pequeños quiebros en los apoyos y afiné el ancho de las separaciones, sin engordar otra vez la silueta. Se distingue al ampliar, pero el pie todavía se ve plano y no doy por cerrada la forma.
+
+[Antes, copia retocada y original](PIE_DEDOS_APLICADOS_COMPARATIVA.jpg) · [Boceto](PIE_BOCETO_CINCO_DEDOS_COMPARATIVA.jpg) · [Capa aplicable](PIE_DEDOS_CORRECCION_CAPA.png) · [Script](aplicar_boceto_dedos.py). El valor plano identifica la placa; no se añadieron sombras o gradientes. Máster y puntuación intactos. Para reproducir la comparación, la [capa anterior](https://github.com/vsalesa/books/blob/84a4c4f16da2904a398129035812334d9327b377/escuela-agentes/dibujo/ejemplos/cuenco/PIE_DEDOS_CORRECCION_CAPA.png) es el tercer argumento.
+
+**Siguiente:** comprobar el perfil inferior en cada apoyo y el arranque de las separaciones. Continuar el ciclo de boceto antes de pasar a sombras.
+
+### Prueba anterior · tamaños y curvas de las uñas
 
 **F1–F5 · Microcotejo de uñas y lateral exterior.** Se miró cada uña en el recorte de su propio dedo, separando borde firme, transición de luz y oclusión. En el dedo gordo se aprecia una placa ancha de remate diagonal, pero no se separa todo su perímetro; conservé su borde visible como un trazo abierto en vez de dibujar una cápsula. En el pequeño, el lateral cambia de pendiente al bajar y se aplana en el tramo de apoyo, en lugar de repetir el mismo arco de sus vecinos. Ajusté ese giro y lo apliqué a la copia.
 
@@ -35,7 +43,7 @@
 | 4 | Contorno más estrecho, con giro marcado en una esquina y borde perdido hacia el solape. |
 | 5 · pequeño | Uña corta asimétrica, no circular. Extremo exterior del dedo con transición de curva y apoyo distintos. |
 
-[Antes y revisión aplicada, con referencia](PIE_DEDOS_APLICADOS_COMPARATIVA.jpg) · [Boceto revisado](PIE_BOCETO_CINCO_DEDOS_COMPARATIVA.jpg) · [Capa reproyectable](PIE_DEDOS_CORRECCION_CAPA.png). La prueba cambia la lectura de cerca, pero no resuelve el volumen y no sube notas. **Boceto antes de sombras para toda la escena**: la regla se aplica a cualquier elemento; esta tanda sigue centrada solo en el pie. Para regenerar los tres paneles, pasar como tercer argumento la [capa anterior](https://github.com/vsalesa/books/blob/018bbce0765cd3bd6c1eddfe383649961c74d1a1/escuela-agentes/dibujo/ejemplos/cuenco/PIE_DEDOS_CORRECCION_CAPA.png).
+[Comparativa de esta revisión de uñas](https://github.com/vsalesa/books/blob/84a4c4f16da2904a398129035812334d9327b377/escuela-agentes/dibujo/ejemplos/cuenco/PIE_DEDOS_APLICADOS_COMPARATIVA.jpg). La prueba cambia la lectura de cerca, pero no resuelve el volumen y no sube notas. **Boceto antes de sombras para toda la escena**: la regla se aplica a cualquier elemento; esta tanda sigue centrada solo en el pie. Para regenerar los tres paneles, pasar como tercer argumento la [capa anterior](https://github.com/vsalesa/books/blob/018bbce0765cd3bd6c1eddfe383649961c74d1a1/escuela-agentes/dibujo/ejemplos/cuenco/PIE_DEDOS_CORRECCION_CAPA.png).
 
 ### Prueba anterior · ejes visibles y remates
 
@@ -245,6 +253,8 @@ Separación de luces y sombras antes de retocar la textura. El valle se lee algo
 [![Original, antes y masa de sombra ajustada](MANTA_M2A_MASAS_COMPARATIVA.jpg)](MANTA_M2A_MASAS_COMPARATIVA.jpg)
 
 ## Estado de trabajo y horarios
+
+**10 dic., tras la revisión de uñas.** Uña ancha restituida y bordes afinados en la copia. Sin sombras ni subida de nota.
 
 **10 dic., después de la tanda de las 10:51.** Uñas y lateral del pequeño revisados y aplicados a la copia. Próxima comprobación: la transición del lateral en recorte y conjunto antes de dar por buena la forma.
 
