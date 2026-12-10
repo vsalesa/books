@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 10 dic., tanda 15:00 Madrid · Eje del dedo y relación con la suela · 5/10 cotejos del ciclo nuevo.
+**Último cotejo para el SVG:** 10 dic., tanda 15:30 Madrid · Plano y canto libre de la uña · 8/10 cotejos del ciclo nuevo.
+
+**F1 · La uña debe leerse como superficie, no como raya.** En el recorte original se distingue un plano iluminado en escorzo y un canto delantero que se pierde hacia el lado; no se aprecia un perímetro cerrado uniforme. Las variantes parten de la misma copia «Sombra sin ribete», sin tocar el contorno del dedo, el grano probado, el apoyo ni las uñas vecinas. El original se usa solo para cotejar.
+
+| Cotejo interno | Qué se prueba | Resultado |
+| --- | --- | --- |
+| 6 de 10 | Atenuar la línea antigua sin construir volumen (79 píxeles) | La raya pierde peso, pero la uña se vuelve indefinida. Descartada. |
+| 7 de 10 | Dibujar el plano en escorzo con luz interior (146 píxeles) | Se lee una superficie, aunque el plano parece demasiado uniforme y el canto no explica el giro. Descartada. |
+| 8 de 10 | Plano más canto corto y variable, sin cerrar el perfil (145 píxeles) | Se lee mejor que la raya en el recorte; todavía no valida la uña a tamaño de salida y no corrige la inclinación. Conservar como estudio. |
+
+[Cotejo al 50 %, recorte y escena](PIE_F1_UNA_COTEJO_INTERNO.jpg) · [Script](estudio_una_f1.py) · [Capa de estudio 8](PIE_F1_UNA_CAPA.png), origen (904, 332) sobre el estudio de apoyo y el gradiente 10, nunca sobre otro boceto. Sin integrar ni subir nota. **Siguiente:** probar el grano siguiendo el límite de la sombra, no todo el dedo; comprobar que no ensucia la uña ni tapa el giro. Si vuelve a fallar el apoyo, revisar por separado el plano del calzado.
+
+### Prueba anterior · eje y suela F1
 
 **F1 · No corregir el apoyo solo estirando la punta.** Abrí el recorte hasta incluir la costura, el canto de la suela y el resto de dedos. La referencia tiene una zona de apoyo más plana y contacto más seguidos; la copia muestra un arco de plantilla visible más ancho delante del dedo. Los cantos no coinciden al escalar sin deformar. La cuadrícula usa la alineación aproximada anterior, sin encajar por el extremo del dedo: sirve para señalar la diferencia, no para dictar un desplazamiento exacto. No se cuenta como cotejo extra.
 
