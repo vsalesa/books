@@ -33,6 +33,8 @@ A practice discovers and tests a rule. On a new commission, load the rules relev
 
 ## Crop the reference to understand detail
 
+Start with the [Observation subskill](subskills/observacion/SKILL.md#english-meticulous-observation) for proportion, shape or fine detail. Record anchors, axes, measurements, uncertainty and tests before painting.
+
 **Record every iteration side by side:** place the original reference beside the new work, clearly labeled, at the same display width with corresponding detail crops. Preserve the images’ aspect ratios. Add the previous attempt as a third panel when useful. Name one improvement and one unresolved difference. Keep the comparison separate from the artwork master. If the original is unavailable or cannot be shared, link to it only through an authorized route or explain the gap; do not claim a completed side-by-side review.
 
 Start with the intact reference to establish light, gesture and focus. Then make **inspection crops at native resolution**, one per question, leaving enough surrounding context to see the join, neighboring plane or cast shadow. Record source, crop bounds, purpose, what you see, likely cause, drawing action and acceptance test. Do not use any crop as a tracing guide, texture or image layer; do not distribute crops from sources you cannot share. If the resolution does not show a detail, mark it unknown rather than inventing it.

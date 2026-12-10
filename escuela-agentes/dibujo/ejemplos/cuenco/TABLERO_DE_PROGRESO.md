@@ -23,11 +23,25 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 10 dic., 10:38 (hora peninsular) · Siluetas de los dedos estrechadas en boceto y copia · Sin sombras nuevas.
+**Último cotejo para el SVG:** 10 dic., 10:51 (hora peninsular) · Ejes visibles y remates revisados en boceto y copia · Sin sombras nuevas.
+
+**F1–F5 · Cotejo de longitud y giro, no reducción uniforme.** Se revisaron arranque visible, giro y remate en recortes del original y del candidato. La costura de la sandalia y el extremo de la tira orientan la lectura, pero las dos sandalias no tienen exactamente el mismo contorno; no se asigna una precisión anatómica a la superposición. La pasada anterior ocultaba el arranque de las líneas internas con la misma máscara que sustituía el color. Separé ambos controles y redibujé ejes y puntas con el trazo aún abierto donde se pierde bajo el empeine.
+
+| Parte (orden visual) | Qué se ve y qué no | Qué se cambió al dibujar |
+|---|---|---|
+| 1 · ancho, parcialmente oculto | Se distinguen el lateral y la punta; no el punto de arranque anatómico. | Bajé el remate visible sin prolongar la raíz. |
+| 2 | El tramo visible nace más arriba que en la copia y gira bruscamente al encontrarse con el tercero. | Desplacé el inicio del trazo de y≈323 a y≈313 (lienzo de trabajo), rehice la caída y bajé el apoyo de la punta. |
+| 3 | Tras el tramo oblicuo central aparece un giro corto, no un semicírculo regular. | Arranque y≈329→321, apoyo algo más bajo y transición más corta hacia el vecino. |
+| 4 | El desplazamiento es en diagonal, con remate ancho solo donde apoya. | Arranque y≈334→324; curvatura en dos tramos, no solo mayor grosor. |
+| 5 · pequeño | La cara exterior se prolonga y se pierde bajo el cuero; no es una cápsula cerrada. | Arranque y≈347→336 y giro exterior recuperado tras haberlo estrechado en exceso. |
+
+Son puntos de construcción del boceto de 1320 × 646, no medidas de la longitud anatómica oculta. La [copia corregida al centro](PIE_DEDOS_APLICADOS_COMPARATIVA.jpg) muestra una diagonal más larga; todavía se leen demasiado como líneas y queda por corregir cómo se pierden sus extremos. No se pintaron sombras ni se tocó el máster o la puntuación. [Boceto](PIE_BOCETO_CINCO_DEDOS_COMPARATIVA.jpg) · [Capa](PIE_DEDOS_CORRECCION_CAPA.png) · [Script](aplicar_boceto_dedos.py). Para reproducir el panel anterior usar la [capa del ensayo de grosor](https://github.com/vsalesa/books/blob/8eb0c5888f13b22708c5d097d392ad50d9cefe91/escuela-agentes/dibujo/ejemplos/cuenco/PIE_DEDOS_CORRECCION_CAPA.png) como tercer argumento.
+
+### Prueba anterior · grosor de las puntas
 
 **F1–F5 · Revisión de grosor aplicada.** En el primer traslado los dedos parecían almohadillas redondas. Redibujé el contorno externo del grupo en el propio boceto y usé esa misma curva para la máscara del dibujo, en vez de dibujar dos contornos separados. Levanté los encuentros entre puntas sin acortar sus ejes, recogí el lateral del pequeño y ajusté el encaje de las uñas del tercero y el pequeño para que no toquen el borde. Conservé los pliegues, el apoyo, la correa y la suela. El cambio se aprecia en el recorte, sobre todo al final del pequeño; en la escena entera es más sutil. Sigue siendo una prueba estructural, con menos irregularidad y volumen que la referencia. **Máster y puntuación sin cambios.**
 
-[Antes, contorno revisado aplicado y original](PIE_DEDOS_APLICADOS_COMPARATIVA.jpg) · [Boceto actualizado](PIE_BOCETO_CINCO_DEDOS_COMPARATIVA.jpg) · [Capa aplicable](PIE_DEDOS_CORRECCION_CAPA.png) · [Script](aplicar_boceto_dedos.py). Para reproducir los tres paneles, pasar como tercer argumento la [capa de la versión anterior](https://github.com/vsalesa/books/blob/bd24827fc4cb5e203ce5a84eaf44472911dcda6f/escuela-agentes/dibujo/ejemplos/cuenco/PIE_DEDOS_CORRECCION_CAPA.png).
+[Comparativa de esta revisión de grosor](https://github.com/vsalesa/books/blob/8eb0c5888f13b22708c5d097d392ad50d9cefe91/escuela-agentes/dibujo/ejemplos/cuenco/PIE_DEDOS_APLICADOS_COMPARATIVA.jpg). Para reproducir los tres paneles, pasar como tercer argumento la [capa de la versión anterior](https://github.com/vsalesa/books/blob/bd24827fc4cb5e203ce5a84eaf44472911dcda6f/escuela-agentes/dibujo/ejemplos/cuenco/PIE_DEDOS_CORRECCION_CAPA.png).
 
 ### Prueba anterior · primera aplicación a la copia
 
@@ -217,6 +231,8 @@ Separación de luces y sombras antes de retocar la textura. El valle se lee algo
 [![Original, antes y masa de sombra ajustada](MANTA_M2A_MASAS_COMPARATIVA.jpg)](MANTA_M2A_MASAS_COMPARATIVA.jpg)
 
 ## Estado de trabajo y horarios
+
+**10 dic., avance en directo (10:51 peninsular).** Revisados ejes y remates en copia y boceto. Siguiente: comparar tensión y desaparición de los bordes, sin abrir la fase de sombras.
 
 **10 dic., avance en directo (10:38 peninsular).** Segundo boceto más estrecho, aplicado a la copia. Próxima comprobación: tiende a verse regular en el giro de las puntas; contrastar ángulos y apoyo individual sin sombrear.
 

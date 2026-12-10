@@ -21,6 +21,8 @@ Ejes de iteración, no notas de calidad: una variable puede estar `pasa`, `itera
 
 ## Procedimiento
 
+En la primera observación y al volver a medir, usa la [subskill de Observación](subskills/observacion/SKILL.md) para el registro espacial y la ficha por rasgo.
+
 1. **Fijar el punto de partida.** Guardar versión, intención, escala de salida y referencias. Leer el conjunto primero; inventariar todas las zonas visibles con el [control de cobertura](CONTROL_COBERTURA.md). Dividir cada zona por planos, materiales o función cuando cambie su comportamiento. Marcar lo que debe preservarse.
 2. **Recorrer las variables, antes de pintar.** En cada zona anotar diferencia observada, evidencia en recorte, causa probable (no necesariamente cierta), gravedad y veredicto. Los defectos de comprensión y geometría anteceden a los de valores y apoyo; estos anteceden a materia y pulido. Preparar el [plan previo de técnicas](PLAN_TECNICAS.md) solo para el siguiente bloque. Recuperar la técnica por el ID y la causa, no por el objeto: L2 se necesita tanto para un pliegue como para un plano de piedra.
 3. **Elegir una causa por vuelta.** Escoger la más temprana que desbloquea las demás. Declarar qué queda inmóvil y qué se va a probar. Escribir un criterio visible antes de pintar: «Se lee la cara en miniatura sin una raya blanca», no «queda mejor».

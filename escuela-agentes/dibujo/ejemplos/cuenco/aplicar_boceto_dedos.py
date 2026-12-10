@@ -66,8 +66,6 @@ extent*=smoothstep((y-(338-.24*(x-900)))/5)
 # Protect the sole stitch at independently inspected support anchors.
 stitch_y=np.interp(x,[886,900,930,970,1000,1030,1049],[373,388,400,407,406,400,395])
 extent*=smoothstep((stitch_y-1.5-y)/4.5)
-shape=mask[:,:,None]*skin+(1-mask[:,:,None])*insole
-
 stroke=Image.new('RGBA',(w*S,h*S))
 draw=ImageDraw.Draw(stroke)
 def mark(points,color,px,fade_start=True,fade_end=True):
@@ -86,16 +84,22 @@ for j,toe in enumerate(digits):
     for f in toe['folds']:
         mark(f,(112,100,90,125),.96)
 m=np.asarray(stroke.resize((w,h),Image.Resampling.LANCZOS)).astype(float)
-ink=(m[:,:,3]/255*mask)[:,:,None]
-shape=shape*(1-ink)+m[:,:,:3]*ink
 
 alpha=extent[:,:,None]
-flattened=np.rint(np.clip(roi*(1-alpha)+shape*alpha,0,255)).astype('uint8')
+# Separations in the sketch reach past the color replacement; do not make
+# the opacity ramp falsely read as the visible length of a toe.
+# Existing leather is protected: only pixels in the independently observed
+# upper skin region receive a faint continuation of the line.
+base=roi*(1-alpha)+(mask[:,:,None]*skin+(1-mask[:,:,None])*insole)*alpha
+upper_skin=smoothstep((roi.mean(axis=2)-151)/39) * smoothstep((x-908)/14)*smoothstep((1049-x)/9)
+sup=np.maximum(extent,.64*upper_skin)
+line_strength=(m[:,:,3]/255*mask*sup)[:,:,None]
+flattened=np.rint(np.clip(base*(1-line_strength)+m[:,:,:3]*line_strength,0,255)).astype('uint8')
 out=np.asarray(master).copy()
 out[y0:y1,x0:x1]=flattened
 changed=np.any(out!=np.asarray(master),axis=2)
 assert changed.sum()>1000 and changed.sum()==changed[y0:y1,x0:x1].sum()
-assert (out[y0:y1,x0:x1][extent==0]==roi[extent==0]).all()
+assert (out[y0:y1,x0:x1][sup==0]==roi[sup==0]).all()
 candidate=Image.fromarray(out)
 candidate.save('CANDIDATO_COMPLETO_LOCAL.png')
 # Store an exactly reproducible, economical patch for the editable project.
@@ -128,7 +132,7 @@ if len(sys.argv)>3:
     assert prior.size==(w,h)
     before.paste(prior,(x0,y0),prior)
     assert np.any(np.asarray(before)!=out)
-labels=['ANTES · PRIMER REDIBUJO' if len(sys.argv)>3 else 'ANTES · MONTAJE VIGENTE',
-        'DESPUÉS · CONTORNO MÁS ESTRECHO','REFERENCIA ORIGINAL']
+labels=['ANTES · VERSIÓN MÁS ESTRECHA' if len(sys.argv)>3 else 'ANTES · MONTAJE VIGENTE',
+        'DESPUÉS · EJES Y PUNTAS REVISADOS','REFERENCIA ORIGINAL']
 render([before,candidate,ref],labels,420).save(
     'PIE_DEDOS_APLICADOS_COMPARATIVA.jpg',quality=90,optimize=True)

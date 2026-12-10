@@ -16,6 +16,8 @@ La referencia permite leer decisiones visuales, no trasladar píxeles. La salida
 
 ## Trocear la referencia para entender el detalle
 
+Empieza por la [subskill de Observación](subskills/observacion/SKILL.md) si vas a comparar forma, proporción o microdetalle. Cierra la ficha de anclas, ejes, medidas, dudas y pruebas antes de pintar.
+
 **Evidencia obligatoria de cada iteración:** preparar y conservar (mostrar solo cuando corresponda a lo que pide el director) la referencia original al lado del dibujo nuevo, con paneles identificados, mismo ancho de presentación y recortes homólogos de la zona trabajada, sin deformar las proporciones. Si ayuda, añadir la versión anterior como tercer panel. Nombrar una diferencia que mejoró y otra que siga abierta. La comparación es una lámina aparte, nunca parte del máster. Si falta el original o no está autorizado compartirlo, enlazarlo de forma autorizada o dejar señalado el motivo y no presentar la revisión como una comparación completa.
 
 **No te quedes en la superficie.** Abre el original completo, sitúa la dirección de luz, el gesto y el foco y luego haz recortes **de observación**, a resolución nativa. Toma un recorte por pregunta: ¿dónde se dobla el cuero?, ¿cómo gira un pómulo?, ¿dónde se esconde un rizo?, ¿qué parte de la expresión se lee en una comisura? Incluye alrededor suficiente para ver el anclaje, el plano vecino o la sombra. Conserva un mapa de recortes (fuente, coordenadas y propósito); no uses el recorte como fondo, textura o calco. No publiques recortes de una fuente no autorizada para compartir.
