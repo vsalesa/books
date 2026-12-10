@@ -23,7 +23,15 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 10 dic., 12:00 Madrid · Contraste de alineación y prueba de separación F4 · No se integra.
+**Último cotejo para el SVG:** 10 dic., 12:30 Madrid · Arranque visible del dedo pequeño corregido en la copia · Boceto.
+
+**F5 · La separación empieza en el pie, no en la correa.** Amplié la unión usando el registro de escala uniforme anterior. Distinguí el borde interior visible del cuero y el tramo en que desaparece el arranque de la separación entre el cuarto dedo y el pequeño. La curva de la banda de la copia se cierra antes hacia la punta; no puedo alinear los dedos por esa banda. En la referencia la línea de separación se pierde en la piel antes de tocar el cuero. Eliminé esa prolongación del boceto de la copia y rehice solo el primer giro; conservé el tramo distal, la uña, el contorno exterior y el apoyo.
+
+[Antes, corrección aplicada y original, en recorte y escena](PIE_DEDOS_APLICADOS_COMPARATIVA.jpg) · [Capa de trabajo previa](https://github.com/vsalesa/books/blob/1d4a8f787eaeddce8d88e2a335316f79ca6cd889/escuela-agentes/dibujo/ejemplos/cuenco/PIE_DEDOS_CORRECCION_CAPA.png). La prueba cambia 173 píxeles en el nacimiento del trazo. La separación se pierde antes en el recorte, sin desplazamiento global; el cambio es demasiado pequeño para acreditar una mejora de composición. Se conserva solo como ajuste de la copia de boceto, no como mejora del máster ni de nota. Sin tocar la correa ni las sombras.
+
+**Siguiente comprobación:** rotar la práctica a F2. Identificar dónde termina el plano de su uña y comparar ancho de uña y de dedo en el mismo corte antes de retocar el contorno.
+
+### Prueba anterior · alineación y separación del cuarto dedo
 
 **F4 · Antes de estrechar, comprobar el encaje.** La referencia nativa mide 1820 × 864 y el montaje 1320 × 646. Redimensionar la primera a todo el segundo lienzo, como hacía el cotejo anterior, comprimía el ancho relativo alrededor de un 3 %. Repetí el registro con giro, traslación y escala uniforme desde el original. Usé dos anclas aproximadas de la suela para encajar y dejé fuera el nudo del tobillo como testigo: su centro no coincide, con un desfase visual aproximado de 27 px en unidades del montaje. Puede deberse tanto al distinto dibujo de la correa como a la perspectiva; no sirve para deducir que un dedo deba moverse 27 px. El eje de la correa no se tomó como borde del cuero.
 
@@ -35,7 +43,7 @@
 
 **F5 · Curva del dedo pequeño junto a la correa.** Registré el boceto del pie completo sobre el original con las dos anclas de la suela y amplié el encuentro con la banda. En la referencia el borde inferior gira hacia arriba antes de acercarse al cuero; en la copia seguía casi horizontal y se doblaba tarde. La distancia a la correa mezcla dos cosas: forma del dedo y posición del cuero. No la usé para estrechar todo el dedo ni para inventar su raíz oculta. Rehice solo el tramo que une la punta con el lateral, conservando el apoyo central, la uña, los pliegues y la correa, y apliqué esa curva a una copia del dibujo.
 
-[Antes, corrección aplicada y original, en recorte y escena](PIE_DEDOS_APLICADOS_COMPARATIVA.jpg) · [Boceto entero registrado](PIE_BOCETO_COMPLETO_COTEJO.jpg). La diferencia se aprecia al ampliar; no resuelve todavía el volumen que se percibe en la escena entera. La comparación arroja 251 píxeles distintos frente a la [capa anterior](https://github.com/vsalesa/books/blob/65f681d0bb2df40b12a9ec27cfbfecc3ec840cf1/escuela-agentes/dibujo/ejemplos/cuenco/PIE_DEDOS_CORRECCION_CAPA.png), limitados al giro con su transición local. La referencia solo interviene en el cotejo. **Candidato de boceto, sin cambios de sombras, nota ni máster.**
+[Antes, corrección aplicada y original, en recorte y escena](https://github.com/vsalesa/books/blob/5e2cde2c656186aeb903ffbef9d1db771259dd9e/escuela-agentes/dibujo/ejemplos/cuenco/PIE_DEDOS_APLICADOS_COMPARATIVA.jpg) · [Boceto entero registrado](https://github.com/vsalesa/books/blob/5e2cde2c656186aeb903ffbef9d1db771259dd9e/escuela-agentes/dibujo/ejemplos/cuenco/PIE_BOCETO_COMPLETO_COTEJO.jpg). La diferencia se aprecia al ampliar; no resuelve todavía el volumen que se percibe en la escena entera. La comparación arroja 251 píxeles distintos frente a la [capa anterior](https://github.com/vsalesa/books/blob/65f681d0bb2df40b12a9ec27cfbfecc3ec840cf1/escuela-agentes/dibujo/ejemplos/cuenco/PIE_DEDOS_CORRECCION_CAPA.png), limitados al giro con su transición local. La referencia solo interviene en el cotejo. **Candidato de boceto, sin cambios de sombras, nota ni máster.**
 
 **Siguiente comprobación:** revisar si el cuarto dedo tiene el mismo problema o si el ancho aparente nace de una separación demasiado abierta. No replicar automáticamente la corrección del pequeño.
 
