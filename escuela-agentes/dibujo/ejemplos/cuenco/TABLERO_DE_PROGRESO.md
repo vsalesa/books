@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 10 dic., después de las 13:30 Madrid · Apoyo e inclinación F1 · 3/10 cotejos internos.
+**Último cotejo para el SVG:** 10 dic., tanda 14:00 Madrid · Apoyo tonal de F1 · 6/10 cotejos internos.
+
+**F1 · ¿Falta apoyo o la sombra hace que parezca levantado?** Apliqué las tres pruebas por separado sobre la copia del cotejo 3. La escala es uniforme y el ajuste local es aproximado; la referencia no entra en las capas. Conservé la forma, la uña, F2 y la suela.
+
+| Cotejo interno | Variable probada | Resultado |
+| --- | --- | --- |
+| 4 de 10 | Sombra proyectada bajo la punta (206 píxeles) | Se ve como mancha separada; no corrige la lectura elevada. Descartada. |
+| 5 de 10 | Gradiente de sombra propia en la cara lateral (283 píxeles) | El volumen mejora frente al plano claro en el recorte, pero el borde inferior parece dibujado y el apoyo no se resuelve en la escena. Conservar la hipótesis, no la máscara. |
+| 6 de 10 | Acento corto fuera del dedo (34 píxeles) | Apenas cambia el apoyo y añade una marca aislada. Descartado. |
+
+[Cotejo interno: original al 50 %, recorte y escena](PIE_F1_APOYO_TONAL_COTEJO.jpg) · [Script reproducible](estudio_apoyo_tonal_f1.py). Sin cambio de máster, capa vigente ni puntuación. **Siguiente:** reconstruir el gradiente sobre la cara del dedo siguiendo el giro y sin delinear el contorno. Comprobar si la inclinación sigue fuera antes de tocar de nuevo la silueta. No enviar un comparativo al chat antes de diez cotejos distintos y una mejora visible.
+
+### Prueba anterior · geometría del apoyo F1
 
 **F1 · El dedo parecía levantado, no solo plano.** Volví al boceto antes de cambiar luces. Alineé la referencia local en torno al canto de la uña, sin forzar a coincidir la punta ni la suela. El desfase se aprecia sobre todo bajo la parte visible del dedo; el contacto exacto en el original se mezcla con sombra, así que no lo doy por medido al píxel. Mantengo iguales el anclaje de la uña, el dedo vecino y la suela en las tres pruebas.
 
