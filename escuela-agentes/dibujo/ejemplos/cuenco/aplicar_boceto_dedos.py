@@ -1,5 +1,5 @@
 """Reproduce the shape-only study on a copy of the montage.
-Usage: python aplicar_boceto_dedos.py original.png CUENCO_MONTAJE_SEPIA.ora
+Usage: python aplicar_boceto_dedos.py original.png CUENCO_MONTAJE_SEPIA.ora [capa_anterior.png]
 The reference is only used for the final comparison panels, never for paint.
 """
 import ast
@@ -31,13 +31,9 @@ def cubic(points):
         out.extend(np.column_stack(((1-t)**3,3*t*(1-t)**2,3*t*t*(1-t),t**3))@p)
     return out
 
-# Independently drawn visible front footprint; closes above the modified region.
-# The terminal edge doesn't cross the stitch line or the fore strap.
-sole_edge=[(894,337),(898,337),(904,336),(908,338),
-           (901,343),(898,350),(900,355),(902,361),(911,367),(918,366),
-           (919,371),(928,379),(940,379),(945,384),(956,389),(969,388),
-           (975,395),(991,398),(1002,391),(1006,395),(1015,399),(1023,397),
-           (1032,395),(1039,390),(1043,383),(1046,378),(1048,372),(1052,369)]
+# Use the exact same visible footprint as the sketch, not a second wider contour.
+sole_edge=next(ast.literal_eval(n.value) for n in tree.body if isinstance(n,ast.Assign)
+               and any(isinstance(t,ast.Name) and t.id=='footprint' for t in n.targets))
 def at(p):
     return ((p[0]-x0)*S,(p[1]-y0)*S)
 mask=Image.new('L',(w*S,h*S))
@@ -126,5 +122,13 @@ def render(ims,labels,tile):
         c.paste(im.crop(crop).resize((tile-2,h1),Image.Resampling.LANCZOS),(left+1,36))
         c.paste(im.resize((tile-2,h2),Image.Resampling.LANCZOS),(left+1,46+h1))
     return c.crop((0,0,ww,52+h1+h2))
-render([master,candidate,ref],['ANTES · MONTAJE VIGENTE','DESPUÉS · DEDOS CORREGIDOS','REFERENCIA ORIGINAL'],420).save(
+before=master.copy()
+if len(sys.argv)>3:
+    prior=Image.open(sys.argv[3]).convert('RGBA')
+    assert prior.size==(w,h)
+    before.paste(prior,(x0,y0),prior)
+    assert np.any(np.asarray(before)!=out)
+labels=['ANTES · PRIMER REDIBUJO' if len(sys.argv)>3 else 'ANTES · MONTAJE VIGENTE',
+        'DESPUÉS · CONTORNO MÁS ESTRECHO','REFERENCIA ORIGINAL']
+render([before,candidate,ref],labels,420).save(
     'PIE_DEDOS_APLICADOS_COMPARATIVA.jpg',quality=90,optimize=True)

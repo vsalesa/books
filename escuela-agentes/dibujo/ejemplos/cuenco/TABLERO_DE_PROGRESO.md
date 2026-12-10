@@ -23,11 +23,17 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 10 dic., 10:35 (hora peninsular) · Cinco dedos redibujados sobre una copia del montaje · Acabado pendiente.
+**Último cotejo para el SVG:** 10 dic., 10:38 (hora peninsular) · Siluetas de los dedos estrechadas en boceto y copia · Sin sombras nuevas.
+
+**F1–F5 · Revisión de grosor aplicada.** En el primer traslado los dedos parecían almohadillas redondas. Redibujé el contorno externo del grupo en el propio boceto y usé esa misma curva para la máscara del dibujo, en vez de dibujar dos contornos separados. Levanté los encuentros entre puntas sin acortar sus ejes, recogí el lateral del pequeño y ajusté el encaje de las uñas del tercero y el pequeño para que no toquen el borde. Conservé los pliegues, el apoyo, la correa y la suela. El cambio se aprecia en el recorte, sobre todo al final del pequeño; en la escena entera es más sutil. Sigue siendo una prueba estructural, con menos irregularidad y volumen que la referencia. **Máster y puntuación sin cambios.**
+
+[Antes, contorno revisado aplicado y original](PIE_DEDOS_APLICADOS_COMPARATIVA.jpg) · [Boceto actualizado](PIE_BOCETO_CINCO_DEDOS_COMPARATIVA.jpg) · [Capa aplicable](PIE_DEDOS_CORRECCION_CAPA.png) · [Script](aplicar_boceto_dedos.py). Para reproducir los tres paneles, pasar como tercer argumento la [capa de la versión anterior](https://github.com/vsalesa/books/blob/bd24827fc4cb5e203ce5a84eaf44472911dcda6f/escuela-agentes/dibujo/ejemplos/cuenco/PIE_DEDOS_CORRECCION_CAPA.png).
+
+### Prueba anterior · primera aplicación a la copia
 
 **F1–F5 · El boceto se convierte en corrección del dibujo.** Apliqué las cinco siluetas y sus solapes al montaje de estudio, con uñas de formas y tamaños distintos y pliegues cortos. El parche sustituye las antiguas puntas y sus rebordes blancos, no añade un calco sobre ellas. Se mantuvo la gama sepia de la escena y no se hizo una nueva pasada de sombras ni textura. En el conjunto se ve el cambio de postura y proporciones; el antepié aún queda plano y los bordes de alguna uña son más limpios que en el original. No se toca el máster ni se eleva la nota.
 
-[Comparativa del dibujo: antes, copia corregida y original](PIE_DEDOS_APLICADOS_COMPARATIVA.jpg) · [Capa que reproduce la corrección](PIE_DEDOS_CORRECCION_CAPA.png) · [Script de la aplicación](aplicar_boceto_dedos.py). El PNG se coloca en (886, 314) sobre el montaje de 1320 × 646 con modo Normal a 100 %. Se verificó que el resultado coincide píxel a píxel con la copia corregida y que no cambió nada fuera del recorte de trabajo. El original se usa solo para la lámina de cotejo.
+[Comparativa de esta primera aplicación](https://github.com/vsalesa/books/blob/bd24827fc4cb5e203ce5a84eaf44472911dcda6f/escuela-agentes/dibujo/ejemplos/cuenco/PIE_DEDOS_APLICADOS_COMPARATIVA.jpg). El PNG se coloca en (886, 314) sobre el montaje de 1320 × 646 con modo Normal a 100 %. Se verificó que el resultado coincide píxel a píxel con la copia corregida y que no cambió nada fuera del recorte de trabajo. El original se usa solo para la lámina de cotejo.
 
 **Siguiente:** refinar el remate de los dedos cuarto y pequeño en la copia corregida y comprobar las proporciones a tamaño final. Conservar las sombras en espera.
 
@@ -211,6 +217,8 @@ Separación de luces y sombras antes de retocar la textura. El valle se lee algo
 [![Original, antes y masa de sombra ajustada](MANTA_M2A_MASAS_COMPARATIVA.jpg)](MANTA_M2A_MASAS_COMPARATIVA.jpg)
 
 ## Estado de trabajo y horarios
+
+**10 dic., avance en directo (10:38 peninsular).** Segundo boceto más estrecho, aplicado a la copia. Próxima comprobación: tiende a verse regular en el giro de las puntas; contrastar ángulos y apoyo individual sin sombrear.
 
 **10 dic., avance en directo (10:35 peninsular).** El boceto se aplicó a una copia del montaje. Comparativa y capa separada guardadas; no se tocaron el máster ni el sombreado final.
 
