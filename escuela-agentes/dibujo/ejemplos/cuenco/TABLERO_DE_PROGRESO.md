@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 10 dic., tanda 18:00 Madrid · Plano distal de F2 · 11 cotejos del ciclo nuevo.
+**Último cotejo para el SVG:** 10 dic., tanda 18:30 Madrid · Transición F2–F3 · 14 cotejos del ciclo nuevo.
+
+**F2–F3 · La media tinta sola no corrige el perfil.** El original muestra un lateral sombreado que desemboca en el apoyo; la copia conserva un frente más plano. Consulté [Studies of Feet, Walter Shirlaw (National Gallery of Art)](https://www.nga.gov/artworks/184354-studies-feet) para distinguir la sombra que modela cada dedo de la sombra proyectada bajo el pie. La postura y la luz que hay que igualar siguen siendo las del original del cuenco. Ningún píxel de la referencia ni de la lámina externa se incorporó al dibujo.
+
+| Cotejo interno | Qué se prueba | Resultado |
+| --- | --- | --- |
+| 12 | Acento corto en el contacto (164 píxeles) | Refuerza una raya existente, no el volumen. Descartado. |
+| 13 | Media tinta más ancha sobre el lateral de F3 (369 píxeles) | Da algo de relieve en recorte, pero junto a la uña se lee como mancha separada; no mejora el apoyo en el conjunto. Descartada. |
+| 14 | Gradiente hacia la suela (183 píxeles) | Redondea la punta en el recorte, pero no resuelve el desajuste de perfil que se ve al 50 %. Descartado. |
+
+[Original, variantes, cotejo al 50 % y conjunto](PIE_F2_F3_TRANSICION_COTEJO_INTERNO.jpg) · [Script](estudio_transicion_f2_f3.py). Sin capa nueva, cambio de nota o actualización del máster. No se envió otro comparativo. **Siguiente:** reconstruir solo el perfil distal de F3 con anclas propias y volver a comparar antes de añadir sombra.
+
+### Prueba anterior · plano distal de F2
 
 **F2 · Dar volumen al dedo sin volver a dibujar su contorno.** Comprobé distintas transiciones entre la cara que recibe luz, la que gira y el canto junto a la suela. El original muestra un giro amplio, no una sombra del ancho de una línea. Quedaron intactas la uña, la corrección del solape previo, la suela y la silueta. No se usaron píxeles de la referencia para dibujar.
 
