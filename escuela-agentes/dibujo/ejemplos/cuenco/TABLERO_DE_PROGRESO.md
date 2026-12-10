@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 10 dic., 13:30 Madrid · Contacto F1–F2: prueba larga descartada, acento corto en estudio.
+**Último cotejo para el SVG:** 10 dic., después de las 13:30 Madrid · Apoyo e inclinación F1 · 3/10 cotejos internos.
+
+**F1 · El dedo parecía levantado, no solo plano.** Volví al boceto antes de cambiar luces. Alineé la referencia local en torno al canto de la uña, sin forzar a coincidir la punta ni la suela. El desfase se aprecia sobre todo bajo la parte visible del dedo; el contacto exacto en el original se mezcla con sombra, así que no lo doy por medido al píxel. Mantengo iguales el anclaje de la uña, el dedo vecino y la suela en las tres pruebas.
+
+| Cotejo interno | Variable probada | Resultado |
+| --- | --- | --- |
+| 1 de 10 | Bajar únicamente la salida inferior (110 píxeles cambiados) | Añade apoyo, pero redondea demasiado el remate inferior. Descartado. |
+| 2 de 10 | Girar el perfil hacia fuera sin forzar la base (176 píxeles) | Se acerca al giro lateral, pero no resuelve el aspecto levantado. Descartado. |
+| 3 de 10 | Repartir el giro hacia el apoyo de forma progresiva (185 píxeles) | Es el candidato más cercano en el recorte; todavía no valida el contacto en la escena. Se conserva como copia de estudio. |
+
+[Control interno: original al 50 % sobre cada variante, recorte y escena](PIE_F1_APOYO_COTEJO_INTERNO.jpg) · [Script](estudio_apoyo_f1.py) · [Capa candidata del boceto](PIE_F1_APOYO_CAPA.png), mismo origen (886, 314) que la capa de dedos. No aplicar encima la capa tonal anterior: fue trazada sobre otra geometría. Ningún cambio al máster, la capa de boceto vigente o la nota. **Siguiente:** comprobar cuánto de la separación que queda es hueco real y cuánto es la sombra de contacto antes de volver a pintar el lateral. No enviar un comparativo al chat antes de diez cotejos desde la instrucción de Víctor.
+
+### Prueba anterior · contacto entre los dos primeros dedos
 
 **Contacto entre F1 y F2 · No convertir la sombra en otra línea.** Partí del boceto con la capa tonal F1. Separé el contacto entre dedos de la sombra propia del segundo. En el original la oscuridad se concentra donde se juntan abajo, no a lo largo de toda la división. La prueba larga del lado de F2 reforzaba la línea y hacía más visible la separación artificial. La descarté y probé un acento corto del lado de F1, que se pierde antes de la uña. El cambio está confinado a 44 píxeles internos (x 914–918, y 355–365); no mueve la silueta ni la uña.
 
