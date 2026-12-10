@@ -23,7 +23,18 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 10 dic., tanda 16:30 Madrid · Plano de apoyo debajo de F1 · 13 cotejos desde la última entrega.
+**Último cotejo para el SVG:** 10 dic., tanda 17:00 Madrid · Giro tonal de la punta · 2/10 cotejos del ciclo nuevo.
+
+**F1 · El tono del lateral se revisa con la suela ya corregida.** La selección 13 se compartió a las 16:31 Madrid; empieza otro ciclo desde c22e10e8. Evalué si la punta pierde el aspecto plano sin recurrir a un nuevo contorno oscuro. Las dos variantes parten del apoyo 13 y del plano de uña 8; se conserva la forma y no cambian suela, uña o F2. La superposición al 50 % señala diferencias, sin usar los píxeles de la referencia para pintar.
+
+| Cotejo interno | Qué se prueba | Resultado |
+| --- | --- | --- |
+| 1 de 10 | Extender la media tinta hacia abajo sin añadir un reflejo (196 píxeles) | Se nota principalmente al ampliar; sigue plano a escala del documento. Descartada. |
+| 2 de 10 | Empezar el giro más arriba, con un reflejo breve dentro de la cara (253 píxeles) | Se distingue mejor el volumen en el recorte, sin dibujar un ribete nuevo. Aún no devuelve el escorzo ni el grano del original. Capa de estudio. |
+
+[Cotejo al 50 %, recorte y escena](PIE_F1_GIRO_COTEJO_INTERNO.jpg) · [Script](estudio_giro_f1.py) · [Capa 2](PIE_F1_GIRO_CAPA.png), aplicar en (896, 349) exclusivamente sobre el estudio de apoyo, gradiente, uña y suela 13. Sin cambio de máster o nota. **Siguiente:** no seguir profundizando la misma sombra si apenas se distingue en conjunto; revisar una cara de F2 y la transición entre ambos. Volver a F1 para el grano cuando el grupo comparta la misma lectura de luz.
+
+### Prueba anterior · plano de apoyo bajo F1
 
 **F1 · La suela influye en el aspecto levantado.** En el original, los dedos apoyan contra una superficie que conserva media tinta hasta la costura, con oscuridades locales. En la copia, una extensión oscura sin transición separaba visualmente el dedo de la costura. Ensayé solo los valores de la plantilla, sin desplazar contorno, uñas, dedos ni puntadas. En el panel el original está alineado de manera aproximada a escala uniforme, no se usa como textura.
 
