@@ -23,11 +23,19 @@
 
 ## Última evolución del dibujo
 
+**Último cotejo para el SVG:** 10 dic., 10:00 (hora peninsular) · Uña del dedo vecino al pequeño · Sin integrar ni cambiar nota.
+
+**Pie · Uña del dedo vecino al pequeño.** Lo identifiqué por el solape con el dedo pequeño confirmado, no por las máscaras antiguas. En el original, el costado se curva hacia una punta más retraída, el pliegue de la falange no atraviesa todo el dedo y la uña termina en un borde oblicuo y parcialmente visible. En el montaje el contorno es más redondo y la uña se confunde con el sombreado. Ensayé solo el borde parcial y una luz suave en el plano ungueal: cambian 158 píxeles, sin tocar el contorno, el dedo pequeño ni la suela. Se lee un poco mejor en el recorte, no en la escena entera. **No se integra ni sube la nota.** La diferencia que toca resolver es el contorno distal retraído; más contraste en la uña no lo corrige.
+
+[![Original, montaje y ensayo de la uña](PIE_DEDO_VECINO_UNA_COMPARATIVA.jpg)](PIE_DEDO_VECINO_UNA_COMPARATIVA.jpg) · [Código de la prueba](prueba_una_dedo_vecino.py)
+
+### Prueba anterior · cara y canto de la correa
+
 **F7 · Cara y canto de la correa.** En el original, el tramo ancho tiene una cara principal de valor irregular y una caída más oscura hacia el canto. El candidato ensanchado parecía una banda casi plana. Sobre esa copia aclaré suavemente la cara y oscurecí la caída con dos transiciones sepia; no moví el contorno ni añadí vetas. Cambian 3.308 píxeles respecto al candidato ancho, dentro de la zona ensayada, y el alfa es idéntico. En el recorte mejora el volumen, pero la diferencia es pequeña en la escena entera y el cuero sigue demasiado liso. **Se guarda como candidato, sin integrar ni cambiar nota.** La pasada de textura deberá romper las marcas estiradas y dibujar vetas cortas, variables y orientadas al giro, no un rayado uniforme.
 
 [![Original, correa ancha y prueba de cara y canto](PIE_CORREA_PLANOS_COMPARATIVA.jpg)](PIE_CORREA_PLANOS_COMPARATIVA.jpg) · [Código de la prueba](prueba_planos_correa.py)
 
-**Siguiente diferencia para aislar · dedo vecino del pequeño:** cotejar su contorno, los pliegues de flexión y el encaje de la uña; ensayar un rasgo solo si se verifica la identidad en las dos imágenes. Después retomar las vetas de la correa y el canto de la suela.
+**Siguientes pruebas:** redibujar el contorno distal del dedo vecino; retomar vetas de la correa y canto de la suela por separado.
 
 ### Prueba anterior · ancho en todo el recorrido
 
@@ -175,6 +183,8 @@ Separación de luces y sombras antes de retocar la textura. El valle se lee algo
 [![Original, antes y masa de sombra ajustada](MANTA_M2A_MASAS_COMPARATIVA.jpg)](MANTA_M2A_MASAS_COMPARATIVA.jpg)
 
 ## Estado de trabajo y horarios
+
+**10 dic., tanda de las 10:00 (hora peninsular).** Uña del dedo vecino al pequeño cotejada. No destaca en la escena entera; sin integrar ni cambiar nota. Siguiente: contorno distal, sin oscurecer el empeine.
 
 **10 dic., tanda de las 09:30 (hora peninsular).** Cara y canto de la correa cotejados sin cambiar forma ni subir nota. Siguiente: cotejo individual del dedo vecino del pequeño.
 

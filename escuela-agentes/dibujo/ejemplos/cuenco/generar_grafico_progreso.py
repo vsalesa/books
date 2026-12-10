@@ -31,7 +31,7 @@ def parse(src):
 def draw(src):
     groups,scores=parse(src)
     total=sum(scores.values());good=scores["3"]+scores["4"]
-    w=1480;ins=50;h=430+len(groups)*91
+    w=1480;ins=50;h=466+len(groups)*91
     ink="#272627";muted="#565355"
     items=[f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="name description">',
            "<title id=\"name\">Correspondencia con el original · estudio del cuenco</title>",
@@ -69,6 +69,9 @@ def draw(src):
             text(x+8,y+53,level if level=="—" else level+"/4",16,tt(level))
             items.append("</g>")
     text(ins,404+len(groups)*91,"Meta: 4/4 por detalle aplicable. Ensayado no significa aprobado. Sin promedios que oculten pendientes.",19,muted)
+    latest=re.search(r'^\*\*Último cotejo para el SVG:\*\* (.+)$',src,re.M)
+    if latest:
+        text(ins,438+len(groups)*91,latest[1],19,muted)
     items.extend(["</g>","</svg>"])
     return "\n".join(items)+"\n"
 
