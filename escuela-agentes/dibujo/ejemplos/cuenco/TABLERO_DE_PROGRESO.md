@@ -23,7 +23,15 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 10 dic., 10:30 (hora peninsular) · Solape del segundo y tercer dedo · Solo boceto, sin cambio de nota.
+**Último cotejo para el SVG:** 10 dic., 10:35 (hora peninsular) · Cinco dedos redibujados sobre una copia del montaje · Acabado pendiente.
+
+**F1–F5 · El boceto se convierte en corrección del dibujo.** Apliqué las cinco siluetas y sus solapes al montaje de estudio, con uñas de formas y tamaños distintos y pliegues cortos. El parche sustituye las antiguas puntas y sus rebordes blancos, no añade un calco sobre ellas. Se mantuvo la gama sepia de la escena y no se hizo una nueva pasada de sombras ni textura. En el conjunto se ve el cambio de postura y proporciones; el antepié aún queda plano y los bordes de alguna uña son más limpios que en el original. No se toca el máster ni se eleva la nota.
+
+[Comparativa del dibujo: antes, copia corregida y original](PIE_DEDOS_APLICADOS_COMPARATIVA.jpg) · [Capa que reproduce la corrección](PIE_DEDOS_CORRECCION_CAPA.png) · [Script de la aplicación](aplicar_boceto_dedos.py). El PNG se coloca en (886, 314) sobre el montaje de 1320 × 646 con modo Normal a 100 %. Se verificó que el resultado coincide píxel a píxel con la copia corregida y que no cambió nada fuera del recorte de trabajo. El original se usa solo para la lámina de cotejo.
+
+**Siguiente:** refinar el remate de los dedos cuarto y pequeño en la copia corregida y comprobar las proporciones a tamaño final. Conservar las sombras en espera.
+
+### Prueba anterior · solape del segundo y tercer dedo
 
 **F3 · Separación sobre el segundo dedo.** El primer tramo del boceto caía a la izquierda del surco visible, acortando la lectura del segundo dedo. Rehice el arranque y el giro de la separación; conservé la punta y la uña, y recorté solo los extremos de los dos pliegues que habrían atravesado el borde nuevo. En cinco cortes de observación (y 335, 345, 355, 360 y 366 del marco de 1320 × 646), la línea anterior quedaba unos 6–11 px a la izquierda de las anclas manuales. La nueva cae dentro de 1 px de esas anclas de construcción; no es una medida de precisión artística, pues el valle original es ancho y difuso. El solape se lee mejor en la hoja a escala común; el montaje no cambia y no se revisan todavía sus sombras.
 
@@ -203,6 +211,8 @@ Separación de luces y sombras antes de retocar la textura. El valle se lee algo
 [![Original, antes y masa de sombra ajustada](MANTA_M2A_MASAS_COMPARATIVA.jpg)](MANTA_M2A_MASAS_COMPARATIVA.jpg)
 
 ## Estado de trabajo y horarios
+
+**10 dic., avance en directo (10:35 peninsular).** El boceto se aplicó a una copia del montaje. Comparativa y capa separada guardadas; no se tocaron el máster ni el sombreado final.
 
 **10 dic., tanda de las 10:30 (hora peninsular).** Solape del segundo y el tercer dedo corregido en el boceto. Sin integrar ni cambiar nota; sigue el contorno final del cuarto.
 
