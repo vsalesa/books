@@ -85,6 +85,8 @@ for j,toe in enumerate(digits):
     if j in (1,2,3,4):
         mark(edge if j in (3,4) else edge[:-3],(94,82,73,[0,117,112,119,107][j]),[0,1.10,1.18,1.16,1.06][j],axis=True)
     mark(toe['nail'],(106,94,83,178 if j==0 else 132),1.15 if j==0 else 1.02)
+    if 'nail_hint' in toe:
+        mark(toe['nail_hint'],(108,96,86,75),.7)
     if j==0:
         mark(geometry('large_nail_upper'),(112,96,83,129),.95)
     for f in toe['folds']:
@@ -144,7 +146,7 @@ if len(sys.argv)>3:
     assert prior.size==(w,h)
     before.paste(prior,(x0,y0),prior)
     assert np.any(np.asarray(before)!=out)
-labels=['ANTES · LÍNEA LARGA HACIA LA CORREA' if len(sys.argv)>3 else 'ANTES · MONTAJE VIGENTE',
-        'DESPUÉS · ARRANQUE VISIBLE DEL DEDO PEQUEÑO','REFERENCIA ORIGINAL']
+labels=['ANTES · UÑA REDONDEADA' if len(sys.argv)>3 else 'ANTES · MONTAJE VIGENTE',
+        'DESPUÉS · BORDE VISIBLE DE LA UÑA F2','REFERENCIA ORIGINAL']
 render([before,candidate,ref],labels,420).save(
     'PIE_DEDOS_APLICADOS_COMPARATIVA.jpg',quality=90,optimize=True)

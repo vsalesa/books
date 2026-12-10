@@ -23,11 +23,17 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 10 dic., 12:30 Madrid · Arranque visible del dedo pequeño corregido en la copia · Boceto.
+**Último cotejo para el SVG:** 10 dic., 13:00 Madrid · Borde visible de la uña F2 trasladado a la copia · Boceto.
+
+**F2 · La forma de la uña, no un óvalo más pequeño.** Amplié el segundo dedo a partir del gordo, identificable por los dos solapes visibles. En el mismo recorte con escala uniforme, ambos anchos proyectados de uña guardan una proporción parecida respecto a su dedo (alrededor de tres cuartos; estimación visual, no medición anatómica). La diferencia más clara es el perfil: la copia cerraba el contorno con un arco redondo parecido al de las otras uñas; en el original destaca un borde distal oblicuo y se pierde el límite hacia la falange. Redibujé ese canto y dejé solo un indicio tenue atrás para que la uña no desapareciera. El tamaño del dedo, su silueta y sus pliegues no se alteraron.
+
+[Antes, corrección aplicada y original a dos escalas](PIE_DEDOS_APLICADOS_COMPARATIVA.jpg). Cambian 181 píxeles, todos en el entorno de la uña. Se distingue al ampliar, pero no cambia la lectura de la escena. La corrección queda en la copia de boceto, sin subir nota ni modificar el máster. La [capa anterior](https://github.com/vsalesa/books/blob/bdc1a707a524a7060baf6d2ab4b63bee87dbdea4/escuela-agentes/dibujo/ejemplos/cuenco/PIE_DEDOS_CORRECCION_CAPA.png) reproduce el antes. **Siguiente:** examinar si el pliegue visible de F2 ayuda a leer la inflexión de la falange o si sobra alguno de los dos trazos de la copia. Sin sombras.
+
+### Prueba anterior · arranque visible de la separación F5
 
 **F5 · La separación empieza en el pie, no en la correa.** Amplié la unión usando el registro de escala uniforme anterior. Distinguí el borde interior visible del cuero y el tramo en que desaparece el arranque de la separación entre el cuarto dedo y el pequeño. La curva de la banda de la copia se cierra antes hacia la punta; no puedo alinear los dedos por esa banda. En la referencia la línea de separación se pierde en la piel antes de tocar el cuero. Eliminé esa prolongación del boceto de la copia y rehice solo el primer giro; conservé el tramo distal, la uña, el contorno exterior y el apoyo.
 
-[Antes, corrección aplicada y original, en recorte y escena](PIE_DEDOS_APLICADOS_COMPARATIVA.jpg) · [Capa de trabajo previa](https://github.com/vsalesa/books/blob/1d4a8f787eaeddce8d88e2a335316f79ca6cd889/escuela-agentes/dibujo/ejemplos/cuenco/PIE_DEDOS_CORRECCION_CAPA.png). La prueba cambia 173 píxeles en el nacimiento del trazo. La separación se pierde antes en el recorte, sin desplazamiento global; el cambio es demasiado pequeño para acreditar una mejora de composición. Se conserva solo como ajuste de la copia de boceto, no como mejora del máster ni de nota. Sin tocar la correa ni las sombras.
+[Antes, corrección aplicada y original, en recorte y escena](https://github.com/vsalesa/books/blob/bdc1a707a524a7060baf6d2ab4b63bee87dbdea4/escuela-agentes/dibujo/ejemplos/cuenco/PIE_DEDOS_APLICADOS_COMPARATIVA.jpg) · [Capa de trabajo previa](https://github.com/vsalesa/books/blob/1d4a8f787eaeddce8d88e2a335316f79ca6cd889/escuela-agentes/dibujo/ejemplos/cuenco/PIE_DEDOS_CORRECCION_CAPA.png). La prueba cambia 173 píxeles en el nacimiento del trazo. La separación se pierde antes en el recorte, sin desplazamiento global; el cambio es demasiado pequeño para acreditar una mejora de composición. Se conserva solo como ajuste de la copia de boceto, no como mejora del máster ni de nota. Sin tocar la correa ni las sombras.
 
 **Siguiente comprobación:** rotar la práctica a F2. Identificar dónde termina el plano de su uña y comparar ancho de uña y de dedo en el mismo corte antes de retocar el contorno.
 
