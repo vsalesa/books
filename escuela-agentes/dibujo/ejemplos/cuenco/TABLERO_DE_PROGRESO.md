@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 10 dic., tanda 16:00 Madrid · Grano en la sombra propia · 10/10 cotejos del ciclo nuevo.
+**Último cotejo para el SVG:** 10 dic., tanda 16:30 Madrid · Plano de apoyo debajo de F1 · 13 cotejos desde la última entrega.
+
+**F1 · La suela influye en el aspecto levantado.** En el original, los dedos apoyan contra una superficie que conserva media tinta hasta la costura, con oscuridades locales. En la copia, una extensión oscura sin transición separaba visualmente el dedo de la costura. Ensayé solo los valores de la plantilla, sin desplazar contorno, uñas, dedos ni puntadas. En el panel el original está alineado de manera aproximada a escala uniforme, no se usa como textura.
+
+| Cotejo interno | Qué se prueba | Resultado |
+| --- | --- | --- |
+| 11 | Banda clara continua (1554 píxeles) | Se lee como ribete brillante suspendido sobre el cuero. Descartada. |
+| 12 | Banda clara con contacto local (1576 píxeles) | Se distingue el apoyo, pero sigue pareciendo un segundo canto sobre la costura. Descartada. |
+| 13 | Media tinta ancha y baja hasta la costura, con contacto discreto (1602 píxeles) | Se lee mejor el plano a tamaño del documento sin la raya brillante; el dedo apoya mejor visualmente, aunque la punta sigue distinta del original. Capa de estudio, no integración. |
+
+[Original, antes y selección 13](PIE_F1_SUELA_SELECCION.jpg) · [Cotejo completo](PIE_F1_SUELA_COTEJO_INTERNO.jpg) · [Script](estudio_plano_suela_f1.py) · [Capa 13](PIE_F1_SUELA_CAPA.png), origen (884, 365) sobre el estudio de apoyo, gradiente y uña. No altera el máster o la puntuación. **Siguiente:** reconstruir el giro del lateral a partir del apoyo mejor definido, y después ajustar el grano para que acompañe el giro.
+
+### Prueba anterior · grano de F1
 
 **F1 · El grano no debe parecer suciedad.** Sobre la misma copia con la uña del cotejo 8, probé dos ritmos de trama sin mover la forma, la uña, la luz general ni los dedos vecinos. El panel incluye el pie a escala nativa, además del recorte, el original superpuesto al 50 % y la escena completa.
 
