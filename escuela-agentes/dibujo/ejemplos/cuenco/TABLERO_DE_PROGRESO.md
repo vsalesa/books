@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 10 dic., tanda 20:00 Madrid · Perfil distal de F4 · 25 cotejos del ciclo nuevo.
+**Último cotejo para el SVG:** 10 dic., tanda 20:30 Madrid · Contacto F4–F5 · 28 cotejos del ciclo nuevo.
+
+**F4–F5 · Oscurecer el hueco sin contornear los dedos.** En el original, la sombra más profunda nace en el encuentro de los dedos y se pierde bajo las almohadillas. La copia tenía una franja lisa y continua sin ese giro. Las pruebas cambian solo los valores de la suela cercana, sin retocar la silueta, las uñas ni la costura. La referencia entra únicamente en el cotejo.
+
+| Cotejo interno | Qué se prueba | Resultado |
+| --- | --- | --- |
+| 26 | Sombra corta en la separación (175 píxeles modificados) | Se ve como una cuña aislada que no conecta con el apoyo. Descartada. |
+| 27 | Dos zonas de sombra bajo las almohadillas (607 píxeles) | Da algo de peso, pero queda interrumpida justo en el encuentro. Descartada. |
+| 28 | Penumbra continua bajo ambos dedos con acento corto en el hueco (531 píxeles) | Se distingue mejor el apoyo en el recorte; a escala de pie todavía falta modelar el lateral de F5. Capa de estudio. |
+
+[Original, variantes, cotejo al 50 % y conjunto](PIE_F4_F5_CONTACTO_COTEJO_INTERNO.jpg) · [Script](estudio_contacto_f4_f5.py) · [Capa 28](PIE_F4_F5_CONTACTO_CAPA.png) en (969, 387) sobre el perfil de F4. Sin cambio de nota o actualización del máster. No se envió otro comparativo. **Siguiente:** examinar solo la curva exterior del dedo pequeño (F5, a la derecha del recorte) con anclas propias; no confundirla con la sombra bajo el pie.
+
+### Prueba anterior · perfil distal de F4
 
 **F4 · Distinguir la almohadilla de la uña y del hueco hacia F5.** Revisé el borde con una cuadrícula local. El original baja con una curva más continua y la sombra en el hueco F4–F5 ayuda a que ambos dedos parezcan apoyados. En la copia, una franja lisa de suela bajo ambos dedos acentúa el efecto de flotación. Esta tanda solo probó geometría; la referencia se usó para comparar.
 
