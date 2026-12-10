@@ -1,0 +1,21 @@
+# Bodegón de frutas · primera prueba de transferencia
+
+Estudio original en color: pera verde inclinada en primer plano, manzana roja detrás y limón a la derecha, sobre una tela que entra por abajo. Una luz lateral alta desde la izquierda. No es una copia de una obra ni una prueba ciega; es una práctica asistida por referencias y la skill. No se usó generador de imágenes ni se importaron píxeles de las obras.
+
+![Bodegón de pera, manzana y limón](BODEGON_ESTUDIO.jpg)
+
+## Qué se tomó de cada referencia
+
+| Fuente | Pregunta | Decisión propia |
+| --- | --- | --- |
+| [Paul Cézanne, *Still Life with Apples and Pears*, The Met](https://www.metmuseum.org/art/collection/search/435883) | ¿Cómo diferenciar fruta por contorno y manchas de color? | Base ancha y cuello inclinado en la pera; hombros anchos separados por la depresión del pedúnculo en la manzana. Colores quebrados dentro de cada fruta. No se importó la perspectiva múltiple de la obra. |
+| [Jean Siméon Chardin, *Fruit, Jug, and a Glass*, National Gallery of Art](https://www.nga.gov/artworks/12202-fruit-jug-and-glass) | ¿Cómo unificar objetos distintos con luz lateral? | Una fuente alta a la izquierda; propia, proyectada y contacto son funciones distintas. Sin usar la cesta, la jarra, el vaso ni su distribución. |
+| [Paul Cézanne, *Dish of Apples*, The Met](https://www.metmuseum.org/art/collection/search/437989) | ¿Cómo dar relieve a una tela por crestas y valles? | La tela conduce desde la base del encuadre hacia el grupo, sin reproducir el recorrido de los pliegues de la pintura. Los contrastes más fuertes se reservaron para el contacto. |
+
+## Cotejos 
+
+1. **Forma y apoyos.** Primera pasada: la manzana tenía un pico y las frutas flotaban. Se invirtió el hundimiento del pedúnculo, se estrechó la sombra justo en los contactos y se revisó el solape pera/manzana. Las tres frutas se distinguen en pequeño; el apoyo, especialmente el del limón, aún admite revisión.
+2. **Plano y material.** Mancha más amplia en la manzana, marcas finas en la pera y puntos más pequeños y localizados en el limón. La textura del limón se empieza a diferenciar; los pliegues siguen demasiado regulares y la tela pide una trama más convincente.
+3. **Conjunto.** La luz tiene la misma procedencia en todas las piezas; el resultado es una primera prueba de composición y no demuestra una calidad equivalente a la de un estudio de copia. Siguiente: comparar por separado el giro de la piel del limón y un único pliegue sin retocar toda la escena.
+
+Reproducción local (Python, NumPy, Pillow y SciPy): `python pintar_bodegon.py BODEGON_ESTUDIO.jpg`. El script no necesita conectarse a internet ni descargar las referencias para reproducir la imagen. El resultado tiene semilla fija; los bytes pueden variar con versiones de las bibliotecas.
