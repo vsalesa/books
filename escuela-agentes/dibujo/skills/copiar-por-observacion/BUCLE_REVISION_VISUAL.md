@@ -2,6 +2,20 @@
 
 La revisión empieza por lo que la imagen debe comunicar, no por el primer defecto que alguien señala. Funciona con o sin original: en un estudio de observación se compara con el original; en una creación se compara cada rasgo con su referencia pertinente y el conjunto con el encargo. No medir semejanza que el encargo no exige. No aplicar todas las técnicas por defecto.
 
+## Tres ciclos obligatorios para toda la escena
+
+En cada ciclo, iterar **observar → corregir → aplicar → cotejar** antes de avanzar. Revisar cada elemento y luego la composición a tamaño final: un buen recorte no compensa un fallo en el conjunto.
+
+| Ciclo | Qué se cambia | Control para pasar al siguiente |
+|---|---|---|
+| 1 · Boceto | Silueta, proporciones, perspectiva, apoyos y solapes. Solo anotar luz y textura. | La forma se lee sin sombras en el boceto y en la versión aplicada. |
+| 2 · Sombras | Situar masas claras y oscuras y separar sombra propia, contacto y proyección. Usar pocos valores, sin usar degradados para corregirlas. | Se leen el volumen, el apoyo y la dirección de la luz con masas simples y coherentes. |
+| 3 · Gradientes | Afinar velocidad y dirección de las transiciones, anchura y dureza de bordes. No mover las masas ni la silueta para compensar. | Cada transición explica el giro o el material, sin halos ni sobrecontraste, en recorte y conjunto. |
+
+Si falla una transición, revisa si sus masas estaban bien puestas antes de retocarla. Si cambia un contorno importante, vuelve a boceto y revalida sombras y gradientes en la zona. Acabados de grano, trama y brillo solo después de estos controles.
+
+**English:** iterate independently across the whole scene: **sketch → shadow masses → gradients**. Accept each on the detail and the applied composition before advancing. Placement and contact belong to shadow masses; slope, width and edge softness belong to gradients. Reopen upstream gates when geometry or lighting placement changes.
+
 ## Inventario de variables en orden
 
 | ID | Variable | Qué se observa | Prueba visible |
