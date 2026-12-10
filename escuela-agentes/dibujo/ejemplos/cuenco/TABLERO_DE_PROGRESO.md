@@ -23,7 +23,20 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 10 dic., tanda 14:00 Madrid · Apoyo tonal de F1 · 6/10 cotejos internos.
+**Último cotejo para el SVG:** 10 dic., tanda 14:30 Madrid · Gradiente lateral de F1 · 10/10 cotejos internos.
+
+**F1 · La sombra debe llegar al borde sin convertirlo en una línea.** Cuatro pruebas separadas sobre el apoyo del cotejo 3, con la geometría bloqueada. El original se superpone al 50 % para el diagnóstico (alineación local aproximada a escala uniforme), no para pintar.
+
+| Cotejo interno | Variable probada | Resultado |
+| --- | --- | --- |
+| 7 de 10 | Suavizar el final de la máscara (249 píxeles) | La transición parece menos recortada, pero conserva un ribete claro. Descartada. |
+| 8 de 10 | Orientar la sombra por el giro y profundizar el centro (265 píxeles) | El centro se abomba y el ribete persiste. Descartada. |
+| 9 de 10 | Separar luz alta y medio tono (254 píxeles) | Mantiene la uña limpia, pero el lateral sigue pareciendo un parche. Descartada. |
+| 10 de 10 | Dejar que la sombra lateral alcance el borde de la piel (289 píxeles) | El ribete disminuye y el lateral gana volumen en el recorte. La inclinación no queda resuelta a escala de la escena. Copia de estudio; no integra ni sube nota. |
+
+[Original al 50 %, recorte y escena](PIE_F1_GRADIENTE_COTEJO_INTERNO.jpg) · [Script reproducible](estudio_gradiente_f1.py) · [Capa 10](PIE_F1_GRADIENTE_CAPA.png), aplicar en (896, 349) exclusivamente sobre el boceto del cotejo 3. **Siguiente:** no seguir oscureciendo. Volver a cotejar la inclinación con anclas locales independientes del extremo del dedo, y separar la bisagra visible de la sombra. No se ha enviado otra comparativa: ya se alcanzaron diez cotejos, pero falta una mejora visible en la composición.
+
+### Prueba anterior · apoyo tonal F1
 
 **F1 · ¿Falta apoyo o la sombra hace que parezca levantado?** Apliqué las tres pruebas por separado sobre la copia del cotejo 3. La escala es uniforme y el ajuste local es aproximado; la referencia no entra en las capas. Conservé la forma, la uña, F2 y la suela.
 
