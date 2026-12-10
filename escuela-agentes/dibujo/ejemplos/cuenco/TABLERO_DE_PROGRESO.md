@@ -23,7 +23,21 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 10 dic., 10:00 (hora peninsular) · Uña del dedo vecino al pequeño · Sin integrar ni cambiar nota.
+**Último cotejo para el SVG:** 10 dic., 10:22 (hora peninsular) · Boceto de los cinco dedos, sin sombras ni cambio de nota.
+
+**F1–F5 · Boceto anatómico completo, antes de sombrear.** Víctor señaló que los dedos eran demasiado cortos y gruesos, las uñas demasiado grandes y sin la forma propia de cada dedo, y faltaban los pliegues de flexión. Redibujé a línea el contorno, las uñas y los pliegues de los cinco dedos por separado. El extremo ancho izquierdo queda parcialmente oculto y no se completa. En la superposición se aprecia la progresión de las puntas y el tamaño decreciente de las uñas; todavía hay que desplazar el arranque de algunas separaciones hacia la derecha y suavizar los giros donde las puntas se juntan.
+
+| Dedo, de izquierda a derecha | Cotejo del boceto | Próxima comprobación |
+|---|---|---|
+| 1 · ancho, parcialmente oculto | Punta asimétrica y uña ancha con lado oculto. | No cerrar la uña ni prolongar su raíz en la zona oculta. |
+| 2 | Más largo que en el montaje; uña de lados rectos con giro oblicuo en el borde libre. | Ajustar inicio del solape con el tercero; evitar dos pliegues paralelos idénticos. |
+| 3 | Punta más larga y menos redonda, con uña en escorzo y un pliegue dominante. | Corregir el primer tramo del contorno sobre el segundo. |
+| 4 · vecino del pequeño | Uña más estrecha, con borde oblicuo, y pliegues que pierden el trazo hacia los lados. | Ajustar la curvatura final y el encaje con el pequeño sin engordar la punta. |
+| 5 · pequeño confirmado | Uña más corta y redondeada, separada del borde del dedo. | Ajustar el eje y el remate inferior sin inventar el límite oculto. |
+
+[Hoja de cotejo a la misma escala](PIE_BOCETO_CINCO_DEDOS_COMPARATIVA.jpg) · [Trazos reproducibles](boceto_cinco_dedos.py). El rojo del cotejo corresponde a la silueta, el azul a las uñas y el verde a los pliegues. **Es un boceto de estudio, no una intervención en el montaje y no una subida de nota.** No se pintaron sombras ni se modificó la correa o la suela.
+
+### Prueba anterior · borde de una sola uña
 
 **Pie · Uña del dedo vecino al pequeño.** Lo identifiqué por el solape con el dedo pequeño confirmado, no por las máscaras antiguas. En el original, el costado se curva hacia una punta más retraída, el pliegue de la falange no atraviesa todo el dedo y la uña termina en un borde oblicuo y parcialmente visible. En el montaje el contorno es más redondo y la uña se confunde con el sombreado. Ensayé solo el borde parcial y una luz suave en el plano ungueal: cambian 158 píxeles, sin tocar el contorno, el dedo pequeño ni la suela. Se lee un poco mejor en el recorte, no en la escena entera. **No se integra ni sube la nota.** La diferencia que toca resolver es el contorno distal retraído; más contraste en la uña no lo corrige.
 
@@ -183,6 +197,8 @@ Separación de luces y sombras antes de retocar la textura. El valle se lee algo
 [![Original, antes y masa de sombra ajustada](MANTA_M2A_MASAS_COMPARATIVA.jpg)](MANTA_M2A_MASAS_COMPARATIVA.jpg)
 
 ## Estado de trabajo y horarios
+
+**10 dic., tanda en directo (10:22 peninsular).** Boceto lineal de los cinco dedos y superposición de cotejo. Siguiente: corregir solapes y giros de contorno; las sombras quedan en espera.
 
 **10 dic., tanda de las 10:00 (hora peninsular).** Uña del dedo vecino al pequeño cotejada. No destaca en la escena entera; sin integrar ni cambiar nota. Siguiente: contorno distal, sin oscurecer el empeine.
 
