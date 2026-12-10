@@ -23,11 +23,18 @@
 
 ## Última evolución del dibujo
 
+**M1b · Ancho del hombro bajo la cuerda.** En el original, la subida iluminada ocupa una cara más ancha que en el candidato. Ensayé extenderla hacia la izquierda, manteniendo el eje, el giro y el valle del perfil previo. Cambiaron 4.654 píxeles visibles respecto a ese candidato, todos en el lado ensayado; no cambiaron cordel ni las demás capas. La cara gana anchura en recorte, pero el cambio apenas se lee a escala de escena y no hace más coherente el contacto con la cuerda. **Conservo como candidato el perfil anterior; no integro la variante ni cambio la nota.** La siguiente tanda de manta debe pasar a otra diferencia concreta: los grupos y longitudes de flecos, sin rehacer el pliegue.
+
+[![Original, candidato anterior y prueba de hombro más ancho](MANTA_HOMBRO_BAJO_CUERDA_COMPARATIVA.jpg)](MANTA_HOMBRO_BAJO_CUERDA_COMPARATIVA.jpg) · [Código de la prueba](prueba_hombro_bajo_cuerda.py)
+
+**Siguiente diferencia para aislar · pie (F7):** comparar cómo se une el extremo delantero de la tira a la plantilla. Ensayar solo el cierre de esa unión, sin modificar la suela ni repintar la punta del dedo.
+
+### Prueba anterior · contorno distal del dedo pequeño
+
 **F5 · Contorno distal del dedo pequeño.** Al comparar el recorte identificado por Víctor, la punta del montaje se lee más ancha y plana en relación con su altura. Estreché solo el extremo pintado, sobre todo por el lado que da a la tira, con el arranque y la separación del dedo vecino como anclas. No añadí sombra ni usé las máscaras antiguas. Cambiaron 876 píxeles visibles dentro del perímetro y el alfa exterior del pie sigue intacto. En detalle se ve una punta algo más estrecha, pero el giro hacia la plantilla sigue pareciendo un reborde rígido y el pie apenas cambia a escala de escena. **No se integra ni sube nota.** La siguiente prueba del pie debe aislar otra zona: el anclaje delantero de la tira sobre la plantilla, no volver a retocar esta misma punta sin un redibujo de base.
 
 [![Original, montaje de control y prueba del contorno del dedo pequeño](PIE_DEDO_PEQUENO_CONTORNO_COMPARATIVA.jpg)](PIE_DEDO_PEQUENO_CONTORNO_COMPARATIVA.jpg) · [Código de la prueba](prueba_contorno_f5.py)
 
-**Siguiente diferencia para aislar · manta (M1b):** contrastar el ancho del hombro del pliegue a cada lado de la cuerda. Sobre el candidato de tres valores, ensanchar solo la cara clara del pliegue, manteniendo el eje, el valle y el contraste máximo.
 
 ### Prueba anterior · sección de tres valores
 
@@ -148,6 +155,8 @@ Separación de luces y sombras antes de retocar la textura. El valle se lee algo
 
 ## Estado de trabajo y horarios
 
+**10 dic., tanda de las 08:00 (hora peninsular).** Ancho del hombro cotejado; se conserva el candidato anterior sin integrar ni cambiar nota. Siguiente: inserción de la tira delantera en la plantilla (F7).
+
 **10 dic., tanda de las 07:00 (hora peninsular).** Contorno distal del dedo pequeño cotejado y guardado, sin integrar ni cambiar nota. Siguiente: ancho del hombro del pliegue bajo la cuerda (M1b).
 
 **10 dic., tanda de las 06:00 (hora peninsular).** Perfil de tres valores cotejado y guardado como candidato, sin integrar ni cambiar nota. Siguiente: ancho y altura de la punta del dedo pequeño (F5).
@@ -251,7 +260,7 @@ En las fichas de abajo, «comparativa» señala la mejor evidencia disponible, n
 | ID | Detalle | Nota | Estado | Qué falta o qué conservar | Comparativa y selección |
 |---|---|---:|---|---|---|
 | M1a | Perfil alto y sucesión de puntas | 1/4 | [ensayado](PLAN_MANTA_PUNTAS_Y_GRANO.md) | Rehacer hombros desiguales; la punta sola no reproduce la cadena. | [Comparativa](MANTA_PUNTAS_GRANO_COMPARATIVA.jpg). La punta se conserva como estudio artístico. No equivale al perfil original de crestas encadenadas. [Candidato de silueta](MANTA_CRESTA_PERFIL_COMPARATIVA.jpg): punta más baja y hombro continuo; faltan planos y pliegues. |
-| M1b | Pliegue bajo la cuerda | 1/4 | [ensayado](PLAN_PLIEGUE_BAJO_CUERDA.md) | Dar continuidad y estrechar el giro; verificar los dos lados de la cuerda. | [Comparativa](MANTA_PLIEGUE_BAJO_CUERDA_COMPARATIVA.jpg). Continuidad bajo la cuerda ensayada; falta estrechar el giro y marcar la caída. [Prueba del valle estrechado](MANTA_VALLE_BAJO_CUERDA_COMPARATIVA.jpg): la veladura sola no devuelve todo el relieve. [Prueba del lomo iluminado](MANTA_LOMO_BAJO_CUERDA_COMPARATIVA.jpg): el claro aislado tampoco basta a escala de escena. [Sección de tres valores](MANTA_PERFIL_BAJO_CUERDA_COMPARATIVA.jpg): el giro se lee mejor, pero aún falta ensanchar el hombro. |
+| M1b | Pliegue bajo la cuerda | 1/4 | [ensayado](PLAN_PLIEGUE_BAJO_CUERDA.md) | Dar continuidad y estrechar el giro; verificar los dos lados de la cuerda. | [Comparativa](MANTA_PLIEGUE_BAJO_CUERDA_COMPARATIVA.jpg). Continuidad bajo la cuerda ensayada; falta estrechar el giro y marcar la caída. [Prueba del valle estrechado](MANTA_VALLE_BAJO_CUERDA_COMPARATIVA.jpg): la veladura sola no devuelve todo el relieve. [Prueba del lomo iluminado](MANTA_LOMO_BAJO_CUERDA_COMPARATIVA.jpg): el claro aislado tampoco basta a escala de escena. [Sección de tres valores](MANTA_PERFIL_BAJO_CUERDA_COMPARATIVA.jpg): el giro se lee mejor, pero aún falta ensanchar el hombro. [Variante de hombro ancho](MANTA_HOMBRO_BAJO_CUERDA_COMPARATIVA.jpg): no reemplaza el candidato anterior. |
 | M1c | Trama alta: giro y grano | 2/4 | [ensayado](PLAN_MATERIA_CUENCO_Y_MANTA.md) | Separar hilo y pelo fino; girar y comprimir los cruces con cada cara. | [Comparativa](MANTA_Y_CUENCO_MATERIA_SEPIA_COMPARATIVA.jpg). La prueba anterior conserva la zona baja. [Último ensayo de trama alta](MANTA_TRAMA_ALTA_GIRO_COMPARATIVA.jpg): giro visible, fibras todavía demasiado uniformes. |
 | M2a | Lomo delantero y valle | 2/4 | [ensayado](PLAN_PLIEGUES_CENTRO.md) | Bajar el brillo sin perder el volumen; conservar la textura baja. | [Comparativa](MANTA_PLIEGUES_CENTRO_COMPARATIVA.jpg). Conservar la lectura del relieve como prueba. [Masas antes que trama](MANTA_M2A_MASAS_COMPARATIVA.jpg): el valle gana definición, pero sin cambio de nota. |
 | M2b | Flecos: raíces en el tejido | 1/4 | [ensayado](PLAN_FLECOS_MANTA.md) | Que algunos hilos del tejido continúen dentro del mechón. | [Comparativa](MANTA_FLECOS_DETALLE_COMPARATIVA.jpg). Se distinguen los cruces, pero no se adoptan: las raíces aún no nacen de la trama. |
