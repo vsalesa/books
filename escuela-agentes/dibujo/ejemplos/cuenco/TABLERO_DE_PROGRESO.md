@@ -23,7 +23,13 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 10 dic., después de las 13:00 Madrid · Primera prueba de luz, sombra y gradiente F1 · Capa de estudio.
+**Último cotejo para el SVG:** 10 dic., 13:30 Madrid · Contacto F1–F2: prueba larga descartada, acento corto en estudio.
+
+**Contacto entre F1 y F2 · No convertir la sombra en otra línea.** Partí del boceto con la capa tonal F1. Separé el contacto entre dedos de la sombra propia del segundo. En el original la oscuridad se concentra donde se juntan abajo, no a lo largo de toda la división. La prueba larga del lado de F2 reforzaba la línea y hacía más visible la separación artificial. La descarté y probé un acento corto del lado de F1, que se pierde antes de la uña. El cambio está confinado a 44 píxeles internos (x 914–918, y 355–365); no mueve la silueta ni la uña.
+
+[Original, contacto largo descartado, contacto corto y original superpuesto al 50 %](PIE_F1_F2_CONTACTO_COTEJO.jpg) · [Script](estudio_contacto_f1_f2.py) · [Capa de prueba](PIE_F1_F2_CONTACTO_CAPA.png), origen (914, 344) encima de la primera capa tonal. El acento se lee mejor ampliado pero por sí solo no reduce el grosor aparente del segundo dedo a tamaño de salida. Se guarda como prueba, no se integra en la composición ni sube nota. **Siguiente:** reconstruir por separado la sombra propia de F2, más amplia y suave que el contacto, sin copiar el gradiente de F1; comprobar primero sin añadir el acento.
+
+### Prueba anterior · luz y sombra del dedo gordo
 
 **F1 · ¿Grosor de forma o de luz?** En el dedo gordo del original, la cara iluminada gira hacia una media sombra; la oscuridad más concentrada queda cerca de la unión con el dedo vecino y el apoyo. La copia tenía una cara casi uniforme. Primero bloqueé luz, sombra propia y contacto en una copia. El primer suavizado dejaba una orla clara alrededor de la mancha; lo descarté. En su lugar dibujé una transición más ancha sobre la cara y un acento corto en la unión. No cambié la silueta, ni el trazo de la uña ni los dedos vecinos. La máscara solo modifica 274 píxeles internos; el montaje no cambia.
 
