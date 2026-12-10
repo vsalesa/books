@@ -23,7 +23,21 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 10 dic., tanda 17:30 Madrid · Solape F1–F2 · 6/10 cotejos del ciclo nuevo.
+**Último cotejo para el SVG:** 10 dic., tanda 18:00 Madrid · Plano distal de F2 · 11 cotejos del ciclo nuevo.
+
+**F2 · Dar volumen al dedo sin volver a dibujar su contorno.** Comprobé distintas transiciones entre la cara que recibe luz, la que gira y el canto junto a la suela. El original muestra un giro amplio, no una sombra del ancho de una línea. Quedaron intactas la uña, la corrección del solape previo, la suela y la silueta. No se usaron píxeles de la referencia para dibujar.
+
+| Cotejo interno | Qué se prueba | Resultado |
+| --- | --- | --- |
+| 7 | Sombra bajo la uña (197 píxeles) | La sombra cae demasiado abajo y deja un borde claro. Descartada. |
+| 8 | Sombra amplia sobre el lateral (301 píxeles) | El dedo recupera algo de volumen, pero la máscara deja un ribete que no existe así en el original. Descartada. |
+| 9 | Cambio de plano con reflejo (214 píxeles) | Se separan las caras, pero el filo claro vuelve a recortar el dedo. Descartada. |
+| 10 | Suavizar la transición al acercarse a la zona protegida (223 píxeles) | Mejora la pérdida junto a la uña; el borde inferior sigue demasiado artificial. Descartada. |
+| 11 | Usar la cobertura de la piel para que la sombra llegue al borde sin línea (364 píxeles) | El ribete pierde fuerza y el lateral gira mejor en el recorte; no cambia de forma inequívoca la lectura del pie entero. Capa de estudio. |
+
+[Cotejo al 50 %, recorte y escena](PIE_F2_PLANO_COTEJO_INTERNO.jpg) · [Script](estudio_plano_f2.py) · [Capa 11](PIE_F2_PLANO_CAPA.png), aplicar en (919, 352) sobre el estudio de unión. Sin cambiar el máster ni la nota; no se ha enviado otro comparativo. **Siguiente:** examinar el salto F2–F3 a escala de pie, sin copiar el mismo gradiente; si la forma y el apoyo no se leen, no añadas más textura.
+
+### Prueba anterior · solape F1–F2
 
 **F1–F2 · La unión no tiene la misma dureza de principio a fin.** Probé cómo pierde intensidad la separación entre los dos primeros dedos. En el original, la cara lateral de F2 ayuda a leer el solape; en la copia, una sola línea hacía casi todo el trabajo. Mantuve las dos uñas, el contorno externo y la suela.
 
