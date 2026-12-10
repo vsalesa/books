@@ -23,7 +23,13 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 10 dic., 10:22 (hora peninsular) · Boceto de los cinco dedos, sin sombras ni cambio de nota.
+**Último cotejo para el SVG:** 10 dic., 10:30 (hora peninsular) · Solape del segundo y tercer dedo · Solo boceto, sin cambio de nota.
+
+**F3 · Separación sobre el segundo dedo.** El primer tramo del boceto caía a la izquierda del surco visible, acortando la lectura del segundo dedo. Rehice el arranque y el giro de la separación; conservé la punta y la uña, y recorté solo los extremos de los dos pliegues que habrían atravesado el borde nuevo. En cinco cortes de observación (y 335, 345, 355, 360 y 366 del marco de 1320 × 646), la línea anterior quedaba unos 6–11 px a la izquierda de las anclas manuales. La nueva cae dentro de 1 px de esas anclas de construcción; no es una medida de precisión artística, pues el valle original es ancho y difuso. El solape se lee mejor en la hoja a escala común; el montaje no cambia y no se revisan todavía sus sombras.
+
+[Hoja de cotejo en su versión actual](PIE_BOCETO_CINCO_DEDOS_COMPARATIVA.jpg) · [Trazos reproducibles](boceto_cinco_dedos.py). **Siguiente:** comprobar el contorno final y el encaje del cuarto dedo con el pequeño, sin desplazar su uña para compensar el borde.
+
+### Base · boceto lineal de los cinco dedos
 
 **F1–F5 · Boceto anatómico completo, antes de sombrear.** Víctor señaló que los dedos eran demasiado cortos y gruesos, las uñas demasiado grandes y sin la forma propia de cada dedo, y faltaban los pliegues de flexión. Redibujé a línea el contorno, las uñas y los pliegues de los cinco dedos por separado. El extremo ancho izquierdo queda parcialmente oculto y no se completa. En la superposición se aprecia la progresión de las puntas y el tamaño decreciente de las uñas; todavía hay que desplazar el arranque de algunas separaciones hacia la derecha y suavizar los giros donde las puntas se juntan.
 
@@ -35,7 +41,7 @@
 | 4 · vecino del pequeño | Uña más estrecha, con borde oblicuo, y pliegues que pierden el trazo hacia los lados. | Ajustar la curvatura final y el encaje con el pequeño sin engordar la punta. |
 | 5 · pequeño confirmado | Uña más corta y redondeada, separada del borde del dedo. | Ajustar el eje y el remate inferior sin inventar el límite oculto. |
 
-[Hoja de cotejo a la misma escala](PIE_BOCETO_CINCO_DEDOS_COMPARATIVA.jpg) · [Trazos reproducibles](boceto_cinco_dedos.py). El rojo del cotejo corresponde a la silueta, el azul a las uñas y el verde a los pliegues. **Es un boceto de estudio, no una intervención en el montaje y no una subida de nota.** No se pintaron sombras ni se modificó la correa o la suela.
+[Hoja del primer boceto](https://github.com/vsalesa/books/blob/3f40699b078dd75a566a6e05dd0a1f95f053b8b9/escuela-agentes/dibujo/ejemplos/cuenco/PIE_BOCETO_CINCO_DEDOS_COMPARATIVA.jpg). El rojo del cotejo corresponde a la silueta, el azul a las uñas y el verde a los pliegues. **Es un boceto de estudio, no una intervención en el montaje y no una subida de nota.** No se pintaron sombras ni se modificó la correa o la suela.
 
 ### Prueba anterior · borde de una sola uña
 
@@ -197,6 +203,8 @@ Separación de luces y sombras antes de retocar la textura. El valle se lee algo
 [![Original, antes y masa de sombra ajustada](MANTA_M2A_MASAS_COMPARATIVA.jpg)](MANTA_M2A_MASAS_COMPARATIVA.jpg)
 
 ## Estado de trabajo y horarios
+
+**10 dic., tanda de las 10:30 (hora peninsular).** Solape del segundo y el tercer dedo corregido en el boceto. Sin integrar ni cambiar nota; sigue el contorno final del cuarto.
 
 **10 dic., tanda en directo (10:22 peninsular).** Boceto lineal de los cinco dedos y superposición de cotejo. Siguiente: corregir solapes y giros de contorno; las sombras quedan en espera.
 
