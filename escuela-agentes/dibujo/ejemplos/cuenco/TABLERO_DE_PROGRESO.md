@@ -23,7 +23,18 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 10 dic., tanda 15:30 Madrid · Plano y canto libre de la uña · 8/10 cotejos del ciclo nuevo.
+**Último cotejo para el SVG:** 10 dic., tanda 16:00 Madrid · Grano en la sombra propia · 10/10 cotejos del ciclo nuevo.
+
+**F1 · El grano no debe parecer suciedad.** Sobre la misma copia con la uña del cotejo 8, probé dos ritmos de trama sin mover la forma, la uña, la luz general ni los dedos vecinos. El panel incluye el pie a escala nativa, además del recorte, el original superpuesto al 50 % y la escena completa.
+
+| Cotejo interno | Qué se prueba | Resultado |
+| --- | --- | --- |
+| 9 de 10 | Grano agrupado por islas en el límite de la sombra (198 píxeles) | La densidad cambia como se buscaba, pero los grupos se leen como mancha separada. Descartado. |
+| 10 de 10 | Grano orientado según el giro, con menos agrupaciones gruesas (193 píxeles) | Menos salpicado, pero todavía parece más una textura pegada que una huella de grafito integrada. A escala nativa la diferencia no mejora claramente el pie. Descartado. |
+
+[Cotejo interno](PIE_F1_GRANO_COTEJO_INTERNO.jpg) · [Script](estudio_grano_f1.py). No se comparte otro comparativo ni se cambia el máster o la puntuación: diez pruebas son el mínimo, no la aprobación. **Siguiente:** no subir la cantidad de grano. Volver a observar el plano lateral y el contacto en el contexto de la suela y plantear una sombra propia más amplia antes de probar una trama más continua. Si el mismo microdetalle se atasca, avanzar en la suela sin alterar el conjunto del pie.
+
+### Prueba anterior · plano de la uña F1
 
 **F1 · La uña debe leerse como superficie, no como raya.** En el recorte original se distingue un plano iluminado en escorzo y un canto delantero que se pierde hacia el lado; no se aprecia un perímetro cerrado uniforme. Las variantes parten de la misma copia «Sombra sin ribete», sin tocar el contorno del dedo, el grano probado, el apoyo ni las uñas vecinas. El original se usa solo para cotejar.
 
