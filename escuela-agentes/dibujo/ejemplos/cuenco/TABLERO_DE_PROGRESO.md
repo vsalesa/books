@@ -23,11 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 10 dic., tras la revisión de uñas · Uña del gordo restituida y contorno afinado · Solo boceto.
+**Último cotejo para el SVG:** 10 dic., tanda de las 11:00 · Curvas y apoyo cotejados por superposición · Sigue en boceto.
+
+**F2–F5 · Curvatura antes que grosor.** Primero superpuse el trazado sobre el original en el mismo recorte y estudié el giro de cada separación. Bajar solo el apoyo del cuarto dedo cambió 193 píxeles de la capa y casi no se veía al reducir; queda descartado como solución por sí solo. En la variante siguiente rehice las curvas por tramos, corté su fuerza donde el borde se pierde sobre el empeine y revisé el giro inferior del cuarto dedo. El cuello del pequeño queda más recogido y el apoyo del cuarto baja levemente, sin tocar su uña. La placa del dedo gordo se conserva. No se aplicó una reducción uniforme.
+
+[Superposición de control, abajo a la derecha](PIE_BOCETO_CINCO_DEDOS_COMPARATIVA.jpg) · [Antes, variante aplicada y original, en recorte y escena](PIE_DEDOS_APLICADOS_COMPARATIVA.jpg) · [Capa aplicable](PIE_DEDOS_CORRECCION_CAPA.png) · [Script](aplicar_boceto_dedos.py). El original y el candidato comparten marco aproximado; la sandalia difiere y no se da por exacta la alineación. Las curvas se distinguen mejor al ampliar pero algunas puntas todavía parecen anchas en el conjunto. **Se guarda como candidato, sin aprobar ni pasar a sombras.** Para el panel anterior usar como tercer argumento la [capa de la tanda previa](https://github.com/vsalesa/books/blob/dac89f3149710ba280c23bb77285ea189d880eb8/escuela-agentes/dibujo/ejemplos/cuenco/PIE_DEDOS_CORRECCION_CAPA.png).
+
+**Siguiente:** separar ancho del cuerpo y ancho de punta en cortes perpendiculares, empezando por cuarto y pequeño, para corregir abultamientos sin acortar.
+
+### Prueba anterior · recuperación de la uña ancha
 
 **F1–F5 · Recuperación de la uña ancha y afinado del perfil.** El intento anterior dejó una sola raya donde la referencia todavía muestra una placa triangular en escorzo. En la copia corregida recuperé dos tramos de borde de distinta fuerza y una pequeña forma de valor plano; el lado que queda debajo del dedo vecino no se cerró con una línea. En el conjunto de los dedos ajusté a mano los pequeños quiebros en los apoyos y afiné el ancho de las separaciones, sin engordar otra vez la silueta. Se distingue al ampliar, pero el pie todavía se ve plano y no doy por cerrada la forma.
 
-[Antes, copia retocada y original](PIE_DEDOS_APLICADOS_COMPARATIVA.jpg) · [Boceto](PIE_BOCETO_CINCO_DEDOS_COMPARATIVA.jpg) · [Capa aplicable](PIE_DEDOS_CORRECCION_CAPA.png) · [Script](aplicar_boceto_dedos.py). El valor plano identifica la placa; no se añadieron sombras o gradientes. Máster y puntuación intactos. Para reproducir la comparación, la [capa anterior](https://github.com/vsalesa/books/blob/84a4c4f16da2904a398129035812334d9327b377/escuela-agentes/dibujo/ejemplos/cuenco/PIE_DEDOS_CORRECCION_CAPA.png) es el tercer argumento.
+[Comparativa de esta recuperación de la uña](https://github.com/vsalesa/books/blob/dac89f3149710ba280c23bb77285ea189d880eb8/escuela-agentes/dibujo/ejemplos/cuenco/PIE_DEDOS_APLICADOS_COMPARATIVA.jpg). El valor plano identifica la placa; no se añadieron sombras o gradientes. Máster y puntuación intactos. Para reproducir la comparación, la [capa anterior](https://github.com/vsalesa/books/blob/84a4c4f16da2904a398129035812334d9327b377/escuela-agentes/dibujo/ejemplos/cuenco/PIE_DEDOS_CORRECCION_CAPA.png) es el tercer argumento.
 
 **Siguiente:** comprobar el perfil inferior en cada apoyo y el arranque de las separaciones. Continuar el ciclo de boceto antes de pasar a sombras.
 
@@ -253,6 +261,8 @@ Separación de luces y sombras antes de retocar la textura. El valle se lee algo
 [![Original, antes y masa de sombra ajustada](MANTA_M2A_MASAS_COMPARATIVA.jpg)](MANTA_M2A_MASAS_COMPARATIVA.jpg)
 
 ## Estado de trabajo y horarios
+
+**10 dic., tanda de las 11:00 peninsular.** Superposición de curvas y apoyo antes y después; mejora local, puntas todavía anchas en conjunto. Sin sombras ni cambio de nota.
 
 **10 dic., tras la revisión de uñas.** Uña ancha restituida y bordes afinados en la copia. Sin sombras ni subida de nota.
 

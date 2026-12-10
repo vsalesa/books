@@ -71,18 +71,19 @@ stitch_y=np.interp(x,[886,900,930,970,1000,1030,1049],[373,388,400,407,406,400,3
 extent*=smoothstep((stitch_y-1.5-y)/4.5)
 stroke=Image.new('RGBA',(w*S,h*S))
 draw=ImageDraw.Draw(stroke)
-def mark(points,color,px,fade_start=True,fade_end=True):
+def mark(points,color,px,fade_start=True,fade_end=True,axis=False):
     path=cubic(points)
     for i,(a,b) in enumerate(zip(path,path[1:])):
         t=i/(len(path)-1)
         taper=min(1.,.22+(t if fade_start else .2)*7,.4+((1-t) if fade_end else .2)*7)
-        draw.line([at(a),at(b)],fill=(*color[:3],round(color[3]*taper)),
+        pressure=(.50+.50*min(1.0,abs(t-.27)*3.1)) if axis else 1.0
+        draw.line([at(a),at(b)],fill=(*color[:3],round(color[3]*taper*pressure)),
                   width=max(1,round(px*S*taper)))
 for j,toe in enumerate(digits):
     edge=toe['edge']
     # Preserve the shape that came from the sketch. Start under the group root.
     if j in (1,2,3,4):
-        mark(edge[:-3],(94,82,73,[0,117,112,119,107][j]),[0,1.10,1.18,1.16,1.06][j])
+        mark(edge if j in (3,4) else edge[:-3],(94,82,73,[0,117,112,119,107][j]),[0,1.10,1.18,1.16,1.06][j],axis=True)
     mark(toe['nail'],(106,94,83,178 if j==0 else 132),1.15 if j==0 else 1.02)
     if j==0:
         mark(geometry('large_nail_upper'),(112,96,83,129),.95)
@@ -143,7 +144,7 @@ if len(sys.argv)>3:
     assert prior.size==(w,h)
     before.paste(prior,(x0,y0),prior)
     assert np.any(np.asarray(before)!=out)
-labels=['ANTES · REVISIÓN DE UÑAS' if len(sys.argv)>3 else 'ANTES · MONTAJE VIGENTE',
-        'DESPUÉS · UÑA DEL GORDO Y PERFIL','REFERENCIA ORIGINAL']
+labels=['ANTES · REVISIÓN DEL PERFIL' if len(sys.argv)>3 else 'ANTES · MONTAJE VIGENTE',
+        'DESPUÉS · CURVATURA Y APOYOS','REFERENCIA ORIGINAL']
 render([before,candidate,ref],labels,420).save(
     'PIE_DEDOS_APLICADOS_COMPARATIVA.jpg',quality=90,optimize=True)
