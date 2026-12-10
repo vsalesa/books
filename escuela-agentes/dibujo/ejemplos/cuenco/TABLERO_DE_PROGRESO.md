@@ -23,11 +23,18 @@
 
 ## Última evolución del dibujo
 
+**F7 · Inserción de la correa delantera en la plantilla.** En el original la correa acaba en una base ancha que se funde con la plantilla; en el montaje termina en punta, dejando una franja clara hasta el canto. Prolongué solo el extremo de la correa con su textura existente. La primera variante parecía una lengüeta; la segunda lo apoya sobre una base más plana y ancha. Cambiaron 669 píxeles visibles dentro del perímetro y ninguno sobre la costura, la suela ni los dedos. La unión se lee mejor ampliada, pero aún parece sobrepuesta y a escala de escena la diferencia es pequeña. **Prueba no integrada; F7 sigue en 1/4.** Para retomar, dibujar el pie de la tira y su solape sobre el cuero como un encuentro de dos planos, no prolongar más la punta.
+
+[![Original, montaje de control y prueba de inserción](PIE_CORREA_INSERCION_COMPARATIVA.jpg)](PIE_CORREA_INSERCION_COMPARATIVA.jpg) · [Código de la prueba](prueba_insercion_correa.py)
+
+**Siguiente diferencia para aislar · dedo vecino del pequeño:** partir del pequeño confirmado, localizar visualmente la separación, la uña y el borde de apoyo del vecino inmediato en ambas imágenes. Solo si la correspondencia es inequívoca, ensayar un rasgo de ese dedo; en caso contrario, continuar con un plano del canto de la suela sin tocar su sombra exterior.
+
+### Prueba anterior · ancho del hombro
+
 **M1b · Ancho del hombro bajo la cuerda.** En el original, la subida iluminada ocupa una cara más ancha que en el candidato. Ensayé extenderla hacia la izquierda, manteniendo el eje, el giro y el valle del perfil previo. Cambiaron 4.654 píxeles visibles respecto a ese candidato, todos en el lado ensayado; no cambiaron cordel ni las demás capas. La cara gana anchura en recorte, pero el cambio apenas se lee a escala de escena y no hace más coherente el contacto con la cuerda. **Conservo como candidato el perfil anterior; no integro la variante ni cambio la nota.** La siguiente tanda de manta debe pasar a otra diferencia concreta: los grupos y longitudes de flecos, sin rehacer el pliegue.
 
 [![Original, candidato anterior y prueba de hombro más ancho](MANTA_HOMBRO_BAJO_CUERDA_COMPARATIVA.jpg)](MANTA_HOMBRO_BAJO_CUERDA_COMPARATIVA.jpg) · [Código de la prueba](prueba_hombro_bajo_cuerda.py)
 
-**Siguiente diferencia para aislar · pie (F7):** comparar cómo se une el extremo delantero de la tira a la plantilla. Ensayar solo el cierre de esa unión, sin modificar la suela ni repintar la punta del dedo.
 
 ### Prueba anterior · contorno distal del dedo pequeño
 
@@ -154,6 +161,8 @@ Separación de luces y sombras antes de retocar la textura. El valle se lee algo
 [![Original, antes y masa de sombra ajustada](MANTA_M2A_MASAS_COMPARATIVA.jpg)](MANTA_M2A_MASAS_COMPARATIVA.jpg)
 
 ## Estado de trabajo y horarios
+
+**10 dic., tanda de las 09:00 (hora peninsular).** Nuevo foco: solo pie y sandalia, una tanda cada 30 minutos. Inserción de la correa cotejada y guardada, sin integrar ni cambiar nota. Siguiente: dedo vecino del pequeño; manta y gravilla quedan en espera.
 
 **10 dic., tanda de las 08:00 (hora peninsular).** Ancho del hombro cotejado; se conserva el candidato anterior sin integrar ni cambiar nota. Siguiente: inserción de la tira delantera en la plantilla (F7).
 
@@ -289,7 +298,7 @@ En las fichas de abajo, «comparativa» señala la mejor evidencia disponible, n
 | F4 | Cuarto dedo: proporción, unión, uña | 1/4 | [ensayado](PLAN_CINCO_DEDOS.md) | Acortar y estrechar frente al tercero sin ennegrecer el contacto. | [Comparativa](CINCO_DEDOS_COMPARATIVA.jpg). Sin variante aceptada; la parte anterior sigue lisa y poco diferenciada del tercero. |
 | F5 | Dedo pequeño: visibilidad y apoyo | 1/4 | [ensayado](PLAN_CINCO_DEDOS.md) | Separarlo del vecino con un contacto pequeño y una uña discreta. | [Comparativa](CINCO_DEDOS_COMPARATIVA.jpg). No se distingue bien del vecino. La prueba no cambia el punto de partida.  [Nueva prueba](DEDOS_PLANOS_DISTALES_COMPARATIVA.jpg): La uña discreta no arregla por sí sola el solape. [Ensayo F5 corregido](DEDO_GORDO_FORMA_APOYO_COMPARATIVA.jpg): sigue sin asentarse bien. [Prueba de contacto F5](PIE_DEDO_PEQUENO_CONTACTO_COMPARATIVA.jpg): el reborde claro sigue presente. [Prueba del plano inferior](PIE_DEDO_PEQUENO_PLANO_COMPARATIVA.jpg): el reborde pierde presencia en recorte; la forma de la punta sigue pendiente. [Prueba del contorno distal](PIE_DEDO_PEQUENO_CONTORNO_COMPARATIVA.jpg): el estrechamiento aislado no cambia la lectura de la escena. |
 | F6 | Empeine: piel y textura fina | 2/4 | [ensayado](PLAN_CIERRE_CUERDA_Y_PIE.md) | Quitar el rayado sin aplanar la piel ni extender la sombra del pie. | [Comparativa](CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg). Se atenúa el rayado sin sombrear todo el empeine. El granulado se revisará en su escala. |
-| F7 | Tiras: arco, cruce, costura y cuero | 1/4 | [observado](PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Corregir recorrido y anchos antes del desgaste. | [Comparativa](TIRAS_DIMENSION_COMPARATIVA.jpg). Pruebas de proporciones registradas; no hay un cruce y una costura aceptados en conjunto. [Prueba del ancho en el giro](PIE_TIRA_EMPEINE_COMPARATIVA.jpg): el canto cambia, pero no recupera los planos del cuero. |
+| F7 | Tiras: arco, cruce, costura y cuero | 1/4 | [observado](PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Corregir recorrido y anchos antes del desgaste. | [Comparativa](TIRAS_DIMENSION_COMPARATIVA.jpg). Pruebas de proporciones registradas; no hay un cruce y una costura aceptados en conjunto. [Prueba del ancho en el giro](PIE_TIRA_EMPEINE_COMPARATIVA.jpg): el canto cambia, pero no recupera los planos del cuero. [Inserción delantera](PIE_CORREA_INSERCION_COMPARATIVA.jpg): base más plana pero el solape aún parece sobrepuesto. |
 | F8 | Suela: perfil, canto, costura y apoyo | 1/4 | [observado](PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Separar los planos y comprobar que apoyan antes de marcar costura. | [Comparativa](PIE_SANDALIA_ESTUDIO.jpg). Hay un canto de trabajo. [Prueba de contacto](PIE_SUELA_CONTACTO_COMPARATIVA.jpg): el apoyo apenas cambia a escala final; separar planos antes de insistir con el sombreado. |
 | F9 | Talón: forma y hueco | 1/4 | [observado](PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Distinguir el giro del talón de la forma de la correa. | [Comparativa](CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg). No hay una corrección independiente del talón aceptada. |
 | F10 | Lazo del tobillo | 1/4 | [observado](PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Aclarar solapes y largos desiguales sin duplicar curvas. | [Comparativa](TIRAS_COMPARATIVA.jpg). Solo observación de referencia y controles de cuero; el lazo aún no tiene selección. |
