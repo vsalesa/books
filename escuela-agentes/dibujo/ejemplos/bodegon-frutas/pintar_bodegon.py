@@ -329,17 +329,44 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment,contour_only=False):
         # This never displaces the mask, and fades before the silhouette.
         # Wide, recessed shoulder and separate dark root. Tilt the oval with
         # the viewed plane, and keep the near lip brighter than the deep wall.
-        width,depth,amount=64,26,.88
+        # Three planes in the recess: a broken warm shoulder, an angled inner
+        # wall and a deep socket. Move colour across value planes without
+        # drawing an oval around the stem or changing the silhouette.
         hx=dx+1.6
         hy=Y-(ty+4.4+.047*hx-.00155*hx*hx)
-        bowl=np.hypot(hx/width,hy/depth)
+        bowl=np.hypot(hx/61,hy/25)
         inset=smooth(.91,.995,mask)*(1-smooth(.957,.994,rr))
-        cavity=np.maximum(0,(1-smooth(.02,1.13,bowl)))*inset
-        far=.76+.24*smooth(4.0,-8.0,hy)
-        colors=veil(colors,(76,49,32),amount*cavity*far)
+        cavity_strength=float(os.environ.get("BODEGON_CAVIDAD","1.0"))
+        inner=np.hypot(hx/41,(hy+2.3)/17.4)
+        angles=np.arctan2(hy/22,hx/54)
+        irregular=np.clip(.74+.12*cloud+.085*broad+.13*np.sin(3*angles+.7)+.09*np.cos(5*angles-.25),.25,1.10)
+        rim=smooth(.28,.65,bowl)*(1-smooth(.91,1.34,bowl))*inset
+        rim*=irregular*(.69+.31*smooth(22,-30,hx))
+        red_broken=(.51+.44*np.clip(.61+.23*mottled,0,1))*rim
+        colors=veil(colors,(230,172,78),np.clip(.67*cavity_strength*red_broken,0,.81))
+        # One wedge of light runs down the facing wall next to the stem; the
+        # wall opposite is quieter and warmer, and both darken into the socket.
+        wedge=np.exp(-.5*(((hx+14+.44*hy)/14)**2+((hy-1)/14)**2))
+        wedge*=smooth(.20,.46,inner)*(1-smooth(.77,1.18,inner))*inset*irregular
+        colors=veil(colors,(241,185,88),np.clip(.72*cavity_strength*wedge,0,.80))
+        # Unequal light-colour strokes describe the near lip, rather than a
+        # ring or uniform blur. They stay underneath the socket shade.
+        facets=np.zeros_like(hx,dtype=float)
+        for cx,cy,sx,sy,rot,k in [(-27,8,7.0,2.1,-.28,.55),(-18,10,5.6,2.8,-.52,.83),
+                                 (-8,14,7.7,1.9,.19,.70),(4,16,5.4,1.8,-.22,.44),
+                                 (13,13,4.7,2.0,-.55,.47),(22,7,5.2,2.8,-.66,.35)]:
+            px=hx-cx; py=hy-cy
+            x0=px*np.cos(rot)+py*np.sin(rot);y0=py*np.cos(rot)-px*np.sin(rot)
+            facets=np.maximum(facets,k*np.exp(-.5*((x0/sx)**2+(y0/sy)**2)))
+        scumble=np.clip(.76+.16*mottled+.11*broad,.30,1)
+        colors=veil(colors,(246,196,104),np.clip(.77*facets*inset*scumble,0,.68))
+        other=np.exp(-.5*(((hx-15+.30*hy)/20)**2+((hy+1)/11)**2))*inset
+        colors=veil(colors,(166,113,49),.22*other)
+        cavity=(1-smooth(.05,.79,inner))*inset
+        colors=veil(colors,(77,48,26),np.clip(.80*cavity_strength*cavity,0,.93))
         # Short tapered skin streaks on the near slope, not spokes on a flat
         # disk. Their bends lean independently and their roots disappear.
-        stripe_amount=float(os.environ.get("BODEGON_MANZANA_VETAS","1.0"))
+        stripe_amount=float(os.environ.get("BODEGON_MANZANA_VETAS","0.73"))
         for spread,turn,length,start,apex,tone,dark in [
             (-73,-14,49,.20,.64,(197,118,62),.44),
             (-53, 12,44,.12,.58,(238,165,83),.54),
@@ -360,8 +387,8 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment,contour_only=False):
         throat=np.exp(-.5*((dx/9.3)**2+((Y-ty-.75)/3.3)**2))*inset
         colors=veil(colors,(48,35,23),.68*throat)
         near=np.exp(-.5*((hx/33)**2+((hy-18.0)/5.7)**2))*inset
-        near*=smooth(15,-24,hx)*(.52+.48*(1-cavity))
-        colors=veil(colors,(229,168,96),.30*near)
+        near*=smooth(15,-24,hx)*(.52+.48*(1-cavity))*irregular
+        colors=veil(colors,(236,174,79),.27*near)
     marks=Image.new("L",(W,H)); pen=ImageDraw.Draw(marks)
     if control_u is not None:
         # Keep the original stroke sampling schedule. A changed neck must not

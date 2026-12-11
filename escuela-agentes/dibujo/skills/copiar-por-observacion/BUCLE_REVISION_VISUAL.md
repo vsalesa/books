@@ -90,6 +90,9 @@ Un recorte no es una hoja terminal si contiene dos rasgos visibles que requieren
 - Distingue manchas que cambian el pigmento de cavidades que también cambian el relieve. Añade las segundas con moderación: centro más oscuro y borde irregular en la cara que recibe luz si es visible. Comprueba en recorte y conjunto que no parezcan puntos repetidos o suciedad añadida.
 - EN: Map dominant and secondary local hues before lighting. Follow surface shape with uneven stains, then apply one consistent light and verify values in grayscale. Vary specular response by material. Reserve near-black for genuine recesses, not every mark; check detail and whole-image scale.
 
+**Cavidades y marcas de superficie / Recesses and surface marks.** Distingue el hombro curvo, la pared interna iluminada y el fondo en oclusión. Primero comprueba que la depresión se lee sin líneas. Después añade pinceladas interrumpidas de distinto color, ancho y ángulo que se curvan al pasar de un plano a otro y pierden contraste al entrar en sombra. Evita un aro plano, un abanico regular o una silueta dentada para simular una depresión interior.
+*Distinguish the curved shoulder, lit inner wall and occluded socket. Confirm that the recess reads without lines. Then add broken marks of varied colour, width and angle; turn them with the surface and soften them into shadow. Avoid a flat ring, regular fan or a notched silhouette for an interior depression.*
+
 ### Entorno y superficies de apoyo / Setting and support surfaces
 
 1. **Antes del detalle:** haz una prueba sin los protagonistas. Sitúa fondo, superficie de apoyo, planos y uniones; marca el eje de perspectiva y la procedencia de la luz. Si no se distingue horizontal de vertical o qué pieza está encima, corrige valores y bordes, no añadas trama.

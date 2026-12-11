@@ -100,3 +100,7 @@ El [plato de las fresas de Pieter Claesz (National Gallery, NG2592)](https://www
 ## Vetas hacia el pedúnculo
 
 [Antes y después, con detalle](BODEGON_COTEJO_MANZANA.jpg). Se conservaron silueta, hueco y posición del tallo. Se probaron dos intensidades de vetas de pigmento, sobre todo en la pendiente delantera: curvas de diferente extensión, tonalidad, ancho y separación que convergen hacia el pedúnculo y se desvanecen en la sombra. La más intensa parecía un abanico de rayas pintadas; se conservó la moderada. Regla transferible: una marca de superficie debe seguir el giro del plano; no sustituir el volumen ni cruzar en línea recta una transición de pendiente.
+
+## Cavidad del pedúnculo a partir del ejemplo de Víctor
+
+La referencia al óleo que aportó Víctor muestra el cambio de plano: pinceladas amarillas interrumpidas en el hombro y la pared iluminada; sombra cálida y muy corta en el fondo, bajo el tallo. Se ensayó la intensidad del fondo y luego se separaron pequeños planos claros en el labio anterior sin trazar un aro. Las vetas convergentes quedaron subordinadas al relieve. Se conservó la silueta y no se reutilizaron píxeles de la referencia. [Cotejo anterior/actual](BODEGON_COTEJO_MANZANA.jpg).
