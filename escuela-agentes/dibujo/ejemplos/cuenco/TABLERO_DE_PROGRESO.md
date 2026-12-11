@@ -23,7 +23,22 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 21:00 Madrid · Borde libre de la uña F1 · 36 pruebas desde la selección enviada 143 (144–179).
+**Último cotejo para el SVG:** 11 dic., tanda 21:30 Madrid · Cara de la uña F1 · 39 pruebas desde la selección enviada 143 (144–182).
+
+### 11 dic., 21:30 Madrid · Cara de la uña del dedo gordo
+
+[Cotejo interno 180–182 con original, control 171, superposición al 50 % y vistas de pie y conjunto](PIE_F1_CARA_PLACA_COTEJO_INTERNO.jpg) · [Script](estudio_f1_cara_placa.py).
+
+**Variable dueña:** L2d, continuidad del giro, **0,67 puntos nominales en la rúbrica v2**; peso efectivo del microrecorte sin fijar. F2e (0,80) es control de regresión de proporción, no nota adicional. En la referencia se lee placa amplia y un retorno breve a la piel. Criterio: el giro se distingue sin ampliar el contorno de F1 y sobrevive a escala del pie. Sin registro exacto, se usó superposición solo como evidencia visual.
+
+| Prueba | Cambio | Resultado |
+| --- | --- | --- |
+| 180 | Cara expandida, 264 px | La luz se extiende, pero todavía parece una mancha blanca plana. |
+| 181 | Cara con giro proximal, 259 px | Añade un cambio de valor, pero se lee como aclarado de la misma placa, no como giro. |
+| 182 | Giro más suave y ligero desplazamiento de la mancha, 228 px | Evita subir el blanco tanto, pero no recupera volumen legible en el pie. |
+
+**Decisión:** tres descartes. Sigue la correa 171 como estudio, sin integración ni cambio de notas. Alternar al segundo dedo: revisar dónde se pierde su sombra lateral en el solape con el tercero; mantener uñas y contorno intactos.
+ 
 
 ### 11 dic., 21:00 Madrid · Borde libre de la uña del dedo gordo
 
