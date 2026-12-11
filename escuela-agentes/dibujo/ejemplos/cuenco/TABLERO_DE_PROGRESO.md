@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 05:30 Madrid · Caída lateral de la uña de F3 · 55 cotejos desde la última entrega.
+**Último cotejo para el SVG:** 11 dic., tanda 06:00 Madrid · Giro de piel bajo la uña de F3 · 58 cotejos desde la última entrega.
+
+### 11 dic., 06:00 Madrid · F3: giro de piel bajo la uña
+
+[Cotejo interno: original, control 52 y tres variantes, con superposición al 50 %](PIE_F3_PIEL_COTEJO_INTERNO.jpg) · [Script reproducible](estudio_f3_piel.py). Se mantuvieron intactas la silueta, la plantilla y la placa de la uña. La alineación es orientativa.
+
+| Cotejo | Cambio | Resultado |
+| --- | --- | --- |
+| 56 | Luz de medio tono bajo la uña, 213 px | Aclara la zona pero aplana la punta. |
+| 57 | Giro corto con sombra propia, 210 px | El sombreado se lee como banda, no como volumen. |
+| 58 | Giro oblicuo de transición más ancha, 241 px | Más suave en el recorte; a escala de pie no resuelve el apoyo. |
+
+**Decisión:** conservar el control 52, sin capa nueva ni cambio de nota. El original presenta un plano frontal que todavía se confunde con la sombra proyectada en el estudio. Siguiente: delimitar ambos en el recorte y ensayar el apoyo corto por separado, sin añadir textura ni remarcar la uña.
 
 **F3 · Definir el lateral sin volver al aro.** Sobre la uña 52 fijé la placa y el borde libre. El original tiene una caída visible en el lado derecho de la uña, que se pierde antes de cerrar el contorno. Probé una franja acotada a ese lado; la referencia solo aparece en el cotejo, con encaje aproximado.
 
