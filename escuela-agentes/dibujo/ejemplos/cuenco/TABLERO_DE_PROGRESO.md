@@ -23,7 +23,21 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 00:00 Madrid · Cuero mate de la correa · 56 pruebas desde la selección enviada 143 (144–199).
+**Último cotejo para el SVG:** 12 dic., tanda 00:30 Madrid · Anchura de la cara de la correa · 59 pruebas desde la selección enviada 143 (144–202).
+
+### 12 dic., 00:30 Madrid · Anchura del cuero con la costura y el apoyo fijos
+
+[Cotejo 200–202 con original, control 171, superposición al 50 % y conjunto](PIE_CORREA_CARA_ANCHA_COTEJO_INTERNO.jpg) · [Script](estudio_correa_cara_ancha.py).
+
+**Variable dueña:** F3c, proporción entre piezas asociadas (v2, 0,80 puntos nominales; peso efectivo del microrecorte sin fijar). La referencia conserva una cara amplia en la curva y al bajar; en el control el cuero se estrecha al bajar. Observé tres alturas (arriba, giro y tramo bajo); la diferencia incide sobre todo en giro y tramo bajo. Los recortes están alineados solo para lectura visual. Criterio: cara mayor sin abultamiento lateral, con costura, piel y apoyo inmóviles. Las pruebas amplían el lado exterior con valores del propio estudio.
+
+| Prueba | Cambio | Resultado |
+| --- | --- | --- |
+| 200 | Apertura localizada en el giro, 350 px | Se distingue más ancho en recorte; la transición crea un hombro brusco que no corresponde. |
+| 201 | Frente más ancho, 511 px | A escala del pie parece una aleta, no una tira más ancha. |
+| 202 | Extender la caída hacia el asiento sin moverlo, 462 px | Sostiene el ancho más abajo, pero se forma una segunda curva al juntarse de nuevo con el control. |
+
+**Decisión:** tres descartes. Sigue la 171 como capa de estudio; no cambian máster ni notas. El ensanche lateral con el eje actual genera un abultamiento. Próximo ensayo: dibujar primero el eje y los dos bordes completos de la tira en un boceto fino, con anclas propias de la correa, y cotejarlo sin sombrear; después volver al problema con ese recorrido, no con otro parche.
 
 ### 12 dic., 00:00 Madrid · El cuero entre el frente y el lateral
 
