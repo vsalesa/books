@@ -449,11 +449,24 @@ def dish(c):
     metal=veil(metal,(154,154,136),band(roll2,.024)*.85*arc(.52,.39)*breakup)
     metal=veil(metal,(193,183,148),band(roll+.017,.008)*(.85*arc(2.52,.27)+.52*arc(1.52,.13))*breakup)
     metal=veil(metal,(185,184,158),band(roll+.009,.010)*.67*arc(.39,.21)*breakup)
-    for px,py,wx,wy,col,strength in [
-      (370,654,63,8,(122,110,65),.23),
-      (537,573,72,8,(109,60,46),.22),
-      (692,644,79,10,(141,113,51),.21)]:
-        metal=veil(metal,col,strength*ga(px,py,wx,wy)*(1-smooth(.70,.84,r)))
+    # Blurred, colour-bearing reflections of nearby fruit. Neither wood
+    # grain nor the silhouette is mirrored. Each streak has a broader halo.
+    amount=0 if SOLO_ENTORNO else float(os.environ.get("BODEGON_REFLEJOS","1.48"))
+    for xe,ye,w,h,flow,tilt,colors,gain in [
+        (363,650,38,12,-.68,.17,((158,150,64),(94,114,55)),.71),
+        (522,566,33,23,.49,-.13,((176,96,55),(125,62,47)),.68),
+        (685,635,39,14,-.38,-.16,((204,169,66),(139,117,43)),.78),
+    ]:
+        d=Y-ye
+        expansion=1+.016*np.maximum(d,0)
+        x=X-xe-flow*d
+        along=d-tilt*x
+        core=np.exp(-.5*((x/(w*expansion))**2+((along-8)/(h*.68))**2))
+        bloom=np.exp(-.5*((x/(w*1.6*expansion))**2+((along-15)/(h*1.2))**2))
+        taper=(1-smooth(.83,.976,r))*smooth(-17,5,d)
+        broken=np.clip(.92+.045*wide,.77,1.05)
+        metal=veil(metal,colors[1],np.clip(amount*gain*.39*bloom*taper,0,.81))
+        metal=veil(metal,colors[0],np.clip(amount*gain*.69*core*taper*broken,0,.91))
     # Old handling leaves small groups of scratches, softened tarnish and
     # a scuff across a bent area of the lip. Marks have direction and scale.
     stains=ga(631,660,46,10)*np.clip(.57+.17*matte,0,1)+.63*ga(311,642,27,11)

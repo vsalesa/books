@@ -92,3 +92,7 @@ Reproducción local (Python, NumPy, Pillow y SciPy): `python pintar_bodegon.py B
 ## Repintado por masas de color y valor
 
 El [plato de las fresas de Pieter Claesz (National Gallery, NG2592)](https://www.nationalgallery.org.uk/paintings/pieter-claesz-still-life-with-drinking-vessels) se revisó en recorte: cara izquierda parda, fondo mucho más oscuro, claros cortos gris oliva en la curva interior y un filo fino irregular sobre una cara exterior oscura. No toda la diferencia es desgaste: varios cambios acompañan la curvatura. Se redibujó el estudio con esa jerarquía, sin reutilizar píxeles ni invertir la luz del bodegón. Se comparó a tamaño de lectura y en recorte: se eligió una separación fuerte entre las grandes zonas frente a la variante más tímida. [Antes y después](BODEGON_COTEJO_PLATO.jpg).
+
+## Reflejos difusos de la fruta
+
+[Antes y después](BODEGON_COTEJO_PLATO.jpg). El ejemplo de Claesz sugirió separar tres cosas: la pátina del plato, los claros del borde y el color que recibe de los objetos cercanos. Se compararon dos intensidades y se conservó la más visible: oliva debajo de la pera, rojizo bajo la manzana y dorado bajo el limón. Cada reflejo se ensancha y se apaga de forma distinta; ningún reflejo dibuja el contorno de la fruta. Se conservan las sombras de contacto y la forma del plato. En modo entorno se retiran los tres reflejos junto con la fruta.
