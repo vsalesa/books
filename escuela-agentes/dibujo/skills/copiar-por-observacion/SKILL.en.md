@@ -11,7 +11,7 @@ This is progressive scaffolding, not model training. The starting package is **a
 
 ## Start gate: finish close observation before painting
 
-When reference fidelity matters or the image looks overly geometric, apply the [weighted visual correspondence rubric](RUBRICA_CORRESPONDENCIA_VISUAL.md#english-applying-the-rubric): score 35 traits with intermediate percentages, and check silhouette and grayscale value masses before adding texture.
+When reference fidelity matters or the image looks overly geometric, apply the [weighted visual correspondence rubric](RUBRICA_CORRESPONDENCIA_VISUAL.md#english-applying-the-rubric): use 185 checks, 11 evidence-anchored levels, object-family profiles and a realism gate. Check silhouette and grayscale value masses before adding texture.
 
 When the primary reference cannot answer an observation question, use [web references and synthesis](WEB_REFERENCES.en.md). Assign each source a role and reconcile all observations under one camera, scale and light; do not collage source pixels.
 

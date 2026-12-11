@@ -2,7 +2,7 @@
 
 **No pintar mientras falte una técnica o comprobación decisiva.** La ficha visual dice qué se observa. Este plan dice qué conocimiento se trae, de dónde, en qué orden y con qué prueba. No copiar una biblioteca entera: cargar la sección pertinente y hacer una lista explícita de lo que se usa, se difiere o no aplica. La lista se revisa antes del primer trazo y antes de dar cada parte por cerrada.
 
-Usa la [rúbrica de luces, sombras y gradientes](RUBRICA_LUCES_SOMBRAS_GRADIENTES.md) si se revisa el volumen: prefija muestras, perfiles, tolerancias y dependencias antes de pintar.
+Usa la [rúbrica de luces, sombras y gradientes](RUBRICA_CORRESPONDENCIA_VISUAL.md#luz-y-valores--20-puntos) si se revisa el volumen: prefija muestras, perfiles, tolerancias y dependencias antes de pintar.
 
 ## Plantilla
 

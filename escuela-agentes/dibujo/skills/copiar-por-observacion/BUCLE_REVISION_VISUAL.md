@@ -18,7 +18,7 @@ Si falla una transición, revisa si sus masas estaban bien puestas antes de reto
 
 Para medir cuánto se parece una iteración a la referencia y detectar geometría de acabado, aplica la [rúbrica ponderada](RUBRICA_CORRESPONDENCIA_VISUAL.md) antes de validar cada ciclo. / To score correspondence and detect overly geometric finish, apply the [weighted rubric](RUBRICA_CORRESPONDENCIA_VISUAL.md#english-applying-the-rubric) at each gate.
 
-En los ciclos 2 y 3, usa la [rúbrica tonal](RUBRICA_LUCES_SOMBRAS_GRADIENTES.md) para separar masa, sombra propia, proyección, degradado y contraste. / Use the [light audit](RUBRICA_LUCES_SOMBRAS_GRADIENTES.md#english-running-the-light-audit) in stages 2 and 3.
+En los ciclos 2 y 3, usa la [rúbrica tonal](RUBRICA_CORRESPONDENCIA_VISUAL.md#luz-y-valores--20-puntos) para separar masa, sombra propia, proyección, degradado y contraste. / Use the [light audit](RUBRICA_CORRESPONDENCIA_VISUAL.md#luz-y-valores--20-puntos) in stages 2 and 3.
 
 ## Inventario de variables en orden
 

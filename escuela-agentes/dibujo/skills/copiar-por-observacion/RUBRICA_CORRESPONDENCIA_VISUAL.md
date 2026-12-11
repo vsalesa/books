@@ -1,109 +1,531 @@
-# Rúbrica ponderada de observación y naturalidad / Weighted observation and naturalness rubric
+# Rúbrica unificada de observación, correspondencia visual y realismo
 
-Sirve para decidir qué rehacer y cuándo aceptar una capa o una composición. No es un porcentaje de parecido de píxeles ni una nota artística validada. Los pesos y el objetivo son valores iniciales para ilustración de observación; se ajustan **antes** de hacer el primer cotejo y quedan fijados durante la serie. Para un dibujo nuevo compara cada rasgo con su referencia visual pertinente y el conjunto con el encargo: no puntúes semejanza con una composición que no se intentó copiar.
+**185 comprobaciones principales**, desde las 35 variables históricas; 7 grupos y 100 puntos. Estructura: `obra → zona/objeto → grupo → variable → comprobación → evidencia`. En cualquier escenario se cuenta solo el último nivel seleccionado, no el padre y sus hijas. Es una herramienta de evaluación basada en observación: no una probabilidad, un índice de igualdad píxel a píxel ni una escala validada por evaluadores externos.
 
-## Medida principal: correspondencia visual con la referencia
+## Índice
 
-- **Estudio de una referencia:** la pregunta principal de la rúbrica es «¿cuánto se parece a esta imagen, y en qué no?». Usa el original al lado a la misma escala y, si el encuadre se corresponde, superposición al 50 % para forma y posición, y gris para valores y bordes. Evalúa cada zona contra el original y luego la imagen completa. La nota pondera la **correspondencia por rasgos**, no igualdad de píxeles. Da prioridad a referencias directas sobre una descripción genérica del objeto.
-- **Composición nueva:** asigna de antemano una referencia visual a cada rasgo clave (p. ej., perfil y unión en una foto, reflejo en otra). La correspondencia se evalúa con esos rasgos, no con el encuadre completo de ninguna de las fuentes. Para composición y conjunto se evalúa el propio encargo. No penalices una decisión deliberadamente distinta si se dejó registrada antes de puntuar.
+- [Entrada y selección de referencias](#entrada-y-selección-de-referencias)
+- [Escala de 11 niveles y cálculo](#escala-de-11-niveles-y-cálculo)
+- [185 comprobaciones y pesos](#185-comprobaciones-y-pesos)
+- [Variante de Material para tela](#variante-de-material-para-tela)
+- [Perfiles por familia](#perfiles-por-familia-qué-activar-y-qué-buscar)
+- [Perfil de realismo](#perfil-transversal-de-realismo)
+- [Iteración, evidencias y puertas de calidad](#iteración-evidencias-y-puertas-de-calidad)
+- [English routing](#english-applying-the-rubric)
 
-## Variables y pesos
+## Entrada y selección de referencias
 
-### Forma / Form · 25 puntos
+- **Reproducción:** referencia principal es el original. Igualar ángulo y escala sin distorsionar; usar lado a lado, recortes y, si el registro es fiable, superposición al 50 %. Si falla el registro, limitar el panel a diagnóstico visual y declarar incertidumbre. No incorporar píxeles de la referencia al dibujo.
+- **Composición nueva:** asignar referencia visual pertinente a cada rasgo, incluyendo entorno, y contrastar el conjunto con el encargo. Una foto puede resolver forma; otra, material o efecto de luz. No se puntúa el encuadre contra una composición que no se intentó copiar. Buscar fuentes visuales cuando sea posible; identificar vista, fuente, escala, rasgo y uso antes de pintar. Dar prioridad a fotos o ilustraciones que muestren el rasgo sobre descripciones genéricas.
+- **De conjunto a mínimo detalle:** inventario, cuadrícula global, recortes adaptados a cada zona y subrecortes. No forzar todo a cuadrículas iguales: una zona en primer plano puede necesitar varias celdas dentro del mismo rasgo; en profundidad se usa una malla más pequeña a escala de escena. En cada recorte comparar unidad completa, parte, borde y unión. Volver al objeto y a la escena antes de aceptar.
+- **Ficha cerrada antes de pintar o puntuar:** ID · objeto/zona · referencia/encargo · vista y escala · rasgo observado/inferido · tolerancia y unidad · evidencia · criterio crítico · ID dueño del defecto. F1, L1 y P4 son familias críticas por defecto cuando corresponden; N1–N4 lo son si la petición corrige una geometría falsa. Fijar hojas críticas exactas antes de cotejar. Que algo sea crítico implica que el agregado no lo compensa.
 
-| ID | Peso | Variable comprobable / Check |
+## Escala de 11 niveles y cálculo
+
+La escala larga sirve a **cada comprobación**, no solo al dibujo. Divide su prueba en anclas de muestra, zonas o mini-condiciones de peso igual fijadas de antemano, y marca cuáles pasan. Para distinguir 11 niveles hacen falta **10 anclas comparables** o una medida cuantitativa con bandas fijadas antes de revisar. Si solo tienes cuatro anclas, informa 0/25/50/75/100; con cinco, 0/20/40/60/80/100. No subdividas una medición en diez observaciones que no sean independientes ni inventes una cifra por mera impresión. Un defecto crítico impide el 100 y bloquea aunque la distribución de anclas sea favorable.
+
+| Nivel | Anclas que pasan, si hay diez | Lectura |
+| ---: | --- | --- |
+| 0 % | 0/10 | Ausente o contradice la referencia o el encargo, con evidencia suficiente. |
+| 10 % | 1/10 | Una señal aislada; la construcción no se sostiene. |
+| 20 % | 2/10 | Se inició el rasgo, pero predomina el fallo. |
+| 30 % | 3/10 | Algunos apoyos correctos; patrón incorrecto en la mayor parte. |
+| 40 % | 4/10 | Lectura parcial con un fallo estructural dominante. |
+| 50 % | 5/10 | Aproximación parcial con evidencia repartida; diferencia clara en conjunto. |
+| 60 % | 6/10 | La mayoría de las anclas pasa, pero varios tramos siguen mal. |
+| 70 % | 7/10 | Dirección acertada; una zona relevante no se puede dar por resuelta. |
+| 80 % | 8/10 | Funciona en la mayoría de las vistas; excepciones localizadas, identificadas. |
+| 90 % | 9/10 | Solo queda una desviación registrada; no equivale a un pase crítico. |
+| 100 % | 10/10 | Dentro de tolerancia: anclas, peor punto crítico y retorno a escala final correctos. |
+
+Para una desviación medible se puede usar un límite T de aceptación y un error de fallo E > T, ambos fijados antes: e ≤ T da 100; e ≥ E da 0; entre ambos, usar los nueve tramos intermedios que genera `10 × ceil(9 × (E−e)/(E−T))` (máximo 90). Publicar T, E, anclas, mínimo/máximo y error de registro. Para pruebas cualitativas usar solo niveles sostenidos por la muestra. **Sin evidencia** es pendiente, no 0; **no aplicable** exige motivo anterior al cotejo.
+
+**Puntos obtenidos** = Σ(peso efectivo × fracción conseguida). **Nota %** = 100 × puntos ÷ peso aplicable. Dentro de cada variable, normaliza pesos de las hojas aplicables al peso del padre si alguna no aplica. Si no queda ninguna, marca el padre no aplicable; no repartas a otros padres retroactivamente. Si hay varias zonas, asigna sus proporciones antes según importancia, no multipliques los puntos por objeto. Da resultados por hoja, padre, grupo, zona, fase y conjunto; no promedies porcentajes de grupos de pesos distintos.
+
+**Cobertura** = peso evaluado / peso aplicable. Si hay pendientes, informa del intervalo `puntos obtenidos … puntos obtenidos + peso pendiente`, dividido por el peso aplicable. Ejemplo: 79 puntos ganados y 12 pendientes sobre 100 dan **88 % de cobertura y rango 79–91 %**, no 91 % de nota. Un criterio crítico pendiente bloquea el pase final.
+
+## 185 comprobaciones y pesos
+
+| Grupo | Peso | Variables | Hojas principales |
+| --- | ---: | ---: | ---: |
+| Forma | 25 | 5 | 25 |
+| Luz y valores | 20 | 5 | 35 |
+| Perspectiva y apoyo | 15 | 5 | 25 |
+| Naturalidad | 15 | 5 | 25 |
+| Material y detalle | 10 | 5 | 25 |
+| Color | 8 | 5 | 25 |
+| Integración | 7 | 5 | 25 |
+| **Total** | **100** | **35** | **185** |
+
+En un chequeo rápido se puede usar la variable madre solo si se marca como diagnóstico; no sirve por sí sola para aceptar una revisión de microdetalle. Las cinco hojas de cada variable no tonal se reparten inicialmente su peso a partes iguales. El grupo tonal conserva sus pesos específicos. Cuando un criterio pertenece a varios grupos, puntúalo donde está la causa, y registra la dependencia sin duplicar la penalización. Ejemplos: P5 puntúa el contacto inmediato, L3g la continuidad de su proyección; C4 puntúa la procedencia cromática, M3 la respuesta de la superficie y L5 el papel del brillo en los valores.
+
+### Forma · 25 puntos
+
+#### F1 · Silueta · 7 puntos
+
+| ID | Peso | Comprobación y prueba |
 | --- | ---: | --- |
-| F1 | 7 | Silueta: desviación del contorno en 4–8 anclas y huecos / Silhouette and gaps at 4–8 landmarks |
-| F2 | 5 | Relación alto/ancho, sin deformar las imágenes para alinearlas / Width-to-height ratio without stretching |
-| F3 | 5 | Escala relativa entre objetos y partes / Relative scale between objects and parts |
-| F4 | 4 | Eje, inclinación y sentido del gesto / Axis, tilt and gesture |
-| F5 | 4 | Anclaje de las partes: centro y extremos de cada unión / Junction centres and ends |
+| F1a | 1.40 | Anclas principales: distancia por ancla relativa al ancho; señalar el peor extremo. |
+| F1b | 1.40 | Curva entre anclas: localizar inflexiones, ápices y cambios de concavidad. |
+| F1c | 1.40 | Huecos internos: comparar forma y apertura de los espacios negativos locales. |
+| F1d | 1.40 | Perfil de puntas y entrantes: cotejar extremos, radio y orientación sin suavizar por defecto. |
+| F1e | 1.40 | Borde contra el fondo: comprobar la silueta rellena sin textura a tamaño final. |
 
-### Luz y valores / Light and values · 20 puntos
+#### F2 · Proporciones internas · 5 puntos
 
-Para cotejo tonal detallado, usa las [35 comprobaciones de luces, sombras y gradientes](RUBRICA_LUCES_SOMBRAS_GRADIENTES.md) en lugar de las cinco filas agregadas, sin sumar peso. / For detailed tonal review, use the [35 light checks](RUBRICA_LUCES_SOMBRAS_GRADIENTES.md#english-running-the-light-audit) instead of the aggregate rows.
-
-| ID | Peso | Variable comprobable / Check |
+| ID | Peso | Comprobación y prueba |
 | --- | ---: | --- |
-| L1 | 5 | Masas de luz, media tinta y sombra en gris / Light, halftone and shadow masses in grayscale |
-| L2 | 4 | Volumen: continuidad de la sombra propia alrededor de la forma / Form shadow wraps continuously |
-| L3 | 4 | Dirección y longitud de la sombra proyectada / Cast-shadow direction and length |
-| L4 | 4 | Gradiente: sentido, ancho y velocidad del cambio tonal / Gradient direction, width and rate |
-| L5 | 3 | Jerarquía del contraste: no todo brilla ni todo se oscurece igual / Contrast hierarchy |
+| F2a | 1.00 | Relación alto/ancho, sin deformar la imagen para alinearla. |
+| F2b | 1.00 | Volumen aparente por tramos: medir anchos al 25, 50 y 75 % del eje relevante. |
+| F2c | 1.00 | Relación longitud/grosor de las partes visibles. |
+| F2d | 1.00 | Posición del máximo ancho y del mínimo, relativa al eje. |
+| F2e | 1.00 | Proporciones de rasgos pequeños: uña, boca o pedúnculo respecto a su parte, no a la imagen. |
 
-### Perspectiva y apoyo / Perspective and support · 15 puntos
+#### F3 · Escala relativa · 5 puntos
 
-| ID | Peso | Variable comprobable / Check |
+| ID | Peso | Comprobación y prueba |
 | --- | ---: | --- |
-| P1 | 4 | Convergencia de aristas y plano de apoyo / Edge convergence and support plane |
-| P2 | 3 | Escorzo: proporción aparente o apertura de las elipses / Foreshortening and ellipse opening |
-| P3 | 3 | Oclusión: orden, tangencias y piezas que entran detrás / Occlusion, tangencies and layering |
-| P4 | 3 | Puntos reales de contacto y peso, sin huecos flotantes / Contact points and grounding |
-| P5 | 2 | Sombra de contacto localizada: posición, anchura y pérdida / Local contact-shadow placement, width and falloff |
+| F3a | 1.00 | Comparar dos tamaños dominantes con una unidad común de la escena. |
+| F3b | 1.00 | Medir escala de elementos secundarios frente al protagonista. |
+| F3c | 1.00 | Comparar proporciones entre piezas asociadas del mismo objeto. |
+| F3d | 1.00 | Controlar si dos ejemplares distintos tienen o no el mismo tamaño según referencia. |
+| F3e | 1.00 | Comprobar el cambio de tamaño aparente entre planos, sin volver a penalizar perspectiva P2. |
 
-### Naturalidad / Natural construction · 15 puntos
+#### F4 · Eje y gesto · 4 puntos
 
-| ID | Peso | Variable comprobable / Check |
+| ID | Peso | Comprobación y prueba |
 | --- | ---: | --- |
-| N1 | 4 | Ritmo y aceleración de las curvas; chaflanes o inflexiones reales / Curve rhythm and real bevels or inflections |
-| N2 | 3 | Asimetría y variación local justificadas, sin ondulación artificial / Motivated local asymmetry |
-| N3 | 3 | Bordes duros, blandos y perdidos donde corresponden / Hard, soft and lost edges in context |
-| N4 | 3 | Encuentros con espesor, giro o compresión en vez de piezas pegadas / Junctions indicate thickness, turning or compression |
-| N5 | 2 | Repeticiones: espaciado y grosor acordes con estructura y escorzo / Repeat spacing and thickness follow structure and view |
+| F4a | 0.80 | Ángulo del eje principal respecto a una horizontal común. |
+| F4b | 0.80 | Cambio del eje en cada articulación o tramo. |
+| F4c | 0.80 | Dirección de puntas o prolongaciones secundarias. |
+| F4d | 0.80 | Posición del centro de masa visual respecto al eje. |
+| F4e | 0.80 | Continuidad de gesto: probar si el eje completo sobrevive sin contorno ni textura. |
 
-### Material y detalle / Material and detail · 10 puntos
+#### F5 · Anclaje de las partes · 4 puntos
 
-Para paños y ropa, sustituye M1–M5 por el [desglose de 13 comprobaciones de tela](MATERIAL_TELA.md#desglose-dentro-de-material--10-puntos-sin-añadir-peso) y conserva su peso total. / For cloth, use the [13 leaf checks](MATERIAL_TELA.md#english-apply-the-same-material-gate) without changing total weight.
-
-| ID | Peso | Variable comprobable / Check |
+| ID | Peso | Comprobación y prueba |
 | --- | ---: | --- |
-| M1 | 3 | Tipo de trama, poro, veta, fibra o grano propio del material / Material-specific texture structure |
-| M2 | 2 | Escala, dirección y densidad de la textura entre planos / Texture scale, direction and density across planes |
-| M3 | 2 | Acabado: extensión, nitidez y discontinuidad de los brillos / Finish: highlight spread, edge and breaks |
-| M4 | 2 | Desgaste y accidentes con causa y sin patrón global / Causal wear and local irregularities |
-| M5 | 1 | Microdetalle legible donde importa, sin ruido en el resto / Selective readable microdetail |
+| F5a | 0.80 | Ubicar el centro de cada unión sobre la superficie de la pieza madre. |
+| F5b | 0.80 | Verificar ambos extremos de la unión frente a anclas de la referencia. |
+| F5c | 0.80 | Comparar anchura del asiento respecto a la pieza que nace de él. |
+| F5d | 0.80 | Comprobar orientación de inserción y su relación con el eje local. |
+| F5e | 0.80 | Separar conectores reales de detalles que solo se superponen en la vista. |
 
-### Color / Colour · 8 puntos
 
-| ID | Peso | Variable comprobable / Check |
+### Luz y valores · 20 puntos
+
+#### L1 · Masas y fuente de luz · 5 puntos
+
+| ID | Peso | Parámetro | Prueba concreta |
+| --- | ---: | --- | --- |
+| L1a | 0.80 | Dirección de la fuente | Ángulo y lado que recibe la luz; contrasta dos formas. |
+| L1b | 0.80 | Posición de las masas | Ubica claros, medias tintas y oscuros; compara centros y límites. |
+| L1c | 0.75 | Superficie ocupada | Compara el porcentaje de cada masa dentro de la máscara del objeto. |
+| L1d | 0.75 | Valor mediano de cada masa | Mide claridad en ventanas equivalentes sin destellos ni poros aislados. |
+| L1e | 0.75 | Separación entre masas | Mide ΔL claro–media tinta y media tinta–sombra por separado. |
+| L1f | 0.65 | Forma del límite luz–sombra | Sitúa entradas, bifurcaciones y finales; no sustituyas zonas de luz por líneas. |
+| L1g | 0.50 | Coherencia entre objetos | Comprueba el lado iluminado; documenta rebotes y fuentes secundarias. |
+
+#### L2 · Sombra propia y volumen · 4 puntos
+
+| ID | Peso | Parámetro | Prueba concreta |
+| --- | ---: | --- | --- |
+| L2a | 0.70 | Anclaje de la sombra | Localiza dónde empieza el giro, no dónde es más oscuro. |
+| L2b | 0.65 | Extensión de la sombra | Traza qué zonas cubre y qué zonas deberían quedar limpias. |
+| L2c | 0.65 | Núcleo oscuro y posición | Localiza mínimo robusto y anchura; no rellenes toda la sombra con ese valor. |
+| L2d | 0.60 | Continuidad del giro | Sigue la sombra de cara a flanco y a punta; identifica cortes falsos. |
+| L2e | 0.55 | Asimetría de un hueco | Mide perfiles desde lados distintos y el desplazamiento del mínimo. |
+| L2f | 0.45 | Rebote dentro de la sombra | Comprueba lado, amplitud y valor; no debe parecer otra luz directa. |
+| L2g | 0.40 | Luz y sombra de microrelieve | Verifica que pliegue, uña, poro o grano tengan caras coherentes, sin moteado artificial. |
+
+#### L3 · Sombra proyectada · 4 puntos
+
+| ID | Peso | Parámetro | Prueba concreta |
+| --- | ---: | --- | --- |
+| L3a | 0.70 | Dirección | Mide el ángulo aproximado sobre el plano receptor y compáralo con la fuente. |
+| L3b | 0.65 | Longitud o huella | Mide de la base al final visible en unidades relativas al objeto. |
+| L3c | 0.65 | Silueta proyectada | Comprueba qué rasgos proyectan forma y cómo se deforman sobre el plano. |
+| L3d | 0.60 | Oscuridad relativa | Compara sombra propia, proyectada y luz del receptor, no el contraste global. |
+| L3e | 0.55 | Crecimiento de penumbra | Mide en dos o tres secciones; comprueba el cambio de anchura al alejarse del contacto. |
+| L3f | 0.45 | Cruce de planos | El recorrido cambia al caer sobre otro plano; no atraviesa aristas como una pegatina. |
+| L3g | 0.40 | Unión de contacto y proyección | Comprueba que no hay hueco ni doble banda. El contacto en sí se puntúa en P4/P5. |
+
+#### L4 · Gradientes · 4 puntos
+
+| ID | Peso | Parámetro | Prueba concreta |
+| --- | ---: | --- | --- |
+| L4a | 0.55 | Inicio y final | Marca dónde se inicia y dónde deja de cambiar el valor, en proporción a la parte. |
+| L4b | 0.55 | Salto total de valor | Mide ΔL entre mesetas. No equivale a longitud ni a contraste global. |
+| L4c | 0.55 | Anchura | Mide distancia 10–90 % de ese salto en el perfil; anota escala y resolución. |
+| L4d | 0.55 | Pendiente media | Separa cuánto cambia de cuán rápido cambia en el tramo 10–90 %. |
+| L4e | 0.50 | Pendiente máxima y posición | Ubica el cambio más rápido: arista, valle o giro. |
+| L4f | 0.50 | Perfil y continuidad | Comprueba aceleración, pérdida o quiebres justificados; no impongas un degradado lineal. |
+| L4g | 0.45 | Dirección del cambio | La secuencia claro–oscuro sigue el giro; comprueba más de un sentido. |
+| L4h | 0.35 | Variación entre perfiles vecinos | Compara centro, extremos y flancos: el degradado puede perderse, abrirse o ramificarse. |
+
+#### L5 · Contraste, bordes y brillos · 3 puntos
+
+| ID | Peso | Parámetro | Prueba concreta |
+| --- | ---: | --- | --- |
+| L5a | 0.65 | Rango global | Compara claros y oscuros robustos sin cambiar exposición por recorte. |
+| L5b | 0.55 | Contraste local | Aísla el salto de valor que separa planos en el foco; no aclares todo. |
+| L5c | 0.55 | Distribución de bordes tonales | Compara dónde hay borde firme, suave o perdido; no repases todo el contorno. |
+| L5d | 0.45 | Forma, tamaño y posición del brillo | Comprueba si la mancha sigue el plano y si necesita blanco puro. |
+| L5e | 0.45 | Dureza del brillo según acabado | Distingue reflejo mate, satinado y nítido; el color reflejado pertenece a C4. |
+| L5f | 0.35 | Claridad sin halos ni bandas | A tamaño final y en recorte, rechaza rebordes, escalones y falsas líneas. |
+
+### Perspectiva y apoyo · 15 puntos
+
+#### P1 · Plano y convergencia · 4 puntos
+
+| ID | Peso | Comprobación y prueba |
 | --- | ---: | --- |
-| C1 | 2 | Color propio y colores secundarios localizados / Local hue and secondary colour |
-| C2 | 2 | Temperatura de luz, media tinta y sombras / Light, halftone and shadow temperature |
-| C3 | 2 | Saturación y variación tonal dentro de cada objeto / Within-object saturation and tone variation |
-| C4 | 1 | Reflejo de objetos vecinos sin confundirlo con pátina / Neighbour colour bounce vs patina |
-| C5 | 1 | Coherencia de la paleta con la escena / Scene palette coherence |
+| P1a | 0.80 | Determinar altura de vista con referencias realmente visibles. |
+| P1b | 0.80 | Verificar convergencia de familias que son paralelas en el mundo. |
+| P1c | 0.80 | Comparar pendiente de ejes sobre la superficie de apoyo. |
+| P1d | 0.80 | Comprobar que los cambios de plano tienen quiebres donde corresponde. |
+| P1e | 0.80 | Validar que el patrón del soporte se acorta con distancia, no se escala por bandas arbitrarias. |
 
-### Integración / Integration · 7 puntos
+#### P2 · Escorzo y elipses · 3 puntos
 
-| ID | Peso | Variable comprobable / Check |
+| ID | Peso | Comprobación y prueba |
 | --- | ---: | --- |
-| I1 | 2 | Jerarquía focal en miniatura / Focal hierarchy in thumbnail |
-| I2 | 2 | Composición, masas y espacio negativo / Composition, masses and negative space |
-| I3 | 1 | Consistencia entre zonas de luz, escala y perspectiva / Cross-region consistency |
-| I4 | 1 | Lectura a tamaño final y en el recorte de entrega / Readability at output resolution and crop |
-| I5 | 1 | Sin regresiones frente al último estado válido / No regression from the last accepted state |
+| P2a | 0.60 | Comparar relación entre ejes visible en bocas o bases. |
+| P2b | 0.60 | Orientar el eje menor respecto al cuerpo observado. |
+| P2c | 0.60 | Verificar disminución aparente de longitud en el tramo recedente. |
+| P2d | 0.60 | Comprobar tramos visibles y ocultos de un mismo arco. |
+| P2e | 0.60 | Comparar relación entre elipses a distintas alturas sin imponer aperturas idénticas. |
 
-## Cómo medir y calcular
+#### P3 · Orden y oclusión · 3 puntos
 
-1. **Antes de dibujar:** usa la [autodescripción](subskills/observacion/AUTODESCRIPCION.md) para seleccionar referencias de conjunto y macros, registrar rasgo, ángulo y causa. Para cada ID aplicable fija objetivo, escala, fuente o encargo, evidencia que servirá, tolerancia y si es **crítico**. F1, L1 y P4 son críticos por defecto si son pertinentes. N1–N4 son críticos cuando el defecto señalado es una construcción geométrica falsa. Un objeto fabricado puede tener simetría y canto exactos: no se le resta por eso si la referencia y la luz lo sostienen.
-2. **Cuando se pueda medir**, usa unidades comparables. Ejemplos iniciales, no universales: error de contorno en % del ancho del objeto tras una alineación sin estirar; diferencia de inclinación en grados; error de relación alto/ancho en %; diferencia de valor mediano en puntos de gris 0–100 de las 3 zonas, con exposición coherente y sin normalizar cada recorte por separado. Ejemplo: si F1 admite un 3 % de desviación, fija ese límite antes de comparar; registra la mediana **y** el peor anclaje crítico. Si la alineación no es fiable, no aparentes precisión de píxel: usa observación anclada y registra incertidumbre.
-3. **Cuando no**, describe qué defecto se ve y dónde usando paneles equivalentes. Escala por variable: **0 %** ausente/contradice el objetivo; **25 %** casi no se sostiene; **50 %** resuelve parte, pero el defecto sigue visible en conjunto; **75 %** funciona en conjunto, aún falla una parte relevante en el recorte; **100 %** cumple las tolerancias o la condición predefinida en recorte y a tamaño final. Para medidas numéricas puede fijarse, antes de pintar, el rango de error de cada tramo. No inventes un 83 % visual sin un cálculo que lo respalde.
-4. **Puntuación del grupo o escena** = Σ(peso × porcentaje / 100) ÷ Σ(pesos aplicables) × 100. Mantén visibles los porcentajes intermedios por variable, objeto/zona, grupo y etapa, y el cambio en puntos porcentuales respecto al intento anterior. No promedies porcentajes de grupos con pesos distintos. Los campos no aplicables llevan motivo y no cuentan; los pendientes y no verificables no se excluyen por conveniencia. Registra **cobertura** = peso evaluado / peso aplicable. Mientras falte evidencia, presenta el **rango** global: puntuación conseguida si lo pendiente vale 0, hasta máxima si vale 100. No presentes su extremo alto como nota.
-5. **Aceptar**: cobertura 100 % del alcance evaluado, total ≥90 % y cada crítico al 100 % según sus tolerancias. Si es un control de fase, aplica solo el alcance fijado de esa fase; no lo presentes como nota final. No recalibres los pesos porque el resultado fracasó. En una nueva serie se pueden calibrar con varias composiciones y revisión humana; conserva versión, criterios y desacuerdos.
+| ID | Peso | Comprobación y prueba |
+| --- | ---: | --- |
+| P3a | 0.60 | Anotar qué pieza está delante y verificar las uniones en T. |
+| P3b | 0.60 | Separar tangencias intencionadas y confusas en recorte y conjunto. |
+| P3c | 0.60 | Verificar que no queda superficie visible donde una pieza la tapa. |
+| P3d | 0.60 | Comprobar continuidad implícita de una forma tras su oclusor. |
+| P3e | 0.60 | Vigilar recortes y máscaras: sin bordes dobles ni fragmentos flotantes. |
 
-## Iteración: forma → valores → acabado
+#### P4 · Contacto y peso · 3 puntos
 
-- **Forma:** retira texturas y guías. Coteja silueta plana, anclas, ritmo de curvas y espacio negativo. Señala dónde una curva cambia de sentido y qué causa ese cambio. No uses ruido, dientes uniformes ni ondulaciones periódicas para simular mano. Conserva aristas o simetrías justificadas.
-- **Valores:** con la misma silueta compara tres masas en gris, sin grano. Un plano que gira debe leerse por cambio de tono o borde, no porque se repase con una raya. Si persiste el efecto geométrico, vuelve a N1–N4 y decide si la causa es contorno, unión o transición tonal.
-- **Acabado:** solo después añade trama, desgaste y brillo. Repite miniatura, tamaño final y recorte a escala pareja. Usa diferencias numéricas e imágenes superpuestas como diagnóstico local, no como sustituto de la lectura.
-- **Vuelta siguiente:** corrige primero el crítico que falla. Si no hay, prioriza el mayor déficit ponderado `peso × (1 − nota/100)`. Registra `ID · estado anterior → resultado · evidencia · causa · acción · regresión · conservar/descartar`. Mantén las demás variables fijas cuando sea posible. Tras corregir, revalida el ID y sus dependencias; si la mejora solo está en un recorte o empeora otra parte crítica, descarta. Si varias vueltas se estancan, aísla un problema menor o cambia de técnica, sin aflojar el criterio.
+| ID | Peso | Comprobación y prueba |
+| --- | ---: | --- |
+| P4a | 0.60 | Marcar ancla de apoyo sobre plano y comprobar diferencia de posición. |
+| P4b | 0.60 | Identificar si apoya punto, borde o área. |
+| P4c | 0.60 | Comprobar elevación solo donde realmente hay separación. |
+| P4d | 0.60 | Buscar deformación del soporte blando o respuesta del material. |
+| P4e | 0.60 | Verificar equilibrio o inclinación sin sombras decorativas. |
 
-**Tres casos de control de la regla (sintéticos):** N1 al 50 % y resto al 100 % da **98 %**, pero no acepta si N1 es crítico. Un M1 al 75 % aporta **2,25/3**; si sube a 100 %, gana **0,75 puntos** globales con los 100 puntos aplicables. Si hay 12 puntos aún sin revisar y se han ganado 79 del resto, registra **88 % de cobertura y un rango de 79–91 %**, sin declarar que alcanza 90 %.
+#### P5 · Sombra inmediata · 2 puntos
 
-**Fundamento:** la separación de requisitos obligatorios y criterios ponderables adapta la [matriz de decisión de NASA](https://www.nasa.gov/reference/6-8-decision-analysis/); los pesos de dibujo son propios, no provienen de NASA. [SSIM](https://eceweb.uwaterloo.ca/~z70wang/publications/ssim.html) puede ayudar en recortes del mismo sujeto bien alineados, pero no mide naturalidad ni transferencia a una composición distinta y no decide la nota.
+| ID | Peso | Comprobación y prueba |
+| --- | ---: | --- |
+| P5a | 0.40 | Pegar el punto más cercano a la unión real, sin hueco de luz. |
+| P5b | 0.40 | Comparar ancho inicial con la zona de apoyo. |
+| P5c | 0.40 | Revisar mínimo local relativo al soporte iluminado. |
+| P5d | 0.40 | Comprobar pérdida lateral y continuidad junto al objeto. |
+| P5e | 0.40 | Distinguir una oclusión de contacto de una sombra proyectada más larga. |
+
+
+### Naturalidad · 15 puntos
+
+#### N1 · Curvas orgánicas · 4 puntos
+
+| ID | Peso | Comprobación y prueba |
+| --- | ---: | --- |
+| N1a | 0.80 | Identificar tramos largos continuos antes de añadir irregularidades. |
+| N1b | 0.80 | Cruzar referencias en inflexiones reales, no repartir ondas iguales. |
+| N1c | 0.80 | Comparar cómo se acelera o frena la curvatura alrededor de una ancla. |
+| N1d | 0.80 | Conservar transición justificada entre arco, plano y chaflán. |
+| N1e | 0.80 | Buscar codos, rectas y dientes artificiales al alternar siluetas a la misma escala. |
+
+#### N2 · Variación justificada · 3 puntos
+
+| ID | Peso | Comprobación y prueba |
+| --- | ---: | --- |
+| N2a | 0.60 | Marcar zonas simétricas y asimétricas según fabricación o crecimiento. |
+| N2b | 0.60 | Localizar desviaciones con causa, no mover toda la forma. |
+| N2c | 0.60 | Controlar amplitud de irregularidad en relación con el tamaño. |
+| N2d | 0.60 | Romper repeticiones idénticas sin imponer ruido aleatorio. |
+| N2e | 0.60 | Conservar los tramos tranquilos para que una irregularidad puntual tenga sentido. |
+
+#### N3 · Bordes de construcción · 3 puntos
+
+| ID | Peso | Comprobación y prueba |
+| --- | ---: | --- |
+| N3a | 0.60 | Distinguir arista material, línea de dibujo y cambio tonal. |
+| N3b | 0.60 | Comparar qué tramos están definidos y cuáles se pierden. |
+| N3c | 0.60 | Evitar grosor de trazo constante a lo largo de toda una silueta. |
+| N3d | 0.60 | Verificar transición entre tipos de borde en puntos observables. |
+| N3e | 0.60 | Conservar recorte duro solo donde oclusión, corte o acabado lo sostengan. |
+
+#### N4 · Espesor y transición · 3 puntos
+
+| ID | Peso | Comprobación y prueba |
+| --- | ---: | --- |
+| N4a | 0.60 | Buscar evidencia de una segunda cara en unión o doblez. |
+| N4b | 0.60 | El giro debe continuar entre lados, salvo corte observado. |
+| N4c | 0.60 | La compresión, tensión o carga debe alterar la junta de forma local. |
+| N4d | 0.60 | Comprobar que el espesor aparente cambia con la vista sin colapsar. |
+| N4e | 0.60 | La unión debe leerse sin rayas auxiliares ni detalles que disimulen un empalme. |
+
+#### N5 · Patrones de la forma · 2 puntos
+
+| ID | Peso | Comprobación y prueba |
+| --- | ---: | --- |
+| N5a | 0.40 | Comparar intervalo de módulos según función, perspectiva y crecimiento. |
+| N5b | 0.40 | Comprobar cambio gradual de tamaño entre módulos contiguos. |
+| N5c | 0.40 | Evitar clones rotados cuando la referencia varía forma y ritmo. |
+| N5d | 0.40 | No romper regularidad auténtica de costura, tejido o fabricación sin evidencia. |
+| N5e | 0.40 | Mirar longitud y orientación de series, no solo el motivo aislado. |
+
+
+### Material y detalle · 10 puntos
+
+#### M1 · Identidad y estructura · 3 puntos
+
+| ID | Peso | Comprobación y prueba |
+| --- | ---: | --- |
+| M1a | 0.60 | Identificar familia del material sin usar el color como pista única. |
+| M1b | 0.60 | Separar estructura grande, motivos medios y microtextura. |
+| M1c | 0.60 | Identificar distribución de poros, fibras, veta o trama, sin imponer anillos o cuadrículas. |
+| M1d | 0.60 | Distinguir relieve real de marcas de pigmento, suciedad y grano del soporte. |
+| M1e | 0.60 | Mapear señales diagnósticas por zona y excluir superficies donde no existen. |
+
+#### M2 · Textura sobre el volumen · 2 puntos
+
+| ID | Peso | Comprobación y prueba |
+| --- | ---: | --- |
+| M2a | 0.40 | Medir tamaño representativo de motivos cerca del foco. |
+| M2b | 0.40 | Seguir su orientación en un tramo y en el giro. |
+| M2c | 0.40 | Comprobar densidad aparente y compresión en escorzo. |
+| M2d | 0.40 | Verificar continuidad, ruptura u oclusión en uniones. |
+| M2e | 0.40 | Evitar la misma amplitud de textura en luz, media tinta y sombra si la referencia no la sostiene. |
+
+#### M3 · Acabado y respuesta · 2 puntos
+
+| ID | Peso | Comprobación y prueba |
+| --- | ---: | --- |
+| M3a | 0.40 | Distinguir mate, satinado, barnizado y reflectante por tipo de brillo. |
+| M3b | 0.40 | Comparar tamaño y nitidez del reflejo independientemente de su color. |
+| M3c | 0.40 | Comprobar si la microestructura rompe el reflejo sin borrarlo. |
+| M3d | 0.40 | Separar caras por la respuesta al giro, no por una raya de otro color. |
+| M3e | 0.40 | Probar con la textura apagada que el material sigue teniendo el volumen correcto. |
+
+#### M4 · Uso y accidentes · 2 puntos
+
+| ID | Peso | Comprobación y prueba |
+| --- | ---: | --- |
+| M4a | 0.40 | Localizar roce, desgaste, desconchado o pátina por causa visible. |
+| M4b | 0.40 | Comparar tamaño, forma y profundidad aparente del accidente. |
+| M4c | 0.40 | Comprobar dónde una marca atraviesa capas y dónde solo cambia pigmento. |
+| M4d | 0.40 | Verificar que un borde gastado respeta su espesor. |
+| M4e | 0.40 | Cotejar zonas quietas como control: no extender las marcas a toda la materia. |
+
+#### M5 · Microdetalle selectivo · 1 puntos
+
+| ID | Peso | Comprobación y prueba |
+| --- | ---: | --- |
+| M5a | 0.20 | Elegir detalles que identifiquen la materia o una unión. |
+| M5b | 0.20 | Comprobar nitidez de esos detalles en recorte nativo, no al interpolar. |
+| M5c | 0.20 | Preservar reserva de soporte y variación de presión si la técnica las produce. |
+| M5d | 0.20 | Validar legibilidad al tamaño final sin ruido ni pérdida de foco. |
+| M5e | 0.20 | Comparar apagado/encendido y descartar el detalle sin función observable. |
+
+
+### Color · 8 puntos
+
+#### C1 · Color propio · 2 puntos
+
+| ID | Peso | Comprobación y prueba |
+| --- | ---: | --- |
+| C1a | 0.40 | Identificar tono dominante en media tinta, no en brillo. |
+| C1b | 0.40 | Ubicar tonos secundarios y transiciones donde aparecen. |
+| C1c | 0.40 | Comparar gradiente de pigmentación con forma fija y sin inventar bandas. |
+| C1d | 0.40 | Distinguir cicatrices, manchas y color de maduración por su origen visual. |
+| C1e | 0.40 | Evitar relleno uniforme o contraste de tonos que contradiga la fuente. |
+
+#### C2 · Temperatura · 2 puntos
+
+| ID | Peso | Comprobación y prueba |
+| --- | ---: | --- |
+| C2a | 0.40 | Comparar temperatura relativa en claro, medio y sombra por separado. |
+| C2b | 0.40 | Detectar complementariedad si se observa, no imponerla. |
+| C2c | 0.40 | Separar dominante del iluminante de dominante de la superficie. |
+| C2d | 0.40 | Probar si el paso cálido–frío sigue cambio de plano o pigmento. |
+| C2e | 0.40 | Verificar que no se calientan o enfrían automáticamente todas las sombras. |
+
+#### C3 · Croma y variación · 2 puntos
+
+| ID | Peso | Comprobación y prueba |
+| --- | ---: | --- |
+| C3a | 0.40 | Comparar saturación en muestras homólogas de mismo valor. |
+| C3b | 0.40 | Identificar zonas apagadas y saturadas según jerarquía. |
+| C3c | 0.40 | Comprobar cambios graduales hacia sombra o brillo sin decolorar por receta. |
+| C3d | 0.40 | Controlar colores extremos y áreas amplias empastadas. |
+| C3e | 0.40 | Al pasar a gris, verificar que el color no era el único responsable de un volumen que exigía valor. |
+
+#### C4 · Reflejo de color · 1 puntos
+
+| ID | Peso | Comprobación y prueba |
+| --- | ---: | --- |
+| C4a | 0.20 | Relacionar mancha con objeto o fuente de color vecina. |
+| C4b | 0.20 | Verificar localización y tamaño acordes con orientación receptora. |
+| C4c | 0.20 | Comparar tono prestado con color local menos afectado. |
+| C4d | 0.20 | Separar reflejo difuso y saturación de pátina: al quitar fuente se pierde el reflejo. |
+| C4e | 0.20 | Evitar reflejos clonados de borde a borde; distinguir fuente primaria y rebote. |
+
+#### C5 · Coherencia cromática · 1 puntos
+
+| ID | Peso | Comprobación y prueba |
+| --- | ---: | --- |
+| C5a | 0.20 | Comprobar conjunto con el perfil de color y exposición declarados. |
+| C5b | 0.20 | Revisar distribución de familias cromáticas en la miniatura. |
+| C5c | 0.20 | Validar acentos distintos del color dominante en zonas focales. |
+| C5d | 0.20 | Separar planos por contraste cromático donde se requiere. |
+| C5e | 0.20 | Para sepia, comprobar dirección y variación del matiz entre luces y sombras, no aplicar tinte plano. |
+
+
+### Integración · 7 puntos
+
+#### I1 · Foco · 2 puntos
+
+| ID | Peso | Comprobación y prueba |
+| --- | ---: | --- |
+| I1a | 0.40 | Identificar primer y segundo punto de lectura con miniatura. |
+| I1b | 0.40 | Comparar reparto de contraste local entre interés y soporte. |
+| I1c | 0.40 | Comprobar que el detalle fino se concentra con intención. |
+| I1d | 0.40 | Seguir recorrido visual por ejes, miradas o bordes reales. |
+| I1e | 0.40 | Quitar un acento conflictivo y comparar si mejora la jerarquía. |
+
+#### I2 · Composición y entorno · 2 puntos
+
+| ID | Peso | Comprobación y prueba |
+| --- | ---: | --- |
+| I2a | 0.40 | Comparar masas, silencios y separación a escala de miniatura. |
+| I2b | 0.40 | Verificar recorte y respiración junto a los límites. |
+| I2c | 0.40 | Comparar alineación de espacios negativos entre grupos, no de huecos dentro de un objeto. |
+| I2d | 0.40 | Hacer prueba sin protagonistas: el entorno debe conservar profundidad y materiales. |
+| I2e | 0.40 | Comprobar que soportes, fondo y entorno no parecen pegados ni compiten sin razón. |
+
+#### I3 · Coherencia entre zonas · 1 puntos
+
+| ID | Peso | Comprobación y prueba |
+| --- | ---: | --- |
+| I3a | 0.20 | Comparar orientación de luz al atravesar dos regiones, no volver a sumar L1g. |
+| I3b | 0.20 | Comprobar unidad de escala en transiciones entre capas o recortes. |
+| I3c | 0.20 | Validar continuidad de planos al juntar elementos previamente aislados. |
+| I3d | 0.20 | Comparar jerarquía de nitidez por distancia y foco. |
+| I3e | 0.20 | Detectar saltos de acabado o de registro que solo surgen al integrar. |
+
+#### I4 · Salida · 1 puntos
+
+| ID | Peso | Comprobación y prueba |
+| --- | ---: | --- |
+| I4a | 0.20 | Evaluar a tamaño final, con escala real de lectura prevista. |
+| I4b | 0.20 | Comprobar que puntos críticos no se pierden con reducción. |
+| I4c | 0.20 | Revisar detalle nativo y evitar puntuar artefactos de reescalado. |
+| I4d | 0.20 | Comprobar recorte de entrega y que no rompe relaciones de borde o apoyo. |
+| I4e | 0.20 | Revisar formato, color y legibilidad de la exportación frente al editable. |
+
+#### I5 · Regresión y estabilidad · 1 puntos
+
+| ID | Peso | Comprobación y prueba |
+| --- | ---: | --- |
+| I5a | 0.20 | Comparar con control anterior usando mismo encuadre y exposición. |
+| I5b | 0.20 | Separar cambios buscados de diferencias accidentales de exportación. |
+| I5c | 0.20 | Revisar al menos un vecino y un área quieta por corrección local. |
+| I5d | 0.20 | Revalidar los críticos dependientes con prueba separada. |
+| I5e | 0.20 | Verificar que una mejora aún se mantiene tras las demás capas, no solo en aislamiento. |
+
+
+### Señales de fallo tonal
+
+| Señal visual | Parámetros y decisión |
+| --- | --- |
+| Claros de piedra repetidos, como rayas | **L1f, L4h, L5d**: confronta la mancha de luz con las caras reales. Un claro puede ramificarse y desaparecer con bordes distintos; no tiene por qué ser blanco. |
+| Pliegues planos, puntas demasiado contrastadas, sombra demasiado clara | **L2c, L4b–h**: separa oscuridad del núcleo, radio de transición y pendiente; coteja puntas y valles del centro. No hay una regla universal pendiente→altura: depende también de posición, escala y luz. Contrasta el comportamiento de [la variante Material para tela](#variante-de-material-para-tela). |
+| Dedos hinchados o sucios aunque el boceto sea válido | **L2b, L2d, L2g**: congela el contorno y varía solo el ancho de la sombra lateral. Conserva limpio el empeine y el oscuro principal entre dedos. El grano seco deja micropuntos de papel, no manchas oscuras uniformes. |
+| Hendidura del tallo que parece un anillo pintado | **L2e, L4a–h**: perfila tres lados. Compara anchura de la caída, posición del oscuro y asimetría de paredes y labio. Separa cambio de pigmento y cambio de valor. |
+| Metal mate demasiado liso o con brillos de espejo | **L5b, L5d–e**: contrasta extensión, dureza y posición del reflejo. Un mate puede reflejar colores vecinos de forma difusa; no confundirlos con veta ni pátina. |
+| Objeto que flota | **P4/P5 y L3g**: verifica contacto y oclusión, luego la continuidad hasta la penumbra. No trates el mismo hueco como dos fallos independientes. |
+
+## Variante de Material para tela
+
+En una zona de tela, estas 13 pruebas **sustituyen** las 25 de Material para esa zona, no se suman. Se conserva el mismo peso. El prefijo T evita colisiones con el catálogo base. Puntúan la identidad y comportamiento del tejido; si un único error de luz explica la falta de tejido, registra el fallo en Luz y la dependencia en Material. Un pliegue dominante sin causa o que contradice el apoyo debe ser crítico si ese es el problema de la obra. La cobertura se calcula con el perfil seleccionado, nunca con el máximo número posible de filas.
+
+| ID | Peso | Variable | Evidencia para aceptarla |
+| --- | ---: | --- | --- |
+| T-M1a | 1 | Anclaje, tensión y peso: cada pliegue dominante sale de un contacto, tirón, compresión o caída identificable. | El mapa sin textura permite seguir el pliegue desde su causa hasta que se pierde. |
+| T-M1b | 1 | Rigidez y grosor: el material cambia cuánto puede cerrarse y cómo redondea una cresta. | Comparar un tramo de valle estrecho con uno amplio según la referencia; no repetir la misma sección. |
+| T-M1c | 1 | Organización: pliegues principales, secundarios y zonas tranquilas. | Comparar anchos, separación y longitudes; no aceptar bandas periódicas sin causa en una tela suelta. |
+| T-M2a | 0.5 | Identidad de trama: hilos, fibra o superficie lisa según material. | En macro se reconoce el tipo y no parece grano de otro material. |
+| T-M2b | 0.75 | Orientación y continuidad del tejido. | Seguir un hilo del plano apoyado al que gira; se curva, se pierde o queda ocluido, no atraviesa el relieve recto. |
+| T-M2c | 0.75 | Escorzo y densidad aparente. | La separación se comprime en el plano fugitivo sin que cambie el hilo real; dos recortes comparables. |
+| T-M3a | 0.75 | Cresta y valle: ancho, dirección y velocidad del degradado. | Tomar tres cortes transversales en zonas homólogas; las rampas y el lado oscuro responden al giro real, no a una onda común. |
+| T-M3b | 0.75 | Sombra de solape y oclusión entre capas. | Debe estar justo bajo la capa que tapa; se estrecha en contacto y se abre al separarse, según la luz. |
+| T-M3c | 0.5 | Brillo textil: amplitud, intensidad y fragmentación. | Cresta mate o brillo rasante según fibra. No perfilar de blanco todos los pliegues. |
+| T-M4a | 1 | Canto, dobladillo, grosor y fleco. | El borde se acorta, quiebra o pliega donde gira la tela; no es una máscara independiente de las sombras. |
+| T-M4b | 1 | Desgaste, costura y accidentes localizados. | Solo donde roce, quede expuesto o lo indique la referencia. Nada de arañazos o motas repartidos uniformemente. |
+| T-M5a | 0.5 | Microdetalle selectivo: fibra e hilo donde el motivo lo admite. | Al 100 % el material no se reduce a ruido y no se pierde el foco de la escena. |
+| T-M5b | 0.5 | Lectura del material a tamaño final. | La tela sigue pareciendo tela, no una plancha pintada, con o sin aumentar. |
+
+## Perfiles por familia: qué activar y qué buscar
+
+Elige por superficie **y** construcción, no por el nombre del objeto. Una bota puede combinar piel, goma y metal: evalúa cada zona con su perfil. Las señales siguientes no son recetas ni puntos extras. Antes del primer trazo selecciona referencia de conjunto y macro de unión o superficie; identifica luz y vista. Para cada objeto, anota [autodescripción](subskills/observacion/AUTODESCRIPCION.md), rasgo observado, rasgo inferido, referencia, tamaño final y qué quedará sin verificar. No extrapoles un defecto particular de un objeto a todos los de su familia.
+
+| Familia y transferencia | Qué separa el realismo de una figura geométrica | Prueba discriminante e IDs prioritarios |
+| --- | --- | --- |
+| Frutas, frutos secos y verduras: manzana → ciruela; limón → naranja; pera → higo | Contorno continuo con asimetrías pequeñas; extremo y unión asentados; color de base con zonas de maduración; poro, ceras y marcas según especie, no la misma textura en todas. | Apagar color y textura: el hueco sigue leyendo como hueco; reactivarlos, comprobar que el poro más visible acompaña el giro. F1, F5, L2e, L4h, M1–M3, C1. |
+| Hojas, ramas y flores: hoja de cítrico → hiedra; ramo → brote | Inserción al nudo, nervaduras con jerarquía, giro que cambia cara y escorzo. La regularidad botánica convive con variación entre ejemplares. | Seguir recorrido tallo–pecíolo–nervadura y comprobar solape y cambio de cara; no inventar trasluz si no se ve. F4, F5, P2, P3, N5, L2d, C2. |
+| Piel y anatomía: dedo del pie → dedo de la mano; articulación → nudillo; mejilla → pómulo | Longitud y curvatura por parte; contorno y forma aparente distintos; uñas o pliegues según anatomía y ángulo; sombras laterales que no ensucian la piel. | Alinear por anclas, congelar silueta y variar sombra lateral. Comparar contorno completo, cada unión y borde real de la uña; piel limpia fuera del relieve. F1, F2, F5, N4, L2b/d/g, M5. |
+| Pelo y fibras sueltas: rizos → mechón; vellón → fleco | Agrupaciones antes que hebras; dirección de crecimiento y oclusión; alternancia de tramos nítidos y perdidos. | En miniatura deben leerse masas; en macro se siguen unas hebras a través del giro, otras se pierden; no peines cada hebra con el mismo brillo. F4, N3, N5, M2, L5d. |
+| Tela flexible: tapete → manga; manta → cortina | Peso, tirón y apoyo cambian perfiles; crestas, valles y trama coherentes; zonas tranquilas y flecos con raíces reales. | Quitar trama: los pliegues siguen teniendo volumen. Luego seguir un hilo por un giro, comparar tres perfiles de valor y revisar con/sin protagonistas. L4, P4, N4, M1–M5, I2. |
+| Cuero y materiales flexibles gruesos: sandalia → cinturón; encuadernación → guante | Grosor y canto visibles en los giros; pliegues por carga; fibras, desgaste y brillo localizado en el roce; costuras que siguen el plano. | Asegurar la unión sin sombra; después añadir contacto y separar el canto del frente por valor y textura. F5, P4/P5, N4, M2–M4. |
+| Piedra y terreno: guijarro → roca; gravilla → cantos en camino | Contorno y caras irregulares sin puntas gratuitas; luces cortas, a veces ramificadas; contacto de cada canto; no repetir brillos a intervalos. | Con grano apagado, distinguir las caras por masas y bordes, y después devolver rugosidad de tamaño y densidad variable. P4, N1/N2, L1f, L4h, M1/M2. |
+| Madera: mesa → tablón; cajón → travesaño | Veta sigue fibra y cambia en testa; cantos, nudos, marcas de uso y acabado no uniformes; una tabla diseñada sí puede ser recta. | Encuadrar canto y cara; cotejar dirección, pérdida de contraste y edad, sin usar veta para simular textura en un objeto metálico. P1, N2, M2–M4. |
+| Arcilla y cerámica: cuenco → taza; gres → esmalte | Elipse, espesor y base antes de textura; diferencias de reflejo entre esmalte y cuerpo poroso; uniones reales en asas y apoyos. | Comprobar boca y base, retirar trama, verificar apoyo. En el reflejo distinguir luz directa, entorno y pigmento de esmalte. F5, P2/P4, L5, M3, C4. |
+| Metal: plato mate → cubierto pulido; latón → acero | Reflejo suave o nítido según acabado, manchas de pátina con causa, irregularidad localizada, envejecimiento sin veta de madera. | Quitar virtualmente objeto vecino: su reflejo se debilita o desaparece; pátina y desgaste se mantienen. L5d/e, M3/M4, C4. |
+| Vidrio y líquidos: botella → vaso; charco → agua en cuenco | Distinguir transmisión, refracción, reflejo y borde grueso; discontinuidades según geometría y ángulo. | Seguir una línea tras el material: verificar desplazamiento o pérdida plausible y coherencia de los reflejos con la luz. P3, L5, M3, C4. |
+| Construcción fabricada: caja → libro; azulejo → marco | Aristas rectas y paso regular si son reales; desgaste, cantos, juntas y rebotes localizados, no deformaciones decorativas. | Validar primero convergencia, después comparar una esquina intacta y otra gastada; la irregularidad no corrige la perspectiva. P1–P3, N2/N4, M4, C4. |
+| Fondo y soportes: pared de yeso → fondo pintado; plinto → suelo pedregoso | Profundidad, cambios de grano por plano, juntas, sombras y reflejos explican el espacio aunque no se vean los protagonistas. | Enmascarar protagonistas y confirmar que pared y soporte se distinguen, conservan dirección de luz y no se reducen a un desenfoque homogéneo. P1, L3, M2–M4, I2. |
+
+## Perfil transversal de realismo
+
+Puntúa estos ejes de **0 a 100** con la escala común a partir de las hojas enlazadas; son otra lectura de la evidencia, **no seis bonificaciones ni penalizaciones adicionales**. Para cada eje selecciona hojas observables, con su peso, antes de pintar. Un dato desconocido no puntúa 0 ni pasa: conserva cobertura y rango. Un reflejo o una imperfección que la referencia no muestra no se fuerza para subir nota.
+
+| Eje | Peso dentro del perfil | De qué depende el valor | Evidencia para 100 % según tolerancias fijadas |
+| --- | ---: | --- | --- |
+| R1 · Imperfecciones con causa | 15 | N2, N5, M4. Asimetría, desgaste y variación local; distingue lo que debe ser regular. | Dos zonas con causas distintas y un tramo tranquilo. Sin clones, ondulación periódica ni ruido de borde. |
+| R2 · Luz, sombras y gradientes creíbles | 25 | L1–L4 y P5. Volumen, contacto, sombra proyectada, penumbra y caída tonal. | Forma legible sin textura. Comparar tres masas y perfiles; sombra según contacto, forma y fuente, sin aclarar/oscurecer todo por igual. |
+| R3 · Color mezclado y localizado | 15 | C1–C3. Colores secundarios, temperatura y croma donde los explica la materia o la luz. | Muestras en claro, medio y sombra. Sin relleno monocromo ni manchas decorativas; un color puro sirve solo si el acento está justificado. En monocromo estudiar variación de valor y, si existe, matiz del medio. |
+| R4 · Reflejos y rebotes del entorno | 15 | C4, L2f, L5d/e. Identificar qué se refleja, dónde, con qué difusión e intensidad. | Dibujar fuente, receptor, superficie y eje de visión. Hacer prueba aislada con y sin fuente vecina: el reflejo cambia, el color propio y la pátina no. Un mate puede tener rebote difuso, no un duplicado nítido. Ray tracing es una ayuda opcional para razonar trayectorias, no un requisito ni garantía. |
+| R5 · Superficie y acabado | 20 | M1–M3 y M5. Trama, poro, grano, microrelieve, desgaste óptico y rugosidad controlada. | Recorte nativo y vista final, con/sin textura. Densidad y orientación siguen el plano; se distingue entre material, papel y suciedad. Evitar grano homogéneo y relieve exagerado. |
+| R6 · Apoyo, solape e integración | 10 | P3/P4 e I2/I3. Peso, oclusión, orden y cohesión espacial. | Escena a tamaño final: no flota; al tapar protagonistas, el soporte sigue siendo creíble. Sin halos de montaje ni cambios de escala no intencionados. |
+
+**Umbral inicial de realismo**, solo cuando se exija: perfil ≥90 %, cada eje aplicable ≥80 %, todos sus críticos al 100 % y cobertura 100 %. No sustituye el control de correspondencia, y no sube la nota global. Ejemplo aritmético: 90/90/80/70/90/100 con los pesos anteriores da **86,5 %**; además falla R4. Añadir poros no compensa la falta del reflejo. Son umbrales de trabajo sin calibración con obras ni evaluadores.
+
+### Casos para calibrar (no son obras evaluadas)
+
+1. **Salto de familia, misma idea:** una esfera de vidrio y una fruta satinada comparten apoyo y silueta, pero la primera transmite y desplaza una línea del fondo; la segunda no. Cobrar crédito de material por copiar la forma sería doble cómputo.
+2. **Control geométrico auténtico:** una pieza torneada puede mantener elipse y borde regulares; en cuero flexible busca cambio de canto y desgaste cerca de la hebilla. En ambos se conserva la geometría verdadera y se corrigen solo diferencias justificadas.
+3. **Prueba de luz y superficie por separado:** si al apagar grano desaparece el volumen del paño, corregir L2/L4; si el volumen funciona pero el tejido parece una pegatina, corregir M2. Si el mismo defecto aparece en ambas vistas, puntúalo en su dueño principal y anota dependencia en el otro.
+4. **Prueba de reflejo frente a mancha:** mover una fruta imaginaria de un lado al otro de un plato cambia el reflejo coloreado según perspectiva y rugosidad; no desplaza la pátina. Inspeccionar sin sustituir el metal por un gris uniforme.
+5. **Negativo de control:** una fruta con ruido aleatorio en todo el contorno, brillos blancos en cada poro y sombra en negro absoluto puede parecer detallada en macro, pero debe fallar si contradice la referencia en silueta, acabado o sombras. Identifica el dueño de cada fallo distinto. 
+
+## Iteración, evidencias y puertas de calidad
+
+1. **Boceto:** apagar todo menos forma. Cotejar silueta rellena, ejes, perspectiva, apoyo y anclas. Medir contorno con mediana y peor ancla, relativo al ancho apropiado, no a toda la imagen. Si el órgano o el objeto parece hinchado, guarda una variante con contorno fijo: comprueba si el problema es el plano lateral iluminado antes de recortar la forma.
+2. **Sombras y masas:** misma exposición, sin grano y sin ajustar niveles a cada recorte. Comprobar claro, medio, oscuro, sombra propia, contacto y proyección. Volumen primero; los bordes firmes, suaves y perdidos deben explicar dónde gira o se solapa la forma.
+3. **Gradientes:** comparar tres perfiles transversales, centro y flancos, para cada transición dominante. Separar inicio y fin, mesetas de valor, salto ΔL, anchura 10–90 %, pendiente media y máxima, posición del máximo, orientación y variación local. Pendiente media = **0,8 × |ΔL| / anchura**; 60→35 en 10 unidades da 2 puntos/unidad. Si hay un rebote o no hay meseta, no fuerces un solo segmento. Contraste global, descenso local y extensión de sombra son distintos; ningún tipo de pendiente implica por sí solo mayor altura. Fijar escala de claridad (p. ej. L* si el color se gestiona de forma consistente), unidad y suavizado igual en ambas vistas.
+4. **Color y material:** apagar y encender capas. Separar pigmento, grano del soporte, presión, rugosidad, brillos, desgaste y rebote. Primero asegurar que el volumen funciona sin textura, después que los detalles siguen el giro y sobreviven al tamaño de salida. Registro independiente de la comparación de valores: no dar puntos a un color secundario solo porque sube brillo.
+5. **Montaje y entorno:** revisar recorte nativo, proporción en el objeto y escena a tamaño de entrega; en miniatura comprobar foco y relación con el fondo. Al cambiar una parte, comprobar el vecino y una zona que no debía cambiar. Con original directo, usar lado a lado y superposición al 50 % para diagnosticar cuando la alineación lo permita. Un cambio que solo luce a gran ampliación no valida el final.
+6. **Siguiente vuelta:** falla crítica primero; después mayor déficit `peso efectivo × (1 − nota/100)`. Aislar una hipótesis y fijar resto. Repetir con comparativas distintas, no repetir la misma imagen con zoom diferente contando como un ensayo nuevo. Al estancarse, cambiar de técnica o aislar otro elemento y registrar el pendiente. La ficha de observación se actualiza con lo aprendido, sin transferir al máster un candidato que no pasa.
+7. **Aceptación:** cobertura 100 %, nota inicial ≥90 % y cada hoja crítica a 100 % según sus tolerancias. Si aplica el perfil de realismo, debe pasar también. No modificar pesos, tolerancias ni criticidad tras ver los resultados. Para un pase parcial, declarar fase y alcance; no equipararlo al aprobado final. Aumentar niveles no obliga a puntuar lo que la referencia no permite distinguir.
+8. **Registro reproducible mínimo:** `versión · zona · escala · ID · referencia · criterio/T/E · evidencia recorte y conjunto · antes→ahora · diferencia en pp · efecto vecino · decisión · próxima hipótesis`. Guardar evidencia con versión estable. Documentar aparte el caso particular y su tablero, no mezclar su nota ni sus activos con la rúbrica genérica.
+
+**Calibración:** los pesos son una hipótesis inicial. Antes de promover a estándar, hacer dos evaluaciones de la misma escena con los mismos recortes, comparar discrepancias por ID y anclar las más ambiguas con ejemplos de pasa/falla. Repetir con una familia diferente y una referencia que no se usó al redactar la rúbrica. No afirmar prueba independiente sin evaluadores independientes. Las mediciones de similitud de imagen pueden ayudar con registro fiable; no sustituyen correspondencia por rasgos ni un buen diagnóstico visual.
 
 ## English: applying the rubric
 
-Use the same 35 rows and weights. Visual correspondence is the primary measure: compare a reproduction directly with its original, using matched crops and an optional 50% overlay when the viewpoints match. On a new composition, evaluate each trait against its selected reference, and the whole against the brief; do not score resemblance to any one source composition. Before drawing, record per row: reference or brief, region and scale, target, tolerance, evidence and whether it is critical. Use full views and detail references for different questions. Do not copy pixels. Score at **0 / 25 / 50 / 75 / 100%**: absent or contradictory / barely resolved / partial and still visible in the whole / works in the whole with a relevant crop defect / meets the predefined test at both scales. Report intermediate row, object, group and stage scores. A weighted point contribution is weight × score / 100; divide total points by applicable weight and multiply by 100. Justify N/A; unknown rows remain in the denominator. Report coverage and the low–high score interval while rows are unknown.
-
-Start with guides and textures off: check silhouette, causes of local curve changes, joins and negative space; then three grayscale masses to distinguish a bad outline from a bad value turn; then material and details. Keep real manufacturing geometry, not incidental visual regularity or random wobble. Correct one failed critical row first, otherwise the largest weighted deficit. Repeat local and output-scale evidence plus a regression check. Gate: **100% coverage, at least 90%, and every applicable critical row at 100%**; a crop-only gain never clears a whole-scene failure. Report stage gates as stage gates, not final quality.
+This is the canonical single-document rubric: 7 weighted groups, 35 parent criteria, 185 base checks, a cloth-specific alternative for Material, 13 object-family profiles and 6 realism dimensions. Use the same stable IDs and weights in every language. Spanish test descriptions are the normative definitions. For a replica, compare matched crops and whole views directly with the original. For new work, use one suitable source per trait and the brief for the overall composition. Freeze reference, scope, applicability, tolerances, material profile and critical leaves before painting. Score only the deepest selected tier. Use 11 anchored levels only if evidence actually distinguishes 10 steps; use coarser fractions otherwise. Report weighted notes, coverage, pending ranges and regressions. Realism is a separate readout of the same observations, never additional points. Gate: 100% evidence, ≥90% overall, every critical leaf at 100%; if realism is required, apply its gate as well. Test at detail and output scale, not just at high zoom.
