@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 02:30 Madrid · Apoyo de la suela sobre el suelo · 35 cotejos desde la última entrega.
+**Último cotejo para el SVG:** 11 dic., tanda 03:00 Madrid · Perfil inferior del cuero de la suela · 38 cotejos desde la última entrega.
+
+**F8 · El dentado existe en el borde de la propia capa.** Comparé el perfil original de cobertura con tres reconstrucciones locales. Medí el cruce al 50 % de opacidad de la capa de cuero, por columna, y dejé fijo el pespunte. En las variantes 37 y 38 limité el desplazamiento del centro del borde a 0,75 px. Sin cambiar las capas de sombra ni mezclar el original con la pintura.
+
+| Cotejo | Cambio | Resultado |
+| --- | --- | --- |
+| 36 | Suavizar color premultiplicado y cobertura (881 px) | Quita escalones en el recorte, pero difumina todo de la misma manera. |
+| 37 | Cobertura subpíxel con perfil suavizado (454 px) | Mejora la continuidad de la curva; todavía queda demasiado cortada respecto al suelo. |
+| 38 | Anchura de transición variable por tramos (462 px) | Evita el difuminado uniforme; a escala del pie se sigue leyendo la misma banda oscura. |
+
+[Original, pruebas, superposición al 50 % y conjunto](PIE_SUELA_FILO_COTEJO_INTERNO.jpg) · [Script](estudio_filo_suela.py). Ninguna variante integrada; máster y nota intactos. **Siguiente:** pasar del borde inferior al plano de plantilla bajo los dedos. Aislar el valor de la plantilla y la distancia a la costura, sin volver a difuminar el contorno.
+
+### Tanda anterior · Apoyo de la suela
 
 **F8 · La sombra de suelo no corrige un canto demasiado nítido.** Separé la capa de contacto del borde opaco de la suela. Probé nuevos perfiles de sombra solo donde el alfa del pie es cero, conservando el resto de la escena. El original indica más variación en el apoyo; el registro de dos puntos de la suela solo ofrece una aproximación.
 
