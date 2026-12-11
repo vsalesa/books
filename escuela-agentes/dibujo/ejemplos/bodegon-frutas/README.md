@@ -120,3 +120,7 @@ La referencia al óleo que aportó Víctor muestra el cambio de plano: pincelada
 ## Amarillo exterior más amplio
 
 [Antes y después](BODEGON_COTEJO_MANZANA.jpg). Se amplió el amarillo sobre el hombro de manera asimétrica: se integra en el rojo por el lado iluminado y gira hacia amarillo verdoso en el otro. Se alargó el gradiente de la pared interior sin subir la luz del fondo. La variante de mayor extensión conserva la forma y se distingue mejor en la escena completa, sin crear un anillo alrededor del tallo.
+
+## Piel satinada y porosa del limón, hombro dorado de la manzana
+
+[Antes y después con dos recortes](BODEGON_COTEJO_PIEL_FRUTA.jpg). En el limón, se separaron hoyuelos de distinto diámetro y agrupación, microrrelieve orientado a la luz y reflejo satinado que deja ver la piel. Los extremos conservan matices verdes y la cara en sombra pasa a ocre. Se conservó la intensidad de poro moderada; la alta competía con el volumen. En la manzana se amplió la zona exterior amarilla y se fundió con el rojo y el ocre sin alterar la cavidad. Se mantuvieron soportes, plato, tela y pera.

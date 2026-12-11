@@ -277,9 +277,11 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment,contour_only=False):
         stain((155,96,59),.74,x+64,y+34,39,44)
         stain((204,130,73),.52,x-24,y-37,29,36)
     else:
-        stain((170,174,70),.82,x-68,y+3,25,26)
-        stain((251,220,75),.94,x-19,y-27,45,30)
-        stain((174,126,56),.48,x+49,y+32,36,22)
+        stain((147,156,56),.81,x-91,y+6,25,22)
+        stain((167,172,51),.52,x+98,y-12,31,20)
+        stain((255,223,56),.98,x-18,y-25,57,38)
+        stain((237,197,47),.82,x+24,y+11,63,37)
+        stain((173,122,37),.68,x+39,y+44,46,29)
     # Smaller diffuse highlights in the matte fruit; never the same white dot everywhere.
     colors=local*intensity[...,None]
     colormod=v((7,3,-4))*diffuse[...,None]+v((-4,1,7))*(1-diffuse)[...,None]
@@ -288,23 +290,46 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment,contour_only=False):
     colors+=bounced[...,None]*v((6,3,-2))
     colors+=(2.3*broad+1.6*grain+1.6*mottled)[...,None]
     if kind=='lemon':
-        # Small raised islands with a lit lip and a dark side, not black dots.
         citrus_rng=np.random.default_rng(12871)
         def citrus_field(sy,sx):
             p=gaussian_filter(citrus_rng.normal(size=(H,W)),(sy,sx))
             return p/(p.std()+1e-8)
-        pits0=.72*citrus_field(1.42,1.66)+.45*citrus_field(2.48,2.77)
-        pore_groups=np.clip(.75+.30*citrus_field(5,6),.2,1.36)
-        relief=gaussian_filter(np.clip(pits0-.05,0,1.7),.38)
+        # Depressions at different scales on top of low surface bumps:
+        # each pore has a recessed centre and one light return, not a dot.
+        bumps=.85*citrus_field(1.42,1.66)+.39*citrus_field(2.48,2.77)
+        groups=np.clip(.76+.30*citrus_field(5,6),.2,1.36)
+        tooth=Image.new("L",(W,H)); pen=ImageDraw.Draw(tooth)
+        for _ in range(1530):
+            xx=int(citrus_rng.integers(x-rx-1,x+rx+1)); yy=int(citrus_rng.integers(y-ry-1,y+ry+1))
+            if rr[yy,xx]>.977 or citrus_rng.random()>.61*min(1.4,groups[yy,xx]):continue
+            r0=float(citrus_rng.uniform(.68,2.8))
+            lens=.51+.48*z[yy,xx]
+            ang=np.linspace(0,2*np.pi,8,endpoint=False)+citrus_rng.uniform(-.5,.5)
+            spans=citrus_rng.uniform(.63,1.31,len(ang))
+            pts=[(xx+r0*k*np.cos(a0),yy+lens*r0*k*np.sin(a0)) for a0,k in zip(ang,spans)]
+            pen.polygon(pts,fill=int(citrus_rng.integers(43,167)))
+        pore=gaussian_filter(np.asarray(tooth,dtype=float)/255,.64)
+        relief=gaussian_filter(np.clip(bumps-.13,-1.3,1.75),.52)-1.48*pore
         gy,gx=np.gradient(relief)
-        rind=np.clip((.56*gx+.69*gy)*63,-20,22)*pore_groups
-        rind*=smooth(.16,.66,diffuse)*smooth(.94,.64,rr)
-        shadow_pores=8.1*np.clip(citrus_field(.78,.93)-1.16,0,1.87)*pore_groups
-        colors+=(rind-shadow_pores)[...,None]*v((1,.91,.49))
-    shine=ga(x-.37*rx,y-.35*ry,.22*rx,.19*ry)*diffuse
-    hot=ga(x-.39*rx,y-.43*ry,.087*rx,.064*ry)*diffuse
-    colors=veil(colors,(234,207,148),shine*(.19 if kind=='lemon' else .28))
-    colors=veil(colors,(255,239,197),hot*(.15 if kind=='lemon' else (.52 if kind=='apple' else .28)))
+        grain_power=float(os.environ.get("BODEGON_LIMON_GRANO","1.05"))
+        rind=np.clip((.56*gx+.69*gy)*58,-23,27)*groups
+        rind*=(.28+.72*smooth(.16,.66,diffuse))*smooth(.99,.82,rr)
+        shadow_pores=18.0*pore*(.65+.35*groups)*smooth(.99,.88,rr)
+        colors+=grain_power*(rind-shadow_pores)[...,None]*v((1,.91,.53))
+        # Wax is visible as a wide low-saturation highlight with interruptions
+        # from local pores. No pure whites, no sharp mirrored shape.
+        sat=ga(x-.37*rx,y-.46*ry,.32*rx,.23*ry)*smooth(.39,.91,diffuse)
+        sat*=np.clip(.85+.10*bumps-.54*pore,.32,1.05)
+        core=ga(x-.34*rx,y-.49*ry,.18*rx,.11*ry)*smooth(.59,.96,diffuse)
+        colors=veil(colors,(246,224,153),.38*sat)
+        colors=veil(colors,(250,235,177),.25*core*np.clip(.9-.65*pore+.06*bumps,.37,1))
+        satin_peak=ga(x-.39*rx,y-.46*ry,.095*rx,.089*ry)*smooth(.58,.93,diffuse)
+        colors=veil(colors,(251,238,183),.29*satin_peak*np.clip(.83-.49*pore+.04*bumps,.52,1))
+    else:
+        shine=ga(x-.37*rx,y-.35*ry,.22*rx,.19*ry)*diffuse
+        hot=ga(x-.39*rx,y-.43*ry,.087*rx,.064*ry)*diffuse
+        colors=veil(colors,(234,207,148),shine*.28)
+        colors=veil(colors,(255,239,197),hot*(.52 if kind=='apple' else .28))
     # A few broken pits: brown oxidized skin, almost dark core and a lit lip.
     # Centres are deliberate and vary in size, spacing and shape.
     pits={'apple':[(x+47,y+35,5.4,3.8)],
@@ -346,7 +371,7 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment,contour_only=False):
         # The outer yellow is intrinsic skin colour over a broad shoulder.
         # Asymmetric falloff goes farther down on the left and fades to a
         # quieter yellow-green on the right, with no uniform boundary.
-        radius=float(os.environ.get("BODEGON_AMARILLO","1.48"))
+        radius=float(os.environ.get("BODEGON_AMARILLO","1.85"))
         taper=ty+8+.14*dx-.0011*dx*dx
         dy=Y-taper
         xs=dx+5
@@ -355,7 +380,7 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment,contour_only=False):
         west=smooth(39,-38,dx)
         facing=smooth(.14,.66,diffuse)
         colors=veil(colors,(219,142,54),.24*mix*facing)
-        colors=veil(colors,(238,180,69),(.19+.26*west)*mix*facing*interrupted)
+        colors=veil(colors,(238,180,69),(.21+.30*west)*mix*facing*interrupted)
         colors=veil(colors,(174,159,68),.22*(1-west)*mix*(.45+.55*facing))
         shoulder=plane([(-63,10),(-46,-7),(-27,-9),(-12,-12),(6,-12),(23,-7),(42,-4),
                         (54,9),(45,17),(31,25),(11,34),(-11,30),(-32,26),(-50,18)],9.4)
