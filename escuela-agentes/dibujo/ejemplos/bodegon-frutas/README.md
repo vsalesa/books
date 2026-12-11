@@ -108,3 +108,7 @@ La referencia al óleo que aportó Víctor muestra el cambio de plano: pincelada
 ## Cavidad asimétrica y perspectiva
 
 [Antes y después](BODEGON_COTEJO_MANZANA.jpg). Se sustituyó la base elíptica por seis zonas de contornos distintos: hombro ocre, pared corta en sombra cálida, giro oliva, pared izquierda dorada, labio frontal claro y encaje oscuro del tallo. La boca tiene menos altura detrás del tallo y más caída hacia el observador. Se eligió el contraste moderado de las dos pruebas: el más oscuro volvía a leerse como una mancha negra. Forma exterior y resto de la escena sin cambios.
+
+## Comprobación de profundidad por solape
+
+[Antes y después](BODEGON_COTEJO_MANZANA.jpg). Se probaron dos intensidades manteniendo los colores y la silueta. Se prolongó el tallo hacia el interior y se ocultó su tramo final detrás del labio próximo. El borde delantero pasa de un quiebre claro a la izquierda a una transición perdida a la derecha; detrás de él queda una sombra corta separada del fondo. Se conservó la pasada menos contrastada para no dibujar una línea de corte regular.

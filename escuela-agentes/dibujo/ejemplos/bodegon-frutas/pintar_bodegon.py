@@ -362,6 +362,19 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment,contour_only=False):
         socket=plane([(-14,1),(-8,-2),(0,-2),(10,2),(17,6),(13,12),(7,16),(-2,15),
                       (-8,13),(-15,10),(-13,6)],2.35)
         colors=veil(colors,(66,42,24),np.clip(.91*cavity_strength*socket,0,.97))
+        # Foreground lip projects in front of the inserted stem. One short
+        # edge is crisp, then goes soft / lost along the right falloff.
+        lip_front=plane([(-28,15),(-20,11),(-13,10),(-8,8),(-4,7),(1,8),(5,7),(11,6),(15,8),
+                         (19,10),(25,12),(30,14),(24,17),(12,18),(3,17),(-5,17),(-12,19),(-24,19)],1.35)
+        lip_crease=plane([(-30,13),(-21,9),(-14,8),(-8,6),(-4,6),(1,7),(5,6),(10,4),
+                          (15,5),(21,8),(25,11),(20,10),(13,8),(8,7),(-1,10),(-8,10),(-16,11),(-23,13)],.85)
+        edge_gain=float(os.environ.get("BODEGON_LABIO","1.0"))
+        colors=veil(colors,(91,50,27),np.clip(.63*edge_gain*lip_crease,0,.92))
+        colors=veil(colors,(235,173,68),np.clip(.69*edge_gain*lip_front*interrupted,0,.91))
+        edge_glint=plane([(-21,12),(-16,10),(-10,10),(-5,8),(-1,9),(-4,12),(-10,13),(-17,13)],.75)
+        colors=veil(colors,(248,200,101),np.clip(.70*edge_gain*edge_glint*interrupted,0,.88))
+        light_turn=plane([(-38,6),(-31,5),(-25,7),(-19,11),(-20,15),(-27,11),(-34,10)],1.45)
+        colors=veil(colors,(232,161,56),np.clip(.72*edge_gain*light_turn,0,.90))
         cavity=np.maximum(.78*far,socket)
         # Short tapered skin streaks on the near slope, not spokes on a flat
         # disk. Their bends lean independently and their roots disappear.
@@ -413,10 +426,18 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment,contour_only=False):
         tips=[(tx+3,ty+3),(tx-1,ty-4),(tx+3,ty-18),(tx+6,ty-28),(tx+2,ty-29),(tx-4,ty-17),(tx-6,ty-5),(tx-3,ty+4)]
         lift_stem=5 if kind=='apple' else 0
         if lift_stem:
-            tips=[(sx,sy-lift_stem*np.clip((ty-sy)/22,0,1)) for sx,sy in tips]
+            tips=[(sx,sy-lift_stem*np.clip((ty-sy)/22,0,1)+13*smooth(-10,3,sy-ty)) for sx,sy in tips]
         d.polygon(tips,fill=(81,58,40,239))
         d.line([(tx-4,ty-4),(tx-2,ty-15-.67*lift_stem),(tx+3,ty-27-lift_stem)],fill=(175,133,77,184),width=2)
         s=np.asarray(stem.filter(ImageFilter.GaussianBlur(.62)));alpha=s[...,3:]/255
+        if kind=='apple':
+            # Clip only the stem points behind the lower lip, rather than
+            # painting a lighter line through a stem that sits on top.
+            effective_y=Y-ty-(8.4+.12*(X-tx)+.027*(X-tx)**2)
+            alpha=alpha*(1-smooth(-.9,1.3,effective_y))[...,None]
+            s=s.copy()
+            atten=smooth(-4,8,Y-ty)
+            s[:,:,:3]=np.uint8(np.round(s[:,:,:3]*(1-.29*atten[...,None])))
         c=c*(1-alpha)+s[...,:3]*alpha
     return c
 FRUIT=[('apple',524,449,109,120,-3,(215,84,48)),
