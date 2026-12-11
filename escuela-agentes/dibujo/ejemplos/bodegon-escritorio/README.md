@@ -24,3 +24,5 @@ Se buscaron y miraron las imágenes antes de dibujar. Se usaron para entender de
 - [Control visual: bloqueo, valores y recortes de materiales](BODEGON_ESCRITORIO_COTEJO.jpg). El ejemplo y su evidencia viven aquí, separados del núcleo de la skill.
 
 Reproducción local (Python con Pillow, NumPy y SciPy): `python pintar_escritorio.py BODEGON_ESCRITORIO.jpg valores.jpg`.
+
+[Auditoría ponderada, calibración y correcciones prioritarias](AUDITORIA_RUBRICA.md).
