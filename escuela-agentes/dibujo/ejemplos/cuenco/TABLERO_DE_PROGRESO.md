@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic. · Grafito duro con reservas de papel · 16 cotejos desde la selección 112 (114–129), incluida la nueva selección 128.
+**Último cotejo para el SVG:** 11 dic., tanda 13:30 Madrid · Apoyo lateral del dedo pequeño con grafito 128 · 3 pruebas desde la última selección enviada (130–132).
+
+### 11 dic., 13:30 Madrid · Giro y descenso del dedo pequeño
+
+[Cotejo interno y superposición al 50 %](PIE_F5_TRANSICION_COTEJO_INTERNO.jpg). En el original el dedo pequeño cierra el hueco con una curva que desciende hacia el apoyo; en el estudio aún deja una punta triangular entre F4 y F5. Se mantuvo la capa de grano 128 y se aisló el perfil, sin tocar uña, correa ni puntadas.
+
+| Cotejo | Cambio | Resultado |
+| --- | --- | --- |
+| 130 | Descenso local del contorno, 418 px | Cierra algo la cuña en recorte; debilita el borde inferior. |
+| 131 | Giro tonal corto, 298 px | No desplaza el perfil; la cuña persiste. |
+| 132 | Descenso más giro, 424 px | La unión cambia en pequeño, pero el giro y el apoyo siguen sin coincidir con la referencia. |
+
+**Decisión:** conservar el estudio 128, no integrar las variantes. Antes de repetir un descenso similar, construir la curva de apoyo con dos anclas independientes y verificar que no arrastra ni el grano ni la sombra de la suela.
 
 ### 11 dic. · Pie: grano de lápiz duro
 
