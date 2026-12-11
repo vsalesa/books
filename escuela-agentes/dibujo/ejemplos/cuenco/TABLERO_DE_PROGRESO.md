@@ -23,7 +23,20 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 03:00 Madrid · Perfil inferior del cuero de la suela · 38 cotejos desde la última entrega.
+**Último cotejo para el SVG:** 11 dic., tanda 03:30 Madrid · Plano de la plantilla bajo los dedos · 42 cotejos desde la última entrega.
+
+**F8 · La plantilla debe leerse como una superficie, no como una raya blanca.** Estimé dos curvas sobre el dibujo propio: el final de las puntas y el comienzo de la costura. Limité la pintura a la franja intermedia, evitando las uñas, la piel clara y el pespunte. En la referencia el plano claro ocupa más superficie y se oscurece junto a los dedos, sin un ribete regular.
+
+| Cotejo | Cambio | Resultado |
+| --- | --- | --- |
+| 39 | Levantar la media tinta central (2.071 px) | Abre la superficie, pero deja un claro demasiado parecido a un arco. |
+| 40 | Acercar el claro a la costura (1.660 px) | Refuerza el brillo del borde en lugar de la superficie horizontal. |
+| 41 | Compensar el claro con una sombra corta bajo las puntas (2.067 px) | Añade profundidad en recorte, pero el claro queda demasiado concentrado. |
+| 42 | Ensanchar y suavizar la transición, conservando el apoyo oscuro (1.964 px) | La plantilla se distingue mejor debajo de varios dedos a escala del pie; aún falta irregularidad de cuero y contacto individual. |
+
+[Original, pruebas, superposición al 50 % y conjunto](PIE_SUELA_PLANTILLA_COTEJO_INTERNO.jpg) · [Script](estudio_plano_plantilla.py) · [Capa de estudio 42](PIE_SUELA_PLANTILLA_CAPA.png) a colocar en **(884, 350)** sobre la pila de trabajo, no sobre el máster. La capa reproduce los 1.964 píxeles de la variante sin efectos fuera de esa región. Puntuación y máster intactos. **Siguiente:** examinar los puntos de contacto bajo F2 y F3 por separado; evitar luz uniforme y no tocar el canto exterior.
+
+### Tanda anterior · Perfil inferior del cuero
 
 **F8 · El dentado existe en el borde de la propia capa.** Comparé el perfil original de cobertura con tres reconstrucciones locales. Medí el cruce al 50 % de opacidad de la capa de cuero, por columna, y dejé fijo el pespunte. En las variantes 37 y 38 limité el desplazamiento del centro del borde a 0,75 px. Sin cambiar las capas de sombra ni mezclar el original con la pintura.
 
