@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 01:30 Madrid · Borde inferior de la tira · 29 cotejos desde la última entrega.
+**Último cotejo para el SVG:** 11 dic., tanda 02:00 Madrid · Canto delantero de la suela · 32 cotejos desde la última entrega.
+
+**F8 · Separar el canto del pespunte y de la sombra de suelo.** En el original el canto tiene una cara de valor medio que pierde definición al llegar al suelo. En la copia manda el pespunte brillante y debajo aparece una franja oscura bastante regular. Probé cambios de valor dentro del cuero, sin mover el contorno, oscurecer el pespunte ni tocar el suelo. La referencia solo entra en el cotejo y su encaje es aproximado.
+
+| Cotejo | Cambio | Resultado |
+| --- | --- | --- |
+| 30 | Aclarar con una media tinta ancha (2.216 px) | Reduce el bloque oscuro, sin resolver la dureza de su borde inferior. |
+| 31 | Separar dos franjas en el canto (2.183 px) | Produce un escalón artificial, como dos piezas apiladas. Descartado. |
+| 32 | Variar el claro a lo largo de la cara (2.012 px) | Algo más de volumen en recorte, pero el pie sigue apoyado sobre una banda oscura homogénea. |
+
+[Original, pruebas, superposición al 50 % y conjunto](PIE_SUELA_CANTO_COTEJO_INTERNO.jpg) · [Script](estudio_canto_suela.py). Ninguna variante integrada; máster y nota intactos. **Siguiente:** distinguir la sombra próxima bajo la suela de la que se extiende por el suelo, conservando el contorno y el pespunte.
+
+### Tanda anterior · Borde inferior de la tira
 
 **F7 · El borde corregido no debe dejar un segundo filo.** Sobre la prueba 26 reconstruí la curva corta bajo la cima, sin cambiar ni el tope de la tira ni los dedos. Tomé el color del cuero de la propia pintura; el original se usa solo para cotejar. La transición de la referencia baja a una sombra amplia bajo el cuero. En el montaje el resto claro a la derecha del recorte sigue haciendo que la correa parezca despegada.
 
