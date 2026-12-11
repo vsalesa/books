@@ -4,6 +4,13 @@ Estudio original en color: pera verde inclinada en primer plano, manzana roja de
 
 ![Bodegón de pera, manzana y limón](BODEGON_ESTUDIO.jpg)
 
+## Revisión de siluetas y entorno
+
+- **Fruta:** se retiraron las ondulaciones rápidas del borde de la pera y la manzana. Se conserva asimetría de gran escala, la depresión del pedúnculo, la paleta y la dirección de la luz. Se cotejó contra el archivo anterior, no contra una fruta ideal.
+- **Mesa:** primero se separó su plano del fondo por valor y temperatura; luego se añadieron vetas discontinuas, con mayor presencia en primer plano, y una junta tenue a la derecha.
+- **Tapete:** dos bordes curvos, crestas y valles de distinta anchura, trama que sigue el giro, remate discontinuo y sombra corta sobre la mesa. [*Dish of Apples*, The Met](https://www.metmuseum.org/art/collection/search/437989) y [*Still Life*, Claude Monet, National Gallery](https://www.nationalgallery.org.uk/paintings/claude-monet-still-life) se usaron como referencias de caída de tela, no como fuentes de píxeles. La composición es propia.
+- **Validación:** [antes, estudio actual y entorno sin fruta](BODEGON_COTEJO_ENTORNO.jpg). La mesa y la tela se distinguen sin la fruta, aunque el tapete aún puede ganar peso y la sombra del limón seguir afinándose. Para revisar ese entorno sin frutas ni sus sombras: `BODEGON_SOLO_ENTORNO=1 python pintar_bodegon.py entorno.jpg`.
+
 ## Revisión de color
 
 - [Chardin, *Still Life with a White Mug*, National Gallery of Art](https://www.nga.gov/artworks/53124-still-life-white-mug): observé amarillos y verdes dentro de las manzanas rojas, y brillos en la zona que recibe luz de la izquierda. Lo trasladé a manchas de color propio, no a tres gradientes monocolor.

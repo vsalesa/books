@@ -89,3 +89,11 @@ Un recorte no es una hoja terminal si contiene dos rasgos visibles que requieren
 - Aplica después una fuente de luz común. Separa la dirección y el valor de la luz del color propio; vuelve a mirar en gris. El brillo cambia de anchura, intensidad y dureza con el material. Un punto blanco idéntico en cada objeto aplana el conjunto.
 - Distingue manchas que cambian el pigmento de cavidades que también cambian el relieve. Añade las segundas con moderación: centro más oscuro y borde irregular en la cara que recibe luz si es visible. Comprueba en recorte y conjunto que no parezcan puntos repetidos o suciedad añadida.
 - EN: Map dominant and secondary local hues before lighting. Follow surface shape with uneven stains, then apply one consistent light and verify values in grayscale. Vary specular response by material. Reserve near-black for genuine recesses, not every mark; check detail and whole-image scale.
+
+### Entorno y superficies de apoyo / Setting and support surfaces
+
+1. **Antes del detalle:** haz una prueba sin los protagonistas. Sitúa fondo, superficie de apoyo, planos y uniones; marca el eje de perspectiva y la procedencia de la luz. Si no se distingue horizontal de vertical o qué pieza está encima, corrige valores y bordes, no añadas trama.
+2. **Por material:** la veta sigue el plano y la perspectiva de la madera, y se interrumpe en juntas o cambios de cara. El hilo sigue la caída de la tela y cambia de dirección y densidad al girar el pliegue. Dibuja cresta, valle y sombra antes del tejido. Evita repetir el mismo ritmo en todas las zonas.
+3. **Al recomponer:** comprueba contactos en dos escalas. La sombra corta ancla lo que toca; la proyectada explica el hueco y la dirección de luz. Los materiales se leen al tamaño final sin quitar protagonismo al motivo. Si solo se distinguen al ampliar, revisa las masas; si compiten con la figura, reduce contraste o densidad localmente.
+
+**EN:** Inspect a subject-free pass for planes, perspective and light. Build wood grain in tabletop perspective and linen grain along fold curvature; establish ridges, valleys and shadows first. Then restore the subjects and check contact, depth and emphasis in both crop and full view. Treat this check as a diagnostic, not independent validation.

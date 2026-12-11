@@ -2,7 +2,9 @@
 from PIL import Image, ImageDraw, ImageFilter
 import numpy as np
 from scipy.ndimage import gaussian_filter
+import os
 import sys
+SOLO_ENTORNO = os.getenv("BODEGON_SOLO_ENTORNO") == "1"
 W,H=1100,830
 Y,X=np.mgrid[:H,:W].astype(float)
 rng=np.random.default_rng(1284)
@@ -24,43 +26,94 @@ bg+=((-22*ga(961,574,425,390)+24*ga(307,55,327,430)+1.4*paper+1.25*grain))[...,N
 horizon=508+.057*X
 table=smooth(-4,8,Y-horizon)
 bg=veil(bg,(169,143,112),table*.76)
-wood=(grad_noise(1.7,30)+.35*grad_noise(.68,11))*table
-bg+=(wood*.9)[...,None]
-# Cloth enters the picture from below, not from either painted composition.
-cloth=Image.new("L",(W,H)); d=ImageDraw.Draw(cloth)
-d.polygon([(90,830),(127,755),(147,739),(180,725),(209,707),(231,691),(269,665),(288,654),(314,649),(336,640),(355,623),(394,611),(409,599),(432,599),(451,588),(484,580),(540,583),(570,589),(588,601),(608,608),(637,623),(655,642),(674,656),(694,686),(707,697),(727,748),(751,783),(789,830)],fill=255)
-C=np.asarray(cloth.filter(ImageFilter.GaussianBlur(2)))/255
+# Perspective and broad value first; grain lines must belong to the tabletop plane.
+wood_noise=grad_noise(1.7,30)
+wood_fine=grad_noise(.68,11)
+depth=np.clip((Y-horizon)/(H-horizon),0,1.3)
+radial=Y-horizon-.045*(X-560)*(depth-.24)
+wood_domain=radial/(.72+.66*depth)
+warp=6*np.sin((X+172)/201)+3.5*np.sin((X-180)/88+depth*.7)
+phase=wood_domain+warp+3.1*wood_noise
+wood_base=12*ga(258,625,236,99)-17*ga(966,715,220,165)
+bg=veil(bg,(119,86,59),table*.30)
+bg+=(table*(wood_base+3.5*wood_noise+1.6*wood_fine+
+           (1.3*np.sin(phase*.73)+1.85*np.sin(phase*.35+.45))*smooth(.08,.84,depth)))[...,None]
+# Broken elongated passages, not uniform parallel rules.
+for x0,y0,spread,tone,slope in [(191,695,84,-10,.047),(916,689,71,-9,.045),
+                                (928,764,100,8,.073),(960,796,70,-7,.073),(183,623,80,7,.051)]:
+    dx=X-x0
+    d=Y-y0-dx*slope-2.8*np.sin(dx/52)-1.2*wood_noise
+    stroke=np.exp(-.5*((dx/spread)**2+(d/2.1)**2))
+    broken=np.clip(.54+.30*wood_noise+.19*wood_fine,0,1)
+    bg+=(tone*table*stroke*broken)[...,None]
+# One board joint, visible mainly at the far right and subdued near the linen.
+joint=Y-(750+.074*(X-900)+.9*np.sin((X-668)/31))
+exposure=smooth(752,879,X)*(.58+.42*ga(957,767,88,41))
+bg+=(table*exposure*(-10*np.exp(-.5*(joint/1.05)**2)+4.8*np.exp(-.5*((joint-2.2)/1.25)**2)))[...,None]
+# Construct the tapete by its two curved borders and bends, then warp the weave.
+from scipy.interpolate import PchipInterpolator
+ys=[577,589,609,636,662,693,727,757,790,830]
+left=PchipInterpolator(ys,[488,454,396,353,291,233,178,134,115,91])(np.clip(Y,ys[0],ys[-1]))
+right=PchipInterpolator(ys,[495,570,609,646,681,707,726,748,763,800])(np.clip(Y,ys[0],ys[-1]))
+edge=np.minimum(X-left,right-X)
+C=smooth(-1.3,1.6,edge)*smooth(577,583,Y)
 cloth_base=v((215,201,171))+np.zeros_like(bg)
 fold=np.zeros_like(Y)
-for pos,slope,width,depth in [(276,-.65,26,12),(379,-.55,20,19),(484,-.40,17,14),(567,-.22,29,25),(617,.12,16,14),(668,.39,25,11)]:
-    xx=X-(pos+slope*(Y-656));env=ga(pos,712,170,113)
-    fold+=env*depth*(np.exp(-.5*(xx/width)**2)-.82*np.exp(-.5*((xx-1.42*width)/(width*.62))**2))
-cloth_base+=(fold+.9*grain+1.4*grad_noise(1.4,4)+.44*np.sin((Y+fold*.3)*2.1))[...,None]
-# Shadow follows the cloth edge on the table; fabric folds run across the weave.
-cshadow=np.roll(gaussian_filter(C,5),(5,8),axis=(0,1))
-cshadow[:7]=0; cshadow[:,:10]=0
-bg=veil(bg,(87,64,43),.34*cshadow*(1-C))
-cloth_base+=(.61*np.cos((X+fold*.65)*2.1)+.52*np.cos((Y+fold*.21)*2.4))[...,None]
+for pos,slope,curve,width,depth_,y0,reacha in [
+        (279,-.66,-.0012,29,25,738,98),
+        (377,-.25,.0013,20,20,718,83),
+        (506,-.42,-.0010,32,28,743,129),
+        (592,-.15,.0016,26,15,727,93),
+        (670,.33,-.0009,24,20,762,87)]:
+    dy=Y-y0;xx=X-(pos+slope*dy+curve*dy**2)
+    spread=width*(.79+.0031*np.clip(Y-628,0,155))
+    env=np.exp(-.5*(dy/reacha)**2)
+    fold+=env*depth_*(np.exp(-.5*(xx/spread)**2)-.92*np.exp(-.5*((xx-1.10*spread)/(.56*spread))**2))
+linen_noise=grad_noise(1.4,4)
+cloth_base+=(fold+.9*grain+1.9*linen_noise)[...,None]
+# Two folds turn near the cloth's edge: a lit ridge and a penumbra
+# that is broad over the raised fold and narrows where the linen rests.
+fold_axis=Y-(778-.39*(X-232)+.0017*(X-232)**2)
+crest=ga(218,778,107,65)*(15*np.exp(-.5*((fold_axis+5)/7)**2)-23*np.exp(-.5*((fold_axis-5)/10)**2))
+fold_axis=Y-(741+.38*(X-668)-.0018*(X-668)**2)
+crest+=ga(653,744,71,80)*(14*np.exp(-.5*((fold_axis+7)/11)**2)-24*np.exp(-.5*((fold_axis-6)/8.5)**2))
+fold+=crest
+cloth_base+=crest[...,None]
+# Cloth on the wood: short dark contact plus a softer shadow in the light direction.
+cast=np.roll(gaussian_filter(C,5),(5,9),axis=(0,1))
+cast[:7]=0; cast[:,:10]=0
+contact=np.exp(-.5*((edge+1.7)/2.3)**2)*smooth(598,632,Y)*(edge<0)
+bg=veil(bg,(75,55,41),.32*cast*(1-C)+.27*contact)
+# The hem follows the curves; paint a lost edge at the bottom, not a crisp outline.
+hem=(smooth(2,4,edge)*(1-smooth(5.2,9,edge)))*smooth(612,653,Y)
+u=X+fold*.83+1.4*linen_noise
+w=Y+fold*.34
+weave=(1.03*np.cos(u*2.08)+.80*np.cos(w*2.46))*smooth(632,814,Y)*(.85+.15*np.tanh(linen_noise))
+cloth_base+=weave[...,None]
+cloth_base=veil(cloth_base,(146,120,91),hem*(.16+.11*np.tanh(linen_noise)+.08*np.tanh(fold*.12)))
+cloth_base=veil(cloth_base,(242,224,193),smooth(7,9,edge)*(1-smooth(10,12,edge))*.19*smooth(636,710,Y)*np.clip(.30+fold*.042+.14*linen_noise,0,1.1))
 bg=bg*(1-C[...,None])+cloth_base*C[...,None]
 # Broad projected shadows, sharp anchors reserved for the actual contacts.
 for x,y,width,height,a in [(586,566,103,23,.32),(451,655,98,23,.37),(721,633,101,25,.32),(394,648,50,5,.65),(685,630,43,6,.63),(533,563,43,6,.58)]:
-    bg=veil(bg,(73,61,51),a*ga(x,y,width,height))
+    if not SOLO_ENTORNO:
+        bg=veil(bg,(73,61,51),a*ga(x,y,width,height))
 def fruit(c,kind,x,y,rx,ry,angle,pigment):
     theta=np.deg2rad(angle); dx=X-x;dy=Y-y
     U=(dx*np.cos(theta)+dy*np.sin(theta))/rx; V=(dy*np.cos(theta)-dx*np.sin(theta))/ry
     # Relative width by height and independent local deviations in the silhouette.
     if kind=='apple':
-        width=1.02+.06*np.tanh(-2*V)-.073*np.exp(-((V-.7)/.24)**2)
+        width=1.02+.048*np.tanh(-2*V)-.041*np.exp(-((V-.76)/.36)**2)
         VV=V-.215*np.exp(-((U+.025)/.23)**2)*smooth(.30,.91,-V)
     elif kind=='pear':
-        width=.90+.26*np.tanh(2.45*(V+.21))-.036*np.sin(9*V)
-        VV=V+.032*np.sin(7*U)
+        width=.89+.24*np.tanh(2.06*(V+.20))+.029*np.exp(-((V+.64)/.31)**2)
+        VV=V+.022*U+.015*U*U
     else:
         width=.99-.12*np.abs(V)**1.5
         VV=V-.032*np.cos(5*U)
     u=U/width; vv=VV
     rho=np.hypot(u,vv);phi=np.arctan2(vv,u)
-    wave=.014*np.sin(3*phi+.8)+.009*np.sin(7*phi)+.0045*np.sin(13*phi+1.2)
+    wave=(.014*np.sin(3*phi+.8)+.009*np.sin(7*phi)+.0045*np.sin(13*phi+1.2)
+          if kind=='lemon' else .016*np.sin(3*phi+.8)+.0065*np.sin(2*phi+1.2))
     if kind=='lemon':
         wave+=.08*np.exp(-((np.cos(phi)+1)/.095)**2)+.052*np.exp(-((np.cos(phi)-1)/.072)**2)
     rr=rho/(1+wave)
@@ -145,9 +198,10 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment):
         s=np.asarray(stem.filter(ImageFilter.GaussianBlur(.62)));alpha=s[...,3:]/255
         c=c*(1-alpha)+s[...,:3]*alpha
     return c
-bg=fruit(bg,'apple',524,463,114,106,-3,(215,84,48))
-bg=fruit(bg,'pear',383,521,103,135,13,(184,166,68))
-bg=fruit(bg,'lemon',671,572,98,60,-11,(229,187,57))
+if not SOLO_ENTORNO:
+    bg=fruit(bg,'apple',524,463,114,106,-3,(215,84,48))
+    bg=fruit(bg,'pear',383,521,103,135,13,(184,166,68))
+    bg=fruit(bg,'lemon',671,572,98,60,-11,(229,187,57))
 # Tinted paper tooth and wash modulation shared by all planes, without using reference files.
 pigment=(.83*grain+.51*grad_noise(2.2,3.8))*np.clip((233-bg.mean(axis=2))/94,.28,1.3)
 bg+=pigment[...,None]
