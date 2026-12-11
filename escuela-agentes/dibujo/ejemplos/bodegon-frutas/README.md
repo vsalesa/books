@@ -156,3 +156,7 @@ La referencia al óleo que aportó Víctor muestra el cambio de plano: pincelada
 ## Cotejo de la unión al final del estrechamiento
 
 [Comparación en recorte y conjunto](BODEGON_COTEJO_PIEL_FRUTA.jpg). En la ilustración aportada, las dos caras del hombro convergen directamente en el cuello verde; al lado exterior del cuello se ve fondo, no otra porción de piel. Se rechazó el recorte recto porque creaba un escalón. Se eligió una transición suave de ambas caras hacia el punto de unión, con un cuello más ancho que cubre la costura, franjas cortas y el corte pálido. No se incorporaron hojas ni píxeles de la referencia.
+
+## Tallo por detrás de la silueta
+
+[Comparación ampliada de la unión](BODEGON_COTEJO_PIEL_FRUTA.jpg). Se cambió el orden de pintado: el tallo se pinta detrás del limón, de modo que la zona opaca de la piel cubre toda su base. Las rayas van solo en la piel, en una franja de hasta 9,3 píxeles desde la unión. El corte claro del tallo queda fuera del contorno. El contraste anterior de la rama sobre la cara del fruto no se conserva.

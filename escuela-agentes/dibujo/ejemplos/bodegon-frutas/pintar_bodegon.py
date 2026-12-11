@@ -373,7 +373,7 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment,contour_only=False):
         ax,ay=lemon_attachment(mask)
         inward=-.974*(X-ax)+.227*(Y-ay)
         across=.227*(X-ax)+.974*(Y-ay)
-        step=float(LIMON_TALLO)*smooth(-.1,2.4,inward)*(1-smooth(7.5,17.1,inward))*smooth(.88,.995,mask)
+        step=float(LIMON_TALLO)*smooth(-.4,1.3,inward)*(1-smooth(4.0,9.3,inward))*smooth(.88,.995,mask)
         # Short alternating ridges and clefts around the green stalk collar.
         # Each line dies on the shoulder; they are not spokes across the skin.
         for turn,curve,half,band_color,strength in [
@@ -702,8 +702,6 @@ def lemon_attachment(mask):
 def lemon_sprig(c,ax,ay):
     # Visible stalk section with a broad basal collar. Upper surface is
     # olive in light, lower edge stays inside the short contact shadow.
-    c=veil(c,(131,143,54),.46*ga(ax-.8,ay,4.1,3.8))
-    c=veil(c,(81,88,36),.59*ga(ax+.1,ay+.70,2.0,2.9))
     sx,sy=int(ax)-8,int(ay)-15
     w,h=39,29
     out=Image.new("RGBA",(w*4,h*4))
@@ -739,11 +737,15 @@ if not SOLO_ENTORNO:
         assert receiver[y_floor,int(x_floor)]>.99
         bg=supporting_shadow(bg,x_floor,y_floor,spec[3],cw,receiver)
     for spec in FRUIT:
+        if spec[0]=='lemon' and LIMON_TALLO:
+            # Back-to-front compositing: the opaque rind covers the stalk
+            # root. The cut face exists only beyond the terminal boundary.
+            rind=fruit(None,*spec,contour_only=True)
+            sprig_x,sprig_y=lemon_attachment(rind)
+            plain=bg.copy()
+            sprig=lemon_sprig(bg,sprig_x+.8,sprig_y)
+            bg=np.where((rind>.996)[...,None],plain,sprig)
         bg=fruit(bg,*spec)
-    rind=fruit(None,*FRUIT[-1],contour_only=True)
-    sprig_x,sprig_y=lemon_attachment(rind)
-    if LIMON_TALLO:
-        bg=lemon_sprig(bg,sprig_x,sprig_y)
 # Tinted paper tooth and wash modulation shared by all planes, without using reference files.
 # Keep the existing paper wash independent of how many fruit marks are sampled.
 wash_rng=np.random.default_rng()
