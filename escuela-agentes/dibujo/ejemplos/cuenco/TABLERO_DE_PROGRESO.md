@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 06:00 Madrid · Giro de piel bajo la uña de F3 · 58 cotejos desde la última entrega.
+**Último cotejo para el SVG:** 11 dic., tanda 06:30 Madrid · Apoyo corto de F3 · 61 cotejos desde la última entrega.
+
+### 11 dic., 06:30 Madrid · F3: sombra proyectada bajo la punta
+
+[Cotejo con el original, superposición al 50 % y conjunto](PIE_F3_APOYO_CORTO_COTEJO_INTERNO.jpg) · [Script](estudio_f3_apoyo_corto.py). La huella empieza fuera de la silueta estimada: piel, grano y uña fijos. Superposición orientativa, no registro exacto.
+
+| Cotejo | Cambio | Resultado |
+| --- | --- | --- |
+| 59 | Banda próxima y ancha, 158 px | Asienta la punta ampliada, pero dibuja otro contorno. |
+| 60 | Penumbra más corta, desplazada a la derecha, 186 px | Evita buena parte del ribete, pero no se aprecia la mejora al tamaño del pie. |
+| 61 | Dos apoyos discontinuos, 180 px | El del lado derecho oscurece la plantilla sin resolver el giro de la punta. |
+
+**Decisión:** ninguna capa ni subida de nota. El bloqueo no se resuelve oscureciendo la plantilla. Dejar F3 anotado y pasar a un punto distinto del pie: estudiar la unión lateral de la correa con la suela, separando grosor del cuero y sombra de contacto.
 
 ### 11 dic., 06:00 Madrid · F3: giro de piel bajo la uña
 
