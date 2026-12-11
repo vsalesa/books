@@ -23,7 +23,21 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 23:00 Madrid · Puntadas en el giro de la suela · 49 pruebas desde la selección enviada 143 (144–192).
+**Último cotejo para el SVG:** 11 dic., tanda 23:30 Madrid · Tres secciones del canto · 52 pruebas desde la selección enviada 143 (144–195).
+
+### 11 dic., 23:30 Madrid · Dónde gira la suela
+
+[Cotejo 193–195: original, control 171, superposición al 50 % y conjunto](PIE_SUELA_PLANOS_COTEJO_INTERNO.jpg) · [Script](estudio_suela_planos.py).
+
+**Variable dueña:** M3d, separar caras por su respuesta al giro y no por una raya de otro color (v2, 0,80 puntos nominales; peso efectivo del microrecorte sin fijar). Tres secciones aproximadas del cotejo alineado: cerca de x=940 el giro del original se ve antes que el del control; cerca de x=1000 los arranques casi se tocan, pero en el original hay un canto más ancho; cerca de x=1060 el giro del estudio ya sube por delante del de la referencia. Son observaciones de registro visual, no coordenadas homologadas. Criterio: un mismo plano debe girar sin generar otra junta horizontal; piel, hilo y borde exterior quedan fuera de la máscara.
+
+| Prueba | Cambio | Resultado |
+| --- | --- | --- |
+| 193 | Atenuar la junta media, 1.730 px | Disminuye la línea original del montaje, pero no cambia la lectura de dos bandas. |
+| 194 | Unificar la caída de valor, 1.830 px | Produce una superficie más lisa y desplaza la atención a la costura, no a la anchura del canto. |
+| 195 | Subir el hombro en una zona, 1.783 px | El giro no se lee en conjunto. La transición parece una banda añadida cerca de la parte frontal. |
+
+**Decisión:** tres descartes. Máster, notas y capas de estudio conservadas. No repetir el difuminado sobre los mismos límites: el cotejo apunta a que debe revisarse primero la anchura aparente del canto. Alternar a la correa 171: aislar el lateral mate del cuero por encima de la unión y cotejarlo con el frente de la misma tira, sin tocar suela o piel.
 
 ### 11 dic., 23:00 Madrid · Puntadas y giro del canto
 
