@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 09:00 Madrid · Plano lateral de la suela · 76 cotejos desde la última entrega.
+**Último cotejo para el SVG:** 11 dic., tanda 09:30 Madrid · Desgaste del canto bajo de la suela · 79 cotejos desde la última entrega.
+
+### 11 dic., 09:30 Madrid · Suela: forma del canto inferior
+
+[Cotejo con original, superposición al 50 % y conjunto](PIE_SUELA_CANTO_COTEJO_INTERNO.jpg) · [Script](estudio_desgaste_canto.py). Se desplazó solo una franja baja del propio estudio, sin muestrear el original ni mover el pespunte. El ajuste de la referencia es orientativo.
+
+| Cotejo | Cambio | Resultado |
+| --- | --- | --- |
+| 77 | Cuatro variaciones bajas y dispares, 927 px | Quita regularidad, pero las ondulaciones desplazan también el límite de la sombra. |
+| 78 | Dos apoyos anchos con una interrupción, 1161 px | El talón parece más grueso localmente; no se distingue desgaste del cuero. |
+| 79 | Muescas asimétricas más estrechas, 815 px | Termina pareciendo una suela dentada. |
+
+**Decisión:** conservar el control, sin capa ni nota. En el original, buena parte de la irregularidad está dentro de la cara de cuero, no en la silueta. Siguiente: probar dos o tres roturas de fibra dentro de esa cara, manteniendo fijas tanto la silueta como la sombra proyectada.
 
 ### 11 dic., 09:00 Madrid · Suela: forma de la cara lateral
 
