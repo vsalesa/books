@@ -235,13 +235,20 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment,contour_only=False):
         VV=V+.022*U+.015*U*U
     else:
         width=.99-.12*np.abs(V)**1.5
-        VV=V-.032*np.cos(5*U)
+        # Broader body away from the stem, with a tighter shoulder on the
+        # stem side and a low, blunt nipple at the opposite end.
+        cross=.99+.075*np.exp(-((U+.30)/.54)**2)-.112*smooth(.28,.99,U)
+        VV=(V-.032*np.cos(5*U)-.035*U)/cross
     u=U/width; vv=VV
     rho=np.hypot(u,vv);phi=np.arctan2(vv,u)
     wave=(.014*np.sin(3*phi+.8)+.009*np.sin(7*phi)+.0045*np.sin(13*phi+1.2)
           if kind=='lemon' else .016*np.sin(3*phi+.8)+.0065*np.sin(2*phi+1.2))
     if kind=='lemon':
-        wave+=.08*np.exp(-((np.cos(phi)+1)/.095)**2)+.052*np.exp(-((np.cos(phi)-1)/.072)**2)
+        def turn_at(k):
+            return np.arctan2(np.sin(phi-k),np.cos(phi-k))
+        wave+=.125*np.exp(-.5*(turn_at(2.94)/.131)**2)+.038*np.exp(-.5*(turn_at(3.02)/.31)**2)
+        wave+=.045*np.exp(-.5*(turn_at(-.07)/.23)**2)
+        wave-=.031*np.exp(-.5*(turn_at(2.64)/.16)**2)
     rr=rho/(1+wave)
     mask=1-smooth(.982,1.005,rr)
     if contour_only:
@@ -312,6 +319,8 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment,contour_only=False):
             uu=r0*np.cos(az);vv0=r0*np.sin(az)
             rr_stretch=1+.016*np.sin(3*az+.5)
             uu*=((.99-.12*abs(vv0)**1.5)*rr_stretch)
+            cv=.99+.075*np.exp(-((uu+.30)/.54)**2)-.112*smooth(.28,.99,uu)
+            vv0=vv0*cv+.035*uu
             px=x+rx*uu*np.cos(theta)-ry*vv0*np.sin(theta)
             py=y+rx*uu*np.sin(theta)+ry*vv0*np.cos(theta)
             xx,yy=int(round(px)),int(round(py))
@@ -328,7 +337,7 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment,contour_only=False):
             q=np.arctan2(jv,ju)
             nr=nr/(1+.095*np.cos(q*3+.07*k)+.062*np.sin(2*q+k))
             shade=np.clip(.49+.34*diffuse[yy,xx],.46,.86)
-            pit=np.exp(-.5*(nr/.50)**2)
+            pit=np.exp(-.5*(nr/.39)**2)
             ridge=np.exp(-.5*((nr-1.0)/.265)**2)
             angle_light=(.65*dx+.76*dy)/np.maximum(.45,np.hypot(dx,dy))
             pore[sl]=np.maximum(pore[sl],(pit*.86+.15*ridge)*shade)
@@ -338,7 +347,31 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment,contour_only=False):
         gy,gx=np.gradient(gaussian_filter(bumps,.54))
         rind=np.clip((.56*gx+.69*gy)*25,-15,17)*groups
         rind*=(.28+.72*smooth(.16,.66,diffuse))*coverage
-        colors+=(rind+(16.7*glint-11.2*hollow-21.4*pore)*coverage)[...,None]*v((1,.91,.53))
+        pit_strength=float(os.environ.get("BODEGON_HOYUELO_OSCURO","1.12"))
+        colors+=(rind+(17.6*glint-11.2*hollow)*coverage)[...,None]*v((1,.91,.53))
+        colors=veil(colors,(28,25,11),np.clip(.77*pit_strength*pore*coverage,0,.68))
+        # Rind ridges and colour stripes converge on the stalk attachment.
+        pp_y,pp_x=np.where(mask>.82)
+        far_x=pp_x.max()
+        ax=float(far_x-3)
+        ay=float(np.median(pp_y[pp_x>=far_x-2]))
+        inward=ax-X
+        step=smooth(2,7,inward)*(1-smooth(25,49,inward))*smooth(.91,.995,mask)
+        for turn,curve,half,band_color,strength in [
+         (-.37,-.0012,1.93,(126,115,40),.61),(-.21,-.0014,1.40,(222,197,72),.58),
+         (.018,.0008,1.16,(116,100,37),.57),(.15,.0018,1.85,(210,167,61),.65),
+         (.40,.0016,1.53,(139,117,43),.48),
+        ]:
+            delta=Y-ay-turn*inward-curve*inward*inward
+            colors=veil(colors,band_color,strength*step*np.exp(-.5*(delta/half)**2))
+        # Distinguish the opposite, blossom end from the stalk attachment.
+        near_x=pp_x.min()
+        bx=float(near_x+6)
+        by=float(np.median(pp_y[pp_x<=near_x+3]))
+        inside=smooth(.56,.99,mask)
+        colors=veil(colors,(124,144,51),.64*ga(bx+1,by,12,8)*inside)
+        colors=veil(colors,(83,99,36),.71*ga(bx,by+.7,2.5,2.2)*inside)
+        colors=veil(colors,(190,186,77),.57*ga(bx-.7,by-1.6,2.6,.95)*inside)
         # Wax is visible as a wide low-saturation highlight with interruptions
         # from local pores. No pure whites, no sharp mirrored shape.
         sat=ga(x-.37*rx,y-.46*ry,.32*rx,.23*ry)*smooth(.39,.91,diffuse)
@@ -524,7 +557,7 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment,contour_only=False):
     return c
 FRUIT=[('apple',524,449,109,120,-3,(215,84,48)),
        ('pear',383,521,103,135,13,(184,166,68)),
-       ('lemon',697,553,124,81,-9,(229,187,57))]
+       ('lemon',697,538,124,97,-9,(229,187,57))]
 def dish(c):
     # A shallow hammered pewter platter viewed in perspective.
     u=(X-535)/307
@@ -642,6 +675,60 @@ def supporting_shadow(c, anchor_x, anchor_y, half_width, contact_width, receiver
     core=ga(anchor_x+.3,y0,contact_width*.62,1.7)
     attach=ga(anchor_x+5,y0+3.3,contact_width*1.35,5.6)
     return veil(c,(32,26,24),(.48*near+.43*core+.28*attach)*receiver)
+def lemon_sprig(c, ax,ay):
+    # The leaves grow from petioles on a short twig, not directly from rind.
+    light_seed=np.random.default_rng(128711)
+    c=veil(c,(90,65,31),.30*ga(ax-5,ay+3,15,7))
+    c=veil(c,(145,125,62),.44*ga(ax-1,ay,6.1,4.4))
+    c=veil(c,(87,74,40),.48*ga(ax+.8,ay-.6,3.8,2.4))
+    # Work in a small oversampled patch so the short stem and pale torn end
+    # read as material, rather than a hard isolated dot.
+    sx,sy=int(ax)-19,int(ay)-88
+    w,h=133,113
+    out=Image.new("RGBA",(w*3,h*3))
+    d=ImageDraw.Draw(out)
+    def xy(pt):
+        return ((pt[0]+ax-sx)*3,(pt[1]+ay-sy)*3)
+    def line(pts,co,width):
+        d.line([xy(p) for p in pts],fill=co,width=round(width*3),joint="curve")
+    def poly(pts,co):
+        d.polygon([xy(p) for p in pts],fill=co)
+    line([(-3,1),(8,-5),(18,-10),(26,-18),(39,-25)],(68,58,27,255),5.6)
+    line([(-2,-.4),(8,-6.8),(19,-11.6),(27,-19.7),(39,-26.4)],(155,132,62,222),1.5)
+    line([(19,-10),(23,-22),(24,-34)],(94,103,43,249),2.0)
+    line([(27,-18),(38,-12),(47,-10)],(90,102,39,249),2.1)
+    def leaf(start,tip,width,bend):
+        a,b=np.array(start),np.array(tip)
+        major=b-a; norm=np.array([-major[1],major[0]])/np.linalg.norm(major)
+        ts=np.linspace(0,1,29)
+        spine=a+ts[:,None]*major+(np.sin(np.pi*ts)*bend)[:,None]*norm
+        fullness=np.sin(np.pi*ts)**1.11
+        left=spine+norm*(fullness*width*(.85+.08*np.sin(23*ts+.5)))[:,None]
+        right=spine-norm*(fullness*width*(1+.07*np.cos(27*ts)))[:,None]
+        poly([*left,*right[::-1]],(49,70,30,250))
+        poly([*spine,*left[::-1]],(89,112,43,241))
+        poly([*(spine*.67+left*.33)[5:21],*(spine*.19+left*.81)[5:21][::-1]],(126,148,66,79))
+        line(list(spine[:25]),(152,161,78,133),.72)
+        for i in [6,9,13,16,19,21]:
+            j=min(i+5,27)
+            line([spine[i],(.31*spine[j]+.69*left[j])],(172,174,88,int(light_seed.integers(43,82))),.43)
+            line([spine[i],(.29*spine[j]+.71*right[j])],(158,161,72,int(light_seed.integers(29,63))),.41)
+    leaf((23,-32),(40,-78),13.1,-5.0)
+    leaf((46,-10),(98,-25),15.8,6.1)
+    # Pale torn wood on the twig's tip, with darker bark along one side.
+    poly([(36.7,-23),(37.9,-28.5),(40.1,-29.3),(42.3,-26.9),(40.8,-23.6)],(223,210,157,254))
+    line([(37.5,-24),(40.7,-23.8)],(98,81,39,218),.8)
+    local=np.asarray(out.resize((w,h),Image.Resampling.LANCZOS).filter(ImageFilter.GaussianBlur(.52)),dtype=float).copy()
+    ly,lx=np.mgrid[:h,:w]
+    tinted=(local[...,1]>local[...,0]+5)&(local[...,3]>30)
+    wash=gaussian_filter(light_seed.normal(size=(h,w)),(1.45,3.8))
+    wash=wash/(wash.std()+1.e-6)
+    value=5.1*wash-8*(lx/w)-3*np.cos(ly/8)
+    local[...,:3]+=tinted[...,None]*value[...,None]*[1,.93,.62]
+    a=local[...,3:]/255
+    c[sy:sy+h,sx:sx+w]=c[sy:sy+h,sx:sx+w]*(1-a)+local[...,:3]*a
+    return c
+
 bg,receiver=dish(bg)
 if not SOLO_ENTORNO:
     for spec in FRUIT:
@@ -656,8 +743,18 @@ if not SOLO_ENTORNO:
         bg=supporting_shadow(bg,x_floor,y_floor,spec[3],cw,receiver)
     for spec in FRUIT:
         bg=fruit(bg,*spec)
+    rind=fruit(None,*FRUIT[-1],contour_only=True)
+    yy,xx=np.where(rind>.82)
+    sprig_x=float(xx.max()-3)
+    sprig_y=float(np.median(yy[xx>=xx.max()-2]))
+    bg=lemon_sprig(bg,sprig_x,sprig_y)
 # Tinted paper tooth and wash modulation shared by all planes, without using reference files.
-pigment=(.83*grain+.51*grad_noise(2.2,3.8))*np.clip((233-bg.mean(axis=2))/94,.28,1.3)
+# Keep the existing paper wash independent of how many fruit marks are sampled.
+wash_rng=np.random.default_rng()
+wash_rng.bit_generator.state={'bit_generator': 'PCG64', 'state': {'state': 19958137277067964178437684374271131865, 'inc': 128054109980556951329394125560110828017}, 'has_uint32': 0, 'uinteger': 2074626994}
+wash_field=gaussian_filter(wash_rng.normal(size=(H,W)),(2.2,3.8))
+wash_field/=wash_field.std()+1.e-8
+pigment=(.83*grain+.51*wash_field)*np.clip((233-bg.mean(axis=2))/94,.28,1.3)
 bg+=pigment[...,None]
 im=Image.fromarray(np.uint8(np.clip(bg,0,255)))
 im=im.crop((86,145,1014,830))
