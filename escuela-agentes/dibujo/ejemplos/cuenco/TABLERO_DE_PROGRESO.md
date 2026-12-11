@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 10:30 Madrid · Trazos cruzados de grafito en el cuarto dedo · 101 cotejos desde la última selección enviada.
+**Último cotejo para el SVG:** 11 dic., prueba manual 10:36 Madrid · Microrreservas de papel en el cuarto dedo · 104 cotejos desde la última selección enviada.
+
+### 11 dic., 10:36 Madrid · Cuarto dedo: huecos de papel en una sombra de grafito
+
+[Original, control y tres pruebas, con superposición al 50 %](PIE_F4_MICRORRESERVAS_COTEJO_INTERNO.jpg) · [Script](estudio_f4_microrreservas.py). Se comparó una sombra propia con y sin huecos en la carga de grafito. Los claros de textura se obtienen depositando menos, no pintando blanco. La uña y el perfil no cambian. Encaje orientativo.
+
+| Cotejo | Cambio | Resultado |
+| --- | --- | --- |
+| 102 | Sombra sin grano, 605 px | Empieza a girar el plano; el acabado se ve liso. |
+| 103 | Huecos finos, 607 px | Las reservas aparecen ampliadas sin parecer pintadas encima. |
+| 104 | Huecos de tamaño variable agrupados, 608 px | Variación algo más visible, pero se sigue perdiendo al tamaño del pie. |
+
+**Decisión:** conservar el control, sin capa ni nota. Guardar la técnica de reserva como regla de prueba, no como calidad ya demostrada. Tras varias pasadas en F4, cotejar el claro y la transición en un área mayor del pie, manteniendo un pequeño recorte aislado para validar la textura antes de reintegrar.
 
 ### 11 dic., 10:30 Madrid · Cuarto dedo: trazo y presión, no motas
 

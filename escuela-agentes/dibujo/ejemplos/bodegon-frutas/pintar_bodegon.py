@@ -292,21 +292,21 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment,contour_only=False):
         dx=X-tx
         # Foreshortened interior ellipse; shadow strengthens toward the stem.
         # This never displaces the mask, and fades before the silhouette.
-        width,depth,amount=32,10,.70
+        # Wide, recessed shoulder and separate dark root. Tilt the oval with
+        # the viewed plane, and keep the near lip brighter than the deep wall.
+        width,depth,amount=46,17,.83
         hx=dx+1.6
-        hy=Y-(ty+1.1+.065*hx-.0018*hx*hx)
+        hy=Y-(ty+3.1+.055*hx-.0018*hx*hx)
         bowl=np.hypot(hx/width,hy/depth)
-        inset=smooth(.91,.995,mask)*(1-smooth(.945,.993,rr))
-        # Near wall gently reflects light. Darker far wall joins the contact at
-        # the stem, but the boundary of the recess is not outlined.
-        cavity=(1-smooth(.04,1.10,bowl))*inset
-        far=.65+.35*smooth(1.6,-4.1,hy)
-        colors=veil(colors,(97,73,43),amount*cavity*far)
-        throat=np.exp(-.5*((dx/7.9)**2+((Y-ty-.75)/2.7)**2))*inset
-        colors=veil(colors,(57,41,26),.64*throat)
-        near=np.exp(-.5*((hx/17)**2+((hy-6.3)/2.6)**2))*inset
-        near*=smooth(7,-14,hx)*(.62+.38*(1-cavity))
-        colors=veil(colors,(222,164,92),.31*near)
+        inset=smooth(.91,.995,mask)*(1-smooth(.957,.994,rr))
+        cavity=(1-smooth(.015,1.10,bowl))*inset
+        far=.69+.31*smooth(4.0,-6.0,hy)
+        colors=veil(colors,(80,56,36),amount*cavity*far)
+        throat=np.exp(-.5*((dx/9.3)**2+((Y-ty-.75)/3.3)**2))*inset
+        colors=veil(colors,(48,35,23),.68*throat)
+        near=np.exp(-.5*((hx/27)**2+((hy-12.0)/4.2)**2))*inset
+        near*=smooth(15,-24,hx)*(.52+.48*(1-cavity))
+        colors=veil(colors,(229,168,96),.30*near)
     marks=Image.new("L",(W,H)); pen=ImageDraw.Draw(marks)
     if control_u is not None:
         # Keep the original stroke sampling schedule. A changed neck must not

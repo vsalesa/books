@@ -6,7 +6,7 @@ Estudio original en color: pera verde inclinada en primer plano, manzana roja de
 
 ## Ajuste de perspectiva: cavidad del pedúnculo
 
-[Antes y después, con detalle](BODEGON_COTEJO_PEDUNCULO.jpg). No se tocó la máscara de la fruta. Se compararon elipses de sombra en la piel, cambiando su anchura, altura aparente e intensidad. Se conservó la más abierta, con caída progresiva hacia la raíz y una media tinta en el labio cercano. El extremo superior del tallo se mantuvo; solo se prolongó su raíz hasta el fondo pintado. La prueba de diferencias del JPG queda limitada a esa zona; el resto del bodegón permanece igual.
+[Antes y después, con detalle](BODEGON_COTEJO_PEDUNCULO.jpg). No se tocó la máscara de la fruta. Se compararon elipses de sombra en la piel, cambiando su anchura, altura aparente e intensidad. Se conservó la más abierta, con caída progresiva hacia la raíz y una media tinta en el labio cercano. El extremo superior del tallo se mantuvo; solo se prolongó su raíz hasta el fondo pintado. La prueba de diferencias del JPG queda limitada a esa zona; el resto del bodegón permanece igual. En la segunda revisión, la elipse interior pasó de semiejes 32 × 10 a 46 × 17 en el estudio; la raíz no se movió y el cambio visible quedó en el plano superior.
 
 ## Sombras propias, pedúnculo y piel del limón
 
