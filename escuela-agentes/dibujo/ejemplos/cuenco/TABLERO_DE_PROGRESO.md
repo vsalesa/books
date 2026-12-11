@@ -23,7 +23,22 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 22:30 Madrid · Apoyo de la punta F2 · 45 pruebas desde la selección enviada 143 (144–188).
+**Último cotejo para el SVG:** 11 dic., tanda 23:00 Madrid · Puntadas en el giro de la suela · 49 pruebas desde la selección enviada 143 (144–192).
+
+### 11 dic., 23:00 Madrid · Puntadas y giro del canto
+
+[Original, control 171, cuatro variantes y superposición al 50 %](PIE_SUELA_COSTURA_GIRO_COTEJO_INTERNO.jpg) · [Script](estudio_suela_costura_giro.py).
+
+**Variable dueña:** N2d, repetición natural (v2, 0,50 puntos nominales; peso efectivo del microrecorte sin fijar). El original alterna puntadas claras separadas por tramos bajos e irregulares; el estudio muestra dientes claros de tamaño parecido sobre un ribete continuo. Criterio: al verlo con el pie, las interrupciones deben parecer hilo y desgaste, no una faja que desaparece. Se mantuvieron el contorno, el apoyo, la correa y la piel. La alineación es aproximada.
+
+| Prueba | Cambio | Resultado |
+| --- | --- | --- |
+| 189 | Menor luz en las puntadas al girar, 999 px | Borra la repetición en el giro, pero deja un reborde claro continuo. |
+| 190 | Atenuación por tramos, 970 px | Variación algo menos mecánica en el recorte; el reborde aún domina en conjunto. |
+| 191 | Atenuación centrada, 960 px | La separación aparente mejora poco y todavía parece una muesca repetida. |
+| 192 | Rebajar el ribete y reconstruir nueve posibles acentos de hilo, 995 px | Se lee menos como dientes idénticos, pero aparece una faja oscura que aplana el giro. |
+
+**Decisión:** cuatro descartes. Máster, notas y capas de estudio conservadas sin cambio. Siguiente: comparar la anchura del plano superior y del canto en tres cortes de la suela antes de reconstruir puntadas. En el original el hilo pasa por cambios de plano; en la copia las líneas paralelas dominan incluso al quitar el brillo de la costura.
 
 ### 11 dic., 22:30 Madrid · Sombra de contacto bajo F2
 
