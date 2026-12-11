@@ -23,7 +23,22 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 23:30 Madrid · Tres secciones del canto · 52 pruebas desde la selección enviada 143 (144–195).
+**Último cotejo para el SVG:** 12 dic., tanda 00:00 Madrid · Cuero mate de la correa · 56 pruebas desde la selección enviada 143 (144–199).
+
+### 12 dic., 00:00 Madrid · El cuero entre el frente y el lateral
+
+[Original, control 171, cuatro variantes y superposición al 50 %](PIE_CORREA_MATE_COTEJO_INTERNO.jpg) · [Script](estudio_correa_mate.py).
+
+**Criterio de aceptación:** las marcas deben seguir el giro de la tira sin parecer una costura nueva o manchas sobre una mancha lisa. La referencia tiene relieves cortos agrupados y una cara ancha cuyo claro está repartido, no un brillo cilíndrico. La copia sigue leyéndose como un tramo angosto en esta zona. El registro es aproximado y no sirve para trasladar el contorno directamente. En todas las variantes se fijaron forma, piel, suela y apoyo. Pesos nominales de la rúbrica v2; peso efectivo del microrecorte sin fijar.
+
+| Prueba | Variable dueña y cambio | Resultado |
+| --- | --- | --- |
+| 196 | M2b, orientación al giro (0,80): marcas de presión, 608 px | Siguen la dirección de la tira, pero una se lee como corte largo. |
+| 197 | M2b (0,80): surco de más profundidad y menor anchura, 610 px | El corte domina en vez de sugerir pliegues de cuero. |
+| 198 | M1c, distribución de poros o fibras (0,80): poro añadido sobre los surcos, 1.006 px | Granula la cara en el recorte, pero las líneas grandes siguen sin parecer relieve. |
+| 199 | M1c (0,80): pátina agrupada y comprimida al giro, sin líneas largas, 1.246 px | Reduce la apariencia de ralladura; en el pie la correa aún se lee como una tira oscura con poco volumen. |
+
+**Decisión:** cuatro descartes. Sigue la 171 como capa de estudio, no integrada; notas y máster intactos. Antes de otro ensayo de grano, cotejar en tres alturas cuánto espacio ocupan cara y flanco de la mitad alta. Probar, si el encaje local lo permite, anchura de la cara con apoyo fijo, sin aclarar toda la tira.
 
 ### 11 dic., 23:30 Madrid · Dónde gira la suela
 
