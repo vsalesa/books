@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 02:00 Madrid · Canto delantero de la suela · 32 cotejos desde la última entrega.
+**Último cotejo para el SVG:** 11 dic., tanda 02:30 Madrid · Apoyo de la suela sobre el suelo · 35 cotejos desde la última entrega.
+
+**F8 · La sombra de suelo no corrige un canto demasiado nítido.** Separé la capa de contacto del borde opaco de la suela. Probé nuevos perfiles de sombra solo donde el alfa del pie es cero, conservando el resto de la escena. El original indica más variación en el apoyo; el registro de dos puntos de la suela solo ofrece una aproximación.
+
+| Cotejo | Cambio | Resultado |
+| --- | --- | --- |
+| 33 | Núcleo estrecho y poca sombra proyectada (2.035 px) | Apoyo más localizado en recorte; junto al contorno insiste en el escalón. |
+| 34 | Núcleo débil y sombra más repartida (2.044 px) | Oscurece una superficie mayor sin dar peso al zapato. |
+| 35 | Apoyo en dos tramos de fuerza distinta y degradado corto (1.852 px) | Evita la misma intensidad de extremo a extremo; el perfil inferior todavía destaca demasiado a escala del pie. |
+
+[Original, pruebas, superposición al 50 % y conjunto](PIE_SUELA_SUELO_COTEJO_INTERNO.jpg) · [Script](estudio_suelo_suela.py). Ninguna variante integrada; máster y nota intactos. **Siguiente:** examinar si el tramo dentado proviene del alfa de la capa de cuero y corregirlo localmente sin mover la silueta que se apoya en el suelo. No insistir en oscurecer el suelo.
+
+### Tanda anterior · Canto de la suela
 
 **F8 · Separar el canto del pespunte y de la sombra de suelo.** En el original el canto tiene una cara de valor medio que pierde definición al llegar al suelo. En la copia manda el pespunte brillante y debajo aparece una franja oscura bastante regular. Probé cambios de valor dentro del cuero, sin mover el contorno, oscurecer el pespunte ni tocar el suelo. La referencia solo entra en el cotejo y su encaje es aproximado.
 
