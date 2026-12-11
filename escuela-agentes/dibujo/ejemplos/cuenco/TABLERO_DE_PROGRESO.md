@@ -23,7 +23,26 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 13:00 Madrid · Solape F4–F5 · 6 cotejos desde la última selección enviada (114–119).
+**Último cotejo para el SVG:** 11 dic. · Grafito duro con reservas de papel · 16 cotejos desde la selección 112 (114–129), incluida la nueva selección 128.
+
+### 11 dic. · Pie: grano de lápiz duro
+
+[Original, antes y selección 128](PIE_GRAFITO_PAPEL_SELECCION.jpg) · [Diez pruebas internas](PIE_GRAFITO_PAPEL_COTEJO_INTERNO.jpg). La referencia conserva grano en luces y medios tonos, pero el pie de control muestra degradados lisos. La meta era recuperar ese aspecto sin suciedad en el empeine ni cambiar la forma, la uña, la correa o la suela.
+
+| Cotejo | Cambio | Resultado |
+| --- | --- | --- |
+| 120 | Grano fino | Lee como moteado repartido por igual. |
+| 121 | Grano medio | Los puntos oscuros parecen manchas. |
+| 122 | Agrupación oblicua | Hay dirección, pero las manchas siguen dominando. |
+| 123 | Dos escalas de grano | Frecuencia visible en pequeño, excesiva en el recorte. |
+| 124 | Más depósito en el giro | El tono mejora en parte, la superficie parece sucia. |
+| 125 | Carga concentrada en las puntas | Corta la transición con el empeine. |
+| 126 | Reserva gruesa y oscura | El contraste degrada la lectura de la piel. |
+| 127 | Reserva fina con valle oscuro limitado | Limita las manchas, demasiado tenue al tamaño del pie. |
+| 128 | Reserva oblicua con valle oscuro limitado | Quita lisura y conserva la lectura del degradado. |
+| 129 | Reserva de mayor tamaño | Vuelve al moteado visible en el recorte. |
+
+**Decisión:** conservar 128 como capa de estudio [PIE_GRAFITO_PAPEL_CAPA.png](PIE_GRAFITO_PAPEL_CAPA.png) con origen (890, 319). No sustituye al máster. No subir la nota: el original aún tiene más grano irregular en los medios tonos y más volumen lateral. Siguiente: cotejar el lateral de cada dedo con esta capa activa antes de subir más el grano global.
 
 ### 11 dic., 13:00 Madrid · Hueco entre el cuarto dedo y el pequeño
 
