@@ -30,6 +30,10 @@ Esta ficha transforma patrones útiles de las [skills y manuales externos](SKILL
 - Haz una pequeña tira de muestras antes de colorear un área: color local, transición, sombra propia, contacto y rebote. En Krita prueba tipo de mezcla, opacidad y flujo por separado; si hay motor de pigmentos, evalúa una mezcla frente a alternar veladuras, no adoptar el motor entero por defecto. Comprueba en gris para valores y en color para temperatura y saturación. Los porcentajes de papel reservado o concentración de cada simulador son ejemplos, no objetivos universales de la piel ni del libro.
 - **Pasa si** la expresión no necesita un contorno añadido, las muestras siguen siendo distinguibles y no se cambia identidad o fuente de luz al añadir riqueza cromática.
 
-## 5. Qué queda aprendido
+## 5. Tela: fuerzas, masas y bordes
+
+Si la tela se lee como ondas regulares o como textura pegada, aplica [pintar tela por fuerzas, masas y bordes](MATERIAL_TELA.md) antes de aumentar grano. / For over-geometric cloth, use the [cloth-specific process](MATERIAL_TELA.md#english-apply-the-same-material-gate) before adding weave.
+
+## 6. Qué queda aprendido
 
 Una vuelta termina con elección de qué mantener y qué retirar, no solo con una imagen. Registro: técnica, material, fuente, observación concreta, una variable, herramienta y valores reales, antes/primera vuelta/segunda vuelta, recorte comparable junto al original, lectura a tamaño de uso, diagnóstico y alcance. Si el nivel visual no pasa, no imponer un aprobado ni extrapolar desde una prueba técnica. Esta ficha es un mapa de recetas de trabajo, no un sustituto de la especificación artística ni una instalación.

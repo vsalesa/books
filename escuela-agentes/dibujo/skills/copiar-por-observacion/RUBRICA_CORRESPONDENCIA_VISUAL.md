@@ -51,6 +51,8 @@ Sirve para decidir qué rehacer y cuándo aceptar una capa o una composición. N
 
 ### Material y detalle / Material and detail · 10 puntos
 
+Para paños y ropa, sustituye M1–M5 por el [desglose de 13 comprobaciones de tela](MATERIAL_TELA.md#desglose-dentro-de-material--10-puntos-sin-añadir-peso) y conserva su peso total. / For cloth, use the [13 leaf checks](MATERIAL_TELA.md#english-apply-the-same-material-gate) without changing total weight.
+
 | ID | Peso | Variable comprobable / Check |
 | --- | ---: | --- |
 | M1 | 3 | Tipo de trama, poro, veta, fibra o grano propio del material / Material-specific texture structure |
