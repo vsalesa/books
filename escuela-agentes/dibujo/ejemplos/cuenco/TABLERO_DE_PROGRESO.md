@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 11:30 Madrid · Reservas de grafito en los dorsos · 110 cotejos desde la última selección enviada.
+**Último cotejo para el SVG:** 11 dic., tanda 12:00 Madrid · Placa y borde libre de la uña de F4 · cotejo 113 del ciclo de estudio.
+
+### 11 dic., 12:00 Madrid · Uña del cuarto dedo: de contorno a superficie
+
+[Original, antes y 112](PIE_F4_PLACA_SELECCION.jpg) · [Tres variantes con superposición al 50 %](PIE_F4_PLACA_COTEJO_INTERNO.jpg) · [Script](estudio_f4_placa.py). Se mantiene la huella de la uña y el resto del dedo. Se atenuó el arco del control dentro de su propia zona, sin trasladar píxeles de la referencia. Alineación orientativa.
+
+| Cotejo | Cambio | Resultado |
+| --- | --- | --- |
+| 111 | Superficie clara suave, 240 px | Baja la fuerza del aro, pero este todavía marca el lado derecho. |
+| 112 | Placa clara y borde libre oblicuo y corto, 257 px | La uña deja de parecer un contorno dibujado y se distingue al tamaño del pie. |
+| 113 | Lateral más oscuro, 267 px | El volumen local gana un poco, pero la caída oscura vuelve a encerrar el plano. |
+
+**Retener en estudio:** [capa 112 en (973, 370)](PIE_F4_PLACA_CAPA.png), encima del control 106. Recomposición exacta del candidato verificada; el máster y la puntuación no cambian. **Siguiente:** examinar el giro de la piel que envuelve la placa, y solo luego reintentar grano sin oscurecer el borde.
 
 ### 11 dic., 11:30 Madrid · Grano en medias tintas sobre la capa 106
 
