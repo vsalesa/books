@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 09:30 Madrid · Desgaste del canto bajo de la suela · 79 cotejos desde la última entrega.
+**Último cotejo para el SVG:** 11 dic., prueba manual 09:48 Madrid · Grano y claro del tercer dedo · 82 cotejos desde la última entrega.
+
+### 11 dic., 09:48 Madrid · Pie: grano y brillos de la piel
+
+[Cotejo con original, superposición al 50 % y conjunto](PIE_F3_GRANO_CLARO_COTEJO_INTERNO.jpg) · [Script](estudio_f3_grano_claro.py). Tras la observación de Víctor, vuelve a tener prioridad la piel del pie. En F3, el original tiene claro ancho en el giro y grano integrado en la media tinta; no es un filo blanco ni un punteado parejo. Se protege la uña, la silueta y la plantilla. Encaje del original orientativo.
+
+| Cotejo | Cambio | Resultado |
+| --- | --- | --- |
+| 80 | Grano uniforme, 347 px | Parece ruido separado de la forma. |
+| 81 | Grupo de grano de amplitud variable en la media tinta, 144 px | Evita la suciedad, pero se pierde a tamaño de salida. |
+| 82 | Mismo grano con un claro corto y caída oblicua, 250 px | El claro empieza a insinuar el giro ampliado, pero se queda demasiado cerca de la uña. |
+
+**Decisión:** conservar el control, sin capa ni nota. **Siguiente:** llevar primero el claro a un plano más ancho del lateral de F3 y comprobarlo sin grano; recuperar el grano solo si describe ese mismo giro y se lee en el conjunto. Queda en cola la fibra de la suela.
 
 ### 11 dic., 09:30 Madrid · Suela: forma del canto inferior
 
