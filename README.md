@@ -1,3 +1,5 @@
+![books — Create books with AI](books-heading-montage.png)
+
 # books
 
 Create books with AI — in various genres, with skills for AI-assisted book creation inside this repo.
@@ -5,6 +7,7 @@ Create books with AI — in various genres, with skills for AI-assisted book cre
 ## What is in here
 
 - **Cuanto mejor, peor** — an illustrated satirical novel in editorial revision. Latest literary revision: V4.06.1 REV03, 134 A5 pages. See `cuanto-mejor-peor/`.
+- **El pequeño gran vendedor** — a discovery and learning novel (NDI) for 11-year-olds, inspired by Og Mandino's *The Greatest Salesman in the World*. See `ndi-mandino-11/`.
 - **skills/immersive-learning-fiction** — Skill v0.1.0 for original discovery and learning fiction (NDI). Start at `skills/immersive-learning-fiction/SKILL.md`.
 - **docs/** — Campaign centre for the launch of *Cuanto mejor, peor* (REV02.9) on KDP: a static site with a 28-step, 8-phase guided checklist. Progress is stored locally in the browser.
 
