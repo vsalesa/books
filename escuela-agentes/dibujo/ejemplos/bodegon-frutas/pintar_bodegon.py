@@ -347,22 +347,21 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment,contour_only=False):
         gy,gx=np.gradient(gaussian_filter(bumps,.54))
         rind=np.clip((.56*gx+.69*gy)*25,-15,17)*groups
         rind*=(.28+.72*smooth(.16,.66,diffuse))*coverage
-        pit_strength=float(os.environ.get("BODEGON_HOYUELO_OSCURO","1.12"))
-        colors+=(rind+(17.6*glint-11.2*hollow)*coverage)[...,None]*v((1,.91,.53))
-        colors=veil(colors,(28,25,11),np.clip(.77*pit_strength*pore*coverage,0,.68))
-        # Rind ridges and colour stripes converge on the stalk attachment.
+        # Restore the gentle dimple contrast; keep distribution and sizes.
+        pit_strength=float(os.environ.get("BODEGON_HOYUELO_OSCURO","1.24"))
+        colors+=(rind+(16.7*glint-11.2*hollow-21.4*pit_strength*pore)*coverage)[...,None]*v((1,.91,.53))
+        # Attach at the upper shoulder, not at the widest lateral point.
         pp_y,pp_x=np.where(mask>.82)
-        far_x=pp_x.max()
-        ax=float(far_x-3)
-        ay=float(np.median(pp_y[pp_x>=far_x-2]))
-        inward=ax-X
-        step=smooth(2,7,inward)*(1-smooth(25,49,inward))*smooth(.91,.995,mask)
+        ax,ay=lemon_attachment(mask)
+        inward=-.47*(X-ax)+.883*(Y-ay)
+        across=.883*(X-ax)+.47*(Y-ay)
+        step=smooth(2,7,inward)*(1-smooth(24,44,inward))*smooth(.91,.995,mask)
         for turn,curve,half,band_color,strength in [
          (-.37,-.0012,1.93,(126,115,40),.61),(-.21,-.0014,1.40,(222,197,72),.58),
          (.018,.0008,1.16,(116,100,37),.57),(.15,.0018,1.85,(210,167,61),.65),
          (.40,.0016,1.53,(139,117,43),.48),
         ]:
-            delta=Y-ay-turn*inward-curve*inward*inward
+            delta=across-turn*inward-curve*inward*inward
             colors=veil(colors,band_color,strength*step*np.exp(-.5*(delta/half)**2))
         # Distinguish the opposite, blossom end from the stalk attachment.
         near_x=pp_x.min()
@@ -675,28 +674,38 @@ def supporting_shadow(c, anchor_x, anchor_y, half_width, contact_width, receiver
     core=ga(anchor_x+.3,y0,contact_width*.62,1.7)
     attach=ga(anchor_x+5,y0+3.3,contact_width*1.35,5.6)
     return veil(c,(32,26,24),(.48*near+.43*core+.28*attach)*receiver)
+def lemon_attachment(mask):
+    yy,xx=np.where(mask>.82)
+    ax=int(xx.max()-36)
+    ys=yy[xx==ax]
+    return float(ax),float(ys.min()+6.6)
+
 def lemon_sprig(c, ax,ay):
     # The leaves grow from petioles on a short twig, not directly from rind.
     light_seed=np.random.default_rng(128711)
-    c=veil(c,(90,65,31),.30*ga(ax-5,ay+3,15,7))
-    c=veil(c,(145,125,62),.44*ga(ax-1,ay,6.1,4.4))
-    c=veil(c,(87,74,40),.48*ga(ax+.8,ay-.6,3.8,2.4))
+    c=veil(c,(95,91,36),.26*ga(ax-4,ay+4,10,5.3))
+    c=veil(c,(160,149,67),.39*ga(ax-1,ay+2,5.4,4.6))
+    c=veil(c,(85,79,35),.52*ga(ax+.7,ay+.2,3.,2.7))
     # Work in a small oversampled patch so the short stem and pale torn end
     # read as material, rather than a hard isolated dot.
-    sx,sy=int(ax)-19,int(ay)-88
-    w,h=133,113
+    sx,sy=int(ax)-36,int(ay)-112
+    w,h=147,139
     out=Image.new("RGBA",(w*3,h*3))
     d=ImageDraw.Draw(out)
     def xy(pt):
-        return ((pt[0]+ax-sx)*3,(pt[1]+ay-sy)*3)
+        rot=-.45
+        a,b=pt
+        px=np.cos(rot)*a-np.sin(rot)*b
+        py=np.sin(rot)*a+np.cos(rot)*b
+        return ((px+ax-sx)*3,(py+ay-sy)*3)
     def line(pts,co,width):
         d.line([xy(p) for p in pts],fill=co,width=round(width*3),joint="curve")
     def poly(pts,co):
         d.polygon([xy(p) for p in pts],fill=co)
-    line([(-3,1),(8,-5),(18,-10),(26,-18),(39,-25)],(68,58,27,255),5.6)
-    line([(-2,-.4),(8,-6.8),(19,-11.6),(27,-19.7),(39,-26.4)],(155,132,62,222),1.5)
-    line([(19,-10),(23,-22),(24,-34)],(94,103,43,249),2.0)
-    line([(27,-18),(38,-12),(47,-10)],(90,102,39,249),2.1)
+    line([(-1.5,2.1),(3,-1),(7,-5),(13,-9),(23,-13)],(75,70,32,255),4.4)
+    line([(.8,0),(6,-5.1),(13,-9.6),(22,-14)],(135,135,68,228),1.25)
+    line([(9,-6),(12,-18),(13,-27)],(84,101,39,241),1.85)
+    line([(17,-10),(26,-8),(36,-7)],(85,104,39,237),1.93)
     def leaf(start,tip,width,bend):
         a,b=np.array(start),np.array(tip)
         major=b-a; norm=np.array([-major[1],major[0]])/np.linalg.norm(major)
@@ -713,11 +722,11 @@ def lemon_sprig(c, ax,ay):
             j=min(i+5,27)
             line([spine[i],(.31*spine[j]+.69*left[j])],(172,174,88,int(light_seed.integers(43,82))),.43)
             line([spine[i],(.29*spine[j]+.71*right[j])],(158,161,72,int(light_seed.integers(29,63))),.41)
-    leaf((23,-32),(40,-78),13.1,-5.0)
-    leaf((46,-10),(98,-25),15.8,6.1)
-    # Pale torn wood on the twig's tip, with darker bark along one side.
-    poly([(36.7,-23),(37.9,-28.5),(40.1,-29.3),(42.3,-26.9),(40.8,-23.6)],(223,210,157,254))
-    line([(37.5,-24),(40.7,-23.8)],(98,81,39,218),.8)
+    leaf((13,-27),(30,-73),13.1,-5.0)
+    leaf((36,-7),(88,-22),15.8,6.1)
+    # Tiny pale cut face at the end of the short fork, not on the fruit skin.
+    poly([(21.8,-11.5),(22.5,-15.0),(24.5,-15.5),(26.0,-13.6),(24.2,-11.6)],(212,202,153,242))
+    line([(22.0,-12.1),(24.4,-12.2)],(97,83,42,197),.66)
     local=np.asarray(out.resize((w,h),Image.Resampling.LANCZOS).filter(ImageFilter.GaussianBlur(.52)),dtype=float).copy()
     ly,lx=np.mgrid[:h,:w]
     tinted=(local[...,1]>local[...,0]+5)&(local[...,3]>30)
@@ -744,9 +753,7 @@ if not SOLO_ENTORNO:
     for spec in FRUIT:
         bg=fruit(bg,*spec)
     rind=fruit(None,*FRUIT[-1],contour_only=True)
-    yy,xx=np.where(rind>.82)
-    sprig_x=float(xx.max()-3)
-    sprig_y=float(np.median(yy[xx>=xx.max()-2]))
+    sprig_x,sprig_y=lemon_attachment(rind)
     bg=lemon_sprig(bg,sprig_x,sprig_y)
 # Tinted paper tooth and wash modulation shared by all planes, without using reference files.
 # Keep the existing paper wash independent of how many fruit marks are sampled.
