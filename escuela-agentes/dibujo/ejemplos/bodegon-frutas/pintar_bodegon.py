@@ -337,6 +337,26 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment,contour_only=False):
         cavity=np.maximum(0,(1-smooth(.02,1.13,bowl)))*inset
         far=.76+.24*smooth(4.0,-8.0,hy)
         colors=veil(colors,(76,49,32),amount*cavity*far)
+        # Short tapered skin streaks on the near slope, not spokes on a flat
+        # disk. Their bends lean independently and their roots disappear.
+        stripe_amount=float(os.environ.get("BODEGON_MANZANA_VETAS","1.0"))
+        for spread,turn,length,start,apex,tone,dark in [
+            (-73,-14,49,.20,.64,(197,118,62),.44),
+            (-53, 12,44,.12,.58,(238,165,83),.54),
+            (-31,-11,52,.24,.63,(157,76,45),.51),
+            (-11,  8,37,.15,.54,(215,131,69),.51),
+            ( 18,-10,42,.14,.56,(223,145,72),.48),
+            ( 40, 13,52,.22,.59,(154,102,49),.57),
+            ( 63, 10,41,.19,.56,(183,145,67),.49),
+        ]:
+            q=np.clip((hy+2.3)/length,0,1.3)
+            center=spread*(.17+.83*q)+turn*q*(1-q)
+            thickness=(.65+1.86*q+.16*broad)
+            delta=hx-center
+            path=np.exp(-.5*(delta/thickness)**2)
+            band=smooth(start,start+.15,q)*(1-smooth(apex,.99,q))
+            path*=band*smooth(.06,.68,1-cavity)*inset
+            colors=veil(colors,tone,np.clip(stripe_amount*dark*path*(.83+.14*np.tanh(cloud)),0,.74))
         throat=np.exp(-.5*((dx/9.3)**2+((Y-ty-.75)/3.3)**2))*inset
         colors=veil(colors,(48,35,23),.68*throat)
         near=np.exp(-.5*((hx/33)**2+((hy-18.0)/5.7)**2))*inset

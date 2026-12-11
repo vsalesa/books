@@ -96,3 +96,7 @@ El [plato de las fresas de Pieter Claesz (National Gallery, NG2592)](https://www
 ## Reflejos difusos de la fruta
 
 [Antes y después](BODEGON_COTEJO_PLATO.jpg). El ejemplo de Claesz sugirió separar tres cosas: la pátina del plato, los claros del borde y el color que recibe de los objetos cercanos. Se compararon dos intensidades y se conservó la más visible: oliva debajo de la pera, rojizo bajo la manzana y dorado bajo el limón. Cada reflejo se ensancha y se apaga de forma distinta; ningún reflejo dibuja el contorno de la fruta. Se conservan las sombras de contacto y la forma del plato. En modo entorno se retiran los tres reflejos junto con la fruta.
+
+## Vetas hacia el pedúnculo
+
+[Antes y después, con detalle](BODEGON_COTEJO_MANZANA.jpg). Se conservaron silueta, hueco y posición del tallo. Se probaron dos intensidades de vetas de pigmento, sobre todo en la pendiente delantera: curvas de diferente extensión, tonalidad, ancho y separación que convergen hacia el pedúnculo y se desvanecen en la sombra. La más intensa parecía un abanico de rayas pintadas; se conservó la moderada. Regla transferible: una marca de superficie debe seguir el giro del plano; no sustituir el volumen ni cruzar en línea recta una transición de pendiente.
