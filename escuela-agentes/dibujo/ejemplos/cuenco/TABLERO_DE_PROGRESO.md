@@ -23,7 +23,22 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 16:30 Madrid · Pliegue de F3 · 9 pruebas desde la selección enviada 143 (144–152).
+**Último cotejo para el SVG:** 11 dic., tanda 17:00 Madrid · Giro lateral de F3 · 12 pruebas desde la selección enviada 143 (144–155).
+
+### 11 dic., 17:00 Madrid · Giro lateral de F3
+
+[Cotejo interno 153–155: original, control 143, tres variantes, superposición al 50 % y vistas de pie y conjunto](PIE_F3_LATERAL_COTEJO_INTERNO.jpg) · [Script de la prueba](estudio_f3_lateral.py).
+
+Hipótesis: el pliegue ganará relieve si antes hay un plano lateral legible. Se probaron tres anchos/valores internos, dejando fijos uña, silueta y suela. El original envuelve el volumen hacia la punta; las variantes se limitan a sombrear un tramo del flanco.
+
+| Prueba | Cambio | Resultado |
+| --- | --- | --- |
+| 153 | Giro estrecho, 220 px | Sombra demasiado fina; apenas se separa de la raya existente en el recorte. |
+| 154 | Lateral más ancho, 324 px | El lateral se distingue en el recorte, pero el giro se interrumpe antes de la punta. |
+| 155 | Lateral y luz dorsal, 389 px | La separación de planos aparece de cerca; no mejora suficientemente la lectura del pie. |
+
+**Decisión:** ninguna pasa al estudio. No cambia la nota ni el máster. Siguiente: comparar la transición lateral-punta de F3 como una sola forma tonal continua y evitar sumar otra raya.
+
 
 ### 11 dic., 16:30 Madrid · Pliegue de la falange de F3
 
