@@ -144,3 +144,7 @@ La referencia al óleo que aportó Víctor muestra el cambio de plano: pincelada
 ## Tallo en el extremo, sin hojas
 
 [Antes y después](BODEGON_COTEJO_PIEL_FRUTA.jpg). Se eliminó el conjunto de hojas y pecíolos. El minitallo y las franjas se anclaron al extremo proyectado del eje largo, no a la cara superior del fruto. El tallo conserva un pequeño corte claro. No se cambiaron contorno, poros, paleta ni apoyo.
+
+## Tallo al ras de la punta
+
+[Cotejo anterior/actual](BODEGON_COTEJO_PIEL_FRUTA.jpg). Se comparó un corte al ras del contorno con la alternativa sin tallo ni franjas. Se conservó el corte al ras: las marcas de unión se limitan a los primeros 15 píxeles desde el extremo y dejan de avanzar hacia el centro de la fruta. Se acortó el tallo y se mantuvo el pequeño claro en el corte. La alternativa sin tallo se puede reproducir con `BODEGON_LIMON_TALLO=0 python pintar_bodegon.py`.

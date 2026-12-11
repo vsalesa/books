@@ -5,6 +5,7 @@ from scipy.ndimage import gaussian_filter
 import os
 import sys
 SOLO_ENTORNO = os.getenv("BODEGON_SOLO_ENTORNO") == "1"
+LIMON_TALLO=os.getenv("BODEGON_LIMON_TALLO","1")=="1"
 W,H=1100,830
 Y,X=np.mgrid[:H,:W].astype(float)
 rng=np.random.default_rng(1284)
@@ -355,14 +356,14 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment,contour_only=False):
         ax,ay=lemon_attachment(mask)
         inward=-.974*(X-ax)+.227*(Y-ay)
         across=.227*(X-ax)+.974*(Y-ay)
-        step=smooth(2,7,inward)*(1-smooth(24,44,inward))*smooth(.91,.995,mask)
+        step=float(LIMON_TALLO)*smooth(.9,3.8,inward)*(1-smooth(8,15,inward))*smooth(.88,.995,mask)
         for turn,curve,half,band_color,strength in [
          (-.37,-.0012,1.93,(126,115,40),.61),(-.21,-.0014,1.40,(222,197,72),.58),
          (.018,.0008,1.16,(116,100,37),.57),(.15,.0018,1.85,(210,167,61),.65),
          (.40,.0016,1.53,(139,117,43),.48),
         ]:
-            delta=across-turn*inward-curve*inward*inward
-            colors=veil(colors,band_color,strength*step*np.exp(-.5*(delta/half)**2))
+            delta=across-turn*.72*inward-curve*inward*inward
+            colors=veil(colors,band_color,strength*.70*step*np.exp(-.5*(delta/(half*.73))**2))
         # Distinguish the opposite, blossom end from the stalk attachment.
         near_x=pp_x.min()
         bx=float(near_x+6)
@@ -677,24 +678,24 @@ def supporting_shadow(c, anchor_x, anchor_y, half_width, contact_width, receiver
 def lemon_attachment(mask):
     yy,xx=np.where(mask>.82)
     xmax=xx.max()
-    return float(xmax-2.8),float(np.median(yy[xx>=xmax-2]))
+    return float(xmax+.35),float(np.median(yy[xx>=xmax-1]))
 
 def lemon_sprig(c,ax,ay):
     # A short exposed stalk, no leaves and no vestigial petioles.
     # It starts inside the rind and exits at the end of the long axis.
-    c=veil(c,(108,102,43),.34*ga(ax-1,ay,6.6,4.0))
-    c=veil(c,(86,78,32),.62*ga(ax+.1,ay,2.4,2.2))
+    c=veil(c,(108,102,43),.23*ga(ax-1,ay,2.4,2.2))
+    c=veil(c,(86,78,32),.51*ga(ax,ay,1.3,1.55))
     sx,sy=int(ax)-8,int(ay)-15
     w,h=39,29
     out=Image.new("RGBA",(w*4,h*4))
     d=ImageDraw.Draw(out)
     def xy(pt):
         return ((pt[0]+ax-sx)*4,(pt[1]+ay-sy)*4)
-    d.line([xy(p) for p in [(-.5,.4),(4.5,-1.7),(9.7,-3.3),(14.6,-6.1)]],
-           fill=(72,77,32,255),width=13,joint="curve")
-    d.line([xy(p) for p in [(1.2,-.8),(5.8,-2.8),(10,-4.4),(14,-6.9)]],
+    d.line([xy(p) for p in [(-1,.35),(2.6,-.6),(5.4,-1.9),(8,-3.0)]],
+           fill=(72,77,32,255),width=11,joint="curve")
+    d.line([xy(p) for p in [(.4,-.8),(2.8,-1.7),(5.7,-2.9),(7.7,-3.9)]],
            fill=(129,126,56,228),width=4,joint="curve")
-    d.polygon([xy(p) for p in [(13.3,-7.2),(15.6,-7.8),(16.4,-5.7),(14.8,-4.8)]],
+    d.polygon([xy(p) for p in [(7,-3.8),(8.5,-4.5),(9.4,-3.25),(8.0,-2.25)]],
               fill=(212,198,135,253))
     patch=np.asarray(out.resize((w,h),Image.Resampling.LANCZOS).filter(ImageFilter.GaussianBlur(.31)),dtype=float)
     a=patch[...,3:]/255
@@ -717,7 +718,8 @@ if not SOLO_ENTORNO:
         bg=fruit(bg,*spec)
     rind=fruit(None,*FRUIT[-1],contour_only=True)
     sprig_x,sprig_y=lemon_attachment(rind)
-    bg=lemon_sprig(bg,sprig_x,sprig_y)
+    if LIMON_TALLO:
+        bg=lemon_sprig(bg,sprig_x,sprig_y)
 # Tinted paper tooth and wash modulation shared by all planes, without using reference files.
 # Keep the existing paper wash independent of how many fruit marks are sampled.
 wash_rng=np.random.default_rng()
