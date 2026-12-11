@@ -88,16 +88,30 @@ bg+=(table*(-figure+4.0*np.exp(-.5*((r0-1.09)/.14)**2)))[...,None]
 joint=Y-(750+.074*(X-900)+.9*np.sin((X-668)/31))
 exposure=smooth(752,879,X)*(.58+.42*ga(957,767,88,41))
 bg+=(table*exposure*(-10*np.exp(-.5*(joint/1.05)**2)+4.8*np.exp(-.5*((joint-2.2)/1.25)**2)))[...,None]
+# Dark, worn hardwood. The broad glints follow individual boards rather
+# than making the entire surface uniformly bright or uniformly scratched.
+rust=.5+.5*np.tanh(wood_noise*.71)
+bg=veil(bg,(76,48,32),table*(.56+.13*rust))
+board_y=Y-(644+.066*(X-560)+1.4*np.sin((X-225)/87))
+board_join=np.exp(-.5*((board_y)/1.50)**2)*(.6+.4*np.tanh(wood_fine)**2)
+bg=veil(bg,(43,30,24),.38*board_join*table)
+bg=veil(bg,(159,104,61),.22*np.exp(-.5*((board_y-3.1)/2.6)**2)*table)
+for cx,cy,sx,sy,amp in [(180,694,119,15,16),(922,646,131,12,12),
+                        (896,733,72,17,14),(255,604,125,10,8)]:
+    glo=ga(cx,cy,sx,sy)*np.clip(.65+.37*wood_noise,.09,1.3)
+    bg+=(table*amp*glo)[...,None]*v((1,.78,.62))
+bg=veil(bg,(59,36,26),.34*table*np.asarray(wood_mask)/255)
+bg=veil(bg,(153,102,67),.36*table*np.asarray(wood_glint)/255)
 # The tabletop has thickness: make the overhang readable before any cloth.
 front_edge=755+.073*(X-550)+.8*np.sin((X-270)/224)
 depth_front=Y-front_edge
 front=smooth(-1.0,1.4,depth_front)
 lip=smooth(-1.6,.15,depth_front)*(1-smooth(2.1,5.6,depth_front))
-face_wood=v((111,79,56))+np.zeros_like(bg)
+face_wood=v((76,48,32))+np.zeros_like(bg)
 face_wood+=((-16*ga(1050,832,160,103)+10*ga(208,815,240,94)+
              .88*wood_noise+1.3*wood_fine-12*smooth(8,63,depth_front)))[...,None]
 bg=bg*(1-front[...,None])+face_wood*front[...,None]
-bg=veil(bg,(201,152,109),.53*lip)
+bg=veil(bg,(158,109,66),.48*lip)
 bg=veil(bg,(65,44,32),.34*front*np.exp(-.5*((depth_front-12)/5.2)**2))
 # Construct the tapete by its two curved borders and bends, then warp the weave.
 from scipy.interpolate import PchipInterpolator
@@ -127,8 +141,8 @@ drape_tone=(-25+36*ga(331,788,44,106)-33*np.exp(-.5*((u1/23)**2))*smooth(1,16,fa
            +31*ga(518,785,52,93)-37*np.exp(-.5*((u2/19)**2))*smooth(4,28,fall)+12*ga(675,801,31,86))
 # A fold pinches into the fabric where its own mass crosses the edge.
 drape_tone-=11*ga(619,771,24,17)*smooth(0,7,fall)
-fold=top_tone*(1-turned)+drape_tone*turned
-crease=17*np.exp(-.5*((fall+1.2)/3.3)**2)-13*np.exp(-.5*((fall-7)/4.7)**2)
+fold=1.36*top_tone*(1-turned)+1.43*drape_tone*turned
+crease=20*np.exp(-.5*((fall+1.2)/3.3)**2)-22*np.exp(-.5*((fall-7)/4.7)**2)
 crease*=smooth(7,28,edge)*(.55+.45*ga(536,754,128,45))
 cloth_base+=(fold+crease+1.35*grain+1.9*linen_noise)[...,None]
 # Cloth on the wood: short dark contact plus a softer shadow in the light direction.
@@ -232,7 +246,7 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment,contour_only=False):
     # Rounding requires a shape shadow and a quieter reflected light under it.
     terminator=1-smooth(.09,.47,diffuse)
     bounced=lift*ga(x+.15*rx,y+.69*ry,.66*rx,.19*ry)
-    shade_strength={'apple':.062,'pear':.059,'lemon':.075}[kind]
+    shade_strength={'apple':.092,'pear':.092,'lemon':.105}[kind]
     intensity=.43+.53*diffuse+.082*lift-shade_strength*terminator+.102*bounced
     broad=grad_noise(4,6); mottled=grad_noise(1.6,2.4)
     # First paint colour intrinsic to the skin, before applying one shared light.
@@ -358,18 +372,64 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment,contour_only=False):
 FRUIT=[('apple',524,449,109,120,-3,(215,84,48)),
        ('pear',383,521,103,135,13,(184,166,68)),
        ('lemon',697,553,124,81,-9,(229,187,57))]
-def supporting_shadow(c, anchor_x, anchor_y, half_width, contact_width):
+def dish(c):
+    # A shallow hammered pewter platter viewed in perspective.
+    u=(X-535)/307
+    v0=(Y-609-.033*(X-535))/82
+    def shape(vv):
+        angle=np.arctan2(vv,u)
+        radius=np.hypot(u,vv)/(1+.0041*np.sin(3*angle+.48)+.0035*np.cos(5*angle))
+        return radius
+    r=shape(v0); rb=shape(v0-.095)
+    mask=1-smooth(.989,1.006,r); wall=1-smooth(.989,1.005,rb)
+    # A narrow contact beneath the front body and a broader offset shadow.
+    overlap=np.exp(-.5*(((X-569)/247)**2+((Y-655-.043*(X-535))/26)**2))
+    y_near=609+.033*(X-535)+82*np.sqrt(np.maximum(0,1-u*u))
+    contact_below=Y-y_near-7.5
+    contact_width=np.exp(-.5*((u-.04)/.65)**2)*(np.abs(u)<.98)
+    crescent=contact_width*np.exp(-.5*((contact_below-2.1)/5.5)**2)
+    penumbra=contact_width*np.exp(-.5*((contact_below-7.4)/10.5)**2)
+    c=veil(c,(36,27,24),.48*overlap*(1-.45*mask)+.35*crescent+.21*penumbra)
+    side=v((77,68,61))+np.zeros_like(c)
+    side+=(29*np.exp(-.5*((u+.56)/.29)**2)+3.1*grain)[...,None]*.63
+    c=c*(1-wall[...,None])+side*wall[...,None]
+    # Bowl, shallow curved well, then a raised rim. Light is broad in the
+    # basin and breaks into shorter highlights toward the left of the rim.
+    metal=v((120,118,108))+np.zeros_like(c)
+    warm=ga(552,598,160,29)
+    cool=ga(715,634,136,35)
+    metal+=warm[...,None]*v((22,12,0))+cool[...,None]*v((-19,-6,5))
+    metal+=(23*np.exp(-.5*((u+.46)/.51)**2)-18*np.clip(v0+.22,0,1.3)
+            +2.6*wood_fine+1.6*grain)[...,None]
+    hollow=np.exp(-.5*((r-.743)/.068)**2)
+    metal=veil(metal,(71,64,61),.56*hollow*(.95-.29*np.clip(-v0,0,1)))
+    slant=Y-(622+.045*(X-535))
+    spill=np.exp(-.5*((slant-7)/9.3)**2)*(.77+.23*wood_noise)
+    metal=veil(metal,(176,153,110),.26*spill*ga(427,636,156,62)*smooth(.82,.61,r))
+    rim=(smooth(.794,.828,r)*(1-smooth(.973,1.009,r)))
+    metal=veil(metal,(149,144,128),rim*(.76+.18*np.clip(-u,0,1)))
+    near=np.clip(v0+.24,0,1)
+    pat=np.clip(.76+.18*np.tanh(wood_noise)+.13*grain,.16,1.17)
+    metal=veil(metal,(225,212,182),.72*np.exp(-.5*((r-.954)/.010)**2)*(.25+.75*np.clip(-u+.47,0,1))*pat)
+    metal=veil(metal,(65,62,54),.52*np.exp(-.5*((r-.876)/.025)**2)*near)
+    metal=veil(metal,(198,177,142),.48*np.exp(-.5*((r-.901)/.015)**2)*near*(.44+.56*np.clip(-u+.72,0,1))*pat)
+    c=c*(1-mask[...,None])+metal*mask[...,None]
+    return c, mask
+
+def supporting_shadow(c, anchor_x, anchor_y, half_width, contact_width, receiver):
     # A thin contact at the real foot, falling off quickly; a wider cast shadow
     # only in the shared light direction, with penumbra increasing away from contact.
     y0=anchor_y+.85
-    for ox,oy,a in [(15,3,.14),(35,8,.13),(58,12,.09)]:
+    for ox,oy,a in [(13,3,.25),(39,7,.21),(62,14,.12)]:
         dx=X-(anchor_x+ox)
         dy=Y-y0-oy-.09*dx
         ext=np.exp(-.5*((dx/(half_width*.73+ox*.42))**2+(dy/(2.2+ox*.17))**2))
-        c=veil(c,(72,53,43),a*ext)
+        c=veil(c,(41,34,32),a*ext*receiver)
     near=ga(anchor_x+3,y0+1.6,contact_width,4.0)
     core=ga(anchor_x+.3,y0,contact_width*.62,1.7)
-    return veil(c,(57,41,33),.46*near+.42*core)
+    attach=ga(anchor_x+5,y0+3.3,contact_width*1.35,5.6)
+    return veil(c,(32,26,24),(.48*near+.43*core+.28*attach)*receiver)
+bg,receiver=dish(bg)
 if not SOLO_ENTORNO:
     for spec in FRUIT:
         shape=fruit(None,*spec,contour_only=True)
@@ -379,7 +439,8 @@ if not SOLO_ENTORNO:
         x_floor=float(np.median(small))
         cw=max(8,min(24,np.ptp(small)*.61))
         print(f"{spec[0]} · contacto ({x_floor:.1f}, {y_floor}) ancho {cw:.1f}")
-        bg=supporting_shadow(bg,x_floor,y_floor,spec[3],cw)
+        assert receiver[y_floor,int(x_floor)]>.99
+        bg=supporting_shadow(bg,x_floor,y_floor,spec[3],cw,receiver)
     for spec in FRUIT:
         bg=fruit(bg,*spec)
 # Tinted paper tooth and wash modulation shared by all planes, without using reference files.

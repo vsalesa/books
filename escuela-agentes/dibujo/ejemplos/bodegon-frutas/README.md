@@ -4,6 +4,12 @@ Estudio original en color: pera verde inclinada en primer plano, manzana roja de
 
 ![Bodegón de pera, manzana y limón](BODEGON_ESTUDIO.jpg)
 
+## Plato de estaño, madera oscura y pliegues
+
+[Antes y después con tres recortes](BODEGON_COTEJO_PLATO.jpg). El plato es un estudio de metal mate: cuerpo, fondo, ala y canto separados. La sombra corta de cada fruta cae sobre el metal; debajo del plato hay otro contacto y una penumbra que alcanzan la tela y la madera. El script comprueba que los tres puntos de apoyo queden dentro del plato. Se tomaron referencias del [plato de estaño de Pieter Claesz](https://www.nortonsimon.org/art/detail/F.1972.39.P/) y de la [mesa de madera y la bandeja de Zurbarán](https://musee.louvre.fr/en/what-s-on/exhibitions/zurbaran/selected-artworks/silent-lives), sin importar sus píxeles ni su composición.
+
+Se oscureció la madera por planos, con juntas, veta y canto gastado, y se reforzaron los valles del tapete. La [cobertura](COBERTURA_ENTORNO.json) revisa once regiones. Sigue pendiente hacer menos uniforme el brillo del ala y dar más variación local a la veta y a la trama. El control de cobertura no certifica calidad artística.
+
 ## Mesa con canto, caída del tapete y control de detalle
 
 - [*Still Life with Rummer*, Norton Simon Museum](https://www.nortonsimon.org/art/detail/F.1972.39.P/): cómo el lino cruza un canto real y cambia de plano. [*Still Life with Drinking Vessels*, National Gallery](https://www.nationalgallery.org.uk/paintings/pieter-claesz-still-life-with-drinking-vessels): diferencia de trama y brillo entre un lino grueso y un tejido más fino. Se tomaron estos principios, no sus escenas ni sus píxeles.

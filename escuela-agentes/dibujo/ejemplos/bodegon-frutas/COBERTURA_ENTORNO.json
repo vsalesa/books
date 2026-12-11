@@ -1,5 +1,5 @@
 {
-  "whole_view": "BODEGON_COTEJO_MESA_TAPETE.jpg · conjunto antes, después y prueba sin fruta, además de pares a igual escala en tres zonas.",
+  "whole_view": "BODEGON_COTEJO_PLATO.jpg: mismo encuadre antes y después, más tres recortes equivalentes. Se validó visualmente el render sin frutas de la nueva versión.",
   "visible_regions": [
     "Pared",
     "Mesa: plano superior",
@@ -8,7 +8,10 @@
     "Tapete: borde y caída",
     "Manzana: hueco y piel",
     "Pera: piel y apoyo",
-    "Limón: piel y apoyo"
+    "Limón: piel y apoyo",
+    "Plato: fondo y apoyos",
+    "Plato: ala y canto",
+    "Plato: sombra sobre tela y madera"
   ],
   "reviews": {
     "Pared": {
@@ -23,15 +26,15 @@
       "crop": "BODEGON_ESTUDIO.jpg, caja (x0,y0,x1,y1) (724, 449, 919, 579) a resolución nativa; comparar con el JPG del padre a la misma escala.",
       "material": "Madera longitudinal, veta interrumpida",
       "light": "La sombra proyectada del limón cae hacia la derecha",
-      "evidence": "Se separa del frente, pero la veta aún forma franjas longitudinales demasiado parejas.",
+      "evidence": "La madera queda mucho más oscura y aparece una junta quebrada. El grano conserva franjas demasiado parejas.",
       "verdict": "iterar",
-      "next": "Muestrear tramos anchos y estrechos de una tabla real; atenuar la periodicidad."
+      "next": "Variar fuerza y dirección de la veta por tablón sin aclarar el conjunto."
     },
     "Mesa: canto y frente": {
       "crop": "BODEGON_ESTUDIO.jpg, caja (x0,y0,x1,y1) (697, 550, 921, 666) a resolución nativa; comparar con el JPG del padre a la misma escala.",
       "material": "Borde superior y cara vertical",
       "light": "Canto atrapa luz; cara baja queda más oscura",
-      "evidence": "El límite y el espesor se leen en la miniatura. El frente admite menos uniformidad.",
+      "evidence": "La cara vertical oscura, el canto gastado y la superficie superior se separan incluso en miniatura.",
       "verdict": "pasa",
       "next": "Mantener la geometría del canto y revisar su veta cuando se trabaje el frente."
     },
@@ -39,7 +42,7 @@
       "crop": "BODEGON_ESTUDIO.jpg, caja (x0,y0,x1,y1) (224, 472, 533, 584) a resolución nativa; comparar con el JPG del padre a la misma escala.",
       "material": "Lino; trama gira y se comprime",
       "light": "Claros sobre crestas, apoyo bajo la pera",
-      "evidence": "El paño se lee como volumen; los valles de la parte alta siguen demasiado suaves.",
+      "evidence": "La sombra del plato comprime la tela visible; queda un valle oblicuo en el lado izquierdo. La transición superior todavía es demasiado suave.",
       "verdict": "iterar",
       "next": "Escoger un valle, marcar un borde firme corto y dejar perder el otro."
     },
@@ -47,7 +50,7 @@
       "crop": "BODEGON_ESTUDIO.jpg, caja (x0,y0,x1,y1) (154, 564, 647, 683) a resolución nativa; comparar con el JPG del padre a la misma escala.",
       "material": "Lino; borde tejido y dos valles de distinta anchura",
       "light": "La tela cruza el canto, cae y reduce el valor del plano",
-      "evidence": "El pliegue tiene un cambio de dirección reconocible; la trama aún es más regular que el lino de referencia.",
+      "evidence": "Se leen dos caídas de distinto ancho y un quiebro sobre el canto. El centro admite más peso y variación de trama.",
       "verdict": "iterar",
       "next": "Variar separación y brillo del hilo sin dibujar un patrón nuevo en toda la tela."
     },
@@ -55,25 +58,49 @@
       "crop": "BODEGON_ESTUDIO.jpg, caja (x0,y0,x1,y1) (367, 170, 515, 280) a resolución nativa; comparar con el JPG del padre a la misma escala.",
       "material": "Piel lisa con abertura interior achatada",
       "light": "Sombra más amplia que oscurece hacia la raíz",
-      "evidence": "El ensayo aislado regresa las diferencias a la parte alta de la manzana. La silueta se mantiene.",
+      "evidence": "Se preserva el hueco; se profundizó la caída general y el apoyo se traslada al metal.",
       "verdict": "pasa",
       "next": "No aumentar el contraste del resto de la manzana."
     },
     "Pera: piel y apoyo": {
       "crop": "BODEGON_ESTUDIO.jpg, caja (x0,y0,x1,y1) (184, 321, 389, 519) a resolución nativa; comparar con el JPG del padre a la misma escala.",
       "material": "Piel mate y silueta asimétrica",
-      "light": "Apoya sobre el plano del lino con sombra corta",
-      "evidence": "La silueta se conservó; reevaluar el apoyo al cambiar el pliegue de arriba.",
+      "light": "Sombra corta sobre el plato, no sobre el lino.",
+      "evidence": "Cuello y apoyo geométrico se conservan; ahora la sombra cae en el cuenco del plato.",
       "verdict": "preservar",
-      "next": "Conservar el cuello y comprobar el punto de contacto tras cualquier ajuste de tela."
+      "next": "Conservar su silueta y observar el borde exacto del apoyo."
     },
     "Limón: piel y apoyo": {
       "crop": "BODEGON_ESTUDIO.jpg, caja (x0,y0,x1,y1) (508, 342, 741, 522) a resolución nativa; comparar con el JPG del padre a la misma escala.",
       "material": "Relieve rugoso, poros de tamaño desigual",
-      "light": "Brillo selectivo y sombra sobre madera",
-      "evidence": "Se conservan tamaño y aspereza, sin alterar la posición.",
+      "light": "Contacto oscuro desplazado hacia la derecha sobre el metal.",
+      "evidence": "El cítrico conserva tamaño y poro. La sombra ya cae en el plato, no en la madera.",
       "verdict": "preservar",
-      "next": "No llevar la nueva trama al cítrico."
+      "next": "Conservar piel y forma; ajustar solo el rebote del metal si lo pide el cotejo."
+    },
+    "Plato: fondo y apoyos": {
+      "crop": "BODEGON_ESTUDIO.jpg a escala nativa, caja (306, 405, 666, 524).",
+      "material": "Estaño mate, reflejos difusos",
+      "light": "Tres contactos dentro de la máscara del plato; penumbra hacia la derecha",
+      "evidence": "Se comprueba que los pies de las tres frutas caen en el plato, y las sombras están limitadas al receptor.",
+      "verdict": "pasa",
+      "next": "Conservar posición; revisar rebote sobre la base de las frutas en próximo cotejo."
+    },
+    "Plato: ala y canto": {
+      "crop": "BODEGON_ESTUDIO.jpg a escala nativa, caja (159, 475, 752, 550).",
+      "material": "Ala curva de metal, canto de espesor corto",
+      "light": "Reflejo estrecho hacia la izquierda, pérdida a la derecha",
+      "evidence": "Se distingue el espesor. La elipse es todavía muy regular junto al centro.",
+      "verdict": "iterar",
+      "next": "Romper un par de tramos de brillo, no ondular toda la silueta."
+    },
+    "Plato: sombra sobre tela y madera": {
+      "crop": "BODEGON_ESTUDIO.jpg a escala nativa, caja (171, 507, 732, 569).",
+      "material": "Superficies receptoras distintas",
+      "light": "Contacto estrecho y penumbra más amplia debajo del canto",
+      "evidence": "Se lee la separación de metal y tela y la sombra se extiende por ambos materiales.",
+      "verdict": "pasa",
+      "next": "No oscurecer todo el paño al ajustar un valle."
     }
   }
 }
