@@ -26,6 +26,20 @@ bg+=((-22*ga(961,574,425,390)+24*ga(307,55,327,430)+1.4*paper+1.25*grain))[...,N
 horizon=508+.057*X
 table=smooth(-4,8,Y-horizon)
 bg=veil(bg,(169,143,112),table*.76)
+# Limewash has short, grouped scumbles at different scales. No wall-wide blur or sharpen.
+wall_rng=np.random.default_rng(601)
+stucco=gaussian_filter(wall_rng.normal(size=(H,W)),(1.0,1.8));stucco/=stucco.std()
+stucco_bank=ga(190,414,134,96)+.68*ga(772,283,178,109)+.42*ga(537,202,134,64)
+bg+=(stucco_bank*(2.5*stucco+4.0*np.clip(stucco-.92,0,1.0))*(1-table))[...,None]
+for cx,cy,sx,sy,a in [(177,427,56,35,-5),(797,356,77,32,-5),(848,322,35,34,4),(288,257,65,41,4),(658,231,69,44,-4)]:
+    bg+=(a*ga(cx,cy,sx,sy)*np.clip(.77+.21*paper+.12*stucco,0,1.3)*(1-table))[...,None]
+wall=Image.new("L",(W,H)); pen=ImageDraw.Draw(wall)
+for cx,cy,number in [(192,391,95),(813,348,114),(574,232,42)]:
+    for _ in range(number):
+        px=int(wall_rng.normal(cx,64)); py=int(wall_rng.normal(cy,36))
+        ln=int(wall_rng.integers(1,7))
+        pen.line((px,py,px+ln,py-1),fill=int(wall_rng.integers(20,82)),width=1)
+bg=veil(bg,(132,109,91),np.asarray(wall)/255*.40*(1-table))
 # Perspective and broad value first; grain lines must belong to the tabletop plane.
 wood_noise=grad_noise(1.7,30)
 wood_fine=grad_noise(.68,11)
@@ -46,6 +60,23 @@ for x0,y0,spread,tone,slope in [(191,695,84,-10,.047),(916,689,71,-9,.045),
     stroke=np.exp(-.5*((dx/spread)**2+(d/2.1)**2))
     broken=np.clip(.54+.30*wood_noise+.19*wood_fine,0,1)
     bg+=(tone*table*stroke*broken)[...,None]
+# Draw short broken fibers with unequal starts, taper and perspective convergence.
+wood_mask=Image.new("L",(W,H)); wood_glint=Image.new("L",(W,H))
+wp=ImageDraw.Draw(wood_mask); wg=ImageDraw.Draw(wood_glint)
+mr=np.random.default_rng(6337)
+for cx,cy,sx,sy,number in [(201,684,87,42,235),(907,722,105,61,420),(866,585,83,27,120),(171,793,80,31,116)]:
+    for _ in range(number):
+        x0=mr.normal(cx,sx);y0=mr.normal(cy,sy)
+        if not (90<x0<1014 and 508+.057*x0+26<y0<H): continue
+        p=(y0-508-.057*x0)/330
+        length=mr.uniform(2,34)*(.47+p)
+        bend=mr.uniform(-1.5,1.5)
+        coords=[(x0,y0),(x0+length*.43,y0+length*.026+bend*.62),(x0+length,y0+length*.069+bend)]
+        wp.line(coords,fill=int(mr.uniform(17,108)),width=1)
+        if mr.random()<.30:
+            wg.line([(x+.4,y+1.4) for x,y in coords[1:]],fill=int(mr.uniform(26,79)),width=1)
+bg=veil(bg,(78,56,40),table*np.asarray(wood_mask)/255*.55)
+bg=veil(bg,(215,178,134),table*np.asarray(wood_glint)/255*.48)
 # One board joint, visible mainly at the far right and subdued near the linen.
 joint=Y-(750+.074*(X-900)+.9*np.sin((X-668)/31))
 exposure=smooth(752,879,X)*(.58+.42*ga(957,767,88,41))
@@ -90,6 +121,29 @@ u=X+fold*.83+1.4*linen_noise
 w=Y+fold*.34
 weave=(1.03*np.cos(u*2.08)+.80*np.cos(w*2.46))*smooth(632,814,Y)*(.85+.15*np.tanh(linen_noise))
 cloth_base+=weave[...,None]
+# Loose threads and tiny woven runs: redistribute, do not add uniform grain.
+fibers=Image.new("L",(W,H)); fp=ImageDraw.Draw(fibers)
+for cx,cy,num in [(284,771,600),(499,706,410),(615,791,490)]:
+    for _ in range(num):
+        xx=int(mr.normal(cx,51)); yy=int(mr.normal(cy,39))
+        if not (2<xx<W-8 and 2<yy<H-8 and C[yy,xx]>.98): continue
+        length=int(mr.choice((2,2,3,4,5,7)))
+        slope=(fold[yy+2,xx]-fold[yy-2,xx])*.17
+        if mr.random()<.58:
+            end=(xx+length,yy+min(2,max(-2,slope*length)))
+        else:
+            end=(xx+min(2,max(-2,-slope*length)),yy+length)
+        fp.line(((xx,yy),end),fill=int(mr.integers(16,87)),width=1)
+cloth_base=veil(cloth_base,(146,124,91),np.asarray(fibers)/255*.50)
+# The hem occasionally catches light as a run of unequal stitch lengths.
+stitches=Image.new("L",(W,H)); sp=ImageDraw.Draw(stitches)
+for edges in (left,right):
+    for yy in sorted(mr.integers(642,827,65)):
+        side=1 if edges is left else -1
+        xx=edges[yy,0]+4*side
+        ln=int(mr.integers(1,4))
+        sp.line((xx,yy,edges[yy+ln,0]+4*side,yy+ln),fill=int(mr.integers(25,112)),width=1)
+cloth_base=veil(cloth_base,(153,128,95),np.asarray(stitches)/255*.59)
 cloth_base=veil(cloth_base,(146,120,91),hem*(.16+.11*np.tanh(linen_noise)+.08*np.tanh(fold*.12)))
 cloth_base=veil(cloth_base,(242,224,193),smooth(7,9,edge)*(1-smooth(10,12,edge))*.19*smooth(636,710,Y)*np.clip(.30+fold*.042+.14*linen_noise,0,1.1))
 bg=bg*(1-C[...,None])+cloth_base*C[...,None]
