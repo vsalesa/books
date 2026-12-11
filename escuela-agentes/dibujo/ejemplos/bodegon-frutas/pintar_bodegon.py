@@ -88,44 +88,58 @@ bg+=(table*(-figure+4.0*np.exp(-.5*((r0-1.09)/.14)**2)))[...,None]
 joint=Y-(750+.074*(X-900)+.9*np.sin((X-668)/31))
 exposure=smooth(752,879,X)*(.58+.42*ga(957,767,88,41))
 bg+=(table*exposure*(-10*np.exp(-.5*(joint/1.05)**2)+4.8*np.exp(-.5*((joint-2.2)/1.25)**2)))[...,None]
+# The tabletop has thickness: make the overhang readable before any cloth.
+front_edge=755+.073*(X-550)+.8*np.sin((X-270)/224)
+depth_front=Y-front_edge
+front=smooth(-1.0,1.4,depth_front)
+lip=smooth(-1.6,.15,depth_front)*(1-smooth(2.1,5.6,depth_front))
+face_wood=v((111,79,56))+np.zeros_like(bg)
+face_wood+=((-16*ga(1050,832,160,103)+10*ga(208,815,240,94)+
+             .88*wood_noise+1.3*wood_fine-12*smooth(8,63,depth_front)))[...,None]
+bg=bg*(1-front[...,None])+face_wood*front[...,None]
+bg=veil(bg,(201,152,109),.53*lip)
+bg=veil(bg,(65,44,32),.34*front*np.exp(-.5*((depth_front-12)/5.2)**2))
 # Construct the tapete by its two curved borders and bends, then warp the weave.
 from scipy.interpolate import PchipInterpolator
-ys=[577,589,609,636,662,693,727,757,790,830]
-left=PchipInterpolator(ys,[488,454,396,353,291,233,178,134,115,91])(np.clip(Y,ys[0],ys[-1]))
-right=PchipInterpolator(ys,[495,570,609,646,681,707,726,748,763,800])(np.clip(Y,ys[0],ys[-1]))
+ys=[589,605,627,646,670,700,728,757,780,805,830]
+left=PchipInterpolator(ys,[480,443,380,348,306,275,251,249,258,246,251])(np.clip(Y,ys[0],ys[-1]))
+right=PchipInterpolator(ys,[488,552,601,628,665,696,710,713,704,697,700])(np.clip(Y,ys[0],ys[-1]))
 edge=np.minimum(X-left,right-X)
-C=smooth(-1.3,1.6,edge)*smooth(577,583,Y)
+C=smooth(-1.3,1.6,edge)*smooth(589,598,Y)
 cloth_base=v((215,201,171))+np.zeros_like(bg)
-fold=np.zeros_like(Y)
-for pos,slope,curve,width,depth_,y0,reacha in [
-        (279,-.66,-.0012,29,25,738,98),
-        (377,-.25,.0013,20,20,718,83),
-        (506,-.42,-.0010,32,28,743,129),
-        (592,-.15,.0016,26,15,727,93),
-        (670,.33,-.0009,24,20,762,87)]:
-    dy=Y-y0;xx=X-(pos+slope*dy+curve*dy**2)
-    spread=width*(.79+.0031*np.clip(Y-628,0,155))
-    env=np.exp(-.5*(dy/reacha)**2)
-    fold+=env*depth_*(np.exp(-.5*(xx/spread)**2)-.92*np.exp(-.5*((xx-1.10*spread)/(.56*spread))**2))
+# Main masses, not parallel decorative stripes. One oblique ridge rests on the top;
+# around the fixed wood edge two folds turn downward into vertical falls.
 linen_noise=grad_noise(1.4,4)
-cloth_base+=(fold+.9*grain+1.9*linen_noise)[...,None]
-# Two folds turn near the cloth's edge: a lit ridge and a penumbra
-# that is broad over the raised fold and narrows where the linen rests.
-fold_axis=Y-(778-.39*(X-232)+.0017*(X-232)**2)
-crest=ga(218,778,107,65)*(15*np.exp(-.5*((fold_axis+5)/7)**2)-23*np.exp(-.5*((fold_axis-5)/10)**2))
-fold_axis=Y-(741+.38*(X-668)-.0018*(X-668)**2)
-crest+=ga(653,744,71,80)*(14*np.exp(-.5*((fold_axis+7)/11)**2)-24*np.exp(-.5*((fold_axis-6)/8.5)**2))
-fold+=crest
-cloth_base+=crest[...,None]
+def top_fold(p0,slope,curve,y0,width,length,amplitude,offset):
+    v=Y-y0; t=X-(p0+slope*v+curve*v*v)
+    env=np.exp(-.5*((v/length)**2))
+    return amplitude*env*(np.exp(-.5*(t/width)**2)-.90*np.exp(-.5*((t-offset)/(width*.62))**2))
+top_tone=(top_fold(371,-.42,.0004,700,25,48,31,26)
+          +top_fold(545,-.82,.0008,724,31,89,21,34)
+          +top_fold(665,.49,-.0017,735,19,53,24,20))
+second_y=Y-(682+.45*(X-400)+.0018*(X-400)**2)
+top_tone+=ga(449,706,90,51)*(14*np.exp(-.5*((second_y+6)/7.6)**2)-27*np.exp(-.5*((second_y-5)/10.2)**2))
+fall=depth_front
+turned=smooth(-6,7,fall)
+u1=X-(389+.38*fall-.0018*fall*fall)
+u2=X-(609-.34*fall+.0012*fall*fall)
+drape_tone=(-25+36*ga(331,788,44,106)-33*np.exp(-.5*((u1/23)**2))*smooth(1,16,fall)
+           +31*ga(518,785,52,93)-37*np.exp(-.5*((u2/19)**2))*smooth(4,28,fall)+12*ga(675,801,31,86))
+# A fold pinches into the fabric where its own mass crosses the edge.
+drape_tone-=11*ga(619,771,24,17)*smooth(0,7,fall)
+fold=top_tone*(1-turned)+drape_tone*turned
+crease=17*np.exp(-.5*((fall+1.2)/3.3)**2)-13*np.exp(-.5*((fall-7)/4.7)**2)
+crease*=smooth(7,28,edge)*(.55+.45*ga(536,754,128,45))
+cloth_base+=(fold+crease+1.35*grain+1.9*linen_noise)[...,None]
 # Cloth on the wood: short dark contact plus a softer shadow in the light direction.
 cast=np.roll(gaussian_filter(C,5),(5,9),axis=(0,1))
 cast[:7]=0; cast[:,:10]=0
 contact=np.exp(-.5*((edge+1.7)/2.3)**2)*smooth(598,632,Y)*(edge<0)
-bg=veil(bg,(75,55,41),.32*cast*(1-C)+.27*contact)
+bg=veil(bg,(65,49,38),(.39*cast*(1-C)+.25*contact)*(.88+.12*front))
 # The hem follows the curves; paint a lost edge at the bottom, not a crisp outline.
 hem=(smooth(2,4,edge)*(1-smooth(5.2,9,edge)))*smooth(612,653,Y)
-u=X+fold*.83+1.4*linen_noise
-w=Y+fold*.34
+u=X+fold*.63+1.14*linen_noise
+w=Y+(1-turned)*fold*.38+turned*(.30*fold+4.3)
 # Woven threads alternate at crossings. Texture grows toward the foreground
 # and bends with folds; the warp and weft are not two printed lines.
 foot_y=np.clip((Y-600)/230,0,1)
@@ -147,7 +161,7 @@ cloth_base=veil(cloth_base,(146,120,91),.22*hem_weave)
 # One broad diagonal break in the front plane, with an irregular, shorter ridge.
 front=Y-(791-.26*(X-477)+.0017*(X-477)**2)
 short=ga(445,790,89,51)*smooth(11,30,edge)
-block=short*(13*np.exp(-.5*((front+5.0)/4.3)**2)-25*np.exp(-.5*((front-3.8)/6.7)**2))
+block=short*(9*np.exp(-.5*((front+5.0)/6.3)**2)-12*np.exp(-.5*((front-3.8)/8.7)**2))
 cloth_base+=block[...,None]
 
 # Loose threads and tiny woven runs: redistribute, do not add uniform grain.
@@ -294,17 +308,17 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment,contour_only=False):
         # This never displaces the mask, and fades before the silhouette.
         # Wide, recessed shoulder and separate dark root. Tilt the oval with
         # the viewed plane, and keep the near lip brighter than the deep wall.
-        width,depth,amount=46,17,.83
+        width,depth,amount=64,26,.88
         hx=dx+1.6
-        hy=Y-(ty+3.1+.055*hx-.0018*hx*hx)
+        hy=Y-(ty+4.4+.047*hx-.00155*hx*hx)
         bowl=np.hypot(hx/width,hy/depth)
         inset=smooth(.91,.995,mask)*(1-smooth(.957,.994,rr))
-        cavity=(1-smooth(.015,1.10,bowl))*inset
-        far=.69+.31*smooth(4.0,-6.0,hy)
-        colors=veil(colors,(80,56,36),amount*cavity*far)
+        cavity=np.maximum(0,(1-smooth(.02,1.13,bowl)))*inset
+        far=.76+.24*smooth(4.0,-8.0,hy)
+        colors=veil(colors,(76,49,32),amount*cavity*far)
         throat=np.exp(-.5*((dx/9.3)**2+((Y-ty-.75)/3.3)**2))*inset
         colors=veil(colors,(48,35,23),.68*throat)
-        near=np.exp(-.5*((hx/27)**2+((hy-12.0)/4.2)**2))*inset
+        near=np.exp(-.5*((hx/33)**2+((hy-18.0)/5.7)**2))*inset
         near*=smooth(15,-24,hx)*(.52+.48*(1-cavity))
         colors=veil(colors,(229,168,96),.30*near)
     marks=Image.new("L",(W,H)); pen=ImageDraw.Draw(marks)

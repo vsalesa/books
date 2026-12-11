@@ -1,0 +1,79 @@
+{
+  "whole_view": "BODEGON_COTEJO_MESA_TAPETE.jpg · conjunto antes, después y prueba sin fruta, además de pares a igual escala en tres zonas.",
+  "visible_regions": [
+    "Pared",
+    "Mesa: plano superior",
+    "Mesa: canto y frente",
+    "Tapete: crestas y presión",
+    "Tapete: borde y caída",
+    "Manzana: hueco y piel",
+    "Pera: piel y apoyo",
+    "Limón: piel y apoyo"
+  ],
+  "reviews": {
+    "Pared": {
+      "crop": "BODEGON_ESTUDIO.jpg, caja (x0,y0,x1,y1) (744, 233, 910, 373) a resolución nativa; comparar con el JPG del padre a la misma escala.",
+      "material": "Mate, grano agrupado",
+      "light": "Luz más alta a la izquierda",
+      "evidence": "No se cambió el fondo; el contraste bajo conserva distancia.",
+      "verdict": "preservar",
+      "next": "No subir detalle solo para llenar espacio."
+    },
+    "Mesa: plano superior": {
+      "crop": "BODEGON_ESTUDIO.jpg, caja (x0,y0,x1,y1) (724, 449, 919, 579) a resolución nativa; comparar con el JPG del padre a la misma escala.",
+      "material": "Madera longitudinal, veta interrumpida",
+      "light": "La sombra proyectada del limón cae hacia la derecha",
+      "evidence": "Se separa del frente, pero la veta aún forma franjas longitudinales demasiado parejas.",
+      "verdict": "iterar",
+      "next": "Muestrear tramos anchos y estrechos de una tabla real; atenuar la periodicidad."
+    },
+    "Mesa: canto y frente": {
+      "crop": "BODEGON_ESTUDIO.jpg, caja (x0,y0,x1,y1) (697, 550, 921, 666) a resolución nativa; comparar con el JPG del padre a la misma escala.",
+      "material": "Borde superior y cara vertical",
+      "light": "Canto atrapa luz; cara baja queda más oscura",
+      "evidence": "El límite y el espesor se leen en la miniatura. El frente admite menos uniformidad.",
+      "verdict": "pasa",
+      "next": "Mantener la geometría del canto y revisar su veta cuando se trabaje el frente."
+    },
+    "Tapete: crestas y presión": {
+      "crop": "BODEGON_ESTUDIO.jpg, caja (x0,y0,x1,y1) (224, 472, 533, 584) a resolución nativa; comparar con el JPG del padre a la misma escala.",
+      "material": "Lino; trama gira y se comprime",
+      "light": "Claros sobre crestas, apoyo bajo la pera",
+      "evidence": "El paño se lee como volumen; los valles de la parte alta siguen demasiado suaves.",
+      "verdict": "iterar",
+      "next": "Escoger un valle, marcar un borde firme corto y dejar perder el otro."
+    },
+    "Tapete: borde y caída": {
+      "crop": "BODEGON_ESTUDIO.jpg, caja (x0,y0,x1,y1) (154, 564, 647, 683) a resolución nativa; comparar con el JPG del padre a la misma escala.",
+      "material": "Lino; borde tejido y dos valles de distinta anchura",
+      "light": "La tela cruza el canto, cae y reduce el valor del plano",
+      "evidence": "El pliegue tiene un cambio de dirección reconocible; la trama aún es más regular que el lino de referencia.",
+      "verdict": "iterar",
+      "next": "Variar separación y brillo del hilo sin dibujar un patrón nuevo en toda la tela."
+    },
+    "Manzana: hueco y piel": {
+      "crop": "BODEGON_ESTUDIO.jpg, caja (x0,y0,x1,y1) (367, 170, 515, 280) a resolución nativa; comparar con el JPG del padre a la misma escala.",
+      "material": "Piel lisa con abertura interior achatada",
+      "light": "Sombra más amplia que oscurece hacia la raíz",
+      "evidence": "El ensayo aislado regresa las diferencias a la parte alta de la manzana. La silueta se mantiene.",
+      "verdict": "pasa",
+      "next": "No aumentar el contraste del resto de la manzana."
+    },
+    "Pera: piel y apoyo": {
+      "crop": "BODEGON_ESTUDIO.jpg, caja (x0,y0,x1,y1) (184, 321, 389, 519) a resolución nativa; comparar con el JPG del padre a la misma escala.",
+      "material": "Piel mate y silueta asimétrica",
+      "light": "Apoya sobre el plano del lino con sombra corta",
+      "evidence": "La silueta se conservó; reevaluar el apoyo al cambiar el pliegue de arriba.",
+      "verdict": "preservar",
+      "next": "Conservar el cuello y comprobar el punto de contacto tras cualquier ajuste de tela."
+    },
+    "Limón: piel y apoyo": {
+      "crop": "BODEGON_ESTUDIO.jpg, caja (x0,y0,x1,y1) (508, 342, 741, 522) a resolución nativa; comparar con el JPG del padre a la misma escala.",
+      "material": "Relieve rugoso, poros de tamaño desigual",
+      "light": "Brillo selectivo y sombra sobre madera",
+      "evidence": "Se conservan tamaño y aspereza, sin alterar la posición.",
+      "verdict": "preservar",
+      "next": "No llevar la nueva trama al cítrico."
+    }
+  }
+}
