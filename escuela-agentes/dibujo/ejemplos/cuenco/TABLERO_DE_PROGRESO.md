@@ -23,7 +23,22 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 19:00 Madrid · Giro de la lengüeta · 24 pruebas desde la selección enviada 143 (144–167).
+**Último cotejo para el SVG:** 11 dic., tanda 19:30 Madrid · Apoyo de la lengüeta · 27 pruebas desde la selección enviada 143 (144–170).
+
+### 11 dic., 19:30 Madrid · Apoyo de la lengüeta
+
+[Cotejo interno 168–170 con original, control 143, superposición al 50 % y vistas de pie y conjunto](PIE_CORREA_APOYO_COTEJO_INTERNO.jpg) · [Script](estudio_lengueta_apoyo.py).
+
+A partir de la cuña clara del cotejo anterior, tres pruebas de geometría y contacto. Se mantuvo la costura, y los colores de la zona añadida proceden del estudio, no de la imagen de referencia.
+
+| Prueba | Cambio | Resultado |
+| --- | --- | --- |
+| 168 | Prolongación estrecha hasta la suela, 296 px | Cierra parte de la cuña. El empalme oscuro parece un añadido. |
+| 169 | Ensanchar el frente, 360 px | Llega mejor a la suela, pero forma un bloque sin continuidad con la tira. |
+| 170 | Misma forma más sombra de contacto, 406 px | Se lee mejor el apoyo en recorte; la unión se sigue leyendo como dos piezas a escala del pie. |
+
+**Decisión:** tres descartes, notas y máster intactos. Conservar como hipótesis que el perfil más ancho puede apoyarse sin tocar la costura. Antes de repetirlo, aislar en el recorte de referencia el recorrido continuo del borde junto al dedo y distinguirlo de la sombra de contacto; no reforzar la junta transversal.
+ 
 
 ### 11 dic., 19:00 Madrid · Giro de la lengüeta de cuero
 
