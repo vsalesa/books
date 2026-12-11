@@ -80,3 +80,7 @@ Reproducción local (Python, NumPy, Pillow y SciPy): `python pintar_bodegon.py B
 ## Cotejo del plato mate
 
 [Antes, después y plato sin fruta](BODEGON_COTEJO_PLATO.jpg). Tres pasadas con geometría y contactos fijos: reducir textura direccional y oscurecer el metal, concentrar la respuesta en la curvatura del borde, y aclarar solo tramos cortos del canto. El fondo del plato tiene reflejos amplios y apagados; la cara exterior oscura separa su espesor de la mesa. La pátina tenue no sustituye al modelado. Revisado en recorte y conjunto; sigue siendo un estudio pendiente de aprobación.
+
+## Volumen del paño y desgaste del metal
+
+[Cotejo anterior/actual y plato aislado](BODEGON_COTEJO_PLATO.jpg). El paño se modeló primero en altura: un pliegue oblicuo sobre la mesa y dos caídas desiguales sobre el canto. La luz sale de la orientación de esas pendientes. El tejido se deforma sobre ellas y su trama pierde fuerza en los valles. Para el plato se ensayaron pequeñas deformaciones localizadas del borde que interrumpen el reflejo, pátina irregular y unas pocas rayas separadas. [Referencia de materiales: Pieter Claesz, National Gallery](https://www.nationalgallery.org.uk/paintings/pieter-claesz-still-life-with-drinking-vessels). Sin reutilizar píxeles. Los tres apoyos de la fruta conservan sus coordenadas. Cotejado a tamaño completo y en recorte; reproducción local idéntica en dos ejecuciones.

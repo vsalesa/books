@@ -102,6 +102,9 @@ Un recorte no es una hoja terminal si contiene dos rasgos visibles que requieren
 
 **EN:** For a recess partly hidden in profile, freeze the silhouette. Use a foreshortened interior shadow, darker toward the bottom, and a restrained near lip if the light supports it. Reject a closed dark outline or new notches in the profile.
 
+**Prueba de volumen y desgaste / Volume and wear test.** En tela, oculta la trama y comprueba que la cresta, el valle y el quiebre del borde siguen leyendo como volumen; después deforma la trama con el giro y baja su presencia en sombra. En metal usado, localiza pocas abolladuras del perfil y comprueba que alteran el ancho y la continuidad del reflejo. Añade después pátina y grupos pequeños de rayas orientadas por el uso, sin simetría ni ruido por toda la superficie. Valida en un recorte y en el conjunto.
+*For fabric, hide the weave and check that ridges, valleys and the edge turn still read as volume. Restore weave following the fold, quieter in shadow. For worn metal, place a few dents and check that they change the width and continuity of reflections. Then add local patina and a few small groups of wear marks, not uniform noise. Check both the crop and the full composition.*
+
 ### Curva base, oclusión y grafito por presión / Base curves, occlusion and pressure-driven graphite
 
 Usa estas comprobaciones antes de añadir detalle, tanto al crear una escena como al cotejar una referencia. No presupongas que una textura o un ajuste funcionará en todos los medios.

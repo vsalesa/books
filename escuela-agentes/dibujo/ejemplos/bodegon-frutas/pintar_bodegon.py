@@ -124,39 +124,34 @@ cloth_base=v((215,201,171))+np.zeros_like(bg)
 # Main masses, not parallel decorative stripes. One oblique ridge rests on the top;
 # around the fixed wood edge two folds turn downward into vertical falls.
 linen_noise=grad_noise(1.4,4)
-def top_fold(p0,slope,curve,y0,width,length,amplitude,offset):
-    v=Y-y0; t=X-(p0+slope*v+curve*v*v)
-    env=np.exp(-.5*((v/length)**2))
-    return amplitude*env*(np.exp(-.5*(t/width)**2)-.90*np.exp(-.5*((t-offset)/(width*.62))**2))
-top_tone=(top_fold(371,-.42,.0004,700,23,48,30,22)
-          +top_fold(548,-.81,.0011,724,25,74,25,23)
-          +top_fold(661,.40,-.0017,735,18,53,28,21))
-# Oblique crest rises from under the platter. Its near slope is broader than
-# the far face; the valley breaks before reaching the other folds.
-second_y=Y-(691+.34*(X-414)+.0018*(X-414)**2)
-across=ga(415,722,116,55)*smooth(2,32,edge)
-top_tone+=across*(28*np.exp(-.5*((second_y+8)/8.6)**2)
-                  -48*np.exp(-.5*((second_y-4.1)/9.3)**2))
-fork=Y-(731-.28*(X-510)-.0024*(X-510)**2)
-top_tone+=ga(481,740,52,36)*smooth(4,17,edge)*(17*np.exp(-.5*((fork+4)/3.2)**2)
-                                               -29*np.exp(-.5*((fork-5)/6.7)**2))
 fall=depth_front
 turned=smooth(-7,10,fall)
 u1=X-(377+.51*fall-.0018*fall*fall)
 u2=X-(618-.42*fall+.0017*fall*fall)
 left_valley=np.exp(-.5*(u1/np.where(u1<0,8.5,26.5))**2)*smooth(-6,13,fall)
 right_valley=np.exp(-.5*(u2/np.where(u2<0,22.,8.5))**2)*smooth(-1,23,fall)
-u3=X-(502-.21*fall+.0026*fall*fall)
-centre_ridge=np.exp(-.5*(u3/np.where(u3<0,32.,15.))**2)*smooth(8,41,fall)
-drape_tone=(-31+34*ga(322,793,39,106)-54*left_valley
-           +30*ga(487,786,68,93)+16*centre_ridge-50*right_valley+12*ga(675,801,33,86))
-drape_tone-=15*ga(619,773,24,16)*smooth(0,7,fall)
-fold=1.30*top_tone*(1-turned)+1.08*drape_tone*turned
-crease=21*np.exp(-.5*((fall+1.6)/3.8)**2)-22*np.exp(-.5*((fall-8)/5.8)**2)
-# The lit line breaks where the folds turn. A continuous roll would look molded.
-fall_breaks=(1-.81*ga(390,759,27,19))*(1-.79*ga(615,763,26,20))
+# Construct height before lighting. The broader ridge runs out from under
+# the dish, splits at the table edge and settles into two unequal hanging folds.
+t1=Y-(683+.39*(X-414)+.0015*(X-414)**2)
+t2=Y-(722-.20*(X-548)-.0018*(X-548)**2)
+top_height=(11.8*ga(427,715,98,93)*np.exp(-.5*(t1/13.6)**2)
+           +7.2*ga(609,737,102,56)*np.exp(-.5*(t2/10.3)**2))
+hang_height=(12*ga(332,797,32,93)+21.0*ga(487,813,44,106)
+             +9.2*ga(661,821,33,96)-7.4*left_valley-5.3*right_valley)
+height=(top_height*(1-turned)+hang_height*turned)*smooth(0,23,edge)
+dy,dx=np.gradient(height)
+# High-left lamp; tighten the shadow on the back of each raised ridge.
+n=np.sqrt(1+dx*dx+dy*dy)
+top_light=(.83-.34*dx-.44*dy)/n
+hang_light=(.63-.48*dx-.29*dy)/n
+fold=(top_light-.83)*81*(1-turned)+((hang_light-.63)*121-29)*turned
+fold-=24*left_valley+24*right_valley
+fold-=ga(427,714,99,66)*smooth(4,22,edge)*19*np.exp(-.5*((t1-14)/6)**2)
+bend=fall-(6.5*ga(430,755,55,30)-4.5*ga(555,755,41,27)+6*ga(669,759,31,28))
+crease=(11*np.exp(-.5*((bend+1.6)/3.8)**2)-28*np.exp(-.5*((bend-8)/6.7)**2))
+fall_breaks=(1-.92*ga(390,759,27,19))*(1-.79*ga(615,763,26,20))*(1-.57*ga(522,762,39,22))
 crease*=smooth(7,28,edge)*fall_breaks
-cloth_base+=(fold+crease+1.35*grain+1.9*linen_noise)[...,None]
+cloth_base+=(fold+crease+1.1*grain+1.7*linen_noise)[...,None]
 # Cloth on the wood: short dark contact plus a softer shadow in the light direction.
 cast=np.roll(gaussian_filter(C,5),(5,9),axis=(0,1))
 cast[:7]=0; cast[:,:10]=0
@@ -164,8 +159,8 @@ contact=np.exp(-.5*((edge+1.7)/2.3)**2)*smooth(598,632,Y)*(edge<0)
 bg=veil(bg,(65,49,38),(.39*cast*(1-C)+.25*contact)*(.88+.12*front))
 # The hem follows the curves; paint a lost edge at the bottom, not a crisp outline.
 hem=(smooth(2,4,edge)*(1-smooth(5.2,9,edge)))*smooth(612,653,Y)
-u=X+fold*.63+1.14*linen_noise
-w=Y+(1-turned)*fold*.38+turned*(.30*fold+4.3)
+u=X+5.0*dx+.15*height+1.14*linen_noise
+w=Y+5.8*dy+.82*height+1.1*linen_noise
 # Woven threads alternate at crossings. Texture grows toward the foreground
 # and bends with folds; the warp and weft are not two printed lines.
 foot_y=np.clip((Y-600)/230,0,1)
@@ -178,7 +173,7 @@ over=(1+np.cos(np.pi*(np.floor(a0+.5)+np.floor(b0+.5))))/2
 sel=np.clip(.40+.31*ga(384,741,188,77)+.25*ga(595,816,77,65)+.18*linen_noise,0,1)
 weave=(15.4*warp0*(.28+.72*over)-12.8*weft0*(.33+.67*(1-over)))*smooth(601,780,Y)*sel
 cloth_base=veil(cloth_base,(173,154,120),.12*foot_y*(1-smooth(5,13,edge)))
-cloth_base+=weave[...,None]
+cloth_base+=(weave*np.clip(.63+.014*fold,.18,1.22))[...,None]
 # Narrow woven edge band: intermittent fibers inside the hem, following
 # the same material coordinate rather than a second graphic outline.
 hem_weave=(smooth(10,14,edge)*(1-smooth(21,27,edge)))*smooth(640,798,Y)
@@ -390,7 +385,13 @@ def dish(c):
     v0=(Y-609-.033*(X-535))/82
     def shape(vv):
         angle=np.arctan2(vv,u)
-        radius=np.hypot(u,vv)/(1+.0041*np.sin(3*angle+.48)+.0035*np.cos(5*angle))
+        def dent(center,width):
+            angle_delta=np.arctan2(np.sin(angle-center),np.cos(angle-center))
+            return np.exp(-.5*(angle_delta/width)**2)
+        rim_shape=1+.0068*np.sin(3*angle+.48)+.0039*np.cos(5*angle)
+        rim_shape-=.017*dent(1.86,.10)+.012*dent(2.84,.068)+.009*dent(.56,.061)
+        rim_shape+=.009*dent(2.13,.14)
+        radius=np.hypot(u,vv)/rim_shape
         return radius
     r=shape(v0); rb=shape(v0-.095)
     mask=1-smooth(.989,1.006,r); wall=1-smooth(.989,1.005,rb)
@@ -425,7 +426,7 @@ def dish(c):
     metal=veil(metal,(40,41,40),hollow*(.34+.42*near))
     flank=smooth(.785,.850,r)*(1-smooth(.974,1.005,r))
     metal=veil(metal,(76,77,73),flank*(.66+.22*arc(2.45,.54)))
-    roll=.931+.007*np.cos(direction+.6)
+    roll=.931+.007*np.cos(direction+.6)+.012*arc(1.85,.115)-.011*arc(2.81,.10)
     broad=np.exp(-.5*((r-roll)/.029)**2)
     metal=veil(metal,(157,151,135),broad*(.085+.60*arc(2.33,.42)+.45*arc(1.31,.22)))
     narrow=np.exp(-.5*((r-roll-.020)/.0105)**2)
@@ -437,6 +438,19 @@ def dish(c):
       (537,573,72,8,(109,60,46),.22),
       (692,644,79,10,(141,113,51),.21)]:
         metal=veil(metal,col,strength*ga(px,py,wx,wy)*(1-smooth(.70,.84,r)))
+    # Old handling leaves small groups of scratches, softened tarnish and
+    # a scuff across a bent area of the lip. Marks have direction and scale.
+    stains=ga(631,660,46,10)*np.clip(.57+.17*matte,0,1)+.63*ga(311,642,27,11)
+    metal=veil(metal,(71,58,43),.34*stains)
+    metal=veil(metal,(40,42,38),.32*arc(1.88,.18)*np.exp(-.5*((r-.972)/.026)**2)*np.clip(.65+.25*matte,0,1))
+    metal=veil(metal,(146,140,121),.28*arc(2.03,.12)*np.exp(-.5*((r-.956)/.010)**2)*np.clip(.57+.34*matte,0,1))
+    marks=Image.new("L",(W,H)); md=ImageDraw.Draw(marks)
+    for x,y,length,rise,val in [(454,663,15,-2,92),(462,667,11,-1,125),(461,670,8,-2,82),
+       (594,673,19,1,112),(609,671,9,0,88),(617,673,14,-1,107),(744,640,8,-2,91),
+       (717,652,10,-3,75),(328,644,8,2,114),(334,643,13,3,102)]:
+        md.line((x,y,x+length,y+rise),fill=val,width=1)
+    wear=np.asarray(marks.filter(ImageFilter.GaussianBlur(.38)))/255
+    metal=veil(metal,(174,162,136),.69*wear)
     c=c*(1-mask[...,None])+metal*mask[...,None]
     return c, mask
 
