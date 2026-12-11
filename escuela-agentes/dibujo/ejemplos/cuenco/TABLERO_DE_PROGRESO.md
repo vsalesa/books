@@ -23,7 +23,22 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 20:30 Madrid · Luz lateral de la lengüeta · 33 pruebas desde la selección enviada 143 (144–176).
+**Último cotejo para el SVG:** 11 dic., tanda 21:00 Madrid · Borde libre de la uña F1 · 36 pruebas desde la selección enviada 143 (144–179).
+
+### 11 dic., 21:00 Madrid · Borde libre de la uña del dedo gordo
+
+[Cotejo interno 177–179 con original, control 171, superposición al 50 % y vistas de pie y conjunto](PIE_F1_BORDE_LIBRE_COTEJO_INTERNO.jpg) · [Script](estudio_f1_borde_libre.py).
+
+En el recorte, la referencia muestra una placa más amplia con borde oblicuo y contraste corto sobre la piel. Se ensayó la longitud y la sombra inmediata del borde sin modificar silueta, empeine ni segundo dedo. El registro es aproximado y no basta para homologar la posición píxel a píxel.
+
+| Prueba | Cambio | Resultado |
+| --- | --- | --- |
+| 177 | Terminal corto, 63 px | Da contraste cerca, no resuelve forma ni tamaño de la placa. |
+| 178 | Curva más larga, 96 px | Se aproxima al recorrido, pero se lee como línea sobre la piel. |
+| 179 | Curva larga con sombra y claro, 119 px | Se aprecia el relieve solo en el recorte; no mejora nitidez a escala del pie. |
+
+**Decisión:** tres descartes. Sigue la correa 171 como estudio, sin integración ni cambio de notas. Siguiente: quitar el borde artificial de la prueba y reconstruir primero la cara de la placa y cómo se une al pliegue proximal; no seguir oscureciendo la misma raya.
+ 
 
 ### 11 dic., 20:30 Madrid · Luz lateral sobre la correa
 
