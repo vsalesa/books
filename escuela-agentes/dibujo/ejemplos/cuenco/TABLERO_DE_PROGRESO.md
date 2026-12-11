@@ -23,7 +23,22 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 18:00 Madrid · Fibra rota en la cara de la suela · 18 pruebas desde la selección enviada 143 (144–161).
+**Último cotejo para el SVG:** 11 dic., tanda 18:30 Madrid · Desgaste discontinuo de la suela · 21 pruebas desde la selección enviada 143 (144–164).
+
+### 11 dic., 18:30 Madrid · Interrumpir la banda interior de la suela
+
+[Cotejo interno 162–164 con original, control 143, superposición al 50 % y vistas de pie y conjunto](PIE_SUELA_DESGASTE_COTEJO_INTERNO.jpg) · [Script](estudio_suela_desgaste.py).
+
+Se colocaron zonas de desgaste a tres alturas y longitudes diferentes, con apoyo, costura y silueta fijos. El original presenta un canto desigual con desgaste irregular y cambios en el grosor aparente. En el estudio se sigue leyendo una pieza con dos bandas paralelas; las pruebas se limitaron a la banda inferior interior.
+
+| Prueba | Cambio | Resultado |
+| --- | --- | --- |
+| 162 | Puentes de media tinta, 898 px | Apenas se interrumpe el borde oscuro en el recorte. |
+| 163 | Pérdida más firme de borde, 1019 px | Recorta la franja, pero deja un claro suave que sigue leyendo como acabado uniforme. |
+| 164 | Desgaste con retorno, 1122 px | La transición aparece de cerca, no resuelve el aspecto geométrico a escala del pie. |
+
+**Decisión:** se descartan las tres y no cambian notas ni máster. No insistir en modulaciones de la misma banda. Siguiente: pasar a la lengüeta de la correa y probar por separado el cambio de plano donde se dobla, primero sin vetas ni grano.
+
 
 ### 11 dic., 18:00 Madrid · Textura y desgaste de la suela
 
