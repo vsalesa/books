@@ -23,7 +23,24 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 14:00 Madrid · Arco del dedo pequeño con apoyos fijos · 6 pruebas desde la última selección enviada (130–135).
+**Último cotejo para el SVG:** 11 dic., tanda 15:00 Madrid · Nitidez constructiva de los dedos · 14 pruebas desde la selección 128 (130–143); nueva selección 143.
+
+### 11 dic., 15:00 Madrid · Uñas, pliegues y separación sin enfoque global
+
+[Original, antes y selección 143](PIE_MICRODETALLE_SELECCION.jpg) · [Ocho variantes](PIE_MICRODETALLE_COTEJO_INTERNO.jpg). La referencia conserva diferencias entre uñas y pliegues, incluso donde hay grano. El estudio anterior tiene una uña muy clara sin superficie precisa (F1), un aro oscuro (F2), una placa demasiado plana (F3), un giro lateral esfumado (F4) y un apoyo demasiado abierto (F5). Se ensayó cada familia de marcas sobre el grafito 128, conservando silueta y calzado.
+
+| Cotejo | Cambio | Resultado |
+| --- | --- | --- |
+| 136 | Placas y bordes, 1330 px | Se distinguen algunas uñas en recorte; todavía aparecen aros. |
+| 137 | Pliegues, 296 px | Ciertos pliegues quedan dobles; no integrar. |
+| 138 | Separaciones tonales, 1413 px | Oscurece juntas sin corregir el volumen. |
+| 139 | Familias combinadas, 2605 px | Mucho trabajo local, poca mejora visible en el conjunto. |
+| 140 | Placa del segundo dedo, 269 px | Se separa la superficie del borde, pero queda tenue. |
+| 141 | Placa del tercero, 233 px | Gana luz en el plano delantero; contraste insuficiente. |
+| 142 | Ambas placas, 502 px | Mejora pequeña; se pierde parte a tamaño del pie. |
+| 143 | Placas F2 y F3 más su piel adyacente, 1341 px | Los dos bordes se distinguen mejor en el recorte y se leen en la vista del pie; falta la definición del original. |
+
+**Decisión:** conservar [capa de estudio 143](PIE_MICRODETALLE_CAPA.png), origen (896, 324), sobre 128. No modifica máster ni puntuación. Próximo: modelar la uña ancha de F1 y rehacer los pliegues que parecen rayas dobles, no endurecer contornos ni enfocar toda la imagen.
 
 ### 11 dic., 14:00 Madrid · Perfil apoyado con dos anclas
 
