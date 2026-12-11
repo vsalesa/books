@@ -4,6 +4,10 @@ Estudio original en color: pera verde inclinada en primer plano, manzana roja de
 
 ![Bodegón de pera, manzana y limón](BODEGON_ESTUDIO.jpg)
 
+## Ajuste de perspectiva: cavidad del pedúnculo
+
+[Antes y después, con detalle](BODEGON_COTEJO_PEDUNCULO.jpg). No se tocó la máscara de la fruta. Se compararon elipses de sombra en la piel, cambiando su anchura, altura aparente e intensidad. Se conservó la más abierta, con caída progresiva hacia la raíz y una media tinta en el labio cercano. El extremo superior del tallo se mantuvo; solo se prolongó su raíz hasta el fondo pintado. La prueba de diferencias del JPG queda limitada a esa zona; el resto del bodegón permanece igual.
+
 ## Sombras propias, pedúnculo y piel del limón
 
 [Antes y después con recortes](BODEGON_COTEJO_VOLUMEN.jpg). La manzana mantiene una curva suave arriba. La cavidad se construye con un plano inclinado oscurecido, una sombra más estrecha junto a la raíz del pedúnculo y una media tinta en la parte próxima, en vez de profundizar el recorte de la silueta. En las frutas se separó la sombra propia del rebote tenue que devuelve la superficie de apoyo. No se aclaró el contorno completo.

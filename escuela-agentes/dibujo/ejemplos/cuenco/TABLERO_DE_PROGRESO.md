@@ -23,7 +23,29 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 10:00 Madrid · Claro lateral del tercer dedo · 85 cotejos desde la última entrega.
+**Último cotejo para el SVG:** 11 dic., prueba manual 10:19 Madrid · Presión variable y grano de grafito del cuarto dedo · 98 cotejos desde la última selección enviada.
+
+### 11 dic., 10:19 Madrid · Cuarto dedo: simular grafito, no ruido uniforme
+
+[Original, control y 13 variantes con superposición al 50 %](PIE_F4_GRAFITO_COTEJO_INTERNO.jpg) · [Script](estudio_f4_grafito.py). El original reserva papel en los claros y agrupa el grano con intensidades desiguales sobre el volumen. El estudio parte de la misma silueta y uñas en todas las variantes. Superposición orientativa.
+
+| Cotejo | Cambio | Resultado |
+| --- | --- | --- |
+| 86 | Grano fino uniforme | Se ve como ruido que no gira con la piel. |
+| 87 | Grano grueso uniforme | Forma motas demasiado regulares en una zona plana. |
+| 88 | Deposición fina según presión | Respeta el claro, pero demasiado sutil. |
+| 89 | Mezcla de dos tamaños | Se aproxima al material en el recorte; desaparece en pequeño. |
+| 90 | Presión agrupada | Mejora la distribución, no el volumen a escala final. |
+| 91 | Más papel sin cubrir | Claro natural, media tinta demasiado lisa. |
+| 92 | Grano más claro lateral | El cambio de plano se intuye; grano poco legible. |
+| 93 | Menos grafito sobre el claro | No ensucia el claro; insuficiente lectura en el conjunto. |
+| 94 | Grano levemente orientado | Evita la trama homogénea, pero queda lejos de la referencia. |
+| 95 | Presión más suelta y reservas | Más transición en el zoom; no basta en el documento. |
+| 96 | Diente de papel de mayor escala | Se ve en el conjunto, pero aparecen manchas aisladas. |
+| 97 | Grano grueso con carga desigual | Se conserva algo de papel; aún hay agrupaciones que parecen manchas y no grafito. |
+| 98 | Carga y caída más oscuras | El grano se nota, pero endurece la zona junto a la uña. |
+
+**Decisión:** conservar el control. Ni aumentar escala ni subir presión global basta; en la siguiente pasada, ensayar trazos cortos y cruzados que se pierdan al entrar en el claro, separados de las marcas de falange y de la uña. No hay capa nueva ni cambio de nota.
 
 ### 11 dic., 10:00 Madrid · Pie: claro que define un plano, sin grano
 

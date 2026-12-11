@@ -288,17 +288,25 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment,contour_only=False):
     colors=veil(colors,(234,207,146),.09*shoulder)
     if kind=='apple':
         tx=x+10
-        ty=y-.855*ry
+        ty=y-.810*ry
         dx=X-tx
-        lane=Y-(ty+.14*dx-.004*dx*dx)
-        shelf=np.exp(-.5*((dx/30)**2+((lane+1.6)/8.1)**2))
-        inner=np.exp(-.5*((dx/18)**2+((lane-.5)/4.3)**2))
-        root=ga(tx+.6,ty+1.4,5.2,2.7)
-        colors=veil(colors,(131,107,48),.51*shelf)
-        colors=veil(colors,(94,68,31),.50*inner)
-        colors=veil(colors,(52,37,24),.56*root)
-        turn=ga(tx-12,ty+6.6,15,3.8)*(1-inner)
-        colors=veil(colors,(226,160,91),.28*turn)
+        # Foreshortened interior ellipse; shadow strengthens toward the stem.
+        # This never displaces the mask, and fades before the silhouette.
+        width,depth,amount=32,10,.70
+        hx=dx+1.6
+        hy=Y-(ty+1.1+.065*hx-.0018*hx*hx)
+        bowl=np.hypot(hx/width,hy/depth)
+        inset=smooth(.91,.995,mask)*(1-smooth(.945,.993,rr))
+        # Near wall gently reflects light. Darker far wall joins the contact at
+        # the stem, but the boundary of the recess is not outlined.
+        cavity=(1-smooth(.04,1.10,bowl))*inset
+        far=.65+.35*smooth(1.6,-4.1,hy)
+        colors=veil(colors,(97,73,43),amount*cavity*far)
+        throat=np.exp(-.5*((dx/7.9)**2+((Y-ty-.75)/2.7)**2))*inset
+        colors=veil(colors,(57,41,26),.64*throat)
+        near=np.exp(-.5*((hx/17)**2+((hy-6.3)/2.6)**2))*inset
+        near*=smooth(7,-14,hx)*(.62+.38*(1-cavity))
+        colors=veil(colors,(222,164,92),.31*near)
     marks=Image.new("L",(W,H)); pen=ImageDraw.Draw(marks)
     if control_u is not None:
         # Keep the original stroke sampling schedule. A changed neck must not
@@ -322,11 +330,14 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment,contour_only=False):
     c=c*(1-mask[...,None])+colors*mask[...,None]
     if kind in ('apple','pear'):
         # Short irregular stem with one fine lit plane; different lean per fruit.
-        tx,ty=(x+10,y-ry*.855) if kind=='apple' else (x+int(np.tan(theta)*ry),y-ry*.99)
+        tx,ty=(x+10,y-ry*.810) if kind=='apple' else (x+int(np.tan(theta)*ry),y-ry*.99)
         stem=Image.new("RGBA",(W,H));d=ImageDraw.Draw(stem)
         tips=[(tx+3,ty+3),(tx-1,ty-4),(tx+3,ty-18),(tx+6,ty-28),(tx+2,ty-29),(tx-4,ty-17),(tx-6,ty-5),(tx-3,ty+4)]
+        lift_stem=5 if kind=='apple' else 0
+        if lift_stem:
+            tips=[(sx,sy-lift_stem*np.clip((ty-sy)/22,0,1)) for sx,sy in tips]
         d.polygon(tips,fill=(81,58,40,239))
-        d.line([(tx-4,ty-4),(tx-2,ty-15),(tx+3,ty-27)],fill=(175,133,77,184),width=2)
+        d.line([(tx-4,ty-4),(tx-2,ty-15-.67*lift_stem),(tx+3,ty-27-lift_stem)],fill=(175,133,77,184),width=2)
         s=np.asarray(stem.filter(ImageFilter.GaussianBlur(.62)));alpha=s[...,3:]/255
         c=c*(1-alpha)+s[...,:3]*alpha
     return c
