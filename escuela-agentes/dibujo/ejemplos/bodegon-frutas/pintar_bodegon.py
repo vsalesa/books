@@ -413,56 +413,47 @@ def dish(c):
         angle=np.arctan2(np.sin(direction-center),np.cos(direction-center))
         return np.exp(-.5*(angle/spread)**2)
     near=smooth(-.30,.64,v0)
-    side=v((43,42,40))+np.zeros_like(c)
-    side+=(23*arc(2.0,.38)+4*arc(.18,.48)+.8*matte)[...,None]
+    # Block large, dissimilar value masses before any surface marks.
+    side=v((35,32,28))+np.zeros_like(c)
+    side+=(21*arc(2.45,.42)+5*arc(.18,.48)+1.2*matte)[...,None]
     c=c*(1-wall[...,None])+side*wall[...,None]
-    metal=v((64,67,65))+np.zeros_like(c)
-    # A quiet, wide softbox from upper left and a broad blue-grey return.
-    metal+=ga(367,599,108,38)[...,None]*v((29,27,19))
-    metal+=ga(696,632,110,24)[...,None]*v((3,8,12))
-    metal+=(.78*matte+.42*grain)[...,None]
-    # The outer lip rolls from dark below to light above; it is not a painted line.
-    hollow=np.exp(-.5*((r-.784)/.065)**2)
-    metal=veil(metal,(40,41,40),hollow*(.34+.42*near))
-    flank=smooth(.785,.850,r)*(1-smooth(.974,1.005,r))
-    metal=veil(metal,(76,77,73),flank*(.66+.22*arc(2.45,.54)))
+    mode=float(os.environ.get("BODEGON_PLANO_METAL","1.15"))
+    metal=v((59,57,51))+np.zeros_like(c)
+    def soft_patch(cx,cy,sx,sy,slope):
+        dx=X-cx
+        return np.exp(-.5*((dx/sx)**2+((Y-cy-slope*dx)/sy)**2))
+    amber=soft_patch(337,601,102,25,-.11)*(1-smooth(.94,1.005,r))
+    dull=soft_patch(529,615,114,34,.10)
+    lift=soft_patch(578,648,82,14,-.095)
+    cool=soft_patch(779,618,72,27,-.23)
+    metal+=mode*(amber[...,None]*v((49,31,9))-dull[...,None]*v((20,20,19))+
+                 lift[...,None]*v((13,16,12))+cool[...,None]*v((4,14,17)))
+    # An uneven wash, stronger in the warmer field, weaker on the cool plane.
+    wide=gaussian_filter(matte_rng.normal(size=(H,W)),(4.4,8.7))
+    wide=np.clip(wide/(wide.std()+1e-8),-2.7,2.7)
+    metal+=((2+3.1*amber+1.4*cool)*wide+1.65*matte+.42*grain)[...,None]
+    inner=np.exp(-.5*((r-.755)/.081)**2)
+    metal=veil(metal,(31,32,28),inner*(.17+.54*arc(1.46,.65)+.39*arc(.26,.41)))
+    flank=smooth(.793,.862,r)*(1-smooth(.994,1.007,r))
+    metal=veil(metal,(83,69,49),flank*(.22+.60*arc(2.8,.53)))
+    metal=veil(metal,(38,40,37),.68*flank*arc(1.29,.70))
+    metal=veil(metal,(91,101,93),.50*flank*arc(.38,.31))
+    # Layered light on the shallow curve: broad dim band, separate small
+    # streak and lip falloff. The rim does not carry one continuous highlight.
     roll=.931+.007*np.cos(direction+.6)+.012*arc(1.85,.115)-.011*arc(2.81,.10)
-    broad=np.exp(-.5*((r-roll)/.029)**2)
-    metal=veil(metal,(157,151,135),broad*(.085+.60*arc(2.33,.42)+.45*arc(1.31,.22)))
-    narrow=np.exp(-.5*((r-roll-.020)/.0105)**2)
-    metal=veil(metal,(231,222,204),narrow*(.94*arc(2.60,.14)+.73*arc(1.52,.083)))
-    # An interrupted cool reflected edge turns away into darkness at right.
-    metal=veil(metal,(111,121,119),broad*.49*arc(.32,.33))
+    roll2=.845-.019*arc(.56,.29)+.010*np.sin(3*direction)
+    def band(px,spread):
+        return np.exp(-.5*((r-px)/spread)**2)
+    breakup=np.clip(.74+.14*wide+.10*matte,.35,1)
+    metal=veil(metal,(148,137,111),band(roll,.022)*(.68*arc(2.35,.46)+.34*arc(1.31,.29))*breakup)
+    metal=veil(metal,(154,154,136),band(roll2,.024)*.85*arc(.52,.39)*breakup)
+    metal=veil(metal,(193,183,148),band(roll+.017,.008)*(.85*arc(2.52,.27)+.52*arc(1.52,.13))*breakup)
+    metal=veil(metal,(185,184,158),band(roll+.009,.010)*.67*arc(.39,.21)*breakup)
     for px,py,wx,wy,col,strength in [
       (370,654,63,8,(122,110,65),.23),
       (537,573,72,8,(109,60,46),.22),
       (692,644,79,10,(141,113,51),.21)]:
         metal=veil(metal,col,strength*ga(px,py,wx,wy)*(1-smooth(.70,.84,r)))
-    # Different patches of the same pewter surface, before scratches.
-    # Big stains have broken boundaries; smaller mottles sit inside them.
-    # None of these fields runs lengthwise as wood grain would.
-    strength=float(os.environ.get("BODEGON_PATINA","0.80"))
-    mottles=gaussian_filter(matte_rng.normal(size=(H,W)),(4.0,6.6))
-    mottles/=mottles.std()+1e-8
-    cloud=gaussian_filter(matte_rng.normal(size=(H,W)),(8.7,14.4))
-    cloud/=cloud.std()+1e-8
-    def patch(px,py,wx,wy,slope,threshold):
-        dx=X-px; dy=Y-py-slope*dx
-        mass=np.exp(-.5*((dx/wx)**2+(dy/wy)**2))
-        return smooth(threshold,threshold+.30,mass+.17*cloud+.085*mottles)
-    warm=(.90*patch(443,649,68,16,.077,.35)
-          +.72*patch(777,634,43,17,-.22,.47))*(1-smooth(.94,1.00,r))
-    cool=(.86*patch(654,655,60,8,.014,.37)
-          +.67*patch(354,608,49,21,-.19,.47))*(1-smooth(.96,1.00,r))
-    ashy=.67*patch(540,656,39,13,-.04,.46)+.41*patch(285,631,29,19,.25,.38)
-    quiet=(1-.7*narrow)*(.68+.32*(1-flank))
-    # Add hue and value together but don't erase the turning lip or the gleams.
-    metal+=strength*quiet[...,None]*(warm[...,None]*v((29,16,2))
-         +cool[...,None]*v((-13,-3,13))+ashy[...,None]*v((18,20,16)))
-    mottle_weight=np.clip(.14+.58*warm+.37*cool+.26*ashy,0,.81)
-    metal+=strength*(mottle_weight*(4.4*mottles+1.6*matte))[...,None]
-    outer=(.46*arc(1.76,.18)+.40*arc(2.85,.19)+.30*arc(.51,.21))*smooth(.91,.97,r)
-    metal=veil(metal,(69,57,44),strength*outer*np.clip(.61+.20*cloud+.10*mottles,0,1))
     # Old handling leaves small groups of scratches, softened tarnish and
     # a scuff across a bent area of the lip. Marks have direction and scale.
     stains=ga(631,660,46,10)*np.clip(.57+.17*matte,0,1)+.63*ga(311,642,27,11)

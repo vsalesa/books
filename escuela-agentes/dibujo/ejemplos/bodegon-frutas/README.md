@@ -88,3 +88,7 @@ Reproducción local (Python, NumPy, Pillow y SciPy): `python pintar_bodegon.py B
 ## Pátina cromática irregular
 
 [Antes y después](BODEGON_COTEJO_PLATO.jpg). Cotejé tres intensidades con la forma, la luz y los soportes fijos: 0,55 apenas rompía el gris; 0,80 dejaba zonas pardas, azul grisáceo y gris ceniza visibles sin perder la lectura del canto; 1,18 hacía más evidente el cambio, pero algunas zonas parecían manchas superpuestas. Elegí 0,80. La pátina varía en tamaños y se concentra en zonas, no en vetas ni en ruido uniforme.
+
+## Repintado por masas de color y valor
+
+El [plato de las fresas de Pieter Claesz (National Gallery, NG2592)](https://www.nationalgallery.org.uk/paintings/pieter-claesz-still-life-with-drinking-vessels) se revisó en recorte: cara izquierda parda, fondo mucho más oscuro, claros cortos gris oliva en la curva interior y un filo fino irregular sobre una cara exterior oscura. No toda la diferencia es desgaste: varios cambios acompañan la curvatura. Se redibujó el estudio con esa jerarquía, sin reutilizar píxeles ni invertir la luz del bodegón. Se comparó a tamaño de lectura y en recorte: se eligió una separación fuerte entre las grandes zonas frente a la variante más tímida. [Antes y después](BODEGON_COTEJO_PLATO.jpg).
