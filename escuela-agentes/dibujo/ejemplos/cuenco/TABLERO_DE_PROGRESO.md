@@ -23,7 +23,20 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 04:30 Madrid · Perfil de apoyo del tercer dedo · 48 cotejos desde la última entrega.
+**Último cotejo para el SVG:** 11 dic., tanda 05:00 Madrid · Planos de la uña de F3 · 52 cotejos desde la última entrega.
+
+**F3 · La uña debe leerse por su superficie y borde libre.** La referencia muestra un canto claro oblicuo y una caída lateral, mientras que la copia cerraba la uña con un arco oscuro. Mantengo el eje y el apoyo del dedo, y atenúo el arco anterior solo en la zona de la uña. No importo píxeles de la referencia.
+
+| Cotejo | Cambio | Resultado |
+| --- | --- | --- |
+| 49 | Plano claro sin borde (411 px) | Quita dureza, pero la forma pierde definición. |
+| 50 | Plano con canto libre y lateral más oscuro (407 px) | Se distingue el canto; el arco antiguo reaparece detrás. |
+| 51 | Canto y lateral con menor contraste (403 px) | Se integra, pero el lateral se apaga demasiado. |
+| 52 | Atenuar el tramo residual derecho y conservar el canto oblicuo (405 px) | Se lee mejor como una pequeña superficie y menos como una línea cerrada. La transición aún necesita grano y una caída lateral más natural. |
+
+[Original, pruebas, superposición al 50 % y conjunto](PIE_F3_UNA_COTEJO_INTERNO.jpg) · [Script](estudio_f3_una_planos.py) · [Capa de estudio 52](PIE_F3_UNA_CAPA.png) a colocar en **(941, 361)**, después de la plantilla 42. Máster y puntuación intactos. **Siguiente:** examinar si el tono inferior de la uña se funde con la piel en el original; no recuperar el arco oscuro al añadir grano ni retocar el resto del dedo.
+
+### Tanda anterior · Perfil de apoyo de F3
 
 **F3 · Cambiar la curva de la punta no basta para darle peso.** Con la plantilla 42 mantuve fija la uña, la luz y los dedos vecinos. En el recorte original, el tramo bajo F3 tiene una curva relativamente plana donde se apoya y el lateral se recoge. Probé tres deformaciones acotadas del perfil distal, sin pintar otra sombra.
 
