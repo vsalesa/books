@@ -16,6 +16,8 @@ Si falla una transición, revisa si sus masas estaban bien puestas antes de reto
 
 **English:** iterate independently across the whole scene: **sketch → shadow masses → gradients**. Accept each on the detail and the applied composition before advancing. Placement and contact belong to shadow masses; slope, width and edge softness belong to gradients. Reopen upstream gates when geometry or lighting placement changes.
 
+Para medir cuánto se parece una iteración a la referencia y detectar geometría de acabado, aplica la [rúbrica ponderada](RUBRICA_CORRESPONDENCIA_VISUAL.md) antes de validar cada ciclo. / To score correspondence and detect overly geometric finish, apply the [weighted rubric](RUBRICA_CORRESPONDENCIA_VISUAL.md#english-applying-the-rubric) at each gate.
+
 ## Inventario de variables en orden
 
 | ID | Variable | Qué se observa | Prueba visible |

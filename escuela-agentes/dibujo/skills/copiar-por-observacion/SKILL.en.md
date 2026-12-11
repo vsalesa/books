@@ -11,6 +11,8 @@ This is progressive scaffolding, not model training. The starting package is **a
 
 ## Start gate: finish close observation before painting
 
+When reference fidelity matters or the image looks overly geometric, apply the [weighted visual correspondence rubric](RUBRICA_CORRESPONDENCIA_VISUAL.md#english-applying-the-rubric): score 35 traits with intermediate percentages, and check silhouette and grayscale value masses before adding texture.
+
 When the primary reference cannot answer an observation question, use [web references and synthesis](WEB_REFERENCES.en.md). Assign each source a role and reconcile all observations under one camera, scale and light; do not collage source pixels.
 
 **Use previous learning from moment zero**, not as a late repair step. Before making any illustration marks, read the whole frame and make a grid and native-resolution micro-crops of critical areas. Measurement marks belong only on a separate observation sheet. Each critical area needs a reference crop and anchor, shape and perspective, light planes/halftones/shadows/support, material and grain, discrepancy from the baseline, a proposed correction, and an acceptance test both in crop and at output size. If a necessary form or relationship is still unclear, do not paint that area yet. Record non-blocking uncertainties without inventing detail.
