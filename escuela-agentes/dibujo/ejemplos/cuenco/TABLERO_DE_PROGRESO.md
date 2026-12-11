@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 12:30 Madrid · Giro de piel junto a la uña de F4 · 3 cotejos desde la última selección enviada (114–116).
+**Último cotejo para el SVG:** 11 dic., tanda 13:00 Madrid · Solape F4–F5 · 6 cotejos desde la última selección enviada (114–119).
+
+### 11 dic., 13:00 Madrid · Hueco entre el cuarto dedo y el pequeño
+
+[Tres variantes y superposición al 50 %](PIE_F4_F5_SOLAPE_COTEJO_INTERNO.jpg). En el original el hueco es estrecho y los dedos redondean hacia el apoyo; en el estudio aparece una cuña entre los dos. Se comprobó a tamaño del pie y de la escena, sin trasladar píxeles de la referencia.
+
+| Cotejo | Cambio | Resultado |
+| --- | --- | --- |
+| 117 | Oscurecer solo el contacto entre dedos | La cuña sigue abierta y la separación se endurece. |
+| 118 | Rebajar el centro de la cuña sin mover contornos | Suaviza el recorte, pero el pie sigue sin apoyar como en el original. |
+| 119 | Añadir giro lateral y recoger la sombra bajo el apoyo | La transición local mejora, pero el perfil sigue demasiado abierto en el conjunto. |
+
+**Decisión:** conservar la uña 112 y no integrar ninguna variante. Siguiente: corregir el perfil de ambos dedos y el ancho del hueco con la sombra fija. Sin cambio de puntuación ni del máster.
 
 ### 11 dic., 12:30 Madrid · Cuarto dedo: giro de piel alrededor de la placa
 
