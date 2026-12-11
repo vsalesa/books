@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 12:00 Madrid · Placa y borde libre de la uña de F4 · cotejo 113 del ciclo de estudio.
+**Último cotejo para el SVG:** 11 dic., tanda 12:30 Madrid · Giro de piel junto a la uña de F4 · 3 cotejos desde la última selección enviada (114–116).
+
+### 11 dic., 12:30 Madrid · Cuarto dedo: giro de piel alrededor de la placa
+
+[Original, control, variantes y superposición al 50 %](PIE_F4_GIRO_PIEL_COTEJO_INTERNO.jpg) · [Script](estudio_f4_giro_piel.py). Se protege la capa 112 y el contorno previo; solo se prueban transiciones de la piel circundante. El encaje de referencia es orientativo.
+
+| Cotejo | Cambio | Resultado |
+| --- | --- | --- |
+| 114 | Frente claro bajo la uña, 79 px | Repite el brillo del borde libre como una segunda raya. |
+| 115 | Luz lateral y caída bajo la punta, 183 px | Sugiere el giro en recorte; a escala del pie no separa bien la piel de la placa. |
+| 116 | Transición diagonal más larga, 195 px | Da continuidad a la luz, pero aclara el lateral sin reproducir su giro. |
+
+**Decisión:** conservar 112 sin capa ni nota. La franja junto a la placa no explica por sí sola el volumen del dedo. Para no repetir el ajuste, pasar al hueco entre el cuarto dedo y el meñique, separando el solape de la sombra de contacto.
 
 ### 11 dic., 12:00 Madrid · Uña del cuarto dedo: de contorno a superficie
 
