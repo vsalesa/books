@@ -76,3 +76,7 @@ Suavizar toda la silueta había borrado la transición característica entre hom
 3. **Conjunto.** La luz tiene la misma procedencia en todas las piezas; el resultado es una primera prueba de composición y no demuestra una calidad equivalente a la de un estudio de copia. Siguiente: comparar por separado el giro de la piel del limón y un único pliegue sin retocar toda la escena.
 
 Reproducción local (Python, NumPy, Pillow y SciPy): `python pintar_bodegon.py BODEGON_ESTUDIO.jpg`. El script no necesita conectarse a internet ni descargar las referencias para reproducir la imagen. El resultado tiene semilla fija; los bytes pueden variar con versiones de las bibliotecas.
+
+## Cotejo del plato mate
+
+[Antes, después y plato sin fruta](BODEGON_COTEJO_PLATO.jpg). Tres pasadas con geometría y contactos fijos: reducir textura direccional y oscurecer el metal, concentrar la respuesta en la curvatura del borde, y aclarar solo tramos cortos del canto. El fondo del plato tiene reflejos amplios y apagados; la cara exterior oscura separa su espesor de la mesa. La pátina tenue no sustituye al modelado. Revisado en recorte y conjunto; sigue siendo un estudio pendiente de aprobación.

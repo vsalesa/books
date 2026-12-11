@@ -402,42 +402,41 @@ def dish(c):
     crescent=contact_width*np.exp(-.5*((contact_below-2.1)/5.5)**2)
     penumbra=contact_width*np.exp(-.5*((contact_below-7.4)/10.5)**2)
     c=veil(c,(36,27,24),.48*overlap*(1-.45*mask)+.35*crescent+.21*penumbra)
-    # No longitudinal wood texture in the metal. Its sheen comes from the
-    # shape and environment reflections, modulated by a separate matte patina.
+    # Matte pewter: reflected values follow the changing surface normal.
+    # No wood field or longitudinal marks; only small isotropic patina.
     matte_rng=np.random.default_rng(14063)
-    matte=gaussian_filter(matte_rng.normal(size=(H,W)),(3.3,4.7))
+    matte=gaussian_filter(matte_rng.normal(size=(H,W)),1.9)
     matte=np.clip(matte/(matte.std()+1e-8),-2.8,2.8)
     direction=np.arctan2(v0,u)
-    side=v((57,53,49))+np.zeros_like(c)
-    side+=(36*np.exp(-.5*((u+.61)/.25)**2)+2.5*matte+.9*grain)[...,None]*.61
-    c=c*(1-wall[...,None])+side*wall[...,None]
-    metal=v((77,79,76))+np.zeros_like(c)
-    warm=ga(556,598,147,29)
-    cool=ga(710,637,162,28)
-    metal+=warm[...,None]*v((18,10,1))+cool[...,None]*v((-13,-4,9))
-    # Broad soft field from left, cooler reflected air on right. Direction
-    # follows the shallow bowl; the small fruit reflections lose their shape.
-    metal+=(30*np.exp(-.5*((u+.52)/.51)**2)-16*np.clip(v0+.22,0,1.3)+2.1*matte+.85*grain)[...,None]
-    hollow=np.exp(-.5*((r-.758)/.086)**2)
-    metal=veil(metal,(49,49,46),.57*hollow*(.95-.34*np.clip(-v0,0,1)))
-    for px,py,wx,wy,col,strength in [
-      (370,654,62,7.3,(120,110,62),.42),
-      (537,573,72,8.3,(107,58,43),.31),
-      (692,644,79,10.6,(151,119,51),.31)]:
-        metal=veil(metal,col,strength*ga(px,py,wx,wy)*smooth(.83,.71,r))
-    rim=(smooth(.794,.828,r)*(1-smooth(.974,1.009,r)))
-    metal=veil(metal,(109,107,96),rim*(.73+.24*np.clip(-u,0,1)))
-    near=np.clip(v0+.24,0,1)
-    pat=np.clip(.76+.18*np.tanh(matte)+.10*grain,.16,1.15)
     def arc(center,spread):
         angle=np.arctan2(np.sin(direction-center),np.cos(direction-center))
         return np.exp(-.5*(angle/spread)**2)
-    glints=.10+.72*arc(2.69,.33)+.45*arc(1.82,.29)+.23*arc(.42,.21)
-    # A broken lit crest and a darker return; never an equal-width bright ring.
-    rip=.952+.0027*np.sin(direction*5+.42)
-    metal=veil(metal,(217,208,186),.88*np.exp(-.5*((r-rip)/(.007+.005*glints))**2)*glints*pat)
-    metal=veil(metal,(52,50,45),.60*np.exp(-.5*((r-.870)/.025)**2)*near)
-    metal=veil(metal,(164,152,126),.37*np.exp(-.5*((r-.916)/.017)**2)*near*(.12+.66*arc(2.0,.48))*pat)
+    near=smooth(-.30,.64,v0)
+    side=v((43,42,40))+np.zeros_like(c)
+    side+=(23*arc(2.0,.38)+4*arc(.18,.48)+.8*matte)[...,None]
+    c=c*(1-wall[...,None])+side*wall[...,None]
+    metal=v((64,67,65))+np.zeros_like(c)
+    # A quiet, wide softbox from upper left and a broad blue-grey return.
+    metal+=ga(367,599,108,38)[...,None]*v((29,27,19))
+    metal+=ga(696,632,110,24)[...,None]*v((3,8,12))
+    metal+=(.78*matte+.42*grain)[...,None]
+    # The outer lip rolls from dark below to light above; it is not a painted line.
+    hollow=np.exp(-.5*((r-.784)/.065)**2)
+    metal=veil(metal,(40,41,40),hollow*(.34+.42*near))
+    flank=smooth(.785,.850,r)*(1-smooth(.974,1.005,r))
+    metal=veil(metal,(76,77,73),flank*(.66+.22*arc(2.45,.54)))
+    roll=.931+.007*np.cos(direction+.6)
+    broad=np.exp(-.5*((r-roll)/.029)**2)
+    metal=veil(metal,(157,151,135),broad*(.085+.60*arc(2.33,.42)+.45*arc(1.31,.22)))
+    narrow=np.exp(-.5*((r-roll-.020)/.0105)**2)
+    metal=veil(metal,(231,222,204),narrow*(.94*arc(2.60,.14)+.73*arc(1.52,.083)))
+    # An interrupted cool reflected edge turns away into darkness at right.
+    metal=veil(metal,(111,121,119),broad*.49*arc(.32,.33))
+    for px,py,wx,wy,col,strength in [
+      (370,654,63,8,(122,110,65),.23),
+      (537,573,72,8,(109,60,46),.22),
+      (692,644,79,10,(141,113,51),.21)]:
+        metal=veil(metal,col,strength*ga(px,py,wx,wy)*(1-smooth(.70,.84,r)))
     c=c*(1-mask[...,None])+metal*mask[...,None]
     return c, mask
 
