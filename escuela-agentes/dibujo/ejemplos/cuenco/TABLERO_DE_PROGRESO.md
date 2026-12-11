@@ -23,7 +23,22 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 17:30 Madrid · Vuelta de la punta de F3 · 15 pruebas desde la selección enviada 143 (144–158).
+**Último cotejo para el SVG:** 11 dic., tanda 18:00 Madrid · Fibra rota en la cara de la suela · 18 pruebas desde la selección enviada 143 (144–161).
+
+### 11 dic., 18:00 Madrid · Textura y desgaste de la suela
+
+[Cotejo interno 159–161 con original, control 143, superposición al 50 % y vistas de pie y conjunto](PIE_SUELA_FIBRA_COTEJO_INTERNO.jpg) · [Script](estudio_suela_fibra.py).
+
+En el original la cara de la suela no es una cinta uniforme: aparecen luces cortas junto a pequeñas roturas y zonas de desgaste que interrumpen la lectura de la banda. En esta tanda se ensayó la fibra nueva únicamente dentro de la cara. Silueta, costura y sombra de apoyo fijas; alineación del original aproximada.
+
+| Prueba | Cambio | Resultado |
+| --- | --- | --- |
+| 159 | Fibra fina, 1127 px | Casi invisible al tamaño del pie; no despega la cara de la banda lisa. |
+| 160 | Roturas y luces cortas, 1379 px | Recorte más legible, pero persiste la línea baja continua que parece una moldura. |
+| 161 | Desgaste localizado, 1362 px | Añade variación, con tendencia a mancha. No corrige la lectura a escala de la escena. |
+
+**Decisión:** se descartan las tres y no cambian notas ni máster. Siguiente: interrumpir solo la banda oscura interior con tres desgastes a distintas alturas; comprobar que no se vuelve una hilera de dientes y que la sombra de apoyo sigue estable.
+
 
 ### 11 dic., 17:30 Madrid · Continuidad de la sombra del lateral a la punta de F3
 
