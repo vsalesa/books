@@ -4,6 +4,12 @@ Estudio original en color: pera verde inclinada en primer plano, manzana roja de
 
 ![Bodegón de pera, manzana y limón](BODEGON_ESTUDIO.jpg)
 
+## Ajuste del cuello de la pera
+
+Suavizar toda la silueta había borrado la transición característica entre hombro, cuello y pedúnculo. La [lámina botánica «P. Léon Leclerc» de *Le jardin fruitier du Muséum*](https://upload.wikimedia.org/wikipedia/commons/a/ab/Le_jardin_fruiter_du_mus%C3%A9um_.._%28IA_lejardinfruiterd00deca_0%29.pdf#page=176) sirvió para separar la base redonda del estrechamiento alto. No se copiaron ni ese perfil ni sus píxeles. Sobre la pera del estudio se cotejaron tres inclinaciones: se eligió la más discreta, con asimetría distinta a cada lado. El vientre, la manzana, el limón y el entorno se mantuvieron. [Antes y después, con detalle del pedúnculo](BODEGON_COTEJO_CUELLO_PERA.jpg).
+
+**Regla de observación:** conservar la curva que describe el volumen. Introducir irregularidad localizada por cambio de inclinación, abultamiento o apoyo, no una oscilación de amplitud regular en todo el contorno.
+
 ## Revisión de siluetas y entorno
 
 - **Fruta:** se retiraron las ondulaciones rápidas del borde de la pera y la manzana. Se conserva asimetría de gran escala, la depresión del pedúnculo, la paleta y la dirección de la luz. Se cotejó contra el archivo anterior, no contra una fruta ideal.

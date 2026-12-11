@@ -154,12 +154,23 @@ for x,y,width,height,a in [(586,566,103,23,.32),(451,655,98,23,.37),(721,633,101
 def fruit(c,kind,x,y,rx,ry,angle,pigment):
     theta=np.deg2rad(angle); dx=X-x;dy=Y-y
     U=(dx*np.cos(theta)+dy*np.sin(theta))/rx; V=(dy*np.cos(theta)-dx*np.sin(theta))/ry
+    control_u = None
     # Relative width by height and independent local deviations in the silhouette.
     if kind=='apple':
         width=1.02+.048*np.tanh(-2*V)-.041*np.exp(-((V-.76)/.36)**2)
         VV=V-.215*np.exp(-((U+.025)/.23)**2)*smooth(.30,.91,-V)
     elif kind=='pear':
         width=.89+.24*np.tanh(2.06*(V+.20))+.029*np.exp(-((V+.64)/.31)**2)
+        control_u=U/width
+        control_v=V+.022*U+.015*U*U
+        # Bowl-shaped body; three distinct upper regions rather than an overall wobble:
+        # transition through a shoulder, a pinched neck, then the short cap at the stem.
+        neck=np.exp(-((V+.69)/.155)**2)*smooth(.26,.46,-V)
+        shoulder=np.exp(-((V+.37)/.19)**2)*smooth(.18,.28,-V)
+        bend, pinch_l, pinch_r, bump=.035,.076,.13,.024
+        width+=shoulder*bump*(.72+.28*np.tanh(U*5))
+        width-=neck*(pinch_l+(pinch_r-pinch_l)*smooth(-.2,.2,U))
+        U-=bend*neck
         VV=V+.022*U+.015*U*U
     else:
         width=.99-.12*np.abs(V)**1.5
@@ -232,9 +243,19 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment):
     if kind=='apple':
         colors=veil(colors,(77,48,29),.48*ga(x+9,y-ry*.755,17,5))
     marks=Image.new("L",(W,H)); pen=ImageDraw.Draw(marks)
+    if control_u is not None:
+        # Keep the original stroke sampling schedule. A changed neck must not
+        # randomly redistribute the lemon's texture or the global paper wash.
+        phase0=np.arctan2(control_v,control_u)
+        wave0=.016*np.sin(3*phase0+.8)+.0065*np.sin(2*phase0+1.2)
+        r0=np.hypot(control_u,control_v)/(1+wave0)
+        sample_mask=1-smooth(.982,1.005,r0)
+        sample_diffuse=np.clip(-.55*control_u-.54*control_v+.64*np.sqrt(np.clip(1-r0**2,0,1)),0,1)
+    else:
+        sample_mask,sample_diffuse=mask,diffuse
     for i in range(830 if kind!='lemon' else 540):
         xx=rng.integers(x-rx-12,x+rx+12); yy=rng.integers(y-ry-12,y+ry+12)
-        if mask[yy,xx] < .90 or diffuse[yy,xx] > .89: continue
+        if sample_mask[yy,xx] < .90 or sample_diffuse[yy,xx] > .89: continue
         if kind=='lemon':
             k=rng.choice([1,1,1,2]); pen.ellipse((xx,yy,xx+k,yy+1),fill=int(rng.integers(10,36)))
         else:
