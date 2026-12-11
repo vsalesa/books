@@ -21,6 +21,8 @@ Sirve para decidir qué rehacer y cuándo aceptar una capa o una composición. N
 
 ### Luz y valores / Light and values · 20 puntos
 
+Para cotejo tonal detallado, usa las [35 comprobaciones de luces, sombras y gradientes](RUBRICA_LUCES_SOMBRAS_GRADIENTES.md) en lugar de las cinco filas agregadas, sin sumar peso. / For detailed tonal review, use the [35 light checks](RUBRICA_LUCES_SOMBRAS_GRADIENTES.md#english-running-the-light-audit) instead of the aggregate rows.
+
 | ID | Peso | Variable comprobable / Check |
 | --- | ---: | --- |
 | L1 | 5 | Masas de luz, media tinta y sombra en gris / Light, halftone and shadow masses in grayscale |
