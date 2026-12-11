@@ -23,7 +23,21 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 22:00 Madrid · Giro lateral F2–F3 · 42 pruebas desde la selección enviada 143 (144–185).
+**Último cotejo para el SVG:** 11 dic., tanda 22:30 Madrid · Apoyo de la punta F2 · 45 pruebas desde la selección enviada 143 (144–188).
+
+### 11 dic., 22:30 Madrid · Sombra de contacto bajo F2
+
+[Original, control 171, tres pruebas y superposición al 50 %](PIE_F2_APOYO_PUNTA_COTEJO_INTERNO.jpg) · [Script](estudio_f2_apoyo_punta.py).
+
+**Variable dueña:** P5d, pérdida lateral y continuidad del contacto (v2, 0,40 puntos nominales; peso efectivo del microrecorte sin fijar). La referencia muestra un núcleo oscuro corto que se diluye sobre la plantilla; el control pierde esa diferencia de valor al tocarla. Criterio: se debe leer el apoyo en el pie entero sin dibujar un ribete nuevo ni cambiar el perfil. Se comparó a igual escala local; el registro del original es aproximado. Se dejó la sombra propia intacta en las tres variantes.
+
+| Prueba | Cambio | Resultado |
+| --- | --- | --- |
+| 186 | Apoyo central estrecho, 318 px | Se lee como ribete en el recorte, no como peso. |
+| 187 | Transición más ancha, 329 px | La más suave en recorte; a escala del pie no separa el núcleo del apoyo de la sombra del grupo. |
+| 188 | Foco desplazado hacia F3, 267 px | La mancha se concentra demasiado en la unión y no mejora el apoyo de la punta. |
+
+**Decisión:** tres descartes; sin cambios de nota ni de montaje. Alternar al canto de la suela: evaluar si las divisiones transversales leen como costuras o una fila uniforme y cómo cambia su visibilidad al girar el canto. No repetir el mismo aumento del contraste bajo F2.
 
 ### 11 dic., 22:00 Madrid · Giro lateral del segundo dedo
 
