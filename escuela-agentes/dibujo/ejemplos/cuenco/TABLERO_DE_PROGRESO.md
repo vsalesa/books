@@ -23,7 +23,22 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 17:00 Madrid · Giro lateral de F3 · 12 pruebas desde la selección enviada 143 (144–155).
+**Último cotejo para el SVG:** 11 dic., tanda 17:30 Madrid · Vuelta de la punta de F3 · 15 pruebas desde la selección enviada 143 (144–158).
+
+### 11 dic., 17:30 Madrid · Continuidad de la sombra del lateral a la punta de F3
+
+[Cotejo interno 156–158 con original, control 143, superposición al 50 % y vistas de pie y conjunto](PIE_F3_VUELTA_COTEJO_INTERNO.jpg) · [Script](estudio_f3_vuelta.py).
+
+Se dibujó una sola sombra envolvente desde el lateral hasta el borde distal, excluyendo uña y suela. Las comparaciones mantienen la alineación aproximada. No se aplicó enfoque ni se calcó la referencia.
+
+| Prueba | Cambio | Resultado |
+| --- | --- | --- |
+| 156 | Vuelta estrecha, 551 px | Marca el límite distal sin corregir la transición plana alrededor de la uña. |
+| 157 | Vuelta con sombra más ancha, 734 px | Se lee el giro ampliado, pero oscurece la punta sin resolver el volumen a escala del pie. |
+| 158 | Vuelta y media tinta dorsal, 901 px | La separación de planos es más suave, pero el pie no gana nitidez ni corresponde mejor al original. |
+
+**Decisión:** se descartan las tres y no cambian notas ni máster. Siguen en revisión la forma de las uñas, los pliegues, el grano, el apoyo, la correa y la suela. Para no insistir en la misma sombra de F3 sin progreso, la siguiente tanda pasa a una zona de la cara de la suela: comprobar fibra rota y desgaste sin alterar su contorno ni el contacto.
+
 
 ### 11 dic., 17:00 Madrid · Giro lateral de F3
 
