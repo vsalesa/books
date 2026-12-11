@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., prueba manual 10:36 Madrid · Microrreservas de papel en el cuarto dedo · 104 cotejos desde la última selección enviada.
+**Último cotejo para el SVG:** 11 dic., tanda 11:00 Madrid · Planos dorsales F3–F4 · 107 cotejos desde la última selección enviada.
+
+### 11 dic., 11:00 Madrid · Pie: comprobar un área más amplia antes del grano
+
+[Original, control, variantes y superposición al 50 %](PIE_PLANOS_DORSALES_COTEJO_INTERNO.jpg) · [Script](estudio_planos_dorsales.py). El original ofrece dos dorsos contiguos que giran en la misma luz, pero con sombras propias independientes. Se prueban zonas más largas de piel sin modificar las uñas ni añadir textura. El encaje de referencia es orientativo.
+
+| Cotejo | Cambio | Resultado |
+| --- | --- | --- |
+| 105 | Luz común para ambos dedos, 2501 px | Aclara la zona pero los dos volúmenes se confunden. |
+| 106 | Dos caras claras con caída suave, 2396 px | Se distingue mejor el giro a tamaño del pie sin otro ribete ni marca. |
+| 107 | Más contraste con transición escalonada, 2459 px | Da más relieve ampliado, pero aparecen franjas longitudinales demasiado marcadas. |
+
+**Retener en estudio:** [capa 106 en (939, 324)](PIE_PLANOS_DORSALES_CAPA.png), encima del control que incluye correa 64, plantilla 42 y uña 52. Recomposición exacta del candidato verificada; ningún cambio de máster ni nota. **Siguiente:** probar reservas de papel solo en la media tinta de 106; comprobar si un grano de amplitud intermedia conserva la transición sin salpicar los claros.
 
 ### 11 dic., 10:36 Madrid · Cuarto dedo: huecos de papel en una sombra de grafito
 
