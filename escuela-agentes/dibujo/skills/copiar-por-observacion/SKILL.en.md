@@ -5,6 +5,8 @@ description: "Create a new illustration from visual references, or study a refer
 
 # Observational illustration
 
+For a **new composition**, use [Object self-description](subskills/observacion/AUTODESCRIPCION.md#english-object-self-description) before the first stroke: ask what each named object really looks like, research its form and subparts, and derive painting tests.
+
 This is progressive scaffolding, not model training. The starting package is **a brief for a new scene, authorized visual references, and a pinned revision of this skill**. No previous chat or worked example is needed. Distinguish an observation study from a new illustration. Never trace, import or transfer reference pixels into the artwork. Only recreate a composition when explicitly commissioned as a study. Do not replace approved art.
 
 ## Start gate: finish close observation before painting

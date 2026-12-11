@@ -5,6 +5,8 @@ description: "Pintar una escena nueva o estudiar una referencia por observación
 
 # Ilustración por observación
 
+Para una **composición nueva**, activa la [autodescripción de objetos](subskills/observacion/AUTODESCRIPCION.md) antes del primer trazo: pregunta cómo es cada objeto nombrado, busca forma y detalle por separado y convierte cada rasgo en una prueba.
+
 [English edition](SKILL.en.md)
 
 La referencia permite leer decisiones visuales, no trasladar píxeles. La salida son **reglas comprobables y un plan de ejecución**, no una descripción genérica del estilo. Es apuntalamiento progresivo: se guarda lo que ayuda y se retira al probar una tarea nueva. No se entrenan los pesos del modelo.

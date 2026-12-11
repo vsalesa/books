@@ -7,6 +7,10 @@ description: "Analiza una referencia visual antes de dibujar: anclas, proporció
 
 Activa esta subskill antes del primer trazo, al comparar una revisión con la referencia o cuando una pieza siga «pareciendo rara» tras corregirla. Consulta los [tres ciclos de ejecución](../../BUCLE_REVISION_VISUAL.md#tres-ciclos-obligatorios-para-toda-la-escena). La salida es una ficha de observación y una prueba por diferencia, **no** un dibujo ni una lista genérica de adjetivos. Lee solo los recortes y recursos que resuelvan la pregunta actual.
 
+## Composición nueva: autodescripción antes de pintar
+
+Si te nombran un objeto, pregúntate «¿cómo es realmente?» y busca su forma, sus partes y su material al detalle antes de dibujar. Usa [Autodescripción de objetos / Object self-description](AUTODESCRIPCION.md) para convertir la búsqueda en decisiones y pruebas. Si solo estás corrigiendo una zona de una obra ya construida, abre esta ficha únicamente cuando aún no entiendas el objeto o el material.
+
 ## Secuencia obligatoria
 
 1. **Vista completa.** Identifica el foco, el encuadre, el punto de vista y un apoyo o superficie estable. Registra fuente, versión, tamaño nativo y escala de salida. Separa lo que debe conservarse de lo que solo sirve para estudiar. No deformes el original para que encaje. Si ya hay montaje, registra cómo difieren los dos encuadres.
