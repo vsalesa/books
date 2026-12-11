@@ -372,9 +372,29 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment,contour_only=False):
         colors=veil(colors,(91,50,27),np.clip(.63*edge_gain*lip_crease,0,.92))
         colors=veil(colors,(235,173,68),np.clip(.69*edge_gain*lip_front*interrupted,0,.91))
         edge_glint=plane([(-21,12),(-16,10),(-10,10),(-5,8),(-1,9),(-4,12),(-10,13),(-17,13)],.75)
-        colors=veil(colors,(248,200,101),np.clip(.70*edge_gain*edge_glint*interrupted,0,.88))
+        colors=veil(colors,(248,200,101),np.clip(.47*edge_gain*edge_glint*interrupted,0,.88))
         light_turn=plane([(-38,6),(-31,5),(-25,7),(-19,11),(-20,15),(-27,11),(-34,10)],1.45)
         colors=veil(colors,(232,161,56),np.clip(.72*edge_gain*light_turn,0,.90))
+        # Unequal colour slopes. Measure distance across the near wall, not
+        # radius from the stem. The lit side rolls down more gradually.
+        span=float(os.environ.get("BODEGON_GRADIENTE","1.20"))
+        lipline=PchipInterpolator([-43,-31,-18,-8,3,14,26,38],
+                                  [10.5,13,16,19,23,22,17,11])(np.clip(dx,-43,38))
+        dist=lipline-(Y-ty)
+        lit=smooth(29,-33,dx)
+        run=span*(5.2+9.7*lit)
+        t=np.clip(dist/run,0,1.30)
+        settle=smooth(-4,2,dist)*(1-smooth(.86,1.28,t))
+        widthfade=smooth(41,25,np.abs(dx+2))*inset
+        gold=np.clip(1-t,0,1)**1.37
+        body=smooth(.08,.47,t)*(1-smooth(.65,1.16,t))
+        deep=smooth(.58,1.03,t)
+        colors=veil(colors,(234,180,76),(.16+.48*lit)*gold*settle*widthfade)
+        colors=veil(colors,(166,113,49),(.35+.36*lit)*body*settle*widthfade)
+        colors=veil(colors,(151,147,70),(.6-.42*lit)*body*settle*widthfade)
+        colors=veil(colors,(80,44,26),.64*deep*settle*widthfade)
+        neckfade=plane([(-33,4),(-23,0),(-14,1),(-7,4),(-5,8),(-11,12),(-18,10),(-27,10)],2.8)
+        colors=veil(colors,(157,101,47),.48*neckfade)
         cavity=np.maximum(.78*far,socket)
         # Short tapered skin streaks on the near slope, not spokes on a flat
         # disk. Their bends lean independently and their roots disappear.

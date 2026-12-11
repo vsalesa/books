@@ -112,3 +112,7 @@ La referencia al óleo que aportó Víctor muestra el cambio de plano: pincelada
 ## Comprobación de profundidad por solape
 
 [Antes y después](BODEGON_COTEJO_MANZANA.jpg). Se probaron dos intensidades manteniendo los colores y la silueta. Se prolongó el tallo hacia el interior y se ocultó su tramo final detrás del labio próximo. El borde delantero pasa de un quiebre claro a la izquierda a una transición perdida a la derecha; detrás de él queda una sombra corta separada del fondo. Se conservó la pasada menos contrastada para no dibujar una línea de corte regular.
+
+## Pendiente del color hacia el fondo
+
+[Antes y después](BODEGON_COTEJO_MANZANA.jpg). Se mantuvo la geometría y el solape del tallo. La pared iluminada baja del dorado al ocre a lo largo de una transición más ancha; el lado oliva gira más rápido hacia el marrón del fondo. La variante con gradiente más largo lavaba la pared; se conservó la más corta de las dos pruebas. El resultado se lee mejor ampliado que en la escena completa, así que no se da la profundidad por resuelta.
