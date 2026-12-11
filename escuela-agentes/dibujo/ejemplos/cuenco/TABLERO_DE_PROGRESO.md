@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 01:00 Madrid · Anchura en la cima de la tira · 26 cotejos desde la última entrega.
+**Último cotejo para el SVG:** 11 dic., tanda 01:30 Madrid · Borde inferior de la tira · 29 cotejos desde la última entrega.
+
+**F7 · El borde corregido no debe dejar un segundo filo.** Sobre la prueba 26 reconstruí la curva corta bajo la cima, sin cambiar ni el tope de la tira ni los dedos. Tomé el color del cuero de la propia pintura; el original se usa solo para cotejar. La transición de la referencia baja a una sombra amplia bajo el cuero. En el montaje el resto claro a la derecha del recorte sigue haciendo que la correa parezca despegada.
+
+| Cotejo | Cambio | Resultado |
+| --- | --- | --- |
+| 27 | Curva más nítida, sin sombra (417 px) | Quita parte del dentado, pero se lee como dos bordes. |
+| 28 | Curva más suave y ligeramente más corta, sin sombra (444 px) | Reduce la dureza; la franja clara se mantiene en el giro. |
+| 29 | Curva intermedia y transición de sombra corta (670 px) | Algo más de volumen en recorte, sin corregir la franja ni el apoyo a escala del pie. |
+
+[Original, variantes, cotejo al 50 % y conjunto](PIE_CORREA_BORDE_COTEJO_INTERNO.jpg) · [Script](estudio_borde_correa.py). Ninguna variante integrada; máster y nota intactos. **Siguiente:** pasar del borde de la tira al canto delantero de la suela. Aislar el espesor aparente, el plano superior y la sombra que apoya sobre el suelo, antes de cambiar el pespunte.
+
+### Tanda anterior · Anchura en la cima
 
 **F7 · Ensanchar no es elevar todo el arco.** Aislé el tramo alto de la tira delantera y comparé tres repartos de anchura, usando solo la pintura del montaje para reconstruirlos. En el original la cara de cuero es más ancha y el borde hacia el empeine se lee con menos dentado. No cambié la segunda tira, los dedos ni la suela.
 
