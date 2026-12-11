@@ -183,7 +183,8 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment,contour_only=False):
     # Relative width by height and independent local deviations in the silhouette.
     if kind=='apple':
         width=1.02+.048*np.tanh(-2*V)-.041*np.exp(-((V-.76)/.36)**2)
-        VV=V-.215*np.exp(-((U+.025)/.23)**2)*smooth(.30,.91,-V)
+        # The stem recess is mostly a change of plane within the fruit.
+        VV=V-.078*np.exp(-((U+.015)/.39)**2)*smooth(.37,.95,-V)
     elif kind=='pear':
         width=.89+.24*np.tanh(2.06*(V+.20))+.029*np.exp(-((V+.64)/.31)**2)
         control_u=U/width
@@ -214,7 +215,11 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment,contour_only=False):
     # One shared upper-left light. A reflected halftone keeps dark surfaces from looking cut out.
     diffuse=np.clip(-.55*u-.54*vv+.64*z,0,1)
     lift=np.clip(.39*u+.29*vv+.25*z,0,1)
-    intensity=.43+.53*diffuse+.095*lift
+    # Rounding requires a shape shadow and a quieter reflected light under it.
+    terminator=1-smooth(.09,.47,diffuse)
+    bounced=lift*ga(x+.15*rx,y+.69*ry,.66*rx,.19*ry)
+    shade_strength={'apple':.062,'pear':.059,'lemon':.075}[kind]
+    intensity=.43+.53*diffuse+.082*lift-shade_strength*terminator+.102*bounced
     broad=grad_noise(4,6); mottled=grad_noise(1.6,2.4)
     # First paint colour intrinsic to the skin, before applying one shared light.
     local=np.broadcast_to(v(pigment),(H,W,3)).copy().astype(float)
@@ -244,6 +249,8 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment,contour_only=False):
     colors=local*intensity[...,None]
     colormod=v((7,3,-4))*diffuse[...,None]+v((-4,1,7))*(1-diffuse)[...,None]
     colors+=colormod
+    # Colour the reflected light separately, not as a white perimeter.
+    colors+=bounced[...,None]*v((6,3,-2))
     colors+=(2.3*broad+1.6*grain+1.6*mottled)[...,None]
     if kind=='lemon':
         # Small raised islands with a lit lip and a dark side, not black dots.
@@ -251,13 +258,13 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment,contour_only=False):
         def citrus_field(sy,sx):
             p=gaussian_filter(citrus_rng.normal(size=(H,W)),(sy,sx))
             return p/(p.std()+1e-8)
-        pits0=citrus_field(.90,1.17)
+        pits0=.72*citrus_field(1.42,1.66)+.45*citrus_field(2.48,2.77)
         pore_groups=np.clip(.75+.30*citrus_field(5,6),.2,1.36)
         relief=gaussian_filter(np.clip(pits0-.05,0,1.7),.38)
         gy,gx=np.gradient(relief)
-        rind=np.clip((.56*gx+.69*gy)*44,-15,16)*pore_groups
+        rind=np.clip((.56*gx+.69*gy)*63,-20,22)*pore_groups
         rind*=smooth(.16,.66,diffuse)*smooth(.94,.64,rr)
-        shadow_pores=6.9*np.clip(citrus_field(.55,.65)-1.12,0,1.87)*pore_groups
+        shadow_pores=8.1*np.clip(citrus_field(.78,.93)-1.16,0,1.87)*pore_groups
         colors+=(rind-shadow_pores)[...,None]*v((1,.91,.49))
     shine=ga(x-.37*rx,y-.35*ry,.22*rx,.19*ry)*diffuse
     hot=ga(x-.39*rx,y-.43*ry,.087*rx,.064*ry)*diffuse
@@ -280,7 +287,18 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment,contour_only=False):
     shoulder=np.clip(.20+diffuse,0,1)*ga(x-28,y-27,rx*.75,ry*.65)
     colors=veil(colors,(234,207,146),.09*shoulder)
     if kind=='apple':
-        colors=veil(colors,(77,48,29),.48*ga(x+9,y-ry*.755,17,5))
+        tx=x+10
+        ty=y-.855*ry
+        dx=X-tx
+        lane=Y-(ty+.14*dx-.004*dx*dx)
+        shelf=np.exp(-.5*((dx/30)**2+((lane+1.6)/8.1)**2))
+        inner=np.exp(-.5*((dx/18)**2+((lane-.5)/4.3)**2))
+        root=ga(tx+.6,ty+1.4,5.2,2.7)
+        colors=veil(colors,(131,107,48),.51*shelf)
+        colors=veil(colors,(94,68,31),.50*inner)
+        colors=veil(colors,(52,37,24),.56*root)
+        turn=ga(tx-12,ty+6.6,15,3.8)*(1-inner)
+        colors=veil(colors,(226,160,91),.28*turn)
     marks=Image.new("L",(W,H)); pen=ImageDraw.Draw(marks)
     if control_u is not None:
         # Keep the original stroke sampling schedule. A changed neck must not
@@ -304,7 +322,7 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment,contour_only=False):
     c=c*(1-mask[...,None])+colors*mask[...,None]
     if kind in ('apple','pear'):
         # Short irregular stem with one fine lit plane; different lean per fruit.
-        tx,ty=(x+10,y-ry*.75) if kind=='apple' else (x+int(np.tan(theta)*ry),y-ry*.99)
+        tx,ty=(x+10,y-ry*.855) if kind=='apple' else (x+int(np.tan(theta)*ry),y-ry*.99)
         stem=Image.new("RGBA",(W,H));d=ImageDraw.Draw(stem)
         tips=[(tx+3,ty+3),(tx-1,ty-4),(tx+3,ty-18),(tx+6,ty-28),(tx+2,ty-29),(tx-4,ty-17),(tx-6,ty-5),(tx-3,ty+4)]
         d.polygon(tips,fill=(81,58,40,239))
@@ -314,7 +332,7 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment,contour_only=False):
     return c
 FRUIT=[('apple',524,449,109,120,-3,(215,84,48)),
        ('pear',383,521,103,135,13,(184,166,68)),
-       ('lemon',686,558,118,76,-11,(229,187,57))]
+       ('lemon',697,553,124,81,-9,(229,187,57))]
 def supporting_shadow(c, anchor_x, anchor_y, half_width, contact_width):
     # A thin contact at the real foot, falling off quickly; a wider cast shadow
     # only in the shared light direction, with penumbra increasing away from contact.

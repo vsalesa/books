@@ -4,6 +4,12 @@ Estudio original en color: pera verde inclinada en primer plano, manzana roja de
 
 ![Bodegón de pera, manzana y limón](BODEGON_ESTUDIO.jpg)
 
+## Sombras propias, pedúnculo y piel del limón
+
+[Antes y después con recortes](BODEGON_COTEJO_VOLUMEN.jpg). La manzana mantiene una curva suave arriba. La cavidad se construye con un plano inclinado oscurecido, una sombra más estrecha junto a la raíz del pedúnculo y una media tinta en la parte próxima, en vez de profundizar el recorte de la silueta. En las frutas se separó la sombra propia del rebote tenue que devuelve la superficie de apoyo. No se aclaró el contorno completo.
+
+El limón gana algo de presencia sin mover el nivel de apoyo; el relieve de la piel pasa de poros finos a una mezcla de poros y abultamientos mayores. El detalle se concentra en el lado iluminado y se pierde hacia la sombra. Se comparó a tamaño del cuadro y ampliado, sin muestrear píxeles de la [obra de Zurbarán](https://www.nortonsimon.org/art/detail/F.1972.06.P/).
+
 ## Proporciones, apoyo y materiales
 
 - La manzana gana altura manteniendo la base en su sitio. El limón crece en ambos ejes: de radios 98 × 60 a 118 × 76 en el dibujo de control. Se mantiene la forma de la pera.
