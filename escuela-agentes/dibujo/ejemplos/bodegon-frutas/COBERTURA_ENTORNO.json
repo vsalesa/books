@@ -1,5 +1,5 @@
 {
-  "whole_view": "BODEGON_COTEJO_PLATO.jpg: mismo encuadre antes y después, más tres recortes equivalentes. Se validó visualmente el render sin frutas de la nueva versión.",
+  "whole_view": "BODEGON_COTEJO_PLATO.jpg: misma escala antes y después, más tres recortes.",
   "visible_regions": [
     "Pared",
     "Mesa: plano superior",
@@ -42,17 +42,17 @@
       "crop": "BODEGON_ESTUDIO.jpg, caja (x0,y0,x1,y1) (224, 472, 533, 584) a resolución nativa; comparar con el JPG del padre a la misma escala.",
       "material": "Lino; trama gira y se comprime",
       "light": "Claros sobre crestas, apoyo bajo la pera",
-      "evidence": "La sombra del plato comprime la tela visible; queda un valle oblicuo en el lado izquierdo. La transición superior todavía es demasiado suave.",
+      "evidence": "Valle oblicuo por delante del plato con una cresta que se pierde antes de tocar al otro pliegue. A resolución nativa la trama sigue parte del giro.",
       "verdict": "iterar",
-      "next": "Escoger un valle, marcar un borde firme corto y dejar perder el otro."
+      "next": "Pulir la transición junto a la sombra del plato sin suavizar todas las aristas."
     },
     "Tapete: borde y caída": {
       "crop": "BODEGON_ESTUDIO.jpg, caja (x0,y0,x1,y1) (154, 564, 647, 683) a resolución nativa; comparar con el JPG del padre a la misma escala.",
       "material": "Lino; borde tejido y dos valles de distinta anchura",
       "light": "La tela cruza el canto, cae y reduce el valor del plano",
-      "evidence": "Se leen dos caídas de distinto ancho y un quiebro sobre el canto. El centro admite más peso y variación de trama.",
+      "evidence": "Dos valles más profundos, con pendientes desiguales y quiebros en los extremos. La luz del canto de madera no se prolonga como raya sobre el tejido.",
       "verdict": "iterar",
-      "next": "Variar separación y brillo del hilo sin dibujar un patrón nuevo en toda la tela."
+      "next": "Reducir la simetría visual de los valles si distraen de las frutas."
     },
     "Manzana: hueco y piel": {
       "crop": "BODEGON_ESTUDIO.jpg, caja (x0,y0,x1,y1) (367, 170, 515, 280) a resolución nativa; comparar con el JPG del padre a la misma escala.",
@@ -80,19 +80,19 @@
     },
     "Plato: fondo y apoyos": {
       "crop": "BODEGON_ESTUDIO.jpg a escala nativa, caja (306, 405, 666, 524).",
-      "material": "Estaño mate, reflejos difusos",
-      "light": "Tres contactos dentro de la máscara del plato; penumbra hacia la derecha",
-      "evidence": "Se comprueba que los pies de las tres frutas caen en el plato, y las sombras están limitadas al receptor.",
+      "material": "Estaño oscuro sin veta de madera, pátina irregular propia",
+      "light": "Reflejos difusos con cambios de temperatura; tres contactos dentro del fondo",
+      "evidence": "Se eliminó la textura longitudinal del metal y se conserva la separación entre apoyos. A escala completa el fondo ya no se confunde con el tablón.",
       "verdict": "pasa",
-      "next": "Conservar posición; revisar rebote sobre la base de las frutas en próximo cotejo."
+      "next": "Contrastar el rebote del metal bajo las frutas sin recuperar una banda horizontal."
     },
     "Plato: ala y canto": {
       "crop": "BODEGON_ESTUDIO.jpg a escala nativa, caja (159, 475, 752, 550).",
       "material": "Ala curva de metal, canto de espesor corto",
-      "light": "Reflejo estrecho hacia la izquierda, pérdida a la derecha",
-      "evidence": "Se distingue el espesor. La elipse es todavía muy regular junto al centro.",
+      "light": "Arcos de brillo de distinta fuerza y longitud",
+      "evidence": "El canto conserva reflejos localizados al oscurecerse el resto. El tramo frontal aún se lee más regular que el resto del metal.",
       "verdict": "iterar",
-      "next": "Romper un par de tramos de brillo, no ondular toda la silueta."
+      "next": "Afinar la continuidad del reflejo frontal sin irregularizar artificialmente la silueta."
     },
     "Plato: sombra sobre tela y madera": {
       "crop": "BODEGON_ESTUDIO.jpg a escala nativa, caja (171, 507, 732, 569).",

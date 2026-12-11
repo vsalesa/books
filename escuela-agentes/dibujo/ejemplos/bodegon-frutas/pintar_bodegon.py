@@ -115,9 +115,9 @@ bg=veil(bg,(158,109,66),.48*lip)
 bg=veil(bg,(65,44,32),.34*front*np.exp(-.5*((depth_front-12)/5.2)**2))
 # Construct the tapete by its two curved borders and bends, then warp the weave.
 from scipy.interpolate import PchipInterpolator
-ys=[589,605,627,646,670,700,728,757,780,805,830]
-left=PchipInterpolator(ys,[480,443,380,348,306,275,251,249,258,246,251])(np.clip(Y,ys[0],ys[-1]))
-right=PchipInterpolator(ys,[488,552,601,628,665,696,710,713,704,697,700])(np.clip(Y,ys[0],ys[-1]))
+ys=[589,605,627,646,670,700,721,738,754,769,787,800,819,830]
+left=PchipInterpolator(ys,[480,443,380,348,306,275,250,242,248,255,270,251,237,251])(np.clip(Y,ys[0],ys[-1]))
+right=PchipInterpolator(ys,[488,552,601,628,665,696,708,713,716,704,689,692,686,679])(np.clip(Y,ys[0],ys[-1]))
 edge=np.minimum(X-left,right-X)
 C=smooth(-1.3,1.6,edge)*smooth(589,598,Y)
 cloth_base=v((215,201,171))+np.zeros_like(bg)
@@ -128,22 +128,34 @@ def top_fold(p0,slope,curve,y0,width,length,amplitude,offset):
     v=Y-y0; t=X-(p0+slope*v+curve*v*v)
     env=np.exp(-.5*((v/length)**2))
     return amplitude*env*(np.exp(-.5*(t/width)**2)-.90*np.exp(-.5*((t-offset)/(width*.62))**2))
-top_tone=(top_fold(371,-.42,.0004,700,25,48,31,26)
-          +top_fold(545,-.82,.0008,724,31,89,21,34)
-          +top_fold(665,.49,-.0017,735,19,53,24,20))
-second_y=Y-(682+.45*(X-400)+.0018*(X-400)**2)
-top_tone+=ga(449,706,90,51)*(14*np.exp(-.5*((second_y+6)/7.6)**2)-27*np.exp(-.5*((second_y-5)/10.2)**2))
+top_tone=(top_fold(371,-.42,.0004,700,23,48,30,22)
+          +top_fold(548,-.81,.0011,724,25,74,25,23)
+          +top_fold(661,.40,-.0017,735,18,53,28,21))
+# Oblique crest rises from under the platter. Its near slope is broader than
+# the far face; the valley breaks before reaching the other folds.
+second_y=Y-(691+.34*(X-414)+.0018*(X-414)**2)
+across=ga(415,722,116,55)*smooth(2,32,edge)
+top_tone+=across*(28*np.exp(-.5*((second_y+8)/8.6)**2)
+                  -48*np.exp(-.5*((second_y-4.1)/9.3)**2))
+fork=Y-(731-.28*(X-510)-.0024*(X-510)**2)
+top_tone+=ga(481,740,52,36)*smooth(4,17,edge)*(17*np.exp(-.5*((fork+4)/3.2)**2)
+                                               -29*np.exp(-.5*((fork-5)/6.7)**2))
 fall=depth_front
-turned=smooth(-6,7,fall)
-u1=X-(389+.38*fall-.0018*fall*fall)
-u2=X-(609-.34*fall+.0012*fall*fall)
-drape_tone=(-25+36*ga(331,788,44,106)-33*np.exp(-.5*((u1/23)**2))*smooth(1,16,fall)
-           +31*ga(518,785,52,93)-37*np.exp(-.5*((u2/19)**2))*smooth(4,28,fall)+12*ga(675,801,31,86))
-# A fold pinches into the fabric where its own mass crosses the edge.
-drape_tone-=11*ga(619,771,24,17)*smooth(0,7,fall)
-fold=1.36*top_tone*(1-turned)+1.43*drape_tone*turned
-crease=20*np.exp(-.5*((fall+1.2)/3.3)**2)-22*np.exp(-.5*((fall-7)/4.7)**2)
-crease*=smooth(7,28,edge)*(.55+.45*ga(536,754,128,45))
+turned=smooth(-7,10,fall)
+u1=X-(377+.51*fall-.0018*fall*fall)
+u2=X-(618-.42*fall+.0017*fall*fall)
+left_valley=np.exp(-.5*(u1/np.where(u1<0,8.5,26.5))**2)*smooth(-6,13,fall)
+right_valley=np.exp(-.5*(u2/np.where(u2<0,22.,8.5))**2)*smooth(-1,23,fall)
+u3=X-(502-.21*fall+.0026*fall*fall)
+centre_ridge=np.exp(-.5*(u3/np.where(u3<0,32.,15.))**2)*smooth(8,41,fall)
+drape_tone=(-31+34*ga(322,793,39,106)-54*left_valley
+           +30*ga(487,786,68,93)+16*centre_ridge-50*right_valley+12*ga(675,801,33,86))
+drape_tone-=15*ga(619,773,24,16)*smooth(0,7,fall)
+fold=1.30*top_tone*(1-turned)+1.08*drape_tone*turned
+crease=21*np.exp(-.5*((fall+1.6)/3.8)**2)-22*np.exp(-.5*((fall-8)/5.8)**2)
+# The lit line breaks where the folds turn. A continuous roll would look molded.
+fall_breaks=(1-.81*ga(390,759,27,19))*(1-.79*ga(615,763,26,20))
+crease*=smooth(7,28,edge)*fall_breaks
 cloth_base+=(fold+crease+1.35*grain+1.9*linen_noise)[...,None]
 # Cloth on the wood: short dark contact plus a softer shadow in the light direction.
 cast=np.roll(gaussian_filter(C,5),(5,9),axis=(0,1))
@@ -390,29 +402,42 @@ def dish(c):
     crescent=contact_width*np.exp(-.5*((contact_below-2.1)/5.5)**2)
     penumbra=contact_width*np.exp(-.5*((contact_below-7.4)/10.5)**2)
     c=veil(c,(36,27,24),.48*overlap*(1-.45*mask)+.35*crescent+.21*penumbra)
-    side=v((77,68,61))+np.zeros_like(c)
-    side+=(29*np.exp(-.5*((u+.56)/.29)**2)+3.1*grain)[...,None]*.63
+    # No longitudinal wood texture in the metal. Its sheen comes from the
+    # shape and environment reflections, modulated by a separate matte patina.
+    matte_rng=np.random.default_rng(14063)
+    matte=gaussian_filter(matte_rng.normal(size=(H,W)),(3.3,4.7))
+    matte=np.clip(matte/(matte.std()+1e-8),-2.8,2.8)
+    direction=np.arctan2(v0,u)
+    side=v((57,53,49))+np.zeros_like(c)
+    side+=(36*np.exp(-.5*((u+.61)/.25)**2)+2.5*matte+.9*grain)[...,None]*.61
     c=c*(1-wall[...,None])+side*wall[...,None]
-    # Bowl, shallow curved well, then a raised rim. Light is broad in the
-    # basin and breaks into shorter highlights toward the left of the rim.
-    metal=v((120,118,108))+np.zeros_like(c)
-    warm=ga(552,598,160,29)
-    cool=ga(715,634,136,35)
-    metal+=warm[...,None]*v((22,12,0))+cool[...,None]*v((-19,-6,5))
-    metal+=(23*np.exp(-.5*((u+.46)/.51)**2)-18*np.clip(v0+.22,0,1.3)
-            +2.6*wood_fine+1.6*grain)[...,None]
-    hollow=np.exp(-.5*((r-.743)/.068)**2)
-    metal=veil(metal,(71,64,61),.56*hollow*(.95-.29*np.clip(-v0,0,1)))
-    slant=Y-(622+.045*(X-535))
-    spill=np.exp(-.5*((slant-7)/9.3)**2)*(.77+.23*wood_noise)
-    metal=veil(metal,(176,153,110),.26*spill*ga(427,636,156,62)*smooth(.82,.61,r))
-    rim=(smooth(.794,.828,r)*(1-smooth(.973,1.009,r)))
-    metal=veil(metal,(149,144,128),rim*(.76+.18*np.clip(-u,0,1)))
+    metal=v((77,79,76))+np.zeros_like(c)
+    warm=ga(556,598,147,29)
+    cool=ga(710,637,162,28)
+    metal+=warm[...,None]*v((18,10,1))+cool[...,None]*v((-13,-4,9))
+    # Broad soft field from left, cooler reflected air on right. Direction
+    # follows the shallow bowl; the small fruit reflections lose their shape.
+    metal+=(30*np.exp(-.5*((u+.52)/.51)**2)-16*np.clip(v0+.22,0,1.3)+2.1*matte+.85*grain)[...,None]
+    hollow=np.exp(-.5*((r-.758)/.086)**2)
+    metal=veil(metal,(49,49,46),.57*hollow*(.95-.34*np.clip(-v0,0,1)))
+    for px,py,wx,wy,col,strength in [
+      (370,654,62,7.3,(120,110,62),.42),
+      (537,573,72,8.3,(107,58,43),.31),
+      (692,644,79,10.6,(151,119,51),.31)]:
+        metal=veil(metal,col,strength*ga(px,py,wx,wy)*smooth(.83,.71,r))
+    rim=(smooth(.794,.828,r)*(1-smooth(.974,1.009,r)))
+    metal=veil(metal,(109,107,96),rim*(.73+.24*np.clip(-u,0,1)))
     near=np.clip(v0+.24,0,1)
-    pat=np.clip(.76+.18*np.tanh(wood_noise)+.13*grain,.16,1.17)
-    metal=veil(metal,(225,212,182),.72*np.exp(-.5*((r-.954)/.010)**2)*(.25+.75*np.clip(-u+.47,0,1))*pat)
-    metal=veil(metal,(65,62,54),.52*np.exp(-.5*((r-.876)/.025)**2)*near)
-    metal=veil(metal,(198,177,142),.48*np.exp(-.5*((r-.901)/.015)**2)*near*(.44+.56*np.clip(-u+.72,0,1))*pat)
+    pat=np.clip(.76+.18*np.tanh(matte)+.10*grain,.16,1.15)
+    def arc(center,spread):
+        angle=np.arctan2(np.sin(direction-center),np.cos(direction-center))
+        return np.exp(-.5*(angle/spread)**2)
+    glints=.10+.72*arc(2.69,.33)+.45*arc(1.82,.29)+.23*arc(.42,.21)
+    # A broken lit crest and a darker return; never an equal-width bright ring.
+    rip=.952+.0027*np.sin(direction*5+.42)
+    metal=veil(metal,(217,208,186),.88*np.exp(-.5*((r-rip)/(.007+.005*glints))**2)*glints*pat)
+    metal=veil(metal,(52,50,45),.60*np.exp(-.5*((r-.870)/.025)**2)*near)
+    metal=veil(metal,(164,152,126),.37*np.exp(-.5*((r-.916)/.017)**2)*near*(.12+.66*arc(2.0,.48))*pat)
     c=c*(1-mask[...,None])+metal*mask[...,None]
     return c, mask
 

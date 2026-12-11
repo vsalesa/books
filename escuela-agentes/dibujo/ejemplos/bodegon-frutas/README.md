@@ -4,6 +4,12 @@ Estudio original en color: pera verde inclinada en primer plano, manzana roja de
 
 ![Bodegón de pera, manzana y limón](BODEGON_ESTUDIO.jpg)
 
+## Pliegues más profundos y estaño mate sin veta
+
+[Comparación y tres recortes](BODEGON_COTEJO_PLATO.jpg). El lino tiene valles más oscuros y desiguales, una cresta oblicua bajo el plato y bordes que salen o se recogen al girar. Se interrumpió la luz del canto de la mesa bajo los valles en vez de seguirla con un trazo continuo. En el plato se retiró la textura lineal que recordaba a madera pintada. Se oscureció la base y se usó pátina independiente, con reflejos difusos del entorno y destellos más cortos en el canto.
+
+Se repitió el [control de cobertura de once regiones](COBERTURA_ENTORNO.json), con revisión visual en el tamaño del cuadro y en recorte. El contacto de las tres frutas sigue dentro del mismo plato; su posición no cambia. El reflejo frontal queda menos uniforme, aunque todavía admite una variación más natural.
+
 ## Plato de estaño, madera oscura y pliegues
 
 [Antes y después con tres recortes](BODEGON_COTEJO_PLATO.jpg). El plato es un estudio de metal mate: cuerpo, fondo, ala y canto separados. La sombra corta de cada fruta cae sobre el metal; debajo del plato hay otro contacto y una penumbra que alcanzan la tela y la madera. El script comprueba que los tres puntos de apoyo queden dentro del plato. Se tomaron referencias del [plato de estaño de Pieter Claesz](https://www.nortonsimon.org/art/detail/F.1972.39.P/) y de la [mesa de madera y la bandeja de Zurbarán](https://musee.louvre.fr/en/what-s-on/exhibitions/zurbaran/selected-artworks/silent-lives), sin importar sus píxeles ni su composición.
