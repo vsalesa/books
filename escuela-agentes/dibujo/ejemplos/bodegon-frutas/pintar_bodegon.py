@@ -1,7 +1,7 @@
 """Original still-life study. Draws procedural shapes and marks, no source pixels."""
 from PIL import Image, ImageDraw, ImageFilter
 import numpy as np
-from scipy.ndimage import gaussian_filter
+from scipy.ndimage import gaussian_filter, map_coordinates
 import os
 import sys
 SOLO_ENTORNO = os.getenv("BODEGON_SOLO_ENTORNO") == "1"
@@ -248,10 +248,27 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment,contour_only=False):
         def turn_at(k):
             return np.arctan2(np.sin(phi-k),np.cos(phi-k))
         wave+=.125*np.exp(-.5*(turn_at(2.94)/.131)**2)+.038*np.exp(-.5*(turn_at(3.02)/.31)**2)
-        wave+=.045*np.exp(-.5*(turn_at(-.07)/.23)**2)
+        # Distinct shoulder into the stalk: asymmetric take-in on the
+        # two sides, followed by a low blunt resting collar.
+        stemang=-.064
+        heading=turn_at(stemang)
+        wave+=.056*np.exp(-.5*(heading/.149)**2)+.016*np.exp(-.5*(heading/.075)**2)
+        wave-=.046*np.exp(-.5*(turn_at(stemang-.29)/.167)**2)
+        wave-=.031*np.exp(-.5*(turn_at(stemang+.33)/.177)**2)
         wave-=.031*np.exp(-.5*(turn_at(2.64)/.16)**2)
     rr=rho/(1+wave)
     mask=1-smooth(.982,1.005,rr)
+    if kind=='lemon':
+        # The terminal cut is the seam beneath the stalk. Clip the few
+        # remaining rind pixels behind it along a tangent in the view.
+        oy,ox=np.where(mask>.82)
+        tipx=float(ox.max())
+        cent=float(np.median(oy[ox>=tipx-2]))
+        # Smoothly roll both sides into the terminal point. A hard slice at
+        # the end would leave vertical shoulders or a visible step.
+        dy0=Y-cent
+        backoff=5.4*(1-np.exp(-.5*(dy0/5.5)**2))*np.exp(-.5*((X-tipx)/11.)**2)
+        mask=map_coordinates(mask,[Y,X+backoff],order=1,mode="nearest")
     if contour_only:
         return mask
     z=np.sqrt(np.clip(1-rr**2,0,1))
@@ -356,14 +373,16 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment,contour_only=False):
         ax,ay=lemon_attachment(mask)
         inward=-.974*(X-ax)+.227*(Y-ay)
         across=.227*(X-ax)+.974*(Y-ay)
-        step=float(LIMON_TALLO)*smooth(.9,3.8,inward)*(1-smooth(8,15,inward))*smooth(.88,.995,mask)
+        step=float(LIMON_TALLO)*smooth(-.1,2.4,inward)*(1-smooth(7.5,17.1,inward))*smooth(.88,.995,mask)
+        # Short alternating ridges and clefts around the green stalk collar.
+        # Each line dies on the shoulder; they are not spokes across the skin.
         for turn,curve,half,band_color,strength in [
-         (-.37,-.0012,1.93,(126,115,40),.61),(-.21,-.0014,1.40,(222,197,72),.58),
-         (.018,.0008,1.16,(116,100,37),.57),(.15,.0018,1.85,(210,167,61),.65),
-         (.40,.0016,1.53,(139,117,43),.48),
+         (-.52,-.0031,.93,(146,143,66),.53),(-.32,-.0027,.78,(224,184,81),.69),
+         (-.107,.0014,.80,(116,103,39),.52),(.106,.0020,.93,(200,164,64),.66),
+         (.363,.0046,1.08,(138,125,49),.51),
         ]:
-            delta=across-turn*.72*inward-curve*inward*inward
-            colors=veil(colors,band_color,strength*.70*step*np.exp(-.5*(delta/(half*.73))**2))
+            delta=across-turn*inward-curve*inward*inward
+            colors=veil(colors,band_color,strength*.87*step*np.exp(-.5*(delta/half)**2))
         # Distinguish the opposite, blossom end from the stalk attachment.
         near_x=pp_x.min()
         bx=float(near_x+6)
@@ -678,25 +697,30 @@ def supporting_shadow(c, anchor_x, anchor_y, half_width, contact_width, receiver
 def lemon_attachment(mask):
     yy,xx=np.where(mask>.82)
     xmax=xx.max()
-    return float(xmax+.35),float(np.median(yy[xx>=xmax-1]))
+    return float(xmax+.45),float(np.median(yy[xx==xmax]))
 
 def lemon_sprig(c,ax,ay):
-    # A short exposed stalk, no leaves and no vestigial petioles.
-    # It starts inside the rind and exits at the end of the long axis.
-    c=veil(c,(108,102,43),.23*ga(ax-1,ay,2.4,2.2))
-    c=veil(c,(86,78,32),.51*ga(ax,ay,1.3,1.55))
+    # Visible stalk section with a broad basal collar. Upper surface is
+    # olive in light, lower edge stays inside the short contact shadow.
+    c=veil(c,(131,143,54),.46*ga(ax-.8,ay,4.1,3.8))
+    c=veil(c,(81,88,36),.59*ga(ax+.1,ay+.70,2.0,2.9))
     sx,sy=int(ax)-8,int(ay)-15
     w,h=39,29
     out=Image.new("RGBA",(w*4,h*4))
     d=ImageDraw.Draw(out)
     def xy(pt):
         return ((pt[0]+ax-sx)*4,(pt[1]+ay-sy)*4)
-    d.line([xy(p) for p in [(-1,.35),(2.6,-.6),(5.4,-1.9),(8,-3.0)]],
-           fill=(72,77,32,255),width=11,joint="curve")
-    d.line([xy(p) for p in [(.4,-.8),(2.8,-1.7),(5.7,-2.9),(7.7,-3.9)]],
-           fill=(129,126,56,228),width=4,joint="curve")
-    d.polygon([xy(p) for p in [(7,-3.8),(8.5,-4.5),(9.4,-3.25),(8.0,-2.25)]],
-              fill=(212,198,135,253))
+    d.polygon([xy(p) for p in [(-2.2,-4.1),(.1,-4.4),(2.6,-4.4),(6.0,-5.7),
+        (9.1,-5.4),(10.7,-2.8),(9.5,-.4),(6.2,.3),(2.8,3.8),(-1.6,4.0)]],fill=(79,94,38,255))
+    d.polygon([xy(p) for p in [(-.9,-2.7),(1,-3.3),(5.8,-5.1),(8.2,-4.9),
+        (8.5,-3.8),(3.1,-1.7),(-1.4,-1.0)]],fill=(139,148,65,224))
+    # Slightly flared collar covers the fruit/stalk seam in small lobes.
+    d.polygon([xy(p) for p in [(-3.3,-1.7),(-1.6,-2.8),(.2,-2.2),(1.2,-3.3),(2.3,-2.1),
+       (2.1,.8),(1.0,2.1),(-.5,2.3),(-1.6,1.5),(-3.8,1.4)]],fill=(90,112,44,246))
+    d.line([xy(p) for p in [(-2.2,-1.9),(-.9,-2.2),(.8,-1.8)]],fill=(153,153,67,211),width=3)
+    d.polygon([xy(p) for p in [(7.6,-5.2),(9.1,-5.4),(10.6,-3.0),(9.5,-.5),(8.2,-1),(7.7,-3.0)]],
+           fill=(216,205,149,247))
+    d.line([xy(p) for p in [(-.8,1.7),(3.1,1.0),(8.8,-.4)]],fill=(55,67,26,202),width=3)
     patch=np.asarray(out.resize((w,h),Image.Resampling.LANCZOS).filter(ImageFilter.GaussianBlur(.31)),dtype=float)
     a=patch[...,3:]/255
     c[sy:sy+h,sx:sx+w]=c[sy:sy+h,sx:sx+w]*(1-a)+patch[...,:3]*a

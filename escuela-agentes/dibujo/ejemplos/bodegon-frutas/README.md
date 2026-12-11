@@ -148,3 +148,11 @@ La referencia al óleo que aportó Víctor muestra el cambio de plano: pincelada
 ## Tallo al ras de la punta
 
 [Cotejo anterior/actual](BODEGON_COTEJO_PIEL_FRUTA.jpg). Se comparó un corte al ras del contorno con la alternativa sin tallo ni franjas. Se conservó el corte al ras: las marcas de unión se limitan a los primeros 15 píxeles desde el extremo y dejan de avanzar hacia el centro de la fruta. Se acortó el tallo y se mantuvo el pequeño claro en el corte. La alternativa sin tallo se puede reproducir con `BODEGON_LIMON_TALLO=0 python pintar_bodegon.py`.
+
+## Estrechamiento del hombro y anclaje del tallo
+
+[Antes y después](BODEGON_COTEJO_PIEL_FRUTA.jpg). Tras cotejar la referencia aportada por Víctor, se conservaron dos ideas: el hombro se estrecha de forma desigual hasta el tallo y la unión tiene pequeñas franjas que terminan en su base. El tallo parte ahora del vértice del estrechamiento proyectado, no de la tripa: se ensanchó, se añadió un collar verde lobulado y se conservó el corte claro. Las franjas siguen el giro en los últimos 17 píxeles. Sin hojas ni cambios en el apoyo del fruto.
+
+## Cotejo de la unión al final del estrechamiento
+
+[Comparación en recorte y conjunto](BODEGON_COTEJO_PIEL_FRUTA.jpg). En la ilustración aportada, las dos caras del hombro convergen directamente en el cuello verde; al lado exterior del cuello se ve fondo, no otra porción de piel. Se rechazó el recorte recto porque creaba un escalón. Se eligió una transición suave de ambas caras hacia el punto de unión, con un cuello más ancho que cubre la costura, franjas cortas y el corte pálido. No se incorporaron hojas ni píxeles de la referencia.
