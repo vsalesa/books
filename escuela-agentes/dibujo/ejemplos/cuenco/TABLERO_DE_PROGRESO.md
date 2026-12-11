@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 13:30 Madrid · Apoyo lateral del dedo pequeño con grafito 128 · 3 pruebas desde la última selección enviada (130–132).
+**Último cotejo para el SVG:** 11 dic., tanda 14:00 Madrid · Arco del dedo pequeño con apoyos fijos · 6 pruebas desde la última selección enviada (130–135).
+
+### 11 dic., 14:00 Madrid · Perfil apoyado con dos anclas
+
+[Cotejo interno y superposición al 50 %](PIE_F5_ARCO_COTEJO_INTERNO.jpg). La nueva prueba fijó los extremos de la curva inferior y cambió solo su tramo intermedio. El área debajo de y=399 (puntadas y suela) quedó intacta. La superposición es visual; no equivale a una correspondencia geométrica exacta.
+
+| Cotejo | Cambio | Resultado |
+| --- | --- | --- |
+| 133 | Arco cercano al control, 228 px | Apenas se lee fuera del recorte. |
+| 134 | Arco con descenso más largo, 252 px | Cierra parte de la cuña, pero la punta aún no gira como la referencia. |
+| 135 | Arco anterior más oclusión corta, 259 px | Añade contraste en la unión sin mejorar la lectura del pie entero. |
+
+**Decisión:** conservar el estudio 128; no añadir una capa de perfil. El descenso no ha sido suficiente en dos tandas. Siguiente: dar prioridad al plano interior de la suela y su grano, sin mover contorno o puntadas, antes de volver a este hueco.
 
 ### 11 dic., 13:30 Madrid · Giro y descenso del dedo pequeño
 
