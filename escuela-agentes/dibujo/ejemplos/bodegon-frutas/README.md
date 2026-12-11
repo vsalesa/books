@@ -104,3 +104,7 @@ El [plato de las fresas de Pieter Claesz (National Gallery, NG2592)](https://www
 ## Cavidad del pedúnculo a partir del ejemplo de Víctor
 
 La referencia al óleo que aportó Víctor muestra el cambio de plano: pinceladas amarillas interrumpidas en el hombro y la pared iluminada; sombra cálida y muy corta en el fondo, bajo el tallo. Se ensayó la intensidad del fondo y luego se separaron pequeños planos claros en el labio anterior sin trazar un aro. Las vetas convergentes quedaron subordinadas al relieve. Se conservó la silueta y no se reutilizaron píxeles de la referencia. [Cotejo anterior/actual](BODEGON_COTEJO_MANZANA.jpg).
+
+## Cavidad asimétrica y perspectiva
+
+[Antes y después](BODEGON_COTEJO_MANZANA.jpg). Se sustituyó la base elíptica por seis zonas de contornos distintos: hombro ocre, pared corta en sombra cálida, giro oliva, pared izquierda dorada, labio frontal claro y encaje oscuro del tallo. La boca tiene menos altura detrás del tallo y más caída hacia el observador. Se eligió el contraste moderado de las dos pruebas: el más oscuro volvía a leerse como una mancha negra. Forma exterior y resto de la escena sin cambios.

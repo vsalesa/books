@@ -329,41 +329,40 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment,contour_only=False):
         # This never displaces the mask, and fades before the silhouette.
         # Wide, recessed shoulder and separate dark root. Tilt the oval with
         # the viewed plane, and keep the near lip brighter than the deep wall.
-        # Three planes in the recess: a broken warm shoulder, an angled inner
-        # wall and a deep socket. Move colour across value planes without
-        # drawing an oval around the stem or changing the silhouette.
+        # Foreshortened asymmetric cross-section. The far wall is steep and
+        # short; the near lip spreads out to the viewer. Keep distinct hue
+        # families in each plane instead of tinting a symmetric oval.
         hx=dx+1.6
         hy=Y-(ty+4.4+.047*hx-.00155*hx*hx)
-        bowl=np.hypot(hx/61,hy/25)
         inset=smooth(.91,.995,mask)*(1-smooth(.957,.994,rr))
         cavity_strength=float(os.environ.get("BODEGON_CAVIDAD","1.0"))
-        inner=np.hypot(hx/41,(hy+2.3)/17.4)
-        angles=np.arctan2(hy/22,hx/54)
-        irregular=np.clip(.74+.12*cloud+.085*broad+.13*np.sin(3*angles+.7)+.09*np.cos(5*angles-.25),.25,1.10)
-        rim=smooth(.28,.65,bowl)*(1-smooth(.91,1.34,bowl))*inset
-        rim*=irregular*(.69+.31*smooth(22,-30,hx))
-        red_broken=(.51+.44*np.clip(.61+.23*mottled,0,1))*rim
-        colors=veil(colors,(230,172,78),np.clip(.67*cavity_strength*red_broken,0,.81))
-        # One wedge of light runs down the facing wall next to the stem; the
-        # wall opposite is quieter and warmer, and both darken into the socket.
-        wedge=np.exp(-.5*(((hx+14+.44*hy)/14)**2+((hy-1)/14)**2))
-        wedge*=smooth(.20,.46,inner)*(1-smooth(.77,1.18,inner))*inset*irregular
-        colors=veil(colors,(241,185,88),np.clip(.72*cavity_strength*wedge,0,.80))
-        # Unequal light-colour strokes describe the near lip, rather than a
-        # ring or uniform blur. They stay underneath the socket shade.
-        facets=np.zeros_like(hx,dtype=float)
-        for cx,cy,sx,sy,rot,k in [(-27,8,7.0,2.1,-.28,.55),(-18,10,5.6,2.8,-.52,.83),
-                                 (-8,14,7.7,1.9,.19,.70),(4,16,5.4,1.8,-.22,.44),
-                                 (13,13,4.7,2.0,-.55,.47),(22,7,5.2,2.8,-.66,.35)]:
-            px=hx-cx; py=hy-cy
-            x0=px*np.cos(rot)+py*np.sin(rot);y0=py*np.cos(rot)-px*np.sin(rot)
-            facets=np.maximum(facets,k*np.exp(-.5*((x0/sx)**2+(y0/sy)**2)))
-        scumble=np.clip(.76+.16*mottled+.11*broad,.30,1)
-        colors=veil(colors,(246,196,104),np.clip(.77*facets*inset*scumble,0,.68))
-        other=np.exp(-.5*(((hx-15+.30*hy)/20)**2+((hy+1)/11)**2))*inset
-        colors=veil(colors,(166,113,49),.22*other)
-        cavity=(1-smooth(.05,.79,inner))*inset
-        colors=veil(colors,(77,48,26),np.clip(.80*cavity_strength*cavity,0,.93))
+        def plane(points,blur):
+            m=Image.new("L",(W,H)); d=ImageDraw.Draw(m)
+            d.polygon([(tx+px,ty+py) for px,py in points],fill=255)
+            return np.asarray(m.filter(ImageFilter.GaussianBlur(blur)))/255*inset
+        interrupted=np.clip(.76+.18*broad+.13*mottled,.35,1.10)
+        # Shared upper-left illumination: darker upper-right inner wall,
+        # ochre-yellow inner wall on the left, broken warm lower rim.
+        shoulder=plane([(-57,9),(-42,-6),(-25,-8),(-12,-12),(6,-12),(23,-7),(39,-4),
+                        (52,9),(43,16),(32,22),(11,30),(-8,26),(-26,22),(-45,16)],7.4)
+        colors=veil(colors,(215,145,54),.45*shoulder*interrupted)
+        far=plane([(-38,-2),(-19,-8),(-4,-7),(12,-4),(29,-6),(38,0),(30,12),
+                   (16,20),(4,16),(-9,18),(-21,16),(-31,11)],3.3)
+        colors=veil(colors,(113,64,33),np.clip(.77*cavity_strength*far,0,.93))
+        olive=plane([(10,-3),(22,-4),(36,0),(37,6),(26,16),(16,19),(10,13),(10,7)],2.9)
+        colors=veil(colors,(148,135,58),.56*olive*interrupted)
+        left=plane([(-45,3),(-35,-3),(-25,-3),(-18,1),(-22,8),(-13,15),(-4,16),(-2,20),
+                    (-17,20),(-26,15),(-38,11)],2.6)
+        colors=veil(colors,(235,174,51),np.clip(.78*cavity_strength*left*interrupted,0,.90))
+        near=plane([(-33,13),(-21,14),(-12,19),(-3,19),(2,23),(14,20),(22,18),(33,11),
+                    (38,13),(34,21),(23,25),(12,27),(-1,28),(-15,25),(-25,22)],2.4)
+        colors=veil(colors,(248,193,78),np.clip(.73*cavity_strength*near*interrupted,0,.83))
+        cold_return=plane([(12,21),(21,19),(32,14),(33,18),(26,22),(18,25)],2.5)
+        colors=veil(colors,(191,162,94),.51*cold_return)
+        socket=plane([(-14,1),(-8,-2),(0,-2),(10,2),(17,6),(13,12),(7,16),(-2,15),
+                      (-8,13),(-15,10),(-13,6)],2.35)
+        colors=veil(colors,(66,42,24),np.clip(.91*cavity_strength*socket,0,.97))
+        cavity=np.maximum(.78*far,socket)
         # Short tapered skin streaks on the near slope, not spokes on a flat
         # disk. Their bends lean independently and their roots disappear.
         stripe_amount=float(os.environ.get("BODEGON_MANZANA_VETAS","0.73"))
@@ -386,9 +385,6 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment,contour_only=False):
             colors=veil(colors,tone,np.clip(stripe_amount*dark*path*(.83+.14*np.tanh(cloud)),0,.74))
         throat=np.exp(-.5*((dx/9.3)**2+((Y-ty-.75)/3.3)**2))*inset
         colors=veil(colors,(48,35,23),.68*throat)
-        near=np.exp(-.5*((hx/33)**2+((hy-18.0)/5.7)**2))*inset
-        near*=smooth(15,-24,hx)*(.52+.48*(1-cavity))*irregular
-        colors=veil(colors,(236,174,79),.27*near)
     marks=Image.new("L",(W,H)); pen=ImageDraw.Draw(marks)
     if control_u is not None:
         # Keep the original stroke sampling schedule. A changed neck must not
