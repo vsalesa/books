@@ -18,7 +18,7 @@ La referencia permite leer decisiones visuales, no trasladar píxeles. La salida
 
 ## Trocear la referencia para entender el detalle
 
-Cuando se pida fidelidad a una referencia, o el acabado se vea demasiado geométrico, aplica la [rúbrica ponderada de observación y naturalidad](RUBRICA_CORRESPONDENCIA_VISUAL.md): usa sus 185 comprobaciones, 11 niveles con evidencia, perfiles por familia y control de realismo. Comprueba silueta y valores antes de añadir texturas.
+Cuando se pida fidelidad a una referencia, o el acabado se vea demasiado geométrico, aplica la [rúbrica ponderada de observación y naturalidad](RUBRICA_CORRESPONDENCIA_VISUAL.md): usa sus 185 comprobaciones, 11 niveles con evidencia, perfiles por familia y control de realismo. Comprueba silueta y valores antes de añadir texturas. Para cada corrección registra el ID y peso de la hoja de la rúbrica; si no cubre el fallo, anota la carencia antes de puntuar.
 
 Empieza por la [subskill de Observación](subskills/observacion/SKILL.md) si vas a comparar forma, proporción o microdetalle. Cierra la ficha de anclas, ejes, medidas, dudas y pruebas antes de pintar.
 

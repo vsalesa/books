@@ -15,7 +15,7 @@ Usa esta técnica cuando el paño o la ropa parezcan una máscara geométrica, b
 3. **Perfiles y comprobación causal.** Cruza cada pliegue principal con tres secciones (origen, centro, salida). Registra ancho de cresta, ancho de transición, valor más oscuro y distancia desde el punto de apoyo. No uses medidas absolutas de una foto con otra luz. Alinea solo las vistas equivalentes. Si todos los perfiles se repiten en ancho, contraste o recorrido sin causa, **falla**, aunque el patrón sea muy detallado. Si desaparecen al apagar el grano, vuelve a valores. Si sobreviven pero no giran al cambiar de plano, vuelve al mapa de fuerzas.
 4. **Materia sobre el volumen.** Añade trama siguiendo la dirección local y compresión del plano, no según coordenadas de pantalla. Sitúa el canto, el dobladillo o la costura siguiendo ese mismo giro y decide dónde se pierden. Revisa primero una cresta y un valle, luego la transición entre ellos, luego el conjunto. Si una corrección local no se lee en conjunto, no la integres solo para subir nota.
 
-## Desglose dentro de Material · 10 puntos, sin añadir peso
+## Desglose dentro de Material · 16 puntos, sin añadir peso
 
 Las 13 observaciones y sus pesos se mantienen en la [variante de Material para tela del documento unificado](RUBRICA_CORRESPONDENCIA_VISUAL.md#variante-de-material-para-tela). Esta página describe la técnica; la puntuación y los criterios se mantienen en un solo sitio.
 
