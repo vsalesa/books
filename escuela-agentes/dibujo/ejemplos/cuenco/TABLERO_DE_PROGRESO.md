@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 08:30 Madrid · Relieve interior del cuero · 73 cotejos desde la última entrega.
+**Último cotejo para el SVG:** 11 dic., tanda 09:00 Madrid · Plano lateral de la suela · 76 cotejos desde la última entrega.
+
+### 11 dic., 09:00 Madrid · Suela: forma de la cara lateral
+
+[Cotejo con original, superposición al 50 % y conjunto](PIE_SUELA_CARA_LATERAL_COTEJO_INTERNO.jpg) · [Script](estudio_cara_suela.py). Solo se intervino la cara debajo del pespunte. El recorte de referencia muestra espesor irregular y varias fibras quebradas; el estudio tiene dos bandas paralelas muy uniformes. La superposición es orientativa.
+
+| Cotejo | Cambio | Resultado |
+| --- | --- | --- |
+| 74 | Acento claro y sombra baja paralelos, 1197 px | Realza dos bandas, pero parece una suela laminada y regular. |
+| 75 | Luz más ancha con fuerza variable, 1196 px | Da cuerpo al centro; el borde conserva su aspecto mecánico. |
+| 76 | Quiebres amplios en la luz de la cara, 1117 px | Aporta algo de variación ampliada; no recupera el canto irregular al tamaño del pie. |
+
+**Decisión:** sin capa ni cambio de nota. La luz sola no arregla el perfil. Siguiente: probar irregularidades concretas en un tramo corto del canto bajo, comprobando que no se conviertan en dientes regulares ni cambien el pespunte.
 
 ### 11 dic., 08:30 Madrid · Correa: un pliegue interior modelado con tonos
 
