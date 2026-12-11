@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., prueba manual 10:19 Madrid · Presión variable y grano de grafito del cuarto dedo · 98 cotejos desde la última selección enviada.
+**Último cotejo para el SVG:** 11 dic., tanda 10:30 Madrid · Trazos cruzados de grafito en el cuarto dedo · 101 cotejos desde la última selección enviada.
+
+### 11 dic., 10:30 Madrid · Cuarto dedo: trazo y presión, no motas
+
+[Original, control, variantes y superposición al 50 %](PIE_F4_TRAZOS_COTEJO_INTERNO.jpg) · [Script](estudio_f4_trazos.py). Los trazos son cortos, de presión y anchura desiguales; se interrumpen al entrar en los claros. Se protegen el contorno y la uña, y no se copian píxeles de la referencia. Encaje orientativo.
+
+| Cotejo | Cambio | Resultado |
+| --- | --- | --- |
+| 99 | Trazos curvos en una dirección, 580 px | Reduce las motas en el recorte, pero el relieve apenas cambia. |
+| 100 | Cruce de dos direcciones, 583 px | Aparece una agrupación demasiado concentrada junto a la uña. |
+| 101 | Menor carga con zonas de papel abierto, 596 px | Evita la mancha gruesa; a tamaño del documento vuelve a verse casi liso. |
+
+**Decisión:** conservar el control, sin capa ni nota. No insistir en la misma franja de textura. Siguiente: establecer primero una sombra propia de mayor extensión en F4, sin añadir marcas, y comparar con la cara y el apoyo completos antes de volver al grano.
 
 ### 11 dic., 10:19 Madrid · Cuarto dedo: simular grafito, no ruido uniforme
 
