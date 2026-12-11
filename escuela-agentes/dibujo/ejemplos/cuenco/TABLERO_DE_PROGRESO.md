@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 15:30 Madrid · Uña ancha de F1 · 3 pruebas desde la selección enviada 143 (144–146).
+**Último cotejo para el SVG:** 11 dic., tanda 16:00 Madrid · Placa F1 con dos anclas · 6 pruebas desde la selección enviada 143 (144–149).
+
+### 11 dic., 16:00 Madrid · Anchura de la uña de F1 y borde libre
+
+[Cotejo interno y superposición al 50 %](PIE_F1_PLACA_ANCLAS_COTEJO_INTERNO.jpg). Se reconstruyó la banda entre el extremo izquierdo visible y su giro hacia el contacto con F2 sobre el control 143. Los puntos aproximados (904, 341) y (918, 347) son coordenadas de estudio, no anclas exactas sobre la referencia.
+
+| Cotejo | Cambio | Resultado |
+| --- | --- | --- |
+| 147 | Anchura entre las dos anclas, 216 px | Atenúa la mancha blanca, pero la placa sigue sin distinguirse netamente. |
+| 148 | Placa y borde libre, 293 px | La separación mejora algo en recorte; no cambia la lectura del pie. |
+| 149 | Placa más ancha y borde más contrastado, 337 px | Sin correspondencia suficiente; el brillo del plano todavía domina el giro. |
+
+**Decisión:** conservar 143, sin capa ni nota nueva. Dejar la uña F1 en revisión y pasar al relieve de un pliegue de falange en otro dedo. Evitar seguir sumando contraste al mismo triángulo claro.
 
 ### 11 dic., 15:30 Madrid · Plano y borde libre del dedo gordo
 
