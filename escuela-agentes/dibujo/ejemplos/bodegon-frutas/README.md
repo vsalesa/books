@@ -4,6 +4,15 @@ Estudio original en color: pera verde inclinada en primer plano, manzana roja de
 
 ![Bodegón de pera, manzana y limón](BODEGON_ESTUDIO.jpg)
 
+## Proporciones, apoyo y materiales
+
+- La manzana gana altura manteniendo la base en su sitio. El limón crece en ambos ejes: de radios 98 × 60 a 118 × 76 en el dibujo de control. Se mantiene la forma de la pera.
+- La sombra de contacto se coloca bajo el extremo visible de cada fruta, con una franja corta y oscura. La sombra proyectada se ensancha y pierde fuerza hacia la derecha. Se compara especialmente cómo quedan el limón sobre la madera y la pera sobre el tapete.
+- Limón: poro de amplitud variable y pequeños relieves que reciben luz en un lado. La [ficha de *Bodegón con limones, naranjas y una rosa*, Louvre](https://musee.louvre.fr/en/what-s-on/exhibitions/zurbaran/selected-artworks/silent-lives) explica el contraste entre la piel granulada del cítrico y la mesa encerada; se tomó ese principio, no la composición ni los píxeles.
+- Tapete: trama cruzada que sigue los pliegues, con un borde tejido que pierde continuidad. Madera: veta y un nudo localizado, sin enfocar toda la escena. El tejido se distingue en primer plano; el peso de los pliegues todavía admite mejora.
+
+[Antes, después y recortes de apoyo, piel y trama](BODEGON_COTEJO_APOYOS.jpg).
+
 ## Ajuste del cuello de la pera
 
 Suavizar toda la silueta había borrado la transición característica entre hombro, cuello y pedúnculo. La [lámina botánica «P. Léon Leclerc» de *Le jardin fruitier du Muséum*](https://upload.wikimedia.org/wikipedia/commons/a/ab/Le_jardin_fruiter_du_mus%C3%A9um_.._%28IA_lejardinfruiterd00deca_0%29.pdf#page=176) sirvió para separar la base redonda del estrechamiento alto. No se copiaron ni ese perfil ni sus píxeles. Sobre la pera del estudio se cotejaron tres inclinaciones: se eligió la más discreta, con asimetría distinta a cada lado. El vientre, la manzana, el limón y el entorno se mantuvieron. [Antes y después, con detalle del pedúnculo](BODEGON_COTEJO_CUELLO_PERA.jpg).

@@ -77,6 +77,13 @@ for cx,cy,sx,sy,number in [(201,684,87,42,235),(907,722,105,61,420),(866,585,83,
             wg.line([(x+.4,y+1.4) for x,y in coords[1:]],fill=int(mr.uniform(26,79)),width=1)
 bg=veil(bg,(78,56,40),table*np.asarray(wood_mask)/255*.55)
 bg=veil(bg,(215,178,134),table*np.asarray(wood_glint)/255*.48)
+# Two tapered figure lines and an eye in one board, following its own grain.
+dyk=Y-(727+.075*(X-912)+2.2*np.sin((X-911)/37))
+r0=np.hypot((X-920)/36,dyk/7.5)
+r1=np.hypot((X-921)/69,(dyk-1.6)/12)
+interruption=np.clip(.73+.24*wood_noise,0,1)
+figure=(np.exp(-.5*((r0-.78)/.19)**2)*7.0+np.exp(-.5*((r1-.76)/.13)**2)*5.5)*interruption
+bg+=(table*(-figure+4.0*np.exp(-.5*((r0-1.09)/.14)**2)))[...,None]
 # One board joint, visible mainly at the far right and subdued near the linen.
 joint=Y-(750+.074*(X-900)+.9*np.sin((X-668)/31))
 exposure=smooth(752,879,X)*(.58+.42*ga(957,767,88,41))
@@ -119,8 +126,30 @@ bg=veil(bg,(75,55,41),.32*cast*(1-C)+.27*contact)
 hem=(smooth(2,4,edge)*(1-smooth(5.2,9,edge)))*smooth(612,653,Y)
 u=X+fold*.83+1.4*linen_noise
 w=Y+fold*.34
-weave=(1.03*np.cos(u*2.08)+.80*np.cos(w*2.46))*smooth(632,814,Y)*(.85+.15*np.tanh(linen_noise))
+# Woven threads alternate at crossings. Texture grows toward the foreground
+# and bends with folds; the warp and weft are not two printed lines.
+foot_y=np.clip((Y-600)/230,0,1)
+a0=u*.162+ .0016*(Y-667)*(X-500)*-.09+.025*linen_noise
+b0=w*.198+.00042*(Y-667)**2+.028*linen_noise
+ua=np.sin(np.pi*a0); ub=np.sin(np.pi*b0)
+warp0=np.exp(-((ua)/.53)**2)
+weft0=np.exp(-((ub)/.48)**2)
+over=(1+np.cos(np.pi*(np.floor(a0+.5)+np.floor(b0+.5))))/2
+sel=np.clip(.40+.31*ga(384,741,188,77)+.25*ga(595,816,77,65)+.18*linen_noise,0,1)
+weave=(15.4*warp0*(.28+.72*over)-12.8*weft0*(.33+.67*(1-over)))*smooth(601,780,Y)*sel
+cloth_base=veil(cloth_base,(173,154,120),.12*foot_y*(1-smooth(5,13,edge)))
 cloth_base+=weave[...,None]
+# Narrow woven edge band: intermittent fibers inside the hem, following
+# the same material coordinate rather than a second graphic outline.
+hem_weave=(smooth(10,14,edge)*(1-smooth(21,27,edge)))*smooth(640,798,Y)
+hem_weave*=np.clip(.47+.25*linen_noise+.28*warp0,0,1.05)
+cloth_base=veil(cloth_base,(146,120,91),.22*hem_weave)
+# One broad diagonal break in the front plane, with an irregular, shorter ridge.
+front=Y-(791-.26*(X-477)+.0017*(X-477)**2)
+short=ga(445,790,89,51)*smooth(11,30,edge)
+block=short*(13*np.exp(-.5*((front+5.0)/4.3)**2)-25*np.exp(-.5*((front-3.8)/6.7)**2))
+cloth_base+=block[...,None]
+
 # Loose threads and tiny woven runs: redistribute, do not add uniform grain.
 fibers=Image.new("L",(W,H)); fp=ImageDraw.Draw(fibers)
 for cx,cy,num in [(284,771,600),(499,706,410),(615,791,490)]:
@@ -147,11 +176,7 @@ cloth_base=veil(cloth_base,(153,128,95),np.asarray(stitches)/255*.59)
 cloth_base=veil(cloth_base,(146,120,91),hem*(.16+.11*np.tanh(linen_noise)+.08*np.tanh(fold*.12)))
 cloth_base=veil(cloth_base,(242,224,193),smooth(7,9,edge)*(1-smooth(10,12,edge))*.19*smooth(636,710,Y)*np.clip(.30+fold*.042+.14*linen_noise,0,1.1))
 bg=bg*(1-C[...,None])+cloth_base*C[...,None]
-# Broad projected shadows, sharp anchors reserved for the actual contacts.
-for x,y,width,height,a in [(586,566,103,23,.32),(451,655,98,23,.37),(721,633,101,25,.32),(394,648,50,5,.65),(685,630,43,6,.63),(533,563,43,6,.58)]:
-    if not SOLO_ENTORNO:
-        bg=veil(bg,(73,61,51),a*ga(x,y,width,height))
-def fruit(c,kind,x,y,rx,ry,angle,pigment):
+def fruit(c,kind,x,y,rx,ry,angle,pigment,contour_only=False):
     theta=np.deg2rad(angle); dx=X-x;dy=Y-y
     U=(dx*np.cos(theta)+dy*np.sin(theta))/rx; V=(dy*np.cos(theta)-dx*np.sin(theta))/ry
     control_u = None
@@ -183,6 +208,8 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment):
         wave+=.08*np.exp(-((np.cos(phi)+1)/.095)**2)+.052*np.exp(-((np.cos(phi)-1)/.072)**2)
     rr=rho/(1+wave)
     mask=1-smooth(.982,1.005,rr)
+    if contour_only:
+        return mask
     z=np.sqrt(np.clip(1-rr**2,0,1))
     # One shared upper-left light. A reflected halftone keeps dark surfaces from looking cut out.
     diffuse=np.clip(-.55*u-.54*vv+.64*z,0,1)
@@ -219,7 +246,19 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment):
     colors+=colormod
     colors+=(2.3*broad+1.6*grain+1.6*mottled)[...,None]
     if kind=='lemon':
-        colors-=(np.clip(mottled-.64,0,2.2)*5.0)[...,None]
+        # Small raised islands with a lit lip and a dark side, not black dots.
+        citrus_rng=np.random.default_rng(12871)
+        def citrus_field(sy,sx):
+            p=gaussian_filter(citrus_rng.normal(size=(H,W)),(sy,sx))
+            return p/(p.std()+1e-8)
+        pits0=citrus_field(.90,1.17)
+        pore_groups=np.clip(.75+.30*citrus_field(5,6),.2,1.36)
+        relief=gaussian_filter(np.clip(pits0-.05,0,1.7),.38)
+        gy,gx=np.gradient(relief)
+        rind=np.clip((.56*gx+.69*gy)*44,-15,16)*pore_groups
+        rind*=smooth(.16,.66,diffuse)*smooth(.94,.64,rr)
+        shadow_pores=6.9*np.clip(citrus_field(.55,.65)-1.12,0,1.87)*pore_groups
+        colors+=(rind-shadow_pores)[...,None]*v((1,.91,.49))
     shine=ga(x-.37*rx,y-.35*ry,.22*rx,.19*ry)*diffuse
     hot=ga(x-.39*rx,y-.43*ry,.087*rx,.064*ry)*diffuse
     colors=veil(colors,(234,207,148),shine*(.19 if kind=='lemon' else .28))
@@ -273,10 +312,33 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment):
         s=np.asarray(stem.filter(ImageFilter.GaussianBlur(.62)));alpha=s[...,3:]/255
         c=c*(1-alpha)+s[...,:3]*alpha
     return c
+FRUIT=[('apple',524,449,109,120,-3,(215,84,48)),
+       ('pear',383,521,103,135,13,(184,166,68)),
+       ('lemon',686,558,118,76,-11,(229,187,57))]
+def supporting_shadow(c, anchor_x, anchor_y, half_width, contact_width):
+    # A thin contact at the real foot, falling off quickly; a wider cast shadow
+    # only in the shared light direction, with penumbra increasing away from contact.
+    y0=anchor_y+.85
+    for ox,oy,a in [(15,3,.14),(35,8,.13),(58,12,.09)]:
+        dx=X-(anchor_x+ox)
+        dy=Y-y0-oy-.09*dx
+        ext=np.exp(-.5*((dx/(half_width*.73+ox*.42))**2+(dy/(2.2+ox*.17))**2))
+        c=veil(c,(72,53,43),a*ext)
+    near=ga(anchor_x+3,y0+1.6,contact_width,4.0)
+    core=ga(anchor_x+.3,y0,contact_width*.62,1.7)
+    return veil(c,(57,41,33),.46*near+.42*core)
 if not SOLO_ENTORNO:
-    bg=fruit(bg,'apple',524,463,114,106,-3,(215,84,48))
-    bg=fruit(bg,'pear',383,521,103,135,13,(184,166,68))
-    bg=fruit(bg,'lemon',671,572,98,60,-11,(229,187,57))
+    for spec in FRUIT:
+        shape=fruit(None,*spec,contour_only=True)
+        py,px=np.where(shape>.8)
+        y_floor=int(py.max())
+        small=px[py>=y_floor-2]
+        x_floor=float(np.median(small))
+        cw=max(8,min(24,np.ptp(small)*.61))
+        print(f"{spec[0]} · contacto ({x_floor:.1f}, {y_floor}) ancho {cw:.1f}")
+        bg=supporting_shadow(bg,x_floor,y_floor,spec[3],cw)
+    for spec in FRUIT:
+        bg=fruit(bg,*spec)
 # Tinted paper tooth and wash modulation shared by all planes, without using reference files.
 pigment=(.83*grain+.51*grad_noise(2.2,3.8))*np.clip((233-bg.mean(axis=2))/94,.28,1.3)
 bg+=pigment[...,None]
