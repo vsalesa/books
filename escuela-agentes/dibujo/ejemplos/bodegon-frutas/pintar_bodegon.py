@@ -438,6 +438,31 @@ def dish(c):
       (537,573,72,8,(109,60,46),.22),
       (692,644,79,10,(141,113,51),.21)]:
         metal=veil(metal,col,strength*ga(px,py,wx,wy)*(1-smooth(.70,.84,r)))
+    # Different patches of the same pewter surface, before scratches.
+    # Big stains have broken boundaries; smaller mottles sit inside them.
+    # None of these fields runs lengthwise as wood grain would.
+    strength=float(os.environ.get("BODEGON_PATINA","0.80"))
+    mottles=gaussian_filter(matte_rng.normal(size=(H,W)),(4.0,6.6))
+    mottles/=mottles.std()+1e-8
+    cloud=gaussian_filter(matte_rng.normal(size=(H,W)),(8.7,14.4))
+    cloud/=cloud.std()+1e-8
+    def patch(px,py,wx,wy,slope,threshold):
+        dx=X-px; dy=Y-py-slope*dx
+        mass=np.exp(-.5*((dx/wx)**2+(dy/wy)**2))
+        return smooth(threshold,threshold+.30,mass+.17*cloud+.085*mottles)
+    warm=(.90*patch(443,649,68,16,.077,.35)
+          +.72*patch(777,634,43,17,-.22,.47))*(1-smooth(.94,1.00,r))
+    cool=(.86*patch(654,655,60,8,.014,.37)
+          +.67*patch(354,608,49,21,-.19,.47))*(1-smooth(.96,1.00,r))
+    ashy=.67*patch(540,656,39,13,-.04,.46)+.41*patch(285,631,29,19,.25,.38)
+    quiet=(1-.7*narrow)*(.68+.32*(1-flank))
+    # Add hue and value together but don't erase the turning lip or the gleams.
+    metal+=strength*quiet[...,None]*(warm[...,None]*v((29,16,2))
+         +cool[...,None]*v((-13,-3,13))+ashy[...,None]*v((18,20,16)))
+    mottle_weight=np.clip(.14+.58*warm+.37*cool+.26*ashy,0,.81)
+    metal+=strength*(mottle_weight*(4.4*mottles+1.6*matte))[...,None]
+    outer=(.46*arc(1.76,.18)+.40*arc(2.85,.19)+.30*arc(.51,.21))*smooth(.91,.97,r)
+    metal=veil(metal,(69,57,44),strength*outer*np.clip(.61+.20*cloud+.10*mottles,0,1))
     # Old handling leaves small groups of scratches, softened tarnish and
     # a scuff across a bent area of the lip. Marks have direction and scale.
     stains=ga(631,660,46,10)*np.clip(.57+.17*matte,0,1)+.63*ga(311,642,27,11)

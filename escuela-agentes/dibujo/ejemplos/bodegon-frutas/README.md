@@ -84,3 +84,7 @@ Reproducción local (Python, NumPy, Pillow y SciPy): `python pintar_bodegon.py B
 ## Volumen del paño y desgaste del metal
 
 [Cotejo anterior/actual y plato aislado](BODEGON_COTEJO_PLATO.jpg). El paño se modeló primero en altura: un pliegue oblicuo sobre la mesa y dos caídas desiguales sobre el canto. La luz sale de la orientación de esas pendientes. El tejido se deforma sobre ellas y su trama pierde fuerza en los valles. Para el plato se ensayaron pequeñas deformaciones localizadas del borde que interrumpen el reflejo, pátina irregular y unas pocas rayas separadas. [Referencia de materiales: Pieter Claesz, National Gallery](https://www.nationalgallery.org.uk/paintings/pieter-claesz-still-life-with-drinking-vessels). Sin reutilizar píxeles. Los tres apoyos de la fruta conservan sus coordenadas. Cotejado a tamaño completo y en recorte; reproducción local idéntica en dos ejecuciones.
+
+## Pátina cromática irregular
+
+[Antes y después](BODEGON_COTEJO_PLATO.jpg). Cotejé tres intensidades con la forma, la luz y los soportes fijos: 0,55 apenas rompía el gris; 0,80 dejaba zonas pardas, azul grisáceo y gris ceniza visibles sin perder la lectura del canto; 1,18 hacía más evidente el cambio, pero algunas zonas parecían manchas superpuestas. Elegí 0,80. La pátina varía en tamaños y se concentra en zonas, no en vetas ni en ruido uniforme.
