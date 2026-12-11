@@ -343,9 +343,23 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment,contour_only=False):
         interrupted=np.clip(.76+.18*broad+.13*mottled,.35,1.10)
         # Shared upper-left illumination: darker upper-right inner wall,
         # ochre-yellow inner wall on the left, broken warm lower rim.
-        shoulder=plane([(-57,9),(-42,-6),(-25,-8),(-12,-12),(6,-12),(23,-7),(39,-4),
-                        (52,9),(43,16),(32,22),(11,30),(-8,26),(-26,22),(-45,16)],7.4)
-        colors=veil(colors,(215,145,54),.45*shoulder*interrupted)
+        # The outer yellow is intrinsic skin colour over a broad shoulder.
+        # Asymmetric falloff goes farther down on the left and fades to a
+        # quieter yellow-green on the right, with no uniform boundary.
+        radius=float(os.environ.get("BODEGON_AMARILLO","1.48"))
+        taper=ty+8+.14*dx-.0011*dx*dx
+        dy=Y-taper
+        xs=dx+5
+        halo=np.hypot(xs/(62*radius),dy/(np.where(dy>0,35,20)*radius))
+        mix=(1-smooth(.22,1.34,halo+.059*broad+.045*cloud))*inset
+        west=smooth(39,-38,dx)
+        facing=smooth(.14,.66,diffuse)
+        colors=veil(colors,(219,142,54),.24*mix*facing)
+        colors=veil(colors,(238,180,69),(.19+.26*west)*mix*facing*interrupted)
+        colors=veil(colors,(174,159,68),.22*(1-west)*mix*(.45+.55*facing))
+        shoulder=plane([(-63,10),(-46,-7),(-27,-9),(-12,-12),(6,-12),(23,-7),(42,-4),
+                        (54,9),(45,17),(31,25),(11,34),(-11,30),(-32,26),(-50,18)],9.4)
+        colors=veil(colors,(225,158,57),.47*shoulder*interrupted)
         far=plane([(-38,-2),(-19,-8),(-4,-7),(12,-4),(29,-6),(38,0),(30,12),
                    (16,20),(4,16),(-9,18),(-21,16),(-31,11)],3.3)
         colors=veil(colors,(113,64,33),np.clip(.77*cavity_strength*far,0,.93))
@@ -382,14 +396,14 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment,contour_only=False):
                                   [10.5,13,16,19,23,22,17,11])(np.clip(dx,-43,38))
         dist=lipline-(Y-ty)
         lit=smooth(29,-33,dx)
-        run=span*(5.2+9.7*lit)
+        run=span*(5.9+10.7*lit)
         t=np.clip(dist/run,0,1.30)
         settle=smooth(-4,2,dist)*(1-smooth(.86,1.28,t))
         widthfade=smooth(41,25,np.abs(dx+2))*inset
         gold=np.clip(1-t,0,1)**1.37
         body=smooth(.08,.47,t)*(1-smooth(.65,1.16,t))
         deep=smooth(.58,1.03,t)
-        colors=veil(colors,(234,180,76),(.16+.48*lit)*gold*settle*widthfade)
+        colors=veil(colors,(232,164,63),(.15+.40*lit)*gold*settle*widthfade)
         colors=veil(colors,(166,113,49),(.35+.36*lit)*body*settle*widthfade)
         colors=veil(colors,(151,147,70),(.6-.42*lit)*body*settle*widthfade)
         colors=veil(colors,(80,44,26),.64*deep*settle*widthfade)

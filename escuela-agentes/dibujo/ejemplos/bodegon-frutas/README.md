@@ -116,3 +116,7 @@ La referencia al óleo que aportó Víctor muestra el cambio de plano: pincelada
 ## Pendiente del color hacia el fondo
 
 [Antes y después](BODEGON_COTEJO_MANZANA.jpg). Se mantuvo la geometría y el solape del tallo. La pared iluminada baja del dorado al ocre a lo largo de una transición más ancha; el lado oliva gira más rápido hacia el marrón del fondo. La variante con gradiente más largo lavaba la pared; se conservó la más corta de las dos pruebas. El resultado se lee mejor ampliado que en la escena completa, así que no se da la profundidad por resuelta.
+
+## Amarillo exterior más amplio
+
+[Antes y después](BODEGON_COTEJO_MANZANA.jpg). Se amplió el amarillo sobre el hombro de manera asimétrica: se integra en el rojo por el lado iluminado y gira hacia amarillo verdoso en el otro. Se alargó el gradiente de la pared interior sin subir la luz del fondo. La variante de mayor extensión conserva la forma y se distingue mejor en la escena completa, sin crear un anillo alrededor del tallo.
