@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., prueba manual 09:48 Madrid · Grano y claro del tercer dedo · 82 cotejos desde la última entrega.
+**Último cotejo para el SVG:** 11 dic., tanda 10:00 Madrid · Claro lateral del tercer dedo · 85 cotejos desde la última entrega.
+
+### 11 dic., 10:00 Madrid · Pie: claro que define un plano, sin grano
+
+[Original, control, variantes y superposición al 50 %](PIE_F3_CLARO_LATERAL_COTEJO_INTERNO.jpg) · [Script](estudio_f3_claro_lateral.py). Se prueba el giro en la piel a la derecha de la uña, sin tocar placa ni contorno. El encaje de referencia es orientativo.
+
+| Cotejo | Cambio | Resultado |
+| --- | --- | --- |
+| 83 | Claro ancho sin sombra propia añadida, 408 px | Aclara una mancha, pero no distingue frontal y lateral. |
+| 84 | Claro oblicuo y caída moderada, 470 px | Sugiere el giro en el recorte; a escala del pie se diluye. |
+| 85 | Claro más largo con caída oscura, 465 px | Mejora la lectura local, aunque el lado bajo de la uña queda cortado por la transición. |
+
+**Decisión:** conservar el control 52, sin capa ni nota. Evitar otro retoque de brillo en el mismo sitio. Siguiente: cotejar el claro y la penumbra del cuarto dedo como un plano completo antes de decidir dónde entra su grano. La fibra de la suela queda pendiente.
 
 ### 11 dic., 09:48 Madrid · Pie: grano y brillos de la piel
 
