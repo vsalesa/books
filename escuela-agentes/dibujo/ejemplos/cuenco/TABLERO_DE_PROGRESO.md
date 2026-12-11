@@ -23,7 +23,22 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 19:30 Madrid · Apoyo de la lengüeta · 27 pruebas desde la selección enviada 143 (144–170).
+**Último cotejo para el SVG:** 11 dic., tanda 20:00 Madrid · Borde continuo de la lengüeta · 30 pruebas desde la selección enviada 143 (144–173).
+
+### 11 dic., 20:00 Madrid · Continuidad de la tira hasta la suela
+
+[Cotejo interno 171–173 con original, control 143, superposición al 50 % y vistas de pie y conjunto](PIE_CORREA_CONTINUIDAD_COTEJO_INTERNO.jpg) · [Script](estudio_lengueta_continuidad.py).
+
+Se rehízo el recorrido del borde desde encima del doblez en vez de añadir una pieza al extremo. El contacto se desvanece antes de la costura, que no se toca. En el original el borde junto al dedo sigue hasta el apoyo, pero hay un cambio de valor y de ancho que hace legible el grosor del cuero.
+
+| Prueba | Cambio | Resultado |
+| --- | --- | --- |
+| 171 | Borde continuo, retorno estrecho, 772 px | Cierra la cuña clara sin junta transversal. Se conserva para la próxima prueba, no para el máster. |
+| 172 | Frente más ancho, 854 px | Agranda el bloque oscuro y resta separación entre cuero y dedo. |
+| 173 | Ancho 172 con plano lateral más oscuro, 853 px | La separación de planos no compensa la masa oscura. |
+
+**Decisión:** [capa provisional 171](PIE_CORREA_CONTINUIDAD_CAPA.png), origen (1041, 356). El recorte y la vista de pie muestran mejor continuidad; sigue faltando un cambio de plano convincente del cuero y no se aumenta la nota. Siguiente: con el perfil 171 fijo, recuperar el plano lateral iluminado sin recrear una raya paralela ni una junta transversal.
+ 
 
 ### 11 dic., 19:30 Madrid · Apoyo de la lengüeta
 
