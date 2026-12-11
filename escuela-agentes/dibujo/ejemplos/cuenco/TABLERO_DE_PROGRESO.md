@@ -23,7 +23,22 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 18:30 Madrid · Desgaste discontinuo de la suela · 21 pruebas desde la selección enviada 143 (144–164).
+**Último cotejo para el SVG:** 11 dic., tanda 19:00 Madrid · Giro de la lengüeta · 24 pruebas desde la selección enviada 143 (144–167).
+
+### 11 dic., 19:00 Madrid · Giro de la lengüeta de cuero
+
+[Cotejo interno 165–167 con original, control 143, superposición al 50 % y vistas de pie y conjunto](PIE_CORREA_GIRO_COTEJO_INTERNO.jpg) · [Script](estudio_lengueta_giro.py).
+
+Se fijaron silueta, costuras y textura y se varió únicamente el paso de luz a sombra en el doblez. El original muestra un frente ancho, un lateral estrecho hacia el dedo y una zona de apoyo que llega a la suela. El control acaba en punta y deja una cuña clara entre el cuero y el apoyo; la superposición se usó solo para ver esa diferencia de forma, no para medir distancias exactas.
+
+| Prueba | Cambio | Resultado |
+| --- | --- | --- |
+| 165 | Claro ancho al entrar en el giro, 350 px | Levanta el tono pero no aparece un segundo plano. |
+| 166 | Frontera curva y gradiente más fuerte, 377 px | Aparece un claro local que no se sostiene a escala del pie. |
+| 167 | Valle más oscuro bajo el giro, 362 px | La sombra hace más visible el cambio tonal pero no corrige la cuña ni el apoyo. |
+
+**Decisión:** tres descartes. No cambian notas ni máster. Antes de insistir con luz o grano, ensayar por separado el perfil inferior y el contacto de la lengüeta con la suela; en el original esa unión sostiene el giro.
+ 
 
 ### 11 dic., 18:30 Madrid · Interrumpir la banda interior de la suela
 
