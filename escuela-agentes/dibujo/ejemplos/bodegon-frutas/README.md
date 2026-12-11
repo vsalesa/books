@@ -140,3 +140,7 @@ La referencia al óleo que aportó Víctor muestra el cambio de plano: pincelada
 ## Forma y orientación de las hojas
 
 [Antes y después](BODEGON_COTEJO_PIEL_FRUTA.jpg). Los pecíolos salen de dos puntos distintos del tallo y orientan las hojas de manera desigual. Se sustituyeron las palas estrechas y quebradas por dos siluetas elípticas, con nervio curvo, transición tonal a través de la lámina y nervios secundarios apagados. Se conservó la paleta oliva y la colocación del tallo en la fruta. No se repintó la piel ni se cambiaron forma, apoyo o poros del limón.
+
+## Tallo en el extremo, sin hojas
+
+[Antes y después](BODEGON_COTEJO_PIEL_FRUTA.jpg). Se eliminó el conjunto de hojas y pecíolos. El minitallo y las franjas se anclaron al extremo proyectado del eje largo, no a la cara superior del fruto. El tallo conserva un pequeño corte claro. No se cambiaron contorno, poros, paleta ni apoyo.
