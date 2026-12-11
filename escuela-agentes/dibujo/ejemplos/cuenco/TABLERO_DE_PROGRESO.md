@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 04:00 Madrid · Apoyo individual del segundo dedo · 45 cotejos desde la última entrega.
+**Último cotejo para el SVG:** 11 dic., tanda 04:30 Madrid · Perfil de apoyo del tercer dedo · 48 cotejos desde la última entrega.
+
+**F3 · Cambiar la curva de la punta no basta para darle peso.** Con la plantilla 42 mantuve fija la uña, la luz y los dedos vecinos. En el recorte original, el tramo bajo F3 tiene una curva relativamente plana donde se apoya y el lateral se recoge. Probé tres deformaciones acotadas del perfil distal, sin pintar otra sombra.
+
+| Cotejo | Cambio | Resultado |
+| --- | --- | --- |
+| 46 | Ensanchar el tramo de apoyo (168 px) | Le da más superficie a la punta, pero también la abulta. |
+| 47 | Recoger la parte izquierda y bajar la derecha (181 px) | La oblicuidad se distingue en recorte; la punta parece caer hacia F4. |
+| 48 | Corrección inferior menor de un píxel (129 px) | Conserva mejor el gesto del dedo; no hay mejora clara a escala del pie. |
+
+[Original, pruebas, superposición al 50 % y conjunto](PIE_F3_PERFIL_APOYO_COTEJO_INTERNO.jpg) · [Script](estudio_f3_perfil_apoyo.py). Ninguna variante integrada; máster y nota intactos. **Siguiente:** pasar del perfil de F3 a su uña. Distinguir borde libre, lateral y superficie iluminada sin repasar el contorno entero.
+
+### Tanda anterior · Apoyo individual de F2
 
 **F2 · La sombra de contacto no equivale a repasar el borde.** Sobre la plantilla 42 estudié solo la superficie bajo F2. La referencia muestra más oscuridad hacia la unión con F3, no una línea continua alrededor de la punta. En la copia estimé una curva conservadora fuera de la piel para no cambiar dedo, uña, pespunte ni canto.
 
