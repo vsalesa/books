@@ -23,6 +23,8 @@ Se buscaron y miraron las imágenes antes de dibujar. Se usaron para entender de
 - **Lo que no doy por superado:** el tintero conserva aristas demasiado regulares; en el candelero algunas transiciones todavía son demasiado suaves para latón. Los pliegues se leen de lejos, pero la trama del paño es escasa. No implica que otro agente llegue al mismo nivel por seguir la skill.
 - [Control visual: bloqueo, valores y recortes de materiales](BODEGON_ESCRITORIO_COTEJO.jpg). El ejemplo y su evidencia viven aquí, separados del núcleo de la skill.
 
-Reproducción local (Python con Pillow, NumPy y SciPy): `python pintar_escritorio.py BODEGON_ESCRITORIO.jpg valores.jpg`.
+Reproducción de la revisión actual (Python con Pillow, NumPy y SciPy): `python pintar_escritorio.py BODEGON_ESCRITORIO.jpg valores.jpg --pluma`. Las observaciones de la sección anterior describen el render de partida.
 
 [Auditoría ponderada, calibración y correcciones prioritarias](AUDITORIA_RUBRICA.md).
+
+[Revisión actual: cambios, comprobaciones y comparativo](REVISION_RUBRICA.md).

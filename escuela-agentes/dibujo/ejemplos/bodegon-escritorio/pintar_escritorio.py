@@ -3,7 +3,11 @@ from PIL import Image, ImageDraw, ImageFilter
 import numpy as np
 from scipy.ndimage import gaussian_filter
 from scipy.interpolate import PchipInterpolator
-import sys
+import sys, os
+QUILL='--pluma' in sys.argv
+if QUILL: sys.argv.remove('--pluma')
+NO_INK_NEIGHBOR=os.getenv('ESTUDIO_SIN_TINTERO')=='1'
+NO_BOOK_NEIGHBOR=os.getenv('ESTUDIO_SIN_LIBRO')=='1'
 W,H=1100,820
 Y,X=np.mgrid[:H,:W].astype('float32')
 rng=np.random.default_rng(81462)
@@ -16,6 +20,23 @@ def g(x,y,sx,sy):
 def mask(points):
     im=Image.new('L',(W*2,H*2)); ImageDraw.Draw(im).polygon([(round(x*2),round(y*2)) for x,y in points],fill=255)
     return np.asarray(im.resize((W,H),Image.Resampling.LANCZOS)).astype('float32')/255
+def rounded(points,radii):
+    # Round named corners only, with distinct radii; keep designed straight spans.
+    pts=[np.asarray(z,float) for z in points]
+    out=[]
+    for i,(b,r) in enumerate(zip(pts,radii)):
+        a=pts[i-1];c=pts[(i+1)%len(pts)]
+        e=b+(a-b)*min(.40,r/max(1,np.linalg.norm(a-b)))
+        f=b+(c-b)*min(.40,r/max(1,np.linalg.norm(c-b)))
+        out.extend([(1-t)**2*e+2*t*(1-t)*b+t*t*f for t in np.linspace(0,1,7)])
+    return out
+def tame_edge(cx,cy,sx,sy,radius,amount):
+    # Blend only a narrow band where one material curves between two planes.
+    global C
+    w=g(cx,cy,sx,sy)*amount
+    old=C
+    low=gaussian_filter(C,(radius,radius,0))
+    C=old+(low-old)*w[...,None]
 def ell(x,y,rx,ry):
     return mask([(x+rx*np.cos(t),y+ry*np.sin(t)) for t in np.linspace(0,2*np.pi,160)])
 def rgb(c,v):
@@ -41,7 +62,8 @@ def get(mode):
 # Tall vertical light from a high window on the right, no candle glow.
 C=rgb((30,32,31),26*g(865,345,235,288)-11*g(70,50,445,280)+2.4*broad+1.4*sm+.8*f)
 wall=Y>=552+1.4*np.sin(X/205)
-wood=1.6*drag+2.7*sm+4.5*broad+2.4*np.sin(Y*.29+1.6*broad+.004*X)+1.2*f
+wood=2.45*drag+2.3*sm+5.0*broad+2.4*np.sin(Y*.29+1.6*broad+.004*X)+1.2*f
+wood-=6*g(436,708,340,2.8)*(0.66+.20*broad)
 light=65*g(842,586,465,227)
 mat(wall.astype(float),(50,39,34),light+wood-11*(Y-550)/260)
 rim=Y>(752+1.7*np.sin(X/186))
@@ -55,14 +77,32 @@ for j in range(31):
 clx=np.arange(0,528,2)
 edge=PchipInterpolator([0,44,114,208,295,338,385,421,475,512,526],[746,729,717,701,688,685,694,717,735,754,779])(clx)
 cloth=mask(list(zip(clx,edge))+[(527,795),(514,819),(0,819)])
-heights=2.7*g(312,720,81,39)-1.4*g(402,782,78,32)
-phase=(Y-.31*X+8*np.sin(X*.016))*0.082+heights
-crease=np.sin(phase)+.27*np.sin(phase*1.72+.012*X)
-fold=(8*crease+17*np.clip(crease,0,2)**1.5-21*np.clip(-crease,0,2)**1.45)*(.55+.42*g(240,778,176,91))
+# Three folds with different causes and extents; no global repeated wave.
+crest1=PchipInterpolator([0,72,172,270,380,527],[790,779,759,739,720,733])(np.clip(X,0,527))
+crest2=PchipInterpolator([0,130,220,319,405,527],[873,837,811,785,768,777])(np.clip(X,0,527))
+crest3=PchipInterpolator([0,70,145,224,317,527],[768,758,740,723,715,729])(np.clip(X,0,527))
+def foldshape(curve,left,right,width,lift,drop,reach):
+    d=Y-curve
+    taper=np.clip((X-left)/61,0,1)*np.clip((right-X)/reach,0,1)
+    w=width*(.72+.28*g(315,757,127,245))
+    return taper*(lift*np.exp(-.5*((d+.55*w)/w)**2)-drop*np.exp(-.5*((d-1.11*w)/(1.31*w))**2))
+fold=foldshape(crest1,-90,503,9.3,25,26,125)+foldshape(crest2,121,572,14.4,32,28,108)+foldshape(crest3,9,335,5.1,10,9,112)
 shade(gaussian_filter(cloth,6),.25)
-mat(cloth,(59,65,68),fold+12*g(440,729,295,139)+1.3*f+1.7*sm)
-warp=1.05*np.sin(.99*X+.09*crease*Y)+1.2*np.sin(1.4*Y-.2*X+3*crease)
-mat(cloth*.63,(59,65,68),fold+12*g(440,729,295,139)+1.3*f+1.7*sm+warp)
+near_edge=np.interp(X,clx,edge)
+seat=(np.exp(-.5*((Y-near_edge)/2.65)**2)*
+      (.45*g(288,710,118,55)+.45*g(467,756,40,44)))
+shade(seat*(1-cloth),.48)
+fabric=fold+12*g(440,729,295,139)
+edge_roll=np.exp(-.5*((Y-near_edge-4.3)/2.1)**2)
+fabric+=edge_roll*(8*g(336,697,54,23)+9*g(469,751,41,37)-7*g(172,727,66,34))
+# Local bend of woven threads follows the dominant crease, not screen coordinates.
+df=np.gradient(fold,axis=0)
+wu=X+.15*fold+.47*np.sin(Y*.073)
+wv=Y-.34*X+.61*fold
+overlap=np.sin(wu*1.35)*np.sin(wv*1.62)
+weave=(1.65*np.cos(wu*1.35)+1.55*np.cos(wv*1.62)+1.35*overlap)*(1-.32*np.clip(abs(df)/3.2,0,1))
+weave*=.69+.19*np.clip(f*.72+1.15,0,1.9)
+mat(cloth,(57,64,68),fabric+1.1*f+1.65*sm+weave)
 def folds(d):
     # Interrupted interwoven filaments follow the lower turn instead of floating above it.
     for j in range(125):
@@ -88,7 +128,20 @@ def ovalband(x,y,rx,ry,drop,base,val):
     return m
 metalv=(-15*g(598,460,24,290)+37*g(660,500,18,320)
        +18*g(696,580,26,81)-20*g(653,570,11,220)+4.3*sm+6*broad+1.1*f+27*g(704,622,13,25)+17*g(649,529,3.8,73))
-def brass(m,extra=0):mat(m,(103,77,43),metalv+extra)
+# Reflections are placed using neighbouring objects as separate causes.
+book_bounce=g(574,625,31,9)*(.65+.35*g(581,626,26,10))
+ink_bounce=g(710,630,18,8)*(.65+.35*g(704,630,19,10))
+def brass(m,extra=0):
+    global C
+    # Short warm glints interrupted by the turn; keep midtones and the shaded shoulder.
+    drift=Y-((618+.0051*(X-665)**2)-.075*(X-665))
+    base_glint=41*np.exp(-.5*(drift/2.5)**2)*g(695,624,30,31)*(.8+.11*sm)
+    disc_glint=28*g(686,434,19,1.9)
+    shaft_glint=20*g(653,513,2.4,38)+13*g(651,376,2.7,18)
+    surface=rgb((105,81,44),metalv+extra+base_glint+disc_glint+shaft_glint-9*g(589,608,26,15))
+    if not NO_BOOK_NEIGHBOR: surface+=book_bounce[...,None]*np.array([21.,-4.,-7.])
+    if not NO_INK_NEIGHBOR: surface+=ink_bounce[...,None]*np.array([-2.,7.,14.])
+    mix(m,surface)
 # Cast base flares toward a turned foot; soldered cup and disk remain distinct.
 ovalband(635,630,104,27,6,(83,58,33),metalv*.75)
 m=mask([(531,630),(534,619),(547,605),(568,593),(589,579),(603,563),(609,542),(661,540),(667,562),(681,581),(704,592),(728,606),(739,622),(739,632)]+[(635+104*np.cos(t),631+26*np.sin(t)) for t in np.linspace(0,np.pi,80)])
@@ -125,15 +178,15 @@ for cx,cy,sx,sy in [(651,175,3.8,18),(621,196,3.4,20),(652,239,2.5,15),(641,184,
     mat(wax*g(cx,cy,sx,sy)*.8,(211,198,168),waxv)
     shade(wax*g(cx-3,cy+2,1.55,sy)*.64,.18)
 # Book: three independently lit faces, uneven vellum block and lifted boards.
-top=[(161,605),(274,545),(523,581),(460,650),(433,662),(187,627)]
-front=[(187,627),(433,662),(460,650),(459,687),(433,700),(187,665)]
-end=[(460,650),(523,581),(525,619),(459,687)]
+top=[(161,605),(273,547),(287,546),(386,562),(514,580),(522,585),(509,602),(461,648),(445,659),(433,662),(374,654),(246,638),(185,626)]
+front=[(187,627),(273,639),(361,654),(431,662),(458,650),(459,680),(447,692),(433,700),(422,699),(336,686),(253,677),(187,665)]
+end=[(458,651),(512,588),(522,584),(524,615),(517,625),(459,687)]
 booklight=25*g(480,587,131,95)-19*g(173,609,70,100)+3.6*broad+2.5*sm+1.4*f
 mat(mask([(155,648),(173,637),(450,675),(523,613),(528,620),(461,694),(432,707),(175,674),(154,660)]),(68,41,33),booklight)
 pages=mask(front+[(187,627)])+mask(end)
 pages=np.clip(pages,0,1)
-mat(mask(front),(179,153,115),booklight-14*g(415,690,98,13)+4*drag)
-mat(mask(end),(146,124,94),booklight-25*g(519,613,28,37)+4*drag)
+mat(mask(rounded(front,[1,3,2,5,3,3,4,5,3,2,2,3])),(179,153,115),booklight-14*g(415,690,98,13)+4*drag)
+mat(mask(rounded(end,[1,3,5,3,4,2])),(146,124,94),booklight-25*g(519,613,28,37)+4*drag)
 def bands(d):
     for j in range(13):
         a=j/13
@@ -142,9 +195,15 @@ def bands(d):
         k=rng.integers(-15,33)
         pathseg(d,pts,(125+k,101+k,75+k))
         pathseg(d,[(435,660+37*a),(459,651+36*a),(483,624+39*a),(521,585+36*a)],(130+k,104+k,78+k))
-C=drawing(bands,.28)
-m=mask(top)
+before_bands=C
+lines=drawing(bands,.28)
+# Fade interrupted page strokes into the actual page block rather than draw beyond it.
+grainroll=(.65+.24*np.cos(.017*X+.18*Y))*(.80+.20*g(426,678,72,16))
+envelope=pages*grainroll
+C=before_bands+(lines-before_bands)*envelope[...,None]
+m=mask(rounded(top,[4,6,6,1,4,5,4,4,4,6,2,2,1]))
 cover=booklight+4*sm+2.7*f+2.1*drag+11*g(426,594,111,43)
+cover+=5*g(231,632,50,5)+6*g(451,645,43,9)-5*g(322,592,72,22)
 mat(m,(112,53,43),cover)
 mat(mask([(160,605),(187,626),(433,661),(459,650),(459,654),(433,670),(180,636),(157,618)]),(104,54,42),cover-3)
 mat(mask([(155,604),(162,599),(186,611),(193,624),(187,658),(174,671),(156,654),(151,627)]),(88,44,38),cover-5)
@@ -161,39 +220,97 @@ def gild(d):
             a=x+rng.normal(0,2);b=y+rng.normal(0,2)
             pathseg(d,[(a,b),(a+rng.uniform(.6,3),b-.6)],(149,88,58))
 C=drawing(gild)
-# Hand-glazed ink pot: three visible facets and uneven worn rim.
-p0=[(737,614),(761,588),(830,579),(876,595),(891,616),(856,640),(791,647),(750,634)]
-faces=[([(737,614),(750,634),(791,647),(789,691),(749,681),(736,662)],-27),
- ([(791,647),(856,640),(856,681),(841,689),(789,691)],4),
- ([(856,640),(891,616),(890,654),(879,673),(856,681)],31)]
-# Feet are under the pot, not decorations that float over its face.
+for cx,cy,sx,sy,blend in [(273,549,6,4,.72),(522,585,7,10,.88),(435,694,8,7,.91),(189,651,7,14,.60)]:
+    tame_edge(cx,cy,sx,sy,1.9,blend)
+# Hand-glazed ceramic: preserve the facet layout, soften selected turns and glaze.
+p0=[(737,616),(739,609),(756,591),(765,588),(817,580),(831,579),(862,590),(874,594),
+    (884,604),(889,614),(889,618),(870,632),(854,640),(808,647),(791,647),(766,640),(751,635),(742,627)]
+faces=[
+ ([(737,616),(742,626),(751,635),(767,640),(791,647),(791,674),(789,688),(784,690),(752,682),(741,673),(736,659)],-26),
+ ([(791,647),(807,645),(839,641),(854,640),(856,664),(853,680),(841,687),(818,690),(784,690),(789,681)],3),
+ ([(854,640),(869,634),(889,616),(891,636),(887,655),(882,666),(874,674),(854,681),(856,664)],27)]
 for xx,yy,kk in [(756,678,-13),(795,690,2),(856,680,12)]:
     shade(g(xx,yy+4,10,2.7),.58)
     mat(ell(xx,yy,8.5,6.1),(96,110,107),kk+5*sm)
-    mat(g(xx+2,yy+2,3,1.4)*ell(xx,yy,8.5,6.1), (156,153,129),kk+3*f)
-for (pv,val) in faces:
-    m=mask(pv);mat(m,(124,139,145),val+20*g(872,639,27,42)+3.3*sm+2.2*f+3*broad)
+    mat(g(xx+2,yy+2,3,1.4)*ell(xx,yy,8.5,6.1),(156,153,129),kk+3*f)
+glaze_face=np.zeros_like(X)
+for pv,val in faces:
+    face=mask(pv);glaze_face=np.maximum(glaze_face,face)
+    mat(face,(125,139,143),val+19*g(872,639,27,42)+3.3*sm+2.2*f+3*broad)
     for y in [639,675]:
-        # Sparse pigment pooled unevenly along the molded face.
-        band=m*g(np.mean([x for x,_ in pv]),y,35,1.6)*(0.27+.11*sm)
+        band=face*g(np.mean([x for x,_ in pv]),y,35,1.6)*(0.27+.11*sm)
         mat(band,(45,69,90),9*sm)
 m=mask(p0)
-mat(m,(164,174,166),14*g(865,591,42,30)+2.7*sm+3.1*f-14*g(774,631,72,17))
-mat(ell(816,611,35,16)*m,(75,99,111),15*g(834,602,18,10)+2*sm)
-mat(ell(815,609,29,12)*m,(26,38,44),3*f+9*g(830,610,15,5))
-mat(ell(818,608,22,6)*m,(20,29,34),2*f)
-for cx,cy,rx,ry in [(769,612,6,3),(788,594,6,2.7),(852,597,5.5,2.4),(872,611,6,3.7),(856,627,5,3.5)]:
-    mat(ell(cx,cy,rx,ry)*m,(63,91,108),3.7*sm)
-    mat(ell(cx,cy+1,rx*.74,ry*.68)*m,(30,51,66),5*g(cx+3,cy,4,3))
-ovalband(818,612,32,13.2,1.7,(186,189,169),2.6*sm+8*g(830,614,17,10))
+mat(m,(166,172,160),19*g(868,597,38,25)+3*sm+2.6*f-16*g(766,634,68,17))
+# A shaped mouth; pinhole openings are inset and get a tiny return of glaze.
+mouth=mask([(782,610),(784,604),(791,600),(803,597),(823,596),(837,599),(847,605),(850,611),
+            (846,618),(838,622),(823,626),(805,624),(791,619),(786,615)])
+mat(mouth*m,(64,94,105),14*g(843,602,14,9)+7*sm)
+inner=mask([(787,608),(793,605),(806,601),(826,600),(837,603),(844,607),(845,612),(837,617),
+            (825,620),(806,620),(794,617),(790,613)])
+mat(inner,(25,37,43),11*g(835,604,13,3)+4*sm)
+pool=ell(817,613.1,24.3,5.9)*inner
+mat(pool,(17,25,30),1.3*f+4*g(827,616,13,4))
+# Ink gets its own very small reflection below the lip; avoid a constant white oval.
+mat(pool*g(824,614.7,10.5,.71),(85,103,107),f)
+mat(inner*g(805,616,4.7,.65),(57,74,79),sm)
+for i,(cx,cy,rx,ry) in enumerate([(769,612,6,3),(788,594,6,2.7),(852,597,5.5,2.4),(872,611,6,3.7),(856,627,5,3.5)]):
+    mat(ell(cx,cy,rx,ry)*m,(70,91,100),6*sm)
+    mat(ell(cx-.65,cy+.6,rx*(.71+.035*i),ry*.62)*m,(32,51,59),6*g(cx+3,cy,4,3))
+    mat(ell(cx+rx*.22,cy-ry*.68,rx*.41,1.02)*m,(171,185,173),3*sm+9*g(cx,cy,5,4))
+# Isolated enamel lights, never the entire perimeter. Unequal warmth and lengths.
+for x,y,sx,sy,rgbv in [(835,597,6.0,.95,(210,219,207)),(848,605,3.3,1.1,(203,218,210)),
+                        (867,629,4.9,1.2,(214,220,203)),(877,623,5.5,1.0,(200,211,197)),
+                        (858,638,2.3,2.9,(183,197,187)),(851,654,2.3,8.0,(176,197,194))]:
+    mat(g(x,y,sx,sy)*np.maximum(m,glaze_face)*.72,rgbv,3.5*f)
+# Brown body shows in a few tiny chips; colour is not painted onto all corners.
+for x,y,sx,sy,amp in [(749,633,2.8,.85,.58),(856,639,2.4,1.02,.66),(872,594,2.6,1.05,.46),(784,690,2.6,1.33,.68)]:
+    mat(g(x,y,sx,sy)*np.maximum(m,glaze_face)*amp,(137,107,82),5*sm)
+# Motif painted in multiple deposits with uneven edges and lost tips.
 def motifs(d):
-    for cx,cy in [(761,656),(819,664),(872,651)]:
-        for dx,dy in [(-8,-3),(-4,-7),(0,-5),(3,2),(4,6),(6,3),(2,8)]:
-            k=rng.integers(-7,9)
+    patterns=[
+        (760,657,[(0,-5,2.8,4.0),(-5,-1,3.5,2.1),(5,0,2.6,3.1),(-1,5,2.2,3.0)]),
+        (817,666,[(0,-6,3.1,3.8),(-7,1,3.6,2.3),(5,-1,2.2,2.7),(1,5,3.3,3.1),(6,7,2.3,2.3)]),
+        (872,653,[(-2,-6,2.0,3.8),(-6,0,2.7,2.1),(4,-4,2.3,3.5),(1,4,2.6,2.3)])]
+    brush=np.random.default_rng(411)
+    for cx,cy,spots in patterns:
+        pathseg(d,[(cx-4,cy+9),(cx,cy+3),(cx+1,cy-3)],(61,89,108),1)
+        for dx,dy,sx,sy in spots:
             x,y=cx+dx,cy+dy
-            d.ellipse((x-2,y-2,x+2,y+2),fill=(49+k,76+k,98+k))
-        pathseg(d,[(cx-6,cy+9),(cx,cy+4),(cx+6,cy-6)],(61,90,110),1)
-C=drawing(motifs,.28)
+            t=np.linspace(0,2*np.pi,13)
+            pts=[(x+sx*np.cos(z)*brush.uniform(.68,1.23),y+sy*np.sin(z)*brush.uniform(.72,1.19)) for z in t]
+            d.polygon(pts,fill=(56,87,111))
+            d.ellipse((x-sx*.53,y-sy*.58,x+sx*.55,y+sy*.41),fill=(43,70,95))
+            if dx<0:pathseg(d,[(x,y-sy*.8),(x+1,y-sy*.2)],(75,107,128))
+C=drawing(motifs,.34)
+# Lose the light at three turns, keep the shadow-side edges and the holes definite.
+for x,y,sx,sy,radius,w in [(790,668,3.8,19,2.4,.94),(854,665,3.9,13,2.9,.86),
+                            (853,639,8.0,2.9,2.0,.62),(747,634,5.0,4.0,1.6,.68)]:
+    tame_edge(x,y,sx,sy,radius,w)
+if QUILL:
+    # Thin shaft enters the actual ink pool; shorter, unequal barbs on each side.
+    def quill(d):
+        spine=lambda t:(816+75*t+17*t*t,613-140*t-10*t*t)
+        v=np.array([.84,.54]); pr=np.random.default_rng(786)
+        def boundary(t, side):
+            x0,y0=spine(t)
+            width=(18.0 if side>0 else 13.5)*np.sin(np.pi*(t-.40)/.6)**.72
+            j=.8*np.sin(23*t)+.85*np.sin(63*t)
+            return np.array([x0,y0])+side*(width+j)*v
+        tt=np.linspace(.403,.997,45)
+        for side,col in [(1,(122,113,96)),(-1,(98,94,83))]:
+            polygon=[tuple(boundary(t,side)) for t in tt]+[spine(t) for t in reversed(tt)]
+            d.polygon(polygon,fill=col)
+        for j,t in enumerate(np.linspace(.414,.981,43)):
+            for side in (-1,1):
+                stop=min(.997,t+pr.uniform(.029,.074))
+                a=np.array(spine(t));b=boundary(stop,side)
+                level=pr.integers(-17,24)
+                color=tuple(np.clip(np.array((126,118,101) if side>0 else (109,105,91))+level,0,255))
+                pathseg(d,[a,a*.48+b*.52+[1,-2],b],color)
+        pathseg(d,[spine(t) for t in np.linspace(.0,.992,25)],(167,142,104),2)
+        pathseg(d,[spine(t) for t in np.linspace(.0,.14,9)],(46,45,38),2)
+    C=drawing(quill,.24)
 # Very small scratches and rubbed patches, concentrated at handling and hinges.
 def accents(d):
     for x,y,sx,sy,col,n in [(667,583,13,12,(155,120,75),25),(644,449,7,41,(153,112,63),21),(852,653,12,16,(169,175,161),16)]:
@@ -205,5 +322,6 @@ def accents(d):
 C=drawing(accents)
 # Local paper tooth and vignette, not a global sharpen.
 C*=1-.09*(1-g(573,453,550,461))[...,None]
-get('color').save(sys.argv[1] if len(sys.argv)>1 else 'BODEGON_ESCRITORIO.jpg',quality=92,optimize=True)
+out=sys.argv[1] if len(sys.argv)>1 else 'BODEGON_ESCRITORIO.jpg'
+get('color').save(out,quality=92,optimize=True)
 if len(sys.argv)>2: get('value').save(sys.argv[2],quality=90,optimize=True)

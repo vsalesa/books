@@ -7,7 +7,7 @@
 - [Entrada y selección de referencias](#entrada-y-selección-de-referencias)
 - [Escala de 11 niveles y cálculo](#escala-de-11-niveles-y-cálculo)
 - [185 comprobaciones y pesos](#185-comprobaciones-y-pesos)
-- [Variante de Material para tela](#variante-de-material-para-tela)
+- [Material para tela](#variante-de-material-para-tela) · [Material para cerámica](#variante-de-material-para-cerámica) · [Color aplicado a esmalte](#color-aplicado-a-esmalte)
 - [Perfiles por familia](#perfiles-por-familia-qué-activar-y-qué-buscar)
 - [Perfil de realismo](#perfil-transversal-de-realismo)
 - [Iteración, evidencias y puertas de calidad](#iteración-evidencias-y-puertas-de-calidad)
@@ -351,6 +351,26 @@ En el perfil diagnóstico de **realismo**, reflejos pasan de 15 a 18 y color de 
 | M5e | 0.30 | Comparar apagado/encendido y descartar el detalle sin función observable. |
 
 
+### Variante de Material para cerámica
+
+Para loza, porcelana, gres o terracota, estas 13 hojas **sustituyen** M1–M5 en la zona cerámica. Total nominal **16 puntos**, no se suma al resto de Material. Si no lleva esmalte o es deliberadamente uniforme, justifica los criterios no aplicables y no inventes brillos ni desconchones. En el caso de la loza vidriada, distingue cuerpo, decoración, capa vidriada y contenido (p. ej., tinta).
+
+| ID | Peso | Comprobación y prueba |
+| --- | ---: | --- |
+| CE-M1a | 1.50 | Cuerpo: distinguir loza porosa, porcelana lisa o gres por la cara y por un borde expuesto, sin usar el color como única señal. |
+| CE-M1b | 1.30 | Espesor: labio, pared interior y solape se distinguen en dos cortes homólogos, incluso en gris. P3 sigue siendo dueño de oclusión. |
+| CE-M1c | 1.20 | Identidad de la superficie: si hay una capa vidriada, localizar dónde termina y dónde aflora el cuerpo. Si la pieza es porosa y no vidriada, buscar su diferencia de textura, no exigir esmalte. |
+| CE-M2a | 1.40 | Dirección del trabajo: vueltas de torno, marcas de pincel o irregularidades de molde donde se justifican, no por todo el objeto. |
+| CE-M2b | 1.40 | La textura cambia de escala y visibilidad al girar entre caras; no es una capa de ruido con densidad igual. |
+| CE-M2c | 1.20 | La textura de loza, la tinta seca y el grano del soporte se distinguen en el recorte; comparar con zona intacta. |
+| CE-M3a | 1.60 | Acabado cerámico: el esmalte refleja una fuente con tamaño y dureza plausibles; gris para distinguir brillo de pigmento. El líquido recibe otro brillo dentro de la concavidad, no encima del borde. |
+| CE-M3b | 1.30 | Brillo en transición: desaparece, cambia de anchura o reaparece según el giro; no perfilar de blanco todo el canto. |
+| CE-M3c | 1.10 | Suavidad material: comparar a escala igual una arista firme y otra que rueda sobre el esmalte. Mantener el facetado auténtico y variar solo qué anchura tiene la transición. N3b conserva la lectura del borde de construcción. |
+| CE-M4a | 1.30 | Desconchón situado: comparar una zona intacta y otra gastada; la pérdida de esmalte descubre cuerpo, no una raya decorativa. |
+| CE-M4b | 1.20 | Envejecimiento por uso: huella de dedos, tinta o marcas en bordes y pies solo si son coherentes con la historia o referencia. |
+| CE-M5a | 0.80 | Microdetalle en labios y canto: comprobar que realza espesor o material sin sobrecargar lo intacto. |
+| CE-M5b | 0.70 | A tamaño de salida la pieza debe seguir leyendo como cerámica, no plástico, piedra o un polígono plano. |
+
 ### Color · 10 puntos
 
 #### C1 · Color propio · 2,5 puntos
@@ -403,6 +423,15 @@ En el perfil diagnóstico de **realismo**, reflejos pasan de 15 a 18 y color de 
 | C5d | 0.20 | Separar planos por contraste cromático donde se requiere. |
 | C5e | 0.20 | Para sepia, comprobar dirección y variación del matiz entre luces y sombras, no aplicar tinte plano. |
 
+
+### Color aplicado a esmalte
+
+El esmalte pertenece aquí en cuanto **color**, separado de su brillo y rugosidad en [Material cerámico](#variante-de-material-para-cerámica). No añade peso ni filas de puntuación al catálogo: aplica las hojas existentes al rasgo.
+
+- **C1a/b/c:** compara el color del cuerpo y el del vidriado en la misma luz. En el motivo, localiza depósito más denso, bordes perdidos y zona intacta. Si el pincelado es desigual, no usar sellos idénticos ni marcos perfectos; si la referencia es industrial y uniforme, no introducir defectos por receta.
+- **C2a/c y C3a/b:** compara temperatura y saturación de dos claros y dos medias tintas; diferencia un azul concentrado bajo el esmalte de un claro casi neutro de ventana. El blanco de luz debe interrumpir o velar al pigmento, no blanquear todo el motivo.
+- **C4a/d:** separar color reflejado de azul decorativo, transferencia del entorno y manchas de uso. En prueba con/sin contribución vecina, solo cambia el reflejo, no la decoración, el desconchón ni el contorno.
+- **C5d:** comprueba que la decoración acompaña la transición entre caras del soporte, no que cada plano reciba un relleno de color plano. El espesor y la suavidad no se vuelven a puntuar aquí: son de Material/Naturalidad.
 
 ### Integración · 7 puntos
 
@@ -555,4 +584,4 @@ Puntúa estos ejes de **0 a 100** con la escala común a partir de las hojas enl
 
 ## English: applying the rubric
 
-This is the canonical single-document rubric: weight version 2, 7 weighted groups, 35 parent criteria, 185 base checks, a cloth-specific alternative for Material, 13 object-family profiles and 6 realism dimensions. Use the same stable IDs and weights in every language. Spanish test descriptions are the normative definitions. For a replica, compare matched crops and whole views directly with the original. For new work, use one suitable source per trait and the brief for the overall composition. Freeze reference, scope, applicability, tolerances, material profile and critical leaves before painting. Score only the deepest selected tier. Use 11 anchored levels only if evidence actually distinguishes 10 steps; use coarser fractions otherwise. Report weighted notes, coverage, pending ranges and regressions. Realism is a separate readout of the same observations, never additional points. Gate: 100% evidence, ≥90% overall, every critical leaf at 100%; if realism is required, apply its gate as well. Test at detail and output scale, not just at high zoom. For every correction, record the owning leaf ID, nominal/effective weight and evidence; flag gaps for a future revision instead of moving score mid-run.
+This is the canonical single-document rubric: weight version 2, 7 weighted groups, 35 parent criteria, 185 base checks, cloth and ceramic alternatives for Material and an enamel colour guide, 13 object-family profiles and 6 realism dimensions. Use the same stable IDs and weights in every language. Spanish test descriptions are the normative definitions. For a replica, compare matched crops and whole views directly with the original. For new work, use one suitable source per trait and the brief for the overall composition. Freeze reference, scope, applicability, tolerances, material profile and critical leaves before painting. Score only the deepest selected tier. Use 11 anchored levels only if evidence actually distinguishes 10 steps; use coarser fractions otherwise. Report weighted notes, coverage, pending ranges and regressions. Realism is a separate readout of the same observations, never additional points. Gate: 100% evidence, ≥90% overall, every critical leaf at 100%; if realism is required, apply its gate as well. Test at detail and output scale, not just at high zoom. For every correction, record the owning leaf ID, nominal/effective weight and evidence; flag gaps for a future revision instead of moving score mid-run.
