@@ -136,3 +136,7 @@ La referencia al óleo que aportó Víctor muestra el cambio de plano: pincelada
 ## Corrección de la unión y contraste de los puntos
 
 [Antes y después](BODEGON_COTEJO_PIEL_FRUTA.jpg). La rama anterior salía de la cara lateral. Se ancló aproximadamente 36 píxeles hacia dentro desde el extremo derecho y 7 por debajo del contorno superior local, donde confluyen las franjas; se acortó y se ajustó el pequeño corte claro a la escala de la rama. Se conservaron las posiciones y tamaños de los poros; se eliminó la capa oscura que los hacía parecer un patrón estampado. El centro vuelve a la fórmula suave anterior, con profundidad aumentada un 24 %. No cambian el volumen del fruto ni sus puntos de apoyo.
+
+## Forma y orientación de las hojas
+
+[Antes y después](BODEGON_COTEJO_PIEL_FRUTA.jpg). Los pecíolos salen de dos puntos distintos del tallo y orientan las hojas de manera desigual. Se sustituyeron las palas estrechas y quebradas por dos siluetas elípticas, con nervio curvo, transición tonal a través de la lámina y nervios secundarios apagados. Se conservó la paleta oliva y la colocación del tallo en la fruta. No se repintó la piel ni se cambiaron forma, apoyo o poros del limón.

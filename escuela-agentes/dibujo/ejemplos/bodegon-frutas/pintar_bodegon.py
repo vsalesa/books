@@ -688,8 +688,8 @@ def lemon_sprig(c, ax,ay):
     c=veil(c,(85,79,35),.52*ga(ax+.7,ay+.2,3.,2.7))
     # Work in a small oversampled patch so the short stem and pale torn end
     # read as material, rather than a hard isolated dot.
-    sx,sy=int(ax)-36,int(ay)-112
-    w,h=147,139
+    sx,sy=int(ax)-94,int(ay)-122
+    w,h=222,157
     out=Image.new("RGBA",(w*3,h*3))
     d=ImageDraw.Draw(out)
     def xy(pt):
@@ -704,26 +704,39 @@ def lemon_sprig(c, ax,ay):
         d.polygon([xy(p) for p in pts],fill=co)
     line([(-1.5,2.1),(3,-1),(7,-5),(13,-9),(23,-13)],(75,70,32,255),4.4)
     line([(.8,0),(6,-5.1),(13,-9.6),(22,-14)],(135,135,68,228),1.25)
-    line([(9,-6),(12,-18),(13,-27)],(84,101,39,241),1.85)
-    line([(17,-10),(26,-8),(36,-7)],(85,104,39,237),1.93)
-    def leaf(start,tip,width,bend):
-        a,b=np.array(start),np.array(tip)
-        major=b-a; norm=np.array([-major[1],major[0]])/np.linalg.norm(major)
-        ts=np.linspace(0,1,29)
-        spine=a+ts[:,None]*major+(np.sin(np.pi*ts)*bend)[:,None]*norm
-        fullness=np.sin(np.pi*ts)**1.11
-        left=spine+norm*(fullness*width*(.85+.08*np.sin(23*ts+.5)))[:,None]
-        right=spine-norm*(fullness*width*(1+.07*np.cos(27*ts)))[:,None]
-        poly([*left,*right[::-1]],(49,70,30,250))
-        poly([*spine,*left[::-1]],(89,112,43,241))
-        poly([*(spine*.67+left*.33)[5:21],*(spine*.19+left*.81)[5:21][::-1]],(126,148,66,79))
-        line(list(spine[:25]),(152,161,78,133),.72)
-        for i in [6,9,13,16,19,21]:
-            j=min(i+5,27)
-            line([spine[i],(.31*spine[j]+.69*left[j])],(172,174,88,int(light_seed.integers(43,82))),.43)
-            line([spine[i],(.29*spine[j]+.71*right[j])],(158,161,72,int(light_seed.integers(29,63))),.41)
-    leaf((13,-27),(30,-73),13.1,-5.0)
-    leaf((36,-7),(88,-22),15.8,6.1)
+    line([(7.2,-4.7),(1,-13),(-4,-21)],(76,99,36,250),2.1)
+    line([(17,-10),(24,-6),(32,-4)],(77,99,39,241),2.0)
+    def leaf(start,tip,width,bend,hue,phase):
+        # Elliptic citrus blade, changing cross-section along a curved
+        # midrib. Render gradual values across the blade, not two halves.
+        a,b=np.array(xy(start))/3.,np.array(xy(tip))/3.
+        direction=(b-a)/np.linalg.norm(b-a)
+        n=np.array([-direction[1],direction[0]])
+        yy,xx=np.mgrid[:h*3,:w*3]/3.
+        vx=xx-a[0]; vy=yy-a[1]
+        t=np.clip((vx*direction[0]+vy*direction[1])/np.linalg.norm(b-a),0,1)
+        bend_curve=bend*np.sin(np.pi*t)*(.75+.25*t)
+        p0=(vx*n[0]+vy*n[1])-bend_curve
+        edge_roll=1+.044*np.sin(29*t+phase)+.022*np.sin(49*t+.7)
+        thick=width*np.sin(np.pi*t)**.93*edge_roll
+        thick*=np.where(p0<0,1.04-.23*t,.86+.13*t)
+        u=p0/(thick+.15)
+        envelope=(1-smooth(.975,1.01,np.abs(u)))*smooth(.005,.031,t)*(1-smooth(.984,.999,t))
+        hue0=np.array(hue)[None,None,:].astype(float)
+        # Vein side facing the upper-left light lifts, then rolls into shadow.
+        blade_light=(12*np.exp(-.5*((u+.30)/.44)**2)-11*smooth(.0,.93,u)
+                     -9*smooth(.62,.98,np.abs(u))+7*np.sin(np.pi*t))
+        sub=gaussian_filter(light_seed.normal(size=(h*3,w*3)),(3.1,4.2))
+        sub/=sub.std()+1.e-8
+        veins=np.exp(-((np.sin(np.pi*(14*t-1.6*np.abs(u)+.14*np.sin(9*t))))/.34)**2)
+        veins*=smooth(.09,.28,np.abs(u))*(1-smooth(.69,.94,np.abs(u)))
+        light=hue0+(blade_light+3.1*sub+4.4*veins)[...,None]*[1,.98,.69]
+        mid=np.exp(-.5*(p0/.46)**2)*smooth(.01,.12,t)*(1-smooth(.73,.97,t))
+        light+=mid[...,None]*[30,27,13]
+        overlay=np.uint8(np.clip(np.dstack((light,255*envelope)),0,255))
+        out.alpha_composite(Image.fromarray(overlay))
+    leaf((-4,-21),(-39,-74),14.7,-5.7,(63,85,34),.75)
+    leaf((32,-4),(104,7),16.7,7.1,(66,91,36),1.37)
     # Tiny pale cut face at the end of the short fork, not on the fruit skin.
     poly([(21.8,-11.5),(22.5,-15.0),(24.5,-15.5),(26.0,-13.6),(24.2,-11.6)],(212,202,153,242))
     line([(22.0,-12.1),(24.4,-12.2)],(97,83,42,197),.66)
