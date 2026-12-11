@@ -23,7 +23,21 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 21:30 Madrid · Cara de la uña F1 · 39 pruebas desde la selección enviada 143 (144–182).
+**Último cotejo para el SVG:** 11 dic., tanda 22:00 Madrid · Giro lateral F2–F3 · 42 pruebas desde la selección enviada 143 (144–185).
+
+### 11 dic., 22:00 Madrid · Giro lateral del segundo dedo
+
+[Cotejo interno 183–185: original, control 171, superposición al 50 %, recorte y conjunto](PIE_F2_CONTACTO_LATERAL_COTEJO_INTERNO.jpg) · [Script](estudio_f2_contacto_lateral.py).
+
+**Variable dueña:** L2d, continuidad del giro (v2, 0,67 puntos nominales; peso efectivo del microrecorte sin fijar). La referencia muestra una transición de la cara a un flanco amplio, mientras el control parece dos caras separadas por una raya. Criterio: se lee el giro sin engrosar esa raya ni alterar uña, silueta, suela o correa. El encaje de la superposición es aproximado.
+
+| Prueba | Cambio | Resultado |
+| --- | --- | --- |
+| 183 | Semitono ancho y leve, 247 px | Suaviza el centro del recorte, pero el giro se pierde junto a la punta, como en el control. |
+| 184 | Caída más profunda y estrecha, 247 px | En recorte refuerza el surco en vez de construir el flanco. |
+| 185 | Caída desplazada hacia el inicio del solape, 248 px | Reduce la dureza arriba; no devuelve el apoyo de la punta en la vista del pie. |
+
+**Decisión:** tres descartes. Sigue la correa 171 como estudio, sin integrar ni cambiar notas. Próxima hipótesis: separar sombra de contacto bajo F2 de la sombra propia (L3), empezando por identificar dónde apoya la punta; no oscurecer otra vez el surco F2–F3.
 
 ### 11 dic., 21:30 Madrid · Cara de la uña del dedo gordo
 
