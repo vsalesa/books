@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 08:00 Madrid · Borde claro interior de correa · 70 cotejos desde la última entrega.
+**Último cotejo para el SVG:** 11 dic., tanda 08:30 Madrid · Relieve interior del cuero · 73 cotejos desde la última entrega.
+
+### 11 dic., 08:30 Madrid · Correa: un pliegue interior modelado con tonos
+
+[Original, control 64, variantes y superposición al 50 %](PIE_CORREA_PLIEGUE_COTEJO_INTERNO.jpg) · [Script](estudio_pliegue_correa.py). Se comparó una sola zona del cuero, sin alterar sus bordes ni tomar píxeles de la referencia. El encaje de referencia es orientativo.
+
+| Cotejo | Cambio | Resultado |
+| --- | --- | --- |
+| 71 | Cresta y surco finos, 114 px | Añade una raya encima de las marcas existentes. |
+| 72 | Degradado ancho luz/sombra, 340 px | Se lee mejor un giro; la superficie conserva aspecto liso. |
+| 73 | Pliegue curvo que pierde fuerza y se bifurca, 322 px | Se distingue ampliado, pero a escala del pie apenas cambia el material. |
+
+**Decisión:** conservar 64 sin otra capa ni cambio de nota. La dirección del relieve no basta sin rehacer la transición tonal y las vetas reales del cuero. Para no repetir el mismo ajuste, pasar a otra parte del pie: revisar un tramo de la cara lateral de la suela separando su volumen de la línea de pespunte.
 
 ### 11 dic., 08:00 Madrid · Correa: el reflejo interior y el apoyo
 
