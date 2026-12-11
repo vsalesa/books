@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 06:30 Madrid · Apoyo corto de F3 · 61 cotejos desde la última entrega.
+**Último cotejo para el SVG:** 11 dic., tanda 07:00 Madrid · Lengüeta lateral de la correa · 64 cotejos desde la última entrega.
+
+### 11 dic., 07:00 Madrid · Correa: el cuero llega a la plantilla
+
+[Original, control, variantes y superposición al 50 %](PIE_CORREA_LENGUETA_COTEJO_INTERNO.jpg) · [Script](estudio_lengueta_lateral.py). En el control, la correa acaba en una punta que parece suspendida. En el original, conserva ancho hasta el asiento; la textura y una sombra corta cierran la unión. El cotejo usa un encaje orientativo. Se preservan piel, pespunte y suela exterior; el material procede solo del estudio.
+
+| Cotejo | Cambio | Resultado |
+| --- | --- | --- |
+| 62 | Prolongación estrecha, 518 px | Llega a la plantilla, pero parece un apéndice fino. |
+| 63 | Prolongación más ancha, 645 px | Ancho más cercano, con una cara lisa que parece recortada. |
+| 64 | Mismo ancho con giro de luz y sombra, 665 px | Se lee mejor dónde se dobla el cuero, también en la vista del pie. Falta integrar la base y continuar la veta. |
+
+**Capa de estudio retenida:** [64, RGBA en (1043, 355)](PIE_CORREA_LENGUETA_CAPA.png), encima del control que incluye la plantilla 42 y la uña 52. La recomposición coincide píxel a píxel con 64. No se toca el máster ni se sube nota. **Siguiente:** integrar el final con una sombra corta apoyada en la plantilla, sin prolongarla al pespunte.
 
 ### 11 dic., 06:30 Madrid · F3: sombra proyectada bajo la punta
 
