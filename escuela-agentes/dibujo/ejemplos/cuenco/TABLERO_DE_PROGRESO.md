@@ -23,7 +23,22 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 16:00 Madrid · Placa F1 con dos anclas · 6 pruebas desde la selección enviada 143 (144–149).
+**Último cotejo para el SVG:** 11 dic., tanda 16:30 Madrid · Pliegue de F3 · 9 pruebas desde la selección enviada 143 (144–152).
+
+### 11 dic., 16:30 Madrid · Pliegue de la falange de F3
+
+[Cotejo interno 150–152: original, control 143, tres variantes, superposición al 50 % y vistas de pie y conjunto](PIE_F3_PLIEGUE_COTEJO_INTERNO.jpg) · [Script de la prueba](estudio_f3_pliegue.py).
+
+Se fijaron silueta, uña, correa y suela. El original presenta una transición de la cresta iluminada al valle que continúa hacia los flancos; en el estudio dominan dos trazos cortos. Se probó reemplazar ese contraste mediante un giro tonal local, no mediante un filtro de nitidez. Alineación aproximada: sirve para observar el desvío, no para medir correspondencia exacta de píxeles.
+
+| Prueba | Cambio | Resultado |
+| --- | --- | --- |
+| 150 | Curva suave y media tinta, 377 px | Atenúa la raya pero apenas hace visible el giro. |
+| 151 | Valle más corto y firme, 381 px | Se lee mejor en el recorte, pero aún como una raya: no cambia el relieve del dedo a escala del pie. |
+| 152 | Giro ancho de la piel, 404 px | Dilución excesiva; pierde definición sin recuperar el volumen del original. |
+
+**Decisión:** ninguna pasa al estudio. No cambia la nota ni el máster. Siguiente: establecer primero el valor del lateral de F3 y comprobar que el pliegue se lee por el giro entre planos sin oscurecer toda la falange.
+
 
 ### 11 dic., 16:00 Madrid · Anchura de la uña de F1 y borde libre
 
