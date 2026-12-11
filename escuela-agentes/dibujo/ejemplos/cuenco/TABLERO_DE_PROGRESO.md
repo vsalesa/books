@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 15:00 Madrid · Nitidez constructiva de los dedos · 14 pruebas desde la selección 128 (130–143); nueva selección 143.
+**Último cotejo para el SVG:** 11 dic., tanda 15:30 Madrid · Uña ancha de F1 · 3 pruebas desde la selección enviada 143 (144–146).
+
+### 11 dic., 15:30 Madrid · Plano y borde libre del dedo gordo
+
+[Cotejo interno y superposición al 50 %](PIE_F1_PLACA_ANCHA_COTEJO_INTERNO.jpg). En el original la uña curva sobre la punta y el borde proyecta una sombra estrecha; en el estudio se lee más como un triángulo claro. Se fijó la geometría del pie y se limitaron las pruebas al plano de la uña y su borde.
+
+| Cotejo | Cambio | Resultado |
+| --- | --- | --- |
+| 144 | Rebajar el blanco, 332 px | Quita el destello, pero desaparece parte del borde. |
+| 145 | Borde libre curvo y contacto corto, 381 px | Se lee mejor ampliado, no a tamaño del pie. |
+| 146 | Borde anterior más giro lateral, 401 px | Aún no reproduce la anchura de la placa y apenas cambia el conjunto. |
+
+**Decisión:** conservar 143; sin capa ni nota nueva. Antes de oscurecer otra vez el borde de F1, fijar los dos extremos visibles y construir la anchura de su placa por tramos. Si no se distingue mejor en conjunto, pasar a pliegues de falange en una zona acotada.
 
 ### 11 dic., 15:00 Madrid · Uñas, pliegues y separación sin enfoque global
 
