@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 11:00 Madrid · Planos dorsales F3–F4 · 107 cotejos desde la última selección enviada.
+**Último cotejo para el SVG:** 11 dic., tanda 11:30 Madrid · Reservas de grafito en los dorsos · 110 cotejos desde la última selección enviada.
+
+### 11 dic., 11:30 Madrid · Grano en medias tintas sobre la capa 106
+
+[Original, control, variantes y superposición al 50 %](PIE_RESERVAS_DORSALES_COTEJO_INTERNO.jpg) · [Script](estudio_reservas_dorsales.py). Se fijan los claros, las uñas y la silueta. Se deposita grafito solo en bandas de media tinta de los dorsos; los huecos conservan el color del control. El encaje de referencia es orientativo.
+
+| Cotejo | Cambio | Resultado |
+| --- | --- | --- |
+| 108 | Grano fino en las dos medias tintas, 1686 px | Atenúa la luz próxima sin darle textura visible a tamaño final. |
+| 109 | Dos escalas de grano con carga desigual, 1303 px | Se distingue en recorte; la transición tiende a dividirse en manchas. |
+| 110 | Menor carga sobre las reservas, 1191 px | Conserva mejor la luz local; la mejora se pierde en la vista del pie. |
+
+**Decisión:** conservar 106, sin capa de grano ni cambio de nota. Para no repetir el ajuste, pasar a otra causa visible: la uña de F4 se sigue leyendo por un contorno demasiado cerrado. Probar una placa clara y un borde libre corto, sin alterar sus dimensiones.
 
 ### 11 dic., 11:00 Madrid · Pie: comprobar un área más amplia antes del grano
 
