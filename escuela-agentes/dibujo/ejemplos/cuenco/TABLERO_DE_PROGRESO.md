@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 05:00 Madrid · Planos de la uña de F3 · 52 cotejos desde la última entrega.
+**Último cotejo para el SVG:** 11 dic., tanda 05:30 Madrid · Caída lateral de la uña de F3 · 55 cotejos desde la última entrega.
+
+**F3 · Definir el lateral sin volver al aro.** Sobre la uña 52 fijé la placa y el borde libre. El original tiene una caída visible en el lado derecho de la uña, que se pierde antes de cerrar el contorno. Probé una franja acotada a ese lado; la referencia solo aparece en el cotejo, con encaje aproximado.
+
+| Cotejo | Cambio | Resultado |
+| --- | --- | --- |
+| 53 | Surco estrecho, 44 px | Devuelve la sensación de uña delimitada con una raya. |
+| 54 | Transición ancha con luz de la placa junto al lateral, 110 px | El lateral se reconoce en recorte, pero reaparece una curva casi continua. |
+| 55 | Pérdida progresiva del lateral a ambos extremos, 104 px | Conserva mejor la placa, pero el cambio no compensa la falta de volumen del dedo a escala del pie. |
+
+[Original, pruebas, superposición al 50 % y conjunto](PIE_F3_UNA_LATERAL_COTEJO_INTERNO.jpg) · [Script](estudio_f3_una_lateral.py). No se conservó otra capa; la uña 52 sigue en el estudio. Máster y puntuación intactos. **Siguiente:** examinar el giro de la piel por debajo de la uña de F3, primero sin grano y sin tocar la placa. Evitar una línea oscura en el canto del dedo.
+
+### Tanda anterior · Planos de la uña de F3
 
 **F3 · La uña debe leerse por su superficie y borde libre.** La referencia muestra un canto claro oblicuo y una caída lateral, mientras que la copia cerraba la uña con un arco oscuro. Mantengo el eje y el apoyo del dedo, y atenúo el arco anterior solo en la zona de la uña. No importo píxeles de la referencia.
 
