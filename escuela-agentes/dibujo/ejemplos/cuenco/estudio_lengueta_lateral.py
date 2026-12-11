@@ -1,6 +1,3 @@
-"""Correa lateral: reconstruir la lengüeta que llega a la plantilla sin tocar el pespunte.
-Uso: python estudio_lengueta_lateral.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
-"""
 from io import BytesIO
 from pathlib import Path
 from zipfile import ZipFile
@@ -67,56 +64,86 @@ A=np.asarray(base)
 p=Image.open("PIE_F3_UNA_CAPA.png").convert("RGBA")
 base.paste(p,(941,361),p)
 A=np.asarray(base)
-from scipy.ndimage import map_coordinates
-ys=[355,362,369,375,381,386,389,391]
-left=PchipInterpolator(ys,[1052,1050,1047,1045,1045,1045,1046,1049])(np.clip(Y,355,391))
-footbed=390-.31*(X-1048)
-def render(right,fold,catch):
-    edge=PchipInterpolator(ys,right)(np.clip(Y,355,391))
-    t=np.clip((X-left)/np.maximum(1,edge-left),0,1)
-    w=np.minimum(np.clip((X-left+.45)/1.15,0,1),np.clip((edge-X+.3)/1.2,0,1))
-    w*=np.clip((Y-355)/10,0,1)*np.clip((footbed-Y)/1.5,0,1)
-    w*=(X>=1043)&(X<1082)&(Y<391)
-    sy=353+(Y-355)*.25
-    sx=1058+t*12-(Y-355)*.26
-    idx=np.where(w>0)
-    px=np.stack([map_coordinates(A[...,c].astype(float),(sy[idx],sx[idx]),order=1) for c in range(3)],axis=-1)
-    bend=fold*np.exp(-((t[idx]-.72)/.25)**2)
-    rim=catch*np.exp(-((t[idx]-.22)/.23)**2-((Y[idx]-380)/9)**2)
-    B=A.copy()
-    B[idx]=np.uint8(np.clip(np.rint(A[idx]*(1-w[idx][:,None])+(px+(rim-bend)[:,None])*w[idx][:,None]),0,255))
-    changed=np.any(A!=B,axis=2)
-    assert changed.any() and not np.any(changed & ((w==0)|(Y>=footbed)))
-    print(int(changed.sum()))
-    return Image.fromarray(B)
-c62=render([1073,1069,1064,1060,1057,1055,1054,1052],0,0)
-c63=render([1073,1071,1069,1065,1063,1061,1058,1053],0,0)
-c64=render([1073,1071,1069,1065,1063,1061,1058,1053],17,10)
-out=[("ORIGINAL",aligned),("CONTROL",base),("62 · LENGÜETA ESTRECHA",c62),("63 · LENGÜETA ANCHA",c63),("64 · GIRO DEL CUERO",c64)]
-q=Image.new("RGB",(1370,688),"#f4ede3")
+p=Image.open("PIE_CORREA_LENGUETA_CAPA.png").convert("RGBA")
+base.paste(p,(1043,355),p)
+A=np.asarray(base)
+from scipy.ndimage import gaussian_filter
+def smooth(v):
+    v=np.clip(v,0,1); return v*v*(3-2*v)
+left=PchipInterpolator([348,358,368,378,390],[982,978,975,971,976])(np.clip(Y,348,390))
+right=PchipInterpolator([348,358,368,378,390],[1008,1006,1002,999,999])(np.clip(Y,348,390))
+outline=PchipInterpolator([972,977,982,988,994,999],[386,390,392,392,390,385])(np.clip(X,972,999))
+nail=((X-981.4)/6.7)**2+((Y-377.8)/6.9)**2
+mask=(smooth((X-left-1.6)/3.3)*smooth((right-X-1.4)/3.7)*
+      smooth((Y-351)/5.5)*smooth((outline-1.1-Y)/3.3)*smooth((nail-1)/.65))
+rng=np.random.default_rng(864023)
+def field(sy,sx):
+    n=gaussian_filter(rng.normal(size=A.shape[:2]),(sy,sx))
+    return np.clip(n/(n.std()+1e-8),-2.7,2.7)
+small=field(.46,.51)
+tooth=field(.83,1.05)
+group=field(2.6,3.8)
+coarse=field(1.48,1.72)
+lead=field(1.00,1.6)
+# Local representation of load and bare paper. Higher pressure fills more
+# grain; an interrupted light touch leaves gaps instead of adding white noise.
+pressure=np.clip(.18+.64*g(990,380,7.7,8.0,-.17)+.25*g(978,371,5.7,11,.24),0,1)
+mid=g(988,366,8.7,9.3,-.48)
+reflected=g(990,360,7.6,7.2,-.37)
+def deposition(f, load, scale=1):
+    grains=np.power(np.clip(.26+.32*f+.53*load,0,1.35),1.25)
+    mean=gaussian_filter(grains,3)
+    return (mean-grains)*scale
+p=Image.open("PIE_PLANOS_DORSALES_CAPA.png").convert("RGBA")
+base.paste(p,(939,324),p)
+A=np.asarray(base)
+p=Image.open("PIE_F4_PLACA_CAPA.png").convert("RGBA")
+base.paste(p,(973,370),p)
+A=np.asarray(base)
+# Keep the selected dry graphite layer active as the control.
+p=Image.open("PIE_GRAFITO_PAPEL_CAPA.png").convert("RGBA")
+base.paste(p,(890,319),p)
+A=np.asarray(base)
+p=Image.open("PIE_MICRODETALLE_CAPA.png").convert("RGBA")
+base.paste(p,(896,324),p)
+A=np.asarray(base)
+p=Image.open('PIE_CORREA_CONTINUIDAD_CAPA.png').convert('RGBA')
+base.paste(p,(1041,356),p)
+A=np.asarray(base)
+# Work strictly inside the 171 profile. Separate slope, reflected light and the sole.
+yy=[354,362,370,378,385,390,394,397]
+l=PchipInterpolator(yy,[1054,1049,1045,1042,1041,1041,1042,1044])(np.clip(Y,354,397))
+edge_r=PchipInterpolator(yy,[1078,1073,1068,1064,1060,1057,1051,1044])(np.clip(Y,354,397))
+w=np.maximum(edge_r-l,1)
+s=(X-l)/w
+ground=np.interp(X,[1037,1046,1054,1064],[396,394,392,389.5])
+m=smooth((s-.05)/.11)*smooth((.95-s)/.15)*smooth((ground-.55-Y)/2)*smooth((Y-362)/8)
+def local(name,widen,light,dark):
+    # A local, tapered pool, not a rim light that traces the entire silhouette.
+    c=.26+.10*smooth((Y-373)/12)
+    radial=np.exp(-.5*((s-c)/(widen+.045*smooth((Y-369)/13)))**2)
+    lift=radial*np.exp(-.5*((Y-380.5)/7.0)**2)
+    shade=np.exp(-.5*((s-.68)/.25)**2-.5*((Y-381)/8.6)**2)
+    delta=m*(light*lift-dark*shade)
+    b=np.uint8(np.clip(np.round(A+delta[...,None]*[1,.98,.92]),0,255))
+    assert np.array_equal(b[m==0],A[m==0])
+    print(name,int(np.any(b!=A,axis=-1).sum()))
+    return name,Image.fromarray(b)
+tests=[local('174 · reflejo estrecho',.10,23,0),local('175 · media tinta ancha',.23,26,0),local('176 · dos planos',.22,33,12)]
+out=[('ORIGINAL',aligned),('CONTROL · ESTUDIO 171',base),*tests]
+q=Image.new('RGB',(1260,445),'#f4ede3')
 d=ImageDraw.Draw(q)
 font=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf',14)
-def detail(im): return im.crop((1025,300,1125,400)).resize((258,216),Image.Resampling.LANCZOS)
+def detail(im): return im.crop((1017,340,1103,402)).resize((238,156),Image.Resampling.LANCZOS)
 for i,(name,im) in enumerate(out):
-    x=8+i*273
-    d.text((x,8),name,fill='#38291f',font=font)
-    q.paste(detail(im),(x,29))
+    x=4+i*252
+    d.text((x+3,3),name,fill='#38291f',font=font)
+    q.paste(detail(im),(x,24))
     if i:
-        d.text((x,251),"ORIGINAL ENCIMA · 50 %",fill='#38291f',font=font)
-        q.paste(Image.blend(detail(im),detail(aligned),.5),(x,272))
-    d.text((x,494),"PIE · ESCALA DEL DOCUMENTO",fill='#38291f',font=font)
-    q.paste(im.crop((864,325,1122,437)),(x,515))
-    whole=r.copy() if i==0 else im.copy()
-    whole.thumbnail((258,56),Image.Resampling.LANCZOS)
-    q.paste(whole,(x+(258-whole.width)//2,630))
-q.save("PIE_CORREA_LENGUETA_COTEJO_INTERNO.jpg",quality=89,optimize=True)
-
-# Candidate only: transparent wherever the control and rendered candidate agree.
-C=np.asarray(c64)
-alpha=np.uint8(np.any(C!=A,axis=-1))*255
-rgba=Image.fromarray(np.dstack((C,alpha)),mode='RGBA').crop((1043,355,1082,391))
-assert rgba.getbbox() is not None
-merged=base.copy()
-merged.paste(rgba,(1043,355),rgba)
-assert np.array_equal(np.asarray(merged),C)
-rgba.save("PIE_CORREA_LENGUETA_CAPA.png")
+        d.text((x+3,188),'Original encima · 50 %',fill='#38291f',font=font)
+        q.paste(Image.blend(detail(im),detail(aligned),.5).resize((190,109),Image.Resampling.LANCZOS),(x+18,207))
+    q.paste(im.crop((870,329,1108,411)),(x,323))
+    whole=(r if i==0 else im).copy()
+    whole.thumbnail((245,32),Image.Resampling.LANCZOS)
+    q.paste(whole,(x+(238-whole.width)//2,409))
+q.save('PIE_CORREA_LATERAL_COTEJO_INTERNO.jpg',quality=90,optimize=True)

@@ -23,7 +23,22 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 20:00 Madrid · Borde continuo de la lengüeta · 30 pruebas desde la selección enviada 143 (144–173).
+**Último cotejo para el SVG:** 11 dic., tanda 20:30 Madrid · Luz lateral de la lengüeta · 33 pruebas desde la selección enviada 143 (144–176).
+
+### 11 dic., 20:30 Madrid · Luz lateral sobre la correa
+
+[Cotejo interno 174–176 con original, control 171, superposición al 50 % y vistas de pie y conjunto](PIE_CORREA_LATERAL_COTEJO_INTERNO.jpg) · [Script](estudio_lengueta_lateral.py).
+
+Solo se cambió el valor dentro del perfil provisional 171. En la referencia se lee un borde estrecho y quebrado frente a una cara de cuero más ancha. Aclarar suavemente el interior de la lengüeta sin cambiar su perfil no reproduce esta separación.
+
+| Prueba | Cambio | Resultado |
+| --- | --- | --- |
+| 174 | Reflejo estrecho, 308 px | Parece una línea suavizada, sin cambio legible de plano. |
+| 175 | Media tinta más ancha, 441 px | Da volumen suave, pero abomba la tira como si fuera cilíndrica. |
+| 176 | Media tinta más clara y lado opuesto más oscuro, 460 px | Refuerza el abombamiento; a escala del pie no se reconoce mejor el cuero. |
+
+**Decisión:** tres descartes. Sigue la capa 171 como estudio, sin integración ni cambio de notas. Alternar ahora al dedo gordo: aislar el borde libre de la uña y comparar tamaño, inclinación y sombra de contacto con el original, sin alterar el grano del empeine.
+ 
 
 ### 11 dic., 20:00 Madrid · Continuidad de la tira hasta la suela
 
