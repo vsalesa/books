@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 03:30 Madrid · Plano de la plantilla bajo los dedos · 42 cotejos desde la última entrega.
+**Último cotejo para el SVG:** 11 dic., tanda 04:00 Madrid · Apoyo individual del segundo dedo · 45 cotejos desde la última entrega.
+
+**F2 · La sombra de contacto no equivale a repasar el borde.** Sobre la plantilla 42 estudié solo la superficie bajo F2. La referencia muestra más oscuridad hacia la unión con F3, no una línea continua alrededor de la punta. En la copia estimé una curva conservadora fuera de la piel para no cambiar dedo, uña, pespunte ni canto.
+
+| Cotejo | Cambio | Resultado |
+| --- | --- | --- |
+| 43 | Filo corto, más oscuro y pegado (146 px) | Parece un contorno añadido. Descartado. |
+| 44 | Sombra abierta, menos intensa (254 px) | Se confunde con la sombra amplia de la plantilla y no se distingue el apoyo. |
+| 45 | Contacto asimétrico hacia F3, con caída más suave (237 px) | No dibuja un filo continuo, pero el pie a escala nativa sigue pareciendo apoyado en una sombra común. |
+
+[Original, pruebas, superposición al 50 % y conjunto](PIE_F2_APOYO_INDIVIDUAL_COTEJO_INTERNO.jpg) · [Script](estudio_f2_apoyo_individual.py). No se conservó ninguna nueva capa ni se cambió la puntuación. La plantilla 42 sigue como capa de estudio. **Siguiente:** examinar F3 por separado, comparando cuánto cambia el apoyo al cambiar la forma de la base del dedo, no solo el tono del suelo.
+
+### Tanda anterior · Plano de la plantilla
 
 **F8 · La plantilla debe leerse como una superficie, no como una raya blanca.** Estimé dos curvas sobre el dibujo propio: el final de las puntas y el comienzo de la costura. Limité la pintura a la franja intermedia, evitando las uñas, la piel clara y el pespunte. En la referencia el plano claro ocupa más superficie y se oscurece junto a los dedos, sin un ribete regular.
 
