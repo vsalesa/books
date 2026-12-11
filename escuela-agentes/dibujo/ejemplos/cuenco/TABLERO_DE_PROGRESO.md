@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 00:30 Madrid · Cruce alto de las tiras · 23 cotejos desde la última entrega.
+**Último cotejo para el SVG:** 11 dic., tanda 01:00 Madrid · Anchura en la cima de la tira · 26 cotejos desde la última entrega.
+
+**F7 · Ensanchar no es elevar todo el arco.** Aislé el tramo alto de la tira delantera y comparé tres repartos de anchura, usando solo la pintura del montaje para reconstruirlos. En el original la cara de cuero es más ancha y el borde hacia el empeine se lee con menos dentado. No cambié la segunda tira, los dedos ni la suela.
+
+| Cotejo | Cambio | Resultado |
+| --- | --- | --- |
+| 24 | Abrir solo hacia el empeine (2.122 px) | Reduce el hueco, pero aplana la abertura y conserva la cresta del control. |
+| 25 | Elevar solo el borde alto (1.916 px) | Da ancho, pero exagera el pico sin corregir la franja clara sobre el empeine. |
+| 26 | Repartir el ancho entre los dos bordes (2.211 px) | Da cuerpo sin aumentar tanto la altura; queda un dentado claro y la transición hacia el cruce no es natural. Mejor de las tres solo en anchura. |
+
+[Original, variantes, cotejo al 50 % y conjunto](PIE_CORREA_CIMA_COTEJO_INTERNO.jpg) · [Script](estudio_cima_correa.py). Ninguna variante integrada; máster y nota intactos. **Siguiente:** reconstruir el borde inferior del candidato 26 con una curva orgánica y una sombra corta que no toque los dedos; cotejar si desaparece el efecto de cinta recortada. No añadir vetas para disimularlo.
+
+### Tanda anterior · Cruce alto
 
 **F7 · El cruce necesita una cara de cuero más ancha, no un borde más marcado.** En el recorte original el borde de la tira cercana continúa al pasar por delante; el borde de la segunda se interrumpe. La superposición muestra una diferencia grande de recorrido y anchura en esta zona, aunque no calibra la posición exacta del cuero porque el registro se apoya en la suela. Aislé el cruce en la copia y mantuve todos los contornos exteriores.
 
