@@ -96,6 +96,9 @@ Un recorte no es una hoja terminal si contiene dos rasgos visibles que requieren
 **Microrrelieve y acabado / Microrelief and finish.** En una superficie porosa y satinada, resuelve por separado el pigmento, la forma, el perfil de cada hoyuelo y el reflejo. Un poro no es un punto negro: el borde orientado a la luz y la pared en sombra se alternan a escalas distintas. Modula su densidad en grupos y comprímelos según el escorzo. Aplica al final un brillo ancho, difuso e interrumpido por el relieve local; la luz no tiene que borrar los poros ni formar un espejo. Comprueba en recorte y en el conjunto.
 *For a porous satin finish, separate pigmentation, macro form, pore relief and sheen. Vary pore size, lighting and grouping; foreshorten toward the contour. Add a broad, soft reflection modulated by microrelief, not a mirror patch or a flat stipple. Check at both crop and composition scale.*
 
+**Regularidad por variable / Variable-specific regularity.** No confundas borde, tamaño, separación y brillo. Una superficie puede pedir marcas de contorno irregular pero separación bastante constante. Si el espaciado es regular sobre un volumen, constrúyelo allí primero: en perspectiva se comprime hacia los bordes. No uses una rejilla plana como sustituto del giro ni exageres el azar sin evidencia.
+*Separate edge shape, size, spacing and sheen. Marks can have irregular outlines at roughly even surface spacing. Build that spacing on the volume; foreshorten it in the projected image.*
+
 ### Entorno y superficies de apoyo / Setting and support surfaces
 
 1. **Antes del detalle:** haz una prueba sin los protagonistas. Sitúa fondo, superficie de apoyo, planos y uniones; marca el eje de perspectiva y la procedencia de la luz. Si no se distingue horizontal de vertical o qué pieza está encima, corrige valores y bordes, no añadas trama.

@@ -124,3 +124,7 @@ La referencia al óleo que aportó Víctor muestra el cambio de plano: pincelada
 ## Piel satinada y porosa del limón, hombro dorado de la manzana
 
 [Antes y después con dos recortes](BODEGON_COTEJO_PIEL_FRUTA.jpg). En el limón, se separaron hoyuelos de distinto diámetro y agrupación, microrrelieve orientado a la luz y reflejo satinado que deja ver la piel. Los extremos conservan matices verdes y la cara en sombra pasa a ocre. Se conservó la intensidad de poro moderada; la alta competía con el volumen. En la manzana se amplió la zona exterior amarilla y se fundió con el rojo y el ocre sin alterar la cavidad. Se mantuvieron soportes, plato, tela y pera.
+
+## Separación de los hoyuelos sobre la piel
+
+[Antes y después](BODEGON_COTEJO_PIEL_FRUTA.jpg). En lugar de dispersarlos al azar sobre una imagen plana, se distribuyeron con una cadencia regular sobre la superficie curva y luego se proyectaron al dibujo. Cerca del contorno se comprimen en la proyección; se conserva una ligera variación en forma y orientación. Hay un centro hundido y un borde iluminado, con brillo satinado encima. Se compararon dos diámetros y se eligió el mayor porque se lee en el conjunto. La regularidad es un criterio de representación en este ejercicio, no una afirmación de que la piel real tenga distancias idénticas. La manzana no se modificó.

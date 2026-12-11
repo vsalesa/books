@@ -294,28 +294,51 @@ def fruit(c,kind,x,y,rx,ry,angle,pigment,contour_only=False):
         def citrus_field(sy,sx):
             p=gaussian_filter(citrus_rng.normal(size=(H,W)),(sy,sx))
             return p/(p.std()+1e-8)
-        # Depressions at different scales on top of low surface bumps:
-        # each pore has a recessed centre and one light return, not a dot.
-        bumps=.85*citrus_field(1.42,1.66)+.39*citrus_field(2.48,2.77)
-        groups=np.clip(.76+.30*citrus_field(5,6),.2,1.36)
-        tooth=Image.new("L",(W,H)); pen=ImageDraw.Draw(tooth)
-        for _ in range(1530):
-            xx=int(citrus_rng.integers(x-rx-1,x+rx+1)); yy=int(citrus_rng.integers(y-ry-1,y+ry+1))
-            if rr[yy,xx]>.977 or citrus_rng.random()>.61*min(1.4,groups[yy,xx]):continue
-            r0=float(citrus_rng.uniform(.68,2.8))
-            lens=.51+.48*z[yy,xx]
-            ang=np.linspace(0,2*np.pi,8,endpoint=False)+citrus_rng.uniform(-.5,.5)
-            spans=citrus_rng.uniform(.63,1.31,len(ang))
-            pts=[(xx+r0*k*np.cos(a0),yy+lens*r0*k*np.sin(a0)) for a0,k in zip(ang,spans)]
-            pen.polygon(pts,fill=int(citrus_rng.integers(43,167)))
-        pore=gaussian_filter(np.asarray(tooth,dtype=float)/255,.64)
-        relief=gaussian_filter(np.clip(bumps-.13,-1.3,1.75),.52)-1.48*pore
-        gy,gx=np.gradient(relief)
-        grain_power=float(os.environ.get("BODEGON_LIMON_GRANO","1.05"))
-        rind=np.clip((.56*gx+.69*gy)*58,-23,27)*groups
-        rind*=(.28+.72*smooth(.16,.66,diffuse))*smooth(.99,.82,rr)
-        shadow_pores=18.0*pore*(.65+.35*groups)*smooth(.99,.88,rr)
-        colors+=grain_power*(rind-shadow_pores)[...,None]*v((1,.91,.53))
+        # Near-even spacing on the curved surface (not a flat pixel grid).
+        # Fibonacci samples on a hemisphere keep a regular nearest-neighbour
+        # spacing while the projected centres naturally pack at the rim.
+        bumps=.55*citrus_field(1.42,1.66)+.27*citrus_field(2.48,2.77)
+        groups=np.clip(.92+.11*citrus_field(5,6),.61,1.24)
+        count=1120
+        golden=np.pi*(3-np.sqrt(5))
+        pitch=float(os.environ.get("BODEGON_LIMON_PORO","1.21"))
+        pore=np.zeros((H,W),dtype=float)
+        glint=np.zeros_like(pore)
+        hollow=np.zeros_like(pore)
+        for k in range(count):
+            face=(k+.5)/count
+            r0=np.sqrt(1-face*face)
+            az=k*golden+.44
+            uu=r0*np.cos(az);vv0=r0*np.sin(az)
+            rr_stretch=1+.016*np.sin(3*az+.5)
+            uu*=((.99-.12*abs(vv0)**1.5)*rr_stretch)
+            px=x+rx*uu*np.cos(theta)-ry*vv0*np.sin(theta)
+            py=y+rx*uu*np.sin(theta)+ry*vv0*np.cos(theta)
+            xx,yy=int(round(px)),int(round(py))
+            if rr[yy,xx]>.997: continue
+            gr=float(citrus_rng.uniform(.87,1.13))*pitch
+            rw=1.74*gr
+            rh=(.60+.40*face)*1.60*gr
+            sl=(slice(yy-5,yy+6),slice(xx-5,xx+6))
+            dx=X[sl]-px;dy=Y[sl]-py
+            alpha=np.arctan2(vv0,uu)
+            ju=dx*np.cos(alpha)+dy*np.sin(alpha)
+            jv=dy*np.cos(alpha)-dx*np.sin(alpha)
+            nr=np.hypot(ju/rh,jv/rw)
+            q=np.arctan2(jv,ju)
+            nr=nr/(1+.095*np.cos(q*3+.07*k)+.062*np.sin(2*q+k))
+            shade=np.clip(.49+.34*diffuse[yy,xx],.46,.86)
+            pit=np.exp(-.5*(nr/.50)**2)
+            ridge=np.exp(-.5*((nr-1.0)/.265)**2)
+            angle_light=(.65*dx+.76*dy)/np.maximum(.45,np.hypot(dx,dy))
+            pore[sl]=np.maximum(pore[sl],(pit*.86+.15*ridge)*shade)
+            glint[sl]=np.maximum(glint[sl],ridge*np.clip(angle_light,0,1)*shade)
+            hollow[sl]=np.maximum(hollow[sl],ridge*np.clip(-angle_light,0,1)*shade)
+        coverage=smooth(1.001,.976,rr)
+        gy,gx=np.gradient(gaussian_filter(bumps,.54))
+        rind=np.clip((.56*gx+.69*gy)*25,-15,17)*groups
+        rind*=(.28+.72*smooth(.16,.66,diffuse))*coverage
+        colors+=(rind+(16.7*glint-11.2*hollow-21.4*pore)*coverage)[...,None]*v((1,.91,.53))
         # Wax is visible as a wide low-saturation highlight with interruptions
         # from local pores. No pure whites, no sharp mirrored shape.
         sat=ga(x-.37*rx,y-.46*ry,.32*rx,.23*ry)*smooth(.39,.91,diffuse)
