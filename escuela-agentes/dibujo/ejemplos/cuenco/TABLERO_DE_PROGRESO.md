@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 07:00 Madrid · Lengüeta lateral de la correa · 64 cotejos desde la última entrega.
+**Último cotejo para el SVG:** 11 dic., tanda 07:30 Madrid · Sombra del asiento de correa · 67 cotejos desde la última entrega.
+
+### 11 dic., 07:30 Madrid · Correa: sombra corta sobre la plantilla
+
+[Cotejo a dos escalas y superposición al 50 %](PIE_CORREA_ASIENTO_SOMBRA_COTEJO_INTERNO.jpg) · [Script](estudio_contacto_lengueta.py). Control con la capa 64 aplicada; se protegen cuero y pespunte. El ajuste de la referencia es orientativo.
+
+| Cotejo | Cambio | Resultado |
+| --- | --- | --- |
+| 65 | Media luna bajo el asiento, 110 px | Produce una línea oscura debajo, pero persiste el halo claro a la izquierda. |
+| 66 | Mancha corta desplazada a la derecha, 112 px | No dibuja tanta raya; pierde conexión con el borde interior. |
+| 67 | Núcleo de contacto con penumbra, 123 px | El apoyo se intuye ampliado, pero no resuelve la separación aparente a escala del pie. |
+
+**Decisión:** conservar 64 sin sumar sombra ni nota. El siguiente ensayo debe separar el halo del contacto: ajustar el borde claro interior donde se junta con la piel, manteniendo fijas la silueta y la luz de la plantilla.
 
 ### 11 dic., 07:00 Madrid · Correa: el cuero llega a la plantilla
 
