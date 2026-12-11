@@ -1,4 +1,4 @@
-![books — Create books with AI](books-heading-montage.png)
+![books — Create books with AI](books-heading-montage-v2.png)
 
 # books
 
