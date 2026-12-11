@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 11 dic., tanda 07:30 Madrid · Sombra del asiento de correa · 67 cotejos desde la última entrega.
+**Último cotejo para el SVG:** 11 dic., tanda 08:00 Madrid · Borde claro interior de correa · 70 cotejos desde la última entrega.
+
+### 11 dic., 08:00 Madrid · Correa: el reflejo interior y el apoyo
+
+[Original, variantes, superposición al 50 % y conjunto](PIE_CORREA_HALO_COTEJO_INTERNO.jpg) · [Script](estudio_halo_lengueta.py). Se atenúa solo el lado claro ajeno a la capa de cuero, sin mover silueta ni tocar el pespunte. El ajuste de la referencia es orientativo.
+
+| Cotejo | Cambio | Resultado |
+| --- | --- | --- |
+| 68 | Atenuación estrecha, 85 px | Cambia un ribete claro por otro más oscuro. |
+| 69 | Caída más ancha a medio tono, 157 px | Rebaja el brillo en el recorte, pero el encuentro sigue pareciendo un recorte. |
+| 70 | Caída concentrada en la parte baja, 124 px | Conserva mejor la luz superior; no cambia la lectura del cuero a escala del pie. |
+
+**Decisión:** conservar 64 sin añadir nueva capa. La franja no es la única causa de que la correa parezca pegada: en el original hay relieve y veta que recorren la cara del cuero. Siguiente: probar un solo pliegue oblicuo en el centro de la correa, separado de su borde y sin ruido general.
 
 ### 11 dic., 07:30 Madrid · Correa: sombra corta sobre la plantilla
 
