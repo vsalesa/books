@@ -23,7 +23,21 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 06:00 Madrid · Luz en el apoyo de F5 · 34 pruebas desde la selección enviada 208 (209–242).
+**Último cotejo para el SVG:** 12 dic., tanda 06:30 Madrid · Vuelta tonal del dedo pequeño · estudio 247 retenido; 39 pruebas desde la selección enviada 208.
+
+### 12 dic., 06:30 Madrid · Vuelta tonal del dedo pequeño
+
+[Cotejo 243–247: original, control 208, superposición al 50 %, pie y escena](PIE_F5_MASAS_TONALES_COTEJO_INTERNO.jpg) · [Script](estudio_f5_masas_tonales.py). En vez de quitar el ribete de forma aislada, se organiza el dedo en lomo claro, media tinta y sombra lateral hasta el borde; la uña, el perfil y las puntadas quedan sin desplazamiento. Registro aproximado.
+
+| Prueba | Cambio y píxeles | Resultado |
+| --- | --- | --- |
+| 243 | Giro suave, 1.147 | Mantiene el volumen general pero deja la línea clara que corta la vuelta. |
+| 244 | Giro largo, 1.167 | Más visible en el pie; se exagera la sombra frente a la del cuarto dedo. |
+| 245 | Sombra exterior, 1.157 | Concentra una franja excesiva junto a la correa. |
+| 246 | Más media tinta, 1.097 | Aplana la luz de la parte superior y no resuelve el borde. |
+| 247 | Giro hasta el borde, 1.183 | El flanco redondea con menos ribete y se separa mejor del cuarto dedo a escala del pie. Sigue lejos el grano seco y aún falta el apoyo junto a F4. |
+
+**Rúbrica:** L2d (L2, continuidad del giro; v2, nominal 0,67; efectivo sin fijar). Se guarda [capa de estudio 247](PIE_F5_VUELTA_TONAL_CAPA.png), origen (1011, 347), encima de todas las capas usadas en el 208. La reconstrucción con la capa es exacta; no se modifica el máster ni se eleva la puntuación por esta mejora parcial. Próximo: cotejar el apoyo junto a F4 con el 247 como nuevo control, sin tocar su nuevo flanco.
 
 ### 12 dic., 06:00 Madrid · Retirar el ribete claro de la piel en F5
 
