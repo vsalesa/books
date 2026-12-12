@@ -23,7 +23,20 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 04:30 Madrid · Arco de la uña F1 · 22 pruebas desde la selección enviada 208 (209–230).
+**Último cotejo para el SVG:** 12 dic., tanda 05:00 Madrid · Placa F1 repintada · 26 pruebas desde la selección enviada 208 (209–234).
+
+### 12 dic., 05:00 Madrid · Repintado de la placa del dedo gordo
+
+[Cotejo 231–234: original, control 208, superposición al 50 %, pie y escena](PIE_F1_PLACA_PINTADA_COTEJO_INTERNO.jpg) · [Script](estudio_f1_placa_pintada.py). Se pinta una placa nueva a partir de los puntos guía del 230, sin reutilizar colores ni trama del original. Se mantiene la silueta y se prueba cuánto borde visible hace falta para distinguir la uña sin rodearla de una línea.
+
+| Prueba | Cambio y píxeles | Resultado |
+| --- | --- | --- |
+| 231 | Placa suave, 356 | Reduce el blanco del estudio, pero la placa queda imprecisa en el pie. |
+| 232 | Giro marcado, 357 | Mejor separación en recorte; la unión lateral pierde claridad al reducir. |
+| 233 | Placa más mate, 357 | Oscurece la superficie y la hace confundirse con la piel. |
+| 234 | Transición corta, 358 | El borde distal se acusa más que el volumen; se vuelve a leer como un trazo. |
+
+**Rúbrica:** L2g (L2, luz y sombra de microrelieve; v2, nominal 0,45; efectivo sin fijar). Sin cambio de puntuación, capa seleccionada ni máster. Siguiente: cambiar de zona y cotejar el lateral del quinto dedo con la suela. Aislar el borde que realmente toca la plantilla del flanco que queda en luz; comprobar primero la forma, sin añadir grano ni uñas.
 
 ### 12 dic., 04:30 Madrid · Arco y proporción de la placa del dedo gordo
 
