@@ -23,7 +23,21 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 16:30 Madrid · Perfil inferior del dedo pequeño · 30 pruebas desde la 312 mostrada.
+**Último cotejo para el SVG:** 12 dic., tanda 17:00 Madrid · Cruce auténtico de las correas A y B · 35 pruebas desde la 312 mostrada.
+
+### 12 dic., 17:00 Madrid · Correa B: el solape se lee, pero falta volumen
+
+[Cotejo 345–349: original, superposición al 50 %, pie y escena](PIE_CORREAS_AB_SOLAPE_COTEJO.jpg) · [Script](estudio_correas_ab_solape.py). Control 312. En el original B desaparece detrás de A con el borde inferior visible en T; es un cruce real, distinto del extremo abierto de A. La referencia se traslada en el encuentro, sin forzar su anchura para que coincida con el estudio.
+
+| Prueba | Lectura |
+| --- | --- |
+| 345 | Oscuro estrecho sobre B. Refuerza el encuentro ampliado, pero se lee como marca al lado de A. |
+| 346 | Sombra corta e irregular. Evita la línea continua, pero se pierde al ver el pie. |
+| 347 | Un canto bajo algo más claro se parece a otro ribete. |
+| 348 | El poro en B se distingue en macro, pero no recupera el volumen ni mejora claramente la unión en el pie entero. |
+| 349 | Al ensanchar el hombro por arriba reaparece un doble borde: no se puede añadir un tramo conservando su arista anterior. |
+
+**Rúbrica v2:** P3a/P3c (0,50 nominal cada una) comprueban orden y ocultación; F2b (0,80) registra el ancho y la continuidad del hombro; M2b (0,80) distingue dirección de fibra en el plano. Sin medición efectiva adicional, nueva nota ni candidata conservada. Próximo: construir B con dos aristas y tres anchos de referencia como una pieza antes de comparar su unión y asiento; si no se sostiene, cambiar al tobillo. Cierre lejano de A pendiente; máster intacto.
 
 ### 12 dic., 16:30 Madrid · Mover sólo el borde de F5 no recupera su apoyo
 
