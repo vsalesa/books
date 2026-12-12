@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 21:30 Madrid · Traslado del anclaje lejano de A · 28 pruebas desde la 365 mostrada.
+**Último cotejo para el SVG:** 12 dic., tanda 22:00 Madrid · Flanco de piel bajo A · 31 pruebas desde la 365 mostrada.
+
+### 12 dic., 22:00 Madrid · El claro baja, pero la correa no gira con el flanco
+
+[Cotejo 394–396: original, superposición al 50 %, pie y escena](PIE_CORREA_A_FLANCO_COTEJO.jpg) · [Script](estudio_correa_a_flanco.py). El control 392 fija la forma de A. Se revisan los valores del flanco que debería ocultarla, con color muestreado de la copia y máscara acotada; ni el cuero ni la línea de la suela cambian de posición. Las variantes 390–393 se regeneran como controles y no se vuelven a contar.
+
+| Prueba | Lectura |
+| --- | --- |
+| 394 | El borde pálido pierde fuerza, pero deja un hilo entre el cuero y la piel. |
+| 395 | La cuña clara resulta menos evidente en macro, pero el degradado se vuelve plano. |
+| 396 | Se reduce el brillo del flanco sin extender la correa; el cierre sigue sin leerse en el pie entero. |
+
+**Rúbrica v2:** L2d (0,67 nominal), el giro tonal sigue sin sostenerse; P5a (0,40), no se valida asiento; P3a (0,50), la oclusión permanece sin resolver. Sin pesos efectivos nuevos ni cambio de nota o capa. Para no repetir el mismo retoque, alternar una tanda al apoyo cercano de A en la suela. Mantener abierto el extremo lejano: antes de volver a sombrearlo hará falta dibujar dónde se ocultan por separado las dos aristas, no sólo oscurecer el flanco. C y máster intactos.
 
 ### 12 dic., 21:30 Madrid · Mover la punta no corrige la forma del flanco que la recibe
 
