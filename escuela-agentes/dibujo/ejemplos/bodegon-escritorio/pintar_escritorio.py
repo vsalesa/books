@@ -287,6 +287,43 @@ C=drawing(motifs,.34)
 for x,y,sx,sy,radius,w in [(790,668,3.8,19,2.4,.94),(854,665,3.9,13,2.9,.86),
                             (853,639,8.0,2.9,2.0,.62),(747,634,5.0,4.0,1.6,.68)]:
     tame_edge(x,y,sx,sy,radius,w)
+# Fired ceramic: pigment lies under the glaze and is independent of specular light.
+# All accents are hand located; the museum photograph provides material cues only.
+def traced(xs,ys,w):
+    curve=PchipInterpolator(xs,ys)(np.clip(X,xs[0],xs[-1]))
+    end=np.clip((X-xs[0])/3,0,1)*np.clip((xs[-1]-X)/3,0,1)
+    return end*np.exp(-.5*((Y-curve)/w)**2)
+def side_gleam(ys,xs,sx):
+    curve=PchipInterpolator(ys,xs)(np.clip(Y,ys[0],ys[-1]))
+    end=np.clip((Y-ys[0])/4,0,1)*np.clip((ys[-1]-Y)/4,0,1)
+    return end*np.exp(-.5*((X-curve)/sx)**2)
+front_edge=traced([742,755,772,792,819,850,870,887],
+                  [628,638,644,651,648,643,636,622],2.7)
+foot_edge=traced([750,769,786,806,825,844,864,883],
+                 [681,685,687,688,687,684,676,663],2.6)
+glaze_deposit=np.clip((.65+.14*sm+.12*drag)*(front_edge+foot_edge),0,.87)
+mat(glaze_face*glaze_deposit,(39,74,107),12*g(878,630,19,44)+8*sm+3*f)
+# Uneven cobalt drifts down the rounded hinge where the glaze thickened.
+for yy,xx,ww,a1 in [([646,656,668,682,688],[791,792,790,789,787],2.65,.42),
+                     ([640,648,655,670,681],[854,855,853,855,853],2.2,.43)]:
+    line=side_gleam(yy,xx,ww)
+    mat(line*glaze_face*a1*np.clip(.7+.24*sm,0,1),(32,64,100),8*sm+3*f)
+# There is one tall reflected window to the right, with a broad tinted skirt and
+# shorter pale cores where curved patches face it. No mirror or outline.
+spark=float(os.getenv('ESTUDIO_FUERZA_ESMALTE','1'))
+facet=side_gleam([628,637,646,659,674],[881,875,873,872,867],2.5)
+splash=side_gleam([639,647,654,660],[864,862,860.5,861.5],1.08)
+roll=traced([819,830,843,852,860,870,880],[640,639,638,637,634,629,624],1.07)
+mouth_arc=traced([830,838,844,849,852],[597,598,602,606,610],.87)
+guard=np.clip(1.-gaussian_filter(inner,.85)*1.12,0,1)
+mat(glaze_face*facet*.37*spark,(202,222,212),6*sm)
+mat(glaze_face*facet*np.clip(.69+.19*sm,0,1)*.76*spark,(241,240,214),3*f)
+mat(glaze_face*splash*.58*spark,(211,226,223),4*sm)
+mat(np.maximum(glaze_face,m)*roll*np.clip(.62+.23*sm,0,1)*.71*spark,(239,232,203),4*f)
+mat(m*guard*mouth_arc*.67*spark,(232,233,208),4*f)
+# Chip interrupts the finish near a lower corner. Body stays warm even with light off.
+chip=mask([(782,685),(785,683),(790,684),(793,688),(788,689),(784,688)])*glaze_face
+mat(chip*.73,(139,117,88),5*sm+2*f)
 if QUILL:
     # Thin shaft enters the actual ink pool; shorter, unequal barbs on each side.
     def quill(d):

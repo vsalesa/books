@@ -37,3 +37,19 @@ El orden de corrección sale de la rúbrica: paño, respuesta del latón, arista
 ## Reproducción
 
 `python pintar_escritorio.py BODEGON_ESCRITORIO.jpg --pluma`. Sin el flag se reproduce la alternativa sin pluma. Para repetir el control de metal, exportar PNG con los dos interruptores anteriores por separado y comparar contra una salida normal. El archivo publicado se reprodujo byte a byte; los JPG se decodificaron completamente. El comparativo se construye con `python comparar_revision.py anterior.jpg actual.jpg sin_pluma.jpg BODEGON_ESCRITORIO_REVISION.jpg` usando el [archivo de partida](https://raw.githubusercontent.com/vsalesa/books/425d48d976fac45c7d46bc04502f36c422804783/escuela-agentes/dibujo/ejemplos/bodegon-escritorio/BODEGON_ESCRITORIO.jpg).
+
+## 12 dic. · El tintero tiene pigmento, esmalte y tinta por separado
+
+[Comparación con luz encendida y apagada](BODEGON_TINTERO_ESMALTE_COTEJO.jpg) · [Referencia de material: tintero del Met](https://collectionapi.metmuseum.org/api/collection/v1/iiif/4424/45954/main-image).
+
+En el original se ven depósitos de azul más densos al reunirse las caras, una cubierta crema y puntos donde el borde pierde esmalte. La versión anterior insinuaba loza por el dibujo azul, pero las caras seguían mates. En esta revisión, una luz estrecha del lado derecho recorre el giro, se interrumpe y no perfila todo el objeto. Debajo queda el pigmento: el azul acumulado no desaparece al quitar el brillo nuevo. El oscuro y el reflejo dentro del tintero se conservan; no se vuelven otro reflejo del esmalte.
+
+| Hoja v2 | Peso nominal | Anterior → actual | Evidencia |
+| --- | ---: | --- | --- |
+| CE-M3a · Acabado cerámico | 1,60 | 25 → 75 % | Brillo localizado, también visible en gris; el centro de la tinta permanece idéntico. Falta irregularidad más fina a escala de detalle. |
+| CE-M3b · Brillo en transición | 1,30 | 25 → 75 % | El claro se acorta junto a la boca y cambia de anchura al girar a la cara derecha. No ilumina el frente entero; todavía se percibe algo blanda la nube del reflejo. |
+| C1c · Gradiente de pigmentación | 0,50 | 50 → 75 % | Con el brillo apagado, queda el depósito azul desigual en la junta y el pie; se juzga el pigmento, no se vuelve a puntuar el brillo. |
+
+Es un cotejo interno de tres hojas, no una nota del bodegón ni una valoración independiente. Pesos nominales de la rúbrica v2; la cuota efectiva del tintero dentro de Material no se recalibró. Se prefirió el reflejo completo a la variante con intensidad 0,65 porque el giro se distingue mejor en la reducción sin fundirse con la tinta. Falta detalle de desgaste en bordes y mayor variación local en el dibujo de las caras.
+
+Reproducir: `python pintar_escritorio.py BODEGON_ESCRITORIO.jpg --pluma`. Control: `ESTUDIO_FUERZA_ESMALTE=0 python pintar_escritorio.py sin_reflejo.jpg --pluma`. Para generar el cotejo, pasar anterior/revisión/control a `cotejo_esmalte.py` seguido del nombre de salida. En render sin pérdida, la revisión cambia 6.032 píxeles, todos en el tintero; apagar solo la luz nueva cambia 1.477 y no modifica el centro de la tinta. No se copiaron píxeles de la referencia.
