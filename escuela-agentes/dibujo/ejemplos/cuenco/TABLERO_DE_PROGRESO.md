@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 23:30 Madrid · Doble ocultación de A · 40 pruebas desde la 365 mostrada.
+**Último cotejo para el SVG:** 13 dic., tanda 00:00 Madrid · Los dos apoyos de A juntos · 43 pruebas desde la 365 mostrada.
+
+### 13 dic., 00:00 Madrid · El claro lejano no explica por sí solo el cruce
+
+[Cotejo 406–408: dos recortes, superposiciones al 50 %, pie y escena](PIE_CORREA_A_AMBOS_LADOS_COTEJO.jpg) · [Script](estudio_correa_a_ambos_lados.py). Se combinan los cambios locales 401 (suela cercana) y 404 (ocultación lejana) sobre 392, sin tocar el tramo central ni sumar una tira. Luego sólo se modifica un pequeño contacto lejano. Cada lado se coteja con sus propias anclas locales.
+
+| Prueba | Lectura |
+| --- | --- |
+| 406 | La base llega más ancha a la suela cercana y el extremo lejano pierde el gancho. El pie entero conserva la lectura de puente sobre la piel. |
+| 407 | Sustituir parte del claro por piel reduce el resalto en el recorte, sin corregir la lectura del conjunto. |
+| 408 | Añadir una sombra corta separa cuero de piel en macro, pero no cambia perceptiblemente el arco sobre el empeine. |
+
+**Rúbrica v2:** P5a (0,40 nominal), el contacto local se acerca sin validar el apoyo de lado a lado; P3a (0,50), sigue sin verse el orden del encuentro entre piel, A y B en el pie entero; L2d (0,67), oscurecer esta cuña no arregla el giro. Sin peso efectivo medido, cambio de nota o capa retenida. Próximo: cotejar el tramo central y su cruce con B a escala de pie, fijando extremos y midiendo la distancia entre la arista inferior y la piel antes de tocar textura. C y máster intactos.
 
 ### 12 dic., 23:30 Madrid · Dos aristas se pierden por separado en el lado lejano de A
 
