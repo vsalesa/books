@@ -23,7 +23,20 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 13:30 Madrid · Tres pruebas de oclusión lejana · 6 pruebas desde la 312 mostrada.
+**Último cotejo para el SVG:** 12 dic., tanda 14:00 Madrid · Apoyo y canto delantero de la suela · 10 pruebas desde la 312 mostrada.
+
+### 12 dic., 14:00 Madrid · Suela: separar el apoyo del relieve del canto
+
+[Cuatro pruebas, original al 50 %, pie y escena](PIE_SUELA_CANTO_DISTAL_COTEJO.jpg) · [Script](estudio_suela_canto_distal.py). Control 312, con el cierre del recorrido A todavía pendiente. Las anclas se desplazan a la costura del canto para este cotejo; el encaje es local, no una prueba de coincidencia anatómica. En el original el canto tiene fibras largas, pequeños relieves y mordidas; la costura no forma un ribete blanco continuo. El estudio tiende a poner la misma línea y el mismo brillo en todo el recorrido.
+
+| Prueba | Lectura |
+| --- | --- |
+| 321 | Una sombra breve reduce la claridad bajo los dedos, pero oscurece la plantilla sin resolver los apoyos individuales. |
+| 322 | La veta sigue la curva, pero al mirar el pie no cambia la lectura del canto; se queda en grano. |
+| 323 | La segunda franja de luz se nota en recorte y parece otro ribete. |
+| 324 | El giro interrumpido disimula esa franja, pero no recupera fibras ni cambia el borde de la suela. |
+
+**Rúbrica v2:** P5a (0,40 nominal) para el apoyo de 321; M2b (0,80) para la orientación de 322; L2g (0,45) para el microrelieve de 323–324. Sin peso efectivo adicional ni nueva nota. Ninguna variante se conserva: los defectos principales sobreviven en pie entero. Siguiente: aislar un intervalo pequeño de la costura y sustituir puntos y ribete artificiales por un cruce y dos o tres mordidas observadas, sin extender el cambio al resto de la suela. Máster intacto.
 
 ### 12 dic., 13:30 Madrid · Separar la cara del cuero del borde del pie
 
