@@ -23,7 +23,20 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 10:30 Madrid · Poro en la curva alta de la correa · 14 pruebas desde el cotejo mostrado 276–280.
+**Último cotejo para el SVG:** 12 dic., tanda 11:00 Madrid · Borde diagonal hacia el empeine · cuatro pruebas de volumen desde el recorte de diagnóstico mostrado.
+
+### 12 dic., 11:00 Madrid · El borde diagonal debajo del arco
+
+[Recorte de lo que falta](PIE_A2_EMPEINE_SUPERPOSICION.jpg) · [Cuatro pruebas 295–298 con el original, 50 %, pie y escena](PIE_CORREA_DIAGONAL_EMPEINE_COTEJO_INTERNO.jpg) · [Script](estudio_correa_diagonal_empeine.py). Se prueba una transición corta que parte de debajo del arco y se pierde junto a la piel, sin inventar el trayecto oculto. El original sólo se usa para la comparación. La revisión de cuatro variantes a escala de pie no resuelve todavía el borde que se ve en la referencia.
+
+| Prueba | Cambio y píxeles | Resultado |
+| --- | --- | --- |
+| 295 | Sombra corta, 972 | Poca lectura a tamaño del pie. |
+| 296 | Cara en escorzo, 1417 | Se percibe continuidad tonal, no la diagonal fina. |
+| 297 | Canto vuelto, 1739 | Ensancha demasiado la mancha y el extremo se ve flotante. |
+| 298 | Unión sin ribete, 1401 | Sombra más discreta; no define una arista útil. |
+
+**Rúbrica:** L2g (v2, nominal/efectivo 0,45) para el giro de luz y P3c (0,50) como control de oclusión. No se cambia nota ni máster. La sombra sola no dibuja el tramo: en la siguiente prueba separar el perfil dibujado de su sombra con dos aristas y un final que se pierde, comprobar la silueta y sólo después corregir gradiente.
 
 ### 12 dic. · Separar las correas antes de ensanchar
 
