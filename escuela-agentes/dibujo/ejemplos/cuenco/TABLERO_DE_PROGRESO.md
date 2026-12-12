@@ -23,7 +23,21 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 13:00 Madrid · Empalme del empeine sin duplicación · 20 pruebas desde el último recorte mostrado.
+**Último cotejo para el SVG:** 12 dic., revisión posterior a las 13:11 Madrid · A sigue abierta en el lado lejano · 3 pruebas desde la 312 mostrada.
+
+### 12 dic., 13:11 Madrid · No dar por cerrado el recorrido A
+
+Víctor distingue el fallo en el lado opuesto del empeine: recuperar el tramo visible en la 312 no basta para que la correa parezca cerrada. La 312 sigue siendo sólo un control provisional.
+
+[Tres pruebas de giro lejano con original superpuesto, pie y escena](PIE_CORREA_A2_CIERRE_COTEJO.jpg) · [Script](estudio_correa_a2_cierre.py).
+
+| Prueba | Lectura |
+| --- | --- |
+| 315 | Prolongar el extremo hacia el borde del pie mantiene la apariencia de punta suelta. |
+| 316 | El descenso más oscuro alcanza visualmente el borde, pero parece una raya encima de la piel, no una vuelta detrás. |
+| 317 | Girar antes evita la raya larga, pero en el pie entero apenas cambia la lectura de la unión. |
+
+**Rúbrica v2:** P3a/P3c (0,50 cada una en la rúbrica) separan orden de superficies y zona visible; P5a (0,40) comprueba el asiento visible, no un anclaje oculto que la imagen no muestra. No se asigna peso efectivo adicional ni se puntúa dos veces F2b. Ninguna variante deja demostrado el cierre. Antes de probar textura, seguir ambas aristas de A hasta el límite de oclusión, fijar un ancla local en el borde del pie lejano y distinguir el giro de la sombra. No alargar el trazo hacia la suela si no se ve. No hay capa promovida ni cambio del máster.
 
 ### 12 dic., 13:00 Madrid · Una sola correa en la vuelta hacia el empeine
 
