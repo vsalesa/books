@@ -23,7 +23,20 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 03:30 Madrid · Giro tonal del canto de la suela · 14 pruebas desde la selección enviada 208 (209–222).
+**Último cotejo para el SVG:** 12 dic., tanda 04:00 Madrid · Placa del dedo gordo · 18 pruebas desde la selección enviada 208 (209–226).
+
+### 12 dic., 04:00 Madrid · Separación tonal entre uña y piel en F1
+
+[Cotejo 223–226: original, control 208, superposición al 50 %, pie y escena](PIE_F1_PLACA_TRANSICION_COTEJO_INTERNO.jpg) · [Script](estudio_f1_placa_transicion.py). El original muestra un borde distal corto que gira hacia el flanco, con una placa visible y piel oscura debajo. Se mantiene la forma existente para verificar qué puede corregir el valor por sí solo. Registro aproximado.
+
+| Prueba | Cambio y píxeles | Resultado |
+| --- | --- | --- |
+| 223 | Línea distal corta, 251 | Se distingue más en recorte, pero parece una línea encima de la piel y no una irregularidad de volumen. |
+| 224 | Media tinta más oscura sobre la placa, 265 | Reduce el blanco dominante; sigue pareciendo un triángulo claro y no mejora a escala del pie. |
+| 225 | Transición lateral más oscura, 260 | Acusa el corte cerca del segundo dedo sin recuperar la forma de la uña. |
+| 226 | Sin línea distal añadida, 259 | El borde es más tranquilo, pero la placa vuelve a perder definición. |
+
+**Rúbrica:** L2g (L2, luz y sombra de microrelieve; v2, nominal 0,45; efectivo sin fijar). Las cuatro variaciones quedan como prueba, sin capa seleccionada ni cambio de nota o máster. Próximo: cotejar y redibujar el punto de giro de la placa y el arco distal por separado; volver a valores sólo después de verificar el ancho y la relación con el dedo entero. El brillo del estudio exagera el ancho, pero quitarlo no corrige la geometría.
 
 ### 12 dic., 03:30 Madrid · Giro del canto, sin textura añadida
 
