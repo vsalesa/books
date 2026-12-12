@@ -23,7 +23,20 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., revisión manual tras las 09:00 Madrid · Auditoría ponderada y ancho/textura de la correa · 33 pruebas desde la selección enviada 247 (248–280).
+**Último cotejo para el SVG:** 12 dic., tanda 09:30 Madrid · Ancho y apoyo de la terminación de la correa · 4 pruebas desde el cotejo mostrado 276–280.
+
+### 12 dic., 09:30 Madrid · Llevar ancho hasta la plantilla sin tapar la costura
+
+[Cotejo 281–284 con original, 50 %, pie y escena](PIE_CORREA_REMATE_BAJO_COTEJO_INTERNO.jpg) · [Script](estudio_correa_remate_bajo.py). Se dibuja un desplazamiento progresivo hacia fuera, más abajo que en 279, con una protección explícita del canto cosido. Se ensaya después un oscuro de contacto. No se trae pigmento del original.
+
+| Prueba | Cambio y píxeles respecto a 247 | Resultado |
+| --- | --- | --- |
+| 281 | Salida moderada, 1358 | Ensancha algo más abajo; el giro aún queda separado de la plantilla. |
+| 282 | Salida concentrada al final, 1326 | Reduce el bulto de 280 en recorte; al reducir el remate parece todavía alargado y plano. |
+| 283 | Misma forma que 282 con contacto más oscuro, 1318 | Oscurece la franja, pero no crea el giro de un canto real. |
+| 284 | Salida repartida y sombra intermedia, 1321 | Mejor continuidad en ampliación que 280; sin mejora suficiente de apoyo en la escena. |
+
+**Rúbrica:** F2b (F2, ancho relativo; v2 nominal 0,80) y P5a (P5, apoyo; v2 nominal 0,40). Pesos efectivos de esta muestra iguales al nominal en la auditoría; no sube ninguna nota. La protección evita tocar la costura, pero corta el plano antes de que se sienta apoyado. Se conservan las pruebas sin capa seleccionada ni cambio de máster. Próximo: marcar dos anclas de encuentro en el canto actual y dibujar una pequeña cara inclinada entre ambas, manteniendo aparte el hilo. Sólo luego volver al poro y al roce.
 
 ### 12 dic. · Revisión ponderada del pie y cinco opciones de correa
 
