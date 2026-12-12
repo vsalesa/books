@@ -23,7 +23,20 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 17:30 Madrid · Correa B como una pieza · 39 pruebas desde la 312 mostrada.
+**Último cotejo para el SVG:** 12 dic., tanda 18:00 Madrid · Apoyo y retorno de la correa C · 43 pruebas desde la 312 mostrada.
+
+### 12 dic., 18:00 Madrid · El retorno del tobillo no se resuelve como una línea
+
+[Cotejo 354–357: referencia, superposición al 50 %, pie y escena](PIE_CORREA_C_ASIENTO_COTEJO.jpg) · [Script](estudio_correa_c_asiento.py). Control 312, registro local entre el extremo frontal de C y el lado del nudo. En la referencia se distingue una cuña oscura que sale pegada al flanco izquierdo desde debajo de C. En la copia hay una línea fina y desplazada; es un problema distinto del retorno abierto de A hacia el empeine.
+
+| Prueba | Lectura |
+| --- | --- |
+| 354 | La sombra bajo C refuerza el apoyo en recorte, sin recuperar el retorno ni mejorar claramente el pie entero. |
+| 355 | Una cuña larga deja un canal claro con el flanco: parece una segunda tira que flota. |
+| 356 | Afinar el extremo elimina masa, pero no cierra el canal ni resuelve la unión superior. |
+| 357 | Acortar la cuña y añadir contacto no devuelve la continuidad de la referencia. |
+
+**Rúbrica v2:** P5a (0,40 nominal), el canal de luz no se cierra; P3a (0,50), la cuña no nace de debajo de C de forma convincente. L3g (0,40) se revisa como dependencia del apoyo, sin penalizar el mismo hueco otra vez. Sin peso efectivo adicional ni nueva nota; se guardan las cuatro pruebas, no se conserva ninguna capa. Próximo: marcar primero la silueta del flanco y las dos aristas visibles de la cuña, probar su unión en seco antes de sombrear. A sigue sin cerrar en el extremo lejano del empeine. Máster intacto.
 
 ### 12 dic., 17:30 Madrid · B gana ancho sin añadir una segunda tira, pero no se asienta
 
