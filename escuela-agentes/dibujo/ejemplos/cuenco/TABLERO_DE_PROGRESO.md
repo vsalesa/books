@@ -23,7 +23,20 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 06:30 Madrid · Vuelta tonal del dedo pequeño · estudio 247 retenido; 39 pruebas desde la selección enviada 208.
+**Último cotejo para el SVG:** 12 dic., tanda 07:00 Madrid · Huella de apoyo F4–F5 · 4 pruebas desde la selección enviada 247 (248–251).
+
+### 12 dic., 07:00 Madrid · Huella debajo de los dos últimos dedos
+
+[Cotejo 248–251: original, control 247, superposición al 50 %, pie y escena](PIE_F4F5_HUELLA_CORTA_COTEJO_INTERNO.jpg) · [Script](estudio_f4f5_huella_corta.py). En el original la oscuridad se concentra debajo de la unión y pierde fuerza pronto. Se actúa sólo en el lado de la plantilla, conservando el giro de F5 de la capa 247. Alineación aproximada.
+
+| Prueba | Cambio y píxeles | Resultado |
+| --- | --- | --- |
+| 248 | Cola de sombra más corta, 240 | Aligera la huella amplia, pero no se percibe un apoyo nuevo en el pie. |
+| 249 | Apoyo estrecho, 237 | Aparece una luz en la plantilla que se lee como mancha separada. |
+| 250 | Contacto desplazado hacia F5, 237 | Se oscurece un punto pero persiste el efecto flotante. |
+| 251 | Se acorta la cola sin reforzar el centro, 251 | Menos artificial al ampliar, pero se sigue viendo la geometría triangular a escala del pie. |
+
+**Rúbrica:** L3b (L3, longitud de la huella proyectada; v2, nominal 0,65; efectivo sin fijar). Los cuatro ensayos se descartan; se conserva el 247 sin cambios de nota ni de máster. Próximo: cambiar de zona y cotejar el brillo de la uña de F4 con su perfil actual. En el original el claro es parte de la placa; en el estudio se lee como un listón blanco independiente.
 
 ### 12 dic., 06:30 Madrid · Vuelta tonal del dedo pequeño
 
