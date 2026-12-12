@@ -23,7 +23,20 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 21:00 Madrid · Tres secciones normales del extremo de A · 24 pruebas desde la 365 mostrada.
+**Último cotejo para el SVG:** 12 dic., tanda 21:30 Madrid · Traslado del anclaje lejano de A · 28 pruebas desde la 365 mostrada.
+
+### 12 dic., 21:30 Madrid · Mover la punta no corrige la forma del flanco que la recibe
+
+[Cotejo 390–393: original, superposición al 50 %, pie y escena](PIE_CORREA_A_ANCLAJE_DISTAL_COTEJO.jpg) · [Script](estudio_correa_a_anclaje_distal.py). Control 384. Se traslada sólo cuero y máscara distal sobre una base fija; por construcción se preservan las secciones centrales, el extremo cercano y C. Los desplazamientos de la tabla son máximos de la transformación, no mediciones del nuevo remate.
+
+| Prueba | Lectura |
+| --- | --- |
+| 390 | El traslado moderado acorta la punta oscura, pero deja un hilo claro sobre el flanco. |
+| 391 | El traslado mayor muestra mejor la diferencia de posición, pero parece separar el cuero de la piel. |
+| 392 | El recorte de ocultación evita invadir el dedo; persiste la cuña clara, que pertenece a la base fija. |
+| 393 | La sombra localizada suaviza el hilo en el recorte, pero no devuelve el apoyo a tamaño de pie. |
+
+**Rúbrica v2:** F1a (1,10 nominal), se aproxima el anclaje al punto de referencia sin resolver la unión; P5a (0,40), la cuña de base conserva un hueco de luz; P3a (0,50), no pasa el cruce en T. Sin pesos efectivos nuevos ni cambio de nota o capa. Próximo: cotejar por separado la silueta y el borde iluminado de la piel que deberían ocultar A; si no coinciden, corregir sólo esa cuña antes de volver a pintar el cuero. Se mantiene la prioridad de cubrir el pie de lado a lado. C y máster intactos.
 
 ### 12 dic., 21:00 Madrid · El ancho local de A se acerca; la punta acaba en el sitio equivocado
 
