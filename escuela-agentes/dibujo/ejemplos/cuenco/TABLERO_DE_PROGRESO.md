@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 20:00 Madrid · Redibujo de A como una sola cara · 18 pruebas desde la 365 mostrada.
+**Último cotejo para el SVG:** 12 dic., tanda 20:30 Madrid · Base bajo la correa A · 21 pruebas desde la 365 mostrada.
+
+### 12 dic., 20:30 Madrid · Quitar la correa antigua no basta si el flanco deja un filo de luz
+
+[Cotejo 384–386: original, superposición al 50 %, pie y escena](PIE_CORREA_A_BASE_LIMPIA_COTEJO.jpg) · [Script](estudio_correa_a_base_limpia.py). Se separa la base del nuevo cuero: se reconstruyen suelo y piel con muestras de la copia y se recorta la nueva tira mediante el perfil del pie. La base sola es un control de método, no un cuarto cotejo.
+
+| Prueba | Lectura |
+| --- | --- |
+| 384 | Recupera un recorrido largo sin la masa duplicada, pero deja un filo claro bajo el último tramo. |
+| 385 | Ocultar el retorno según el flanco recorta el filo, pero también acorta demasiado la parte visible: vuelve a parecer abierta. |
+| 386 | Cubrir más empeine conserva una pieza, pero hace que el arco domine el pie sin resolver la oclusión lejana. |
+
+**Rúbrica v2:** P3c (0,50 nominal), se reduce el resto de la tira anterior pero persiste un filo; P3a/P5a (0,50/0,40), falta una unión clara al flanco; F2b (0,80), aumentar la cobertura no valida el ancho. Sin pesos efectivos nuevos ni cambio de nota o capa. Próximo: cotejar el flanco con tres secciones perpendiculares de la propia tira, medir el espacio claro entre piel y cuero y reconstruir sólo ese contacto con la forma congelada. C permanece en 365; máster intacto.
 
 ### 12 dic., 20:00 Madrid · Redibujar A deja a la vista un borde antiguo
 
