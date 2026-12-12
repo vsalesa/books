@@ -23,7 +23,21 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 12:00 Madrid · Boceto de aristas y hueco hacia el empeine · once pruebas desde el recorte de diagnóstico mostrado.
+**Último cotejo para el SVG:** 12 dic., tanda 12:30 Madrid · Vuelta y entrante de la correa A · 16 pruebas desde el último recorte mostrado.
+
+### 12 dic., 12:30 Madrid · El tramo hacia el empeine no debe quedar como una segunda correa
+
+[Cotejo 306–310 a dos escalas y superposición al 50 %](PIE_CORREA_A2_TRASLADO_COTEJO.jpg) · [Script](estudio_correa_a2_traslado.py). Mismo control 247, registro local y zonas protegidas. Fila de arriba de cada variante: recorte sin superposición; en medio: 50 % del original; abajo: pie para comprobar si se lee como pieza única.
+
+| Prueba | Lo que se ve | Decisión |
+| --- | --- | --- |
+| 306 | La vuelta literal de 304 añade una banda separada del remate actual. | Descartada. |
+| 307 | Gira hasta el remate, pero el remate antiguo sigue entrando en el empeine. | Descartada. |
+| 308 | Conserva mejor el hueco, pero el remate queda como otro pico al mirar el pie. | Descartada. |
+| 309 | Añade el entrante diagonal, pero este se cruza visualmente con el bulto antiguo. | Descartada. |
+| 310 | Retira parte del bulto: se ve el entrante, pero el reemplazo de tono deja una lengüeta clara artificial en la piel. | Descartada, no se integra. |
+
+**Rúbrica v2:** F2b (0,80 nominal/efectivo en el control acotado) mide ancho y progresión; P3c (0,50 nominal/efectivo) mide lo que queda visible en el solape. El original muestra un borde fino donde el control muestra un remate ancho. Las variantes no pasan simultáneamente ambas escalas. Sin cambio de notas ni de máster. Próximo: redibujar el empalme como una sola pieza con dos aristas, reconstruir el plano de piel descubierto antes de añadir contacto y no conservar el remate como capa inferior. Si vuelve a aparecer una lengüeta, cambiar de elemento a la suela.
 
 ### 12 dic., 12:00 Madrid · Separar la vuelta exterior y el borde del empeine en silueta
 
