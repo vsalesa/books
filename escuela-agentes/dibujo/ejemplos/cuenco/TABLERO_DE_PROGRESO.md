@@ -23,7 +23,22 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., 19:08 Madrid · Prioridad al cierre de A · 4 pruebas desde la 365 mostrada.
+**Último cotejo para el SVG:** 12 dic., 19:22 Madrid · A de borde a borde · 10 pruebas desde la 365 mostrada.
+
+### 12 dic., 19:22 Madrid · La A debe abrazar el pie de lado a lado
+
+Víctor precisó «tapar todo el pie de un lado a otro». En esta prueba eso significa una sola correa que cubre el empeine de extremo a extremo, no cubrir los dedos, aumentar sólo la punta ni dibujar otro trozo. [Cotejo 370–375: original, superposición al 50 %, pie y escena](PIE_CORREA_A_EXTREMO_A_EXTREMO_COTEJO.jpg) · [Script](estudio_correa_a_extremo_a_extremo.py). Se transportan las dos aristas a través de todo el vano hacia la caída existente, preservando la suela y la candidata 365 de C.
+
+| Prueba | Lectura |
+| --- | --- |
+| 370 | Ensanchar por ambas aristas hace más continua la masa, pero queda alta sobre el pie. |
+| 371 | Ganar ancho principalmente hacia la piel baja la abertura, sin cerrar la unión lejana. |
+| 372 | El giro baja en el extremo, pero sigue pareciendo un remate en punta y no una vuelta detrás. |
+| 373 | Engrosar la unión con la bajada cercana hace el hombro más pesado, sin resolver el lado opuesto. |
+| 374 | Se distinguen dos planos en el recorte, pero el cierre no se lee en el pie entero. |
+| 375 | El canto único elimina la tentación de una tira duplicada; el extremo aún no se oculta de forma convincente. |
+
+**Rúbrica v2:** F2b (0,80 nominal), medido provisionalmente por cortes verticales a x=935/970/1008, no por secciones perpendiculares validadas; P3a/P3c (0,50 nominal cada una), seguir cada arista hasta que la tape el contorno lejano, sin borde doble; P5a (0,40), ambos lados deben leerse unidos al pie. No se asigna peso efectivo adicional ni se sube nota. Ninguna prueba se conserva. Próximo: fijar los dos encuentros en una silueta de pie completo; probar un ensanche más diagonal que desplace el vano hacia los dedos en el centro y se pierda tras el flanco lejano, sin engordar otra vez el hombro. Máster intacto.
 
 ### 12 dic., 19:08 Madrid · Correa A: vuelve a ser la prioridad
 
