@@ -23,7 +23,24 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 08:30 Madrid · Claro residual de F4 · 20 pruebas desde la selección enviada 247 (248–267).
+**Último cotejo para el SVG:** 12 dic., tanda 09:00 Madrid · Planos bajos de la correa · 28 pruebas desde la selección enviada 247 (248–275).
+
+### 12 dic., 09:00 Madrid · Separar la cara del cuero del apoyo
+
+[Cotejo 268–275: original, control 247, superposición al 50 %, pie y escena](PIE_CORREA_PLANOS_BAJOS_COTEJO_INTERNO.jpg) · [Script](estudio_correa_planos_bajos.py). En el original, el tramo al lado de la piel tiene un plano claro discontinuo y marcas que cambian de dirección al girar. En el control, la cara y el apoyo forman una masa plana. Se observan cuatro alturas y se dibuja entre los bordes de la correa del estudio. No se toca la costura, ni se trae pigmento del original.
+
+| Prueba | Cambio y píxeles respecto a 247 | Resultado |
+| --- | --- | --- |
+| 268 | Plano ancho, 1093 | Recupera un medio tono, pero sin diferenciar el flanco. |
+| 269 | Giro cerca de piel, 1139 | Da lectura de vuelta en el recorte; sigue sin resolver dónde termina la tira. |
+| 270 | Giro ancho oscuro, 1231 | Contraste más fuerte que endurece el límite de modo artificial. |
+| 271 | Luz partida, 1190 | La franja parece aplicada encima, no parte del cuero. |
+| 272 | Sobre 269: roces tenues, 1140 | Las interrupciones desaparecen al reducir. |
+| 273 | Sobre 269: roces y poro, 1138 | Menos uniforme al ampliar, pero no cambia la lectura del remate a escala del pie. |
+| 274 | Sobre 269: roces cortados, 1134 | La actividad se concentra arriba y la terminación queda lisa. |
+| 275 | Sobre 269: cuero fragmentado, 1148 | Marcas más claras; empiezan a verse como ruido separado de la forma. |
+
+**Rúbrica:** L2d (L2, continuidad del giro; v2 nominal 0,67) para 268–271; M4b (M4, forma y profundidad del desgaste; v2 nominal 0,50) para 272–275. Efectivos sin fijar, sin crédito doble por el mismo indicio. 269 y 273 sirven como diagnóstico, no como capas; siguen el control 247, la nota y el máster. Próximo: dibujar por separado la forma en que el borde termina y toca la plantilla, con un claro corto inclinado y sombra de contacto debajo, conservando el ancho de 208. No seguir aumentando el grano hasta resolver ese encuentro.
 
 ### 12 dic., 08:30 Madrid · Luz residual bajo la uña de F4
 
