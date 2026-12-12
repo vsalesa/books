@@ -23,7 +23,20 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 19:30 Madrid · Dos asientos para A · 14 pruebas desde la 365 mostrada.
+**Último cotejo para el SVG:** 12 dic., tanda 20:00 Madrid · Redibujo de A como una sola cara · 18 pruebas desde la 365 mostrada.
+
+### 12 dic., 20:00 Madrid · Redibujar A deja a la vista un borde antiguo
+
+[Cotejo 380–383: original, superposición al 50 %, pie y escena](PIE_CORREA_A_CARA_RETORNO_COTEJO.jpg) · [Script](estudio_correa_a_cara_retorno.py). En vez de alargar la punta se repinta la cara visible del tramo que cruza todo el pie, con dos aristas nuevas. El color procede del cuero de la copia y una modulación propia. La caída cercana a la suela y la candidata C se mantienen.
+
+| Prueba | Lectura |
+| --- | --- |
+| 380 | Al bajar la cara hasta el apoyo lejano aparece un filo claro entre el límite nuevo y el viejo. |
+| 381 | Ocultar el retorno estrecho protege el contorno del dedo, pero lo corta demasiado pronto. |
+| 382 | Se distinguen el canto y la cara en macro; el halo lateral vuelve a romper la lectura en el pie. |
+| 383 | El arco más oblicuo controla mejor la masa central, pero sigue pareciendo colocado sobre el dibujo. |
+
+**Rúbrica v2:** P3c (0,50 nominal), el borde anterior sobrevive en el encuentro; P3a (0,50), no se valida la ocultación; F2b (0,80) registra el cambio de masa sin validar el ancho final. Sin peso efectivo adicional ni nueva nota; no se conserva variante. Siguiente: preparar primero una base limpia debajo del antiguo arco y una máscara independiente del contorno del pie; poner la cara continua de A después, sin superponer los dos bordes. El cierre de lado a lado sigue pendiente. Máster intacto.
 
 ### 12 dic., 19:30 Madrid · Dar ancho a A no basta si la tira se lee como un toldo
 
