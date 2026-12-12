@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 02:00 Madrid · Apoyo de la correa ancha · 3 pruebas desde la selección enviada 208 (209–211).
+**Último cotejo para el SVG:** 12 dic., tanda 02:30 Madrid · Remate de correa · 6 pruebas desde la selección enviada 208 (209–214).
+
+### 12 dic., 02:30 Madrid · Extremo libre y encaje en la suela
+
+[Cotejo 212–214: original, control 208, superposición al 50 %, pie y escena](PIE_CORREA_REMATE_COTEJO_INTERNO.jpg) · [Script](estudio_correa_remate.py). Se separa la forma del apoyo de la oscuridad: se deforman localmente píxeles del estudio, sin copiar el original ni tocar el pespunte. El registro con el original es aproximado.
+
+| Prueba | Cambio y píxeles | Resultado |
+| --- | --- | --- |
+| 212 | Descenso corto de la punta, 224 | Hace contacto en el recorte, pero todavía parece una lengüeta plana pegada en la vista del pie. No se conserva. |
+| 213 | Descenso y levantamiento del labio, 348 | Abre una muesca clara que genera un bulto desconectado. No se conserva. |
+| 214 | Remate desplazado oblicuamente, 428 | El remate parece un corte de sierra, no una vuelta de cuero. No se conserva. |
+
+**Rúbrica:** P5a (P5, apoyo local; v2, peso nominal 0,40; efectivo no fijado para este cotejo). Sin cambio de puntuación, capa 208 sigue provisional y máster intacto. Siguiente: pasar a la suela. Aislar un tramo corto y distinguir en el original el canto de cuero del hilo; el trazo uniforme del pespunte se lee antes que el grosor de la suela.
 
 ### 12 dic., 02:00 Madrid · Sombra de contacto debajo de la correa 208
 
