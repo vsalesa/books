@@ -23,7 +23,20 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 11:00 Madrid · Borde diagonal hacia el empeine · cuatro pruebas de volumen desde el recorte de diagnóstico mostrado.
+**Último cotejo para el SVG:** 12 dic., tanda 11:30 Madrid · Las dos aristas hacia el empeine · ocho pruebas desde el recorte de diagnóstico mostrado.
+
+### 12 dic., 11:30 Madrid · Dibujar el perfil antes de sombrear
+
+[Cotejo 299–302 con original, 50 %, pie y escena](PIE_CORREA_ARISTAS_EMPEINE_COTEJO_INTERNO.jpg) · [Script](estudio_correa_aristas_empeine.py). Se dibujaron dos bordes con anclas propias y una sombra corta separada, dejando el trayecto oculto sin inventar. No se usaron píxeles de la referencia.
+
+| Prueba | Cambio y píxeles | Resultado |
+| --- | --- | --- |
+| 299 | Aristas estrechas, 652 | La diagonal empieza a leerse; al reducir, se confunde con un ribete. |
+| 300 | Unión más ancha, 909 | El añadido se funde arriba, pero borra la forma del hueco original. |
+| 301 | Diagonal baja, 731 | Se ve en el pie entero, pero demasiado recta, como una segunda costura. |
+| 302 | Bisel y punta corta, 770 | Sin doble brillo fuerte; conserva una terminación brusca. |
+
+**Rúbrica:** F2b (v2, nominal/efectivo 0,80) para coherencia de ancho; P3c (0,50) para que el arco oculte el inicio sin duplicar la pieza. La forma aún falla; nota y máster intactos. Próximo: validar en boceto la longitud y curvatura de las dos aristas del lado opuesto, sin textura ni sombra, y dejar visible un entrante de piel antes de trasladar el perfil.
 
 ### 12 dic., 11:00 Madrid · El borde diagonal debajo del arco
 
