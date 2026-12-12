@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 20:30 Madrid · Base bajo la correa A · 21 pruebas desde la 365 mostrada.
+**Último cotejo para el SVG:** 12 dic., tanda 21:00 Madrid · Tres secciones normales del extremo de A · 24 pruebas desde la 365 mostrada.
+
+### 12 dic., 21:00 Madrid · El ancho local de A se acerca; la punta acaba en el sitio equivocado
+
+[Cotejo 387–389: original, superposición al 50 %, pie y escena](PIE_CORREA_A_CONTACTO_NORMAL_COTEJO.jpg) · [Script](estudio_correa_a_contacto_normal.py). Se congela la forma de 384 como control, no como capa retenida. Los cruces perpendiculares a la línea media, marcados manualmente en las imágenes alineadas, dan 4,6/6,9/9,9 px en la referencia y 4,9/7,6/10,6 px en 384. Son tres cortes del extremo lejano, no una valoración de toda la tira. El recorte muestra que la referencia se pierde hacia x≈926 y≈333, mientras 384 se alarga hasta x≈918 y≈341 y deja visible una cuña clara tomada de la copia.
+
+| Prueba | Lectura |
+| --- | --- |
+| 387 | Atenuar sólo el halo exterior conserva una línea pálida bajo la raíz de la punta. |
+| 388 | La sombra localizada oscurece la punta pero no la recoloca; el cierre no se lee en el pie. |
+| 389 | El contacto intermedio reduce la luz de la junta sin resolver el extremo alargado. |
+
+**Rúbrica v2:** F2b (0,80 nominal), los anchos locales de 384 están próximos, sin nota global; P5a y P3a (0,40/0,50), fallan por la posición y no por falta de contraste; L3g (0,40) se revisa como dependencia y no se suma de nuevo. Sin pesos efectivos nuevos ni capa retenida. Próximo: trasladar sólo el anclaje distal hacia el punto donde el flanco sí lo ocluye y borrar la punta anterior; mantener anchos en los otros dos cortes. C y máster intactos.
 
 ### 12 dic., 20:30 Madrid · Quitar la correa antigua no basta si el flanco deja un filo de luz
 
