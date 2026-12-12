@@ -107,51 +107,58 @@ A=np.asarray(base)
 p=Image.open("PIE_MICRODETALLE_CAPA.png").convert("RGBA")
 base.paste(p,(896,324),p)
 A=np.asarray(base)
-# Fractured fibers, not a second outline. Contact, silhouette and stitching
-# stay fixed. All quantities are fitted on the study, not copied from the original.
-sx=[904,918,940,960,980,1000,1020,1042]
-top=PchipInterpolator(sx,[403.3,407.3,410.1,412.1,412,410.7,408.5,403.5])(np.clip(X,904,1042))
-bottom=PchipInterpolator(sx,[415,420,424,426,426,424,422,419])(np.clip(X,904,1042))
-vv=(Y-top)/np.maximum(1,bottom-top)
-zone=smooth((X-904)/10)*smooth((1042-X)/12)*smooth(vv/.23)*smooth((1-vv)/.24)
-# Wear interrupts the interior band at separate, staggered reaches.
-# There is no texture field repeated along the sole, and no erosion of its boundary.
-u1=np.exp(-.5*((X-928)/9.6)**2)
-u2=np.exp(-.5*((X-969)/17.4)**2)
-u3=np.exp(-.5*((X-1008)/11.1)**2)
-v1=np.exp(-.5*((vv-(.56+.004*(X-928)))/.103)**2)
-v2=np.exp(-.5*((vv-(.77-.0025*(X-969)))/.176)**2)
-v3=np.exp(-.5*((vv-(.62+.004*(X-1008)))/.088)**2)
-patch=1.0*u1*v1+.86*u2*v2+.73*u3*v3
-rough=np.clip(.83+.10*group+.13*tooth,.38,1.22)
-def wear(name,lift,soft,turn):
-    adjacent=gaussian_filter(A.astype(float),(.8,2.4,0))
-    colour=(A.astype(float) @ [0.2126,.7152,.0722])
-    neighbour=(adjacent @ [0.2126,.7152,.0722])
-    rel=np.clip(neighbour-colour,-5,9)
-    valley=-turn*np.exp(-.5*((vv-.36)/.12)**2)*u2
-    delta=zone*(lift*patch*rough+soft*rel*patch+valley)
-    b=np.uint8(np.clip(np.round(A+delta[...,None]*[1,.98,.92]),0,255))
-    assert np.array_equal(b[zone==0],A[zone==0])
-    print(name,int(np.any(b!=A,axis=-1).sum()))
+p=Image.open('PIE_CORREA_CONTINUIDAD_CAPA.png').convert('RGBA')
+base.paste(p,(1041,356),p)
+A=np.asarray(base)
+p=Image.open('PIE_CORREA_TRASLADO_CAPA.png').convert('RGBA')
+base.paste(p,(1024,304),p)
+A=np.asarray(base)
+# Wear lies on the outer leather face, not on the stitching or cast shadow.
+xs=[918,934,955,980,1001,1024,1048,1068]
+ys=[399,403,407,409,409,405,399,393]
+seam=PchipInterpolator(xs,ys)(np.clip(X,xs[0],xs[-1]))
+v=Y-seam
+gate=smooth((X-923)/11)*smooth((1061-X)/13)*smooth((v-2.8)/2.3)*smooth((14.0-v)/3)
+rng=np.random.default_rng(7440)
+raw=rng.normal(size=Y.shape)
+def nfield(sy,sx):
+    n=gaussian_filter(raw,(sy,sx))
+    return np.clip(n/n.std(),-2.3,2.3)
+fiber=nfield(.47,2.65)
+rough=nfield(.74,1.22)
+breaks=nfield(1.15,3.8)
+rgb=A.astype(float)
+def taper(center,w,elevation,h):
+    return np.exp(-.5*((X-center)/w)**2-.5*((v-elevation)/h)**2)
+def paint(name,locations,gain):
+    worn=np.maximum.reduce([taper(*p) for p in locations])
+    light=(10.5+3.0*rough+2.5*fiber)*worn
+    relief=(-5.0+1.35*fiber)*np.maximum.reduce([taper(x+1.4,w*.85,y+1.6,h*.8) for x,w,y,h in locations])
+    d=gate*gain*(light+relief+.9*breaks*worn)
+    b=np.uint8(np.clip(np.round(rgb+d[...,None]*[1,.98,.92]),0,255))
+    assert np.array_equal(A[gate==0],b[gate==0])
+    count=int(np.any(b!=A,axis=-1).sum())
+    assert count>50
+    print(name,count)
     return name,Image.fromarray(b)
-tests=[wear('162 · puentes de media tinta',19,0,0),
-       wear('163 · pérdida de borde interior',41,1.35,0),
-       wear('164 · desgaste y retorno',31,.5,6.6)]
-out=[('ORIGINAL',aligned),('CONTROL · ESTUDIO 143',base),*tests]
-q=Image.new('RGB',(1260,362),'#f4ede3')
+points=[(944,4.2,5.6,1.1),(962,6.6,5.9,1.28),(990,5.6,5.7,1.17),(1020,7.8,5.6,1.25),(1038,4.9,5.2,.88)]
+tests=[paint('215 · roce tenue',points,1.0),paint('216 · roce más visible',points,1.65),paint('217 · roce discontinuo',points[1::2],1.9)]
+out=[('ORIGINAL',aligned),('CONTROL · ESTUDIO 208',base),*tests]
+q=Image.new('RGB',(1260,503),'#f4ede3')
 d=ImageDraw.Draw(q)
 font=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf',14)
-def detail(im): return im.crop((888,392,1050,429)).resize((229,82),Image.Resampling.LANCZOS)
+def detail(im): return im.crop((923,389,1056,435)).resize((238,83),Image.Resampling.LANCZOS)
 for i,(name,im) in enumerate(out):
     x=4+i*252
     d.text((x+3,3),name,fill='#38291f',font=font)
-    q.paste(detail(im),(x,24))
+    q.paste(detail(im),(x+8,24))
     if i:
-        d.text((x+3,119),'Original encima · 50 %',fill='#38291f',font=font)
-        q.paste(Image.blend(detail(im),detail(aligned),.5).resize((218,78),Image.Resampling.LANCZOS),(x+8,137))
-    q.paste(im.crop((870,329,1108,411)),(x,224))
-    whole=(r if i==0 else im).copy()
-    whole.thumbnail((245,40),Image.Resampling.LANCZOS)
-    q.paste(whole,(x+(238-whole.width)//2,313))
-q.save('PIE_SUELA_DESGASTE_COTEJO_INTERNO.jpg',quality=91,optimize=True)
+        d.text((x+3,122),'Original encima · 50 %',fill='#38291f',font=font)
+        q.paste(Image.blend(detail(im),detail(aligned),.5).resize((190,66),Image.Resampling.LANCZOS),(x+31,145))
+    foot=im.crop((870,274,1130,419)); foot.thumbnail((238,133),Image.Resampling.LANCZOS)
+    q.paste(foot,(x,233))
+    whole=im.copy()
+    whole.thumbnail((245,120),Image.Resampling.LANCZOS)
+    q.paste(whole,(x+(238-whole.width)//2,376))
+q.save('PIE_SUELA_DESGASTE_COTEJO_INTERNO.jpg',quality=90,optimize=True)
+

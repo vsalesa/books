@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 02:30 Madrid · Remate de correa · 6 pruebas desde la selección enviada 208 (209–214).
+**Último cotejo para el SVG:** 12 dic., tanda 03:00 Madrid · Desgaste del canto de la suela · 9 pruebas desde la selección enviada 208 (209–217).
+
+### 12 dic., 03:00 Madrid · Roce localizado en el canto de cuero
+
+[Cotejo 215–217: original, control 208, superposición al 50 %, pie y escena](PIE_SUELA_DESGASTE_COTEJO_INTERNO.jpg) · [Script](estudio_suela_desgaste.py). Se añaden roces oblongos por debajo del hilo, sin alterar el pespunte, la silueta ni la sombra de apoyo. En el original, el canto es una franja ancha con desgastes que cambian de altura; en el estudio dominan dos líneas continuas.
+
+| Prueba | Cambio y píxeles | Resultado |
+| --- | --- | --- |
+| 215 | Roce tenue, 493 | En recorte apenas se separa de la línea inferior del hilo; no modifica la lectura del pie. |
+| 216 | Mismas marcas más visibles, 556 | Crea una segunda costura aparente en vez de un canto usado. |
+| 217 | Menos marcas y menos continuidad, 350 | Anchura insuficiente: fragmentos claros sueltos sobre un canto todavía plano. |
+
+**Rúbrica:** M4a (M4, desgaste por causa visible; v2, nominal 0,50; efectivo sin fijar). Los tres descartados; puntuación, selección 208 y máster sin cambios. Próxima prueba: comprobar el grosor del material en tres secciones transversales y reconstruir primero el plano ancho, variando la altura del borde claro. No añadir más puntos superficiales hasta que se lea el cambio de plano.
 
 ### 12 dic., 02:30 Madrid · Extremo libre y encaje en la suela
 
