@@ -23,7 +23,20 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 12:30 Madrid · Vuelta y entrante de la correa A · 16 pruebas desde el último recorte mostrado.
+**Último cotejo para el SVG:** 12 dic., tanda 13:00 Madrid · Empalme del empeine sin duplicación · 20 pruebas desde el último recorte mostrado.
+
+### 12 dic., 13:00 Madrid · Una sola correa en la vuelta hacia el empeine
+
+[Cuatro variantes, original al 50 %, pie entero y escena](PIE_CORREA_A2_EMPALME_COTEJO.jpg) · [Capa de estudio 312](PIE_CORREA_A2_EMPALME_CAPA.png) · [Script](estudio_correa_a2_empalme.py).
+
+| Prueba | Lectura a ambas escalas | Resultado |
+| --- | --- | --- |
+| 311 | El empalme deja de verse como un trozo superpuesto; falta la línea fina hacia el empeine. | Control geométrico. |
+| 312 | Se distingue la vuelta y el entrante fino sin el pico ancho anterior. El arco sigue demasiado uniforme y la piel reconstruida, demasiado lisa. | Conservar solo como candidata de estudio. |
+| 313 | El entrante más oscuro es más fácil de seguir, pero empieza a parecer una raya dibujada encima. | Descartada. |
+| 314 | El acento corto evita el ribete, pero pierde el arranque de la diagonal. | Descartada. |
+
+**Rúbrica v2:** P3c (0,50 nominal/efectivo en el ámbito acotado): antes, la terminación ancha del control 247 seguía ocupando el empeine; en 312 desaparece el segundo remate, y el contacto queda como un trazo fino, no como una banda. F2b (0,80 nominal/efectivo): la franja enlaza sin un bulto, pero falta comprobar la anchura por secciones contra el original (sin nueva nota). Capa de estudio en (922, 281), 111 × 54 px, 2.655 píxeles cambiados; no contiene píxeles del original. Máster intacto. Siguiente: borde y materia del cuero, y recuperar grano en la piel descubierta sin volver a crear una segunda correa.
 
 ### 12 dic., 12:30 Madrid · El tramo hacia el empeine no debe quedar como una segunda correa
 
