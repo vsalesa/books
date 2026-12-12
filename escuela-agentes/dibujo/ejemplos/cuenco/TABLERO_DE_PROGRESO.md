@@ -23,7 +23,20 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 17:00 Madrid · Cruce auténtico de las correas A y B · 35 pruebas desde la 312 mostrada.
+**Último cotejo para el SVG:** 12 dic., tanda 17:30 Madrid · Correa B como una pieza · 39 pruebas desde la 312 mostrada.
+
+### 12 dic., 17:30 Madrid · B gana ancho sin añadir una segunda tira, pero no se asienta
+
+[Cotejo 350–353: original, superposición al 50 %, pie y escena](PIE_CORREA_B_PERFIL_CONTINUO_COTEJO.jpg) · [Script](estudio_correa_b_perfil_continuo.py). Control 312. En lugar de pintar una extensión, se remuestrean juntas las dos aristas, el cuero y su entorno inmediato. Los píxeles de la referencia se usan sólo en el cotejo. El ámbito se limita al tramo visible de B: no es el retorno lejano de A.
+
+| Prueba | Lectura |
+| --- | --- |
+| 350 | Subir sólo la arista alta apenas cambia la lectura del pie y deja un hombro más abombado que el original. |
+| 351 | Repartir el ancho conserva una sola pieza, pero hace más visible el arranque en escalón junto a A. |
+| 352 | Ensanchar principalmente por abajo no corrige la caída del borde superior y resta abertura bajo B. |
+| 353 | En tres cortes verticales a x=1095/1110/1130 se pasa de 13,49/13,50/14,44 a 21,87/22,45/21,68 px entre guías, respectivamente. Son cortes de diagnóstico, no anchuras perpendiculares validadas. No queda la segunda arista de 349, pero sigue faltando el asiento del original y no mejora claramente el pie entero. |
+
+**Rúbrica v2:** F2b (0,80 nominal) ancho y continuidad, de demasiado fino a más próximo localmente, sin validar el perfil completo; P3c (0,50) descarta borde duplicado; P3a (0,50) verifica el cruce real sin pintar sobre A. Sin peso efectivo adicional ni nueva nota; se guardan las cuatro pruebas, no se conserva ninguna capa. Próximo: revisar C junto al tobillo, con extremos y apoyo antes del cuero. Cierre lejano de A pendiente; máster intacto.
 
 ### 12 dic., 17:00 Madrid · Correa B: el solape se lee, pero falta volumen
 
