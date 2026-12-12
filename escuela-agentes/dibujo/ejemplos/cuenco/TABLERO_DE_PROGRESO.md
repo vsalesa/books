@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 14:30 Madrid · Costura y desgaste de la suela · 15 pruebas desde la 312 mostrada.
+**Último cotejo para el SVG:** 12 dic., tanda 15:00 Madrid · Reconstrucción de un tramo de suela · 18 pruebas desde la 312 mostrada.
+
+### 12 dic., 15:00 Madrid · Al sustituir el ribete, queda una discontinuidad artificial
+
+[Cotejo 330–332 con original, superposición al 50 %, pie y escena](PIE_SUELA_RECONSTRUCCION_SEGMENTO_COTEJO.jpg) · [Script](estudio_suela_reconstruccion_segmento.py). Control 312. Se repinta el espesor de la costura, no sólo los blancos; cada prueba cambia 425 píxeles dentro del mismo segmento de 34 × 15 px, sin cambiar el contorno.
+
+| Prueba | Lectura |
+| --- | --- |
+| 330 | Elimina varios dientes del centro, pero el tramo reconstruido queda como una banda difusa con un corte a cada lado. |
+| 331 | Los huecos y la lazada se distinguen en ampliación; queda un bulto claro que no sigue el borde. |
+| 332 | La lazada baja reduce el bulto, pero la mordida no compensa la discontinuidad a escala de pie. |
+
+**Rúbrica v2:** M4a (0,50 nominal) mide desgaste localizado; M2b (0,80) orientación al girar; L2g (0,45) luz/sombra del microrrelieve. No se asigna peso efectivo adicional ni se sube nota. No se incorpora ninguna prueba. Se aparca la costura hasta tener otra hipótesis de transición; siguiente tanda: apoyo y grano entre F4 y F5, manteniendo uña y silueta. Cierre A pendiente; máster intacto.
 
 ### 12 dic., 14:30 Madrid · Costura: quitar repetición antes de añadir desgaste
 
