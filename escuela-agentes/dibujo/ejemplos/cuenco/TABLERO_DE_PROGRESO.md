@@ -23,7 +23,24 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 07:30 Madrid · Luz de la uña F4 · 8 pruebas desde la selección enviada 247 (248–255).
+**Último cotejo para el SVG:** 12 dic., tanda 08:00 Madrid · Escorzo de la uña F4 · 16 pruebas desde la selección enviada 247 (248–263).
+
+### 12 dic., 08:00 Madrid · Perfil corto, sombra distal y giro lateral de F4
+
+[Cotejo 256–263: original, control 247, superposición al 50 %, pie y escena](PIE_F4_ESCORZO_COTEJO_INTERNO.jpg) · [Script](estudio_f4_escorzo.py). Registro local aproximado; se dibujan anclas nuevas sin trasladar píxeles de la referencia. Primera fila: sólo geometría del plano pintado. Segunda: se introduce la separación tonal del borde con la raíz abierta. La comparación del pie usa el mismo encuadre y escala en cada variante.
+
+| Prueba | Cambio y píxeles | Resultado |
+| --- | --- | --- |
+| 256 | Arco bajo, 287 | Más estrecho al ampliar; todavía parece una mancha clara. |
+| 257 | Lateral corto, 278 | Cae antes en el lado derecho, sin recuperar el borde distal. |
+| 258 | Raíz estrecha, 272 | Compacta el claro; la raíz queda poco distinguible. |
+| 259 | Distal quebrado, 277 | Al reducir, la inflexión distal desaparece. |
+| 260 | Distal tenue, 309 | Se forma una separación, pero sigue dominando la banda blanca previa. |
+| 261 | Giro y corte, 316 | Se lee mejor la placa en el recorte; a escala del pie aún queda una segunda franja clara. |
+| 262 | Arco articulado, 324 | El borde gana contraste pero parece demasiado trazado. |
+| 263 | Salida intensa, 323 | La sombra lateral adquiere aspecto de contorno uniforme. |
+
+**Rúbrica:** F2e (F2, proporción del detalle; v2, nominal 0,80) para 256–259 y L2g (L2, luz y sombra de microrelieve; v2, nominal 0,45) para 260–263; pesos efectivos sin fijar, sin crédito doble por el mismo cambio. 261 queda como guía, no como capa: gana lectura ampliada pero no resuelve el doble claro en el pie. Se mantienen estudio 247, nota y máster. Próximo: aislar y retirar la franja blanca residual de F4 sin borrar la transición de piel debajo de la placa; usar 261 sólo como guía para el arco lateral.
 
 ### 12 dic., 07:30 Madrid · Luz dentro de la placa del cuarto dedo
 
