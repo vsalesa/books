@@ -23,7 +23,21 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 09:00 Madrid · Planos bajos de la correa · 28 pruebas desde la selección enviada 247 (248–275).
+**Último cotejo para el SVG:** 12 dic., revisión manual tras las 09:00 Madrid · Auditoría ponderada y ancho/textura de la correa · 33 pruebas desde la selección enviada 247 (248–280).
+
+### 12 dic. · Revisión ponderada del pie y cinco opciones de correa
+
+[Auditoría del pie por los siete grupos de la rúbrica](AUDITORIA_PONDERADA_PIE.md) · [Cotejo 276–280 con original, 50 %, pie y escena](PIE_CORREA_ANCHO_TEXTURA_COTEJO_INTERNO.jpg) · [Script](estudio_correa_ancho_textura.py).
+
+| Prueba | Cambio y píxeles respecto a 247 | Resultado |
+| --- | --- | --- |
+| 276 | Ensanchar hacia la piel y girar la luz, 2390 | Se ve una cara mayor; parte de la anchura se gana cubriendo piel. |
+| 277 | Textura agrupada, 1424 | Menos lisa de cerca, sin corregir la estrechez ni el apoyo. |
+| 278 | Ancho interior y textura, 2395 | Útil para aislar el grano; el remate sigue estrecho. |
+| 279 | Ancho exterior moderado, 2280 | Se nota en el pie sin invadir el empeine; el ancho no llega al apoyo. |
+| 280 | Ancho exterior más fuerte, 2285 | El hombro forma un bulto añadido. |
+
+**Dictamen:** la anchura exterior moderada es mejor dirección que tapar piel. Aun así, el tercio bajo, el apoyo y la textura a escala final no pasan. Sin cambio de puntuación ni de máster. Próximo: trasladar gradualmente parte del ancho de 279 al extremo inferior manteniendo libre la costura, con el grano agrupado de 278 sobre el plano ya resuelto. Pesos y anclas de F2b, M2b y P5a en la auditoría enlazada.
 
 ### 12 dic., 09:00 Madrid · Separar la cara del cuero del apoyo
 
