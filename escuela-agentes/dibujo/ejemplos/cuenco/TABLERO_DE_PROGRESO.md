@@ -23,7 +23,29 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 00:30 Madrid · Anchura de la cara de la correa · 59 pruebas desde la selección enviada 143 (144–202).
+**Último cotejo para el SVG:** 12 dic., tanda 01:00 Madrid · Eje y bordes de la correa · 62 pruebas desde la selección enviada 143 (144–205).
+
+### 12 dic., 01:00 Madrid · Boceto de la correa antes de volver a pintar
+
+[Cotejo 203–205 con original, control 171, superposición al 50 % y contexto del pie](PIE_CORREA_EJE_COTEJO_INTERNO.jpg) · [Guía 205 en SVG](PIE_CORREA_EJE_BOCETO.svg) · [Script](estudio_correa_eje.py).
+
+**Variable dueña:** F2b, anchura de la sección visible por tramos (v2, 0,80 nominales; peso efectivo del microrecorte sin fijar). F1b (1,10) y P3a (0,50) son controles de giro y solape, no notas añadidas. Para evitar el bulto de 200–202, fijé primero los centros superior e inferior del control y ajusté el arco entre ambos, sin pintar sobre la piel. Las líneas del boceto son guías, no retoque.
+
+| Sonda horizontal, en unidades del montaje aproximado | Original | Control | Guía 205 |
+| --- | ---: | ---: | ---: |
+| Bajo el cruce | 44 | 23 | ≈35 |
+| A mitad del giro | 50 | 27 | ≈40 |
+| Antes del apoyo | 46 | 21 | ≈35 |
+
+Los anchos son observaciones aproximadas sobre la proyección en pantalla, no grosores físicos ni un objetivo de calco. La proporción a preservar es que la tira no se vuelve una lengüeta estrecha antes de alcanzar la suela.
+
+| Prueba | Lectura |
+| --- | --- |
+| 203 · Eje sin ensanchar | Arco más continuo, pero deja un tramo bajo demasiado estrecho. Descartada. |
+| 204 · Anchura simétrica | La cara gana cuerpo, pero el borde hacia la piel invade en boceto la zona contigua al dedo. Descartada como guía. |
+| 205 · Abrir más hacia fuera, centrando el apoyo | Mantiene el apoyo por centro y gana ancho sin llevar tanto el borde hacia el dedo. Conservada **solo como guía**. Falta resolver exactamente la unión con la tira transversal y el borde exterior. |
+
+**Decisión:** conservar el boceto 205 como instrumento de registro, no como mejora pintada ni subida de nota. El estudio y el máster no se modifican. Siguiente: probar una máscara de volumen plano basada en la guía, conservando el solape real con la tira transversal y cotejando que el nuevo borde no invada la silueta del pie.
 
 ### 12 dic., 00:30 Madrid · Anchura del cuero con la costura y el apoyo fijos
 
