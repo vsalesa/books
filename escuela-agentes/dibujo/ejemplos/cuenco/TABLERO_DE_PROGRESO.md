@@ -23,7 +23,20 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 10:00 Madrid · Cara inclinada junto a la plantilla · 10 pruebas desde el cotejo mostrado 276–280.
+**Último cotejo para el SVG:** 12 dic., tanda 10:30 Madrid · Poro en la curva alta de la correa · 14 pruebas desde el cotejo mostrado 276–280.
+
+### 12 dic., 10:30 Madrid · Textura en el arco alto junto a la piel
+
+[Cotejo 291–294 con original, 50 %, pie y escena](PIE_CORREA_PORO_CURVA_COTEJO_INTERNO.jpg) · [Script](estudio_correa_poro_curva.py). La fibra se dibuja en coordenadas que siguen el arco alto; se comprime en el giro. Se comprobó el límite en nueve secciones del estudio y se truncó el poro antes de llegar al claro de piel. Registro con la referencia aproximado. No se toca el apoyo inferior ni se copian píxeles de la referencia.
+
+| Prueba | Cambio y píxeles | Resultado |
+| --- | --- | --- |
+| 291 | Poro en grupos separados, 1577 | Cierta irregularidad de cerca; demasiado tenue en el pie. |
+| 292 | Fibra siguiendo el arco, 1652 | La dirección se reconoce ampliada; persiste un efecto de hilos uniformes. |
+| 293 | Poro comprimido y variación tonal, 1724 | La mejor prueba ampliada; el borde se sigue leyendo despegado de la piel. |
+| 294 | Moteado más fuerte y discontinuo, 1720 | El efecto parece más mancha que cuero al reducir. |
+
+**Rúbrica:** M2b (M2, orientación de la textura en el giro; v2, nominal y efectivo 0,80 en la muestra). El cotejo muestra que el control deja una cuña clara entre cuero y piel, mientras en el original se ve una transición estrecha y oscura. Ninguna prueba de poro resuelve esa forma; no se cambia nota, capa ni máster. Próximo: cotejar dicha cuña como sombra de contacto por tramos, empezando en el cruce alto, para comprobar si la tira se asienta antes de volver a la textura.
 
 ### 12 dic., 10:00 Madrid · La terminación de la correa como cara, no como ribete
 
