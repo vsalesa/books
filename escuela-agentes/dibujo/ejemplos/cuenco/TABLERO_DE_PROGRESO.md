@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 22:00 Madrid · Flanco de piel bajo A · 31 pruebas desde la 365 mostrada.
+**Último cotejo para el SVG:** 12 dic., tanda 22:30 Madrid · Apoyo cercano de A · 34 pruebas desde la 365 mostrada.
+
+### 12 dic., 22:30 Madrid · El ensanche no llega a la costura
+
+[Cotejo 397–399: referencia, superposición al 50 %, pie y escena](PIE_CORREA_A_ASIENTO_CERCANO_COTEJO.jpg) · [Script](estudio_correa_a_asiento_cercano.py). Control 392. Se contrasta el lado cercano por separado, con una alineación aproximada anclada al dedo pequeño y al borde superior de la suela. Se deforma la misma cara de cuero, sin añadir otra tira, y se preserva el exterior de la máscara. Estas pruebas no modifican el extremo lejano.
+
+| Prueba | Lectura |
+| --- | --- |
+| 397 | El tramo medio gana anchura, pero la correa todavía se afila al llegar a la suela. |
+| 398 | La cara baja más ancha en el recorte, pero el límite que protege la costura deja intacto el remate inferior y lo estrecha otra vez. |
+| 399 | La sombra localizada oscurece la base sin cambiar suficientemente el punto donde el cuero se encuentra con la suela. |
+
+**Rúbrica v2:** F2b (0,80 nominal), el ensanche no se conserva hasta el pie de la tira; P5a (0,40), falta el asiento; P3a (0,50), queda por validar dónde la costura pasa por delante del cuero. Sin peso efectivo medido, sin cambio de nota ni candidatos retenidos. Próximo: marcar en el original las dos intersecciones independientes de A con el borde **superior** de la suela; usar ese borde como oclusión, en lugar de desvanecer todo el ancho antes de alcanzarlo. C y máster intactos.
 
 ### 12 dic., 22:00 Madrid · El claro baja, pero la correa no gira con el flanco
 
