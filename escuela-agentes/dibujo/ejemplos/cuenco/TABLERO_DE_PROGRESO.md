@@ -23,7 +23,21 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 01:30 Madrid · Correa más ancha: selección de estudio 208 · 65 cotejos (144–208) desde la selección 143.
+**Último cotejo para el SVG:** 12 dic., tanda 02:00 Madrid · Apoyo de la correa ancha · 3 pruebas desde la selección enviada 208 (209–211).
+
+### 12 dic., 02:00 Madrid · Sombra de contacto debajo de la correa 208
+
+[Original, control 208, tres variantes y superposición al 50 %](PIE_CORREA_APOYO_SIN_RIBETE_COTEJO_INTERNO.jpg) · [Script](estudio_correa_apoyo_sin_ribete.py).
+
+**Variable dueña:** P5a, pegar la sombra a la unión real sin hueco de luz (v2, 0,40 nominales; peso efectivo del microrecorte sin fijar). El original apoya en una zona corta e irregular y deja algún pequeño claro al lado; en 208 la franja clara corre casi paralela a la puntada. Se ensayó la oclusión justo debajo sin mover tira, pespunte o suela. Criterio: un apoyo que se lee a escala del pie, sin raya negra añadida; el encaje del original no es exacto.
+
+| Prueba | Lectura |
+| --- | --- |
+| 209 · Sombra corta, 124 px | Reduce el claro local, pero no cambia dónde parece apoyar. |
+| 210 · Apoyo extendido, 174 px | Forma una línea paralela al pespunte en el recorte. |
+| 211 · Contacto quebrado, 172 px | Rompe la línea en recorte; en el pie sigue sin distinguirse la lengüeta junto a la zona que apoya. |
+
+**Decisión:** tres descartes. Sigue la 208 como capa provisional, no integrada ni puntuada de nuevo. La selección 208 se envió tras el cotejo anterior, por lo que reinicia el recuento. Siguiente: identificar en el borde de la tira una zona que termina y otra que realmente entra en contacto; probar un pequeño cambio de perfil, sin oscurecer otra vez la misma franja.
 
 ### 12 dic., 01:30 Madrid · Traslado del boceto de la correa
 
