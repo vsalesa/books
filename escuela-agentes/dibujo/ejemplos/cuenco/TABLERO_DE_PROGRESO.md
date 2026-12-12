@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 22:30 Madrid · Apoyo cercano de A · 34 pruebas desde la 365 mostrada.
+**Último cotejo para el SVG:** 12 dic., tanda 23:00 Madrid · Junta A con la suela · 37 pruebas desde la 365 mostrada.
+
+### 12 dic., 23:00 Madrid · La tira llega más ancha a la suela, pero aún no cierra el recorrido
+
+[Cotejo 400–402: referencia, superposición al 50 %, pie y escena](PIE_CORREA_A_JUNTA_SUELA_COTEJO.jpg) · [Script](estudio_correa_a_junta_suela.py). Sobre el control 392, el extremo cercano se desplaza siguiendo la inclinación de la suela. Se marcaron por separado los dos puntos visibles donde el cuero llega al canto: aproximadamente (1059,390) y (1098,377) en la referencia alineada, frente a (1046,392) y (1077,382) en el estudio. Las marcas son lecturas manuales del recorte, no mediciones de similitud. El canto recorta el cuero desde delante sin difuminarlo a lo ancho. La zona inferior con puntadas queda fuera de la máscara.
+
+| Prueba | Lectura |
+| --- | --- |
+| 400 | Desplazar ambas aristas elimina el afinamiento brusco del ensayo 397, pero deja un corte demasiado uniforme al apoyar. |
+| 401 | Mantiene más ancho en la junta sin añadir una segunda tira. Es el control local más útil; en el pie entero la correa todavía no se lee cerrada de lado a lado. |
+| 402 | Variar el ángulo final con un ajuste oblicuo apenas cambia la lectura frente a 401. |
+
+**Rúbrica v2:** F2b (0,80 nominal), el ancho se sostiene mejor en el recorte; P5a (0,40), la llegada al canto mejora localmente; P3a (0,50), falta verificar el orden de oclusión en el extremo lejano antes de aprobar el recorrido. Sin cálculo de peso efectivo, sin cambio de nota o capa. Próximo: volver al lado lejano y localizar por separado dónde se ocultan las dos aristas, antes de pintar o añadir sombra. C y máster intactos.
 
 ### 12 dic., 22:30 Madrid · El ensanche no llega a la costura
 
