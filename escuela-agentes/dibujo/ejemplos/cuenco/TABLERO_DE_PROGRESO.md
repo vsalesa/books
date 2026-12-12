@@ -23,7 +23,21 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 01:00 Madrid · Eje y bordes de la correa · 62 pruebas desde la selección enviada 143 (144–205).
+**Último cotejo para el SVG:** 12 dic., tanda 01:30 Madrid · Correa más ancha: selección de estudio 208 · 65 cotejos (144–208) desde la selección 143.
+
+### 12 dic., 01:30 Madrid · Traslado del boceto de la correa
+
+[Original, control 171, pruebas 206–208 y superposición al 50 %](PIE_CORREA_TRASLADO_COTEJO_INTERNO.jpg) · [Capa 208](PIE_CORREA_TRASLADO_CAPA.png) · [Script](estudio_correa_traslado.py).
+
+**Variable dueña:** F2b, anchura visible por tramos (v2, 0,80 nominales; peso efectivo del microrecorte sin fijar). El control se afinaba pronto en curva y terminaba como una tira bastante estrecha. Apliqué el boceto 205 a los píxeles de la copia sin introducir material del original ni hacer una pasada de luz. El cruce superior y el apoyo inmediato están bloqueados; P3a (0,50) se coteja como control sin darle otra nota. La superposición es aproximada.
+
+| Prueba | Lectura |
+| --- | --- |
+| 206 · Traslado más fuerte del eje, 3.665 px | Ensancha, pero desplaza demasiado el borde interior y parece recortar la piel. |
+| 207 · Abrir más hacia fuera, 3.731 px | Se lee más ancho en recorte; vuelve a estrecharse demasiado pronto junto a la suela. |
+| 208 · Mantener el ancho más abajo, 3.783 px | Se ve una correa más ancha en recorte y en el pie, sin la aleta aislada de 201. Falta que el extremo se apoye con el grosor del original y que se lea el cuero mate. |
+
+**Decisión:** conservar 208 como capa provisional sobre 171, sin tocar el máster ni subir nota. La capa se coloca en (1024, 304), devuelve exactamente la variante 208 y no se usa sobre el montaje sin las capas de estudio previas. Siguiente: comprobar que el nuevo borde no produce doble línea al pasar al apoyo; después volver al material. Si se comparte 208, el siguiente ciclo empieza en 209.
 
 ### 12 dic., 01:00 Madrid · Boceto de la correa antes de volver a pintar
 
