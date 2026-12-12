@@ -119,7 +119,7 @@ A=np.asarray(base)
 # Visible axes only, traced by observation. Where a piece is hidden,
 # the map stops rather than proposing a new connector.
 arcs=[
- [ [(922,325),(949,302),(984,288),(1019,286),(1047,271),(1070,284),(1093,315),(1096,348),(1092,375)],
+ [ [(966,292),(984,288),(1019,286),(1047,271),(1070,284),(1093,315),(1096,348),(1092,375)],
    [(953,322),(980,303),(1014,288),(1044,286),(1063,306),(1075,339),(1070,365),(1067,390)] ],
  [ [(1083,283),(1109,287),(1134,294),(1159,307),(1186,321),(1202,335)],
    [(1069,295),(1090,292),(1121,299),(1150,310),(1175,327),(1189,347)] ],
@@ -140,6 +140,13 @@ for j,(name,im) in enumerate((('Original · registro aproximado',aligned),('Estu
     d.text((x,9),name,fill='#38291f',font=font)
     for y in [35,339]:
         q.paste(im.crop(box),(x,y))
+    if j==0:
+        back=[(919,331),(924,317),(934,305),(947,297),(956,294),(966,292)]
+        xy=[(x+u-box[0],339+v-box[1]) for u,v in back]
+        d.line(xy,fill='#cf5937',width=3,joint='curve')
+        d.text((xy[0][0]-10,xy[0][1]+10),'A2',fill='#cf5937',stroke_width=2,stroke_fill='white',font=font)
+    else:
+        d.text((x+44,339+194),'A2 sin resolver',fill='#8f3120',stroke_width=2,stroke_fill='white',font=font)
     for k,color in enumerate(colors):
         pos=[(x+u-box[0],339+v-box[1]) for u,v in arcs[k][j]]
         d.line(pos,fill=color,width=3,joint='curve')

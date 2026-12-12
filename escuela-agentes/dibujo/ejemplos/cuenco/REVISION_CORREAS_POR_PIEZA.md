@@ -17,3 +17,7 @@
 - **Siguiente prueba:** sobre el mapa, boceto en silueta de **cada** tira con eje y dos aristas, medición en tres cortes y cruce A/B comprobado. Sin añadir material en esta fase. Después pintar canto desgastado al lado de piel y comprobar que la fibra sigue la forma a la escala del pie. Sin cambios de pesos, nota ni máster.
 
 Pesos nominales/efectivos de esta muestra: F2b 0,80/0,80; P3a 0,50/0,50; P3c 0,50/0,50; P5a 0,40/0,40; M2b 0,80/0,80; M2d 0,80/0,80; L2g 0,45/0,45. No se cuentan P3c ni M2d como notas nuevas de la auditoría inicial: se activan al comprobar la próxima variante y solo si se reúne evidencia separada.
+
+### Corrección de recorrido: A continúa al otro lado
+
+El mapa inicial cortaba **A** demasiado pronto. Al ampliar el lado opuesto del pie, el original muestra una continuación que baja detrás del empeine: una cara más estrecha por el escorzo y un canto oscuro que cae hacia el lado lejano de la sandalia. Se marca **A2 como tramo de A**, no como una quinta correa. El estudio hace terminar la tira antes y deja un claro donde debería proseguir. La línea fina por debajo del arco no se declara otra pieza: puede ser borde o sombra y requiere verificación local. Antes de engrosar, dibujar la vuelta de A como un solo contorno; estrechamiento por perspectiva sí, corte arbitrario o segundo trozo no. **F2b** comprueba anchos en A y A2 por separado sin duplicar el peso, **P3a/P3c** exigen que A2 se oculte donde el pie la tapa, y **P5a** comprueba su anclaje visible. El máster no se modifica con el mapa.

@@ -27,7 +27,7 @@
 
 ### 12 dic. · Separar las correas antes de ensanchar
 
-[Mapa de piezas visibles](MAPA_PIEZAS_SANDALIA.jpg) · [Diagnóstico por correa y comprobación de la 279](REVISION_CORREAS_POR_PIEZA.md). Se distinguen cuatro recorridos visibles (delantera, empeine, tobillo y lateral del talón), sin inventar sus conexiones ocultas. Aplicar a todos el mismo control de anchos por tramo, dos aristas, cruce real, apoyo y fibras con luz/sombra; no exigirles el mismo grosor. La 279 sigue siendo ensayo descartado: apunta a un bulto, no a una banda continua. El tablero conserva todas las notas.
+[Mapa de piezas visibles](MAPA_PIEZAS_SANDALIA.jpg) · [Diagnóstico por correa y comprobación de la 279](REVISION_CORREAS_POR_PIEZA.md). Se distinguen cuatro recorridos visibles (delantera, empeine, tobillo y lateral del talón), sin inventar sus conexiones ocultas. Aplicar a todos el mismo control de anchos por tramo, dos aristas, cruce real, apoyo y fibras con luz/sombra; no exigirles el mismo grosor. La 279 sigue siendo ensayo descartado: apunta a un bulto, no a una banda continua. A2 identifica la vuelta de la correa delantera al lado opuesto: en el estudio se corta antes. No es otra correa. El tablero conserva todas las notas.
 
 ### 12 dic., 10:30 Madrid · Textura en el arco alto junto a la piel
 

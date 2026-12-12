@@ -162,6 +162,13 @@ for cy,rx,ry in [(477,27,6),(450,29,7),(389,26,5)]:
 ovalband(635,433,79,16,5.6,(78,56,35),metalv)
 brass(ell(635,430,79,17),7+25*g(675,426,35,7))
 ovalband(635,430,78,17,2.2,(153,112,68),metalv*.66)
+# The stem occludes the rear annulus; the near lip occludes the root.
+# Do not repaint the front edge or put the shaft all the way through it.
+front=430+16.5*np.sqrt(np.maximum(0,1-((X-635)/79)**2))
+far=430-17.5*np.sqrt(np.maximum(0,1-((X-635)/79)**2))
+if os.getenv('ESTUDIO_PLATILLO_ANTERIOR')!='1':
+    cross=m*np.clip(Y-far+1,0,1)*np.clip(front-2.7-Y,0,1)
+    brass(cross,metal_long-11*g(632,437,23,4.0))
 mat(mask([(611,369),(609,348),(605,323),(666,321),(663,352),(659,371),(642,376),(622,373)]),(107,76,45),metal_long+metalv)
 brass(ell(635,322,35,10),21)
 mat(ell(635,322,28,6),(60,44,31),metalv*.68)
