@@ -23,7 +23,20 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 04:00 Madrid · Placa del dedo gordo · 18 pruebas desde la selección enviada 208 (209–226).
+**Último cotejo para el SVG:** 12 dic., tanda 04:30 Madrid · Arco de la uña F1 · 22 pruebas desde la selección enviada 208 (209–230).
+
+### 12 dic., 04:30 Madrid · Arco y proporción de la placa del dedo gordo
+
+[Cotejo 227–230: original, control 208, superposición al 50 %, pie y escena](PIE_F1_PLACA_ARCO_COTEJO_INTERNO.jpg) · [Script y puntos de control](estudio_f1_placa_arco.py). Nueve puntos delimitan arco distal, giro lateral y raíz. Se desplazan sólo colores ya pintados en el estudio; se anclan piel y segundo dedo. El registro con la referencia es aproximado y no se toma la distancia absoluta entre píxeles como medida final.
+
+| Prueba | Cambio y píxeles | Resultado |
+| --- | --- | --- |
+| 227 | Giro lateral redondeado, 497 | Gana anchura en recorte, pero la placa queda alta y todavía parece una zona blanca. |
+| 228 | Arco distal menos oblicuo, 584 | El borde descarga la punta, pero se aplana en vez de girar. |
+| 229 | Placa más estrecha, 625 | Se acerca a la proporción lateral, a costa de difuminar la transición de la raíz. |
+| 230 | Arco y giro más cortos, 617 | La proporción se corrige en recorte sin invadir el segundo dedo. Al tamaño del pie no se distingue mejor la placa; no se integra. |
+
+**Rúbrica:** F2e (F2, proporción del detalle respecto a su parte; v2, nominal 0,80; efectivo sin fijar). Sin cambio de puntuación ni de capa seleccionada; máster intacto. Siguiente: redibujar el plano de la placa con un borde perdido en la luz y un borde breve en el giro, usando los anclajes del 230 sólo como guía. El remuestreo no recupera los detalles que no había en la base.
 
 ### 12 dic., 04:00 Madrid · Separación tonal entre uña y piel en F1
 
