@@ -23,7 +23,20 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 15:00 Madrid · Reconstrucción de un tramo de suela · 18 pruebas desde la 312 mostrada.
+**Último cotejo para el SVG:** 12 dic., tanda 15:30 Madrid · Apoyo y grafito entre F4 y F5 · 22 pruebas desde la 312 mostrada.
+
+### 12 dic., 15:30 Madrid · El apoyo no mejora sólo con un oscuro más fuerte
+
+[Cuatro variantes con original al 50 %, pie y escena](PIE_F4_F5_APOYO_GRAFITO_COTEJO.jpg) · [Script](estudio_f4_f5_apoyo_grafito.py). Control 312, con la vuelta tonal anterior de F5 preservada. En el original la oclusión abre hacia la plantilla en forma de cuña y el grano del lateral cambia de densidad; en la copia predomina una sombra difusa que se extiende por debajo.
+
+| Prueba | Lectura |
+| --- | --- |
+| 333 | Oscuro corto en la unión. Aumenta el contraste, pero el pie sigue sin apoyarse mejor. |
+| 334 | Abre la sombra hacia la plantilla. Se nota en el recorte, pero al mirar el pie refuerza la banda oscura existente. |
+| 335 | Huecos claros y presión variable en el lateral de F5. No sobreviven a la escala de pie. |
+| 336 | Ambos efectos en máscaras separadas. A mayor escala se distingue el grano; no resuelve la forma de la cuña. |
+
+**Rúbrica v2:** P5a (0,40 nominal) para el apoyo; L2d (0,67) para la transición al flanco; L2g (0,45) para el microrrelieve. Sin peso efectivo adicional ni nueva nota. La uña y el exterior de la zona de prueba se comprueban sin cambios. Ninguna variante se conserva. Próximo: marcar el valle entre F4/F5 y el límite de apoyo; ajustar la forma de la cuña sin ensanchar toda la sombra. Máster intacto.
 
 ### 12 dic., 15:00 Madrid · Al sustituir el ribete, queda una discontinuidad artificial
 
