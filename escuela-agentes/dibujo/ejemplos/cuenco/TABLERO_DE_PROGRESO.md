@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 11:30 Madrid · Las dos aristas hacia el empeine · ocho pruebas desde el recorte de diagnóstico mostrado.
+**Último cotejo para el SVG:** 12 dic., tanda 12:00 Madrid · Boceto de aristas y hueco hacia el empeine · once pruebas desde el recorte de diagnóstico mostrado.
+
+### 12 dic., 12:00 Madrid · Separar la vuelta exterior y el borde del empeine en silueta
+
+[Cotejo 303–305: dos aristas, registro local al 50 % y silueta](PIE_CORREA_BOCETO_DOS_ARISTAS_COTEJO.jpg) · [Guía 304 en SVG](PIE_CORREA_A2_GUIA.svg) · [Script](estudio_correa_boceto_dos_aristas.py). Sin pintura: se sigue el borde exterior azul y la diagonal naranja sin cerrar el tramo oculto por el pie. Las dos anclas aproximan escala y rotación local; no fuerzan la perspectiva.
+
+| Boceto | Resultado del cotejo |
+| --- | --- |
+| 303 | La vuelta se prolonga, pero el centro queda demasiado recto. |
+| 304 | La vuelta gira y deja más aire entre ambos bordes. Se conserva solo como guía de forma, no como capa. |
+| 305 | La punta desciende demasiado y ensancha el entrante al acercarse a los dedos. |
+
+**Rúbrica:** F2b (v2, nominal/efectivo 0,80) para ancho y P3c (0,50) para no cerrar ni duplicar un tramo ocluido. No se repuntúa el estudio: es un boceto, no una transferencia aplicada. Próximo: trasladar sólo la vuelta exterior de la guía 304 a valores planos, proteger los contornos de los dedos y verificar que subsiste el hueco; sombrear la diagonal en una pasada aparte.
 
 ### 12 dic., 11:30 Madrid · Dibujar el perfil antes de sombrear
 
