@@ -23,7 +23,20 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 08:00 Madrid · Escorzo de la uña F4 · 16 pruebas desde la selección enviada 247 (248–263).
+**Último cotejo para el SVG:** 12 dic., tanda 08:30 Madrid · Claro residual de F4 · 20 pruebas desde la selección enviada 247 (248–267).
+
+### 12 dic., 08:30 Madrid · Luz residual bajo la uña de F4
+
+[Cotejo 264–267: original, control 247, superposición al 50 %, pie y escena](PIE_F4_FRENTE_COTEJO_INTERNO.jpg) · [Script](estudio_f4_frente.py). Se pinta sobre el arco de la guía 261, con una máscara limitada a la transición de piel debajo de la placa; no se transfiere pigmento de la referencia. La comparación del pie usa el mismo encuadre y escala en todas las variantes.
+
+| Prueba | Cambio y píxeles respecto a 247 | Resultado |
+| --- | --- | --- |
+| 264 | Se apaga el centro del claro, 323 | La franja residual persiste a ambos lados. |
+| 265 | Se interrumpe la banda con una máscara estrecha, 320 | El claro baja, pero aparece otra raya oscura más abajo. |
+| 266 | Transición más ancha, 349 | Reduce el doble claro; introduce una sombra que no sigue el volumen de la punta. |
+| 267 | Degradado más corto, 344 | Se acota la sombra, pero el pie pierde naturalidad en esa transición. |
+
+**Rúbrica:** L2g (L2, luz y sombra de microrelieve; v2, nominal 0,45, efectivo sin fijar). Sin cambio de nota: ninguna variante mejora simultáneamente la forma ampliada y su lectura en el pie. Continúan 247 y máster intacto. Siguiente: rotar a la terminación de la correa y separar plano de cuero, costura y sombra de contacto; dejar F4 en pausa hasta volver sobre la masa completa de la punta en lugar de seguir retocando franjas.
 
 ### 12 dic., 08:00 Madrid · Perfil corto, sombra distal y giro lateral de F4
 
