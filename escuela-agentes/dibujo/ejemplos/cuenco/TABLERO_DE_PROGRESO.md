@@ -23,7 +23,20 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 16:00 Madrid · Cuña de contacto entre F4 y F5 · 26 pruebas desde la 312 mostrada.
+**Último cotejo para el SVG:** 12 dic., tanda 16:30 Madrid · Perfil inferior del dedo pequeño · 30 pruebas desde la 312 mostrada.
+
+### 12 dic., 16:30 Madrid · Mover sólo el borde de F5 no recupera su apoyo
+
+[Cotejo 341–344, original al 50 %, recorte, pie y escena](PIE_F5_PERFIL_APOYO_COTEJO.jpg) · [Script](estudio_f5_perfil_apoyo.py). Registro local en el valle entre dedos y el apoyo lateral. Sin pigmento nuevo: se desplaza el estudio bajo la uña, que queda enmascarada; no se usan píxeles de la referencia para pintar.
+
+| Prueba | Lectura |
+| --- | --- |
+| 341 | Bajar la base alarga la masa lisa sin resolver la curva. |
+| 342 | El giro hacia dentro afina algo el extremo en recorte; la sombra sigue pareciendo una banda bajo ambos dedos. |
+| 343 | La salida lateral más larga desplaza el apoyo hacia la correa y hace F5 visualmente más ancho. |
+| 344 | El extremo menos simétrico evita el ensanchamiento de 343, pero no se distingue como mejora en el pie entero. |
+
+**Rúbrica v2:** F1a/F1b (1,10 nominal cada una) comprueban anclas e inflexión de la curva; P5a (0,40) comprueba apoyo. Sin peso efectivo adicional ni nueva nota; se preservan uña y exterior de máscara. Ninguna pasa el cotejo. Se aparcan los retoques de F5: próxima zona, encuentro visible de la correa B con A, respetando su solape real y sin dar por cerrado el lado lejano de A. Máster intacto.
 
 ### 12 dic., 16:00 Madrid · La sombra corta no corrige un apoyo mal colocado
 
