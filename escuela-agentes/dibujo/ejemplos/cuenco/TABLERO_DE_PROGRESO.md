@@ -23,7 +23,20 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 19:00 Madrid · Candidata 365 para el retorno de C · 51 pruebas desde la 312 mostrada.
+**Último cotejo para el SVG:** 12 dic., 19:08 Madrid · Prioridad al cierre de A · 4 pruebas desde la 365 mostrada.
+
+### 12 dic., 19:08 Madrid · Correa A: vuelve a ser la prioridad
+
+[Cotejo 366–369: original, superposición al 50 %, pie y escena](PIE_CORREA_A2_GIRO_CONTINUO_COTEJO.jpg) · [Script](estudio_correa_a2_giro_continuo.py). Control 312 para A, 365 para C. Mantener el avance del tobillo separado: no es el cierre que Víctor pide en el empeine. Se deforman juntas las dos aristas para que no quede una segunda punta, sin dibujar un recorrido detrás del pie que no se ve.
+
+| Prueba | Lectura |
+| --- | --- |
+| 366 | Bajar las dos aristas alarga un poco la punta, pero el giro no se lee en el pie. |
+| 367 | La corrección más corta evita el bulto; el cuero todavía parece terminar encima de la piel. |
+| 368 | El contacto único oscurece la punta en ampliación, pero no construye una cara que gire detrás del contorno. |
+| 369 | Giro y contacto corto juntos evitan un segundo borde, pero siguen leyendo como una banda casi plana. |
+
+**Rúbrica v2:** P3a/P3c (0,50 nominal cada una), el extremo no demuestra la oclusión; P5a (0,40), falta continuidad de apoyo, no un anclaje oculto. No sube nota ni se conserva capa de A. La diferencia observable en el original es un canto claro irregular junto a una cara interior oscura que converge con el contorno: siguiente prueba, separar esas dos caras y enmascarar primero el borde lejano, sin seguir alargando la punta. C queda como candidata 365; no se retoma su textura mientras se trabaja este cierre. Máster intacto.
 
 ### 12 dic., 19:00 Madrid · La correa del tobillo recupera la vuelta por el lateral
 
