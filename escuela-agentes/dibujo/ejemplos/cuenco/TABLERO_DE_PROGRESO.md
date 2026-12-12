@@ -23,7 +23,22 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 09:30 Madrid · Ancho y apoyo de la terminación de la correa · 4 pruebas desde el cotejo mostrado 276–280.
+**Último cotejo para el SVG:** 12 dic., tanda 10:00 Madrid · Cara inclinada junto a la plantilla · 10 pruebas desde el cotejo mostrado 276–280.
+
+### 12 dic., 10:00 Madrid · La terminación de la correa como cara, no como ribete
+
+[Cotejo 285–290, original, 50 %, pie y escena](PIE_CORREA_CARA_APOYO_COTEJO_INTERNO.jpg) · [Script](estudio_correa_cara_apoyo.py). Se dibuja un plano bajo con anclas propias que mantiene fuera la costura, tanto en el control 247 como sobre el ensanche de 282. El original se usa para juzgar el giro, no para tomar píxeles.
+
+| Prueba | Cambio y píxeles respecto a 247 | Resultado |
+| --- | --- | --- |
+| 285 | Cara corta, 288 | Aparece un parche aislado. |
+| 286 | Giro más ancho, 465 | La luz parece una pieza encima de la correa. |
+| 287 | Ensanche 282 más cara corta, 1424 | La huella baja aunque el borde luminoso del parche no se integra. |
+| 288 | Ensanche 282 más cara larga, 1491 | Menos interrumpida en recorte; a tamaño de pie aún se ve un bulto. |
+| 289 | Ensanche con luz quebrada, 1473 | El claro sigue separado de las masas de cuero. |
+| 290 | Ensanche con cara contenida, 1416 | La más discreta, pero no cambia la lectura del apoyo. |
+
+**Rúbrica:** L2d (v2, nominal y efectivo 0,67 en la muestra) para continuidad del giro; P5a (0,40 nominal/efectivo) se usa como prueba de regresión, no como segundo crédito por la misma luz. Ninguna mejora conjunta; sin nota nueva ni capa seleccionada. No conviene retocar otra vez esa misma mancha. Próximo: cotejar el tramo superior y el cruce de la correa con la piel por separado; localizar dónde se comprime el poro y dónde se pierde el borde antes de pintar.
 
 ### 12 dic., 09:30 Madrid · Llevar ancho hasta la plantilla sin tapar la costura
 
