@@ -23,7 +23,21 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 03:00 Madrid · Desgaste del canto de la suela · 9 pruebas desde la selección enviada 208 (209–217).
+**Último cotejo para el SVG:** 12 dic., tanda 03:30 Madrid · Giro tonal del canto de la suela · 14 pruebas desde la selección enviada 208 (209–222).
+
+### 12 dic., 03:30 Madrid · Giro del canto, sin textura añadida
+
+[Cotejo 218–222: original, control 208, superposición al 50 %, pie y escena](PIE_SUELA_PLANOS_COTEJO_INTERNO.jpg) · [Script](estudio_suela_planos.py). Se prueba el giro tonal del canto sin tocar hilo, sombra proyectada ni silueta. Se cotejan tres perfiles transversales; registro aproximado, útil para diagnosticar el giro, no para calcular una nota por píxel.
+
+| Prueba | Cambio y píxeles | Resultado |
+| --- | --- | --- |
+| 218 | Puente tonal contenido, 1.601 | Arrastra marcas del hilo hacia abajo; se lee un rayado vertical nuevo. |
+| 219 | Puente más compacto, 1.675 | Reduce el segundo filete pero acentúa el rayado vertical. |
+| 220 | Vuelta ancha y clara, 1.744 | Demasiado pulida; los reflejos verticales parecen estrías rígidas. |
+| 221 | Giro mate con muestreo lejos del hilo, 1.741 | Quita estrías y suaviza el doble filete, pero el giro queda ancho y continuo; no se lee cuero a escala del pie. |
+| 222 | Mismo giro con más luz, 1.751 | Exagera la franja de luz sin recuperar bordes ni material. |
+
+**Evidencia local:** en la sección central x=985, los tonos medios RGB a 4/8/12/16 px bajo la guía son 92/78/74/97 (control), 79/102/127/114 (referencia alineada aprox.) y 86/88/94/95 (221). El plano medio sube en 221 pero no reproduce el giro ni su variación en las otras dos secciones. **Rúbrica:** L2d (L2, continuidad del giro; v2, nominal 0,67; efectivo sin fijar). Sin cambio de puntuación ni de capa seleccionada o máster. No repetir el mismo canto en la próxima tanda: pasar a la forma y el valor de la uña del dedo gordo; separar cama ungueal y lateral de piel en vez de trazar un contorno más oscuro.
 
 ### 12 dic., 03:00 Madrid · Roce localizado en el canto de cuero
 

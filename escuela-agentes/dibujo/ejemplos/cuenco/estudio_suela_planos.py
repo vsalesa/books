@@ -110,48 +110,82 @@ A=np.asarray(base)
 p=Image.open('PIE_CORREA_CONTINUIDAD_CAPA.png').convert('RGBA')
 base.paste(p,(1041,356),p)
 A=np.asarray(base)
-# Three visual transects locate the change of plane. Reference locations
-# are only compositional evidence; no original pixel enters the paint.
-xs=[894,910,925,943,965,984,1000,1015,1035,1050,1070,1090,1115,1130]
-ys=[390,398,405,409,411,411,409,407,402,397,392,385,379,375]
-upper=PchipInterpolator(xs,ys)(np.clip(X,xs[0],xs[-1]))
-v=Y-upper
-thickness=PchipInterpolator([900,942,1000,1060,1110],[22,20,16,15,12])(np.clip(X,900,1110))
-t=v/thickness
-baseline=A.astype(float)
-# Replace only the banding in the vertical face. Existing paper grain,
-# silhouette, stitching and cast support shadow are not resampled.
-lum=baseline.mean(2)
+p=Image.open('PIE_CORREA_TRASLADO_CAPA.png').convert('RGBA')
+base.paste(p,(1024,304),p)
+A=np.asarray(base)
+# Rebuild broad leather planes before adding small surface marks.  The reference
+# is used only for the comparison and the independent profile measurements.
+xs=[918,934,955,980,1001,1024,1048,1068]
+ys=[399,403,407,409,409,405,399,393]
+seam=PchipInterpolator(xs,ys)(np.clip(X,xs[0],xs[-1]))
+v=Y-seam
+width=PchipInterpolator([920,945,968,991,1025,1058],[14.5,17.4,16.3,18.3,15.2,15.0])(np.clip(X,920,1058))
+rgb=A.astype(float)
+gating=smooth((X-920)/17)*smooth((1061-X)/19)*smooth((v-2.6)/2.0)*smooth((width-v)/3)
 from scipy.ndimage import map_coordinates
-a0=map_coordinates(lum,[upper+.18*thickness,X],order=1,mode='nearest')
-a1=map_coordinates(lum,[upper+.83*thickness,X],order=1,mode='nearest')
-cross=smooth((t-.18)/.65)
-target=a0+(a1-a0)*cross
-low=gaussian_filter(lum,(1.05,1.1))
-window=smooth((X-910)/18)*smooth((1108-X)/25)*smooth((t-.17)/.13)*smooth((.86-t)/.17)
-def turn(name,strength,shoulder,sweep):
-    shoulder_zone=np.exp(-.5*((t-shoulder)/.16)**2)
-    envelope=.34+.66*np.exp(-.5*((X-999+sweep)/51)**2)
-    d=window*strength*(np.clip(target-low,-16,23)+shoulder_zone*5.2*envelope)
-    b=np.uint8(np.clip(np.round(baseline+d[...,None]*[1,.98,.92]),0,255))
-    assert np.array_equal(b[window==0],A[window==0])
-    print(name,int(np.any(b!=A,axis=-1).sum()))
+def along(profile):
+    q=np.clip(Y*.0+seam+profile,0,Y.max())
+    return np.stack([map_coordinates(rgb[:,:,k],(q,X),order=1) for k in range(3)],axis=-1)
+upper,low=along(4.5),along(width-1.6)
+# Use local baseline colors, then add a volumetric turn instead of a second line.
+def build(name,strength,center,depth):
+    u=np.clip((v-3)/(width-3),0,1)
+    xf=PchipInterpolator([925,944,969,995,1024,1052],[0.2,-0.5,.85,-.85,.35,.15])(np.clip(X,925,1052))
+    t=smooth((u-(center+.07*xf))/.57)
+    bridge=upper*(1-t[...,None])+low*t[...,None]
+    crown=depth*np.exp(-.5*((u-.23-.08*xf)/.21)**2)
+    target=bridge+crown[...,None]*np.array([1,.98,.92])
+    opacity=gating*strength
+    b=np.uint8(np.clip(np.round(rgb+(target-rgb)*opacity[...,None]),0,255))
+    assert np.array_equal(A[gating==0],b[gating==0])
+    count=int(np.any(b!=A,axis=-1).sum())
+    assert count>50
+    print(name,count)
     return name,Image.fromarray(b)
-tests=[turn('193 · línea atenuada',.55,.32,0),turn('194 · giro continuo',.95,.36,0),turn('195 · hombro oblicuo',.83,.43,29)]
-out=[('ORIGINAL',aligned),('CONTROL · ESTUDIO 171',base),*tests]
-q=Image.new('RGB',(1260,445),'#f4ede3')
+tests=[build('218 · plano contenido',.56,.31,5),build('219 · canto compacto',.92,.26,7.5),build('220 · vuelta ancha',.97,.38,16)]
+# A separate study removes the downwards extrusion of stitch colors by
+# estimating shoulder values across a wider span, away from the stitch.
+from scipy.ndimage import gaussian_filter1d
+def soft_field(y):
+    return gaussian_filter1d(along(y),10.5,axis=1)
+hi,lo=soft_field(7.5),soft_field(width-2.0)
+u=np.clip((v-3)/(width-3),0,1)
+midline=.47+.12*np.sin((X-952)/24)
+relief=np.exp(-.5*((u-midline)/.24)**2)
+def matte(name,amount):
+    t=smooth((u-.35)/.57)
+    target=hi*(1-t[...,None])+lo*t[...,None]
+    target+=relief[...,None]*np.array([1,.98,.92])*amount
+    b=np.uint8(np.clip(np.round(rgb+(target-rgb)*(gating*.9)[...,None]),0,255))
+    assert np.array_equal(A[gating==0],b[gating==0])
+    count=int(np.any(b!=A,axis=-1).sum())
+    assert count>50
+    print(name,count)
+    return name,Image.fromarray(b)
+tests.extend([matte('221 · giro mate',11.5),matte('222 · giro con más luz',22.5)])
+for x in [945,985,1035]:
+    y=int(round(seam[0,x]))
+    print('corte x=',x,'y hilo=',y,'control/ref/221 a +4,+8,+12,+16:')
+    for im in [base,aligned,tests[3][1]]:
+        vv=np.asarray(im).mean(axis=-1)
+        print([int(round(vv[y+c,x-2:x+3].mean())) for c in [4,8,12,16]])
+
+out=[('ORIGINAL',aligned),('CONTROL · ESTUDIO 208',base),*tests]
+q=Image.new('RGB',(252*len(out),503),'#f4ede3')
 d=ImageDraw.Draw(q)
 font=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf',14)
-def detail(im): return im.crop((905,372,1106,433)).resize((238,112),Image.Resampling.LANCZOS)
+def detail(im): return im.crop((923,389,1056,435)).resize((238,83),Image.Resampling.LANCZOS)
 for i,(name,im) in enumerate(out):
     x=4+i*252
     d.text((x+3,3),name,fill='#38291f',font=font)
-    q.paste(detail(im),(x,18))
+    q.paste(detail(im),(x+8,24))
     if i:
-        d.text((x+3,202),'Original encima · 50 %',fill='#38291f',font=font)
-        q.paste(Image.blend(detail(im),detail(aligned),.5).resize((190,100),Image.Resampling.LANCZOS),(x+18,221))
-    q.paste(im.crop((870,351,1108,433)),(x,323))
-    whole=(r if i==0 else im).copy()
-    whole.thumbnail((245,32),Image.Resampling.LANCZOS)
-    q.paste(whole,(x+(238-whole.width)//2,409))
+        d.text((x+3,122),'Original encima · 50 %',fill='#38291f',font=font)
+        q.paste(Image.blend(detail(im),detail(aligned),.5).resize((190,66),Image.Resampling.LANCZOS),(x+31,145))
+    foot=im.crop((870,274,1130,419)); foot.thumbnail((238,133),Image.Resampling.LANCZOS)
+    q.paste(foot,(x,233))
+    whole=im.copy()
+    whole.thumbnail((245,120),Image.Resampling.LANCZOS)
+    q.paste(whole,(x+(238-whole.width)//2,376))
 q.save('PIE_SUELA_PLANOS_COTEJO_INTERNO.jpg',quality=90,optimize=True)
+
