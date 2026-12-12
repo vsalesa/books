@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 13 dic., tanda 00:00 Madrid · Los dos apoyos de A juntos · 43 pruebas desde la 365 mostrada.
+**Último cotejo para el SVG:** 13 dic., tanda 00:30 Madrid · Cruce central de A · 46 pruebas desde la 365 mostrada.
+
+### 13 dic., 00:30 Madrid · Bajar la corona no resuelve el plano diagonal del empeine
+
+[Cotejo 409–411: recorte, superposición al 50 %, pie y escena](PIE_CORREA_A_CRUCE_CENTRAL_COTEJO.jpg) · [Script](estudio_correa_a_cruce_central.py). Sobre 406 se coteja sólo el cruce central, con ambos apoyos fuera del ajuste. En la referencia, las distancias verticales aproximadas entre la arista inferior y el plano oblicuo en x=980/1000/1020 son 15/10/3 px: ambos bordes convergen hacia el cruce. En el estudio se leen unos 14/11 px en los dos primeros cortes, pero el plano oblicuo no se puede seguir hasta el tercero. No es una métrica global ni identifica ese plano como una tira adicional.
+
+| Prueba | Lectura |
+| --- | --- |
+| 409 | Desplazar la corona hacia la piel baja el arco, pero lo aplana y conserva el borde grueso de la copia. |
+| 410 | Una sombra oblicua recupera algo de dirección en macro, sin definir el plano hasta su intersección. |
+| 411 | La combinación reduce el claro, pero a tamaño de pie la tira aún parece separada del empeine. |
+
+**Rúbrica v2:** P3a (0,50 nominal), el cruce A/B sigue sin resolverse; P5a (0,40), la banda todavía no apoya visualmente; F2b (0,80), mover las dos aristas a la vez no corrige su ancho aparente. Sin pesos efectivos nuevos, cambio de nota o capa retenida. Próximo: cotejar el grosor de la cara visible en el lado izquierdo de la corona, separándolo del contorno de arriba. Si reducirlo recupera el cambio de plano, contrastar de nuevo la unión con B antes de tocar textura. C y máster intactos.
 
 ### 13 dic., 00:00 Madrid · El claro lejano no explica por sí solo el cruce
 
