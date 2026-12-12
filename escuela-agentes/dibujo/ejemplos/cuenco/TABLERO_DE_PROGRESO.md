@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., revisión posterior a las 13:11 Madrid · A sigue abierta en el lado lejano · 3 pruebas desde la 312 mostrada.
+**Último cotejo para el SVG:** 12 dic., tanda 13:30 Madrid · Tres pruebas de oclusión lejana · 6 pruebas desde la 312 mostrada.
+
+### 12 dic., 13:30 Madrid · Separar la cara del cuero del borde del pie
+
+[Tres pruebas de oclusión, original al 50 % y conjunto](PIE_CORREA_A2_OCLUSION_COTEJO.jpg) · [Script](estudio_correa_a2_occlusion.py). Se prueba un límite de oclusión oblicuo y una cara de canto corta, no una prolongación de la 316 hasta la suela.
+
+| Prueba | Lectura |
+| --- | --- |
+| 318 | Aparece algo de canto, pero conserva un claro que separa cuero y piel en el encuentro. |
+| 319 | El borde da un giro más pronunciado; la mancha oscura todavía termina como pieza cortada. |
+| 320 | Separar cara y sombra local reduce el bulto; el borde se lee como dos trazos paralelos en ampliación. |
+
+**Rúbrica v2:** P3a/P3c (0,50 nominal cada una) comprueban orden y límite; L2g (0,45 nominal) controla cara frente a sombra local. Sin nueva medición ni peso efectivo añadido. Ninguna variante demuestra el cierre a escala de pie. La 312 no se promueve ni cambia el máster. En la siguiente tanda, avanzar en la suela (asiento y canto distal), sin prolongar de nuevo la punta de A con el mismo método.
 
 ### 12 dic., 13:11 Madrid · No dar por cerrado el recorrido A
 
