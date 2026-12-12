@@ -23,7 +23,21 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 14:00 Madrid · Apoyo y canto delantero de la suela · 10 pruebas desde la 312 mostrada.
+**Último cotejo para el SVG:** 12 dic., tanda 14:30 Madrid · Costura y desgaste de la suela · 15 pruebas desde la 312 mostrada.
+
+### 12 dic., 14:30 Madrid · Costura: quitar repetición antes de añadir desgaste
+
+[Original, cinco candidatas, original al 50 % y conjunto](PIE_SUELA_COSTURA_LOCAL_COTEJO.jpg) · [Script](estudio_suela_costura_local.py). El original alterna bordes lisos, pérdidas oscuras y lazadas anchas desiguales; el control repite dientes verticales claros sobre dos líneas regulares.
+
+| Prueba | Lectura |
+| --- | --- |
+| 325 | Debilita algunos brillos, pero sobrevive el ritmo regular. |
+| 326 | Las mordidas son visibles al ampliar, pero se leen como marcas sobre el ribete. |
+| 327 | La lazada clara añade un diente más; no parece hilo que envuelve el borde. |
+| 328 | Reducir su luz evita el pico blanco, pero no cambia la lectura a escala de pie. |
+| 329 | Repintado a partir del tono contiguo del estudio: debilita el borde, pero deja un peine de puntadas fantasma; la reconstrucción no reemplaza el perfil completo. |
+
+**Rúbrica v2:** M4a (0,50 nominal) para el desgaste localizado; M2b (0,80) para la orientación del hilo al girar; L2g (0,45) para luz/sombra del microrrelieve. Sin peso efectivo adicional ni nueva nota; ninguna candidata se conserva. Próximo: marcar ambos bordes y los agujeros de salida en sólo 20–30 píxeles, reconstruir ese segmento entero en vez de atenuarlo. El cierre de A y el máster siguen como estaban.
 
 ### 12 dic., 14:00 Madrid · Suela: separar el apoyo del relieve del canto
 
