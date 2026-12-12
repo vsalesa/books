@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 18:30 Madrid · Silueta del retorno C · 48 pruebas desde la 312 mostrada.
+**Último cotejo para el SVG:** 12 dic., tanda 19:00 Madrid · Candidata 365 para el retorno de C · 51 pruebas desde la 312 mostrada.
+
+### 12 dic., 19:00 Madrid · La correa del tobillo recupera la vuelta por el lateral
+
+[Selección 365: original, anterior y candidata](PIE_CORREA_C_RAIZ_SELECCION.jpg) · [Cotejo 363–365 con capas superpuestas al 50 %](PIE_CORREA_C_RAIZ_COTEJO.jpg) · [Capa de estudio](PIE_CORREA_C_RAIZ_CAPA.png) · [Script](estudio_correa_c_raiz.py). Las variantes 358–362 se regeneran como controles, no se vuelven a contar. La raíz se prolonga por debajo de C y se reduce la diagonal antigua recuperando tono de piel de la copia. No se repinta con píxeles de la referencia.
+
+| Prueba | Lectura |
+| --- | --- |
+| 363 | Quita parte del hueco pero conserva una diagonal interior evidente y la unión se lee partida. |
+| 364 | Cierra el hueco, pero la unión queda más dura y oscura que la referencia. |
+| 365 | La cuña ya nace de debajo de C sin la junta clara de 362 y se reconoce en el pie entero. No iguala todavía el canto de cuero ni la rugosidad de la referencia. Se conserva sólo como candidata de geometría, a (1095,188), 53 × 43, 645 píxeles cambiados respecto a 312. |
+
+**Rúbrica v2:** P3a (0,50 nominal), el cruce en T se reconoce donde antes se cortaba; P5a (0,40), la luz ya no atraviesa la raíz en recorte. Comprobados en recorte y pie, sin pesos efectivos nuevos ni cambio de nota oficial. Siguiente: cotejar el canto y la textura con la forma de 365 congelada. El retorno lejano de **A**, en el empeine, no está resuelto. Máster intacto.
 
 ### 12 dic., 18:30 Madrid · La cuña recupera el flanco, pero aún no nace de la correa
 
