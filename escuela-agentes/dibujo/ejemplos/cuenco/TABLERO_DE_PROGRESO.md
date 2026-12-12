@@ -23,7 +23,20 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 05:30 Madrid · Apoyo exterior F5 · 30 pruebas desde la selección enviada 208 (209–238).
+**Último cotejo para el SVG:** 12 dic., tanda 06:00 Madrid · Luz en el apoyo de F5 · 34 pruebas desde la selección enviada 208 (209–242).
+
+### 12 dic., 06:00 Madrid · Retirar el ribete claro de la piel en F5
+
+[Cotejo 239–242: original, control 208, superposición al 50 %, pie y escena](PIE_F5_RIBETE_APOYO_COTEJO_INTERNO.jpg) · [Script](estudio_f5_ribete_apoyo.py). Se atenúa sólo la luz del borde que coincide con el apoyo, del lado de la piel. No se repinta la suela ni se cambia el perfil. El original presenta un giro repartido por el flanco; el control tiene un ribete más continuo.
+
+| Prueba | Cambio y píxeles | Resultado |
+| --- | --- | --- |
+| 239 | Interrupción corta, 113 | Cambia el recorte, pero el pie sigue sin parecer mejor apoyado. |
+| 240 | Interrupción más ancha, 201 | El plano pierde luz baja pero conserva el efecto de pegatina al verse el pie entero. |
+| 241 | Oscurecimiento concentrado, 118 | Crea una mancha aislada en el flanco. |
+| 242 | Transición mate y más profunda, 188 | Se distingue menos el ribete, pero aparece un manchón incompatible con la referencia. |
+
+**Rúbrica:** L2f (L2, amplitud y valor del rebote en sombra; v2, nominal 0,51; efectivo sin fijar). Sin cambio de capa retenida, puntuación ni máster. No repetir ajustes de pocos píxeles al ribete: próxima tanda, aislar en gris tres masas de valor del quinto dedo y dibujar el giro desde media altura hasta el apoyo, comprobando legibilidad en el pie entero antes de añadir grano o costuras.
 
 ### 12 dic., 05:30 Madrid · Separar el flanco del dedo pequeño de su apoyo
 
