@@ -23,7 +23,20 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., 19:22 Madrid · A de borde a borde · 10 pruebas desde la 365 mostrada.
+**Último cotejo para el SVG:** 12 dic., tanda 19:30 Madrid · Dos asientos para A · 14 pruebas desde la 365 mostrada.
+
+### 12 dic., 19:30 Madrid · Dar ancho a A no basta si la tira se lee como un toldo
+
+[Cotejo 376–379: original, superposición al 50 %, pie y escena](PIE_CORREA_A_DOS_ASIENTOS_COTEJO.jpg) · [Script](estudio_correa_a_dos_asientos.py). Se baja el tramo que cruza el pie sin mover la caída cercana a la suela. Se prueban las dos últimas variantes con un recorte de cuero en el límite del flanco, sin pintar detrás de la oclusión.
+
+| Prueba | Lectura |
+| --- | --- |
+| 376 | Desplazar el tramo central lo hace pasar más encima del pie, pero la punta lejana conserva el aspecto cortado. |
+| 377 | La tira cubre más, pero el centro queda plano y pesado. Más anchura por sí sola no reproduce la vuelta. |
+| 378 | La cara lejana llega al perfil en recorte, pero la unión aún se pierde al mirar el pie completo. |
+| 379 | Separar cara y canto evita un trazo suelto en macro, sin dar una vuelta convincente en conjunto. |
+
+**Rúbrica v2:** F2b (0,80 nominal), crece la cobertura, sin validar anchos perpendiculares; P3a/P3c (0,50 nominal cada una), el extremo queda oculto sólo en parte; P5a (0,40), la lectura de apoyo sigue fallando. No se asignan peso efectivo ni nota nuevos; no se conserva variante. Siguiente: dibujar en seco un único tramo con curvatura transversal y una cara de retorno propia, con ambos anclajes visibles y sin reutilizar como borde la punta de 312. C candidata 365 y máster intactos.
 
 ### 12 dic., 19:22 Madrid · La A debe abrazar el pie de lado a lado
 
