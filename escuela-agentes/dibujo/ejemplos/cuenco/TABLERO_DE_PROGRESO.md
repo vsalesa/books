@@ -23,7 +23,21 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 18:00 Madrid · Apoyo y retorno de la correa C · 43 pruebas desde la 312 mostrada.
+**Último cotejo para el SVG:** 12 dic., tanda 18:30 Madrid · Silueta del retorno C · 48 pruebas desde la 312 mostrada.
+
+### 12 dic., 18:30 Madrid · La cuña recupera el flanco, pero aún no nace de la correa
+
+[Cotejo 358–362: referencia, superposición al 50 %, pie y escena](PIE_CORREA_C_CONTORNO_COTEJO.jpg) · [Script](estudio_correa_c_contorno.py). Control 312. Dos aristas siguen el flanco; el material base procede sólo del cuero de la copia. No se toca el retorno A del empeine.
+
+| Prueba | Lectura |
+| --- | --- |
+| 358 | La cuña devuelve el recorrido que faltaba, pero queda una junta pálida arriba y se ve la antigua diagonal a su lado. |
+| 359 | Desplazar el canto hacia fuera acentúa la junta y separa el retorno del apoyo. |
+| 360 | Ensanchar hacia la piel deja una masa más plana que la referencia. |
+| 361 | La salida corta termina abruptamente sobre el flanco. |
+| 362 | Extender la raíz y atenuar la diagonal antigua (409 píxeles cambiados) no elimina del todo el doble trazo ni la junta clara. La forma es útil como ensayo, no como capa conservada. |
+
+**Rúbrica v2:** F1a (1,10 nominal) distingue el extremo libre del empalme; P3a (0,50) comprueba la unión en T; P5a (0,40) queda pendiente por la junta pálida. Sin pesos efectivos adicionales ni nuevas notas. Siguiente: aislar la raíz de la cuña en el borde de C, ajustar sólo su solape real y comprobar que desaparecen la junta y el trazo anterior. A continúa sin cerrar en el empeine. Máster intacto.
 
 ### 12 dic., 18:00 Madrid · El retorno del tobillo no se resuelve como una línea
 
