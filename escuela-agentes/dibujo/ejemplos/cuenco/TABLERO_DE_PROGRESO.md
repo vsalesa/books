@@ -23,7 +23,20 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 05:00 Madrid · Placa F1 repintada · 26 pruebas desde la selección enviada 208 (209–234).
+**Último cotejo para el SVG:** 12 dic., tanda 05:30 Madrid · Apoyo exterior F5 · 30 pruebas desde la selección enviada 208 (209–238).
+
+### 12 dic., 05:30 Madrid · Separar el flanco del dedo pequeño de su apoyo
+
+[Cotejo 235–238: original, control 208, superposición al 50 %, pie y escena](PIE_F5_GIRO_EXTERNO_COTEJO_INTERNO.jpg) · [Script](estudio_f5_giro_externo.py). Se prueba el giro hacia la correa desde el lado exterior, sin mover el punto entre F4 y F5, la uña ni el pespunte. La referencia apoya en una franja corta redondeada; no muestra el ribete claro continuo del estudio. Alineación aproximada.
+
+| Prueba | Cambio y píxeles | Resultado |
+| --- | --- | --- |
+| 235 | Apoyo ligeramente desplazado, 306 | El cambio sólo se nota en recorte; queda un borde claro continuo. |
+| 236 | Lateral recogido, 258 | Dibuja una subida más recta y no mejora el apoyo en el conjunto. |
+| 237 | Apoyo más ancho, 377 | Estira el borde hasta formar un canto cuadrado, menos orgánico que el control. |
+| 238 | Giro ajustado con menos desplazamiento, 298 | Mantiene una curva más suave, pero no corrige la lectura flotante a tamaño del pie. |
+
+**Rúbrica:** P5a (P5, apoyo local; v2, nominal 0,40; efectivo sin fijar). Sin capas aprobadas ni cambio de nota o máster. Siguiente: mantener el mejor contorno previo y romper el ribete luminoso sólo en la zona que toca la plantilla, pasando el valor a una media tinta cálida en la piel. Conservar luz en el flanco que no toca; no extender otra línea oscura por debajo del dedo.
 
 ### 12 dic., 05:00 Madrid · Repintado de la placa del dedo gordo
 
