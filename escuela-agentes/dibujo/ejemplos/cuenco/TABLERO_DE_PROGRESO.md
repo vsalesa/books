@@ -23,7 +23,20 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 15:30 Madrid · Apoyo y grafito entre F4 y F5 · 22 pruebas desde la 312 mostrada.
+**Último cotejo para el SVG:** 12 dic., tanda 16:00 Madrid · Cuña de contacto entre F4 y F5 · 26 pruebas desde la 312 mostrada.
+
+### 12 dic., 16:00 Madrid · La sombra corta no corrige un apoyo mal colocado
+
+[Cotejo 337–340: original superpuesto, recorte, pie y escena](PIE_F4_F5_CUNA_CONTACTO_COTEJO.jpg) · [Script](estudio_f4_f5_cuna_contacto.py). Control 312, limitado a la zona bajo F4/F5; no se modifican uñas ni piel exterior a la máscara.
+
+| Prueba | Lectura |
+| --- | --- |
+| 337 | Acento corto de geometría irregular. La base sigue pareciendo una banda debajo de ambos dedos. |
+| 338 | Aclarar sólo los lados separa algo el centro en recorte, pero el pie no gana apoyo. |
+| 339 | La cuña y los lados claros dejan un pequeño filo oscuro en el encuentro. |
+| 340 | Baja ese filo y rompe su uniformidad, pero la diferencia no se sostiene a escala de pie. |
+
+**Rúbrica v2:** P5a (0,40 nominal) para el contacto; L2d (0,67) para el giro al flanco. Sin peso efectivo adicional ni nueva nota; no se conserva ninguna capa. Próximo: cotejar el perfil inferior de F5 con la plantilla en seco, con anclas propias y sin más sombra, para distinguir si el apoyo falla por forma o por posición. Cierre A pendiente; máster intacto.
 
 ### 12 dic., 15:30 Madrid · El apoyo no mejora sólo con un oscuro más fuerte
 
