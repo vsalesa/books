@@ -23,7 +23,20 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 07:00 Madrid · Huella de apoyo F4–F5 · 4 pruebas desde la selección enviada 247 (248–251).
+**Último cotejo para el SVG:** 12 dic., tanda 07:30 Madrid · Luz de la uña F4 · 8 pruebas desde la selección enviada 247 (248–255).
+
+### 12 dic., 07:30 Madrid · Luz dentro de la placa del cuarto dedo
+
+[Cotejo 252–255: original, control 247, superposición al 50 %, pie y escena](PIE_F4_LUZ_PLACA_COTEJO_INTERNO.jpg) · [Script](estudio_f4_luz_placa.py). Se retira parte del brillo del borde distal y se prueba su traslado a la superficie de la uña, sin mover perfil ni pliegues. En el original el claro tiene recorrido dentro de la placa y termina en un giro lateral definido. Registro aproximado.
+
+| Prueba | Cambio y píxeles | Resultado |
+| --- | --- | --- |
+| 252 | Claro interior, 276 | El claro ya no está sólo en el borde, pero parece una mancha redonda. |
+| 253 | Giro lateral breve, 289 | La placa se diferencia en recorte; pierde geometría a tamaño del pie. |
+| 254 | Transición mate, 282 | Quita el brillo que servía de indicio y la uña se vuelve menos legible. |
+| 255 | Claro hacia la raíz, 291 | Alarga la luz, pero refuerza la redondez artificial en vez del escorzo. |
+
+**Rúbrica:** L2g (L2, luz y sombra de microrelieve; v2, nominal 0,45; efectivo sin fijar). Se descartan las cuatro; se mantienen 247, nota y máster. Próximo: dibujar aparte la placa de F4 con tres anclas para el borde distal en escorzo y un giro lateral respecto al eje del dedo. Transferir el perfil sólo si recupera la forma en el pie antes de rehacer el brillo.
 
 ### 12 dic., 07:00 Madrid · Huella debajo de los dos últimos dedos
 
