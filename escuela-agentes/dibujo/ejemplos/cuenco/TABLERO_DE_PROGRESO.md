@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 12 dic., tanda 23:00 Madrid · Junta A con la suela · 37 pruebas desde la 365 mostrada.
+**Último cotejo para el SVG:** 12 dic., tanda 23:30 Madrid · Doble ocultación de A · 40 pruebas desde la 365 mostrada.
+
+### 12 dic., 23:30 Madrid · Dos aristas se pierden por separado en el lado lejano de A
+
+[Cotejo 403–405: referencia, superposición al 50 %, pie y escena](PIE_CORREA_A_DOBLE_OCULTACION_COTEJO.jpg) · [Script](estudio_correa_a_doble_ocultacion.py). En el recorte de referencia, el contorno exterior se pierde cerca de (925,333) y la cara interna cerca de (930,330), coordenadas aproximadas sobre la alineación local. Se redibuja un único tramo sobre la base de estudio y se limita el cambio al lado lejano. No se incorporan píxeles de la referencia. El apoyo cercano 401 no se incorpora en esta prueba, para separar los dos problemas.
+
+| Prueba | Lectura |
+| --- | --- |
+| 403 | La curva recupera parte del giro, pero un final común deja un pequeño gancho oscuro. |
+| 404 | Separar las terminaciones elimina el gancho. En el recorte se lee mejor, pero aún queda una cuña clara entre cuero y piel. |
+| 405 | Oscurecer el plano interior no elimina la cuña ni mejora la lectura del pie respecto a 404. |
+
+**Rúbrica v2:** P3a (0,50 nominal), se aproxima el orden de ocultación del original en el recorte, sin validar aún el giro al tamaño del pie; P5a (0,40), persiste un claro en el contacto. P3c (0,50) se comprueba como dependencia sin penalizar de nuevo el mismo claro. Sin peso efectivo medido, sin cambio de nota o capa. Próximo: cotejar 401 con 404 juntos, sólo como diagnóstico, para ver si el claro lejano es un defecto local o lo que todavía impide leer el cruce completo. C y máster intactos.
 
 ### 12 dic., 23:00 Madrid · La tira llega más ancha a la suela, pero aún no cierra el recorrido
 
