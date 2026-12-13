@@ -4,4 +4,4 @@ La tabla y el método de puntuación se mantienen en el [documento unificado, se
 
 ## English: running the light audit
 
-Use the [single canonical rubric](RUBRICA_CORRESPONDENCIA_VISUAL.md#english-applying-the-rubric) and its [L1–L5 checks](RUBRICA_CORRESPONDENCIA_VISUAL.md#luz-y-valores--22-puntos).
+Use the [single canonical rubric and L1–L5 checks](RUBRICA_CORRESPONDENCIA_VISUAL.en.md#light-and-values--22-points). Stable IDs L1a–L5f are retained; the current weights and scoring method live in the unified document, not here.

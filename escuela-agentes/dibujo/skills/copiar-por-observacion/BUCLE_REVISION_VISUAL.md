@@ -16,11 +16,11 @@ Si falla una transición, revisa si sus masas estaban bien puestas antes de reto
 
 **English:** iterate independently across the whole scene: **sketch → shadow masses → gradients**. Accept each on the detail and the applied composition before advancing. Placement and contact belong to shadow masses; slope, width and edge softness belong to gradients. Reopen upstream gates when geometry or lighting placement changes.
 
-Para medir cuánto se parece una iteración a la referencia y detectar geometría de acabado, aplica la [rúbrica ponderada](RUBRICA_CORRESPONDENCIA_VISUAL.md) antes de validar cada ciclo. / To score correspondence and detect overly geometric finish, apply the [weighted rubric](RUBRICA_CORRESPONDENCIA_VISUAL.md#english-applying-the-rubric) at each gate.
+Para medir cuánto se parece una iteración a la referencia y detectar geometría de acabado, aplica la [rúbrica ponderada](RUBRICA_CORRESPONDENCIA_VISUAL.md) antes de validar cada ciclo. / To score correspondence and detect overly geometric finish, apply the [weighted rubric](RUBRICA_CORRESPONDENCIA_VISUAL.en.md) at each gate.
 
 Para cada corrección, registra el ID dueño, peso nominal/efectivo y cobertura del criterio; si falta, anota la carencia sin cambiar pesos durante la tanda.
 
-En los ciclos 2 y 3, usa la [rúbrica tonal](RUBRICA_CORRESPONDENCIA_VISUAL.md#luz-y-valores--22-puntos) para separar masa, sombra propia, proyección, degradado y contraste. / Use the [light audit](RUBRICA_CORRESPONDENCIA_VISUAL.md#luz-y-valores--22-puntos) in stages 2 and 3.
+En los ciclos 2 y 3, usa la [rúbrica tonal](RUBRICA_CORRESPONDENCIA_VISUAL.md#luz-y-valores--22-puntos) para separar masa, sombra propia, proyección, degradado y contraste. / Use the [light audit](RUBRICA_CORRESPONDENCIA_VISUAL.en.md#light-and-values--22-points) in stages 2 and 3.
 
 ## Inventario de variables en orden
 
@@ -59,8 +59,49 @@ En la primera observación y al volver a medir, usa la [subskill de Observación
 
 ## English summary
 
-Inventory all visible zones, then cycle through intent/composition, shape and perspective, value/light/contact, color, material/grain, edges, and final integration. In each pass test one cause; state the invariant and a visible acceptance check before drawing. Compare at matched crop scale and in the whole image. Adopt only without relevant regressions; after two failures with the same cause, re-observe or change the technique, rather than adding detail. Re-open downstream checks whenever an upstream variable changes. Document rejected or pending passes. The coverage script checks that the review has no skipped inventory entries; it neither sees the picture nor certifies visual quality.
+Start with what the image must communicate, not the first defect someone names. In an observation study compare directly with the source; in new work check each trait against its appropriate reference and the whole against the brief. Do not score resemblance that was not requested or use every technique by default.
 
+### Three mandatory cycles for the whole scene
+
+Iterate **observe → correct → apply → compare** within each cycle. Check each element and the applied composition at output size; a good crop cannot compensate for a failed whole.
+
+| Cycle | Change | Gate to advance |
+|---|---|---|
+| 1 · Sketch | Silhouette, proportions, perspective, support and overlaps. Merely note light and texture. | Form reads without shadows in the sketch and applied version. |
+| 2 · Shadow masses | Place broad light and dark masses; distinguish form, contact and cast shadows. Use few values; don't compensate with gradients. | Volume, weight and light direction read with simple, coherent masses. |
+| 3 · Gradients | Refine transition speed/direction and edge width/hardness. Don't move masses or silhouette to compensate. | Transitions explain turns or material without halos or excessive contrast in crop and whole. |
+
+If a transition fails, check mass placement first. After a significant contour change, reopen sketch and verify dependent shadows and gradients. Grain, weave and highlights come last. For each correction log owning ID, nominal/effective weight and coverage; record missing criteria instead of changing weights mid-pass. Apply the [weighted rubric](RUBRICA_CORRESPONDENCIA_VISUAL.en.md) at every gate and the [light audit](RUBRICA_CORRESPONDENCIA_VISUAL.en.md#light-and-values--22-points) in cycles 2–3.
+
+### Review-variable inventory
+
+| ID | Variable | Observe | Visible test |
+|---|---|---|---|
+| C1 | Intent, gesture and focus | What reads first, eye movement, masses and negative spaces. | Unlabelled thumbnail communicates subject, action and focus. |
+| F1 | Silhouette, proportions, placement | Axes, tilt, relative sizes, gaps, supports and contacts. | Compare silhouettes and three relative anchors without shadows or texture when possible. |
+| F2 | Perspective, foreshortening, construction | Plane turns, convergence, ellipses, mass, overlap and depth order. | Separate guide sheet, then the crop without guides; form still reads. |
+| L1 | Value masses and contrast | Lights, halftones and darks; global range versus local contrast. | Small grayscale view reads in volume before grain. |
+| L2 | Light, gradients, shadows | Lit plane, form/contact/cast shadows. Log value jump, transition distance and direction independently. | A/B same shape; change only gradient intensity or width. No support halo or false depth line. |
+| K1 | Color and temperature | Paper, shadow/light temperature, saturation and local relationships. | Compare light/halftone swatches; check grayscale for unintended value shift. |
+| M1 | Material structure | Direction, scale, density and continuity of grain, thread, pores, scales, hair/fiber. Track turning/compression. | Two planes of the same material should read as one material in different orientations. |
+| M2 | Grain and marks at two scales | Unit relief and fine detail; grouping, overlap and disappearance. | Compare at matching widths and final size; return to M1 if the result is noise or stamping. |
+| E1 | Edges and detail hierarchy | Firm, soft and lost edges; emphasis and layer transitions. | Whole without guides has sufficient focal detail and no unjustified competing outline/texture. |
+| I1 | Integration and output | Consistent light, perspective, contacts, framing and final reading. | Compare against last valid state and neighboring contacts; reopen upstream checks after shape change. |
+
+These are iteration axes, not scores. Record passed, iterate, preserve or out of scope, with reasons. A stylized brief may intentionally omit realistic perspective, grain or small detail; test consistency rather than applying a style the brief didn't ask for. Without evidence leave the feature open, not numerically scored.
+
+### Working procedure
+
+1. **Set baseline.** Save version, intent, output scale and references. Read the whole first, inventory all visible regions with the [coverage gate](CONTROL_COBERTURA.md), split a region where plane, material or behavior changes, and mark what to preserve.
+2. **Walk variables before paint.** For each region log discrepancy, crop evidence, probable cause, severity and verdict. comprehension/geometry precedes value/support, then material/finish. Plan only the next block via the [technique pull plan](PLAN_TECNICAS.md#english-template). Pull by ID/cause, not object (L2 applies to both cloth fold and stone face). Use [Observation](subskills/observacion/SKILL.md#english-meticulous-observation) on first inspection and remeasurement.
+3. **Choose one cause.** Choose the earliest one blocking others. Declare what stays fixed and set a visual gate before paint: “the face reads at thumbnail size without a white stripe,” not “better now.”
+4. **Try and compare.** A is last valid version; B is one change. Inspect B without its rationale, then at matching crop and whole-image scales; put the authorized original on the left when available. Check neighboring regions and verifiable invariants (position, alpha, values, layers). Metrics/difference maps confirm scope, not quality.
+5. **Decide and repeat.** Adopt B only if it improves the criterion without material regression. Otherwise revert and change hypothesis instead of adding adornment. After **two trials failing for the same cause**, re-observe or change technique before a third. If outline, main light or material changed, reopen dependent tests and contacts. Log useful rejected evidence.
+6. **Close or leave pending.** Inspect the whole at least once at thumbnail and output size. Every inventoried region needs a verdict and no intent-breaking defect can remain on an approved result. If further work is not justified, state what and why you deferred it. Ask a person only for a changed goal, real expressive choice or inaccessible essential source, not for something you can inspect yourself. Reopen, verify and save version and pending issues.
+
+**Per pass:** region · ID · evidence · hypothesis · gate · fixed variables · A/B · regressions · decision · next check.
+
+**Transfer examples:** For a curtain reading as paint on a wall, test **L2** contact/falloff before **M1** weave. For portrait hands drawing attention away from the face, check **F1/F2** before softening **E1** edges; if anatomy is sound, check contrast/focus. For matte metal resembling wood, fix form values and test **M1** separately; matching the background tone doesn't give metal a longitudinal grain.
 
 ## Despiece recursivo obligatorio · del grupo a la microforma
 
@@ -69,7 +110,7 @@ Un recorte no es una hoja terminal si contiene dos rasgos visibles que requieren
 **Ciclo por hoja:** observar ampliado con el vecino → escribir dónde difiere → una microprueba (forma antes de sombra y materia) → comprobar en recorte con el vecino → reensamblar y volver a tamaño final. Si al retocar aparece un borde artificial al reintegrar, no adoptar aunque la ampliación aislada parezca mejor.
 
 
-**English:** Recursively split scene → object → part → feature while a visible distinction would change the drawing. A parent review never substitutes for the visible children. Preserve adjacent anchors in every crop, record unavailable evidence explicitly, make one change, and check the reintegration at output size.
+**English:** A crop is not terminal when two visible traits require separate decisions, e.g. toe tip, attachment, nail and flexion marks. Split scene → object → part → feature while the visible distinction changes what to draw. Give every node a name and a crop with neighboring anchors. At each leaf record contour/position, material/orientation, light–halftone–shadow/contact and unobservable details. Do not invent pores or hidden parts; log uncertainty with reasons. A parent review never substitutes for a verdict at each visible child. **Leaf loop:** inspect enlarged with its neighbor → write the difference → test one change (form before shade/material) → compare both in the crop → reintegrate at final size. Reject an artificial edge that appears only on reintegration even if the close-up improved.
 
 **Ejemplos opcionales:** consulta el [archivo de ejemplos](../../ejemplos/README.md) solo si necesitas un precedente comparable. No lo cargues por defecto ni en una prueba de transferencia sin ejemplos.
 
@@ -87,7 +128,7 @@ Un recorte no es una hoja terminal si contiene dos rasgos visibles que requieren
 - Register at uniform scale with two anchors outside the feature and check a third. If tilt or support fails with grain off, return to construction. Compare shape/values, texture and edge detail as separate changes on the same baseline. Do not mask a silhouette error with values or substitute an outline for a plane.
 - Check grain off, fine stipple and irregular groups with breathing room. Let texture follow the material and taper into the halftone where appropriate; reject halos, dirt-like noise and repeated patterns. Review the crop with its neighbor, a 50% overlay when views match, and the whole illustration at output size. A zoom-only gain is evidence, not acceptance.
 - When the brief permits, always search online for visual references before sketching. Record source URL, author, known rights, observed property and its intended use. For an original illustration, use distinct sources for distinct questions, but build one coherent perspective and lighting scheme and a new composition. Never transfer source pixels or republish unverified material. Record access or source limitations and continue with available references.
-- Log the variable, invariant, evidence and verdict per pass. Keep transferable rules here; case-specific coordinates, scores and tests belong in the example folder. A local study does not demonstrate transfer.
+- Log the variable, invariant, evidence and verdict per pass. Keep transferable rules here; case-specific coordinates, scores and tests belong in the example folder. If alignment is doubtful mark it unverified. A local study does not demonstrate transfer.
 
 ### Color propio, iluminación y accidentes de superficie / Local colour, light and surface marks
 

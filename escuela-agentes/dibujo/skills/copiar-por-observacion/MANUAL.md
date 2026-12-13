@@ -1,5 +1,7 @@
 # Manual del copiador por observación
 
+[English edition](MANUAL.en.md).
+
 Para continuar sin chat previo. Empezar por [SKILL.md](SKILL.md). Las recetas vinculadas a una escena se consultan solo en el archivo de ejemplos, si hace falta.
 
 ## 1. Qué hace la escuela y qué no

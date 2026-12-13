@@ -2,6 +2,8 @@
 
 Primero decide si necesitas **presión de tableta**, **marcas con motor de pincel** o **edición/exportación por capas**. Son tres verificaciones distintas. Las CLIs de terceros enlazadas aquí no son prueba de que una app reciba presión. Una prueba técnica que pasa tampoco acredita la calidad artística.
 
+[Read in English](EDITORS.en.md).
+
 ## Krita y GIMP
 
 Usar un editable de prueba del encargo, de varias capas, y registrar la versión y los ajustes realmente expuestos. Verificar por separado apertura, guardado, exportación y presión: una exportación o variación programada de tamaño no verifica presión de tableta. Conservar presets, salidas y registro de lo que falló.

@@ -46,3 +46,5 @@ Para un script histórico con rutas relativas, ejecuta desde la raíz de este ej
 | [piedras-y-suelo/gravilla](pruebas/piedras-y-suelo/gravilla) | 3 |
 | [piedras-y-suelo/piedra-delantera](pruebas/piedras-y-suelo/piedra-delantera) | 2 |
 | [piedras-y-suelo/piedra-trasera](pruebas/piedras-y-suelo/piedra-trasera) | 1 |
+
+[Montajes editables](montajes/) · [Documentación del caso](documentacion/) · [Guía de carpetas y reproducción](herramientas/README.md).

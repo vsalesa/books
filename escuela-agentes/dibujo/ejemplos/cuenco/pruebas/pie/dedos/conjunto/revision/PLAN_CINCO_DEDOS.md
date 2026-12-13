@@ -1,0 +1,61 @@
+# Cinco microrecortes, del dedo pequeño al gordo
+
+**Corrección de orientación, 6 dic.** Víctor identificó como dedo pequeño (F5) el recorte rotulado F1 en la prueba de forma y apoyo. No usar esa comparativa, su máscara ni sus coordenadas para pintar el dedo gordo. Antes de reusar los mapas previos, identificar ambos extremos anatómicos en el original y alinearlos con el montaje a la misma escala. Las notas no cambian por corregir el rótulo.
+
+
+Anclas: línea de la suela, tira y hueco entre dedos. Los recortes se solapan para ver los apoyos, pero cada intervención se limita a su dedo. El orden numérico anatómico va del 1 (gordo) al 5 (pequeño). Estos valores son observaciones de una proyección dibujada, no medidas anatómicas; cuando una marca apenas se ve, no completar lo que no se ve.
+
+| Dedo | Forma y posición | Unión y falange | Uña y grano | Prueba concreta |
+|---|---|---|---|---|
+| 5 · pequeño | En el original asoma alto y corto por detrás del cuarto; en el estudio se pierde en una zona clara alargada. | Unión corta, sin línea que suba hasta el empeine. La flexión está poco definida por la vista. | Se distingue un borde claro corto en la uña, no rellenarla como un óvalo blanco. | Retraer el extremo y recuperar un pequeño apoyo sin aumentar toda la sombra. |
+| 4 | En el original el extremo es más compacto que el tercero y queda retrasado; en el estudio los extremos se parecen demasiado. | Se abre al dorso y se separa por abajo del tercero. Reservar un pliegue corto si se distingue. | Uña pequeña con leve esquina; centro menos brillante que las uñas centrales. | Estrechar el extremo y comprobar que la unión no se convierta en línea dibujada. |
+| 3 | Vientre oblicuo y extremo que empieza a adelantarse; menos circular que el casquete actual. | La sombra va al hueco inferior y al cambio de plano, no a oscurecer toda la falange. | Placa visible oblicua, con borde parcial y una franja clara contenida. | Diferenciar de 4 por longitud y de 2 por tamaño y altura. |
+| 2 | En la referencia se adelanta y se lee un plano ancho al apoyar; el estudio parece una cúpula casi redonda. | La unión con el gordo tiene una sombra corta bajo el punto de contacto. Dos marcas finas se abren y no son paralelas perfectas. | Uña más ancha que la del 3, con bisel y borde blando. | Aplanar el contacto y colocar una marca asimétrica sin aumentar la sombra del empeine. |
+| 1 · gordo | En el original arranca más ancho bajo la tira, gira hacia el vecino y termina en un pequeño plano redondeado. Estudio: demasiado circular y proyectado. | El hueco con 2 es más oscuro abajo y se pierde hacia arriba. Hay marcas curvas muy cortas en la flexión. | Uña desplazada hacia el lado del vecino; forma, no un brillo aislado. | Retraer el apoyo conservando la suela. No repetir el halo claro del primer ensayo. |
+
+**Orden local:** mirar el original completo, ampliar la falange distal y el hueco, comparar anclas, corregir una forma, volver a comparar, y solo luego ajustar la sombra y la uña. Después de cada dedo volver a ver el vecino para detectar regresión. La vista completa se juzga al final junto a los recortes, no en lugar de ellos.
+
+**Resultado de las pruebas, una por dedo:** la deformación es pequeña y verificable (5: 446 píxeles, 4: 608, 3: 648, 2: 733, 1: 932). Las sombras quedan en las puntas y uniones, no en el empeine. La nueva placa se distingue, sobre todo en 3 y 4, pero en los cinco aún es más lisa que la original. El dedo 5 sigue confundido con la piel contigua; 2 necesita un extremo más plano y 1 todavía acusa un reborde que no se debe tapar con sombra. El recorte deja ver una limitación: al distorsionar el casquete viejo se conserva su aspecto de mancha; hará falta reconstruir primero el borde dedo–cuero. No se integra la prueba al máster.
+
+Regenerar desde la base sepia fijada en `3c08de5f1df80d54031f039529b3152bcd3b2790`: `python estudio_cinco_dedos.py CUENCO_MONTAJE_SEPIA.ora --reference original.png --out prueba`. La regla cambia zona a zona; no se copia un dedo cinco veces.
+
+[Reconstrucción del dedo gordo y su apoyo](PLAN_RECONSTRUCCION_DEDO.md). Probar contacto receptor antes de reutilizar la deformación local. No incorporado.
+
+
+## Segunda lectura: planos y apoyo
+
+Referencia a la izquierda; el nuevo ensayo se compara con el montaje sepia sin ajustes de contraste. [A/B reproducible](../imagenes/DEDOS_PLANOS_DISTALES_COMPARATIVA.jpg) · [código](../../../../composicion/estudio-global/scripts/prueba_planos_distales.py).
+
+| Dedo | Diferencia visible en el original respecto al estudio | Acción de esta tanda |
+|---|---|---|
+| F1 | El extremo gira y tiene un apoyo corto. Su uña es pequeña y desplazada, no el gran casquete claro. | B retrae y añade una uña parcial; el apoyo queda estratificado. No conservar. |
+| F2 | El plano en contacto es oblicuo y ancho; en el estudio se parece demasiado a F1. | Acortar el apoyo y separar uña de flexión; el surco con F3 no cambia. |
+| F3 | El eje oblicuo y su transición con F2 definen el escalón; en el estudio cae como un óvalo regular. | Congelado como control; rediseñar el eje antes de repintar la uña. |
+| F4 | Es más corto y está parcialmente oculto; el estudio le da casi el mismo relieve que a F3. | Congelado; corregir su proyección en el grupo antes de añadir sombra. |
+| F5 | Asoma alto por detrás de F4; la uña ocupa poco y no necesita un contorno cerrado. | B ensaya un bisel parcial, pero no recupera el suficiente solape. |
+
+**Resultado:** B no se integra. La pérdida de correspondencia viene del eje común de la fila y del apoyo de cada punta, no solo del valor de las sombras. En el siguiente enfoque aislar primero las siluetas y la superficie que las recibe; si un borde reconstruido parece una junta horizontal añadida, rechazarlo en vez de oscurecerlo.
+
+
+## Mapa de apoyos F1–F5
+
+[Original, control y máscaras](../imagenes/DEDOS_MAPA_APOYOS_COMPARATIVA.jpg) · [reproducción](../scripts/mapa_apoyos_dedos.py). El original se usa solo como referencia visible. El panel A prueba ejes distintos con los apoyos inferiores más desplegados; B retrae cada extremo por separado y conserva su raíz.
+
+Lección del cotejo: no obligar a los cinco puntos de apoyo a una diagonal de inclinación constante. La cadencia observada aproxima la altura de F1 y F2 mientras F3–F5 retroceden de manera desigual. B se usa como guía de trabajo, no como ejecución aprobada. Antes de uñas y grano, ocultar los contornos diagnósticos y exigir que se vea el talud de cada dedo entrando en el plano del cuero sin contorno doble; comprobar en recorte y en el conjunto. Si no pasa, no añadir contraste para disimularlo.
+
+
+## Encaje pintado sobre el cuero
+
+[Original, antes y dos pruebas pintadas](../imagenes/DEDOS_ENCAJE_CUERO_COMPARATIVA.jpg) · [reproducción](../scripts/prueba_encaje_dedos.py).
+
+Usar B como prueba de que se puede eliminar el borde doble sin dibujar otra línea de sombra. No usarlo como pie final: F3 y F4 todavía se funden en una serie de volúmenes parecidos; F5 no tiene suficiente solape; F1/F2 ganan contacto pero pierden el giro anatómico y textura del original. La mejora puntual del borde no eleva una nota de dedo completa. Próximo enfoque cuando se retome: pintar los valles desde los planos de flexión, con cinco formas distintas, y solo luego recuperar facetas y uñas. No insistir en variar solo anchuras de sombra.
+
+
+<a id="orientacion-y-apoyo-f1"></a>
+
+## Orientación y apoyo F1
+
+- [Lámina del 7 de diciembre](../../../conjunto/encaje/imagenes/PIE_ORIENTACION_COMPARATIVA.jpg): original a la izquierda, montaje a la derecha; misma ventana de escena, pie y suela visibles, más ampliación local. El marcador 2 recoge el extremo F5 que señaló Víctor. El marcador 1 es el extremo candidato a F1, no una confirmación ni una máscara para pintar.
+- El original muestra en ese extremo una uña y un volumen que se solapa con el dedo contiguo. En el montaje se ve una cuña corta, sin uña ni una separación clara del canto. Las dos imágenes no permiten asignar con confianza la misma huella de contacto valiéndonos solo de esa cuña. La tira y el borde cosido sirven para situar el recorte, no para deducir automáticamente la anatomía.
+- Próxima prueba: aislar y trazar por separado en ambas imágenes el borde de la suela, la punta candidata y su unión con el segundo dedo. Si quedan delimitadas la huella y la frontera con la suela, probar primero una silueta neutra y contrastarla al tamaño de escena; solo entonces añadir sombra de contacto corta y el plano de la uña. Si la frontera sigue ambigua, no pintar.
+- Sin cambios en el montaje, la gravilla, los otros dedos ni el arte del libro. La nota F1 se mantiene en 1/4. Los rótulos F1–F5 históricos no validan la orientación.

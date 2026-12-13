@@ -22,7 +22,21 @@ Usa la [rúbrica de luces, sombras y gradientes](RUBRICA_CORRESPONDENCIA_VISUAL.
 
 ## English template
 
-Before painting, record: `brief/baseline · crop/anchor · visible risk · named local technique or source section/revision · why it fits · layer and order · one variable/settings · what stays fixed · crop and output-size acceptance checks · deliberately omitted/deferred methods`. Cover shape/perspective, light/shadow/support, and surface only where relevant. Load the targeted section, not all references. Return after each pass; record adopted, reverted, or open, and update the plan if the cause changes. Keep the primary reference beside the work.
+**Do not paint while decisive technique or evidence is missing.** The observation sheet answers what you see; this plan identifies what knowledge to pull, from where, in what order and with which test. Load the relevant section rather than a whole library. Before the first stroke and at each region's closing review, state what you used, deferred or marked inapplicable. For volume use the [light rubric](RUBRICA_CORRESPONDENCIA_VISUAL.en.md#light-and-values--22-points) to set samples, profiles, tolerances and dependencies in advance.
+
+| Field | Before starting |
+|---|---|
+| Quality objective | What should be visible in the desired result, pass threshold and rerun trigger. Separate target from current state. |
+| Evidence | Connect source, baseline and before/after; document criterion, actual result and invariants. Preserve regressions and rejected evidence. |
+| Brief and version | Scene, output dimensions, material, lighting, comparable sources and baseline revision. |
+| Risks by zone | Grid/crop, anchor, decisive discrepancy and why it matters to the whole. |
+| Technique and provenance | Exact rule/section/link/revision and evidence scope; do not pull methods incompatible with the tool or brief. |
+| Application | Layer and order, first variable, reproducible starting values, frozen components. |
+| Test | Specific visible crop signal and what must still read at output size. Compare original, baseline and trial without amplification. |
+| Omitted methods | Duplicative techniques, settings from another engine, subject, pose or style that don't belong; justify key exclusions. |
+| Post-pass decision | Try, adopt at stated scope, revert or leave pending. If a new flaw appears, revisit observation and update the plan. |
+
+Quick path: observation form → risks → useful technique and single test per risk → reasons for exclusions → order and dependencies → paint → observe, record, correct and re-observe. Reuse one rule for the same cause across two areas, but give each its own local test. Keep the reference beside the work.
 
 ## Uso de la skill y análisis de carencias
 
@@ -48,3 +62,5 @@ Revisar el registro al inicio y al cierre: separar **qué enseñó la skill**, *
 Use one row per artistic decision, not per file read: **risk and visible gate · exact rule/section or criterion ID, source and pinned revision · what decision it changed · selected / applied-unverified / applied-with-evidence / rejected with reason / deferred with reason · first gap, severity, next action and closure evidence**. Keep knowledge from a web reference or human correction separate from knowledge already packaged in the skill.
 
 Classify the first missing dependency: **routing** (rule exists but was not opened), **knowledge/evidence** (rule, counterexample or decisive source is missing), **tool** (cannot inspect, edit or export as required), or **execution** (rule applied, crop/output still fails). Fix that dependency before repeating. Searching the folder or mentioning a technique is not applying it. With an unseen session, report what came from the skill, what came from elsewhere, and which unresolved choices still need human help.
+
+**Example:** For a flat-looking fabric cover, select support/fold mapping from the cloth guide. Claim application only once the weave-off version shows the ridge and valley and the evidence is saved. Native pressure is not used if there is only a brush tool without tablet; don't claim it was tested. If the front crop can't distinguish weave from loose fiber, find a raking-light edge before texturing. Leave the fiber species uncertain if the visible structure can still be painted. Revisit open gaps on handoff and never promote a hypothesis to a confirmed finding.

@@ -11,7 +11,7 @@
 - [Perfiles por familia](#perfiles-por-familia-qué-activar-y-qué-buscar)
 - [Perfil de realismo](#perfil-transversal-de-realismo)
 - [Iteración, evidencias y puertas de calidad](#iteración-evidencias-y-puertas-de-calidad)
-- [English routing](#english-applying-the-rubric)
+- [Complete English edition](RUBRICA_CORRESPONDENCIA_VISUAL.en.md) · [English summary](#english-applying-the-rubric)
 
 ## Entrada y selección de referencias
 

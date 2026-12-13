@@ -20,3 +20,9 @@
 ## Segunda pasada: detección autónoma
 
 El control anterior verificaba la existencia de una fila por región, pero una fila podía agrupar una superficie, dos cantos, dos costuras y reflejos aunque no se hubiera comprobado cada relación por separado. Se añadió [revisión autónoma](skills/copiar-por-observacion/REVISION_AUTONOMA.md): diagnóstico fechado antes del feedback, inventario de relaciones, evaluación separada de forma, luz y materia, y examen en una escena nueva con lista de fallos reservada. Se distingue calidad visual de autonomía y de capacidad técnica. La comprobación opcional del registro no determina si la detección ocurrió realmente ni si el agente pinta bien; no se ha ejecutado todavía el examen visual externo.
+
+## Paridad de idiomas
+
+Se contrastaron las rutas de español e inglés de la skill. Se ampliaron en inglés las fichas que antes solo tenían un resumen, incluido el recorrido de observación, las etapas de revisión, las técnicas pictóricas, las herramientas, la validación y la transferencia. La entrada española incorpora los controles útiles que estaban solo en inglés. Ambas conservan acceso al flujo operativo y a la lista obligatoria por revisión.
+
+La [rúbrica en inglés](skills/copiar-por-observacion/RUBRICA_CORRESPONDENCIA_VISUAL.en.md) mantiene los 185 criterios y los 100 puntos base, las variantes de tela y cerámica, las fórmulas, los umbrales y los ejemplos. El [control de pesos e IDs](skills/copiar-por-observacion/verificar_paridad_rubrica.py) comprueba sincronía mecánica, no calidad de traducción ni éxito artístico. Cada cambio posterior de una regla debe actualizar las dos ediciones en el mismo commit.

@@ -7,17 +7,22 @@ description: "Create a new illustration from visual references, or study a refer
 
 **Without user-supplied defects:** run the [unassisted review](REVISION_AUTONOMA.md#english) before presenting a first candidate; inventory relationships and preserve a diagnosis before feedback.
 
-**Start with the [portable execution path and route map](PORTABLE_WORKFLOW.md#en).** Keep the entire folder at one revision. Open [Krita/GIMP recipes](EDITORS.en.md) for native editing; use the [fresh-session transfer test](PRUEBA_TRANSFERENCIA.md#english) for a new agent. The map routes directly to [coverage](CONTROL_COBERTURA.md), [cloth](MATERIAL_TELA.md#english-apply-the-same-material-gate) and the [canonical rubric](RUBRICA_CORRESPONDENCIA_VISUAL.md#english-applying-the-rubric). The techniques below supplement that path.
+**Start with the [portable execution path and route map](PORTABLE_WORKFLOW.md#en).** Keep the entire folder at one revision. Open [Krita/GIMP recipes](EDITORS.en.md) for native editing; use the [fresh-session transfer test](PRUEBA_TRANSFERENCIA.md#english) for a new agent. The map routes directly to [coverage](CONTROL_COBERTURA.md), [cloth](MATERIAL_TELA.md#english-apply-the-same-material-gate) and the [canonical rubric](RUBRICA_CORRESPONDENCIA_VISUAL.en.md). The techniques below supplement that path.
 
 For a **new composition**, use [Object self-description](subskills/observacion/AUTODESCRIPCION.md#english-object-self-description) before the first stroke: ask what each named object really looks like, research its form and subparts, and derive painting tests.
 
 This is progressive scaffolding, not model training. The starting package is **a brief for a new scene, authorized visual references, and a pinned revision of this skill**. No previous chat or worked example is needed. Distinguish an observation study from a new illustration. Never trace, import or transfer reference pixels into the artwork. Only recreate a composition when explicitly commissioned as a study. Do not replace approved art.
 
+## Two working modes
+
+- **Observation study:** reproduce the framing or elements if that is the brief, without transferring pixels. Use the study to isolate and improve technique.
+- **New art from references:** assign each source a job (identity, light, material, composition), then solve a new scene without carrying prior scenes or exercises over. For a fresh agent with no prior chat, use the [transfer test and prompt](PRUEBA_TRANSFERENCIA.md#english); do not load earlier practices for that test.
+
 ## Start gate: finish close observation before painting
 
-When reference fidelity matters or the image looks overly geometric, apply the [weighted visual correspondence rubric](RUBRICA_CORRESPONDENCIA_VISUAL.md#english-applying-the-rubric): use 185 checks, 11 evidence-anchored levels, object-family profiles and a realism gate. Check silhouette and grayscale value masses before adding texture. Every correction must name the owning leaf and weight, or log a coverage gap before scoring. For ceramics, separate [body and finish](RUBRICA_CORRESPONDENCIA_VISUAL.md#variante-de-material-para-cerámica) from [glaze colour](RUBRICA_CORRESPONDENCIA_VISUAL.md#color-aplicado-a-esmalte).
+When reference fidelity matters or the image looks overly geometric, apply the [weighted visual correspondence rubric](RUBRICA_CORRESPONDENCIA_VISUAL.en.md): use 185 checks, 11 evidence-anchored levels, object-family profiles and a realism gate. Check silhouette and grayscale value masses before adding texture. The former [light, shadow and gradient rubric](RUBRICA_LUCES_SOMBRAS_GRADIENTES.md#english-running-the-light-audit) is a legacy pointer; current weights belong to the Light and values section of the unified rubric. Every correction must name the owning leaf and weight, or log a coverage gap before scoring. For ceramics, separate [body and finish](RUBRICA_CORRESPONDENCIA_VISUAL.en.md#material-variant-for-ceramics) from [glaze colour](RUBRICA_CORRESPONDENCIA_VISUAL.en.md#color-for-glazes).
 
-For objects with several straps, ribbons, or overlapping flexible pieces, run the [per-piece check](RUBRICA_CORRESPONDENCIA_VISUAL.md#piezas-flexibles-repetidas-o-cruzadas) on **every** visible piece: ends, both edges, width along the axis, crossings and occlusion before paint. Use the same tests, not the same thickness. Validate fraying by the lit and shadow sides of irregular fibre groups at the actual edge, not by turning up surface noise.
+For objects with several straps, ribbons, or overlapping flexible pieces, run the [per-piece check](RUBRICA_CORRESPONDENCIA_VISUAL.en.md#repeated-or-crossing-flexible-parts) on **every** visible piece: ends, both edges, width along the axis, crossings and occlusion before paint. Use the same tests, not the same thickness. Validate fraying by the lit and shadow sides of irregular fibre groups at the actual edge, not by turning up surface noise.
 
 When the primary reference cannot answer an observation question, use [web references and synthesis](WEB_REFERENCES.en.md). Assign each source a role and reconcile all observations under one camera, scale and light; do not collage source pixels.
 
@@ -47,19 +52,19 @@ For close replication or combining sources, apply [verifiable micro-detail and c
 
 Start with the [Observation subskill](subskills/observacion/SKILL.md#english-meticulous-observation) for proportion, shape or fine detail. Record anchors, axes, measurements, uncertainty and tests before painting.
 
-**Record every iteration side by side:** place the original reference beside the new work, clearly labeled, at the same display width with corresponding detail crops. Preserve the images’ aspect ratios. Add the previous attempt as a third panel when useful. Name one improvement and one unresolved difference. Keep the comparison separate from the artwork master. If the original is unavailable or cannot be shared, link to it only through an authorized route or explain the gap; do not claim a completed side-by-side review.
+**Record every iteration side by side** (retain it; show it only as requested by the director): place the original reference beside the new work, clearly labeled, at the same display width with corresponding detail crops. Preserve the images’ aspect ratios. Add the previous attempt as a third panel when useful. Name one improvement and one unresolved difference. Keep the comparison separate from the artwork master. If the original is unavailable or cannot be shared, link to it only through an authorized route or explain the gap; do not claim a completed side-by-side review.
 
 Start with the intact reference to establish light, gesture and focus. Then make **inspection crops at native resolution**, one per question, leaving enough surrounding context to see the join, neighboring plane or cast shadow. Record source, crop bounds, purpose, what you see, likely cause, drawing action and acceptance test. Do not use any crop as a tracing guide, texture or image layer; do not distribute crops from sources you cannot share. If the resolution does not show a detail, mark it unknown rather than inventing it.
 
-**Use simple geometry to construct, not to finish.** Random edge wobble is not organic detail. Bend, taper and lose edges where tension, form, growth, occlusion or gesture explains them. Change one cause at a time, then inspect both the crop and the full output.
+**Use simple geometry to construct, not to finish.** Random edge wobble is not organic detail. Record `what I see → probable cause → what I will draw → how I will test it`. Redraw a single cause on an editable layer. Bend, taper and lose edges where tension, form, growth, occlusion or gesture explains them. Change one cause at a time, then inspect both the crop and the full output.
 
 | Subject | Surface-only shortcut | Useful detail and check |
 |---|---|---|
-| Leather strap | Perfect constant-width arc with uniform stitching. | Inspect crown, crossing and anchor. The edge narrows on the turn and the seam fades in shadow. Without stitching, the crossing and contact remain clear. |
+| Leather strap | Perfect constant-width arc with continuous shine and uniform stitching. | Inspect crown, crossing and anchor. The edge narrows on the turn and the seam fades in shadow. Without stitching, the crossing and contact remain clear. |
 | Face shape | Symmetric oval, mirrored eyes and one outline shadow. | Inspect forehead, cheekbone and jaw with the head axis in view. Near and far planes differ with viewpoint; age, identity and gesture must survive without small lines. |
 | Hair waves and curls | Identical strands or repeated spirals. | Inspect roots, crests and overlaps. Block in masses and growth, then vary rhythm and diameter; highlights break where another lock covers the curl. Hide fine strands to check the silhouette and flow. |
-| Facial shadows | Dark outlines around nose and jaw; equal soft smudges on both cheeks. | Inspect nose and cheek in one crop. Distinguish form shadow from cast shadow; edge quality changes with contact and distance. Light direction still reads at thumbnail size. |
-| Expression lines | Wrinkles added everywhere to signal detail. | Inspect eyelid, brow and mouth corner in context. Place a short compression fold where the gesture pushes the skin; let it fade where the skin stretches. Use age-appropriate restraint for children. |
+| Facial shadows | Dark outlines around nose and jaw; equal soft smudges on both cheeks. | Inspect nose and cheek in one crop. Distinguish form shadow from cast shadow; edge quality changes with contact and distance. Light direction still reads at thumbnail size; the shading must not artificially age a child. |
+| Expression lines | Wrinkles added everywhere to signal detail. | Inspect eyelid, brow and mouth corner in context. Place a short compression fold where the gesture pushes the skin; let it fade where the skin stretches. Use few, soft, age-appropriate marks on a child. At reduced size, the expression—not the hatchwork—should read. |
 
 ### Observation grid and zoom
 
@@ -72,9 +77,9 @@ Use a separate guide layer to compare position and size, not to trace outlines o
 
 ### Shrink the region: perspective, form, shadows, surface
 
-Use nested crops: scene → element → one join, plane or mark. Pick the smallest crop that still shows a nearby plane, an anchor or the receiving surface. If the crop removes the relation needed to answer the question, widen it. Compare projected width perpendicular to the local axis against a shared visible anchor, not raw pixels from unmatched views. Solve placement, scale, foreshortening and overlaps first. Turn off grain, construct the planes and fix roots and supports.
+Use nested crops: scene → element → one join, plane or mark. Pick the smallest crop that still shows a nearby plane, an anchor or the receiving surface. If the crop removes the relation needed to answer the question, widen it. Compare projected width perpendicular to the local axis against a shared visible anchor, not raw pixels from unmatched views. Solve placement, scale, foreshortening and overlaps first. Measure the visible width perpendicular to the local axis, such as strap width against the sole or visible length and width of each toe against the forefoot. One view does not define universal anatomy. Turn off grain and fine lines, construct the masses, facets and joints, then fix roots and supports. Compare a neighboring plane so the feature does not look pasted on.
 
-Distinguish form shadow from tight contact and directional cast shadow. Toe gaps are not equally dark or continuous; lose the seam where the digits join. A stone needs differently lit facets and localized support; gravel needs short shadows that vary with size, relief and depth, not equal dots. Cloth lifts and presses into the ground; fringe strands overlap or lift individually. Roughness follows material and form: clusters of chips/pores in stone, tension wrinkles and worn edges in leather, layered construction and localized wear in soles, weave turning/compressing in cloth, grain changing around wood. Keep some hard and some lost edges. Surface detail must still read as material, not noise, at output size.
+Distinguish form shadow from tight contact and directional cast shadow. Toe gaps are not equally dark or continuous; lose the seam where the digits join. A stone needs differently lit facets and localized support; gravel needs short shadows that vary with size, relief and depth, not equal dots. Cloth lifts and presses into the ground; fringe strands overlap or lift individually. Roughness follows material and form: clusters of chips/pores in stone, tension wrinkles and worn edges in leather, layered construction, irregular stitch rhythm and localized wear in soles; weave turning/compressing in cloth with uneven fringe; grain following wood and breaking when it crosses a plane. Keep some hard and some lost edges. Surface detail must still read as material, not noise, at output size.
 
 **Precise shape without idealized geometry.** Inspect the filled silhouette with grain off: height/width, support height, widest points, slope, and changing curvature at each shoulder. To soften a point, redistribute the curve and preserve the support; do not blur the whole edge. Compare two or three large planes separately from small surface chips.
 
@@ -92,6 +97,16 @@ Start with cast shadow hidden: can you tell which plane faces the light and whic
 
 Check **detail off → 100% inspection → output size**. If form fails with detail off, fix construction. If a mark explains no visible feature at 100%, remove it. If the scene or expression is lost after reduction, soften or simplify the mark. Tested here on leather; the portrait examples are instructions to test, not verified transfer.
 
+## Core loop: review at three levels
+
+Make an attempt → compare against both the reference and the previous attempt → point to one visible discrepancy → change one cause → compare again. The three reviews cannot substitute for one another:
+
+1. **Isolated layer:** compare its contribution alone and toggled. Did it improve the intended volume, edge, grain, light or shadow without changing another layer for the worse? Archive the attempt; do not promote the hypothesis as fact.
+2. **Complete element:** check its combined layers at detail and scene scale. Silhouette, material and support must agree. If the layer passed but the element did not, go back to the causal layer rather than retouching everything.
+3. **Composition:** measure relative scale in a matching frame and inspect the thumbnail before re-entering detail. Check perspective, light direction, negative spaces, supports and occlusion. If two otherwise good elements do not fit, fix their relationship. Approval of an element does not approve the montage.
+
+**When a result becomes learning:** Retain a rule only with before/after evidence and an explicit scope. A local pass applies only to that element; name exactly what the director approved. Unresolved visible improvements stay in the attempt log. Transfer requires passing a different scene chosen by the evaluator with supports removed one at a time.
+
 ## Tools and parameters
 
 **If proportions, shape or folds are wrong**, use the [construction sketch and overlay QA guide](BOCETO_Y_SUPERPOSICION.md#english-construction-sketch-and-overlay-qa) before shading. Overlay is a post-drawing diagnostic, not a tracing or artwork layer.
@@ -107,7 +122,7 @@ For an untested painting technique, consult the [reviewed external painting skil
 | Python, Pillow, NumPy; SciPy if required | Seeded marks, geometry, masks, comparisons without a display. | Fix seeds per layer, record dependencies, output RGBA layers and flat PNG. Supersampling 3× is a study setting, not a requirement. |
 | Authorized image generator | New art or bounded edits when the brief allows, not a freehand test. | Record actual exposed controls and outputs. No external upload of private references without authorization. |
 
-Set dimensions from destination. A5 without bleed at 300 ppi is about 1748 × 2480 px; follow the printer for bleed/profile. Starting diameters below use a 1000 px short edge; multiply by actual short edge/1000. These are calibration ranges, not certified presets.
+See the full [tools, settings, color and verification guide](TOOLS_AND_QUALITY.en.md) for available controls, dependencies, and fallbacks. Set dimensions from destination. A5 without bleed at 300 ppi is about 1748 × 2480 px; follow the printer for bleed/profile. Starting diameters below use a 1000 px short edge; multiply by actual short edge/1000. These are calibration ranges, not certified presets.
 
 | Mark | Diameter | Opacity | Flow if supported |
 |---|---:|---:|---:|
@@ -121,7 +136,7 @@ Calibrate fine/medium/wide marks, hard/lost edges, and single/repeated wash pass
 
 ## Shape and fine detail
 
-Use **structure → form and shadows → joins → microdetail**. A focal element must do more than read at a glance. At 100%, check each articulation, overlap, lost edge and small cue that explains volume. Return to output size to make sure the complete shape still feels natural. If features look stuck on, correct their roots and planes before adding marks. Apply this standard to any anatomy, join or material, using cues specific to that subject. For a sandaled foot first read the leg axis, ankle, heel, forefoot and sole plane in silhouette. Next shade the calf/ankle on a distinct layer, then model the foot, toe overlap and visible nails. Follow each strap to its junction, checking overlap, seam thickness, and skin contact. Separate form shadows on leg/foot, leather contact, and sole/ground contact. For an unfamiliar subject use the same causal order: geometry, weight/light, material, and only then the kind of small mark or join that matters for that subject. Do not invent visible lines for hidden parts. At output size details must support, not obscure, the gesture.
+Use **structure → form and shadows → joins → microdetail**. A focal element must do more than read at a glance. At 100%, check each articulation, overlap, lost edge and small cue that explains volume. Return to output size to make sure the complete shape still feels natural. If features look stuck on, correct their roots and planes before adding marks. Apply this standard to any anatomy, join or material, using cues specific to that subject. For a sandaled foot first read the leg axis, ankle, heel, forefoot and sole plane in silhouette. Next shade the calf/ankle on a distinct layer, then model the foot, toe overlap and visible nails. Follow each strap to its junction, checking overlap, seam thickness, and skin contact. Separate calf/ankle and foot form shadows, skin–strap contact shadows, and the cast or contact shadow below the sole. Test each independently and together under one light source. See [leg, foot and sandal finish](MANUAL.en.md#leg-foot-and-sandal-finish). For an unfamiliar subject use the same causal order: geometry, weight/light, material, and only then the kind of small mark or join that matters for that subject. Do not invent visible lines for hidden parts. At output size details must support, not obscure, the gesture. Use temporary magnification for diagnosis, not overall judgment. Do not mount an element with unresolved visible defects; documentation does not prove a correction works.
 
 ## Color at full detail
 
@@ -147,9 +162,21 @@ Write 2–4 scene-specific risks and an observable pass condition before polishi
 
 Deliver final image, editable or reproducible recipe, a before/after, and a crop at 100% of the main risk. Compare thumbnail, output size and 100%; reopen the delivered image. Record `risk + location · evidence · intended cause · tool/layer and before→after setting · local test · global test · decision`. Preserve canonical paths through Git; consolidate rules only after passing at the stated scope.
 
+## Execution gates and handoff
+
+| Step | Minimum output | If it fails |
+|---|---|---|
+| Anchors | Proportion guide with a unit, positions and separations. | Correct the bounding frame, view or perspective before detail. |
+| Isolated piece | Detail view plus a positioned layer in the original frame. | Repeat only the failing piece and variable. |
+| Montage | Unlabeled thumbnail with readable scale, support, light and occlusion. | If the silhouette moved, remove the old shadow and rebuild it; do not just scale the drawing. |
+| Verification | Matching comparison at output size and 100%; editable/recipe, flat view, source and remaining failures. | Do not put an unresolved result into final art or remove a support based on a single result. |
+| Transfer | A different case chosen by the evaluator, removing supports one at a time. | Restore only the smallest missing support. |
+
+Hand off the plan with actual state: observed, drawn, tested or pending. Project studies remain outside published work unless the director approves incorporation. Include purpose and reference, `id · observation · action · check · scope · status` for each rule; and `id · depends on · output · acceptance` for each execution step. See the [detailed manual and handoff](MANUAL.en.md). No need to load the entire Books manual.
+
 ## Transfer test and copy-ready prompt
 
-Víctor chooses an **unseen scene**. Start a fresh session with this pinned skill and its editor reference only. Do not give the new agent previous studies, scripts/case assets, previous chats, or a finished answer. If the run consults a worked example, label it assisted. Editors and formats are not capability guarantees.
+Víctor chooses an **unseen scene**. Start a fresh session with the full package at a pinned revision, the brief and authorized references. Load only the applicable workflow and tool routes. Do not give the new agent previous studies, scripts/case assets, previous chats, or a finished answer. If the run consults a worked example, label it assisted. Editors and formats are not capability guarantees.
 
 > Draw a new illustration of **[scene, action, focus]**. Follow **[link to pinned SKILL.en.md]**. Use **[reference A and role; B and role; C if needed]** and preserve **[non-negotiable traits]**. Output and limits: **[format, allowed tools and cost]**. Do not trace, copy pixels or reproduce the reference composition. Extract observable rules, block in shapes/light/contact, draw and revise, then deliver the checked image with editable or reproducible material, before/after, and any unverified issues. Assess the work at thumbnail, output size and 100%; if using color, compare grayscale and final color too.
 
@@ -158,8 +185,8 @@ Review the image before reading its author's self-evaluation. Rate **composition
 [Spanish edition](SKILL.md) · [English editor recipes](EDITORS.en.md).
 
 
-**Mandatory recursive breakdown.** Use the [recursive micro-review](BUCLE_REVISION_VISUAL.md#despiece-recursivo-obligatorio--del-grupo-a-la-microforma) before corrective passes, from scene to object to feature, until further subdivision no longer changes a visible drawing decision.
+**Mandatory recursive breakdown.** Use the [recursive micro-review](BUCLE_REVISION_VISUAL.md#despiece-recursivo-obligatorio--del-grupo-a-la-microforma) before corrective passes, from scene to object to part to microform, until further subdivision no longer changes a visible drawing decision. Use toe and full-scene examples only if needed to see independent causes; close each item and recheck adjacent parts.
 
 **Optional examples:** open the [example library](../../ejemplos/README.md) only for a comparable precedent. Do not load it by default or in an unassisted transfer test.
 
-**General correction rules:** use [transferable drawing rules](REGLAS_TRANSFERIBLES.md) when diagnosing shape, contact, value, color, or material. Their tests do not require a previous drawing.
+**General correction rules:** use [transferable drawing rules](REGLAS_TRANSFERIBLES.md#english) when diagnosing shape, contact, value, color, or material. Their tests do not require a previous drawing.

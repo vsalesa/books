@@ -8,7 +8,7 @@
 - **Un conjunto pequeño de referencias autorizadas**, con una indicación de lo que se quiere tomar de cada una: p. ej., encuadre y luz, aspecto de un personaje, grafito y aguada. Dos o tres suelen bastar; si una imagen contiene todo lo necesario, no añadir más por cumplir un número. Indicar lo que debe mantenerse (edad, vestuario, material) y lo que no debe trasladarse (pose, objetos, distribución). No tratar una imagen de estilo como fuente de anatomía o identidad si el encargo no lo pide.
 - **Destino y restricciones**, si importan: formato, color, reproducción, herramientas o coste. Si dos referencias discrepan, que prevalezca lo asignado a cada una y lo explícito del encargo.
 
-El paquete de arranque es **encargo + referencias + un enlace a la revisión de la skill**. En una sesión nueva se abre `SKILL.md` y solo los apartados técnicos pertinentes que la propia skill indique. Para la primera prueba sin apuntalamientos del caso, no se entregan escenas de práctica, sus guías, scripts, capas, plantillas, correcciones de chat ni archivos generados anteriormente. Se pueden usar herramientas generales autorizadas. Si una ejecución sí consulta un ejemplo de escuela, se registra como **asistida por ejemplo**, no como prueba de skill y referencias solas.
+El paquete de arranque es **encargo + referencias + la carpeta completa de la skill en una revisión fijada**. Comunicar qué archivo y rutas se abrieron realmente y qué puede inspeccionar, dibujar, editar y exportar el entorno; si no puede seguir enlaces, facilitar la carpeta completa. En una sesión nueva se abre `SKILL.md` y solo los apartados técnicos pertinentes que la propia skill indique. Para la primera prueba sin apuntalamientos del caso, no se entregan escenas de práctica, sus guías, scripts, capas, plantillas, correcciones de chat ni archivos generados anteriormente. Se pueden usar herramientas generales autorizadas. Si una ejecución sí consulta un ejemplo de escuela, se registra como **asistida por ejemplo**, no como prueba de skill y referencias solas.
 
 ## 2. Petición para copiar y pegar
 
@@ -49,11 +49,52 @@ Evaluar **la imagen primero, sin leer la autocrítica**. Añadir 2–4 riesgos p
 
 ## English
 
-Use a fresh session with one pinned, complete skill folder and the brief plus authorized references. Before painting, report which file you actually opened, which symptom-based routes you followed, and what the platform can inspect, draw, edit and export. If it cannot follow repository links, provide the full folder. Do not feed previous chats or any worked examples in an unassisted run.
+**Status: protocol defined; no confirmed unassisted pass.** Earlier studies are exercises, not evidence that a different agent can produce quality without their chat or working files.
 
-> Create a new illustration of **[objects, setting and visual focus]**. Use **[pinned SKILL.en.md and complete folder]** and the authorized sources **[A/role, B/role, C/role]**. Keep **[constraints and allowed tools]**. Open the portable workflow, make the observation and technique records before drawing, then actually draw/export and inspect the result. Return the final image, usable editable or recipe, one before/after with a corresponding crop, and the remaining visually specific issues. Report what you could not verify; do not substitute a prompt for an illustration.
+### 1. What the director provides
 
-Same quality gate as above: blind visual check first, then reproducibility separately. Passing link checks is not passing transfer. If it fails, log the first missing route, missing tool capability, missing visual rule, or failure despite applying the rule. Re-run the same task after correcting the first failing dependency. Reproduce context loss with a fresh session, not by asking the same session to forget.
+- **An unseen scene:** one sentence describing the action and what should read or feel clear. Do not choose an alternative view of an already practiced scene for the first transfer test.
+- **A small set of authorized references with roles:** e.g. framing/light, character appearance, graphite/wash. Two or three often suffice, but one is fine when sufficient. State what to preserve (age, costume, material) and what not to carry over (pose, objects, arrangement). Don't treat a style sample as anatomy or identity evidence unless the brief says so.
+- **Destination and constraints** where relevant: format, color, reproduction, allowed tools and cost. Resolve conflicting sources using their designated roles and the explicit brief.
+
+Start a fresh session with the brief, references and the **complete skill folder at one pinned revision**. Open SKILL.en.md and only the applicable technique routes. Report what actually opened and what the platform can inspect, draw, edit and export. If it cannot follow repository links, provide the full folder. Do not include prior studies, their guides/scripts/layers/templates, earlier chat feedback or prior outputs. General authorized tools are allowed. A review that opens a worked example is example-assisted, not skill-plus-references alone.
+
+### 2. Copy-ready request
+
+> Draw a new illustration for **[scene, action and focus]**. Follow **[pinned SKILL.en.md and entire folder]**. Use **[reference A: what to retain; B: role; C if needed]**. Preserve **[essential traits]**. Output and limits: **[destination, authorized tools and cost]**.
+>
+> Don't trace, reuse reference pixels or reproduce the prior arrangement unless a copy study is requested. Extract concrete visual rules for the new scene and start with shapes, proportions, light and support. Work per element and layer or verifiable stage; assemble when they fit. Inspect thumbnail, output size and 100% detail; fix the most important visible defect and deliver the best version actually checked, not just a prompt or plan. Include the image, an editable or reproducible recipe, and a short note stating what was and was not verified. Do not award yourself final approval.
+
+### 3. What the agent must do
+
+1. **Verify real capabilities:** can you inspect references, create artwork and view the result? Name any unavailable drawing, inspection or export capability. A plan or unopened file is not a verified image. If output is flat only, preserve available input/stage files and disclose editability limits.
+2. **Give each reference a role:** observation → rule → test. Example: “A's shadows broaden away from the support; use a firm contact edge and soften as it recedes; test for floating objects.” Do not assume the source brush or process.
+3. **Block in a small view:** format, focus, masses, relative size, horizon/viewpoint and consistent light. Catch structural issues before fine marks.
+4. **Resolve and integrate in stages:** one cause per pass; assess silhouette, joints, materials, contacts and shadows. For integration check ratios, perspective, overlap and support. Small detail must add information; don't fill every surface. If an axis moves, revalidate its dependencies.
+5. **Deliver evidence:** openable flat image, editable/recipe and available source files, exact skill revision, references and tool, matched before/after, one 100% crop of the hardest issue and actual limitations. Keep the output-scale comparison so better zoom isn't confused with better artwork.
+
+### 4. How the director assesses it
+
+Inspect the **art before the author's self-review**. Pick 2–4 scene risks using the [diagnostic guide](TOOLS_AND_QUALITY.en.md#5-diagnosis-tailored-to-each-drawing); for color check palette, values, temperature and delivery file. Score **0** when it breaks reading, **1** when readable with visible defect, **2** when resolved for the destination. Cite a specific region for each mark.
+
+| Criterion | Check |
+|---|---|
+| Scene/composition | Is the action and viewing focus clear, even in thumbnail? |
+| Form/proportion/perspective | Do the pieces fit and relative dimensions make sense? Do age and posture read when applicable? |
+| Light/volume/contact | Is lighting coherent? Is it clear what touches, bears weight and passes behind? |
+| Material/finish | Do marks, joins and micro-detail inform without distortion or dirt? |
+| Selective fidelity/originality | Are requested traits recognizable in a new scene without copying? |
+
+Proposed threshold: **≥8/10, no zero, and 2 in composition, form and light**. This does not replace director approval or publishing-size judgment. Texture cannot offset an observed scale, anatomy, light or originality failure. Record visual quality and reproducibility separately.
+
+### 5. Claims and next steps
+
+- A first pass demonstrates only that agent, tool and task on an unseen scene without prior context or worked examples.
+- Stronger portability needs another compatible agent in a fresh session with the same package and another unseen framing/material/arrangement. Two reviews of the same image are not separate evidence.
+- On failure record the location and first missing dependency: route, tool, ambiguous brief, absent visual rule or failed application. Fix one cause and retry. Record any newly supplied prompt or example as assistance; don't claim skill-plus-references alone.
+- To measure the skill's contribution, use matched fresh sessions with identical task, tools and references, with versus without the skill; score without revealing the condition and record small-sample limitations. Not required to deliver good art, but needed for a causal claim.
+
+Record scene · skill commit · references · agent/tool · assistance · scores/reasons · approval · evidence path. Use Git history for package revisions, not duplicates; never replace approved book art. A technical link check is not a pass. Use a genuinely fresh session rather than asking the same session to forget.
 
 ## Detección sin pistas / Unassisted detection gate
 

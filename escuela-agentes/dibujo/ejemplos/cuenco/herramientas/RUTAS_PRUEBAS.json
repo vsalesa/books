@@ -1,0 +1,1136 @@
+{
+  "files": {
+    "CINCO_DEDOS_COMPARATIVA.jpg": {
+      "path": "pruebas/pie/dedos/conjunto/imagenes/CINCO_DEDOS_COMPARATIVA.jpg",
+      "sha": "fb54e5f9445a739c741e40bfaca04dfc3dd8327c"
+    },
+    "CINCO_DEDOS_PRUEBA.png": {
+      "path": "pruebas/pie/dedos/conjunto/imagenes/CINCO_DEDOS_PRUEBA.png",
+      "sha": "7b2a98ba415cb99961cdfe3d195ca7235a4c7e73"
+    },
+    "COBERTURA_CUENCO.json": {
+      "path": "documentacion/datos/COBERTURA_CUENCO.json",
+      "sha": "d7b38400dcfcdb6c84020bfd97c2d6ca51be22b0"
+    },
+    "CORDEL_CAPA_1320x646.png": {
+      "path": "pruebas/cuerda/recorrido-y-nudo/imagenes/CORDEL_CAPA_1320x646.png",
+      "sha": "a4f5c678b36389e1dfc21c292cad17a0a16f3464"
+    },
+    "CORDEL_SOMBRA_1320x646.png": {
+      "path": "pruebas/cuerda/recorrido-y-nudo/imagenes/CORDEL_SOMBRA_1320x646.png",
+      "sha": "0f51ec07db01e3306a2e48ba0f1258076af62c34"
+    },
+    "CUENCO_APOYO_CAPA.png": {
+      "path": "pruebas/cuenco/montaje-y-tono/imagenes/CUENCO_APOYO_CAPA.png",
+      "sha": "e21076a7c6cdb380a6b88f6e1e0237aa2b0073ed"
+    },
+    "CUENCO_CANTO_C2A_COMPARATIVA.jpg": {
+      "path": "pruebas/cuerda/recorrido-y-nudo/imagenes/CUENCO_CANTO_C2A_COMPARATIVA.jpg",
+      "sha": "02ee7d98dc1f37c10df90128bc4644584ac69e03"
+    },
+    "CUENCO_MONTAJE_ESTUDIO.jpg": {
+      "path": "pruebas/cuenco/montaje-y-tono/imagenes/CUENCO_MONTAJE_ESTUDIO.jpg",
+      "sha": "c50ce17bea1323513d3347d2fd9ca11b4079a661"
+    },
+    "CUENCO_MONTAJE_ESTUDIO.ora": {
+      "path": "montajes/CUENCO_MONTAJE_ESTUDIO.ora",
+      "sha": "48c2001e819d0f5d1f64c3a2ca7703cc88b405eb"
+    },
+    "CUENCO_MONTAJE_SEPIA.ora": {
+      "path": "montajes/CUENCO_MONTAJE_SEPIA.ora",
+      "sha": "4d4acc92846631063ffbb5e538773206fe6fb709"
+    },
+    "CUENCO_ORIGINAL_Y_ESTUDIO.jpg": {
+      "path": "pruebas/cuenco/montaje-y-tono/imagenes/CUENCO_ORIGINAL_Y_ESTUDIO.jpg",
+      "sha": "95e1a95af546dfb5e5d751d4a267169f420906a8"
+    },
+    "CUENCO_PIEDRA_COMPARATIVA.jpg": {
+      "path": "pruebas/piedras-y-suelo/caras-y-apoyo/imagenes/CUENCO_PIEDRA_COMPARATIVA.jpg",
+      "sha": "47760ba0f5a86265387b353e221a7e3334ce89df"
+    },
+    "CUENCO_PIEDRA_POSTERIOR_COMPARATIVA.jpg": {
+      "path": "pruebas/piedras-y-suelo/piedra-trasera/imagenes/CUENCO_PIEDRA_POSTERIOR_COMPARATIVA.jpg",
+      "sha": "71ee224cc3490b0f43a84548259ae229ead1fcf4"
+    },
+    "CUENCO_SEPIA_COMPARATIVA.jpg": {
+      "path": "pruebas/cuenco/montaje-y-tono/imagenes/CUENCO_SEPIA_COMPARATIVA.jpg",
+      "sha": "df5713db5f1deaa965b5e58ad698d8497e869ef1"
+    },
+    "CUENCO_SOMBRA_APOYO_COMPARATIVA.jpg": {
+      "path": "pruebas/cuenco/montaje-y-tono/imagenes/CUENCO_SOMBRA_APOYO_COMPARATIVA.jpg",
+      "sha": "ba584af19a203f54b78df03a45fef20a2342d282"
+    },
+    "CUENCO_SOMBRA_MADERA_CAPA.png": {
+      "path": "pruebas/cuenco/montaje-y-tono/imagenes/CUENCO_SOMBRA_MADERA_CAPA.png",
+      "sha": "61fd0224bf10e1dde3a065f2ce6e709e271e221d"
+    },
+    "CUENCO_VETA_SEPIA_CAPA.png": {
+      "path": "pruebas/cuenco/montaje-y-tono/imagenes/CUENCO_VETA_SEPIA_CAPA.png",
+      "sha": "c0cdb7ca3c9a215562310514affaebc4e88002d2"
+    },
+    "CUENCO_VOLCADO_CAPA_1320x646.png": {
+      "path": "pruebas/cuenco/boca-y-apoyo/imagenes/CUENCO_VOLCADO_CAPA_1320x646.png",
+      "sha": "0a259a702fef4d39c105e30fba18954ea9e8fb28"
+    },
+    "CUENCO_VOLCADO_SOMBRA_1320x646.png": {
+      "path": "pruebas/cuenco/boca-y-apoyo/imagenes/CUENCO_VOLCADO_SOMBRA_1320x646.png",
+      "sha": "9f7ea48ec6390cf17de2e6137649cad4234a1582"
+    },
+    "CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg": {
+      "path": "pruebas/cuerda/recorrido-y-nudo/imagenes/CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg",
+      "sha": "34937ed185c7ff0b653c46ec872fa3d9f7c8221f"
+    },
+    "DEDO_GORDO_APOYO_LOCAL_COMPARATIVA.jpg": {
+      "path": "pruebas/pie/dedos/f1/imagenes/DEDO_GORDO_APOYO_LOCAL_COMPARATIVA.jpg",
+      "sha": "a19a1344a5692ee3fe2c62f7cce41a6db4d76a01"
+    },
+    "DEDO_GORDO_RECONSTRUCCION_COMPARATIVA.jpg": {
+      "path": "pruebas/pie/dedos/f1/imagenes/DEDO_GORDO_RECONSTRUCCION_COMPARATIVA.jpg",
+      "sha": "48fb755f6997713546050e9bb6470c1210281288"
+    },
+    "DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg": {
+      "path": "pruebas/pie/dedos/uniones-entre-dedos/imagenes/DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg",
+      "sha": "8ecef5e09f173444fc44bcfa53efcaf42b3ce595"
+    },
+    "DEDO_GORDO_SURCO_GEOMETRIA_COMPARATIVA.jpg": {
+      "path": "pruebas/pie/dedos/f1/imagenes/DEDO_GORDO_SURCO_GEOMETRIA_COMPARATIVA.jpg",
+      "sha": "494d2c62b04035cf598de52ffa67a9a1fcd5654c"
+    },
+    "EJEMPLO_GRAFICO.svg": {
+      "path": "documentacion/pruebas-tecnicas/EJEMPLO_GRAFICO.svg",
+      "sha": "962f98583c80e97ba70e09f06b6c7648f5a03a3b"
+    },
+    "ESCUELA_DIBUJO_CUENCO_COMPLETO.ora": {
+      "path": "montajes/ESCUELA_DIBUJO_CUENCO_COMPLETO.ora",
+      "sha": "73a9cf86ef5dfd5793fdb85ca328776a440facf9"
+    },
+    "MANTA_FLECOS_DETALLE_COMPARATIVA.jpg": {
+      "path": "pruebas/manta/flecos/imagenes/MANTA_FLECOS_DETALLE_COMPARATIVA.jpg",
+      "sha": "ff3915a54c2c904c9a2a92c761e732e33c259bfb"
+    },
+    "MANTA_FORMA_Y_APOYO_COMPARATIVA.jpg": {
+      "path": "pruebas/manta/puntas-y-perfil/imagenes/MANTA_FORMA_Y_APOYO_COMPARATIVA.jpg",
+      "sha": "86f8f9ed46ad69bc6da939adc5ac697274a438b3"
+    },
+    "MANTA_FORMA_Y_APOYO_ETAPAS.jpg": {
+      "path": "pruebas/manta/puntas-y-perfil/imagenes/MANTA_FORMA_Y_APOYO_ETAPAS.jpg",
+      "sha": "c4a2fb3d759dc745b6a04c3fcf81fa91c6ca7934"
+    },
+    "MANTA_HOMBRO_BAJO_CUERDA_COMPARATIVA.jpg": {
+      "path": "pruebas/manta/pliegue-bajo-cuerda/imagenes/MANTA_HOMBRO_BAJO_CUERDA_COMPARATIVA.jpg",
+      "sha": "dd47490143d481054dbafdb1cf5584234ec2e5b4"
+    },
+    "MANTA_LOMO_BAJO_CUERDA_COMPARATIVA.jpg": {
+      "path": "pruebas/manta/pliegue-bajo-cuerda/imagenes/MANTA_LOMO_BAJO_CUERDA_COMPARATIVA.jpg",
+      "sha": "ba7afefe21cd8f6774a0ec24180881350e173286"
+    },
+    "MANTA_LUZ_PUNTA_CAPA_1320x646.png": {
+      "path": "pruebas/manta/puntas-y-perfil/imagenes/MANTA_LUZ_PUNTA_CAPA_1320x646.png",
+      "sha": "6e01118e2bcfc5791be29f2804f21c9ec281f8cf"
+    },
+    "MANTA_LUZ_PUNTA_COMPARATIVA.jpg": {
+      "path": "pruebas/manta/puntas-y-perfil/imagenes/MANTA_LUZ_PUNTA_COMPARATIVA.jpg",
+      "sha": "cde2c7f98252444e9a4ea0bea44cc411988ed41f"
+    },
+    "MANTA_PENDIENTE_GRADIENTE_COMPARATIVA.jpg": {
+      "path": "pruebas/manta/pliegues-y-volumen/imagenes/MANTA_PENDIENTE_GRADIENTE_COMPARATIVA.jpg",
+      "sha": "b322f5d225ce9577b9ef24cee4c00948ab40b04d"
+    },
+    "MANTA_PERFIL_BAJO_CUERDA_COMPARATIVA.jpg": {
+      "path": "pruebas/manta/pliegue-bajo-cuerda/imagenes/MANTA_PERFIL_BAJO_CUERDA_COMPARATIVA.jpg",
+      "sha": "83316ec56698764cc057065769f36d889bce57f7"
+    },
+    "MANTA_PLIEGUES_CENTRO_CAPA.png": {
+      "path": "pruebas/manta/pliegues-y-volumen/imagenes/MANTA_PLIEGUES_CENTRO_CAPA.png",
+      "sha": "bfebf00db23177b14ca44c03655db88474140cd6"
+    },
+    "MANTA_PLIEGUES_CENTRO_COMPARATIVA.jpg": {
+      "path": "pruebas/manta/pliegues-y-volumen/imagenes/MANTA_PLIEGUES_CENTRO_COMPARATIVA.jpg",
+      "sha": "f7afcef872ddc5669b491b652289ca88caa9c267"
+    },
+    "MANTA_PLIEGUE_BAJO_CUERDA_CAPA.png": {
+      "path": "pruebas/manta/pliegue-bajo-cuerda/imagenes/MANTA_PLIEGUE_BAJO_CUERDA_CAPA.png",
+      "sha": "9c3a6b470517251e8649bde06b3fa368f74dd764"
+    },
+    "MANTA_PLIEGUE_BAJO_CUERDA_COMPARATIVA.jpg": {
+      "path": "pruebas/manta/pliegue-bajo-cuerda/imagenes/MANTA_PLIEGUE_BAJO_CUERDA_COMPARATIVA.jpg",
+      "sha": "140d752fcc1f53fc154b4c2751a17c4c4ad25a47"
+    },
+    "MANTA_PLIEGUE_COMPARATIVA.jpg": {
+      "path": "pruebas/manta/pliegues-y-volumen/imagenes/MANTA_PLIEGUE_COMPARATIVA.jpg",
+      "sha": "17858d5b66b205d28468a558773d662219dd5807"
+    },
+    "MANTA_PUNTAS_GRANO_CAPA.png": {
+      "path": "pruebas/manta/trama-y-grano/imagenes/MANTA_PUNTAS_GRANO_CAPA.png",
+      "sha": "823f07b1f2c7a80e40c9b56cb0d76f13fbffd665"
+    },
+    "MANTA_PUNTAS_GRANO_COMPARATIVA.jpg": {
+      "path": "pruebas/manta/trama-y-grano/imagenes/MANTA_PUNTAS_GRANO_COMPARATIVA.jpg",
+      "sha": "4169c2d5be6159c51d08ac509bece10199ddb3fd"
+    },
+    "MANTA_TRAMA_ALTA_SEPIA_CAPA.png": {
+      "path": "pruebas/manta/trama-y-grano/imagenes/MANTA_TRAMA_ALTA_SEPIA_CAPA.png",
+      "sha": "65df676b62ec74fc71ffc7b014f8c9cde25bddcd"
+    },
+    "MANTA_TRAMA_SUELA_CAPA.png": {
+      "path": "pruebas/pie/suela/canto-y-capas/imagenes/MANTA_TRAMA_SUELA_CAPA.png",
+      "sha": "4f2d59e0c4a8adf4104590ddf0ef0ab8fb012cea"
+    },
+    "MANTA_TRAMA_SUELA_COMPARATIVA.jpg": {
+      "path": "pruebas/pie/suela/canto-y-capas/imagenes/MANTA_TRAMA_SUELA_COMPARATIVA.jpg",
+      "sha": "6d91802f7fcef2e7e6c71539467519d0b0343e24"
+    },
+    "MANTA_TRAMA_Y_FLECOS_COMPARATIVA.jpg": {
+      "path": "pruebas/manta/flecos/imagenes/MANTA_TRAMA_Y_FLECOS_COMPARATIVA.jpg",
+      "sha": "3fa39e004c7c2dd0e548cf01c1efdc7714bed352"
+    },
+    "MANTA_VALLE_BAJO_CUERDA_COMPARATIVA.jpg": {
+      "path": "pruebas/manta/pliegue-bajo-cuerda/imagenes/MANTA_VALLE_BAJO_CUERDA_COMPARATIVA.jpg",
+      "sha": "bd7f79be788f8ffcb3bb997b154e3a85f26322eb"
+    },
+    "MANTA_VALORES_Y_TRAMA_CAPA.png": {
+      "path": "pruebas/manta/trama-y-grano/imagenes/MANTA_VALORES_Y_TRAMA_CAPA.png",
+      "sha": "2cb21df7b5e65c836c96dbdabd9c4326e06fc30c"
+    },
+    "MANTA_VALORES_Y_TRAMA_COMPARATIVA.jpg": {
+      "path": "pruebas/manta/trama-y-grano/imagenes/MANTA_VALORES_Y_TRAMA_COMPARATIVA.jpg",
+      "sha": "48ca1045cb4f37f1fbf98d3cc1d9dbb81f0d7191"
+    },
+    "MANTA_VELADURA_COMPARATIVA.jpg": {
+      "path": "pruebas/manta/pliegues-y-volumen/imagenes/MANTA_VELADURA_COMPARATIVA.jpg",
+      "sha": "40c29e772b852340374795a9e51ad45e486e3f0e"
+    },
+    "MANTA_Y_CUENCO_MATERIA_SEPIA_COMPARATIVA.jpg": {
+      "path": "pruebas/manta/pliegues-y-volumen/imagenes/MANTA_Y_CUENCO_MATERIA_SEPIA_COMPARATIVA.jpg",
+      "sha": "9360c04dc8d8a44eb96efe5b7dcaf8ae4756d6ce"
+    },
+    "MAPA_MICROESCENA_COMPARADO.jpg": {
+      "path": "pruebas/composicion/estudio-global/imagenes/MAPA_MICROESCENA_COMPARADO.jpg",
+      "sha": "88ce512a5009aad2269215b77679477fd77e853d"
+    },
+    "MAPA_PIEZAS_SANDALIA.jpg": {
+      "path": "pruebas/pie/correas/conjunto/recorrido-y-forma/imagenes/MAPA_PIEZAS_SANDALIA.jpg",
+      "sha": "0545828d96d0d50a02ae43bc652bf0cdbdc3578f"
+    },
+    "MICROESTUDIO_DEDO_GORDO_COMPARATIVA.jpg": {
+      "path": "pruebas/pie/dedos/f1/imagenes/MICROESTUDIO_DEDO_GORDO_COMPARATIVA.jpg",
+      "sha": "3db866f0053b7a4f6f929ed7e3d0cdb5b6bef1b3"
+    },
+    "PEDREGAL_COMPARATIVA.jpg": {
+      "path": "pruebas/piedras-y-suelo/gravilla/imagenes/PEDREGAL_COMPARATIVA.jpg",
+      "sha": "fef92101c8c6fe522a24f4d4e0750120b6292af4"
+    },
+    "PIEDRAS_DEGRADADO_CAPA_1320x646.png": {
+      "path": "pruebas/piedras-y-suelo/caras-y-apoyo/imagenes/PIEDRAS_DEGRADADO_CAPA_1320x646.png",
+      "sha": "58394ce0b02f90dc3a0ed7815d25ceae129d9682"
+    },
+    "PIEDRAS_FORMA_CAPA_1320x646.png": {
+      "path": "pruebas/piedras-y-suelo/caras-y-apoyo/imagenes/PIEDRAS_FORMA_CAPA_1320x646.png",
+      "sha": "be4d30867b6ea8ad5d75a81932001b039461ccfa"
+    },
+    "PIEDRAS_HOMBRO_CAPA_1320x646.png": {
+      "path": "pruebas/piedras-y-suelo/caras-y-apoyo/imagenes/PIEDRAS_HOMBRO_CAPA_1320x646.png",
+      "sha": "34561ec17db9d409edb7aa872aafa00c8f2a7b8c"
+    },
+    "PIEDRAS_LUCES_CAPA_1320x646.png": {
+      "path": "pruebas/piedras-y-suelo/caras-y-apoyo/imagenes/PIEDRAS_LUCES_CAPA_1320x646.png",
+      "sha": "d69c0f8a82fb63e509b4095866757c28825333eb"
+    },
+    "PIEDRAS_LUZ_RAMIFICADA_CAPA_1320x646.png": {
+      "path": "pruebas/piedras-y-suelo/piedra-delantera/imagenes/PIEDRAS_LUZ_RAMIFICADA_CAPA_1320x646.png",
+      "sha": "f6e85a9c3f2337d75904f952cfad888c6facdd7f"
+    },
+    "PIEDRAS_LUZ_VISIBLE_CAPA_1320x646.png": {
+      "path": "pruebas/piedras-y-suelo/caras-y-apoyo/imagenes/PIEDRAS_LUZ_VISIBLE_CAPA_1320x646.png",
+      "sha": "609889431b674ccea9951b06b46f67d283b622d8"
+    },
+    "PIEDRAS_RUGOSIDAD_CAPA_1320x646.png": {
+      "path": "pruebas/piedras-y-suelo/caras-y-apoyo/imagenes/PIEDRAS_RUGOSIDAD_CAPA_1320x646.png",
+      "sha": "fafe09337acc68031d0e05c26724c4ed937d90f0"
+    },
+    "PIEDRA_FORMA_COMPARATIVA.jpg": {
+      "path": "pruebas/piedras-y-suelo/caras-y-apoyo/imagenes/PIEDRA_FORMA_COMPARATIVA.jpg",
+      "sha": "1e6e2c1d7091a293a2712af707c15cb31446cf3f"
+    },
+    "PIEDRA_GRANO_COMPARATIVA.jpg": {
+      "path": "pruebas/piedras-y-suelo/caras-y-apoyo/imagenes/PIEDRA_GRANO_COMPARATIVA.jpg",
+      "sha": "5de78a098d987bb29836411ec1aab4092c20e041"
+    },
+    "PIEDRA_LUCES_COMPARATIVA.jpg": {
+      "path": "pruebas/piedras-y-suelo/caras-y-apoyo/imagenes/PIEDRA_LUCES_COMPARATIVA.jpg",
+      "sha": "2c70e8c4894ece78cf5c9d4bfa01977b8181cb6b"
+    },
+    "PIEDRA_LUZ_RAMIFICADA_COMPARATIVA.jpg": {
+      "path": "pruebas/piedras-y-suelo/piedra-delantera/imagenes/PIEDRA_LUZ_RAMIFICADA_COMPARATIVA.jpg",
+      "sha": "1b3043c0efa23a5bc943b9d44ce4867e9a355d13"
+    },
+    "PIEDRA_LUZ_VISIBLE_COMPARATIVA.jpg": {
+      "path": "pruebas/piedras-y-suelo/caras-y-apoyo/imagenes/PIEDRA_LUZ_VISIBLE_COMPARATIVA.jpg",
+      "sha": "ef53f759f55f30cb6be7c45b01150bf35e3b8557"
+    },
+    "PIEDRA_POSTERIOR_ETAPAS.jpg": {
+      "path": "pruebas/piedras-y-suelo/piedra-trasera/imagenes/PIEDRA_POSTERIOR_ETAPAS.jpg",
+      "sha": "e4f8a67f0d141ad174c280e5f63814b26fb3f9d5"
+    },
+    "PIERNA_EJE_COMPARATIVA.jpg": {
+      "path": "pruebas/pie/conjunto/encaje/imagenes/PIERNA_EJE_COMPARATIVA.jpg",
+      "sha": "bbbc9782390e39f280df247a6a384c2645d3b13c"
+    },
+    "PIERNA_SOMBRA_CAPA_1320x646.png": {
+      "path": "pruebas/pie/conjunto/encaje/imagenes/PIERNA_SOMBRA_CAPA_1320x646.png",
+      "sha": "6214c1a8a5fb491b1347691eb774477a6c2628c4"
+    },
+    "PIERNA_SOMBRA_COMPARATIVA.jpg": {
+      "path": "pruebas/pie/conjunto/encaje/imagenes/PIERNA_SOMBRA_COMPARATIVA.jpg",
+      "sha": "f4e9e8284fdbe27368f7999cb6b0e75234cb5998"
+    },
+    "PIE_CAPA_1320x646.png": {
+      "path": "pruebas/pie/conjunto/encaje/imagenes/PIE_CAPA_1320x646.png",
+      "sha": "fd359a0a88216d18a31774c2ad555b77a688029a"
+    },
+    "PIE_CORREA_A2_EMPALME_CAPA.png": {
+      "path": "pruebas/pie/correas/a/anclajes-y-solapes/imagenes/PIE_CORREA_A2_EMPALME_CAPA.png",
+      "sha": "9127649ecaff078a2a84c88a1341a9592739b966"
+    },
+    "PIE_CORREA_A2_EMPALME_COTEJO.jpg": {
+      "path": "pruebas/pie/correas/a/anclajes-y-solapes/imagenes/PIE_CORREA_A2_EMPALME_COTEJO.jpg",
+      "sha": "d769568e2661307fd240f39522a772909208860c"
+    },
+    "PIE_CORREA_A2_GUIA.svg": {
+      "path": "pruebas/pie/correas/a/recorrido-y-forma/imagenes/PIE_CORREA_A2_GUIA.svg",
+      "sha": "2814dac4da1681b87e97afa758b0156cd3eeeceb"
+    },
+    "PIE_CORREA_ANCHO_COMPARATIVA.jpg": {
+      "path": "pruebas/pie/correas/conjunto/recorrido-y-forma/imagenes/PIE_CORREA_ANCHO_COMPARATIVA.jpg",
+      "sha": "ece325f08d636ea8cfe26657f9859c015d3cde25"
+    },
+    "PIE_CORREA_A_DIAGNOSTICO_MATERIAL.jpg": {
+      "path": "pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_DIAGNOSTICO_MATERIAL.jpg",
+      "sha": "cc7039f9cfb8a240df4347efe011f8a278a3b5c7"
+    },
+    "PIE_CORREA_A_FIBRAS_ASIENTO_COTEJO.jpg": {
+      "path": "pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_FIBRAS_ASIENTO_COTEJO.jpg",
+      "sha": "a033ebc4dea7490a40cabc2266b7d61a74580ed2"
+    },
+    "PIE_CORREA_A_FLANCO_INDEPENDIENTE_COTEJO.jpg": {
+      "path": "pruebas/pie/correas/a/recorrido-y-forma/imagenes/PIE_CORREA_A_FLANCO_INDEPENDIENTE_COTEJO.jpg",
+      "sha": "ca7485e7e9b0dbc347ba8ab1d5daff4d04997b33"
+    },
+    "PIE_CORREA_A_LUZ_Y_UNION_COTEJO.jpg": {
+      "path": "pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_LUZ_Y_UNION_COTEJO.jpg",
+      "sha": "a8fdd879d3b99f99aed1a50f32967f6aad56f581"
+    },
+    "PIE_CORREA_A_PLIEGUE_INTERIOR_COTEJO.jpg": {
+      "path": "pruebas/pie/correas/a/recorrido-y-forma/imagenes/PIE_CORREA_A_PLIEGUE_INTERIOR_COTEJO.jpg",
+      "sha": "91545a81fd784b882f93eaf9195b8134f1b96c2a"
+    },
+    "PIE_CORREA_A_PORO_ROCE_COTEJO.jpg": {
+      "path": "pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_PORO_ROCE_COTEJO.jpg",
+      "sha": "96a387ef46a47a188a848cbfca9aaeefb15a3624"
+    },
+    "PIE_CORREA_CONTINUIDAD_CAPA.png": {
+      "path": "pruebas/pie/correas/conjunto/recorrido-y-forma/imagenes/PIE_CORREA_CONTINUIDAD_CAPA.png",
+      "sha": "fcf1479c6091b3ffd2d00a0aad0711248dd4e971"
+    },
+    "PIE_CORREA_C_RAIZ_CAPA.png": {
+      "path": "pruebas/pie/correas/c/imagenes/PIE_CORREA_C_RAIZ_CAPA.png",
+      "sha": "ff6201fad00ffc4ac3d36bfd94f2f0625f34fd73"
+    },
+    "PIE_CORREA_C_RAIZ_SELECCION.jpg": {
+      "path": "pruebas/pie/correas/c/imagenes/PIE_CORREA_C_RAIZ_SELECCION.jpg",
+      "sha": "fa5ce9ec68ddf6ac4155aa51114bd88325899f5c"
+    },
+    "PIE_CORREA_EJE_BOCETO.svg": {
+      "path": "pruebas/pie/correas/conjunto/recorrido-y-forma/imagenes/PIE_CORREA_EJE_BOCETO.svg",
+      "sha": "c4b54bea2fd64c98de636797184634d8c1b47737"
+    },
+    "PIE_CORREA_INSERCION_COMPARATIVA.jpg": {
+      "path": "pruebas/pie/correas/conjunto/recorrido-y-forma/imagenes/PIE_CORREA_INSERCION_COMPARATIVA.jpg",
+      "sha": "641bf73502f23f85a127931f10901f895a3ae950"
+    },
+    "PIE_CORREA_LENGUETA_CAPA.png": {
+      "path": "pruebas/pie/correas/conjunto/recorrido-y-forma/imagenes/PIE_CORREA_LENGUETA_CAPA.png",
+      "sha": "af0f1e68fd836f769755311af2e4ce34c0b21bcd"
+    },
+    "PIE_CORREA_PLANOS_COMPARATIVA.jpg": {
+      "path": "pruebas/pie/correas/conjunto/material-y-luz/imagenes/PIE_CORREA_PLANOS_COMPARATIVA.jpg",
+      "sha": "1607e1545b215514c10bd404d491e77510724c70"
+    },
+    "PIE_CORREA_TRASLADO_CAPA.png": {
+      "path": "pruebas/pie/correas/conjunto/recorrido-y-forma/imagenes/PIE_CORREA_TRASLADO_CAPA.png",
+      "sha": "6adcd0e3f806ccbbcc68d94adbb231cf70d73bb4"
+    },
+    "PIE_CORREA_TRASLADO_COTEJO_INTERNO.jpg": {
+      "path": "pruebas/pie/correas/conjunto/recorrido-y-forma/imagenes/PIE_CORREA_TRASLADO_COTEJO_INTERNO.jpg",
+      "sha": "faf92e67611b0a1814faa874bafeae40fa9b0470"
+    },
+    "PIE_DEDOS_APLICADOS_COMPARATIVA.jpg": {
+      "path": "pruebas/pie/dedos/conjunto/imagenes/PIE_DEDOS_APLICADOS_COMPARATIVA.jpg",
+      "sha": "e16c66d509d3d4ac3433984cd8d8684390664d24"
+    },
+    "PIE_DEDOS_CORRECCION_CAPA.png": {
+      "path": "pruebas/pie/dedos/conjunto/imagenes/PIE_DEDOS_CORRECCION_CAPA.png",
+      "sha": "839dc22ff41fd526132d7b617c6fd780cf693a93"
+    },
+    "PIE_DEDO_PEQUENO_CONTACTO_COMPARATIVA.jpg": {
+      "path": "pruebas/pie/dedos/f5/imagenes/PIE_DEDO_PEQUENO_CONTACTO_COMPARATIVA.jpg",
+      "sha": "ff95abbc20f95cfb8a159c652d8c06dfb521b407"
+    },
+    "PIE_DEDO_PEQUENO_CONTORNO_COMPARATIVA.jpg": {
+      "path": "pruebas/pie/dedos/f5/imagenes/PIE_DEDO_PEQUENO_CONTORNO_COMPARATIVA.jpg",
+      "sha": "8ee2c08ec8fd25754585ac3ff14d0192a194088a"
+    },
+    "PIE_DEDO_PEQUENO_PLANO_COMPARATIVA.jpg": {
+      "path": "pruebas/pie/dedos/f5/imagenes/PIE_DEDO_PEQUENO_PLANO_COMPARATIVA.jpg",
+      "sha": "f9301cf08c2652dd13021baba09b881db115bd49"
+    },
+    "PIE_F1_APOYO_CAPA.png": {
+      "path": "pruebas/pie/dedos/f1/imagenes/PIE_F1_APOYO_CAPA.png",
+      "sha": "158d872641ea5f696d74a891e9fb06b92d1c49cb"
+    },
+    "PIE_F1_APOYO_COTEJO_INTERNO.jpg": {
+      "path": "pruebas/pie/dedos/f1/imagenes/PIE_F1_APOYO_COTEJO_INTERNO.jpg",
+      "sha": "f0dc8922e81a577f4bf1db95cce8f58ed1fa7ff5"
+    },
+    "PIE_F1_EJE_COTEJO_INTERNO.jpg": {
+      "path": "pruebas/pie/dedos/f1/imagenes/PIE_F1_EJE_COTEJO_INTERNO.jpg",
+      "sha": "7620665653ecd5cdff985ad87d98a53b23c10dbe"
+    },
+    "PIE_F1_F2_CONTACTO_CAPA.png": {
+      "path": "pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F1_F2_CONTACTO_CAPA.png",
+      "sha": "f2aeb7737f0151a1a031e85fa4db4d60113baf20"
+    },
+    "PIE_F1_F2_UNION_CAPA.png": {
+      "path": "pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F1_F2_UNION_CAPA.png",
+      "sha": "adb1eed0877f564b73c1a21251303b98bb6df039"
+    },
+    "PIE_F1_GIRO_CAPA.png": {
+      "path": "pruebas/pie/dedos/f1/imagenes/PIE_F1_GIRO_CAPA.png",
+      "sha": "b62a581b30fa0ca50f492d3896bb58fd5d6775c8"
+    },
+    "PIE_F1_GRADIENTE_CAPA.png": {
+      "path": "pruebas/pie/dedos/f1/imagenes/PIE_F1_GRADIENTE_CAPA.png",
+      "sha": "abed5298950a7e26e1b83eed4fa62f1470ab31fd"
+    },
+    "PIE_F1_SUELA_CAPA.png": {
+      "path": "pruebas/pie/suela/canto-y-capas/imagenes/PIE_F1_SUELA_CAPA.png",
+      "sha": "184c71c44834c47e3b9e4d9b825a04776d74064b"
+    },
+    "PIE_F1_SUELA_SELECCION.jpg": {
+      "path": "pruebas/pie/suela/canto-y-capas/imagenes/PIE_F1_SUELA_SELECCION.jpg",
+      "sha": "583d9608702f112aa23b16790bfa26d503ab9b53"
+    },
+    "PIE_F1_UNA_CAPA.png": {
+      "path": "pruebas/pie/dedos/f1/imagenes/PIE_F1_UNA_CAPA.png",
+      "sha": "6361e016db75a2b3d9a85ad2291765b5be26c0c4"
+    },
+    "PIE_F1_VALORES_CAPA.png": {
+      "path": "pruebas/pie/dedos/f1/imagenes/PIE_F1_VALORES_CAPA.png",
+      "sha": "f677694a7a3b1b797b2f49fea7b218ae43785186"
+    },
+    "PIE_F2_PLANO_CAPA.png": {
+      "path": "pruebas/pie/dedos/f2/imagenes/PIE_F2_PLANO_CAPA.png",
+      "sha": "54d5c9f9e23189498e65cc95d8fd0a74ac7121ad"
+    },
+    "PIE_F3_GIRO_CAPA.png": {
+      "path": "pruebas/pie/dedos/f3/imagenes/PIE_F3_GIRO_CAPA.png",
+      "sha": "d165aa810c8fec21b65c7319b417a19ef147e1a1"
+    },
+    "PIE_F3_PERFIL_CAPA.png": {
+      "path": "pruebas/pie/dedos/f3/imagenes/PIE_F3_PERFIL_CAPA.png",
+      "sha": "97d2ae4c4a98a851665a83ca95dcff9bfb8111a3"
+    },
+    "PIE_F3_UNA_CAPA.png": {
+      "path": "pruebas/pie/dedos/f3/imagenes/PIE_F3_UNA_CAPA.png",
+      "sha": "0466d5e102580710336119b25bf977dabfb541f6"
+    },
+    "PIE_F4_F5_CONTACTO_CAPA.png": {
+      "path": "pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F4_F5_CONTACTO_CAPA.png",
+      "sha": "ec358d104e5a65ef48cfb0e611ebc469046ad8eb"
+    },
+    "PIE_F4_PERFIL_CAPA.png": {
+      "path": "pruebas/pie/dedos/f4/imagenes/PIE_F4_PERFIL_CAPA.png",
+      "sha": "6c30b448f54b3a1919c24d8b06a5315f7d8ca735"
+    },
+    "PIE_F4_PLACA_CAPA.png": {
+      "path": "pruebas/pie/dedos/f4/imagenes/PIE_F4_PLACA_CAPA.png",
+      "sha": "07fb5bca762a502eded02d0170ac9774d1876918"
+    },
+    "PIE_F4_PLACA_SELECCION.jpg": {
+      "path": "pruebas/pie/dedos/f4/imagenes/PIE_F4_PLACA_SELECCION.jpg",
+      "sha": "320cb79905fd277241fea2e28382020c1d99cdcd"
+    },
+    "PIE_F5_CURVA_CAPA.png": {
+      "path": "pruebas/pie/dedos/f5/imagenes/PIE_F5_CURVA_CAPA.png",
+      "sha": "cf7c266fa8fa880d780352bc1d856cfa8fc9ac32"
+    },
+    "PIE_F5_MASAS_TONALES_COTEJO_INTERNO.jpg": {
+      "path": "pruebas/pie/dedos/f5/imagenes/PIE_F5_MASAS_TONALES_COTEJO_INTERNO.jpg",
+      "sha": "8221b5a626b835b830489ff7f5b56ff4333161d4"
+    },
+    "PIE_F5_PLANO_LARGO_CAPA.png": {
+      "path": "pruebas/pie/dedos/f5/imagenes/PIE_F5_PLANO_LARGO_CAPA.png",
+      "sha": "14728ac9ef33e4fd37edb87b4bed8cf4950b175d"
+    },
+    "PIE_F5_SOMBRA_CAPA.png": {
+      "path": "pruebas/pie/dedos/f5/imagenes/PIE_F5_SOMBRA_CAPA.png",
+      "sha": "03a30c549cdc5a8ebe2755d9b55fee772d426184"
+    },
+    "PIE_F5_UNA_CAPA.png": {
+      "path": "pruebas/pie/dedos/f5/imagenes/PIE_F5_UNA_CAPA.png",
+      "sha": "e6cdf6f3a2566297184a78e4e17909976e1b8daf"
+    },
+    "PIE_F5_UNA_SELECCION.jpg": {
+      "path": "pruebas/pie/dedos/f5/imagenes/PIE_F5_UNA_SELECCION.jpg",
+      "sha": "8fe82188b6bced030358b58f65d7c36f0b0acc1e"
+    },
+    "PIE_F5_VUELTA_TONAL_CAPA.png": {
+      "path": "pruebas/pie/dedos/f5/imagenes/PIE_F5_VUELTA_TONAL_CAPA.png",
+      "sha": "6cb89233ee13cec4fe46cdfd5b92c364a2c56cc5"
+    },
+    "PIE_GRAFITO_PAPEL_CAPA.png": {
+      "path": "pruebas/pie/conjunto/piel-y-volumen/imagenes/PIE_GRAFITO_PAPEL_CAPA.png",
+      "sha": "8f98cf4ad2ccba059e78caeed2376e152595b0e2"
+    },
+    "PIE_GRAFITO_PAPEL_COTEJO_INTERNO.jpg": {
+      "path": "pruebas/pie/conjunto/piel-y-volumen/imagenes/PIE_GRAFITO_PAPEL_COTEJO_INTERNO.jpg",
+      "sha": "638cf0347c53aa0ddb953798f97f996d0c7f3d01"
+    },
+    "PIE_GRAFITO_PAPEL_SELECCION.jpg": {
+      "path": "pruebas/pie/conjunto/piel-y-volumen/imagenes/PIE_GRAFITO_PAPEL_SELECCION.jpg",
+      "sha": "13be78795e73e52c6535d491c140bb59f006985b"
+    },
+    "PIE_MICRODETALLE_CAPA.png": {
+      "path": "pruebas/pie/conjunto/piel-y-volumen/imagenes/PIE_MICRODETALLE_CAPA.png",
+      "sha": "6f92fa621de785fee3497dfa905dec8cdebfb4ba"
+    },
+    "PIE_MICRODETALLE_COTEJO_INTERNO.jpg": {
+      "path": "pruebas/pie/conjunto/piel-y-volumen/imagenes/PIE_MICRODETALLE_COTEJO_INTERNO.jpg",
+      "sha": "469777b28a9e8e0c3e33ad492890d4776155f8eb"
+    },
+    "PIE_MICRODETALLE_SELECCION.jpg": {
+      "path": "pruebas/pie/conjunto/piel-y-volumen/imagenes/PIE_MICRODETALLE_SELECCION.jpg",
+      "sha": "68926c018745de6a836c407e31943687b82373d3"
+    },
+    "PIE_PLANOS_DORSALES_CAPA.png": {
+      "path": "pruebas/pie/conjunto/piel-y-volumen/imagenes/PIE_PLANOS_DORSALES_CAPA.png",
+      "sha": "234cbbd1848eaae903cecc4c5ac375058af60eb3"
+    },
+    "PIE_SUELA_PLANTILLA_CAPA.png": {
+      "path": "pruebas/pie/suela/plantilla/imagenes/PIE_SUELA_PLANTILLA_CAPA.png",
+      "sha": "de710db7f55d500051f2cbf402b813dda65ce822"
+    },
+    "PIE_TIRA_EMPEINE_COMPARATIVA.jpg": {
+      "path": "pruebas/pie/correas/conjunto/recorrido-y-forma/imagenes/PIE_TIRA_EMPEINE_COMPARATIVA.jpg",
+      "sha": "8f01369a767b11e4e58fc1fced4f16a6f92272c7"
+    },
+    "aplicar_boceto_dedos.py": {
+      "path": "pruebas/pie/dedos/conjunto/scripts/aplicar_boceto_dedos.py",
+      "sha": "b4917948d4708c5a723d9f8121d873b0d515300b"
+    },
+    "boceto_cinco_dedos.py": {
+      "path": "pruebas/pie/dedos/conjunto/scripts/boceto_cinco_dedos.py",
+      "sha": "cebacda6807784a677b4dcdc8ba5e7124880da14"
+    },
+    "contraste.json": {
+      "path": "documentacion/datos/contraste.json",
+      "sha": "22a409fded11bedab35bdba4b217fc47730d5258"
+    },
+    "cotejo_pie_completo.py": {
+      "path": "pruebas/composicion/estudio-global/scripts/cotejo_pie_completo.py",
+      "sha": "9186e2166761cc089902535a7a7f472b1ebb94d6"
+    },
+    "cuenco.json": {
+      "path": "documentacion/datos/cuenco.json",
+      "sha": "4fce11f821535df03f25194b1a7ab977da77f6b3"
+    },
+    "diagnostico_correa_a_material.py": {
+      "path": "pruebas/pie/correas/a/material-y-luz/scripts/diagnostico_correa_a_material.py",
+      "sha": "2312b3cddba8c5b1e35572492e0c2dd345240977"
+    },
+    "estudio_ajuste_sandalia.py": {
+      "path": "pruebas/pie/correas/conjunto/recorrido-y-forma/scripts/estudio_ajuste_sandalia.py",
+      "sha": "aa8743cbd331f45d28acaf1ae6139af2a50ecf79"
+    },
+    "estudio_apoyo_f1.py": {
+      "path": "pruebas/pie/dedos/f1/scripts/estudio_apoyo_f1.py",
+      "sha": "875c7953f6dcf13aeceae6beb381794d0da3ba43"
+    },
+    "estudio_cinco_dedos.py": {
+      "path": "pruebas/pie/dedos/conjunto/scripts/estudio_cinco_dedos.py",
+      "sha": "5bf581e3d2945f97d6edf8d50e0a9aa35b65069d"
+    },
+    "estudio_correa_a2_cierre.py": {
+      "path": "pruebas/pie/correas/a/anclajes-y-solapes/scripts/estudio_correa_a2_cierre.py",
+      "sha": "79c408bc4226946aca7b7ac02d2c6c8e88e6dc0e"
+    },
+    "estudio_correa_a2_empalme.py": {
+      "path": "pruebas/pie/correas/a/anclajes-y-solapes/scripts/estudio_correa_a2_empalme.py",
+      "sha": "e0f27f179c7eb472b6115f3b86a092cefa2f08f4"
+    },
+    "estudio_correa_a2_giro_continuo.py": {
+      "path": "pruebas/pie/correas/a/recorrido-y-forma/scripts/estudio_correa_a2_giro_continuo.py",
+      "sha": "0197186c3aa00a7cb419e4e981a2cf612cb8b3c6"
+    },
+    "estudio_correa_a2_occlusion.py": {
+      "path": "pruebas/pie/correas/a/recorrido-y-forma/scripts/estudio_correa_a2_occlusion.py",
+      "sha": "ed097a4ce20d8d236f31b362f1b2ba64a718f6bc"
+    },
+    "estudio_correa_a2_traslado.py": {
+      "path": "pruebas/pie/correas/a/recorrido-y-forma/scripts/estudio_correa_a2_traslado.py",
+      "sha": "fcf322707f0182532e133da093faf031be12a6dd"
+    },
+    "estudio_correa_a_ambos_lados.py": {
+      "path": "pruebas/pie/correas/a/recorrido-y-forma/scripts/estudio_correa_a_ambos_lados.py",
+      "sha": "8c146db28caeeb78caadb9e7f654994118c36f31"
+    },
+    "estudio_correa_a_anclaje_distal.py": {
+      "path": "pruebas/pie/correas/a/anclajes-y-solapes/scripts/estudio_correa_a_anclaje_distal.py",
+      "sha": "92985eb1325626b68b9f3ab6b61567aa0417d041"
+    },
+    "estudio_correa_a_asiento_cercano.py": {
+      "path": "pruebas/pie/correas/a/anclajes-y-solapes/scripts/estudio_correa_a_asiento_cercano.py",
+      "sha": "830cd6b12dede76d1911c0e5d5c8ae499e1ef952"
+    },
+    "estudio_correa_a_base_limpia.py": {
+      "path": "pruebas/pie/correas/a/recorrido-y-forma/scripts/estudio_correa_a_base_limpia.py",
+      "sha": "633db2dccd563ddf45606cfe00be3f7da3923d34"
+    },
+    "estudio_correa_a_canto_continuo.py": {
+      "path": "pruebas/pie/correas/a/recorrido-y-forma/scripts/estudio_correa_a_canto_continuo.py",
+      "sha": "443002ded8cf8caabe0e2805c5a43add3fb38bfb"
+    },
+    "estudio_correa_a_cara_retorno.py": {
+      "path": "pruebas/pie/correas/a/recorrido-y-forma/scripts/estudio_correa_a_cara_retorno.py",
+      "sha": "3e85941112f3420f551279fa6c9f7aa2be65e8a7"
+    },
+    "estudio_correa_a_cara_superior.py": {
+      "path": "pruebas/pie/correas/a/recorrido-y-forma/scripts/estudio_correa_a_cara_superior.py",
+      "sha": "fbef86dcb11038a690b4325185f956034214d3d3"
+    },
+    "estudio_correa_a_contacto_normal.py": {
+      "path": "pruebas/pie/correas/a/anclajes-y-solapes/scripts/estudio_correa_a_contacto_normal.py",
+      "sha": "91e149cc81f2b68d84fbdeb4b5e03865f9a1a644"
+    },
+    "estudio_correa_a_cresta_tendida.py": {
+      "path": "pruebas/pie/correas/a/recorrido-y-forma/scripts/estudio_correa_a_cresta_tendida.py",
+      "sha": "68041a7c80fb067a9f1a3f2e9843489b45d5a50c"
+    },
+    "estudio_correa_a_cruce_central.py": {
+      "path": "pruebas/pie/correas/a/recorrido-y-forma/scripts/estudio_correa_a_cruce_central.py",
+      "sha": "c25cfba6870df519499d512fa3ef8f28e757d1b2"
+    },
+    "estudio_correa_a_doble_ocultacion.py": {
+      "path": "pruebas/pie/correas/a/anclajes-y-solapes/scripts/estudio_correa_a_doble_ocultacion.py",
+      "sha": "fb3b01ed0844ad5e59d9941431183dfa82592a49"
+    },
+    "estudio_correa_a_dos_asientos.py": {
+      "path": "pruebas/pie/correas/a/anclajes-y-solapes/scripts/estudio_correa_a_dos_asientos.py",
+      "sha": "17c879c0ca80ef8f6e1a58eaba00aab40db93f6b"
+    },
+    "estudio_correa_a_empeine_plano.py": {
+      "path": "pruebas/pie/correas/a/material-y-luz/scripts/estudio_correa_a_empeine_plano.py",
+      "sha": "b7e76167bc9621f22cd3eb9e7718f73f13182e66"
+    },
+    "estudio_correa_a_espesor_aparente.py": {
+      "path": "pruebas/pie/correas/a/recorrido-y-forma/scripts/estudio_correa_a_espesor_aparente.py",
+      "sha": "1206e9c8dcb7364e2936b2db3c662285467f3a71"
+    },
+    "estudio_correa_a_extremo_a_extremo.py": {
+      "path": "pruebas/pie/correas/a/recorrido-y-forma/scripts/estudio_correa_a_extremo_a_extremo.py",
+      "sha": "554bf077475acb93a5c92b12b6291918fb584d2b"
+    },
+    "estudio_correa_a_fibras_asiento.py": {
+      "path": "pruebas/pie/correas/a/costuras/scripts/estudio_correa_a_fibras_asiento.py",
+      "sha": "66e1a7e703179225dfac5a347ba8f828f8de6604"
+    },
+    "estudio_correa_a_flanco.py": {
+      "path": "pruebas/pie/correas/a/recorrido-y-forma/scripts/estudio_correa_a_flanco.py",
+      "sha": "babdf8a4e8d8291cf5e69d812bc2311eb80c1e66"
+    },
+    "estudio_correa_a_flanco_independiente.py": {
+      "path": "pruebas/pie/correas/a/recorrido-y-forma/scripts/estudio_correa_a_flanco_independiente.py",
+      "sha": "4c5b755b0757ac382e291f225a470c55e7c8917f"
+    },
+    "estudio_correa_a_giro_suela.py": {
+      "path": "pruebas/pie/correas/a/recorrido-y-forma/scripts/estudio_correa_a_giro_suela.py",
+      "sha": "2468d738f0451a75aa8fa3bcd304cfeb250c3acd"
+    },
+    "estudio_correa_a_junta_suela.py": {
+      "path": "pruebas/pie/correas/a/anclajes-y-solapes/scripts/estudio_correa_a_junta_suela.py",
+      "sha": "82ae1297227c38358a2b85cc5668b1337a48453f"
+    },
+    "estudio_correa_a_luz_y_union.py": {
+      "path": "pruebas/pie/correas/a/material-y-luz/scripts/estudio_correa_a_luz_y_union.py",
+      "sha": "7b53d80caf7a3852e16629dfcb2464b48ebbd1a6"
+    },
+    "estudio_correa_a_plano_opaco.py": {
+      "path": "pruebas/pie/correas/a/material-y-luz/scripts/estudio_correa_a_plano_opaco.py",
+      "sha": "1efe1eaa91e84d103db8a57bde4104d755c79465"
+    },
+    "estudio_correa_a_pliegue_interior.py": {
+      "path": "pruebas/pie/correas/a/recorrido-y-forma/scripts/estudio_correa_a_pliegue_interior.py",
+      "sha": "a2d3a25be6557cbdaa01d7e668e0acf36b172309"
+    },
+    "estudio_correa_a_poro_roce.py": {
+      "path": "pruebas/pie/correas/a/material-y-luz/scripts/estudio_correa_a_poro_roce.py",
+      "sha": "75f26dde209a0208ef4a18f404385c3fbf4035a1"
+    },
+    "estudio_correa_a_tangencia_lejana.py": {
+      "path": "pruebas/pie/correas/a/anclajes-y-solapes/scripts/estudio_correa_a_tangencia_lejana.py",
+      "sha": "c2b7c99a295169f1b4ede29ddd00cd83cde943f8"
+    },
+    "estudio_correa_a_traslacion_flanco.py": {
+      "path": "pruebas/pie/correas/a/recorrido-y-forma/scripts/estudio_correa_a_traslacion_flanco.py",
+      "sha": "58f9b474558baa666eb2937ceb5c380b06aa9ce0"
+    },
+    "estudio_correa_b_perfil_continuo.py": {
+      "path": "pruebas/pie/correas/b/scripts/estudio_correa_b_perfil_continuo.py",
+      "sha": "14e7ff81211d7fbe938dc2b239a450c02ce059cf"
+    },
+    "estudio_correa_boceto_dos_aristas.py": {
+      "path": "pruebas/pie/correas/conjunto/recorrido-y-forma/scripts/estudio_correa_boceto_dos_aristas.py",
+      "sha": "55954329e7979a59a516ae7e8ba3e2259904d64f"
+    },
+    "estudio_correa_c_asiento.py": {
+      "path": "pruebas/pie/correas/c/scripts/estudio_correa_c_asiento.py",
+      "sha": "994912538fdaa7eda7eb99605a1513aca36eecef"
+    },
+    "estudio_correa_c_contorno.py": {
+      "path": "pruebas/pie/correas/c/scripts/estudio_correa_c_contorno.py",
+      "sha": "ed903ef6b93eb040d1b36701220fe63135c9518c"
+    },
+    "estudio_correa_c_raiz.py": {
+      "path": "pruebas/pie/correas/c/scripts/estudio_correa_c_raiz.py",
+      "sha": "70e375d78534fd4f5ee9d45b977b87299a129909"
+    },
+    "estudio_correas_ab_solape.py": {
+      "path": "pruebas/pie/correas/cruces/scripts/estudio_correas_ab_solape.py",
+      "sha": "901ef7bfcf9ba83185672f780b115e1d54fcd0f0"
+    },
+    "estudio_cuenco_sombra_apoyo.py": {
+      "path": "pruebas/cuenco/montaje-y-tono/scripts/estudio_cuenco_sombra_apoyo.py",
+      "sha": "5449c2814641338104f7f99fc3ba6a9d06a10b00"
+    },
+    "estudio_cuerda_pie_sepia.py": {
+      "path": "pruebas/cuerda/recorrido-y-nudo/scripts/estudio_cuerda_pie_sepia.py",
+      "sha": "0488466bfdedbdb797405d5126e87eeb845e24f1"
+    },
+    "estudio_eje_f1.py": {
+      "path": "pruebas/pie/dedos/f1/scripts/estudio_eje_f1.py",
+      "sha": "d0170d1ab265123778b9e8046a541c57f64e3667"
+    },
+    "estudio_f2_apoyo_silueta.py": {
+      "path": "pruebas/pie/dedos/f2/scripts/estudio_f2_apoyo_silueta.py",
+      "sha": "650a2b9a7317e4072e6cb9d95a017c4cc8c7ec5e"
+    },
+    "estudio_f2_f3_asientos.py": {
+      "path": "pruebas/pie/dedos/uniones-entre-dedos/scripts/estudio_f2_f3_asientos.py",
+      "sha": "9da903ca9fd27ca570224684f8b2ef6677ee0b99"
+    },
+    "estudio_f2_giro_sombra_propia.py": {
+      "path": "pruebas/pie/dedos/f2/scripts/estudio_f2_giro_sombra_propia.py",
+      "sha": "88477b63d8a3307a73176c3d14add9db045c4b35"
+    },
+    "estudio_f4_f5_apoyo_grafito.py": {
+      "path": "pruebas/pie/dedos/uniones-entre-dedos/scripts/estudio_f4_f5_apoyo_grafito.py",
+      "sha": "dc8389aa63f5035e253c4151f25dafbf775caaee"
+    },
+    "estudio_f4_f5_cuna_contacto.py": {
+      "path": "pruebas/pie/dedos/uniones-entre-dedos/scripts/estudio_f4_f5_cuna_contacto.py",
+      "sha": "e0927572704ea9d1a154e3a5cd96514e57dd3a5c"
+    },
+    "estudio_f4_f5_separar_banda.py": {
+      "path": "pruebas/pie/dedos/uniones-entre-dedos/scripts/estudio_f4_f5_separar_banda.py",
+      "sha": "e2ebe8d88449cf96cb459575e03ff6d868fdf533"
+    },
+    "estudio_f5_perfil_apoyo.py": {
+      "path": "pruebas/pie/dedos/f5/scripts/estudio_f5_perfil_apoyo.py",
+      "sha": "d59ce80df2fc59832a9591a9526ec1cac86ccacb"
+    },
+    "estudio_flecos_contacto_trama.py": {
+      "path": "pruebas/manta/flecos/scripts/estudio_flecos_contacto_trama.py",
+      "sha": "5d13e5f0f3b2404634a050f50e490f080efb1478"
+    },
+    "estudio_flecos_detalle.py": {
+      "path": "pruebas/manta/flecos/scripts/estudio_flecos_detalle.py",
+      "sha": "0c52a7f37b1b02dfc9f411c9ced2ad07557ce646"
+    },
+    "estudio_forma_piedra.py": {
+      "path": "pruebas/piedras-y-suelo/caras-y-apoyo/scripts/estudio_forma_piedra.py",
+      "sha": "511facd8b49961dfa467110468488f3106550704"
+    },
+    "estudio_luz_visible_piedra.py": {
+      "path": "pruebas/piedras-y-suelo/caras-y-apoyo/scripts/estudio_luz_visible_piedra.py",
+      "sha": "1b55bed9feb3ae41a42fc7a04610e3e35e258a36"
+    },
+    "estudio_nudo_y_dedos.py": {
+      "path": "pruebas/pie/dedos/conjunto/scripts/estudio_nudo_y_dedos.py",
+      "sha": "ac1fbec3de7c6c3e41b20cdd264ee9af7b6d2f4c"
+    },
+    "estudio_pie.py": {
+      "path": "pruebas/composicion/estudio-global/scripts/estudio_pie.py",
+      "sha": "00a88e2b77c8dddb64059be16c8b19009b7e2169"
+    },
+    "estudio_suela_canto_distal.py": {
+      "path": "pruebas/pie/suela/canto-y-capas/scripts/estudio_suela_canto_distal.py",
+      "sha": "80e69b5d4ade053676efb66290c27b29362c5f5d"
+    },
+    "estudio_suela_costura_local.py": {
+      "path": "pruebas/pie/suela/costura/scripts/estudio_suela_costura_local.py",
+      "sha": "57dfda63f315f1f45ac1873745be8f9b085fa2f0"
+    },
+    "estudio_suela_rebote_plantilla.py": {
+      "path": "pruebas/pie/suela/plantilla/scripts/estudio_suela_rebote_plantilla.py",
+      "sha": "a6e448db05457f2cb66598e3b96fccdb379967a1"
+    },
+    "estudio_suela_reconstruccion_segmento.py": {
+      "path": "pruebas/pie/suela/canto-y-capas/scripts/estudio_suela_reconstruccion_segmento.py",
+      "sha": "83c07b6fa1aa1b2d9089606154e104c78d26fafd"
+    },
+    "estudio_un_dedo.py": {
+      "path": "pruebas/pie/dedos/conjunto/scripts/estudio_un_dedo.py",
+      "sha": "93426f7d9d788545a95b1a78c0013d7f6803309f"
+    },
+    "mapa_apoyos_dedos.py": {
+      "path": "pruebas/pie/dedos/conjunto/scripts/mapa_apoyos_dedos.py",
+      "sha": "78569244ed56c8f854c74dcff7f68c94cae8603a"
+    },
+    "pie_semilla_capas.txt": {
+      "path": "documentacion/datos/pie_semilla_capas.txt",
+      "sha": "8deabeced19cec2321d41b9a36cd8c3f0e578657"
+    },
+    "prueba_ancho_correa.py": {
+      "path": "pruebas/pie/correas/conjunto/recorrido-y-forma/scripts/prueba_ancho_correa.py",
+      "sha": "0d93d29a2a2182e99f37728144bccbaea7ae6f86"
+    },
+    "prueba_canto_c2a.py": {
+      "path": "pruebas/cuerda/recorrido-y-nudo/scripts/prueba_canto_c2a.py",
+      "sha": "23503475e95c55c686d2b3575587cbe8751ee0eb"
+    },
+    "prueba_contacto_f1.py": {
+      "path": "pruebas/pie/dedos/f1/scripts/prueba_contacto_f1.py",
+      "sha": "2c6e7f48dc759326b2ab0ff406399bfc037992ce"
+    },
+    "prueba_contacto_f5.py": {
+      "path": "pruebas/pie/dedos/f5/scripts/prueba_contacto_f5.py",
+      "sha": "98767762fc7ce11be8a7ba813d27487c4dec349e"
+    },
+    "prueba_contorno_f5.py": {
+      "path": "pruebas/pie/dedos/f5/scripts/prueba_contorno_f5.py",
+      "sha": "a4dc6e83efc3acc3b268f734a2bd405adcf783e8"
+    },
+    "prueba_geometria_surco_f1.py": {
+      "path": "pruebas/pie/dedos/f1/scripts/prueba_geometria_surco_f1.py",
+      "sha": "b9200a8892e4838bb0b08f8bcc72952143411f5e"
+    },
+    "prueba_hombro_bajo_cuerda.py": {
+      "path": "pruebas/cuerda/recorrido-y-nudo/scripts/prueba_hombro_bajo_cuerda.py",
+      "sha": "e2627c2164380bf66d0a54dfdfa5380334b86747"
+    },
+    "prueba_insercion_correa.py": {
+      "path": "pruebas/pie/correas/conjunto/recorrido-y-forma/scripts/prueba_insercion_correa.py",
+      "sha": "f1ff24cf870f8ccf4e607f46e2b7c9bea5009310"
+    },
+    "prueba_lomo_bajo_cuerda.py": {
+      "path": "pruebas/cuerda/recorrido-y-nudo/scripts/prueba_lomo_bajo_cuerda.py",
+      "sha": "72a51adb8cab1ed411309d53df84b620040b377c"
+    },
+    "prueba_pareja_f1_f2.py": {
+      "path": "pruebas/pie/dedos/uniones-entre-dedos/scripts/prueba_pareja_f1_f2.py",
+      "sha": "4d2a59d274d3a7f8dbddc616b6af9ac1351dcea3"
+    },
+    "prueba_perfil_bajo_cuerda.py": {
+      "path": "pruebas/cuerda/recorrido-y-nudo/scripts/prueba_perfil_bajo_cuerda.py",
+      "sha": "9e2fb08fcd0e1414a614e5f560521cc6681dfed0"
+    },
+    "prueba_plano_f5.py": {
+      "path": "pruebas/pie/dedos/f5/scripts/prueba_plano_f5.py",
+      "sha": "635531c4160070cdc036cbc1744829cb5ebb94e9"
+    },
+    "prueba_planos_correa.py": {
+      "path": "pruebas/pie/correas/conjunto/material-y-luz/scripts/prueba_planos_correa.py",
+      "sha": "e90f7780597f7e26d7a7ed978ba2713b9486879f"
+    },
+    "prueba_tira_empeine.py": {
+      "path": "pruebas/pie/correas/conjunto/recorrido-y-forma/scripts/prueba_tira_empeine.py",
+      "sha": "3f3b1cd871a60a1c5c8c3015e4e0662922ccade4"
+    },
+    "prueba_trenzado_r2a.py": {
+      "path": "pruebas/composicion/estudio-global/scripts/prueba_trenzado_r2a.py",
+      "sha": "1ca1eef2254577bc76a7300405847b375543489a"
+    },
+    "prueba_valle_bajo_cuerda.py": {
+      "path": "pruebas/manta/pliegue-bajo-cuerda/scripts/prueba_valle_bajo_cuerda.py",
+      "sha": "df0f5f0cb50c89ee9121be7b9b66363a13e5f29f"
+    },
+    "reconstruir_dedo_apoyo.py": {
+      "path": "pruebas/pie/dedos/conjunto/scripts/reconstruir_dedo_apoyo.py",
+      "sha": "5347c438fc1c4921cb452ea006e83a023e4986f3"
+    }
+  },
+  "groups": {
+    "pie-correas": [
+      "CUENCO_MONTAJE_SEPIA.ora",
+      "PIE_CORREA_A2_EMPALME_CAPA.png",
+      "PIE_CORREA_CONTINUIDAD_CAPA.png",
+      "PIE_CORREA_C_RAIZ_CAPA.png",
+      "PIE_CORREA_LENGUETA_CAPA.png",
+      "PIE_CORREA_TRASLADO_CAPA.png",
+      "PIE_F1_APOYO_CAPA.png",
+      "PIE_F1_F2_UNION_CAPA.png",
+      "PIE_F1_GIRO_CAPA.png",
+      "PIE_F1_GRADIENTE_CAPA.png",
+      "PIE_F1_SUELA_CAPA.png",
+      "PIE_F1_UNA_CAPA.png",
+      "PIE_F2_PLANO_CAPA.png",
+      "PIE_F3_GIRO_CAPA.png",
+      "PIE_F3_PERFIL_CAPA.png",
+      "PIE_F3_UNA_CAPA.png",
+      "PIE_F4_F5_CONTACTO_CAPA.png",
+      "PIE_F4_PERFIL_CAPA.png",
+      "PIE_F4_PLACA_CAPA.png",
+      "PIE_F5_CURVA_CAPA.png",
+      "PIE_F5_PLANO_LARGO_CAPA.png",
+      "PIE_F5_UNA_CAPA.png",
+      "PIE_F5_VUELTA_TONAL_CAPA.png",
+      "PIE_GRAFITO_PAPEL_CAPA.png",
+      "PIE_MICRODETALLE_CAPA.png",
+      "PIE_PLANOS_DORSALES_CAPA.png",
+      "PIE_SUELA_PLANTILLA_CAPA.png",
+      "estudio_correa_a_ambos_lados.py",
+      "estudio_correa_a_asiento_cercano.py",
+      "estudio_correa_a_cara_superior.py",
+      "estudio_correa_a_doble_ocultacion.py",
+      "estudio_correa_a_flanco.py",
+      "estudio_correa_a_flanco_independiente.py",
+      "estudio_correa_a_junta_suela.py",
+      "estudio_correa_a_plano_opaco.py",
+      "estudio_correa_boceto_dos_aristas.py"
+    ],
+    "todo": [
+      "CINCO_DEDOS_COMPARATIVA.jpg",
+      "CINCO_DEDOS_PRUEBA.png",
+      "COBERTURA_CUENCO.json",
+      "CORDEL_CAPA_1320x646.png",
+      "CORDEL_SOMBRA_1320x646.png",
+      "CUENCO_APOYO_CAPA.png",
+      "CUENCO_CANTO_C2A_COMPARATIVA.jpg",
+      "CUENCO_MONTAJE_ESTUDIO.jpg",
+      "CUENCO_MONTAJE_ESTUDIO.ora",
+      "CUENCO_MONTAJE_SEPIA.ora",
+      "CUENCO_ORIGINAL_Y_ESTUDIO.jpg",
+      "CUENCO_PIEDRA_COMPARATIVA.jpg",
+      "CUENCO_PIEDRA_POSTERIOR_COMPARATIVA.jpg",
+      "CUENCO_SEPIA_COMPARATIVA.jpg",
+      "CUENCO_SOMBRA_APOYO_COMPARATIVA.jpg",
+      "CUENCO_SOMBRA_MADERA_CAPA.png",
+      "CUENCO_VETA_SEPIA_CAPA.png",
+      "CUENCO_VOLCADO_CAPA_1320x646.png",
+      "CUENCO_VOLCADO_SOMBRA_1320x646.png",
+      "CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg",
+      "DEDO_GORDO_APOYO_LOCAL_COMPARATIVA.jpg",
+      "DEDO_GORDO_RECONSTRUCCION_COMPARATIVA.jpg",
+      "DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg",
+      "DEDO_GORDO_SURCO_GEOMETRIA_COMPARATIVA.jpg",
+      "EJEMPLO_GRAFICO.svg",
+      "ESCUELA_DIBUJO_CUENCO_COMPLETO.ora",
+      "MANTA_FLECOS_DETALLE_COMPARATIVA.jpg",
+      "MANTA_FORMA_Y_APOYO_COMPARATIVA.jpg",
+      "MANTA_FORMA_Y_APOYO_ETAPAS.jpg",
+      "MANTA_HOMBRO_BAJO_CUERDA_COMPARATIVA.jpg",
+      "MANTA_LOMO_BAJO_CUERDA_COMPARATIVA.jpg",
+      "MANTA_LUZ_PUNTA_CAPA_1320x646.png",
+      "MANTA_LUZ_PUNTA_COMPARATIVA.jpg",
+      "MANTA_PENDIENTE_GRADIENTE_COMPARATIVA.jpg",
+      "MANTA_PERFIL_BAJO_CUERDA_COMPARATIVA.jpg",
+      "MANTA_PLIEGUES_CENTRO_CAPA.png",
+      "MANTA_PLIEGUES_CENTRO_COMPARATIVA.jpg",
+      "MANTA_PLIEGUE_BAJO_CUERDA_CAPA.png",
+      "MANTA_PLIEGUE_BAJO_CUERDA_COMPARATIVA.jpg",
+      "MANTA_PLIEGUE_COMPARATIVA.jpg",
+      "MANTA_PUNTAS_GRANO_CAPA.png",
+      "MANTA_PUNTAS_GRANO_COMPARATIVA.jpg",
+      "MANTA_TRAMA_ALTA_SEPIA_CAPA.png",
+      "MANTA_TRAMA_SUELA_CAPA.png",
+      "MANTA_TRAMA_SUELA_COMPARATIVA.jpg",
+      "MANTA_TRAMA_Y_FLECOS_COMPARATIVA.jpg",
+      "MANTA_VALLE_BAJO_CUERDA_COMPARATIVA.jpg",
+      "MANTA_VALORES_Y_TRAMA_CAPA.png",
+      "MANTA_VALORES_Y_TRAMA_COMPARATIVA.jpg",
+      "MANTA_VELADURA_COMPARATIVA.jpg",
+      "MANTA_Y_CUENCO_MATERIA_SEPIA_COMPARATIVA.jpg",
+      "MAPA_MICROESCENA_COMPARADO.jpg",
+      "MAPA_PIEZAS_SANDALIA.jpg",
+      "MICROESTUDIO_DEDO_GORDO_COMPARATIVA.jpg",
+      "PEDREGAL_COMPARATIVA.jpg",
+      "PIEDRAS_DEGRADADO_CAPA_1320x646.png",
+      "PIEDRAS_FORMA_CAPA_1320x646.png",
+      "PIEDRAS_HOMBRO_CAPA_1320x646.png",
+      "PIEDRAS_LUCES_CAPA_1320x646.png",
+      "PIEDRAS_LUZ_RAMIFICADA_CAPA_1320x646.png",
+      "PIEDRAS_LUZ_VISIBLE_CAPA_1320x646.png",
+      "PIEDRAS_RUGOSIDAD_CAPA_1320x646.png",
+      "PIEDRA_FORMA_COMPARATIVA.jpg",
+      "PIEDRA_GRANO_COMPARATIVA.jpg",
+      "PIEDRA_LUCES_COMPARATIVA.jpg",
+      "PIEDRA_LUZ_RAMIFICADA_COMPARATIVA.jpg",
+      "PIEDRA_LUZ_VISIBLE_COMPARATIVA.jpg",
+      "PIEDRA_POSTERIOR_ETAPAS.jpg",
+      "PIERNA_EJE_COMPARATIVA.jpg",
+      "PIERNA_SOMBRA_CAPA_1320x646.png",
+      "PIERNA_SOMBRA_COMPARATIVA.jpg",
+      "PIE_CAPA_1320x646.png",
+      "PIE_CORREA_A2_EMPALME_CAPA.png",
+      "PIE_CORREA_A2_EMPALME_COTEJO.jpg",
+      "PIE_CORREA_A2_GUIA.svg",
+      "PIE_CORREA_ANCHO_COMPARATIVA.jpg",
+      "PIE_CORREA_A_DIAGNOSTICO_MATERIAL.jpg",
+      "PIE_CORREA_A_FIBRAS_ASIENTO_COTEJO.jpg",
+      "PIE_CORREA_A_FLANCO_INDEPENDIENTE_COTEJO.jpg",
+      "PIE_CORREA_A_LUZ_Y_UNION_COTEJO.jpg",
+      "PIE_CORREA_A_PLIEGUE_INTERIOR_COTEJO.jpg",
+      "PIE_CORREA_A_PORO_ROCE_COTEJO.jpg",
+      "PIE_CORREA_CONTINUIDAD_CAPA.png",
+      "PIE_CORREA_C_RAIZ_CAPA.png",
+      "PIE_CORREA_C_RAIZ_SELECCION.jpg",
+      "PIE_CORREA_EJE_BOCETO.svg",
+      "PIE_CORREA_INSERCION_COMPARATIVA.jpg",
+      "PIE_CORREA_LENGUETA_CAPA.png",
+      "PIE_CORREA_PLANOS_COMPARATIVA.jpg",
+      "PIE_CORREA_TRASLADO_CAPA.png",
+      "PIE_CORREA_TRASLADO_COTEJO_INTERNO.jpg",
+      "PIE_DEDOS_APLICADOS_COMPARATIVA.jpg",
+      "PIE_DEDOS_CORRECCION_CAPA.png",
+      "PIE_DEDO_PEQUENO_CONTACTO_COMPARATIVA.jpg",
+      "PIE_DEDO_PEQUENO_CONTORNO_COMPARATIVA.jpg",
+      "PIE_DEDO_PEQUENO_PLANO_COMPARATIVA.jpg",
+      "PIE_F1_APOYO_CAPA.png",
+      "PIE_F1_APOYO_COTEJO_INTERNO.jpg",
+      "PIE_F1_EJE_COTEJO_INTERNO.jpg",
+      "PIE_F1_F2_CONTACTO_CAPA.png",
+      "PIE_F1_F2_UNION_CAPA.png",
+      "PIE_F1_GIRO_CAPA.png",
+      "PIE_F1_GRADIENTE_CAPA.png",
+      "PIE_F1_SUELA_CAPA.png",
+      "PIE_F1_SUELA_SELECCION.jpg",
+      "PIE_F1_UNA_CAPA.png",
+      "PIE_F1_VALORES_CAPA.png",
+      "PIE_F2_PLANO_CAPA.png",
+      "PIE_F3_GIRO_CAPA.png",
+      "PIE_F3_PERFIL_CAPA.png",
+      "PIE_F3_UNA_CAPA.png",
+      "PIE_F4_F5_CONTACTO_CAPA.png",
+      "PIE_F4_PERFIL_CAPA.png",
+      "PIE_F4_PLACA_CAPA.png",
+      "PIE_F4_PLACA_SELECCION.jpg",
+      "PIE_F5_CURVA_CAPA.png",
+      "PIE_F5_MASAS_TONALES_COTEJO_INTERNO.jpg",
+      "PIE_F5_PLANO_LARGO_CAPA.png",
+      "PIE_F5_SOMBRA_CAPA.png",
+      "PIE_F5_UNA_CAPA.png",
+      "PIE_F5_UNA_SELECCION.jpg",
+      "PIE_F5_VUELTA_TONAL_CAPA.png",
+      "PIE_GRAFITO_PAPEL_CAPA.png",
+      "PIE_GRAFITO_PAPEL_COTEJO_INTERNO.jpg",
+      "PIE_GRAFITO_PAPEL_SELECCION.jpg",
+      "PIE_MICRODETALLE_CAPA.png",
+      "PIE_MICRODETALLE_COTEJO_INTERNO.jpg",
+      "PIE_MICRODETALLE_SELECCION.jpg",
+      "PIE_PLANOS_DORSALES_CAPA.png",
+      "PIE_SUELA_PLANTILLA_CAPA.png",
+      "PIE_TIRA_EMPEINE_COMPARATIVA.jpg",
+      "aplicar_boceto_dedos.py",
+      "boceto_cinco_dedos.py",
+      "contraste.json",
+      "cotejo_pie_completo.py",
+      "cuenco.json",
+      "diagnostico_correa_a_material.py",
+      "estudio_ajuste_sandalia.py",
+      "estudio_apoyo_f1.py",
+      "estudio_cinco_dedos.py",
+      "estudio_correa_a2_cierre.py",
+      "estudio_correa_a2_empalme.py",
+      "estudio_correa_a2_giro_continuo.py",
+      "estudio_correa_a2_occlusion.py",
+      "estudio_correa_a2_traslado.py",
+      "estudio_correa_a_ambos_lados.py",
+      "estudio_correa_a_anclaje_distal.py",
+      "estudio_correa_a_asiento_cercano.py",
+      "estudio_correa_a_base_limpia.py",
+      "estudio_correa_a_canto_continuo.py",
+      "estudio_correa_a_cara_retorno.py",
+      "estudio_correa_a_cara_superior.py",
+      "estudio_correa_a_contacto_normal.py",
+      "estudio_correa_a_cresta_tendida.py",
+      "estudio_correa_a_cruce_central.py",
+      "estudio_correa_a_doble_ocultacion.py",
+      "estudio_correa_a_dos_asientos.py",
+      "estudio_correa_a_empeine_plano.py",
+      "estudio_correa_a_espesor_aparente.py",
+      "estudio_correa_a_extremo_a_extremo.py",
+      "estudio_correa_a_fibras_asiento.py",
+      "estudio_correa_a_flanco.py",
+      "estudio_correa_a_flanco_independiente.py",
+      "estudio_correa_a_giro_suela.py",
+      "estudio_correa_a_junta_suela.py",
+      "estudio_correa_a_luz_y_union.py",
+      "estudio_correa_a_plano_opaco.py",
+      "estudio_correa_a_pliegue_interior.py",
+      "estudio_correa_a_poro_roce.py",
+      "estudio_correa_a_tangencia_lejana.py",
+      "estudio_correa_a_traslacion_flanco.py",
+      "estudio_correa_b_perfil_continuo.py",
+      "estudio_correa_boceto_dos_aristas.py",
+      "estudio_correa_c_asiento.py",
+      "estudio_correa_c_contorno.py",
+      "estudio_correa_c_raiz.py",
+      "estudio_correas_ab_solape.py",
+      "estudio_cuenco_sombra_apoyo.py",
+      "estudio_cuerda_pie_sepia.py",
+      "estudio_eje_f1.py",
+      "estudio_f2_apoyo_silueta.py",
+      "estudio_f2_f3_asientos.py",
+      "estudio_f2_giro_sombra_propia.py",
+      "estudio_f4_f5_apoyo_grafito.py",
+      "estudio_f4_f5_cuna_contacto.py",
+      "estudio_f4_f5_separar_banda.py",
+      "estudio_f5_perfil_apoyo.py",
+      "estudio_flecos_contacto_trama.py",
+      "estudio_flecos_detalle.py",
+      "estudio_forma_piedra.py",
+      "estudio_luz_visible_piedra.py",
+      "estudio_nudo_y_dedos.py",
+      "estudio_pie.py",
+      "estudio_suela_canto_distal.py",
+      "estudio_suela_costura_local.py",
+      "estudio_suela_rebote_plantilla.py",
+      "estudio_suela_reconstruccion_segmento.py",
+      "estudio_un_dedo.py",
+      "mapa_apoyos_dedos.py",
+      "pie_semilla_capas.txt",
+      "prueba_ancho_correa.py",
+      "prueba_canto_c2a.py",
+      "prueba_contacto_f1.py",
+      "prueba_contacto_f5.py",
+      "prueba_contorno_f5.py",
+      "prueba_geometria_surco_f1.py",
+      "prueba_hombro_bajo_cuerda.py",
+      "prueba_insercion_correa.py",
+      "prueba_lomo_bajo_cuerda.py",
+      "prueba_pareja_f1_f2.py",
+      "prueba_perfil_bajo_cuerda.py",
+      "prueba_plano_f5.py",
+      "prueba_planos_correa.py",
+      "prueba_tira_empeine.py",
+      "prueba_trenzado_r2a.py",
+      "prueba_valle_bajo_cuerda.py",
+      "reconstruir_dedo_apoyo.py"
+    ]
+  },
+  "reference": {
+    "name": "original.png",
+    "path": "ndi-mandino-11/ilustraciones/C08_CUENCO_PRUEBA_V1.png",
+    "ref": "30e1717b7d28f7c264270852b6bb8d246e3332ad"
+  }
+}

@@ -98,7 +98,7 @@ Para reproducir detalles finos o combinar fuentes, aplica [microdetalle verifica
 
 ## Antes de dibujar
 
-1. **Fijar intención.** Registrar enlace, versión y alcance: recrear esa composición como ejercicio o aprender su técnica para otra escena. Usar material permitido; no calcar, importar, transformar ni reutilizar píxeles de la referencia en el dibujo de estudio. Si falta la referencia, marcar lo no observado.
+1. **Fijar intención y comprobar capacidad.** Registrar acción, foco, rasgos imprescindibles, destino, herramientas, coste, enlace, versión y alcance: recrear esa composición como ejercicio o aprender su técnica para otra escena. Usar material permitido; no calcar, importar, transformar ni reutilizar píxeles de la referencia en el dibujo de estudio. Si falta la referencia, marcar lo no observado. Asignar a cada fuente una función (identidad/edad, encuadre, material, luz, paleta o textura) y decidir qué no llevar a la escena. Probar que la herramienta permite inspeccionar referencias, producir, inspeccionar y exportar la pintura. Si no puede, nombrar la capacidad ausente; un plan, un prompt o un archivo sin abrir no son una ilustración verificada.
 2. **Observar a dos tamaños.** En miniatura, identificar tamaños relativos, huecos, punto de vista, luz, apoyos y qué objeto tapa a cuál. En detalle, distinguir trazo por material: dirección, presión aparente, densidad y borde. Separar siempre **lo que se ve** de **cómo se cree que se hizo**. «Grafito» por sí solo no es una técnica.
 3. **Guardar reglas.** Cada regla lleva identificador, observación y ubicación, acción, comprobación, alcance y estado: hipótesis, probada en ese ejercicio o transferida. Una medida visual es aproximada. No presentar cambios de grosor por código como presión física. No convertir proporciones de una vista en normas universales.
 4. **Preparar el plan.** Definir el marco común: dimensiones, unidad ancla (p. ej., ancho del objeto dominante), posiciones, luz, suelo y orden de capas. Trazar las dependencias, la salida de cada paso y qué autoriza a avanzar. Una variable o una pieza por pasada. Reservar la escala común incluso al dibujar a gran aumento.
@@ -149,6 +149,8 @@ Entregar el plan junto al estado real: distinguir lo observado, dibujado, probad
 
 
 **Despiece al mínimo detalle observable.** Aplica el [despiece recursivo del bucle de revisión](BUCLE_REVISION_VISUAL.md#despiece-recursivo-obligatorio--del-grupo-a-la-microforma) antes de corregir: escena, objeto, parte y microforma. Mira los ejemplos de dedos y de escena completa si el primer recorte oculta causas distintas. Cierra cada hoja y revisa cómo encaja con la vecina.
+
+**Prueba de transferencia.** Abrir una sesión nueva con el paquete completo fijado a un commit, el encargo y las referencias autorizadas; cargar solo las rutas aplicables. No incluir chats, guiones, activos de casos o respuestas previas. Si se usa un ejemplo, registrar «asistida». La [petición y la prueba de transferencia](PRUEBA_TRANSFERENCIA.md) incluyen encargo listo para copiar, evaluación visual 0–2 por criterio (umbral propuesto 8/10, ningún 0 y 2 en composición, forma y luz), evidencia y reproducibilidad por separado. Un pase solo demuestra ese agente/herramienta/encargo. **No consta una prueba independiente aprobada.**
 
 **Ejemplos opcionales:** consulta el [archivo de ejemplos](../../ejemplos/README.md) solo si necesitas un precedente comparable. No lo cargues por defecto ni en una prueba de transferencia sin ejemplos.
 

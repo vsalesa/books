@@ -1,5 +1,7 @@
 # Técnicas pictóricas integradas · del análisis al pincel
 
+[English edition](PAINTING_TECHNIQUES.en.md).
+
 Esta ficha transforma patrones útiles de las [skills y manuales externos](SKILLS_PINTURA_EXTERNAS.md) en instrucciones propias para pintura por observación. No requiere instalar motores ni cargar toda su documentación. Se abre solo la técnica que resuelve el defecto observado. **«Incluida» no significa validada en todos los motivos**: adjuntar evidencia local antes de declararla verificada.
 
 ## 1. Miniatura, masas y valores · siempre antes de detallar

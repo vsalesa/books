@@ -2,7 +2,7 @@
 
 [![Estado actual de las puntuaciones](ESTADO_PROGRESO_CUENCO.svg)](ESTADO_PROGRESO_CUENCO.svg)
 
-[Meta 4/4, método, pruebas y evidencias por zona](PLAN_DESPIECE_MINUCIOSO_CUENCO.md#objetivo-de-calidad-44-por-detalle-aplicable).
+[Meta 4/4, método, pruebas y evidencias por zona](documentacion/PLAN_DESPIECE_MINUCIOSO_CUENCO.md#objetivo-de-calidad-44-por-detalle-aplicable).
 
 **Corte: 10 de diciembre de 2026.** Revisión del estudio respecto al original, no estado editorial del libro. Las notas son mi evaluación de la evidencia disponible, no calificaciones tuyas ni una medición automática. «Ensayado» indica que hay una prueba guardada, no que la haya integrado o dado por buena.
 
@@ -19,13 +19,15 @@
 
 **Identificación corregida.** Víctor señaló que el recorte ensayado corresponde al dedo pequeño (F5), no al dedo gordo (F1). No se acredita ningún avance para F1. Gravilla y otros dedos no intervenidos en esta prueba.
 
-[Mapa de recortes comparados](MAPA_MICROESCENA_COMPARADO.jpg) · [Plan de despiece completo](PLAN_DESPIECE_MINUCIOSO_CUENCO.md)
+[Mapa de recortes comparados](pruebas/composicion/estudio-global/imagenes/MAPA_MICROESCENA_COMPARADO.jpg) · [Plan de despiece completo](documentacion/PLAN_DESPIECE_MINUCIOSO_CUENCO.md)
 
 [Archivo por elemento y subparte](ARCHIVO_PRUEBAS.md) · [Lista global con casillas y estados](CHECKLIST_REVISION.md) · [Lista de la revisión actual: correa A](pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md). Las pruebas nuevas separan scripts, imágenes y revisión en cada subparte. Cada tanda se abre con su lista y la cierra con evidencia por rasgo, sin marcar el total si queda alguno pendiente.
 
+[Guía de carpetas y reproducción](herramientas/README.md). Las dependencias compartidas de scripts se cargan en un directorio de trabajo mediante el manifiesto, no se vuelven a poner en la raíz del repo.
+
 ## Última evolución del dibujo
 
-**Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
+**Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
 **Último cotejo para el SVG:** 13 dic., tanda 10:30 Madrid · Costuras por canto de A · 7 pruebas desde el último comparativo mostrado.
 
@@ -43,7 +45,7 @@
 
 ### 13 dic., tanda 10:00 Madrid · Separar cuero, brillos y costuras
 
-[Cotejo 466–469: recorte, superposición al 50 %, pie y escena](PIE_CORREA_A_LUZ_Y_UNION_COTEJO.jpg) · [Script](estudio_correa_a_luz_y_union.py). La forma que cubre el empeine queda fija en el control 452. Víctor precisa que ve cuero desgastado, con degradados y brillos, y costuras **en los dos cantos**, con hilos de sujeción que recogen luz y se deshilachan. No se aplica una trama textil al cuerpo del cuero.
+[Cotejo 466–469: recorte, superposición al 50 %, pie y escena](pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_LUZ_Y_UNION_COTEJO.jpg) · [Script](pruebas/pie/correas/a/material-y-luz/scripts/estudio_correa_a_luz_y_union.py). La forma que cubre el empeine queda fija en el control 452. Víctor precisa que ve cuero desgastado, con degradados y brillos, y costuras **en los dos cantos**, con hilos de sujeción que recogen luz y se deshilachan. No se aplica una trama textil al cuerpo del cuero.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -56,7 +58,7 @@
 
 ### 13 dic., 09:30 Madrid · Bajar la arista interior no cierra la correa
 
-[Cotejo 463–465: recorte, superposición al 50 %, pie y escena](PIE_CORREA_A_PLIEGUE_INTERIOR_COTEJO.jpg) · [Script](estudio_correa_a_pliegue_interior.py). Control 452. En el original la cara oscura del retorno y el claro que delimita sobre el pie se distinguen en el recorte. Se ensayó la arista inferior y el claro interior sin tocar la cresta exterior ni el asiento cercano; ningún píxel de la referencia entra en el estudio.
+[Cotejo 463–465: recorte, superposición al 50 %, pie y escena](pruebas/pie/correas/a/recorrido-y-forma/imagenes/PIE_CORREA_A_PLIEGUE_INTERIOR_COTEJO.jpg) · [Script](pruebas/pie/correas/a/recorrido-y-forma/scripts/estudio_correa_a_pliegue_interior.py). Control 452. En el original la cara oscura del retorno y el claro que delimita sobre el pie se distinguen en el recorte. Se ensayó la arista inferior y el claro interior sin tocar la cresta exterior ni el asiento cercano; ningún píxel de la referencia entra en el estudio.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -68,7 +70,7 @@
 
 ### 13 dic., 09:00 Madrid · El poro no sustituye al relieve del cuero ni al cierre de A
 
-[Cotejo 460–462: recorte, superposición al 50 %, pie y escena](PIE_CORREA_A_PORO_ROCE_COTEJO.jpg) · [Script](estudio_correa_a_poro_roce.py). Control 452. Se comparan por separado poros dispersos y pequeños claros de roce en el canto. Los píxeles de la costura, la silueta y la piel se mantienen; el original se usa solo para cotejar.
+[Cotejo 460–462: recorte, superposición al 50 %, pie y escena](pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_PORO_ROCE_COTEJO.jpg) · [Script](pruebas/pie/correas/a/material-y-luz/scripts/estudio_correa_a_poro_roce.py). Control 452. Se comparan por separado poros dispersos y pequeños claros de roce en el canto. Los píxeles de la costura, la silueta y la piel se mantienen; el original se usa solo para cotejar.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -80,7 +82,7 @@
 
 ### 13 dic., 08:30 Madrid · La textura no debe parecer rayado añadido
 
-[Cotejo 457–459: recorte, superposición al 50 %, pie y escena](PIE_CORREA_A_FIBRAS_ASIENTO_COTEJO.jpg) · [Script](estudio_correa_a_fibras_asiento.py). Control 452. Con la referencia anclada cerca de la suela se distinguen los claros cortos del borde del cuero del pespunte. Se ensayan pequeños relieves agrupados, cada uno con claro y sombra desplazada. El pespunte, la silueta y la piel quedan fuera de la máscara.
+[Cotejo 457–459: recorte, superposición al 50 %, pie y escena](pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_FIBRAS_ASIENTO_COTEJO.jpg) · [Script](pruebas/pie/correas/a/costuras/scripts/estudio_correa_a_fibras_asiento.py). Control 452. Con la referencia anclada cerca de la suela se distinguen los claros cortos del borde del cuero del pespunte. Se ensayan pequeños relieves agrupados, cada uno con claro y sombra desplazada. El pespunte, la silueta y la piel quedan fuera de la máscara.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -92,7 +94,7 @@
 
 ### 13 dic., 08:00 Madrid · El gradiente de A aún no la une a la suela
 
-[Cotejo 454–456: recorte, superposición al 50 %, pie y escena](pruebas/pie/correas/a/recorrido-y-forma/imagenes/PIE_CORREA_A_GIRO_SUELA_COTEJO.jpg) · [Script](estudio_correa_a_giro_suela.py). Sobre el ensayo 452 se mantiene fijos el contorno, el pespunte y la piel. Se prueba una banda ancha de luz dentro del cuero con la sombra desplazada hacia el borde. El original en esta hoja mantiene el anclaje general de A, por lo que la superposición orienta sobre el giro, no sobre la coincidencia exacta de cada puntada.
+[Cotejo 454–456: recorte, superposición al 50 %, pie y escena](pruebas/pie/correas/a/recorrido-y-forma/imagenes/PIE_CORREA_A_GIRO_SUELA_COTEJO.jpg) · [Script](pruebas/pie/correas/a/recorrido-y-forma/scripts/estudio_correa_a_giro_suela.py). Sobre el ensayo 452 se mantiene fijos el contorno, el pespunte y la piel. Se prueba una banda ancha de luz dentro del cuero con la sombra desplazada hacia el borde. El original en esta hoja mantiene el anclaje general de A, por lo que la superposición orienta sobre el giro, no sobre la coincidencia exacta de cada puntada.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -104,7 +106,7 @@
 
 ### 13 dic., 07:30 Madrid · El cuero gana anchura sin deformar la piel vecina
 
-[Cotejo 451–453: recorte, superposición al 50 %, pie y escena](PIE_CORREA_A_FLANCO_INDEPENDIENTE_COTEJO.jpg) · [Script](estudio_correa_a_flanco_independiente.py). Control 424. Se mantiene la arista de A junto a los dedos y se ensancha la opuesta. A diferencia de 448–450, se remuestrea sólo el pigmento interior de la correa y se verifica que las puntadas por debajo de la máscara no cambian. La otra correa permanece igual donde A no la tapa.
+[Cotejo 451–453: recorte, superposición al 50 %, pie y escena](pruebas/pie/correas/a/recorrido-y-forma/imagenes/PIE_CORREA_A_FLANCO_INDEPENDIENTE_COTEJO.jpg) · [Script](pruebas/pie/correas/a/recorrido-y-forma/scripts/estudio_correa_a_flanco_independiente.py). Control 424. Se mantiene la arista de A junto a los dedos y se ensancha la opuesta. A diferencia de 448–450, se remuestrea sólo el pigmento interior de la correa y se verifica que las puntadas por debajo de la máscara no cambian. La otra correa permanece igual donde A no la tapa.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -116,7 +118,7 @@
 
 ### 13 dic., 07:00 Madrid · El flanco de A también está desplazado
 
-[Cotejo 448–450: recorte, superposición al 50 %, pie y escena](pruebas/pie/correas/a/recorrido-y-forma/imagenes/PIE_CORREA_A_TRASLACION_FLANCO_COTEJO.jpg) · [Script](estudio_correa_a_traslacion_flanco.py). Al cotejar el cruce entero con cuadrícula, se ve un segundo problema además del extremo lejano: a la altura y=350, el flanco original ocupa aproximadamente x=1068–1112; en 424, x=1058–1088. Son lecturas visuales del recorte, no medidas de similitud. Se mueven las dos aristas a la vez con los tonos existentes, sin añadir una segunda correa. El remuestreo sólo opera en una zona limitada del estudio; puede desplazar material vecino dentro de esa zona, por eso no se traslada al máster.
+[Cotejo 448–450: recorte, superposición al 50 %, pie y escena](pruebas/pie/correas/a/recorrido-y-forma/imagenes/PIE_CORREA_A_TRASLACION_FLANCO_COTEJO.jpg) · [Script](pruebas/pie/correas/a/recorrido-y-forma/scripts/estudio_correa_a_traslacion_flanco.py). Al cotejar el cruce entero con cuadrícula, se ve un segundo problema además del extremo lejano: a la altura y=350, el flanco original ocupa aproximadamente x=1068–1112; en 424, x=1058–1088. Son lecturas visuales del recorte, no medidas de similitud. Se mueven las dos aristas a la vez con los tonos existentes, sin añadir una segunda correa. El remuestreo sólo opera en una zona limitada del estudio; puede desplazar material vecino dentro de esa zona, por eso no se traslada al máster.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -128,7 +130,7 @@
 
 ### 13 dic., 06:30 Madrid · Bajar la punta de F2 no recupera su apoyo
 
-[Cotejo 445–447: recorte, superposición al 50 %, pie y escena](pruebas/pie/dedos/f2/imagenes/PIE_F2_APOYO_SILUETA_COTEJO.jpg) · [Script](estudio_f2_apoyo_silueta.py). En el recorte anclado por las uñas, a la izquierda de F2 la referencia baja hacia un apoyo redondo antes de juntarse con F3, mientras que la copia baja con una diagonal más larga. Se prueban tres desplazamientos geométricos de hasta 4 px, remuestreando sólo el estudio, sin pintar luces ni sombras nuevas ni mover la uña.
+[Cotejo 445–447: recorte, superposición al 50 %, pie y escena](pruebas/pie/dedos/f2/imagenes/PIE_F2_APOYO_SILUETA_COTEJO.jpg) · [Script](pruebas/pie/dedos/f2/scripts/estudio_f2_apoyo_silueta.py). En el recorte anclado por las uñas, a la izquierda de F2 la referencia baja hacia un apoyo redondo antes de juntarse con F3, mientras que la copia baja con una diagonal más larga. Se prueban tres desplazamientos geométricos de hasta 4 px, remuestreando sólo el estudio, sin pintar luces ni sombras nuevas ni mover la uña.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -140,7 +142,7 @@
 
 ### 13 dic., 06:00 Madrid · Oscurecer el flanco no basta para asentar F2
 
-[Cotejo 442–444: recorte, superposición al 50 %, pie y escena](pruebas/pie/dedos/f2/imagenes/PIE_F2_GIRO_SOMBRA_PROPIA_COTEJO.jpg) · [Script](estudio_f2_giro_sombra_propia.py). Se comparan tres recorridos de sombra dentro de la piel de F2, ya que las pruebas sobre la plantilla 439–441 no arreglaron el apoyo. El original muestra un giro ancho desde la punta hasta el encuentro con F3, no una raya fina. Se conservan uña, silueta y plantilla; fuera de la máscara los píxeles coinciden con el control.
+[Cotejo 442–444: recorte, superposición al 50 %, pie y escena](pruebas/pie/dedos/f2/imagenes/PIE_F2_GIRO_SOMBRA_PROPIA_COTEJO.jpg) · [Script](pruebas/pie/dedos/f2/scripts/estudio_f2_giro_sombra_propia.py). Se comparan tres recorridos de sombra dentro de la piel de F2, ya que las pruebas sobre la plantilla 439–441 no arreglaron el apoyo. El original muestra un giro ancho desde la punta hasta el encuentro con F3, no una raya fina. Se conservan uña, silueta y plantilla; fuera de la máscara los píxeles coinciden con el control.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -152,7 +154,7 @@
 
 ### 13 dic., 05:30 Madrid · Dos sombras de apoyo no corrigen el volumen de F2 y F3
 
-[Cotejo 439–441: recorte, superposición al 50 %, pie y escena](pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F2_F3_ASIENTOS_COTEJO.jpg) · [Script](estudio_f2_f3_asientos.py). Se ancla el detalle a las uñas de F2 y F3. En lugar de iluminar todo el frente como en 436–438, se prueban dos sombras cortas debajo de cada giro, con un claro muy leve más allá del contacto. Se conserva todo lo que queda fuera de su pequeña máscara.
+[Cotejo 439–441: recorte, superposición al 50 %, pie y escena](pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F2_F3_ASIENTOS_COTEJO.jpg) · [Script](pruebas/pie/dedos/uniones-entre-dedos/scripts/estudio_f2_f3_asientos.py). Se ancla el detalle a las uñas de F2 y F3. En lugar de iluminar todo el frente como en 436–438, se prueban dos sombras cortas debajo de cada giro, con un claro muy leve más allá del contacto. Se conserva todo lo que queda fuera de su pequeña máscara.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -164,7 +166,7 @@
 
 ### 13 dic., 05:00 Madrid · La plantilla clara no basta para apoyar los dedos
 
-[Cotejo 436–438: original, superposición al 50 %, recorte, pie y escena](pruebas/pie/suela/plantilla/imagenes/PIE_SUELA_REBOTE_PLANTILLA_COTEJO.jpg) · [Script](estudio_suela_rebote_plantilla.py). En el original se ve un plano claro delante de los dedos, con sombras pequeñas justo en el apoyo; en la copia la sombra se difunde hasta el pespunte. Se ensayan tres repartos de valores dentro de la plantilla sin alterar la silueta, las correas ni el canto exterior.
+[Cotejo 436–438: original, superposición al 50 %, recorte, pie y escena](pruebas/pie/suela/plantilla/imagenes/PIE_SUELA_REBOTE_PLANTILLA_COTEJO.jpg) · [Script](pruebas/pie/suela/plantilla/scripts/estudio_suela_rebote_plantilla.py). En el original se ve un plano claro delante de los dedos, con sombras pequeñas justo en el apoyo; en la copia la sombra se difunde hasta el pespunte. Se ensayan tres repartos de valores dentro de la plantilla sin alterar la silueta, las correas ni el canto exterior.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -176,7 +178,7 @@
 
 ### 13 dic., 04:30 Madrid · Sombrear el canto no basta para asentar A
 
-[Cotejo 433–435: recorte, superposición al 50 %, pie y escena](pruebas/pie/correas/a/recorrido-y-forma/imagenes/PIE_CORREA_A_CANTO_CONTINUO_COTEJO.jpg) · [Script](estudio_correa_a_canto_continuo.py). Control 424. Se mantiene la silueta y se prueba un giro tonal dentro del canto inferior, con ancho perpendicular variable. Cambian 449, 878 y 1184 píxeles respectivamente; fuera de la máscara, el control queda intacto.
+[Cotejo 433–435: recorte, superposición al 50 %, pie y escena](pruebas/pie/correas/a/recorrido-y-forma/imagenes/PIE_CORREA_A_CANTO_CONTINUO_COTEJO.jpg) · [Script](pruebas/pie/correas/a/recorrido-y-forma/scripts/estudio_correa_a_canto_continuo.py). Control 424. Se mantiene la silueta y se prueba un giro tonal dentro del canto inferior, con ancho perpendicular variable. Cambian 449, 878 y 1184 píxeles respectivamente; fuera de la máscara, el control queda intacto.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -188,7 +190,7 @@
 
 ### 13 dic., 04:00 Madrid · El extremo aislado no corrige la lectura de A
 
-[Cotejo 430–432: original, superposición al 50 %, recorte, pie y escena](pruebas/pie/correas/a/anclajes-y-solapes/imagenes/PIE_CORREA_A_TANGENCIA_LEJANA_COTEJO.jpg) · [Script](estudio_correa_a_tangencia_lejana.py). Control 424. Se mantiene la cresta y se modifica sólo el contacto del extremo lejano con la piel. Las variantes cambian 395, 396 y 362 píxeles respectivamente; fuera de la zona ensayada no se cambia ningún píxel. Sin trasladar píxeles de la referencia.
+[Cotejo 430–432: original, superposición al 50 %, recorte, pie y escena](pruebas/pie/correas/a/anclajes-y-solapes/imagenes/PIE_CORREA_A_TANGENCIA_LEJANA_COTEJO.jpg) · [Script](pruebas/pie/correas/a/anclajes-y-solapes/scripts/estudio_correa_a_tangencia_lejana.py). Control 424. Se mantiene la cresta y se modifica sólo el contacto del extremo lejano con la piel. Las variantes cambian 395, 396 y 362 píxeles respectivamente; fuera de la zona ensayada no se cambia ningún píxel. Sin trasladar píxeles de la referencia.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -200,7 +202,7 @@
 
 ### 13 dic., 03:30 Madrid · Aplanar la cresta no basta para cerrar A
 
-[Cotejo 427–429: recorte, superposición al 50 %, pie y escena](pruebas/pie/correas/a/recorrido-y-forma/imagenes/PIE_CORREA_A_CRESTA_TENDIDA_COTEJO.jpg) · [Script](estudio_correa_a_cresta_tendida.py). Control 424. Se mantiene la cara opaca y su paleta. Sólo se redistribuye la curva alta; por debajo del empalme y fuera de la zona ensayada no se cambia ningún píxel. La superposición muestra que el error de asiento queda en el extremo lejano, no en la parte más alta.
+[Cotejo 427–429: recorte, superposición al 50 %, pie y escena](pruebas/pie/correas/a/recorrido-y-forma/imagenes/PIE_CORREA_A_CRESTA_TENDIDA_COTEJO.jpg) · [Script](pruebas/pie/correas/a/recorrido-y-forma/scripts/estudio_correa_a_cresta_tendida.py). Control 424. Se mantiene la cara opaca y su paleta. Sólo se redistribuye la curva alta; por debajo del empalme y fuera de la zona ensayada no se cambia ningún píxel. La superposición muestra que el error de asiento queda en el extremo lejano, no en la parte más alta.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -212,7 +214,7 @@
 
 ### 13 dic., 03:00 Madrid · La A gana continuidad, pero aún se abomba
 
-[Cotejo 424–426: recorte, superposición al 50 %, pie y escena](pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_PLANO_OPACO_COTEJO.jpg) · [Script](estudio_correa_a_plano_opaco.py). Se prueba A como una sola pieza de cuero. El pigmento procede del interior de la copia de estudio, no de la referencia. La zona que tapa B es opaca; sólo el borde está suavizado. Se verificó que el pie fuera de la máscara y por debajo del empalme queda idéntico al control 406.
+[Cotejo 424–426: recorte, superposición al 50 %, pie y escena](pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_PLANO_OPACO_COTEJO.jpg) · [Script](pruebas/pie/correas/a/material-y-luz/scripts/estudio_correa_a_plano_opaco.py). Se prueba A como una sola pieza de cuero. El pigmento procede del interior de la copia de estudio, no de la referencia. La zona que tapa B es opaca; sólo el borde está suavizado. Se verificó que el pie fuera de la máscara y por debajo del empalme queda idéntico al control 406.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -224,7 +226,7 @@
 
 ### 13 dic., 02:30 Madrid · La A pierde cara superior, no sólo contacto
 
-[Cotejo 421–423: recorte, superposición al 50 %, pie y escena](pruebas/pie/correas/a/recorrido-y-forma/imagenes/PIE_CORREA_A_CARA_SUPERIOR_COTEJO.jpg) · [Script](estudio_correa_a_cara_superior.py). Al ampliar el cotejo hacia arriba se ve que la referencia tiene una cara de cuero entre el borde oscuro inferior y la cresta del cruce. La copia 406 reduce gran parte de esa cara a un arco estrecho. En x=1040 el borde superior de 406 ronda y=281, frente a una cresta estimada hacia y=241–247 en la referencia alineada. Es una lectura del recorte, no una medida de similitud. Se reconstruye la cara superior con pigmento del estudio y tres amplitudes, manteniendo el extremo lejano y la base de la suela.
+[Cotejo 421–423: recorte, superposición al 50 %, pie y escena](pruebas/pie/correas/a/recorrido-y-forma/imagenes/PIE_CORREA_A_CARA_SUPERIOR_COTEJO.jpg) · [Script](pruebas/pie/correas/a/recorrido-y-forma/scripts/estudio_correa_a_cara_superior.py). Al ampliar el cotejo hacia arriba se ve que la referencia tiene una cara de cuero entre el borde oscuro inferior y la cresta del cruce. La copia 406 reduce gran parte de esa cara a un arco estrecho. En x=1040 el borde superior de 406 ronda y=281, frente a una cresta estimada hacia y=241–247 en la referencia alineada. Es una lectura del recorte, no una medida de similitud. Se reconstruye la cara superior con pigmento del estudio y tres amplitudes, manteniendo el extremo lejano y la base de la suela.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -236,7 +238,7 @@
 
 ### 13 dic., 02:00 Madrid · Cambiar sólo la luz del empeine no cierra el cruce
 
-[Cotejo 418–420: recorte, superposición al 50 %, pie y escena](pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_EMPEINE_PLANO_COTEJO.jpg) · [Script](estudio_correa_a_empeine_plano.py). Control 406. Se compara el plano triangular de piel bajo A: en el original su luz converge en diagonal hacia la correa; el estudio tiene un claro más aislado. Se cambia sólo el valor de la piel dentro de la máscara y se preservan cuero, bordes y extremos. No se toma pigmento de la referencia.
+[Cotejo 418–420: recorte, superposición al 50 %, pie y escena](pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_EMPEINE_PLANO_COTEJO.jpg) · [Script](pruebas/pie/correas/a/material-y-luz/scripts/estudio_correa_a_empeine_plano.py). Control 406. Se compara el plano triangular de piel bajo A: en el original su luz converge en diagonal hacia la correa; el estudio tiene un claro más aislado. Se cambia sólo el valor de la piel dentro de la máscara y se preservan cuero, bordes y extremos. No se toma pigmento de la referencia.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -248,7 +250,7 @@
 
 ### 13 dic., 01:30 Madrid · Separar la sombra del valor base de la plantilla
 
-[Cotejo 415–417: recorte, superposición al 50 %, pie y escena](pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F4_F5_SEPARAR_BANDA_COTEJO.jpg) · [Script](estudio_f4_f5_separar_banda.py). Control de estudio con el giro de F5 de 247 conservado. La referencia se alinea tomando como anclas los centros de las uñas. En el original el oscuro se concentra bajo el encuentro entre los dedos y el apoyo lateral; en el estudio se lee más como una banda horizontal. Esta vez se prueba a reconstruir el plano de plantilla bajo los dedos antes de añadir sombra, sin tocar su silueta, uñas ni correas.
+[Cotejo 415–417: recorte, superposición al 50 %, pie y escena](pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F4_F5_SEPARAR_BANDA_COTEJO.jpg) · [Script](pruebas/pie/dedos/uniones-entre-dedos/scripts/estudio_f4_f5_separar_banda.py). Control de estudio con el giro de F5 de 247 conservado. La referencia se alinea tomando como anclas los centros de las uñas. En el original el oscuro se concentra bajo el encuentro entre los dedos y el apoyo lateral; en el estudio se lee más como una banda horizontal. Esta vez se prueba a reconstruir el plano de plantilla bajo los dedos antes de añadir sombra, sin tocar su silueta, uñas ni correas.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -260,7 +262,7 @@
 
 ### 13 dic., 01:00 Madrid · Marcar el giro del cuero no corrige el contacto
 
-[Cotejo 412–414: recorte, superposición al 50 %, pie y escena](pruebas/pie/correas/a/recorrido-y-forma/imagenes/PIE_CORREA_A_ESPESOR_APARENTE_COTEJO.jpg) · [Script](estudio_correa_a_espesor_aparente.py). Se mantiene la silueta de 406 y se cambia sólo la transición entre la cara iluminada y el canto oscuro. Los apoyos, la piel y la suela quedan fuera de la máscara. El original se usa para observar y cotejar, no como fuente de píxeles.
+[Cotejo 412–414: recorte, superposición al 50 %, pie y escena](pruebas/pie/correas/a/recorrido-y-forma/imagenes/PIE_CORREA_A_ESPESOR_APARENTE_COTEJO.jpg) · [Script](pruebas/pie/correas/a/recorrido-y-forma/scripts/estudio_correa_a_espesor_aparente.py). Se mantiene la silueta de 406 y se cambia sólo la transición entre la cara iluminada y el canto oscuro. Los apoyos, la piel y la suela quedan fuera de la máscara. El original se usa para observar y cotejar, no como fuente de píxeles.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -272,7 +274,7 @@
 
 ### 13 dic., 00:30 Madrid · Bajar la corona no resuelve el plano diagonal del empeine
 
-[Cotejo 409–411: recorte, superposición al 50 %, pie y escena](pruebas/pie/correas/a/recorrido-y-forma/imagenes/PIE_CORREA_A_CRUCE_CENTRAL_COTEJO.jpg) · [Script](estudio_correa_a_cruce_central.py). Sobre 406 se coteja sólo el cruce central, con ambos apoyos fuera del ajuste. En la referencia, las distancias verticales aproximadas entre la arista inferior y el plano oblicuo en x=980/1000/1020 son 15/10/3 px: ambos bordes convergen hacia el cruce. En el estudio se leen unos 14/11 px en los dos primeros cortes, pero el plano oblicuo no se puede seguir hasta el tercero. No es una métrica global ni identifica ese plano como una tira adicional.
+[Cotejo 409–411: recorte, superposición al 50 %, pie y escena](pruebas/pie/correas/a/recorrido-y-forma/imagenes/PIE_CORREA_A_CRUCE_CENTRAL_COTEJO.jpg) · [Script](pruebas/pie/correas/a/recorrido-y-forma/scripts/estudio_correa_a_cruce_central.py). Sobre 406 se coteja sólo el cruce central, con ambos apoyos fuera del ajuste. En la referencia, las distancias verticales aproximadas entre la arista inferior y el plano oblicuo en x=980/1000/1020 son 15/10/3 px: ambos bordes convergen hacia el cruce. En el estudio se leen unos 14/11 px en los dos primeros cortes, pero el plano oblicuo no se puede seguir hasta el tercero. No es una métrica global ni identifica ese plano como una tira adicional.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -284,7 +286,7 @@
 
 ### 13 dic., 00:00 Madrid · El claro lejano no explica por sí solo el cruce
 
-[Cotejo 406–408: dos recortes, superposiciones al 50 %, pie y escena](pruebas/pie/correas/a/recorrido-y-forma/imagenes/PIE_CORREA_A_AMBOS_LADOS_COTEJO.jpg) · [Script](estudio_correa_a_ambos_lados.py). Se combinan los cambios locales 401 (suela cercana) y 404 (ocultación lejana) sobre 392, sin tocar el tramo central ni sumar una tira. Luego sólo se modifica un pequeño contacto lejano. Cada lado se coteja con sus propias anclas locales.
+[Cotejo 406–408: dos recortes, superposiciones al 50 %, pie y escena](pruebas/pie/correas/a/recorrido-y-forma/imagenes/PIE_CORREA_A_AMBOS_LADOS_COTEJO.jpg) · [Script](pruebas/pie/correas/a/recorrido-y-forma/scripts/estudio_correa_a_ambos_lados.py). Se combinan los cambios locales 401 (suela cercana) y 404 (ocultación lejana) sobre 392, sin tocar el tramo central ni sumar una tira. Luego sólo se modifica un pequeño contacto lejano. Cada lado se coteja con sus propias anclas locales.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -296,7 +298,7 @@
 
 ### 12 dic., 23:30 Madrid · Dos aristas se pierden por separado en el lado lejano de A
 
-[Cotejo 403–405: referencia, superposición al 50 %, pie y escena](pruebas/pie/correas/a/anclajes-y-solapes/imagenes/PIE_CORREA_A_DOBLE_OCULTACION_COTEJO.jpg) · [Script](estudio_correa_a_doble_ocultacion.py). En el recorte de referencia, el contorno exterior se pierde cerca de (925,333) y la cara interna cerca de (930,330), coordenadas aproximadas sobre la alineación local. Se redibuja un único tramo sobre la base de estudio y se limita el cambio al lado lejano. No se incorporan píxeles de la referencia. El apoyo cercano 401 no se incorpora en esta prueba, para separar los dos problemas.
+[Cotejo 403–405: referencia, superposición al 50 %, pie y escena](pruebas/pie/correas/a/anclajes-y-solapes/imagenes/PIE_CORREA_A_DOBLE_OCULTACION_COTEJO.jpg) · [Script](pruebas/pie/correas/a/anclajes-y-solapes/scripts/estudio_correa_a_doble_ocultacion.py). En el recorte de referencia, el contorno exterior se pierde cerca de (925,333) y la cara interna cerca de (930,330), coordenadas aproximadas sobre la alineación local. Se redibuja un único tramo sobre la base de estudio y se limita el cambio al lado lejano. No se incorporan píxeles de la referencia. El apoyo cercano 401 no se incorpora en esta prueba, para separar los dos problemas.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -308,7 +310,7 @@
 
 ### 12 dic., 23:00 Madrid · La tira llega más ancha a la suela, pero aún no cierra el recorrido
 
-[Cotejo 400–402: referencia, superposición al 50 %, pie y escena](pruebas/pie/correas/a/anclajes-y-solapes/imagenes/PIE_CORREA_A_JUNTA_SUELA_COTEJO.jpg) · [Script](estudio_correa_a_junta_suela.py). Sobre el control 392, el extremo cercano se desplaza siguiendo la inclinación de la suela. Se marcaron por separado los dos puntos visibles donde el cuero llega al canto: aproximadamente (1059,390) y (1098,377) en la referencia alineada, frente a (1046,392) y (1077,382) en el estudio. Las marcas son lecturas manuales del recorte, no mediciones de similitud. El canto recorta el cuero desde delante sin difuminarlo a lo ancho. La zona inferior con puntadas queda fuera de la máscara.
+[Cotejo 400–402: referencia, superposición al 50 %, pie y escena](pruebas/pie/correas/a/anclajes-y-solapes/imagenes/PIE_CORREA_A_JUNTA_SUELA_COTEJO.jpg) · [Script](pruebas/pie/correas/a/anclajes-y-solapes/scripts/estudio_correa_a_junta_suela.py). Sobre el control 392, el extremo cercano se desplaza siguiendo la inclinación de la suela. Se marcaron por separado los dos puntos visibles donde el cuero llega al canto: aproximadamente (1059,390) y (1098,377) en la referencia alineada, frente a (1046,392) y (1077,382) en el estudio. Las marcas son lecturas manuales del recorte, no mediciones de similitud. El canto recorta el cuero desde delante sin difuminarlo a lo ancho. La zona inferior con puntadas queda fuera de la máscara.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -320,7 +322,7 @@
 
 ### 12 dic., 22:30 Madrid · El ensanche no llega a la costura
 
-[Cotejo 397–399: referencia, superposición al 50 %, pie y escena](pruebas/pie/correas/a/anclajes-y-solapes/imagenes/PIE_CORREA_A_ASIENTO_CERCANO_COTEJO.jpg) · [Script](estudio_correa_a_asiento_cercano.py). Control 392. Se contrasta el lado cercano por separado, con una alineación aproximada anclada al dedo pequeño y al borde superior de la suela. Se deforma la misma cara de cuero, sin añadir otra tira, y se preserva el exterior de la máscara. Estas pruebas no modifican el extremo lejano.
+[Cotejo 397–399: referencia, superposición al 50 %, pie y escena](pruebas/pie/correas/a/anclajes-y-solapes/imagenes/PIE_CORREA_A_ASIENTO_CERCANO_COTEJO.jpg) · [Script](pruebas/pie/correas/a/anclajes-y-solapes/scripts/estudio_correa_a_asiento_cercano.py). Control 392. Se contrasta el lado cercano por separado, con una alineación aproximada anclada al dedo pequeño y al borde superior de la suela. Se deforma la misma cara de cuero, sin añadir otra tira, y se preserva el exterior de la máscara. Estas pruebas no modifican el extremo lejano.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -332,7 +334,7 @@
 
 ### 12 dic., 22:00 Madrid · El claro baja, pero la correa no gira con el flanco
 
-[Cotejo 394–396: original, superposición al 50 %, pie y escena](pruebas/pie/correas/a/recorrido-y-forma/imagenes/PIE_CORREA_A_FLANCO_COTEJO.jpg) · [Script](estudio_correa_a_flanco.py). El control 392 fija la forma de A. Se revisan los valores del flanco que debería ocultarla, con color muestreado de la copia y máscara acotada; ni el cuero ni la línea de la suela cambian de posición. Las variantes 390–393 se regeneran como controles y no se vuelven a contar.
+[Cotejo 394–396: original, superposición al 50 %, pie y escena](pruebas/pie/correas/a/recorrido-y-forma/imagenes/PIE_CORREA_A_FLANCO_COTEJO.jpg) · [Script](pruebas/pie/correas/a/recorrido-y-forma/scripts/estudio_correa_a_flanco.py). El control 392 fija la forma de A. Se revisan los valores del flanco que debería ocultarla, con color muestreado de la copia y máscara acotada; ni el cuero ni la línea de la suela cambian de posición. Las variantes 390–393 se regeneran como controles y no se vuelven a contar.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -344,7 +346,7 @@
 
 ### 12 dic., 21:30 Madrid · Mover la punta no corrige la forma del flanco que la recibe
 
-[Cotejo 390–393: original, superposición al 50 %, pie y escena](pruebas/pie/correas/a/anclajes-y-solapes/imagenes/PIE_CORREA_A_ANCLAJE_DISTAL_COTEJO.jpg) · [Script](estudio_correa_a_anclaje_distal.py). Control 384. Se traslada sólo cuero y máscara distal sobre una base fija; por construcción se preservan las secciones centrales, el extremo cercano y C. Los desplazamientos de la tabla son máximos de la transformación, no mediciones del nuevo remate.
+[Cotejo 390–393: original, superposición al 50 %, pie y escena](pruebas/pie/correas/a/anclajes-y-solapes/imagenes/PIE_CORREA_A_ANCLAJE_DISTAL_COTEJO.jpg) · [Script](pruebas/pie/correas/a/anclajes-y-solapes/scripts/estudio_correa_a_anclaje_distal.py). Control 384. Se traslada sólo cuero y máscara distal sobre una base fija; por construcción se preservan las secciones centrales, el extremo cercano y C. Los desplazamientos de la tabla son máximos de la transformación, no mediciones del nuevo remate.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -357,7 +359,7 @@
 
 ### 12 dic., 21:00 Madrid · El ancho local de A se acerca; la punta acaba en el sitio equivocado
 
-[Cotejo 387–389: original, superposición al 50 %, pie y escena](pruebas/pie/correas/a/anclajes-y-solapes/imagenes/PIE_CORREA_A_CONTACTO_NORMAL_COTEJO.jpg) · [Script](estudio_correa_a_contacto_normal.py). Se congela la forma de 384 como control, no como capa retenida. Los cruces perpendiculares a la línea media, marcados manualmente en las imágenes alineadas, dan 4,6/6,9/9,9 px en la referencia y 4,9/7,6/10,6 px en 384. Son tres cortes del extremo lejano, no una valoración de toda la tira. El recorte muestra que la referencia se pierde hacia x≈926 y≈333, mientras 384 se alarga hasta x≈918 y≈341 y deja visible una cuña clara tomada de la copia.
+[Cotejo 387–389: original, superposición al 50 %, pie y escena](pruebas/pie/correas/a/anclajes-y-solapes/imagenes/PIE_CORREA_A_CONTACTO_NORMAL_COTEJO.jpg) · [Script](pruebas/pie/correas/a/anclajes-y-solapes/scripts/estudio_correa_a_contacto_normal.py). Se congela la forma de 384 como control, no como capa retenida. Los cruces perpendiculares a la línea media, marcados manualmente en las imágenes alineadas, dan 4,6/6,9/9,9 px en la referencia y 4,9/7,6/10,6 px en 384. Son tres cortes del extremo lejano, no una valoración de toda la tira. El recorte muestra que la referencia se pierde hacia x≈926 y≈333, mientras 384 se alarga hasta x≈918 y≈341 y deja visible una cuña clara tomada de la copia.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -369,7 +371,7 @@
 
 ### 12 dic., 20:30 Madrid · Quitar la correa antigua no basta si el flanco deja un filo de luz
 
-[Cotejo 384–386: original, superposición al 50 %, pie y escena](pruebas/pie/correas/a/recorrido-y-forma/imagenes/PIE_CORREA_A_BASE_LIMPIA_COTEJO.jpg) · [Script](estudio_correa_a_base_limpia.py). Se separa la base del nuevo cuero: se reconstruyen suelo y piel con muestras de la copia y se recorta la nueva tira mediante el perfil del pie. La base sola es un control de método, no un cuarto cotejo.
+[Cotejo 384–386: original, superposición al 50 %, pie y escena](pruebas/pie/correas/a/recorrido-y-forma/imagenes/PIE_CORREA_A_BASE_LIMPIA_COTEJO.jpg) · [Script](pruebas/pie/correas/a/recorrido-y-forma/scripts/estudio_correa_a_base_limpia.py). Se separa la base del nuevo cuero: se reconstruyen suelo y piel con muestras de la copia y se recorta la nueva tira mediante el perfil del pie. La base sola es un control de método, no un cuarto cotejo.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -381,7 +383,7 @@
 
 ### 12 dic., 20:00 Madrid · Redibujar A deja a la vista un borde antiguo
 
-[Cotejo 380–383: original, superposición al 50 %, pie y escena](pruebas/pie/correas/a/recorrido-y-forma/imagenes/PIE_CORREA_A_CARA_RETORNO_COTEJO.jpg) · [Script](estudio_correa_a_cara_retorno.py). En vez de alargar la punta se repinta la cara visible del tramo que cruza todo el pie, con dos aristas nuevas. El color procede del cuero de la copia y una modulación propia. La caída cercana a la suela y la candidata C se mantienen.
+[Cotejo 380–383: original, superposición al 50 %, pie y escena](pruebas/pie/correas/a/recorrido-y-forma/imagenes/PIE_CORREA_A_CARA_RETORNO_COTEJO.jpg) · [Script](pruebas/pie/correas/a/recorrido-y-forma/scripts/estudio_correa_a_cara_retorno.py). En vez de alargar la punta se repinta la cara visible del tramo que cruza todo el pie, con dos aristas nuevas. El color procede del cuero de la copia y una modulación propia. La caída cercana a la suela y la candidata C se mantienen.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -394,7 +396,7 @@
 
 ### 12 dic., 19:30 Madrid · Dar ancho a A no basta si la tira se lee como un toldo
 
-[Cotejo 376–379: original, superposición al 50 %, pie y escena](pruebas/pie/correas/a/anclajes-y-solapes/imagenes/PIE_CORREA_A_DOS_ASIENTOS_COTEJO.jpg) · [Script](estudio_correa_a_dos_asientos.py). Se baja el tramo que cruza el pie sin mover la caída cercana a la suela. Se prueban las dos últimas variantes con un recorte de cuero en el límite del flanco, sin pintar detrás de la oclusión.
+[Cotejo 376–379: original, superposición al 50 %, pie y escena](pruebas/pie/correas/a/anclajes-y-solapes/imagenes/PIE_CORREA_A_DOS_ASIENTOS_COTEJO.jpg) · [Script](pruebas/pie/correas/a/anclajes-y-solapes/scripts/estudio_correa_a_dos_asientos.py). Se baja el tramo que cruza el pie sin mover la caída cercana a la suela. Se prueban las dos últimas variantes con un recorte de cuero en el límite del flanco, sin pintar detrás de la oclusión.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -407,7 +409,7 @@
 
 ### 12 dic., 19:22 Madrid · La A debe abrazar el pie de lado a lado
 
-Víctor precisó «tapar todo el pie de un lado a otro». En esta prueba eso significa una sola correa que cubre el empeine de extremo a extremo, no cubrir los dedos, aumentar sólo la punta ni dibujar otro trozo. [Cotejo 370–375: original, superposición al 50 %, pie y escena](pruebas/pie/correas/a/recorrido-y-forma/imagenes/PIE_CORREA_A_EXTREMO_A_EXTREMO_COTEJO.jpg) · [Script](estudio_correa_a_extremo_a_extremo.py). Se transportan las dos aristas a través de todo el vano hacia la caída existente, preservando la suela y la candidata 365 de C.
+Víctor precisó «tapar todo el pie de un lado a otro». En esta prueba eso significa una sola correa que cubre el empeine de extremo a extremo, no cubrir los dedos, aumentar sólo la punta ni dibujar otro trozo. [Cotejo 370–375: original, superposición al 50 %, pie y escena](pruebas/pie/correas/a/recorrido-y-forma/imagenes/PIE_CORREA_A_EXTREMO_A_EXTREMO_COTEJO.jpg) · [Script](pruebas/pie/correas/a/recorrido-y-forma/scripts/estudio_correa_a_extremo_a_extremo.py). Se transportan las dos aristas a través de todo el vano hacia la caída existente, preservando la suela y la candidata 365 de C.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -422,7 +424,7 @@ Víctor precisó «tapar todo el pie de un lado a otro». En esta prueba eso sig
 
 ### 12 dic., 19:08 Madrid · Correa A: vuelve a ser la prioridad
 
-[Cotejo 366–369: original, superposición al 50 %, pie y escena](pruebas/pie/correas/a/recorrido-y-forma/imagenes/PIE_CORREA_A2_GIRO_CONTINUO_COTEJO.jpg) · [Script](estudio_correa_a2_giro_continuo.py). Control 312 para A, 365 para C. Mantener el avance del tobillo separado: no es el cierre que Víctor pide en el empeine. Se deforman juntas las dos aristas para que no quede una segunda punta, sin dibujar un recorrido detrás del pie que no se ve.
+[Cotejo 366–369: original, superposición al 50 %, pie y escena](pruebas/pie/correas/a/recorrido-y-forma/imagenes/PIE_CORREA_A2_GIRO_CONTINUO_COTEJO.jpg) · [Script](pruebas/pie/correas/a/recorrido-y-forma/scripts/estudio_correa_a2_giro_continuo.py). Control 312 para A, 365 para C. Mantener el avance del tobillo separado: no es el cierre que Víctor pide en el empeine. Se deforman juntas las dos aristas para que no quede una segunda punta, sin dibujar un recorrido detrás del pie que no se ve.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -435,7 +437,7 @@ Víctor precisó «tapar todo el pie de un lado a otro». En esta prueba eso sig
 
 ### 12 dic., 19:00 Madrid · La correa del tobillo recupera la vuelta por el lateral
 
-[Selección 365: original, anterior y candidata](PIE_CORREA_C_RAIZ_SELECCION.jpg) · [Cotejo 363–365 con capas superpuestas al 50 %](pruebas/pie/correas/c/imagenes/PIE_CORREA_C_RAIZ_COTEJO.jpg) · [Capa de estudio](PIE_CORREA_C_RAIZ_CAPA.png) · [Script](estudio_correa_c_raiz.py). Las variantes 358–362 se regeneran como controles, no se vuelven a contar. La raíz se prolonga por debajo de C y se reduce la diagonal antigua recuperando tono de piel de la copia. No se repinta con píxeles de la referencia.
+[Selección 365: original, anterior y candidata](pruebas/pie/correas/c/imagenes/PIE_CORREA_C_RAIZ_SELECCION.jpg) · [Cotejo 363–365 con capas superpuestas al 50 %](pruebas/pie/correas/c/imagenes/PIE_CORREA_C_RAIZ_COTEJO.jpg) · [Capa de estudio](pruebas/pie/correas/c/imagenes/PIE_CORREA_C_RAIZ_CAPA.png) · [Script](pruebas/pie/correas/c/scripts/estudio_correa_c_raiz.py). Las variantes 358–362 se regeneran como controles, no se vuelven a contar. La raíz se prolonga por debajo de C y se reduce la diagonal antigua recuperando tono de piel de la copia. No se repinta con píxeles de la referencia.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -447,7 +449,7 @@ Víctor precisó «tapar todo el pie de un lado a otro». En esta prueba eso sig
 
 ### 12 dic., 18:30 Madrid · La cuña recupera el flanco, pero aún no nace de la correa
 
-[Cotejo 358–362: referencia, superposición al 50 %, pie y escena](pruebas/pie/correas/c/imagenes/PIE_CORREA_C_CONTORNO_COTEJO.jpg) · [Script](estudio_correa_c_contorno.py). Control 312. Dos aristas siguen el flanco; el material base procede sólo del cuero de la copia. No se toca el retorno A del empeine.
+[Cotejo 358–362: referencia, superposición al 50 %, pie y escena](pruebas/pie/correas/c/imagenes/PIE_CORREA_C_CONTORNO_COTEJO.jpg) · [Script](pruebas/pie/correas/c/scripts/estudio_correa_c_contorno.py). Control 312. Dos aristas siguen el flanco; el material base procede sólo del cuero de la copia. No se toca el retorno A del empeine.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -461,7 +463,7 @@ Víctor precisó «tapar todo el pie de un lado a otro». En esta prueba eso sig
 
 ### 12 dic., 18:00 Madrid · El retorno del tobillo no se resuelve como una línea
 
-[Cotejo 354–357: referencia, superposición al 50 %, pie y escena](pruebas/pie/correas/c/imagenes/PIE_CORREA_C_ASIENTO_COTEJO.jpg) · [Script](estudio_correa_c_asiento.py). Control 312, registro local entre el extremo frontal de C y el lado del nudo. En la referencia se distingue una cuña oscura que sale pegada al flanco izquierdo desde debajo de C. En la copia hay una línea fina y desplazada; es un problema distinto del retorno abierto de A hacia el empeine.
+[Cotejo 354–357: referencia, superposición al 50 %, pie y escena](pruebas/pie/correas/c/imagenes/PIE_CORREA_C_ASIENTO_COTEJO.jpg) · [Script](pruebas/pie/correas/c/scripts/estudio_correa_c_asiento.py). Control 312, registro local entre el extremo frontal de C y el lado del nudo. En la referencia se distingue una cuña oscura que sale pegada al flanco izquierdo desde debajo de C. En la copia hay una línea fina y desplazada; es un problema distinto del retorno abierto de A hacia el empeine.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -474,7 +476,7 @@ Víctor precisó «tapar todo el pie de un lado a otro». En esta prueba eso sig
 
 ### 12 dic., 17:30 Madrid · B gana ancho sin añadir una segunda tira, pero no se asienta
 
-[Cotejo 350–353: original, superposición al 50 %, pie y escena](pruebas/pie/correas/b/imagenes/PIE_CORREA_B_PERFIL_CONTINUO_COTEJO.jpg) · [Script](estudio_correa_b_perfil_continuo.py). Control 312. En lugar de pintar una extensión, se remuestrean juntas las dos aristas, el cuero y su entorno inmediato. Los píxeles de la referencia se usan sólo en el cotejo. El ámbito se limita al tramo visible de B: no es el retorno lejano de A.
+[Cotejo 350–353: original, superposición al 50 %, pie y escena](pruebas/pie/correas/b/imagenes/PIE_CORREA_B_PERFIL_CONTINUO_COTEJO.jpg) · [Script](pruebas/pie/correas/b/scripts/estudio_correa_b_perfil_continuo.py). Control 312. En lugar de pintar una extensión, se remuestrean juntas las dos aristas, el cuero y su entorno inmediato. Los píxeles de la referencia se usan sólo en el cotejo. El ámbito se limita al tramo visible de B: no es el retorno lejano de A.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -487,7 +489,7 @@ Víctor precisó «tapar todo el pie de un lado a otro». En esta prueba eso sig
 
 ### 12 dic., 17:00 Madrid · Correa B: el solape se lee, pero falta volumen
 
-[Cotejo 345–349: original, superposición al 50 %, pie y escena](pruebas/pie/correas/cruces/imagenes/PIE_CORREAS_AB_SOLAPE_COTEJO.jpg) · [Script](estudio_correas_ab_solape.py). Control 312. En el original B desaparece detrás de A con el borde inferior visible en T; es un cruce real, distinto del extremo abierto de A. La referencia se traslada en el encuentro, sin forzar su anchura para que coincida con el estudio.
+[Cotejo 345–349: original, superposición al 50 %, pie y escena](pruebas/pie/correas/cruces/imagenes/PIE_CORREAS_AB_SOLAPE_COTEJO.jpg) · [Script](pruebas/pie/correas/cruces/scripts/estudio_correas_ab_solape.py). Control 312. En el original B desaparece detrás de A con el borde inferior visible en T; es un cruce real, distinto del extremo abierto de A. La referencia se traslada en el encuentro, sin forzar su anchura para que coincida con el estudio.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -501,7 +503,7 @@ Víctor precisó «tapar todo el pie de un lado a otro». En esta prueba eso sig
 
 ### 12 dic., 16:30 Madrid · Mover sólo el borde de F5 no recupera su apoyo
 
-[Cotejo 341–344, original al 50 %, recorte, pie y escena](pruebas/pie/dedos/f5/imagenes/PIE_F5_PERFIL_APOYO_COTEJO.jpg) · [Script](estudio_f5_perfil_apoyo.py). Registro local en el valle entre dedos y el apoyo lateral. Sin pigmento nuevo: se desplaza el estudio bajo la uña, que queda enmascarada; no se usan píxeles de la referencia para pintar.
+[Cotejo 341–344, original al 50 %, recorte, pie y escena](pruebas/pie/dedos/f5/imagenes/PIE_F5_PERFIL_APOYO_COTEJO.jpg) · [Script](pruebas/pie/dedos/f5/scripts/estudio_f5_perfil_apoyo.py). Registro local en el valle entre dedos y el apoyo lateral. Sin pigmento nuevo: se desplaza el estudio bajo la uña, que queda enmascarada; no se usan píxeles de la referencia para pintar.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -514,7 +516,7 @@ Víctor precisó «tapar todo el pie de un lado a otro». En esta prueba eso sig
 
 ### 12 dic., 16:00 Madrid · La sombra corta no corrige un apoyo mal colocado
 
-[Cotejo 337–340: original superpuesto, recorte, pie y escena](pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F4_F5_CUNA_CONTACTO_COTEJO.jpg) · [Script](estudio_f4_f5_cuna_contacto.py). Control 312, limitado a la zona bajo F4/F5; no se modifican uñas ni piel exterior a la máscara.
+[Cotejo 337–340: original superpuesto, recorte, pie y escena](pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F4_F5_CUNA_CONTACTO_COTEJO.jpg) · [Script](pruebas/pie/dedos/uniones-entre-dedos/scripts/estudio_f4_f5_cuna_contacto.py). Control 312, limitado a la zona bajo F4/F5; no se modifican uñas ni piel exterior a la máscara.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -527,7 +529,7 @@ Víctor precisó «tapar todo el pie de un lado a otro». En esta prueba eso sig
 
 ### 12 dic., 15:30 Madrid · El apoyo no mejora sólo con un oscuro más fuerte
 
-[Cuatro variantes con original al 50 %, pie y escena](pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F4_F5_APOYO_GRAFITO_COTEJO.jpg) · [Script](estudio_f4_f5_apoyo_grafito.py). Control 312, con la vuelta tonal anterior de F5 preservada. En el original la oclusión abre hacia la plantilla en forma de cuña y el grano del lateral cambia de densidad; en la copia predomina una sombra difusa que se extiende por debajo.
+[Cuatro variantes con original al 50 %, pie y escena](pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F4_F5_APOYO_GRAFITO_COTEJO.jpg) · [Script](pruebas/pie/dedos/uniones-entre-dedos/scripts/estudio_f4_f5_apoyo_grafito.py). Control 312, con la vuelta tonal anterior de F5 preservada. En el original la oclusión abre hacia la plantilla en forma de cuña y el grano del lateral cambia de densidad; en la copia predomina una sombra difusa que se extiende por debajo.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -540,7 +542,7 @@ Víctor precisó «tapar todo el pie de un lado a otro». En esta prueba eso sig
 
 ### 12 dic., 15:00 Madrid · Al sustituir el ribete, queda una discontinuidad artificial
 
-[Cotejo 330–332 con original, superposición al 50 %, pie y escena](pruebas/pie/suela/canto-y-capas/imagenes/PIE_SUELA_RECONSTRUCCION_SEGMENTO_COTEJO.jpg) · [Script](estudio_suela_reconstruccion_segmento.py). Control 312. Se repinta el espesor de la costura, no sólo los blancos; cada prueba cambia 425 píxeles dentro del mismo segmento de 34 × 15 px, sin cambiar el contorno.
+[Cotejo 330–332 con original, superposición al 50 %, pie y escena](pruebas/pie/suela/canto-y-capas/imagenes/PIE_SUELA_RECONSTRUCCION_SEGMENTO_COTEJO.jpg) · [Script](pruebas/pie/suela/canto-y-capas/scripts/estudio_suela_reconstruccion_segmento.py). Control 312. Se repinta el espesor de la costura, no sólo los blancos; cada prueba cambia 425 píxeles dentro del mismo segmento de 34 × 15 px, sin cambiar el contorno.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -552,7 +554,7 @@ Víctor precisó «tapar todo el pie de un lado a otro». En esta prueba eso sig
 
 ### 12 dic., 14:30 Madrid · Costura: quitar repetición antes de añadir desgaste
 
-[Original, cinco candidatas, original al 50 % y conjunto](pruebas/pie/suela/costura/imagenes/PIE_SUELA_COSTURA_LOCAL_COTEJO.jpg) · [Script](estudio_suela_costura_local.py). El original alterna bordes lisos, pérdidas oscuras y lazadas anchas desiguales; el control repite dientes verticales claros sobre dos líneas regulares.
+[Original, cinco candidatas, original al 50 % y conjunto](pruebas/pie/suela/costura/imagenes/PIE_SUELA_COSTURA_LOCAL_COTEJO.jpg) · [Script](pruebas/pie/suela/costura/scripts/estudio_suela_costura_local.py). El original alterna bordes lisos, pérdidas oscuras y lazadas anchas desiguales; el control repite dientes verticales claros sobre dos líneas regulares.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -566,7 +568,7 @@ Víctor precisó «tapar todo el pie de un lado a otro». En esta prueba eso sig
 
 ### 12 dic., 14:00 Madrid · Suela: separar el apoyo del relieve del canto
 
-[Cuatro pruebas, original al 50 %, pie y escena](pruebas/pie/suela/canto-y-capas/imagenes/PIE_SUELA_CANTO_DISTAL_COTEJO.jpg) · [Script](estudio_suela_canto_distal.py). Control 312, con el cierre del recorrido A todavía pendiente. Las anclas se desplazan a la costura del canto para este cotejo; el encaje es local, no una prueba de coincidencia anatómica. En el original el canto tiene fibras largas, pequeños relieves y mordidas; la costura no forma un ribete blanco continuo. El estudio tiende a poner la misma línea y el mismo brillo en todo el recorrido.
+[Cuatro pruebas, original al 50 %, pie y escena](pruebas/pie/suela/canto-y-capas/imagenes/PIE_SUELA_CANTO_DISTAL_COTEJO.jpg) · [Script](pruebas/pie/suela/canto-y-capas/scripts/estudio_suela_canto_distal.py). Control 312, con el cierre del recorrido A todavía pendiente. Las anclas se desplazan a la costura del canto para este cotejo; el encaje es local, no una prueba de coincidencia anatómica. En el original el canto tiene fibras largas, pequeños relieves y mordidas; la costura no forma un ribete blanco continuo. El estudio tiende a poner la misma línea y el mismo brillo en todo el recorrido.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -579,7 +581,7 @@ Víctor precisó «tapar todo el pie de un lado a otro». En esta prueba eso sig
 
 ### 12 dic., 13:30 Madrid · Separar la cara del cuero del borde del pie
 
-[Tres pruebas de oclusión, original al 50 % y conjunto](pruebas/pie/correas/a/anclajes-y-solapes/imagenes/PIE_CORREA_A2_OCLUSION_COTEJO.jpg) · [Script](estudio_correa_a2_occlusion.py). Se prueba un límite de oclusión oblicuo y una cara de canto corta, no una prolongación de la 316 hasta la suela.
+[Tres pruebas de oclusión, original al 50 % y conjunto](pruebas/pie/correas/a/anclajes-y-solapes/imagenes/PIE_CORREA_A2_OCLUSION_COTEJO.jpg) · [Script](pruebas/pie/correas/a/recorrido-y-forma/scripts/estudio_correa_a2_occlusion.py). Se prueba un límite de oclusión oblicuo y una cara de canto corta, no una prolongación de la 316 hasta la suela.
 
 | Prueba | Lectura |
 | --- | --- |
@@ -593,7 +595,7 @@ Víctor precisó «tapar todo el pie de un lado a otro». En esta prueba eso sig
 
 Víctor distingue el fallo en el lado opuesto del empeine: recuperar el tramo visible en la 312 no basta para que la correa parezca cerrada. La 312 sigue siendo sólo un control provisional.
 
-[Tres pruebas de giro lejano con original superpuesto, pie y escena](pruebas/pie/correas/a/anclajes-y-solapes/imagenes/PIE_CORREA_A2_CIERRE_COTEJO.jpg) · [Script](estudio_correa_a2_cierre.py).
+[Tres pruebas de giro lejano con original superpuesto, pie y escena](pruebas/pie/correas/a/anclajes-y-solapes/imagenes/PIE_CORREA_A2_CIERRE_COTEJO.jpg) · [Script](pruebas/pie/correas/a/anclajes-y-solapes/scripts/estudio_correa_a2_cierre.py).
 
 | Prueba | Lectura |
 | --- | --- |
@@ -605,7 +607,7 @@ Víctor distingue el fallo en el lado opuesto del empeine: recuperar el tramo vi
 
 ### 12 dic., 13:00 Madrid · Una sola correa en la vuelta hacia el empeine
 
-[Cuatro variantes, original al 50 %, pie entero y escena](PIE_CORREA_A2_EMPALME_COTEJO.jpg) · [Capa de estudio 312](PIE_CORREA_A2_EMPALME_CAPA.png) · [Script](estudio_correa_a2_empalme.py).
+[Cuatro variantes, original al 50 %, pie entero y escena](pruebas/pie/correas/a/anclajes-y-solapes/imagenes/PIE_CORREA_A2_EMPALME_COTEJO.jpg) · [Capa de estudio 312](pruebas/pie/correas/a/anclajes-y-solapes/imagenes/PIE_CORREA_A2_EMPALME_CAPA.png) · [Script](pruebas/pie/correas/a/anclajes-y-solapes/scripts/estudio_correa_a2_empalme.py).
 
 | Prueba | Lectura a ambas escalas | Resultado |
 | --- | --- | --- |
@@ -618,7 +620,7 @@ Víctor distingue el fallo en el lado opuesto del empeine: recuperar el tramo vi
 
 ### 12 dic., 12:30 Madrid · El tramo hacia el empeine no debe quedar como una segunda correa
 
-[Cotejo 306–310 a dos escalas y superposición al 50 %](pruebas/pie/correas/a/recorrido-y-forma/imagenes/PIE_CORREA_A2_TRASLADO_COTEJO.jpg) · [Script](estudio_correa_a2_traslado.py). Mismo control 247, registro local y zonas protegidas. Fila de arriba de cada variante: recorte sin superposición; en medio: 50 % del original; abajo: pie para comprobar si se lee como pieza única.
+[Cotejo 306–310 a dos escalas y superposición al 50 %](pruebas/pie/correas/a/recorrido-y-forma/imagenes/PIE_CORREA_A2_TRASLADO_COTEJO.jpg) · [Script](pruebas/pie/correas/a/recorrido-y-forma/scripts/estudio_correa_a2_traslado.py). Mismo control 247, registro local y zonas protegidas. Fila de arriba de cada variante: recorte sin superposición; en medio: 50 % del original; abajo: pie para comprobar si se lee como pieza única.
 
 | Prueba | Lo que se ve | Decisión |
 | --- | --- | --- |
@@ -632,7 +634,7 @@ Víctor distingue el fallo en el lado opuesto del empeine: recuperar el tramo vi
 
 ### 12 dic., 12:00 Madrid · Separar la vuelta exterior y el borde del empeine en silueta
 
-[Cotejo 303–305: dos aristas, registro local al 50 % y silueta](pruebas/pie/correas/conjunto/recorrido-y-forma/imagenes/PIE_CORREA_BOCETO_DOS_ARISTAS_COTEJO.jpg) · [Guía 304 en SVG](PIE_CORREA_A2_GUIA.svg) · [Script](estudio_correa_boceto_dos_aristas.py). Sin pintura: se sigue el borde exterior azul y la diagonal naranja sin cerrar el tramo oculto por el pie. Las dos anclas aproximan escala y rotación local; no fuerzan la perspectiva.
+[Cotejo 303–305: dos aristas, registro local al 50 % y silueta](pruebas/pie/correas/conjunto/recorrido-y-forma/imagenes/PIE_CORREA_BOCETO_DOS_ARISTAS_COTEJO.jpg) · [Guía 304 en SVG](pruebas/pie/correas/a/recorrido-y-forma/imagenes/PIE_CORREA_A2_GUIA.svg) · [Script](pruebas/pie/correas/conjunto/recorrido-y-forma/scripts/estudio_correa_boceto_dos_aristas.py). Sin pintura: se sigue el borde exterior azul y la diagonal naranja sin cerrar el tramo oculto por el pie. Las dos anclas aproximan escala y rotación local; no fuerzan la perspectiva.
 
 | Boceto | Resultado del cotejo |
 | --- | --- |
@@ -670,7 +672,7 @@ Víctor distingue el fallo en el lado opuesto del empeine: recuperar el tramo vi
 
 ### 12 dic. · Separar las correas antes de ensanchar
 
-[Mapa de piezas visibles](MAPA_PIEZAS_SANDALIA.jpg) · [Diagnóstico por correa y comprobación de la 279](REVISION_CORREAS_POR_PIEZA.md). Se distinguen cuatro recorridos visibles (delantera, empeine, tobillo y lateral del talón), sin inventar sus conexiones ocultas. Aplicar a todos el mismo control de anchos por tramo, dos aristas, cruce real, apoyo y fibras con luz/sombra; no exigirles el mismo grosor. La 279 sigue siendo ensayo descartado: apunta a un bulto, no a una banda continua. A2 identifica la vuelta de la correa delantera al lado opuesto: en el estudio se corta antes. [Superposición ampliada del empeine](pruebas/pie/correas/a/recorrido-y-forma/imagenes/PIE_A2_EMPEINE_SUPERPOSICION.jpg): se distingue la vuelta exterior (azul) de la diagonal sin continuidad hacia el empeine (naranja). No es otra correa. El tablero conserva todas las notas.
+[Mapa de piezas visibles](pruebas/pie/correas/conjunto/recorrido-y-forma/imagenes/MAPA_PIEZAS_SANDALIA.jpg) · [Diagnóstico por correa y comprobación de la 279](pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md). Se distinguen cuatro recorridos visibles (delantera, empeine, tobillo y lateral del talón), sin inventar sus conexiones ocultas. Aplicar a todos el mismo control de anchos por tramo, dos aristas, cruce real, apoyo y fibras con luz/sombra; no exigirles el mismo grosor. La 279 sigue siendo ensayo descartado: apunta a un bulto, no a una banda continua. A2 identifica la vuelta de la correa delantera al lado opuesto: en el estudio se corta antes. [Superposición ampliada del empeine](pruebas/pie/correas/a/recorrido-y-forma/imagenes/PIE_A2_EMPEINE_SUPERPOSICION.jpg): se distingue la vuelta exterior (azul) de la diagonal sin continuidad hacia el empeine (naranja). No es otra correa. El tablero conserva todas las notas.
 
 ### 12 dic., 10:30 Madrid · Textura en el arco alto junto a la piel
 
@@ -715,7 +717,7 @@ Víctor distingue el fallo en el lado opuesto del empeine: recuperar el tramo vi
 
 ### 12 dic. · Revisión ponderada del pie y cinco opciones de correa
 
-[Auditoría del pie por los siete grupos de la rúbrica](AUDITORIA_PONDERADA_PIE.md) · [Cotejo 276–280 con original, 50 %, pie y escena](pruebas/pie/correas/conjunto/material-y-luz/imagenes/PIE_CORREA_ANCHO_TEXTURA_COTEJO_INTERNO.jpg) · [Script](pruebas/pie/correas/conjunto/material-y-luz/scripts/estudio_correa_ancho_textura.py).
+[Auditoría del pie por los siete grupos de la rúbrica](pruebas/composicion/estudio-global/revision/AUDITORIA_PONDERADA_PIE.md) · [Cotejo 276–280 con original, 50 %, pie y escena](pruebas/pie/correas/conjunto/material-y-luz/imagenes/PIE_CORREA_ANCHO_TEXTURA_COTEJO_INTERNO.jpg) · [Script](pruebas/pie/correas/conjunto/material-y-luz/scripts/estudio_correa_ancho_textura.py).
 
 | Prueba | Cambio y píxeles respecto a 247 | Resultado |
 | --- | --- | --- |
@@ -802,7 +804,7 @@ Víctor distingue el fallo en el lado opuesto del empeine: recuperar el tramo vi
 
 ### 12 dic., 06:30 Madrid · Vuelta tonal del dedo pequeño
 
-[Cotejo 243–247: original, control 208, superposición al 50 %, pie y escena](PIE_F5_MASAS_TONALES_COTEJO_INTERNO.jpg) · [Script](pruebas/pie/dedos/f5/scripts/estudio_f5_masas_tonales.py). En vez de quitar el ribete de forma aislada, se organiza el dedo en lomo claro, media tinta y sombra lateral hasta el borde; la uña, el perfil y las puntadas quedan sin desplazamiento. Registro aproximado.
+[Cotejo 243–247: original, control 208, superposición al 50 %, pie y escena](pruebas/pie/dedos/f5/imagenes/PIE_F5_MASAS_TONALES_COTEJO_INTERNO.jpg) · [Script](pruebas/pie/dedos/f5/scripts/estudio_f5_masas_tonales.py). En vez de quitar el ribete de forma aislada, se organiza el dedo en lomo claro, media tinta y sombra lateral hasta el borde; la uña, el perfil y las puntadas quedan sin desplazamiento. Registro aproximado.
 
 | Prueba | Cambio y píxeles | Resultado |
 | --- | --- | --- |
@@ -812,7 +814,7 @@ Víctor distingue el fallo en el lado opuesto del empeine: recuperar el tramo vi
 | 246 | Más media tinta, 1.097 | Aplana la luz de la parte superior y no resuelve el borde. |
 | 247 | Giro hasta el borde, 1.183 | El flanco redondea con menos ribete y se separa mejor del cuarto dedo a escala del pie. Sigue lejos el grano seco y aún falta el apoyo junto a F4. |
 
-**Rúbrica:** L2d (L2, continuidad del giro; v2, nominal 0,67; efectivo sin fijar). Se guarda [capa de estudio 247](PIE_F5_VUELTA_TONAL_CAPA.png), origen (1011, 347), encima de todas las capas usadas en el 208. La reconstrucción con la capa es exacta; no se modifica el máster ni se eleva la puntuación por esta mejora parcial. Próximo: cotejar el apoyo junto a F4 con el 247 como nuevo control, sin tocar su nuevo flanco.
+**Rúbrica:** L2d (L2, continuidad del giro; v2, nominal 0,67; efectivo sin fijar). Se guarda [capa de estudio 247](pruebas/pie/dedos/f5/imagenes/PIE_F5_VUELTA_TONAL_CAPA.png), origen (1011, 347), encima de todas las capas usadas en el 208. La reconstrucción con la capa es exacta; no se modifica el máster ni se eleva la puntuación por esta mejora parcial. Próximo: cotejar el apoyo junto a F4 con el 247 como nuevo control, sin tocar su nuevo flanco.
 
 ### 12 dic., 06:00 Madrid · Retirar el ribete claro de la piel en F5
 
@@ -933,7 +935,7 @@ Víctor distingue el fallo en el lado opuesto del empeine: recuperar el tramo vi
 
 ### 12 dic., 01:30 Madrid · Traslado del boceto de la correa
 
-[Original, control 171, pruebas 206–208 y superposición al 50 %](PIE_CORREA_TRASLADO_COTEJO_INTERNO.jpg) · [Capa 208](PIE_CORREA_TRASLADO_CAPA.png) · [Script](pruebas/pie/correas/conjunto/recorrido-y-forma/scripts/estudio_correa_traslado.py).
+[Original, control 171, pruebas 206–208 y superposición al 50 %](pruebas/pie/correas/conjunto/recorrido-y-forma/imagenes/PIE_CORREA_TRASLADO_COTEJO_INTERNO.jpg) · [Capa 208](pruebas/pie/correas/conjunto/recorrido-y-forma/imagenes/PIE_CORREA_TRASLADO_CAPA.png) · [Script](pruebas/pie/correas/conjunto/recorrido-y-forma/scripts/estudio_correa_traslado.py).
 
 **Variable dueña:** F2b, anchura visible por tramos (v2, 0,80 nominales; peso efectivo del microrecorte sin fijar). El control se afinaba pronto en curva y terminaba como una tira bastante estrecha. Apliqué el boceto 205 a los píxeles de la copia sin introducir material del original ni hacer una pasada de luz. El cruce superior y el apoyo inmediato están bloqueados; P3a (0,50) se coteja como control sin darle otra nota. La superposición es aproximada.
 
@@ -947,7 +949,7 @@ Víctor distingue el fallo en el lado opuesto del empeine: recuperar el tramo vi
 
 ### 12 dic., 01:00 Madrid · Boceto de la correa antes de volver a pintar
 
-[Cotejo 203–205 con original, control 171, superposición al 50 % y contexto del pie](pruebas/pie/correas/conjunto/recorrido-y-forma/imagenes/PIE_CORREA_EJE_COTEJO_INTERNO.jpg) · [Guía 205 en SVG](PIE_CORREA_EJE_BOCETO.svg) · [Script](pruebas/pie/correas/conjunto/recorrido-y-forma/scripts/estudio_correa_eje.py).
+[Cotejo 203–205 con original, control 171, superposición al 50 % y contexto del pie](pruebas/pie/correas/conjunto/recorrido-y-forma/imagenes/PIE_CORREA_EJE_COTEJO_INTERNO.jpg) · [Guía 205 en SVG](pruebas/pie/correas/conjunto/recorrido-y-forma/imagenes/PIE_CORREA_EJE_BOCETO.svg) · [Script](pruebas/pie/correas/conjunto/recorrido-y-forma/scripts/estudio_correa_eje.py).
 
 **Variable dueña:** F2b, anchura de la sección visible por tramos (v2, 0,80 nominales; peso efectivo del microrecorte sin fijar). F1b (1,10) y P3a (0,50) son controles de giro y solape, no notas añadidas. Para evitar el bulto de 200–202, fijé primero los centros superior e inferior del control y ajusté el arco entre ambos, sin pintar sobre la piel. Las líneas del boceto son guías, no retoque.
 
@@ -1110,7 +1112,7 @@ Se rehízo el recorrido del borde desde encima del doblez en vez de añadir una 
 | 172 | Frente más ancho, 854 px | Agranda el bloque oscuro y resta separación entre cuero y dedo. |
 | 173 | Ancho 172 con plano lateral más oscuro, 853 px | La separación de planos no compensa la masa oscura. |
 
-**Decisión:** [capa provisional 171](PIE_CORREA_CONTINUIDAD_CAPA.png), origen (1041, 356). El recorte y la vista de pie muestran mejor continuidad; sigue faltando un cambio de plano convincente del cuero y no se aumenta la nota. Siguiente: con el perfil 171 fijo, recuperar el plano lateral iluminado sin recrear una raya paralela ni una junta transversal.
+**Decisión:** [capa provisional 171](pruebas/pie/correas/conjunto/recorrido-y-forma/imagenes/PIE_CORREA_CONTINUIDAD_CAPA.png), origen (1041, 356). El recorte y la vista de pie muestran mejor continuidad; sigue faltando un cambio de plano convincente del cuero y no se aumenta la nota. Siguiente: con el perfil 171 fijo, recuperar el plano lateral iluminado sin recrear una raya paralela ni una junta transversal.
  
 
 ### 11 dic., 19:30 Madrid · Apoyo de la lengüeta
@@ -1244,7 +1246,7 @@ Se fijaron silueta, uña, correa y suela. El original presenta una transición d
 
 ### 11 dic., 15:00 Madrid · Uñas, pliegues y separación sin enfoque global
 
-[Original, antes y selección 143](PIE_MICRODETALLE_SELECCION.jpg) · [Ocho variantes](PIE_MICRODETALLE_COTEJO_INTERNO.jpg). La referencia conserva diferencias entre uñas y pliegues, incluso donde hay grano. El estudio anterior tiene una uña muy clara sin superficie precisa (F1), un aro oscuro (F2), una placa demasiado plana (F3), un giro lateral esfumado (F4) y un apoyo demasiado abierto (F5). Se ensayó cada familia de marcas sobre el grafito 128, conservando silueta y calzado.
+[Original, antes y selección 143](pruebas/pie/conjunto/piel-y-volumen/imagenes/PIE_MICRODETALLE_SELECCION.jpg) · [Ocho variantes](pruebas/pie/conjunto/piel-y-volumen/imagenes/PIE_MICRODETALLE_COTEJO_INTERNO.jpg). La referencia conserva diferencias entre uñas y pliegues, incluso donde hay grano. El estudio anterior tiene una uña muy clara sin superficie precisa (F1), un aro oscuro (F2), una placa demasiado plana (F3), un giro lateral esfumado (F4) y un apoyo demasiado abierto (F5). Se ensayó cada familia de marcas sobre el grafito 128, conservando silueta y calzado.
 
 | Cotejo | Cambio | Resultado |
 | --- | --- | --- |
@@ -1257,7 +1259,7 @@ Se fijaron silueta, uña, correa y suela. El original presenta una transición d
 | 142 | Ambas placas, 502 px | Mejora pequeña; se pierde parte a tamaño del pie. |
 | 143 | Placas F2 y F3 más su piel adyacente, 1341 px | Los dos bordes se distinguen mejor en el recorte y se leen en la vista del pie; falta la definición del original. |
 
-**Decisión:** conservar [capa de estudio 143](PIE_MICRODETALLE_CAPA.png), origen (896, 324), sobre 128. No modifica máster ni puntuación. Próximo: modelar la uña ancha de F1 y rehacer los pliegues que parecen rayas dobles, no endurecer contornos ni enfocar toda la imagen.
+**Decisión:** conservar [capa de estudio 143](pruebas/pie/conjunto/piel-y-volumen/imagenes/PIE_MICRODETALLE_CAPA.png), origen (896, 324), sobre 128. No modifica máster ni puntuación. Próximo: modelar la uña ancha de F1 y rehacer los pliegues que parecen rayas dobles, no endurecer contornos ni enfocar toda la imagen.
 
 ### 11 dic., 14:00 Madrid · Perfil apoyado con dos anclas
 
@@ -1285,7 +1287,7 @@ Se fijaron silueta, uña, correa y suela. El original presenta una transición d
 
 ### 11 dic. · Pie: grano de lápiz duro
 
-[Original, antes y selección 128](PIE_GRAFITO_PAPEL_SELECCION.jpg) · [Diez pruebas internas](PIE_GRAFITO_PAPEL_COTEJO_INTERNO.jpg). La referencia conserva grano en luces y medios tonos, pero el pie de control muestra degradados lisos. La meta era recuperar ese aspecto sin suciedad en el empeine ni cambiar la forma, la uña, la correa o la suela.
+[Original, antes y selección 128](pruebas/pie/conjunto/piel-y-volumen/imagenes/PIE_GRAFITO_PAPEL_SELECCION.jpg) · [Diez pruebas internas](pruebas/pie/conjunto/piel-y-volumen/imagenes/PIE_GRAFITO_PAPEL_COTEJO_INTERNO.jpg). La referencia conserva grano en luces y medios tonos, pero el pie de control muestra degradados lisos. La meta era recuperar ese aspecto sin suciedad en el empeine ni cambiar la forma, la uña, la correa o la suela.
 
 | Cotejo | Cambio | Resultado |
 | --- | --- | --- |
@@ -1300,7 +1302,7 @@ Se fijaron silueta, uña, correa y suela. El original presenta una transición d
 | 128 | Reserva oblicua con valle oscuro limitado | Quita lisura y conserva la lectura del degradado. |
 | 129 | Reserva de mayor tamaño | Vuelve al moteado visible en el recorte. |
 
-**Decisión:** conservar 128 como capa de estudio [PIE_GRAFITO_PAPEL_CAPA.png](PIE_GRAFITO_PAPEL_CAPA.png) con origen (890, 319). No sustituye al máster. No subir la nota: el original aún tiene más grano irregular en los medios tonos y más volumen lateral. Siguiente: cotejar el lateral de cada dedo con esta capa activa antes de subir más el grano global.
+**Decisión:** conservar 128 como capa de estudio [PIE_GRAFITO_PAPEL_CAPA.png](pruebas/pie/conjunto/piel-y-volumen/imagenes/PIE_GRAFITO_PAPEL_CAPA.png) con origen (890, 319). No sustituye al máster. No subir la nota: el original aún tiene más grano irregular en los medios tonos y más volumen lateral. Siguiente: cotejar el lateral de cada dedo con esta capa activa antes de subir más el grano global.
 
 ### 11 dic., 13:00 Madrid · Hueco entre el cuarto dedo y el pequeño
 
@@ -1328,7 +1330,7 @@ Se fijaron silueta, uña, correa y suela. El original presenta una transición d
 
 ### 11 dic., 12:00 Madrid · Uña del cuarto dedo: de contorno a superficie
 
-[Original, antes y 112](PIE_F4_PLACA_SELECCION.jpg) · [Tres variantes con superposición al 50 %](pruebas/pie/dedos/f4/imagenes/PIE_F4_PLACA_COTEJO_INTERNO.jpg) · [Script](pruebas/pie/dedos/f4/scripts/estudio_f4_placa.py). Se mantiene la huella de la uña y el resto del dedo. Se atenuó el arco del control dentro de su propia zona, sin trasladar píxeles de la referencia. Alineación orientativa.
+[Original, antes y 112](pruebas/pie/dedos/f4/imagenes/PIE_F4_PLACA_SELECCION.jpg) · [Tres variantes con superposición al 50 %](pruebas/pie/dedos/f4/imagenes/PIE_F4_PLACA_COTEJO_INTERNO.jpg) · [Script](pruebas/pie/dedos/f4/scripts/estudio_f4_placa.py). Se mantiene la huella de la uña y el resto del dedo. Se atenuó el arco del control dentro de su propia zona, sin trasladar píxeles de la referencia. Alineación orientativa.
 
 | Cotejo | Cambio | Resultado |
 | --- | --- | --- |
@@ -1336,7 +1338,7 @@ Se fijaron silueta, uña, correa y suela. El original presenta una transición d
 | 112 | Placa clara y borde libre oblicuo y corto, 257 px | La uña deja de parecer un contorno dibujado y se distingue al tamaño del pie. |
 | 113 | Lateral más oscuro, 267 px | El volumen local gana un poco, pero la caída oscura vuelve a encerrar el plano. |
 
-**Retener en estudio:** [capa 112 en (973, 370)](PIE_F4_PLACA_CAPA.png), encima del control 106. Recomposición exacta del candidato verificada; el máster y la puntuación no cambian. **Siguiente:** examinar el giro de la piel que envuelve la placa, y solo luego reintentar grano sin oscurecer el borde.
+**Retener en estudio:** [capa 112 en (973, 370)](pruebas/pie/dedos/f4/imagenes/PIE_F4_PLACA_CAPA.png), encima del control 106. Recomposición exacta del candidato verificada; el máster y la puntuación no cambian. **Siguiente:** examinar el giro de la piel que envuelve la placa, y solo luego reintentar grano sin oscurecer el borde.
 
 ### 11 dic., 11:30 Madrid · Grano en medias tintas sobre la capa 106
 
@@ -1360,7 +1362,7 @@ Se fijaron silueta, uña, correa y suela. El original presenta una transición d
 | 106 | Dos caras claras con caída suave, 2396 px | Se distingue mejor el giro a tamaño del pie sin otro ribete ni marca. |
 | 107 | Más contraste con transición escalonada, 2459 px | Da más relieve ampliado, pero aparecen franjas longitudinales demasiado marcadas. |
 
-**Retener en estudio:** [capa 106 en (939, 324)](PIE_PLANOS_DORSALES_CAPA.png), encima del control que incluye correa 64, plantilla 42 y uña 52. Recomposición exacta del candidato verificada; ningún cambio de máster ni nota. **Siguiente:** probar reservas de papel solo en la media tinta de 106; comprobar si un grano de amplitud intermedia conserva la transición sin salpicar los claros.
+**Retener en estudio:** [capa 106 en (939, 324)](pruebas/pie/conjunto/piel-y-volumen/imagenes/PIE_PLANOS_DORSALES_CAPA.png), encima del control que incluye correa 64, plantilla 42 y uña 52. Recomposición exacta del candidato verificada; ningún cambio de máster ni nota. **Siguiente:** probar reservas de papel solo en la media tinta de 106; comprobar si un grano de amplitud intermedia conserva la transición sin salpicar los claros.
 
 ### 11 dic., 10:36 Madrid · Cuarto dedo: huecos de papel en una sombra de grafito
 
@@ -1502,7 +1504,7 @@ Se fijaron silueta, uña, correa y suela. El original presenta una transición d
 | 63 | Prolongación más ancha, 645 px | Ancho más cercano, con una cara lisa que parece recortada. |
 | 64 | Mismo ancho con giro de luz y sombra, 665 px | Se lee mejor dónde se dobla el cuero, también en la vista del pie. Falta integrar la base y continuar la veta. |
 
-**Capa de estudio retenida:** [64, RGBA en (1043, 355)](PIE_CORREA_LENGUETA_CAPA.png), encima del control que incluye la plantilla 42 y la uña 52. La recomposición coincide píxel a píxel con 64. No se toca el máster ni se sube nota. **Siguiente:** integrar el final con una sombra corta apoyada en la plantilla, sin prolongarla al pespunte.
+**Capa de estudio retenida:** [64, RGBA en (1043, 355)](pruebas/pie/correas/conjunto/recorrido-y-forma/imagenes/PIE_CORREA_LENGUETA_CAPA.png), encima del control que incluye la plantilla 42 y la uña 52. La recomposición coincide píxel a píxel con 64. No se toca el máster ni se sube nota. **Siguiente:** integrar el final con una sombra corta apoyada en la plantilla, sin prolongarla al pespunte.
 
 ### 11 dic., 06:30 Madrid · F3: sombra proyectada bajo la punta
 
@@ -1549,7 +1551,7 @@ Se fijaron silueta, uña, correa y suela. El original presenta una transición d
 | 51 | Canto y lateral con menor contraste (403 px) | Se integra, pero el lateral se apaga demasiado. |
 | 52 | Atenuar el tramo residual derecho y conservar el canto oblicuo (405 px) | Se lee mejor como una pequeña superficie y menos como una línea cerrada. La transición aún necesita grano y una caída lateral más natural. |
 
-[Original, pruebas, superposición al 50 % y conjunto](pruebas/pie/dedos/f3/imagenes/PIE_F3_UNA_COTEJO_INTERNO.jpg) · [Script](pruebas/pie/dedos/f3/scripts/estudio_f3_una_planos.py) · [Capa de estudio 52](PIE_F3_UNA_CAPA.png) a colocar en **(941, 361)**, después de la plantilla 42. Máster y puntuación intactos. **Siguiente:** examinar si el tono inferior de la uña se funde con la piel en el original; no recuperar el arco oscuro al añadir grano ni retocar el resto del dedo.
+[Original, pruebas, superposición al 50 % y conjunto](pruebas/pie/dedos/f3/imagenes/PIE_F3_UNA_COTEJO_INTERNO.jpg) · [Script](pruebas/pie/dedos/f3/scripts/estudio_f3_una_planos.py) · [Capa de estudio 52](pruebas/pie/dedos/f3/imagenes/PIE_F3_UNA_CAPA.png) a colocar en **(941, 361)**, después de la plantilla 42. Máster y puntuación intactos. **Siguiente:** examinar si el tono inferior de la uña se funde con la piel en el original; no recuperar el arco oscuro al añadir grano ni retocar el resto del dedo.
 
 ### Tanda anterior · Perfil de apoyo de F3
 
@@ -1586,7 +1588,7 @@ Se fijaron silueta, uña, correa y suela. El original presenta una transición d
 | 41 | Compensar el claro con una sombra corta bajo las puntas (2.067 px) | Añade profundidad en recorte, pero el claro queda demasiado concentrado. |
 | 42 | Ensanchar y suavizar la transición, conservando el apoyo oscuro (1.964 px) | La plantilla se distingue mejor debajo de varios dedos a escala del pie; aún falta irregularidad de cuero y contacto individual. |
 
-[Original, pruebas, superposición al 50 % y conjunto](pruebas/pie/suela/plantilla/imagenes/PIE_SUELA_PLANTILLA_COTEJO_INTERNO.jpg) · [Script](pruebas/pie/suela/plantilla/scripts/estudio_plano_plantilla.py) · [Capa de estudio 42](PIE_SUELA_PLANTILLA_CAPA.png) a colocar en **(884, 350)** sobre la pila de trabajo, no sobre el máster. La capa reproduce los 1.964 píxeles de la variante sin efectos fuera de esa región. Puntuación y máster intactos. **Siguiente:** examinar los puntos de contacto bajo F2 y F3 por separado; evitar luz uniforme y no tocar el canto exterior.
+[Original, pruebas, superposición al 50 % y conjunto](pruebas/pie/suela/plantilla/imagenes/PIE_SUELA_PLANTILLA_COTEJO_INTERNO.jpg) · [Script](pruebas/pie/suela/plantilla/scripts/estudio_plano_plantilla.py) · [Capa de estudio 42](pruebas/pie/suela/plantilla/imagenes/PIE_SUELA_PLANTILLA_CAPA.png) a colocar en **(884, 350)** sobre la pila de trabajo, no sobre el máster. La capa reproduce los 1.964 píxeles de la variante sin efectos fuera de esa región. Puntuación y máster intactos. **Siguiente:** examinar los puntos de contacto bajo F2 y F3 por separado; evitar luz uniforme y no tocar el canto exterior.
 
 ### Tanda anterior · Perfil inferior del cuero
 
@@ -1709,7 +1711,7 @@ Se fijaron silueta, uña, correa y suela. El original presenta una transición d
 | 9 | Dar algo de luz difusa a la cara superior (1.110 píxeles) | Se separan mejor las caras, pero el brillo del borde vuelve a delatar la máscara. Descartado. |
 | 10 | Mantener el tono anterior junto al borde y extender solo la pendiente interior (1.036 píxeles) | Menos ribete y giro más largo en recorte. A escala del pie la piel todavía se lee lisa. Capa de estudio. |
 
-[Original, variantes, cotejo al 50 % y conjunto](pruebas/pie/dedos/f5/imagenes/PIE_F5_PLANO_LARGO_COTEJO_INTERNO.jpg) · [Script](pruebas/pie/dedos/f5/scripts/estudio_plano_largo_f5.py) · [Capa 10](PIE_F5_PLANO_LARGO_CAPA.png) en (1006, 345), **sustituye**, no se superpone a, la sombra 5. No se actualizó el máster, ni la nota, ni se envió un nuevo comparativo. **Siguiente:** probar una trama corta orientada al giro solo en las medias tintas, con tono medio constante; descartar si lee como suciedad o no es visible a escala de pie.
+[Original, variantes, cotejo al 50 % y conjunto](pruebas/pie/dedos/f5/imagenes/PIE_F5_PLANO_LARGO_COTEJO_INTERNO.jpg) · [Script](pruebas/pie/dedos/f5/scripts/estudio_plano_largo_f5.py) · [Capa 10](pruebas/pie/dedos/f5/imagenes/PIE_F5_PLANO_LARGO_CAPA.png) en (1006, 345), **sustituye**, no se superpone a, la sombra 5. No se actualizó el máster, ni la nota, ni se envió un nuevo comparativo. **Siguiente:** probar una trama corta orientada al giro solo en las medias tintas, con tono medio constante; descartar si lee como suciedad o no es visible a escala de pie.
 
 ### Prueba anterior · sombra lateral de F5
 
@@ -1723,7 +1725,7 @@ Se fijaron silueta, uña, correa y suela. El original presenta una transición d
 | 4 | Añadir un pequeño reflejo lateral (684 píxeles) | Refuerza el filo claro y separa el dedo de la suela. Descartado. |
 | 5 | Limitar el cambio al lado de piel del apoyo en lugar de bloquear toda la franja (711 píxeles) | Menos banda clara y más continuidad en recorte. Falta aún gradación y grano de sombra para acercarse al original. Capa de estudio. |
 
-[Original, variantes, cotejo al 50 % y conjunto](pruebas/pie/dedos/f5/imagenes/PIE_F5_SOMBRA_COTEJO_INTERNO.jpg) · [Script](pruebas/pie/dedos/f5/scripts/estudio_sombra_f5.py) · [Capa 5](PIE_F5_SOMBRA_CAPA.png) en (1006, 352) sobre la uña de F5. Sin ajuste de nota ni cambio del máster. No se envió otro comparativo. **Siguiente:** probar la sombra como plano continuo, con pérdida más lenta hacia arriba y sin textura hasta que deje de leerse como una mancha.
+[Original, variantes, cotejo al 50 % y conjunto](pruebas/pie/dedos/f5/imagenes/PIE_F5_SOMBRA_COTEJO_INTERNO.jpg) · [Script](pruebas/pie/dedos/f5/scripts/estudio_sombra_f5.py) · [Capa 5](pruebas/pie/dedos/f5/imagenes/PIE_F5_SOMBRA_CAPA.png) en (1006, 352) sobre la uña de F5. Sin ajuste de nota ni cambio del máster. No se envió otro comparativo. **Siguiente:** probar la sombra como plano continuo, con pérdida más lenta hacia arriba y sin textura hasta que deje de leerse como una mancha.
 
 ### Prueba anterior · uña del dedo pequeño
 
@@ -1736,7 +1738,7 @@ Se fijaron silueta, uña, correa y suela. El original presenta una transición d
 | 34 | Placa más clara y borde corto en el extremo (187 píxeles) | Se lee como uña, pero la luz parece una mancha blanca demasiado uniforme. Descartado. |
 | 35 | Luz más contenida y canto parcial hacia el lateral (194 píxeles) | El centro se lee como superficie y no como hueco. La diferencia se distingue en recorte y a escala de pie. Seleccionada como mejora local, no como aprobación del pie completo. |
 
-[Selección: original, antes y 35](PIE_F5_UNA_SELECCION.jpg) · [Cuatro variantes, superposición al 50 % y conjunto](pruebas/pie/dedos/f5/imagenes/PIE_F5_UNA_COTEJO_INTERNO.jpg) · [Script](pruebas/pie/dedos/f5/scripts/estudio_una_f5.py) · [Capa 35](PIE_F5_UNA_CAPA.png) en (1003, 370), sobre la curva de F5. Sin cambio de puntuación ni en el máster. **Siguiente:** comprobar el tono del lateral de F5 en el contexto de la sandalia, protegiendo la uña y la zona de apoyo.
+[Selección: original, antes y 35](pruebas/pie/dedos/f5/imagenes/PIE_F5_UNA_SELECCION.jpg) · [Cuatro variantes, superposición al 50 % y conjunto](pruebas/pie/dedos/f5/imagenes/PIE_F5_UNA_COTEJO_INTERNO.jpg) · [Script](pruebas/pie/dedos/f5/scripts/estudio_una_f5.py) · [Capa 35](pruebas/pie/dedos/f5/imagenes/PIE_F5_UNA_CAPA.png) en (1003, 370), sobre la curva de F5. Sin cambio de puntuación ni en el máster. **Siguiente:** comprobar el tono del lateral de F5 en el contexto de la sandalia, protegiendo la uña y la zona de apoyo.
 
 ### Prueba anterior · curva exterior de F5
 
@@ -1748,7 +1750,7 @@ Se fijaron silueta, uña, correa y suela. El original presenta una transición d
 | 30 | Bajar la base sin desplazar el lateral (264 píxeles) | Deja una esquina visible al encontrarse con el lateral; no se lee como una misma curva. Descartado. |
 | 31 | Desplazar en oblicuo y bajar la base con menor amplitud (490 píxeles) | El perfil gira con más continuidad en recorte. A escala del pie la uña aún es un contorno ovalado y plano. Capa de estudio. |
 
-[Original, variantes, cotejo al 50 % y conjunto](pruebas/pie/dedos/f5/imagenes/PIE_F5_CURVA_COTEJO_INTERNO.jpg) · [Script](pruebas/pie/dedos/f5/scripts/estudio_curva_f5.py) · [Capa 31](PIE_F5_CURVA_CAPA.png) en (1015, 369), sobre la prueba de contacto F4–F5. Sin cambio de nota o actualización del máster. No se envió otro comparativo. **Siguiente:** reconstruir la uña de F5 como placa pequeña con luz y un canto parcial; conservar fijo el perfil de esta tanda.
+[Original, variantes, cotejo al 50 % y conjunto](pruebas/pie/dedos/f5/imagenes/PIE_F5_CURVA_COTEJO_INTERNO.jpg) · [Script](pruebas/pie/dedos/f5/scripts/estudio_curva_f5.py) · [Capa 31](pruebas/pie/dedos/f5/imagenes/PIE_F5_CURVA_CAPA.png) en (1015, 369), sobre la prueba de contacto F4–F5. Sin cambio de nota o actualización del máster. No se envió otro comparativo. **Siguiente:** reconstruir la uña de F5 como placa pequeña con luz y un canto parcial; conservar fijo el perfil de esta tanda.
 
 ### Prueba anterior · contacto F4–F5
 
@@ -1760,7 +1762,7 @@ Se fijaron silueta, uña, correa y suela. El original presenta una transición d
 | 27 | Dos zonas de sombra bajo las almohadillas (607 píxeles) | Da algo de peso, pero queda interrumpida justo en el encuentro. Descartada. |
 | 28 | Penumbra continua bajo ambos dedos con acento corto en el hueco (531 píxeles) | Se distingue mejor el apoyo en el recorte; a escala de pie todavía falta modelar el lateral de F5. Capa de estudio. |
 
-[Original, variantes, cotejo al 50 % y conjunto](pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F4_F5_CONTACTO_COTEJO_INTERNO.jpg) · [Script](pruebas/pie/dedos/uniones-entre-dedos/scripts/estudio_contacto_f4_f5.py) · [Capa 28](PIE_F4_F5_CONTACTO_CAPA.png) en (969, 387) sobre el perfil de F4. Sin cambio de nota o actualización del máster. No se envió otro comparativo. **Siguiente:** examinar solo la curva exterior del dedo pequeño (F5, a la derecha del recorte) con anclas propias; no confundirla con la sombra bajo el pie.
+[Original, variantes, cotejo al 50 % y conjunto](pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F4_F5_CONTACTO_COTEJO_INTERNO.jpg) · [Script](pruebas/pie/dedos/uniones-entre-dedos/scripts/estudio_contacto_f4_f5.py) · [Capa 28](pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F4_F5_CONTACTO_CAPA.png) en (969, 387) sobre el perfil de F4. Sin cambio de nota o actualización del máster. No se envió otro comparativo. **Siguiente:** examinar solo la curva exterior del dedo pequeño (F5, a la derecha del recorte) con anclas propias; no confundirla con la sombra bajo el pie.
 
 ### Prueba anterior · perfil distal de F4
 
@@ -1773,7 +1775,7 @@ Se fijaron silueta, uña, correa y suela. El original presenta una transición d
 | 24 | Combinar un apoyo ancho y el giro lateral (329 píxeles) | Persiste la marca bajo la uña y el perfil parece ovalado a la fuerza. Descartado. |
 | 25 | Aislar una franja bajo la uña y desplazar el centro suavemente (201 píxeles) | La base se lee más curva y ya no hay segunda marca bajo la uña. La diferencia es local; no valida el pie completo. Capa de estudio. |
 
-[Original, variantes, cotejo al 50 % y conjunto](pruebas/pie/dedos/f4/imagenes/PIE_F4_PERFIL_COTEJO_INTERNO.jpg) · [Script](pruebas/pie/dedos/f4/scripts/estudio_perfil_f4.py) · [Capa 25](PIE_F4_PERFIL_CAPA.png) en (974, 380) sobre el giro tonal de F3. No se subió la nota ni se actualizó el máster. No se envió otro comparativo. **Siguiente:** examinar el contacto F4–F5 y el tramo de suela que queda entre ambos; distinguir la sombra de contacto de un cambio de forma.
+[Original, variantes, cotejo al 50 % y conjunto](pruebas/pie/dedos/f4/imagenes/PIE_F4_PERFIL_COTEJO_INTERNO.jpg) · [Script](pruebas/pie/dedos/f4/scripts/estudio_perfil_f4.py) · [Capa 25](pruebas/pie/dedos/f4/imagenes/PIE_F4_PERFIL_CAPA.png) en (974, 380) sobre el giro tonal de F3. No se subió la nota ni se actualizó el máster. No se envió otro comparativo. **Siguiente:** examinar el contacto F4–F5 y el tramo de suela que queda entre ambos; distinguir la sombra de contacto de un cambio de forma.
 
 ### Prueba anterior · giro tonal de F3
 
@@ -1785,7 +1787,7 @@ Se fijaron silueta, uña, correa y suela. El original presenta una transición d
 | 20 | Giro más oscuro y asimétrico (274 píxeles) | Se marca un extremo que parece otra raya junto a F2. Descartado. |
 | 21 | Media tinta más ancha que empieza antes del borde (283 píxeles) | Debilita el canto plano sin reponer una línea. Se lee mejor en recorte, pero el pie entero aún no transmite el apoyo del original. Capa de estudio. |
 
-[Original, variantes, cotejo al 50 % y conjunto](pruebas/pie/dedos/f3/imagenes/PIE_F3_GIRO_COTEJO_INTERNO.jpg) · [Script](pruebas/pie/dedos/f3/scripts/estudio_giro_f3.py) · [Capa 21](PIE_F3_GIRO_CAPA.png) en (940, 373) sobre el perfil 18. Sin cambio de nota o actualización del máster. No se envió otro comparativo. **Siguiente:** pasar al perfil de F4; comparar sus anclas y su solape con F3, sin repetir esta máscara ni corregir los dos dedos a la vez.
+[Original, variantes, cotejo al 50 % y conjunto](pruebas/pie/dedos/f3/imagenes/PIE_F3_GIRO_COTEJO_INTERNO.jpg) · [Script](pruebas/pie/dedos/f3/scripts/estudio_giro_f3.py) · [Capa 21](pruebas/pie/dedos/f3/imagenes/PIE_F3_GIRO_CAPA.png) en (940, 373) sobre el perfil 18. Sin cambio de nota o actualización del máster. No se envió otro comparativo. **Siguiente:** pasar al perfil de F4; comparar sus anclas y su solape con F3, sin repetir esta máscara ni corregir los dos dedos a la vez.
 
 ### Prueba anterior · perfil distal de F3
 
@@ -1798,7 +1800,7 @@ Se fijaron silueta, uña, correa y suela. El original presenta una transición d
 | 17 | Cerrar además la curva lateral (315 píxeles) | La muesca persiste y la punta se lee más estrecha de lo necesario. Descartado. |
 | 18 | Prolongar suavemente el centro y dejar intacta la franja de la uña (206 píxeles) | Redondea el apoyo en el recorte sin muesca ni deformación de uña. En el conjunto todavía no se distingue el giro de la punta. Capa de estudio. |
 
-[Original, variantes, cotejo al 50 % y conjunto](pruebas/pie/dedos/f3/imagenes/PIE_F3_PERFIL_COTEJO_INTERNO.jpg) · [Script](pruebas/pie/dedos/f3/scripts/estudio_perfil_f3.py) · [Capa 18](PIE_F3_PERFIL_CAPA.png) en (941, 378), sobre el plano de F2. Sin cambio de nota o actualización del máster. No se envió otro comparativo. **Siguiente:** probar el giro tonal sobre el perfil 18 conservando la uña, y comprobar que la transición inferior no parezca una línea dibujada.
+[Original, variantes, cotejo al 50 % y conjunto](pruebas/pie/dedos/f3/imagenes/PIE_F3_PERFIL_COTEJO_INTERNO.jpg) · [Script](pruebas/pie/dedos/f3/scripts/estudio_perfil_f3.py) · [Capa 18](pruebas/pie/dedos/f3/imagenes/PIE_F3_PERFIL_CAPA.png) en (941, 378), sobre el plano de F2. Sin cambio de nota o actualización del máster. No se envió otro comparativo. **Siguiente:** probar el giro tonal sobre el perfil 18 conservando la uña, y comprobar que la transición inferior no parezca una línea dibujada.
 
 ### Prueba anterior · transición F2–F3
 
@@ -1824,7 +1826,7 @@ Se fijaron silueta, uña, correa y suela. El original presenta una transición d
 | 10 | Suavizar la transición al acercarse a la zona protegida (223 píxeles) | Mejora la pérdida junto a la uña; el borde inferior sigue demasiado artificial. Descartada. |
 | 11 | Usar la cobertura de la piel para que la sombra llegue al borde sin línea (364 píxeles) | El ribete pierde fuerza y el lateral gira mejor en el recorte; no cambia de forma inequívoca la lectura del pie entero. Capa de estudio. |
 
-[Cotejo al 50 %, recorte y escena](pruebas/pie/dedos/f2/imagenes/PIE_F2_PLANO_COTEJO_INTERNO.jpg) · [Script](pruebas/pie/dedos/f2/scripts/estudio_plano_f2.py) · [Capa 11](PIE_F2_PLANO_CAPA.png), aplicar en (919, 352) sobre el estudio de unión. Sin cambiar el máster ni la nota; no se ha enviado otro comparativo. **Siguiente:** examinar el salto F2–F3 a escala de pie, sin copiar el mismo gradiente; si la forma y el apoyo no se leen, no añadas más textura.
+[Cotejo al 50 %, recorte y escena](pruebas/pie/dedos/f2/imagenes/PIE_F2_PLANO_COTEJO_INTERNO.jpg) · [Script](pruebas/pie/dedos/f2/scripts/estudio_plano_f2.py) · [Capa 11](pruebas/pie/dedos/f2/imagenes/PIE_F2_PLANO_CAPA.png), aplicar en (919, 352) sobre el estudio de unión. Sin cambiar el máster ni la nota; no se ha enviado otro comparativo. **Siguiente:** examinar el salto F2–F3 a escala de pie, sin copiar el mismo gradiente; si la forma y el apoyo no se leen, no añadas más textura.
 
 ### Prueba anterior · solape F1–F2
 
@@ -1837,7 +1839,7 @@ Se fijaron silueta, uña, correa y suela. El original presenta una transición d
 | 5 de 10 | Combinar sombra propia y un contacto corto (186 píxeles) | El contacto enfatiza el encuentro, pero persiste el corte en la cara del dedo. Descartada. |
 | 6 de 10 | Ensanchar la media tinta y perder la sombra gradualmente antes de la uña (162 píxeles) | Menos efecto de dibujo lineal en el recorte; a escala del documento el resto del dedo sigue plano. Capa de estudio. |
 
-[Cotejo al 50 %, recorte y escena](pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F1_F2_UNION_COTEJO_INTERNO.jpg) · [Script](pruebas/pie/dedos/uniones-entre-dedos/scripts/estudio_union_f1_f2.py) · [Capa 6](PIE_F1_F2_UNION_CAPA.png), aplicar en (916, 338) sobre el estudio de giro anterior. Sin cambiar el máster ni la nota. **Siguiente:** reconstruir los valores de toda la cara distal de F2 sin tocar la uña ni reforzar la línea del solape.
+[Cotejo al 50 %, recorte y escena](pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F1_F2_UNION_COTEJO_INTERNO.jpg) · [Script](pruebas/pie/dedos/uniones-entre-dedos/scripts/estudio_union_f1_f2.py) · [Capa 6](pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F1_F2_UNION_CAPA.png), aplicar en (916, 338) sobre el estudio de giro anterior. Sin cambiar el máster ni la nota. **Siguiente:** reconstruir los valores de toda la cara distal de F2 sin tocar la uña ni reforzar la línea del solape.
 
 ### Prueba anterior · giro de F1
 
@@ -1848,7 +1850,7 @@ Se fijaron silueta, uña, correa y suela. El original presenta una transición d
 | 1 de 10 | Extender la media tinta hacia abajo sin añadir un reflejo (196 píxeles) | Se nota principalmente al ampliar; sigue plano a escala del documento. Descartada. |
 | 2 de 10 | Empezar el giro más arriba, con un reflejo breve dentro de la cara (253 píxeles) | Se distingue mejor el volumen en el recorte, sin dibujar un ribete nuevo. Aún no devuelve el escorzo ni el grano del original. Capa de estudio. |
 
-[Cotejo al 50 %, recorte y escena](pruebas/pie/dedos/f1/imagenes/PIE_F1_GIRO_COTEJO_INTERNO.jpg) · [Script](pruebas/pie/dedos/f1/scripts/estudio_giro_f1.py) · [Capa 2](PIE_F1_GIRO_CAPA.png), aplicar en (896, 349) exclusivamente sobre el estudio de apoyo, gradiente, uña y suela 13. Sin cambio de máster o nota. **Siguiente:** no seguir profundizando la misma sombra si apenas se distingue en conjunto; revisar una cara de F2 y la transición entre ambos. Volver a F1 para el grano cuando el grupo comparta la misma lectura de luz.
+[Cotejo al 50 %, recorte y escena](pruebas/pie/dedos/f1/imagenes/PIE_F1_GIRO_COTEJO_INTERNO.jpg) · [Script](pruebas/pie/dedos/f1/scripts/estudio_giro_f1.py) · [Capa 2](pruebas/pie/dedos/f1/imagenes/PIE_F1_GIRO_CAPA.png), aplicar en (896, 349) exclusivamente sobre el estudio de apoyo, gradiente, uña y suela 13. Sin cambio de máster o nota. **Siguiente:** no seguir profundizando la misma sombra si apenas se distingue en conjunto; revisar una cara de F2 y la transición entre ambos. Volver a F1 para el grano cuando el grupo comparta la misma lectura de luz.
 
 ### Prueba anterior · plano de apoyo bajo F1
 
@@ -1860,7 +1862,7 @@ Se fijaron silueta, uña, correa y suela. El original presenta una transición d
 | 12 | Banda clara con contacto local (1576 píxeles) | Se distingue el apoyo, pero sigue pareciendo un segundo canto sobre la costura. Descartada. |
 | 13 | Media tinta ancha y baja hasta la costura, con contacto discreto (1602 píxeles) | Se lee mejor el plano a tamaño del documento sin la raya brillante; el dedo apoya mejor visualmente, aunque la punta sigue distinta del original. Capa de estudio, no integración. |
 
-[Original, antes y selección 13](PIE_F1_SUELA_SELECCION.jpg) · [Cotejo completo](pruebas/pie/suela/canto-y-capas/imagenes/PIE_F1_SUELA_COTEJO_INTERNO.jpg) · [Script](pruebas/pie/suela/canto-y-capas/scripts/estudio_plano_suela_f1.py) · [Capa 13](PIE_F1_SUELA_CAPA.png), origen (884, 365) sobre el estudio de apoyo, gradiente y uña. No altera el máster o la puntuación. **Siguiente:** reconstruir el giro del lateral a partir del apoyo mejor definido, y después ajustar el grano para que acompañe el giro.
+[Original, antes y selección 13](pruebas/pie/suela/canto-y-capas/imagenes/PIE_F1_SUELA_SELECCION.jpg) · [Cotejo completo](pruebas/pie/suela/canto-y-capas/imagenes/PIE_F1_SUELA_COTEJO_INTERNO.jpg) · [Script](pruebas/pie/suela/canto-y-capas/scripts/estudio_plano_suela_f1.py) · [Capa 13](pruebas/pie/suela/canto-y-capas/imagenes/PIE_F1_SUELA_CAPA.png), origen (884, 365) sobre el estudio de apoyo, gradiente y uña. No altera el máster o la puntuación. **Siguiente:** reconstruir el giro del lateral a partir del apoyo mejor definido, y después ajustar el grano para que acompañe el giro.
 
 ### Prueba anterior · grano de F1
 
@@ -1883,7 +1885,7 @@ Se fijaron silueta, uña, correa y suela. El original presenta una transición d
 | 7 de 10 | Dibujar el plano en escorzo con luz interior (146 píxeles) | Se lee una superficie, aunque el plano parece demasiado uniforme y el canto no explica el giro. Descartada. |
 | 8 de 10 | Plano más canto corto y variable, sin cerrar el perfil (145 píxeles) | Se lee mejor que la raya en el recorte; todavía no valida la uña a tamaño de salida y no corrige la inclinación. Conservar como estudio. |
 
-[Cotejo al 50 %, recorte y escena](pruebas/pie/dedos/f1/imagenes/PIE_F1_UNA_COTEJO_INTERNO.jpg) · [Script](pruebas/pie/dedos/f1/scripts/estudio_una_f1.py) · [Capa de estudio 8](PIE_F1_UNA_CAPA.png), origen (904, 332) sobre el estudio de apoyo y el gradiente 10, nunca sobre otro boceto. Sin integrar ni subir nota. **Siguiente:** probar el grano siguiendo el límite de la sombra, no todo el dedo; comprobar que no ensucia la uña ni tapa el giro. Si vuelve a fallar el apoyo, revisar por separado el plano del calzado.
+[Cotejo al 50 %, recorte y escena](pruebas/pie/dedos/f1/imagenes/PIE_F1_UNA_COTEJO_INTERNO.jpg) · [Script](pruebas/pie/dedos/f1/scripts/estudio_una_f1.py) · [Capa de estudio 8](pruebas/pie/dedos/f1/imagenes/PIE_F1_UNA_CAPA.png), origen (904, 332) sobre el estudio de apoyo y el gradiente 10, nunca sobre otro boceto. Sin integrar ni subir nota. **Siguiente:** probar el grano siguiendo el límite de la sombra, no todo el dedo; comprobar que no ensucia la uña ni tapa el giro. Si vuelve a fallar el apoyo, revisar por separado el plano del calzado.
 
 ### Prueba anterior · eje y suela F1
 
@@ -1894,7 +1896,7 @@ Se fijaron silueta, uña, correa y suela. El original presenta una transición d
 | 4 de 10 | Alargar la zona distal siguiendo el eje, sin mover uña, F2 ni suela (118 píxeles) | La punta baja, pero demasiado localizada: se lee como lóbulo y no como apoyo. Descartado. |
 | 5 de 10 | Repartir la flexión hacia el lateral en vez de estirar el centro (115 píxeles) | Mejor transición lateral que la prueba 4, pero persiste un hueco ante el canto y la escena completa no mejora de forma inequívoca. Descartado. |
 
-[Original al 50 %, recorte y escena](PIE_F1_EJE_COTEJO_INTERNO.jpg) · [Retícula de contexto de la suela](pruebas/pie/dedos/f1/imagenes/PIE_F1_EJE_CONTEXTO.jpg) · [Script](estudio_eje_f1.py). Sin cambio de máster, nota ni capa vigente. **Siguiente:** examinar perfil, plano y canto libre de la uña por separado (sin volver a forzar el apoyo); queda pendiente cotejar el plano receptor de la suela con anclas locales independientes antes de cambiarlo.
+[Original al 50 %, recorte y escena](pruebas/pie/dedos/f1/imagenes/PIE_F1_EJE_COTEJO_INTERNO.jpg) · [Retícula de contexto de la suela](pruebas/pie/dedos/f1/imagenes/PIE_F1_EJE_CONTEXTO.jpg) · [Script](pruebas/pie/dedos/f1/scripts/estudio_eje_f1.py). Sin cambio de máster, nota ni capa vigente. **Siguiente:** examinar perfil, plano y canto libre de la uña por separado (sin volver a forzar el apoyo); queda pendiente cotejar el plano receptor de la suela con anclas locales independientes antes de cambiarlo.
 
 ### Prueba anterior · microdetalle F1
 
@@ -1919,7 +1921,7 @@ Se fijaron silueta, uña, correa y suela. El original presenta una transición d
 | 9 de 10 | Separar luz alta y medio tono (254 píxeles) | Mantiene la uña limpia, pero el lateral sigue pareciendo un parche. Descartada. |
 | 10 de 10 | Dejar que la sombra lateral alcance el borde de la piel (289 píxeles) | El ribete disminuye y el lateral gana volumen en el recorte. La inclinación no queda resuelta a escala de la escena. Copia de estudio; no integra ni sube nota. |
 
-[Original al 50 %, recorte y escena](pruebas/pie/dedos/f1/imagenes/PIE_F1_GRADIENTE_COTEJO_INTERNO.jpg) · [Script reproducible](pruebas/pie/dedos/f1/scripts/estudio_gradiente_f1.py) · [Capa 10](PIE_F1_GRADIENTE_CAPA.png), aplicar en (896, 349) exclusivamente sobre el boceto del cotejo 3. **Siguiente:** no seguir oscureciendo. Volver a cotejar la inclinación con anclas locales independientes del extremo del dedo, y separar la bisagra visible de la sombra. No se ha enviado otra comparativa: ya se alcanzaron diez cotejos, pero falta una mejora visible en la composición.
+[Original al 50 %, recorte y escena](pruebas/pie/dedos/f1/imagenes/PIE_F1_GRADIENTE_COTEJO_INTERNO.jpg) · [Script reproducible](pruebas/pie/dedos/f1/scripts/estudio_gradiente_f1.py) · [Capa 10](pruebas/pie/dedos/f1/imagenes/PIE_F1_GRADIENTE_CAPA.png), aplicar en (896, 349) exclusivamente sobre el boceto del cotejo 3. **Siguiente:** no seguir oscureciendo. Volver a cotejar la inclinación con anclas locales independientes del extremo del dedo, y separar la bisagra visible de la sombra. No se ha enviado otra comparativa: ya se alcanzaron diez cotejos, pero falta una mejora visible en la composición.
 
 ### Prueba anterior · apoyo tonal F1
 
@@ -1943,19 +1945,19 @@ Se fijaron silueta, uña, correa y suela. El original presenta una transición d
 | 2 de 10 | Girar el perfil hacia fuera sin forzar la base (176 píxeles) | Se acerca al giro lateral, pero no resuelve el aspecto levantado. Descartado. |
 | 3 de 10 | Repartir el giro hacia el apoyo de forma progresiva (185 píxeles) | Es el candidato más cercano en el recorte; todavía no valida el contacto en la escena. Se conserva como copia de estudio. |
 
-[Control interno: original al 50 % sobre cada variante, recorte y escena](PIE_F1_APOYO_COTEJO_INTERNO.jpg) · [Script](estudio_apoyo_f1.py) · [Capa candidata del boceto](PIE_F1_APOYO_CAPA.png), mismo origen (886, 314) que la capa de dedos. No aplicar encima la capa tonal anterior: fue trazada sobre otra geometría. Ningún cambio al máster, la capa de boceto vigente o la nota. **Siguiente:** comprobar cuánto de la separación que queda es hueco real y cuánto es la sombra de contacto antes de volver a pintar el lateral. No enviar un comparativo al chat antes de diez cotejos desde la instrucción de Víctor.
+[Control interno: original al 50 % sobre cada variante, recorte y escena](pruebas/pie/dedos/f1/imagenes/PIE_F1_APOYO_COTEJO_INTERNO.jpg) · [Script](pruebas/pie/dedos/f1/scripts/estudio_apoyo_f1.py) · [Capa candidata del boceto](pruebas/pie/dedos/f1/imagenes/PIE_F1_APOYO_CAPA.png), mismo origen (886, 314) que la capa de dedos. No aplicar encima la capa tonal anterior: fue trazada sobre otra geometría. Ningún cambio al máster, la capa de boceto vigente o la nota. **Siguiente:** comprobar cuánto de la separación que queda es hueco real y cuánto es la sombra de contacto antes de volver a pintar el lateral. No enviar un comparativo al chat antes de diez cotejos desde la instrucción de Víctor.
 
 ### Prueba anterior · contacto entre los dos primeros dedos
 
 **Contacto entre F1 y F2 · No convertir la sombra en otra línea.** Partí del boceto con la capa tonal F1. Separé el contacto entre dedos de la sombra propia del segundo. En el original la oscuridad se concentra donde se juntan abajo, no a lo largo de toda la división. La prueba larga del lado de F2 reforzaba la línea y hacía más visible la separación artificial. La descarté y probé un acento corto del lado de F1, que se pierde antes de la uña. El cambio está confinado a 44 píxeles internos (x 914–918, y 355–365); no mueve la silueta ni la uña.
 
-[Original, contacto largo descartado, contacto corto y original superpuesto al 50 %](pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F1_F2_CONTACTO_COTEJO.jpg) · [Script](pruebas/pie/dedos/uniones-entre-dedos/scripts/estudio_contacto_f1_f2.py) · [Capa de prueba](PIE_F1_F2_CONTACTO_CAPA.png), origen (914, 344) encima de la primera capa tonal. El acento se lee mejor ampliado pero por sí solo no reduce el grosor aparente del segundo dedo a tamaño de salida. Se guarda como prueba, no se integra en la composición ni sube nota. **Siguiente:** reconstruir por separado la sombra propia de F2, más amplia y suave que el contacto, sin copiar el gradiente de F1; comprobar primero sin añadir el acento.
+[Original, contacto largo descartado, contacto corto y original superpuesto al 50 %](pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F1_F2_CONTACTO_COTEJO.jpg) · [Script](pruebas/pie/dedos/uniones-entre-dedos/scripts/estudio_contacto_f1_f2.py) · [Capa de prueba](pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F1_F2_CONTACTO_CAPA.png), origen (914, 344) encima de la primera capa tonal. El acento se lee mejor ampliado pero por sí solo no reduce el grosor aparente del segundo dedo a tamaño de salida. Se guarda como prueba, no se integra en la composición ni sube nota. **Siguiente:** reconstruir por separado la sombra propia de F2, más amplia y suave que el contacto, sin copiar el gradiente de F1; comprobar primero sin añadir el acento.
 
 ### Prueba anterior · luz y sombra del dedo gordo
 
 **F1 · ¿Grosor de forma o de luz?** En el dedo gordo del original, la cara iluminada gira hacia una media sombra; la oscuridad más concentrada queda cerca de la unión con el dedo vecino y el apoyo. La copia tenía una cara casi uniforme. Primero bloqueé luz, sombra propia y contacto en una copia. El primer suavizado dejaba una orla clara alrededor de la mancha; lo descarté. En su lugar dibujé una transición más ancha sobre la cara y un acento corto en la unión. No cambié la silueta, ni el trazo de la uña ni los dedos vecinos. La máscara solo modifica 274 píxeles internos; el montaje no cambia.
 
-[Original, antes, masas, gradiente y original al 50 % encima de la prueba](pruebas/pie/dedos/f1/imagenes/PIE_F1_VALORES_COTEJO.jpg) · [Capa tonal](PIE_F1_VALORES_CAPA.png) · [Script reproducible](pruebas/pie/dedos/f1/scripts/estudio_valores_f1.py). El original se usa solo en la hoja de cotejo, con escala uniforme y un pequeño ajuste de posición local alrededor de la uña. No se transfieren sus píxeles a la capa. Al ampliar, el lateral gana giro sin afinar el contorno. En la escena completa el efecto sigue siendo pequeño, así que **no se sube nota ni se toca el máster**. Capa de 32 × 31 px en (894, 339) sobre la copia del boceto.
+[Original, antes, masas, gradiente y original al 50 % encima de la prueba](pruebas/pie/dedos/f1/imagenes/PIE_F1_VALORES_COTEJO.jpg) · [Capa tonal](pruebas/pie/dedos/f1/imagenes/PIE_F1_VALORES_CAPA.png) · [Script reproducible](pruebas/pie/dedos/f1/scripts/estudio_valores_f1.py). El original se usa solo en la hoja de cotejo, con escala uniforme y un pequeño ajuste de posición local alrededor de la uña. No se transfieren sus píxeles a la capa. Al ampliar, el lateral gana giro sin afinar el contorno. En la escena completa el efecto sigue siendo pequeño, así que **no se sube nota ni se toca el máster**. Capa de 32 × 31 px en (894, 339) sobre la copia del boceto.
 
 **Siguiente comprobación:** separar el acento de contacto entre F1 y F2 de la sombra propia de F2; no repetir la misma curva de gradiente en todos los dedos. Validar en tres escalas y con superposición.
 
@@ -1963,7 +1965,7 @@ Se fijaron silueta, uña, correa y suela. El original presenta una transición d
 
 **F2 · La forma de la uña, no un óvalo más pequeño.** Amplié el segundo dedo a partir del gordo, identificable por los dos solapes visibles. En el mismo recorte con escala uniforme, ambos anchos proyectados de uña guardan una proporción parecida respecto a su dedo (alrededor de tres cuartos; estimación visual, no medición anatómica). La diferencia más clara es el perfil: la copia cerraba el contorno con un arco redondo parecido al de las otras uñas; en el original destaca un borde distal oblicuo y se pierde el límite hacia la falange. Redibujé ese canto y dejé solo un indicio tenue atrás para que la uña no desapareciera. El tamaño del dedo, su silueta y sus pliegues no se alteraron.
 
-[Antes, corrección aplicada y original a dos escalas](PIE_DEDOS_APLICADOS_COMPARATIVA.jpg). Cambian 181 píxeles, todos en el entorno de la uña. Se distingue al ampliar, pero no cambia la lectura de la escena. La corrección queda en la copia de boceto, sin subir nota ni modificar el máster. La [capa anterior](https://github.com/vsalesa/books/blob/bdc1a707a524a7060baf6d2ab4b63bee87dbdea4/escuela-agentes/dibujo/ejemplos/cuenco/PIE_DEDOS_CORRECCION_CAPA.png) reproduce el antes. **Siguiente:** examinar si el pliegue visible de F2 ayuda a leer la inflexión de la falange o si sobra alguno de los dos trazos de la copia. Sin sombras.
+[Antes, corrección aplicada y original a dos escalas](pruebas/pie/dedos/conjunto/imagenes/PIE_DEDOS_APLICADOS_COMPARATIVA.jpg). Cambian 181 píxeles, todos en el entorno de la uña. Se distingue al ampliar, pero no cambia la lectura de la escena. La corrección queda en la copia de boceto, sin subir nota ni modificar el máster. La [capa anterior](https://github.com/vsalesa/books/blob/bdc1a707a524a7060baf6d2ab4b63bee87dbdea4/escuela-agentes/dibujo/ejemplos/cuenco/PIE_DEDOS_CORRECCION_CAPA.png) reproduce el antes. **Siguiente:** examinar si el pliegue visible de F2 ayuda a leer la inflexión de la falange o si sobra alguno de los dos trazos de la copia. Sin sombras.
 
 ### Prueba anterior · arranque visible de la separación F5
 
@@ -2039,7 +2041,7 @@ Se fijaron silueta, uña, correa y suela. El original presenta una transición d
 | 4 | El desplazamiento es en diagonal, con remate ancho solo donde apoya. | Arranque y≈334→324; curvatura en dos tramos, no solo mayor grosor. |
 | 5 · pequeño | La cara exterior se prolonga y se pierde bajo el cuero; no es una cápsula cerrada. | Arranque y≈347→336 y giro exterior recuperado tras haberlo estrechado en exceso. |
 
-Son puntos de construcción del boceto de 1320 × 646, no medidas de la longitud anatómica oculta. La [copia del ensayo de ejes al centro](https://github.com/vsalesa/books/blob/018bbce0765cd3bd6c1eddfe383649961c74d1a1/escuela-agentes/dibujo/ejemplos/cuenco/PIE_DEDOS_APLICADOS_COMPARATIVA.jpg) muestra una diagonal más larga; todavía se leen demasiado como líneas y queda por corregir cómo se pierden sus extremos. No se pintaron sombras ni se tocó el máster o la puntuación. [Boceto](pruebas/pie/dedos/conjunto/imagenes/PIE_BOCETO_CINCO_DEDOS_COMPARATIVA.jpg) · [Capa](PIE_DEDOS_CORRECCION_CAPA.png) · [Script](aplicar_boceto_dedos.py). Para reproducir el panel anterior usar la [capa del ensayo de grosor](https://github.com/vsalesa/books/blob/8eb0c5888f13b22708c5d097d392ad50d9cefe91/escuela-agentes/dibujo/ejemplos/cuenco/PIE_DEDOS_CORRECCION_CAPA.png) como tercer argumento.
+Son puntos de construcción del boceto de 1320 × 646, no medidas de la longitud anatómica oculta. La [copia del ensayo de ejes al centro](https://github.com/vsalesa/books/blob/018bbce0765cd3bd6c1eddfe383649961c74d1a1/escuela-agentes/dibujo/ejemplos/cuenco/PIE_DEDOS_APLICADOS_COMPARATIVA.jpg) muestra una diagonal más larga; todavía se leen demasiado como líneas y queda por corregir cómo se pierden sus extremos. No se pintaron sombras ni se tocó el máster o la puntuación. [Boceto](pruebas/pie/dedos/conjunto/imagenes/PIE_BOCETO_CINCO_DEDOS_COMPARATIVA.jpg) · [Capa](pruebas/pie/dedos/conjunto/imagenes/PIE_DEDOS_CORRECCION_CAPA.png) · [Script](pruebas/pie/dedos/conjunto/scripts/aplicar_boceto_dedos.py). Para reproducir el panel anterior usar la [capa del ensayo de grosor](https://github.com/vsalesa/books/blob/8eb0c5888f13b22708c5d097d392ad50d9cefe91/escuela-agentes/dibujo/ejemplos/cuenco/PIE_DEDOS_CORRECCION_CAPA.png) como tercer argumento.
 
 ### Prueba anterior · grosor de las puntas
 
@@ -2059,7 +2061,7 @@ Son puntos de construcción del boceto de 1320 × 646, no medidas de la longitud
 
 **F3 · Separación sobre el segundo dedo.** El primer tramo del boceto caía a la izquierda del surco visible, acortando la lectura del segundo dedo. Rehice el arranque y el giro de la separación; conservé la punta y la uña, y recorté solo los extremos de los dos pliegues que habrían atravesado el borde nuevo. En cinco cortes de observación (y 335, 345, 355, 360 y 366 del marco de 1320 × 646), la línea anterior quedaba unos 6–11 px a la izquierda de las anclas manuales. La nueva cae dentro de 1 px de esas anclas de construcción; no es una medida de precisión artística, pues el valle original es ancho y difuso. El solape se lee mejor en la hoja a escala común; el montaje no cambia y no se revisan todavía sus sombras.
 
-[Hoja de cotejo en su versión actual](pruebas/pie/dedos/conjunto/imagenes/PIE_BOCETO_CINCO_DEDOS_COMPARATIVA.jpg) · [Trazos reproducibles](boceto_cinco_dedos.py). **Siguiente:** comprobar el contorno final y el encaje del cuarto dedo con el pequeño, sin desplazar su uña para compensar el borde.
+[Hoja de cotejo en su versión actual](pruebas/pie/dedos/conjunto/imagenes/PIE_BOCETO_CINCO_DEDOS_COMPARATIVA.jpg) · [Trazos reproducibles](pruebas/pie/dedos/conjunto/scripts/boceto_cinco_dedos.py). **Siguiente:** comprobar el contorno final y el encaje del cuarto dedo con el pequeño, sin desplazar su uña para compensar el borde.
 
 ### Base · boceto lineal de los cinco dedos
 
@@ -2085,7 +2087,7 @@ Son puntos de construcción del boceto de 1320 × 646, no medidas de la longitud
 
 **F7 · Cara y canto de la correa.** En el original, el tramo ancho tiene una cara principal de valor irregular y una caída más oscura hacia el canto. El candidato ensanchado parecía una banda casi plana. Sobre esa copia aclaré suavemente la cara y oscurecí la caída con dos transiciones sepia; no moví el contorno ni añadí vetas. Cambian 3.308 píxeles respecto al candidato ancho, dentro de la zona ensayada, y el alfa es idéntico. En el recorte mejora el volumen, pero la diferencia es pequeña en la escena entera y el cuero sigue demasiado liso. **Se guarda como candidato, sin integrar ni cambiar nota.** La pasada de textura deberá romper las marcas estiradas y dibujar vetas cortas, variables y orientadas al giro, no un rayado uniforme.
 
-[![Original, correa ancha y prueba de cara y canto](PIE_CORREA_PLANOS_COMPARATIVA.jpg)](PIE_CORREA_PLANOS_COMPARATIVA.jpg) · [Código de la prueba](prueba_planos_correa.py)
+[![Original, correa ancha y prueba de cara y canto](pruebas/pie/correas/conjunto/material-y-luz/imagenes/PIE_CORREA_PLANOS_COMPARATIVA.jpg)](pruebas/pie/correas/conjunto/material-y-luz/imagenes/PIE_CORREA_PLANOS_COMPARATIVA.jpg) · [Código de la prueba](pruebas/pie/correas/conjunto/material-y-luz/scripts/prueba_planos_correa.py)
 
 **Siguientes pruebas:** redibujar el contorno distal del dedo vecino; retomar vetas de la correa y canto de la suela por separado.
 
@@ -2093,70 +2095,70 @@ Son puntos de construcción del boceto de 1320 × 646, no medidas de la longitud
 
 **F7 · Ancho de la correa delantera en todo su recorrido.** Tanda adelantada a petición de Víctor. En cortes transversales aproximados, la diferencia no es uniforme: en la **cima** el original es solo algo más ancho; en el **giro** la cara visible se abre mucho más; en el **apoyo** el cuero mantiene casi todo su cuerpo en lugar de acabar en punta. Probé dar espacio al canto interior en la cima y al exterior en la caída, sin volver a alargar la punta. El primer intento estiraba las marcas y formaba un bulto; el segundo reparte el ancho a lo largo del arco. Cambian 6.301 píxeles visibles dentro del perímetro y el alfa exterior queda fijo. La anchura se distingue incluso en la escena entera; no obstante, las líneas se estiran y el encuentro con la plantilla sigue más estrecho que en el original. **Candidato sin integrar; F7 sigue en 1/4.**
 
-[![Original, montaje de control y prueba de ancho](PIE_CORREA_ANCHO_COMPARATIVA.jpg)](PIE_CORREA_ANCHO_COMPARATIVA.jpg) · [Código de la prueba](prueba_ancho_correa.py)
+[![Original, montaje de control y prueba de ancho](pruebas/pie/correas/conjunto/recorrido-y-forma/imagenes/PIE_CORREA_ANCHO_COMPARATIVA.jpg)](pruebas/pie/correas/conjunto/recorrido-y-forma/imagenes/PIE_CORREA_ANCHO_COMPARATIVA.jpg) · [Código de la prueba](pruebas/pie/correas/conjunto/recorrido-y-forma/scripts/prueba_ancho_correa.py)
 
 
 ### Prueba anterior · inserción de la correa
 
 **F7 · Inserción de la correa delantera en la plantilla.** En el original la correa acaba en una base ancha que se funde con la plantilla; en el montaje termina en punta, dejando una franja clara hasta el canto. Prolongué solo el extremo de la correa con su textura existente. La primera variante parecía una lengüeta; la segunda lo apoya sobre una base más plana y ancha. Cambiaron 669 píxeles visibles dentro del perímetro y ninguno sobre la costura, la suela ni los dedos. La unión se lee mejor ampliada, pero aún parece sobrepuesta y a escala de escena la diferencia es pequeña. **Prueba no integrada; F7 sigue en 1/4.** Para retomar, dibujar el pie de la tira y su solape sobre el cuero como un encuentro de dos planos, no prolongar más la punta.
 
-[![Original, montaje de control y prueba de inserción](PIE_CORREA_INSERCION_COMPARATIVA.jpg)](PIE_CORREA_INSERCION_COMPARATIVA.jpg) · [Código de la prueba](prueba_insercion_correa.py)
+[![Original, montaje de control y prueba de inserción](pruebas/pie/correas/conjunto/recorrido-y-forma/imagenes/PIE_CORREA_INSERCION_COMPARATIVA.jpg)](pruebas/pie/correas/conjunto/recorrido-y-forma/imagenes/PIE_CORREA_INSERCION_COMPARATIVA.jpg) · [Código de la prueba](pruebas/pie/correas/conjunto/recorrido-y-forma/scripts/prueba_insercion_correa.py)
 
 
 ### Prueba anterior · ancho del hombro
 
 **M1b · Ancho del hombro bajo la cuerda.** En el original, la subida iluminada ocupa una cara más ancha que en el candidato. Ensayé extenderla hacia la izquierda, manteniendo el eje, el giro y el valle del perfil previo. Cambiaron 4.654 píxeles visibles respecto a ese candidato, todos en el lado ensayado; no cambiaron cordel ni las demás capas. La cara gana anchura en recorte, pero el cambio apenas se lee a escala de escena y no hace más coherente el contacto con la cuerda. **Conservo como candidato el perfil anterior; no integro la variante ni cambio la nota.** La siguiente tanda de manta debe pasar a otra diferencia concreta: los grupos y longitudes de flecos, sin rehacer el pliegue.
 
-[![Original, candidato anterior y prueba de hombro más ancho](MANTA_HOMBRO_BAJO_CUERDA_COMPARATIVA.jpg)](MANTA_HOMBRO_BAJO_CUERDA_COMPARATIVA.jpg) · [Código de la prueba](prueba_hombro_bajo_cuerda.py)
+[![Original, candidato anterior y prueba de hombro más ancho](pruebas/manta/pliegue-bajo-cuerda/imagenes/MANTA_HOMBRO_BAJO_CUERDA_COMPARATIVA.jpg)](pruebas/manta/pliegue-bajo-cuerda/imagenes/MANTA_HOMBRO_BAJO_CUERDA_COMPARATIVA.jpg) · [Código de la prueba](pruebas/cuerda/recorrido-y-nudo/scripts/prueba_hombro_bajo_cuerda.py)
 
 
 ### Prueba anterior · contorno distal del dedo pequeño
 
 **F5 · Contorno distal del dedo pequeño.** Al comparar el recorte identificado por Víctor, la punta del montaje se lee más ancha y plana en relación con su altura. Estreché solo el extremo pintado, sobre todo por el lado que da a la tira, con el arranque y la separación del dedo vecino como anclas. No añadí sombra ni usé las máscaras antiguas. Cambiaron 876 píxeles visibles dentro del perímetro y el alfa exterior del pie sigue intacto. En detalle se ve una punta algo más estrecha, pero el giro hacia la plantilla sigue pareciendo un reborde rígido y el pie apenas cambia a escala de escena. **No se integra ni sube nota.** La siguiente prueba del pie debe aislar otra zona: el anclaje delantero de la tira sobre la plantilla, no volver a retocar esta misma punta sin un redibujo de base.
 
-[![Original, montaje de control y prueba del contorno del dedo pequeño](PIE_DEDO_PEQUENO_CONTORNO_COMPARATIVA.jpg)](PIE_DEDO_PEQUENO_CONTORNO_COMPARATIVA.jpg) · [Código de la prueba](prueba_contorno_f5.py)
+[![Original, montaje de control y prueba del contorno del dedo pequeño](pruebas/pie/dedos/f5/imagenes/PIE_DEDO_PEQUENO_CONTORNO_COMPARATIVA.jpg)](pruebas/pie/dedos/f5/imagenes/PIE_DEDO_PEQUENO_CONTORNO_COMPARATIVA.jpg) · [Código de la prueba](pruebas/pie/dedos/f5/scripts/prueba_contorno_f5.py)
 
 
 ### Prueba anterior · sección de tres valores
 
 **M1b · Sección de tres valores bajo la cuerda.** En el original, la cara iluminada del pliegue continúa al otro lado de la cuerda y cae hacia un valle oblicuo. Probé una sola sección curva para hombro, giro y valle a partir del montaje de control, en vez de sumar las dos veladuras previas. En la primera variante aparecía un destello en el tejido; la versión cotejada limita el claro donde la base ya era luminosa. Cambiaron 15.707 píxeles visibles dentro del perímetro y el cordel no se repintó. Las dos caras ya se distinguen en recorte y el giro empieza a leerse en la escena entera. El hombro todavía es más estrecho y menos natural que en el original; se guarda como **candidato sin integrar, 1/4**.
 
-[![Original, montaje, sección de tres valores y perfil de la prueba](MANTA_PERFIL_BAJO_CUERDA_COMPARATIVA.jpg)](MANTA_PERFIL_BAJO_CUERDA_COMPARATIVA.jpg) · [Código de la prueba](prueba_perfil_bajo_cuerda.py)
+[![Original, montaje, sección de tres valores y perfil de la prueba](pruebas/manta/pliegue-bajo-cuerda/imagenes/MANTA_PERFIL_BAJO_CUERDA_COMPARATIVA.jpg)](pruebas/manta/pliegue-bajo-cuerda/imagenes/MANTA_PERFIL_BAJO_CUERDA_COMPARATIVA.jpg) · [Código de la prueba](pruebas/cuerda/recorrido-y-nudo/scripts/prueba_perfil_bajo_cuerda.py)
 
 
 ### Prueba anterior · plano inferior del dedo pequeño
 
 **F5 · Plano inferior del dedo pequeño.** La referencia pierde luz al curvarse hacia la plantilla; el montaje conserva un reborde claro que parece un segundo contorno. Probé una caída de valor desde dentro del dedo, sin volver a oscurecer el cuero. La primera curva dejó una línea oscura; en la segunda la sombra llega de forma gradual al borde y reduce el halo inferior. Cambiaron 370 píxeles visibles dentro del perímetro y se mantuvieron la silueta, la uña, la costura y los demás dedos. Se aprecia ampliado, pero no corrige la punta redonda del montaje ni mejora el pie en la escena entera. **No se integra ni sube nota.** Para retomar F5, comparar primero ancho y altura de la punta en perfil, sin repetir la veladura.
 
-[![Original, montaje de control y prueba del plano inferior del dedo pequeño](PIE_DEDO_PEQUENO_PLANO_COMPARATIVA.jpg)](PIE_DEDO_PEQUENO_PLANO_COMPARATIVA.jpg) · [Código de la prueba](prueba_plano_f5.py)
+[![Original, montaje de control y prueba del plano inferior del dedo pequeño](pruebas/pie/dedos/f5/imagenes/PIE_DEDO_PEQUENO_PLANO_COMPARATIVA.jpg)](pruebas/pie/dedos/f5/imagenes/PIE_DEDO_PEQUENO_PLANO_COMPARATIVA.jpg) · [Código de la prueba](pruebas/pie/dedos/f5/scripts/prueba_plano_f5.py)
 
 
 ### Prueba anterior · luz del lomo de tela
 
 **M1b · Luz del lomo de tela bajo el cordel.** El original muestra un hombro ancho que se curva hacia el cuenco y reaparece debajo del cordel; en el montaje hay textura, pero no se reconoce ese giro. Probé una subida de valor progresiva sobre un eje curvo, sin añadir trama ni oscurecer otra vez el valle. Cambiaron 8.410 píxeles visibles dentro del perímetro y el cordel conservó su propia capa. En recorte se distingue mejor la zona iluminada; a escala de escena no recupera el relieve del original. **No se integra ni sube nota.** La luz y el valle ensayados por separado no bastan: antes de otra veladura, dibujar el perfil transversal con tres valores (hombro, giro, valle) y comprobar que el eje coincide a ambos lados de la cuerda.
 
-[![Original, montaje de control y prueba de luz del lomo](MANTA_LOMO_BAJO_CUERDA_COMPARATIVA.jpg)](MANTA_LOMO_BAJO_CUERDA_COMPARATIVA.jpg) · [Código de la prueba](prueba_lomo_bajo_cuerda.py)
+[![Original, montaje de control y prueba de luz del lomo](pruebas/manta/pliegue-bajo-cuerda/imagenes/MANTA_LOMO_BAJO_CUERDA_COMPARATIVA.jpg)](pruebas/manta/pliegue-bajo-cuerda/imagenes/MANTA_LOMO_BAJO_CUERDA_COMPARATIVA.jpg) · [Código de la prueba](pruebas/cuerda/recorrido-y-nudo/scripts/prueba_lomo_bajo_cuerda.py)
 
 
 ### Prueba anterior · apoyo del dedo pequeño
 
 **F5 · Apoyo del dedo pequeño en la plantilla.** En el original el dedo se apoya en una sombra corta pegada al borde; en el montaje acaba en un reborde claro y esa franja parece parte del propio dedo. Tracé el borde de nuevo sobre el recorte identificado por Víctor, sin cargar las máscaras antiguas. Probé una sombra corta solo en el cuero, sin alterar dedos, costura ni suela. Cambiaron 193 píxeles visibles dentro del perímetro. Se percibe la sombra en detalle, pero no elimina el reborde claro ni mejora la lectura del pie a tamaño de escena. **No se integra ni sube nota.** La diferencia que queda es la transición del plano inferior del dedo, no la intensidad de la sombra sobre el cuero.
 
-[![Original, montaje de control y prueba del apoyo del dedo pequeño](PIE_DEDO_PEQUENO_CONTACTO_COMPARATIVA.jpg)](PIE_DEDO_PEQUENO_CONTACTO_COMPARATIVA.jpg) · [Código de la prueba](prueba_contacto_f5.py)
+[![Original, montaje de control y prueba del apoyo del dedo pequeño](pruebas/pie/dedos/f5/imagenes/PIE_DEDO_PEQUENO_CONTACTO_COMPARATIVA.jpg)](pruebas/pie/dedos/f5/imagenes/PIE_DEDO_PEQUENO_CONTACTO_COMPARATIVA.jpg) · [Código de la prueba](pruebas/pie/dedos/f5/scripts/prueba_contacto_f5.py)
 
 
 ### Prueba anterior · valle bajo la cuerda
 
 **M1b · Valle de la manta bajo la cuerda.** En el original, a la derecha del lomo de tela, la depresión se estrecha al cruzar el cordel y se abre al otro lado; el montaje no conecta bien la sombra de ambas caras. En una copia apliqué solo una veladura asimétrica de ancho variable, siguiendo el eje del valle en lugar del arco del cordel. Cambiaron 7.426 píxeles visibles dentro del perímetro trazado; alfa, capas vecinas y cuerda intactos. Se lee mejor la caída en el recorte, pero aún parece una mancha sin el lomo que la justifica. La diferencia no basta en la escena entera. **No se integra ni sube nota.** La siguiente prueba de M1b debe partir de la colocación del lomo, no de seguir oscureciendo el valle.
 
-[![Original, montaje de control y prueba del valle](MANTA_VALLE_BAJO_CUERDA_COMPARATIVA.jpg)](MANTA_VALLE_BAJO_CUERDA_COMPARATIVA.jpg) · [Código de la prueba](prueba_valle_bajo_cuerda.py)
+[![Original, montaje de control y prueba del valle](pruebas/manta/pliegue-bajo-cuerda/imagenes/MANTA_VALLE_BAJO_CUERDA_COMPARATIVA.jpg)](pruebas/manta/pliegue-bajo-cuerda/imagenes/MANTA_VALLE_BAJO_CUERDA_COMPARATIVA.jpg) · [Código de la prueba](pruebas/manta/pliegue-bajo-cuerda/scripts/prueba_valle_bajo_cuerda.py)
 
 
 ### Prueba anterior · giro de la tira
 
 **F7 · Giro de la tira sobre el empeine.** El original conserva una banda ancha cuando la tira gira hacia la suela; en el montaje el giro se estrecha. Probé ensanchar solo el canto interior hasta 10 px, manteniendo fijo el opuesto y sin repintar dedos, suela ni piel fuera de la franja. Verifiqué 1.093 píxeles modificados, todos en el recorte de prueba. En el acercamiento se lee una banda más ancha, pero el giro se vuelve más abrupto y no aparece el quiebro de luz que separa las caras del cuero. A escala completa la diferencia es pequeña. **Prueba no integrada; F7 sigue en 1/4.** Si se retoma F7, fijar dónde acaba el plano superior y empieza el lateral antes de tocar la textura o volver a ensanchar.
 
-[![Original, montaje de control y prueba de la tira](PIE_TIRA_EMPEINE_COMPARATIVA.jpg)](PIE_TIRA_EMPEINE_COMPARATIVA.jpg) · [Código de la prueba](prueba_tira_empeine.py)
+[![Original, montaje de control y prueba de la tira](pruebas/pie/correas/conjunto/recorrido-y-forma/imagenes/PIE_TIRA_EMPEINE_COMPARATIVA.jpg)](pruebas/pie/correas/conjunto/recorrido-y-forma/imagenes/PIE_TIRA_EMPEINE_COMPARATIVA.jpg) · [Código de la prueba](pruebas/pie/correas/conjunto/recorrido-y-forma/scripts/prueba_tira_empeine.py)
 
 
 ### Prueba anterior · cresta de la manta
@@ -2178,7 +2180,7 @@ Son puntos de construcción del boceto de 1320 × 646, no medidas de la longitud
 
 [![Original y montaje: orientación del pie](pruebas/pie/conjunto/encaje/imagenes/PIE_ORIENTACION_COMPARATIVA.jpg)](pruebas/pie/conjunto/encaje/imagenes/PIE_ORIENTACION_COMPARATIVA.jpg)
 
-[Diagnóstico y siguiente prueba](PLAN_CINCO_DEDOS.md#orientacion-y-apoyo-f1) · [Código de la comparativa](pruebas/pie/conjunto/encaje/scripts/cotejar_orientacion_pie.py).
+[Diagnóstico y siguiente prueba](pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#orientacion-y-apoyo-f1) · [Código de la comparativa](pruebas/pie/conjunto/encaje/scripts/cotejar_orientacion_pie.py).
 
 ### Prueba anterior · dedo pequeño
 
@@ -2310,7 +2312,7 @@ Los horarios son inicios previstos, no trabajo continuo entre tandas ni garantí
 **Cierre de la serie (20:30–23:00 previstas).** Cinco frentes ensayados y una prueba final de gravilla. Los controles de forma y apoyo descartaron el encaje de dedos y la boca del cuenco; los de lectura de material descartaron planos de piedra, trama alta y cuerda. No hubo ascensos de nota ni cambios en el montaje. La prueba de gravilla queda como evidencia, no como mejora aprobada.
 
 
-**Aprendizaje externo:** [prueba de Resource2Skill y tutoriales de pintura](NOTA_PILOTO_RESOURCE2SKILL.md). Incluye técnicas cotejadas en fuentes de los pintores y la prueba local de la manta; sin extracción de vídeo.
+**Aprendizaje externo:** [prueba de Resource2Skill y tutoriales de pintura](documentacion/pruebas-tecnicas/NOTA_PILOTO_RESOURCE2SKILL.md). Incluye técnicas cotejadas en fuentes de los pintores y la prueba local de la manta; sin extracción de vídeo.
 
 ## Comparativos recientes y selecciones
 
@@ -2320,19 +2322,19 @@ Los horarios son inicios previstos, no trabajo continuo entre tandas ni garantí
 | R2a · cabos con volumen propio | [Original, control y A/B](pruebas/cuerda/cabos/imagenes/CUERDA_CABOS_VOLUMEN_COMPARATIVA.jpg) · [código](pruebas/cuerda/cabos/scripts/prueba_cabos_volumetricos.py) | B separa los cabos y baja la claridad local, pero no pasa por la regularidad de la forma. |
 | M1c · giro de la trama alta | [Original, control y A/B](pruebas/manta/trama-y-grano/imagenes/MANTA_TRAMA_ALTA_GIRO_COMPARATIVA.jpg) · [código](pruebas/manta/trama-y-grano/scripts/prueba_trama_alta_manta.py) | B sigue la pendiente; falta la irregularidad de los manojos de hilo. No se integra. |
 | C4c · labio y apoyo | [Original, control y A/B](pruebas/cuenco/boca-y-apoyo/imagenes/CUENCO_LABIO_APOYO_COMPARATIVA.jpg) · [código](pruebas/cuenco/boca-y-apoyo/scripts/prueba_labio_apoyo.py) | B baja el brillo del filo, pero la regularidad sigue dominando. No se integra. |
-| F1–F5 · encaje pintado | [Antes y A/B](pruebas/pie/dedos/conjunto/imagenes/DEDOS_ENCAJE_CUERO_COMPARATIVA.jpg) · [diagnóstico](PLAN_CINCO_DEDOS.md#encaje-pintado-sobre-el-cuero) | B sirve como ensayo de contacto; no se da por buena la forma a escala final. |
-| F1–F5 · geometría de apoyos | [Original, control y máscaras A/B](pruebas/pie/dedos/conjunto/imagenes/DEDOS_MAPA_APOYOS_COMPARATIVA.jpg) · [criterio de aceptación](PLAN_CINCO_DEDOS.md#mapa-de-apoyos-f1f5) | Usar B como primera guía de encaje y A como control. Todavía no es un cambio al pie pintado. |
+| F1–F5 · encaje pintado | [Antes y A/B](pruebas/pie/dedos/conjunto/imagenes/DEDOS_ENCAJE_CUERO_COMPARATIVA.jpg) · [diagnóstico](pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#encaje-pintado-sobre-el-cuero) | B sirve como ensayo de contacto; no se da por buena la forma a escala final. |
+| F1–F5 · geometría de apoyos | [Original, control y máscaras A/B](pruebas/pie/dedos/conjunto/imagenes/DEDOS_MAPA_APOYOS_COMPARATIVA.jpg) · [criterio de aceptación](pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#mapa-de-apoyos-f1f5) | Usar B como primera guía de encaje y A como control. Todavía no es un cambio al pie pintado. |
 | P2a · planos bajo la piedra delantera | [Original, control y A/B](pruebas/piedras-y-suelo/piedra-delantera/imagenes/PIEDRA_DELANTERA_PLANOS_COMPARATIVA.jpg) · [código](pruebas/piedras-y-suelo/caras-y-apoyo/scripts/prueba_planos_piedra.py) | B desplaza el claro hacia el hombro derecho, pero aplana la piedra. No se integra. |
 | P1b/P2a · luces de piedras | [Original, control y A/B](pruebas/piedras-y-suelo/caras-y-apoyo/imagenes/PIEDRAS_CLAROS_ORGANICOS_COMPARATIVA.jpg) · [código](pruebas/piedras-y-suelo/caras-y-apoyo/scripts/prueba_claros_piedras.py) | B reduce el casquete repetitivo, pero no acredita todavía los tres planos. No se integra. |
-| Conjunto · contraste global | [Original, control y A/B](pruebas/cuenco/montaje-y-tono/imagenes/CONTRASTE_GLOBAL_CUENCO_COMPARATIVA.jpg) · [mediciones](contraste.json) | A reduce el rango un 6,8 % y deja visibles los apoyos. B se descarta para esta pasada. |
-| C2a · canto | [Cuenco, original y A/B](CUENCO_CANTO_C2A_COMPARATIVA.jpg) · [diagnóstico](PLAN_CANTO_C2A.md) | Se descarta el doble filo inicial. A y B hacen visible la cara frontal; ninguna queda seleccionada para integrar mientras no pase el espesor. |
-| F1/F2/F5 · planos distales | [Original, control y A/B](pruebas/pie/dedos/conjunto/imagenes/DEDOS_PLANOS_DISTALES_COMPARATIVA.jpg) · [cotejo](PLAN_CINCO_DEDOS.md#segunda-lectura-planos-y-apoyo) | B prueba retracción, uña parcial y apoyo sin tocar el empeine; se descarta la integración por lectura plana y reborde nuevo. |
-| F1–F2 · unión de los dedos | [Dos perfiles conjuntos](DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg) · [geometría del surco](DEDO_GORDO_SURCO_GEOMETRIA_COMPARATIVA.jpg) · [anchuras de sombra](DEDO_GORDO_APOYO_LOCAL_COMPARATIVA.jpg) | Ninguna pasa en conjunto. B sirve para estudiar la retracción, no para el montaje. Se rota a otra parte. |
-| R2a · última prueba de cruces | [Original, control y A/B](pruebas/cuerda/trenzado/imagenes/CUERDA_R2A_TRENZADO_COMPARATIVA.jpg) · [código](prueba_trenzado_r2a.py) | B sirve como ensayo local; no pasa. La selección histórica del recorrido A y la nota no cambian. |
-| R2a/R2b · cuerda y nudo | [Cuerda y pie, A/B](CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg) · [ficha de evaluación](PLAN_CIERRE_CUERDA_Y_PIE.md) | A, preferida por Víctor como punto de partida. El nudo y el contraste aún no están aprobados. |
-| M2a · lomo delantero | [Original, control y variante](pruebas/manta/pliegues-y-volumen/imagenes/MANTA_M2A_MASAS_COMPARATIVA.jpg) · [método y dictamen](NOTA_PILOTO_RESOURCE2SKILL.md#prueba-m2a-lomo-delantero-de-la-manta) | B se conserva como ensayo; la caída no corresponde del todo. |
-| M1c/C3b/C4b · materiales | [Lana y madera](MANTA_Y_CUENCO_MATERIA_SEPIA_COMPARATIVA.jpg) · [extremos y grano](MANTA_PUNTAS_GRANO_COMPARATIVA.jpg) | Preservar la franja baja de manta. La veta interrumpida y la trama alta son ensayos; no se adoptan como acabado. |
-| IC · color | [Original, neutro y sepia](CUENCO_SEPIA_COMPARATIVA.jpg) · [montaje editable](CUENCO_MONTAJE_SEPIA.ora) | Sepia claro seleccionado como base cromática; **3/4**, sin que ello apruebe los demás detalles. |
+| Conjunto · contraste global | [Original, control y A/B](pruebas/cuenco/montaje-y-tono/imagenes/CONTRASTE_GLOBAL_CUENCO_COMPARATIVA.jpg) · [mediciones](documentacion/datos/contraste.json) | A reduce el rango un 6,8 % y deja visibles los apoyos. B se descarta para esta pasada. |
+| C2a · canto | [Cuenco, original y A/B](pruebas/cuerda/recorrido-y-nudo/imagenes/CUENCO_CANTO_C2A_COMPARATIVA.jpg) · [diagnóstico](pruebas/cuerda/recorrido-y-nudo/revision/PLAN_CANTO_C2A.md) | Se descarta el doble filo inicial. A y B hacen visible la cara frontal; ninguna queda seleccionada para integrar mientras no pase el espesor. |
+| F1/F2/F5 · planos distales | [Original, control y A/B](pruebas/pie/dedos/conjunto/imagenes/DEDOS_PLANOS_DISTALES_COMPARATIVA.jpg) · [cotejo](pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#segunda-lectura-planos-y-apoyo) | B prueba retracción, uña parcial y apoyo sin tocar el empeine; se descarta la integración por lectura plana y reborde nuevo. |
+| F1–F2 · unión de los dedos | [Dos perfiles conjuntos](pruebas/pie/dedos/uniones-entre-dedos/imagenes/DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg) · [geometría del surco](pruebas/pie/dedos/f1/imagenes/DEDO_GORDO_SURCO_GEOMETRIA_COMPARATIVA.jpg) · [anchuras de sombra](pruebas/pie/dedos/f1/imagenes/DEDO_GORDO_APOYO_LOCAL_COMPARATIVA.jpg) | Ninguna pasa en conjunto. B sirve para estudiar la retracción, no para el montaje. Se rota a otra parte. |
+| R2a · última prueba de cruces | [Original, control y A/B](pruebas/cuerda/trenzado/imagenes/CUERDA_R2A_TRENZADO_COMPARATIVA.jpg) · [código](pruebas/composicion/estudio-global/scripts/prueba_trenzado_r2a.py) | B sirve como ensayo local; no pasa. La selección histórica del recorrido A y la nota no cambian. |
+| R2a/R2b · cuerda y nudo | [Cuerda y pie, A/B](pruebas/cuerda/recorrido-y-nudo/imagenes/CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg) · [ficha de evaluación](pruebas/cuerda/recorrido-y-nudo/revision/PLAN_CIERRE_CUERDA_Y_PIE.md) | A, preferida por Víctor como punto de partida. El nudo y el contraste aún no están aprobados. |
+| M2a · lomo delantero | [Original, control y variante](pruebas/manta/pliegues-y-volumen/imagenes/MANTA_M2A_MASAS_COMPARATIVA.jpg) · [método y dictamen](documentacion/pruebas-tecnicas/NOTA_PILOTO_RESOURCE2SKILL.md#prueba-m2a-lomo-delantero-de-la-manta) | B se conserva como ensayo; la caída no corresponde del todo. |
+| M1c/C3b/C4b · materiales | [Lana y madera](pruebas/manta/pliegues-y-volumen/imagenes/MANTA_Y_CUENCO_MATERIA_SEPIA_COMPARATIVA.jpg) · [extremos y grano](pruebas/manta/trama-y-grano/imagenes/MANTA_PUNTAS_GRANO_COMPARATIVA.jpg) | Preservar la franja baja de manta. La veta interrumpida y la trama alta son ensayos; no se adoptan como acabado. |
+| IC · color | [Original, neutro y sepia](pruebas/cuenco/montaje-y-tono/imagenes/CUENCO_SEPIA_COMPARATIVA.jpg) · [montaje editable](montajes/CUENCO_MONTAJE_SEPIA.ora) | Sepia claro seleccionado como base cromática; **3/4**, sin que ello apruebe los demás detalles. |
 
 En las fichas de abajo, «comparativa» señala la mejor evidencia disponible, no necesariamente una prueba dedicada. «Sin selección» significa que no hay una variante promovida; un resultado parcial no se marca como terminado.
 
@@ -2341,73 +2343,73 @@ En las fichas de abajo, «comparativa» señala la mejor evidencia disponible, n
 
 | ID | Detalle | Nota | Estado | Qué falta o qué conservar | Comparativa y selección |
 |---|---|---:|---|---|---|
-| C1a | Disco: silueta y elipse | 2/4 | [observado](PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Aplanar el arco del fondo y comprobar la elipse contra el canto. | [Comparativa](MAPA_MICROESCENA_COMPARADO.jpg). Solo observado; no hay una elipse nueva que conservar. |
-| C1b | Disco: anillos y veta superior | 1/4 | [observado](PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Separar anillos rotos de veta que cruza el plano; no usar la veta del costado. | [Comparativa](MAPA_MICROESCENA_COMPARADO.jpg). La veta del cuerpo no se adopta para la cara superior; falta un ensayo propio. |
-| C1c | Disco: muescas del borde | 1/4 | [observado](PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Marcar solo las roturas visibles y su efecto sobre la luz del filo. | [Comparativa](MAPA_MICROESCENA_COMPARADO.jpg). Sin selección; las roturas se estudian como cortes de luz, no como rayado repetido. |
-| C2a | Canto: espesor y cara frontal | 2/4 | [ensayado sin promoción](PLAN_CANTO_C2A.md) · [A/B](CUENCO_CANTO_C2A_COMPARATIVA.jpg) | Ajustar el espesor visible sin dibujar otro filo ni tocar la cuerda. | [Comparativa](CUENCO_CANTO_C2A_COMPARATIVA.jpg). El primer borde doble queda descartado. A y B son controles; ninguna pasa aún en espesor. |
-| C2b | Sombra de la cuerda en el cuello | 2/4 | [ensayado](PLAN_CIERRE_CUERDA_Y_PIE.md) | Oscuridad corta en contacto; no envolver todo el cuello. | [Comparativa](CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg). El recorrido bajo el canto sirve de base; la sombra de la vuelta todavía no queda aprobada. |
-| C3a | Hombro izquierdo: forma y sombra | 2/4 | [ensayado](PLAN_CUENCO_SOMBRA_APOYO.md) | Oscurecer la cara lateral con transición, sin cubrir la madera. | [Comparativa](CUENCO_SOMBRA_APOYO_COMPARATIVA.jpg). Conservar la separación entre sombra de la madera y contacto. Ensayo, no integración. |
-| C3b | Veta izquierda: dirección y grano | 2/4 | [ensayado](PLAN_MATERIA_CUENCO_Y_MANTA.md) | Quitar periodicidad, introducir bifurcaciones y cambios de grosor. | [Comparativa](MANTA_Y_CUENCO_MATERIA_SEPIA_COMPARATIVA.jpg). La veta curva interrumpida es la candidata; la primera, demasiado brillante, se descartó. |
-| C4a | Hombro derecho: claro y giro | 2/4 | [ensayado](PLAN_CUENCO_SOMBRA_APOYO.md) | Que se lean la parte alta y el lateral sin un parche plano. | [Comparativa](CUENCO_SOMBRA_APOYO_COMPARATIVA.jpg). La masa del claro todavía no gira como la referencia; sin selección final. |
-| C4b | Veta derecha y arañazos | 2/4 | [ensayado](PLAN_MATERIA_CUENCO_Y_MANTA.md) | Que la dirección siga la cara, con pocas roturas de desgaste. | [Comparativa](MANTA_Y_CUENCO_MATERIA_SEPIA_COMPARATIVA.jpg). La trama de madera se distingue de la lana; falta variar las interrupciones del costado. |
-| C4c | Boca volcada: perfil y apoyo | 1/4 | [ensayado](PLAN_CUENCO_SOMBRA_APOYO.md) | Reconstruir la curva y el asentamiento; conservar huecos, no dibujar un borde negro continuo. | [Comparativa](CUENCO_SOMBRA_APOYO_COMPARATIVA.jpg). La sombra corta da apoyo, pero no corrige la curva geométrica de la boca. [Último ensayo de labio y apoyos](pruebas/cuenco/boca-y-apoyo/imagenes/CUENCO_LABIO_APOYO_COMPARATIVA.jpg): falta reconstruir el perfil y las interrupciones del borde. |
+| C1a | Disco: silueta y elipse | 2/4 | [observado](documentacion/PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Aplanar el arco del fondo y comprobar la elipse contra el canto. | [Comparativa](pruebas/composicion/estudio-global/imagenes/MAPA_MICROESCENA_COMPARADO.jpg). Solo observado; no hay una elipse nueva que conservar. |
+| C1b | Disco: anillos y veta superior | 1/4 | [observado](documentacion/PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Separar anillos rotos de veta que cruza el plano; no usar la veta del costado. | [Comparativa](pruebas/composicion/estudio-global/imagenes/MAPA_MICROESCENA_COMPARADO.jpg). La veta del cuerpo no se adopta para la cara superior; falta un ensayo propio. |
+| C1c | Disco: muescas del borde | 1/4 | [observado](documentacion/PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Marcar solo las roturas visibles y su efecto sobre la luz del filo. | [Comparativa](pruebas/composicion/estudio-global/imagenes/MAPA_MICROESCENA_COMPARADO.jpg). Sin selección; las roturas se estudian como cortes de luz, no como rayado repetido. |
+| C2a | Canto: espesor y cara frontal | 2/4 | [ensayado sin promoción](pruebas/cuerda/recorrido-y-nudo/revision/PLAN_CANTO_C2A.md) · [A/B](pruebas/cuerda/recorrido-y-nudo/imagenes/CUENCO_CANTO_C2A_COMPARATIVA.jpg) | Ajustar el espesor visible sin dibujar otro filo ni tocar la cuerda. | [Comparativa](pruebas/cuerda/recorrido-y-nudo/imagenes/CUENCO_CANTO_C2A_COMPARATIVA.jpg). El primer borde doble queda descartado. A y B son controles; ninguna pasa aún en espesor. |
+| C2b | Sombra de la cuerda en el cuello | 2/4 | [ensayado](pruebas/cuerda/recorrido-y-nudo/revision/PLAN_CIERRE_CUERDA_Y_PIE.md) | Oscuridad corta en contacto; no envolver todo el cuello. | [Comparativa](pruebas/cuerda/recorrido-y-nudo/imagenes/CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg). El recorrido bajo el canto sirve de base; la sombra de la vuelta todavía no queda aprobada. |
+| C3a | Hombro izquierdo: forma y sombra | 2/4 | [ensayado](pruebas/cuenco/montaje-y-tono/revision/PLAN_CUENCO_SOMBRA_APOYO.md) | Oscurecer la cara lateral con transición, sin cubrir la madera. | [Comparativa](pruebas/cuenco/montaje-y-tono/imagenes/CUENCO_SOMBRA_APOYO_COMPARATIVA.jpg). Conservar la separación entre sombra de la madera y contacto. Ensayo, no integración. |
+| C3b | Veta izquierda: dirección y grano | 2/4 | [ensayado](pruebas/manta/pliegues-y-volumen/revision/PLAN_MATERIA_CUENCO_Y_MANTA.md) | Quitar periodicidad, introducir bifurcaciones y cambios de grosor. | [Comparativa](pruebas/manta/pliegues-y-volumen/imagenes/MANTA_Y_CUENCO_MATERIA_SEPIA_COMPARATIVA.jpg). La veta curva interrumpida es la candidata; la primera, demasiado brillante, se descartó. |
+| C4a | Hombro derecho: claro y giro | 2/4 | [ensayado](pruebas/cuenco/montaje-y-tono/revision/PLAN_CUENCO_SOMBRA_APOYO.md) | Que se lean la parte alta y el lateral sin un parche plano. | [Comparativa](pruebas/cuenco/montaje-y-tono/imagenes/CUENCO_SOMBRA_APOYO_COMPARATIVA.jpg). La masa del claro todavía no gira como la referencia; sin selección final. |
+| C4b | Veta derecha y arañazos | 2/4 | [ensayado](pruebas/manta/pliegues-y-volumen/revision/PLAN_MATERIA_CUENCO_Y_MANTA.md) | Que la dirección siga la cara, con pocas roturas de desgaste. | [Comparativa](pruebas/manta/pliegues-y-volumen/imagenes/MANTA_Y_CUENCO_MATERIA_SEPIA_COMPARATIVA.jpg). La trama de madera se distingue de la lana; falta variar las interrupciones del costado. |
+| C4c | Boca volcada: perfil y apoyo | 1/4 | [ensayado](pruebas/cuenco/montaje-y-tono/revision/PLAN_CUENCO_SOMBRA_APOYO.md) | Reconstruir la curva y el asentamiento; conservar huecos, no dibujar un borde negro continuo. | [Comparativa](pruebas/cuenco/montaje-y-tono/imagenes/CUENCO_SOMBRA_APOYO_COMPARATIVA.jpg). La sombra corta da apoyo, pero no corrige la curva geométrica de la boca. [Último ensayo de labio y apoyos](pruebas/cuenco/boca-y-apoyo/imagenes/CUENCO_LABIO_APOYO_COMPARATIVA.jpg): falta reconstruir el perfil y las interrupciones del borde. |
 
 ## Cuerda
 
 | ID | Detalle | Nota | Estado | Qué falta o qué conservar | Comparativa y selección |
 |---|---|---:|---|---|---|
-| R1a | Tramo que baja del cuenco | 2/4 | [observado](PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Separar suspensión y contacto sin repartir la sombra por igual. | [Comparativa](MAPA_MICROESCENA_COMPARADO.jpg). Recorrido actual como control; falta distinguir mejor tramo suspendido y apoyado. |
-| R1b | Lazada apoyada y torsión | 2/4 | [ensayado](PLAN_PLIEGUE_BAJO_CUERDA.md) | Revisar el cruce con el lomo de la manta y la tensión del arco. | [Comparativa](MANTA_PLIEGUE_BAJO_CUERDA_COMPARATIVA.jpg). Mantener la cuerda fija para estudiar el paño; no confundirlo con aprobación de la lazada. |
-| R1c | Punta abierta y fibras | 2/4 | [observado](PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Separar pocas hebras, con finales a distinta altura y apoyos. | [Comparativa](pruebas/cuerda/recorrido-y-nudo/imagenes/CORDEL_ESTUDIO.jpg). Conservar la lectura de las tres hebras como guía; la apertura final se revisa en conjunto. |
-| R2a | Vuelta alrededor del cuello | 2/4 | [ensayado](PLAN_CIERRE_CUERDA_Y_PIE.md) | Mantener el recorrido de A; la cuerda debe desaparecer detrás. | [Comparativa](CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg). A fue elegida como punto de partida por el recorrido, no como aprobación del nudo. [Ensayo de cruces](pruebas/cuerda/trenzado/imagenes/CUERDA_R2A_TRENZADO_COMPARATIVA.jpg) y [dos cabos con volumen](pruebas/cuerda/cabos/imagenes/CUERDA_CABOS_VOLUMEN_COMPARATIVA.jpg): 2/4, sin integración. |
-| R2b | Remate del nudo | 1/4 | [ensayado](PLAN_CIERRE_CUERDA_Y_PIE.md) | Compactar el cruce, asegurar continuidad e impedir que parezca pegado. | [Comparativa](CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg). El cruce ya es visible, pero se sigue viendo abultado; sin aprobado. |
+| R1a | Tramo que baja del cuenco | 2/4 | [observado](documentacion/PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Separar suspensión y contacto sin repartir la sombra por igual. | [Comparativa](pruebas/composicion/estudio-global/imagenes/MAPA_MICROESCENA_COMPARADO.jpg). Recorrido actual como control; falta distinguir mejor tramo suspendido y apoyado. |
+| R1b | Lazada apoyada y torsión | 2/4 | [ensayado](pruebas/manta/pliegue-bajo-cuerda/revision/PLAN_PLIEGUE_BAJO_CUERDA.md) | Revisar el cruce con el lomo de la manta y la tensión del arco. | [Comparativa](pruebas/manta/pliegue-bajo-cuerda/imagenes/MANTA_PLIEGUE_BAJO_CUERDA_COMPARATIVA.jpg). Mantener la cuerda fija para estudiar el paño; no confundirlo con aprobación de la lazada. |
+| R1c | Punta abierta y fibras | 2/4 | [observado](documentacion/PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Separar pocas hebras, con finales a distinta altura y apoyos. | [Comparativa](pruebas/cuerda/recorrido-y-nudo/imagenes/CORDEL_ESTUDIO.jpg). Conservar la lectura de las tres hebras como guía; la apertura final se revisa en conjunto. |
+| R2a | Vuelta alrededor del cuello | 2/4 | [ensayado](pruebas/cuerda/recorrido-y-nudo/revision/PLAN_CIERRE_CUERDA_Y_PIE.md) | Mantener el recorrido de A; la cuerda debe desaparecer detrás. | [Comparativa](pruebas/cuerda/recorrido-y-nudo/imagenes/CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg). A fue elegida como punto de partida por el recorrido, no como aprobación del nudo. [Ensayo de cruces](pruebas/cuerda/trenzado/imagenes/CUERDA_R2A_TRENZADO_COMPARATIVA.jpg) y [dos cabos con volumen](pruebas/cuerda/cabos/imagenes/CUERDA_CABOS_VOLUMEN_COMPARATIVA.jpg): 2/4, sin integración. |
+| R2b | Remate del nudo | 1/4 | [ensayado](pruebas/cuerda/recorrido-y-nudo/revision/PLAN_CIERRE_CUERDA_Y_PIE.md) | Compactar el cruce, asegurar continuidad e impedir que parezca pegado. | [Comparativa](pruebas/cuerda/recorrido-y-nudo/imagenes/CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg). El cruce ya es visible, pero se sigue viendo abultado; sin aprobado. |
 
 ## Manta
 
 | ID | Detalle | Nota | Estado | Qué falta o qué conservar | Comparativa y selección |
 |---|---|---:|---|---|---|
-| M1a | Perfil alto y sucesión de puntas | 1/4 | [ensayado](PLAN_MANTA_PUNTAS_Y_GRANO.md) | Rehacer hombros desiguales; la punta sola no reproduce la cadena. | [Comparativa](MANTA_PUNTAS_GRANO_COMPARATIVA.jpg). La punta se conserva como estudio artístico. No equivale al perfil original de crestas encadenadas. [Candidato de silueta](pruebas/manta/puntas-y-perfil/imagenes/MANTA_CRESTA_PERFIL_COMPARATIVA.jpg): punta más baja y hombro continuo; faltan planos y pliegues. |
-| M1b | Pliegue bajo la cuerda | 1/4 | [ensayado](PLAN_PLIEGUE_BAJO_CUERDA.md) | Dar continuidad y estrechar el giro; verificar los dos lados de la cuerda. | [Comparativa](MANTA_PLIEGUE_BAJO_CUERDA_COMPARATIVA.jpg). Continuidad bajo la cuerda ensayada; falta estrechar el giro y marcar la caída. [Prueba del valle estrechado](MANTA_VALLE_BAJO_CUERDA_COMPARATIVA.jpg): la veladura sola no devuelve todo el relieve. [Prueba del lomo iluminado](MANTA_LOMO_BAJO_CUERDA_COMPARATIVA.jpg): el claro aislado tampoco basta a escala de escena. [Sección de tres valores](MANTA_PERFIL_BAJO_CUERDA_COMPARATIVA.jpg): el giro se lee mejor, pero aún falta ensanchar el hombro. [Variante de hombro ancho](MANTA_HOMBRO_BAJO_CUERDA_COMPARATIVA.jpg): no reemplaza el candidato anterior. |
-| M1c | Trama alta: giro y grano | 2/4 | [ensayado](PLAN_MATERIA_CUENCO_Y_MANTA.md) | Separar hilo y pelo fino; girar y comprimir los cruces con cada cara. | [Comparativa](MANTA_Y_CUENCO_MATERIA_SEPIA_COMPARATIVA.jpg). La prueba anterior conserva la zona baja. [Último ensayo de trama alta](pruebas/manta/trama-y-grano/imagenes/MANTA_TRAMA_ALTA_GIRO_COMPARATIVA.jpg): giro visible, fibras todavía demasiado uniformes. |
-| M2a | Lomo delantero y valle | 2/4 | [ensayado](PLAN_PLIEGUES_CENTRO.md) | Bajar el brillo sin perder el volumen; conservar la textura baja. | [Comparativa](MANTA_PLIEGUES_CENTRO_COMPARATIVA.jpg). Conservar la lectura del relieve como prueba. [Masas antes que trama](pruebas/manta/pliegues-y-volumen/imagenes/MANTA_M2A_MASAS_COMPARATIVA.jpg): el valle gana definición, pero sin cambio de nota. |
-| M2b | Flecos: raíces en el tejido | 1/4 | [ensayado](PLAN_FLECOS_MANTA.md) | Que algunos hilos del tejido continúen dentro del mechón. | [Comparativa](MANTA_FLECOS_DETALLE_COMPARATIVA.jpg). Se distinguen los cruces, pero no se adoptan: las raíces aún no nacen de la trama. |
-| M2c | Flecos: longitud, trenza y contacto | 2/4 | [ensayado](PLAN_FLECOS_MANTA.md) | Romper la separación uniforme entre grupos y cortar las sombras. | [Comparativa](MANTA_FLECOS_DETALLE_COMPARATIVA.jpg). Hebras largas y sombra cerca de la raíz, no puntas ennegrecidas; solo ensayo. |
-| M3a | Compresión y trama bajo la suela | 2/4 | [ensayado](PLAN_TRAMA_SUELA.md) | Separar aplastamiento, sombra corta e hilos apretados; no un rayado añadido. | [Comparativa](MANTA_TRAMA_SUELA_COMPARATIVA.jpg). El patrón irregular rompe la repetición, pero parece fibra suelta. Falta entrelazado. |
-| M3b | Borde derecho y contacto con el suelo | 1/4 | [observado](PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Cambiar perfil y apoyo antes del grano de esta cara. | [Comparativa](MANTA_FORMA_Y_APOYO_COMPARATIVA.jpg). El primer perfil ayuda; falta que el tejido y la sombra expliquen el mismo giro. |
+| M1a | Perfil alto y sucesión de puntas | 1/4 | [ensayado](pruebas/manta/trama-y-grano/revision/PLAN_MANTA_PUNTAS_Y_GRANO.md) | Rehacer hombros desiguales; la punta sola no reproduce la cadena. | [Comparativa](pruebas/manta/trama-y-grano/imagenes/MANTA_PUNTAS_GRANO_COMPARATIVA.jpg). La punta se conserva como estudio artístico. No equivale al perfil original de crestas encadenadas. [Candidato de silueta](pruebas/manta/puntas-y-perfil/imagenes/MANTA_CRESTA_PERFIL_COMPARATIVA.jpg): punta más baja y hombro continuo; faltan planos y pliegues. |
+| M1b | Pliegue bajo la cuerda | 1/4 | [ensayado](pruebas/manta/pliegue-bajo-cuerda/revision/PLAN_PLIEGUE_BAJO_CUERDA.md) | Dar continuidad y estrechar el giro; verificar los dos lados de la cuerda. | [Comparativa](pruebas/manta/pliegue-bajo-cuerda/imagenes/MANTA_PLIEGUE_BAJO_CUERDA_COMPARATIVA.jpg). Continuidad bajo la cuerda ensayada; falta estrechar el giro y marcar la caída. [Prueba del valle estrechado](pruebas/manta/pliegue-bajo-cuerda/imagenes/MANTA_VALLE_BAJO_CUERDA_COMPARATIVA.jpg): la veladura sola no devuelve todo el relieve. [Prueba del lomo iluminado](pruebas/manta/pliegue-bajo-cuerda/imagenes/MANTA_LOMO_BAJO_CUERDA_COMPARATIVA.jpg): el claro aislado tampoco basta a escala de escena. [Sección de tres valores](pruebas/manta/pliegue-bajo-cuerda/imagenes/MANTA_PERFIL_BAJO_CUERDA_COMPARATIVA.jpg): el giro se lee mejor, pero aún falta ensanchar el hombro. [Variante de hombro ancho](pruebas/manta/pliegue-bajo-cuerda/imagenes/MANTA_HOMBRO_BAJO_CUERDA_COMPARATIVA.jpg): no reemplaza el candidato anterior. |
+| M1c | Trama alta: giro y grano | 2/4 | [ensayado](pruebas/manta/pliegues-y-volumen/revision/PLAN_MATERIA_CUENCO_Y_MANTA.md) | Separar hilo y pelo fino; girar y comprimir los cruces con cada cara. | [Comparativa](pruebas/manta/pliegues-y-volumen/imagenes/MANTA_Y_CUENCO_MATERIA_SEPIA_COMPARATIVA.jpg). La prueba anterior conserva la zona baja. [Último ensayo de trama alta](pruebas/manta/trama-y-grano/imagenes/MANTA_TRAMA_ALTA_GIRO_COMPARATIVA.jpg): giro visible, fibras todavía demasiado uniformes. |
+| M2a | Lomo delantero y valle | 2/4 | [ensayado](pruebas/manta/pliegues-y-volumen/revision/PLAN_PLIEGUES_CENTRO.md) | Bajar el brillo sin perder el volumen; conservar la textura baja. | [Comparativa](pruebas/manta/pliegues-y-volumen/imagenes/MANTA_PLIEGUES_CENTRO_COMPARATIVA.jpg). Conservar la lectura del relieve como prueba. [Masas antes que trama](pruebas/manta/pliegues-y-volumen/imagenes/MANTA_M2A_MASAS_COMPARATIVA.jpg): el valle gana definición, pero sin cambio de nota. |
+| M2b | Flecos: raíces en el tejido | 1/4 | [ensayado](pruebas/manta/flecos/revision/PLAN_FLECOS_MANTA.md) | Que algunos hilos del tejido continúen dentro del mechón. | [Comparativa](pruebas/manta/flecos/imagenes/MANTA_FLECOS_DETALLE_COMPARATIVA.jpg). Se distinguen los cruces, pero no se adoptan: las raíces aún no nacen de la trama. |
+| M2c | Flecos: longitud, trenza y contacto | 2/4 | [ensayado](pruebas/manta/flecos/revision/PLAN_FLECOS_MANTA.md) | Romper la separación uniforme entre grupos y cortar las sombras. | [Comparativa](pruebas/manta/flecos/imagenes/MANTA_FLECOS_DETALLE_COMPARATIVA.jpg). Hebras largas y sombra cerca de la raíz, no puntas ennegrecidas; solo ensayo. |
+| M3a | Compresión y trama bajo la suela | 2/4 | [ensayado](pruebas/pie/suela/canto-y-capas/revision/PLAN_TRAMA_SUELA.md) | Separar aplastamiento, sombra corta e hilos apretados; no un rayado añadido. | [Comparativa](pruebas/pie/suela/canto-y-capas/imagenes/MANTA_TRAMA_SUELA_COMPARATIVA.jpg). El patrón irregular rompe la repetición, pero parece fibra suelta. Falta entrelazado. |
+| M3b | Borde derecho y contacto con el suelo | 1/4 | [observado](documentacion/PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Cambiar perfil y apoyo antes del grano de esta cara. | [Comparativa](pruebas/manta/puntas-y-perfil/imagenes/MANTA_FORMA_Y_APOYO_COMPARATIVA.jpg). El primer perfil ayuda; falta que el tejido y la sombra expliquen el mismo giro. |
 
 ## Piedras y camino
 
 | ID | Detalle | Nota | Estado | Qué falta o qué conservar | Comparativa y selección |
 |---|---|---:|---|---|---|
-| P1a | Piedra trasera: forma y apoyo | 2/4 | [ensayo base](CASO_CUENCO.md) | Conservar la inclinación, aplanar el apoyo sin hacer un óvalo. | [Comparativa](PIEDRA_POSTERIOR_ETAPAS.jpg). Hay una solución en el montaje de trabajo, no cierre: se comprobará de nuevo el apoyo. |
-| P1b | Piedra trasera: caras y rugosidad | 2/4 | [ensayo base](CASO_CUENCO.md) | Hacer que cada claro marque un plano distinto; evitar brillos repetidos y reunir poros en grupos. | [Comparativa](CUENCO_PIEDRA_POSTERIOR_COMPARATIVA.jpg). Rugosidad parcial; comprobar que no se repitan las marcas en la cara clara.  [Nueva prueba](pruebas/piedras-y-suelo/caras-y-apoyo/imagenes/PIEDRAS_CLAROS_ORGANICOS_COMPARATIVA.jpg): Mantener el claro ancho y roto, no volver al brillo regular. |
-| P2a | Piedra delantera: perfil y luz ramificada | 2/4 | [ensayo base](CASO_CUENCO.md) | Leer el giro con claros progresivos de ancho, borde y separación desiguales, sin punta ni rayas blancas. | [Comparativa](PIEDRA_LUZ_RAMIFICADA_COMPARATIVA.jpg). La luz ramificada se conserva como pista de trabajo, no como copia fiel de las caras. [Nueva reconstrucción de planos](pruebas/piedras-y-suelo/piedra-delantera/imagenes/PIEDRA_DELANTERA_PLANOS_COMPARATIVA.jpg): 2/4, no pasa a escala de escena.  [Nueva prueba](pruebas/piedras-y-suelo/caras-y-apoyo/imagenes/PIEDRAS_CLAROS_ORGANICOS_COMPARATIVA.jpg): Las ramas apenas separan los planos; sin promoción. |
-| P2b | Piedra delantera: poros y contacto | 2/4 | [ensayo base](CASO_CUENCO.md) | Separar rugosidad de sombra y corte del apoyo. | [Comparativa](PIEDRA_GRANO_COMPARATIVA.jpg). Separar grano mineral y sombra. La textura del ensayo todavía no basta. |
-| PG1 | Gravilla: tamaños, grupos y huecos | 1/4 | [ensayo base](CASO_CUENCO.md) | Pasar primero por medianas y huecos; después por partículas menores. | [Comparativa](PEDREGAL_COMPARATIVA.jpg). [Último ensayo por grupos](pruebas/piedras-y-suelo/gravilla/imagenes/GRAVILLA_CARAS_APOYO_COMPARATIVA.jpg). Falta continuidad tonal entre grupos sin borrar los huecos. |
-| PG2 | Gravilla: polvo, perspectiva y apoyo | 1/4 | [observado](PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Sombra corta por debajo de cada grupo; suavizar hacia el fondo. | [Comparativa](PEDREGAL_COMPARATIVA.jpg). [Último ensayo de cara y apoyo](pruebas/piedras-y-suelo/gravilla/imagenes/GRAVILLA_CARAS_APOYO_COMPARATIVA.jpg). Sombras cortas visibles en recorte; queda aislado del resto del suelo. |
+| P1a | Piedra trasera: forma y apoyo | 2/4 | [ensayo base](documentacion/CASO_CUENCO.md) | Conservar la inclinación, aplanar el apoyo sin hacer un óvalo. | [Comparativa](pruebas/piedras-y-suelo/piedra-trasera/imagenes/PIEDRA_POSTERIOR_ETAPAS.jpg). Hay una solución en el montaje de trabajo, no cierre: se comprobará de nuevo el apoyo. |
+| P1b | Piedra trasera: caras y rugosidad | 2/4 | [ensayo base](documentacion/CASO_CUENCO.md) | Hacer que cada claro marque un plano distinto; evitar brillos repetidos y reunir poros en grupos. | [Comparativa](pruebas/piedras-y-suelo/piedra-trasera/imagenes/CUENCO_PIEDRA_POSTERIOR_COMPARATIVA.jpg). Rugosidad parcial; comprobar que no se repitan las marcas en la cara clara.  [Nueva prueba](pruebas/piedras-y-suelo/caras-y-apoyo/imagenes/PIEDRAS_CLAROS_ORGANICOS_COMPARATIVA.jpg): Mantener el claro ancho y roto, no volver al brillo regular. |
+| P2a | Piedra delantera: perfil y luz ramificada | 2/4 | [ensayo base](documentacion/CASO_CUENCO.md) | Leer el giro con claros progresivos de ancho, borde y separación desiguales, sin punta ni rayas blancas. | [Comparativa](pruebas/piedras-y-suelo/piedra-delantera/imagenes/PIEDRA_LUZ_RAMIFICADA_COMPARATIVA.jpg). La luz ramificada se conserva como pista de trabajo, no como copia fiel de las caras. [Nueva reconstrucción de planos](pruebas/piedras-y-suelo/piedra-delantera/imagenes/PIEDRA_DELANTERA_PLANOS_COMPARATIVA.jpg): 2/4, no pasa a escala de escena.  [Nueva prueba](pruebas/piedras-y-suelo/caras-y-apoyo/imagenes/PIEDRAS_CLAROS_ORGANICOS_COMPARATIVA.jpg): Las ramas apenas separan los planos; sin promoción. |
+| P2b | Piedra delantera: poros y contacto | 2/4 | [ensayo base](documentacion/CASO_CUENCO.md) | Separar rugosidad de sombra y corte del apoyo. | [Comparativa](pruebas/piedras-y-suelo/caras-y-apoyo/imagenes/PIEDRA_GRANO_COMPARATIVA.jpg). Separar grano mineral y sombra. La textura del ensayo todavía no basta. |
+| PG1 | Gravilla: tamaños, grupos y huecos | 1/4 | [ensayo base](documentacion/CASO_CUENCO.md) | Pasar primero por medianas y huecos; después por partículas menores. | [Comparativa](pruebas/piedras-y-suelo/gravilla/imagenes/PEDREGAL_COMPARATIVA.jpg). [Último ensayo por grupos](pruebas/piedras-y-suelo/gravilla/imagenes/GRAVILLA_CARAS_APOYO_COMPARATIVA.jpg). Falta continuidad tonal entre grupos sin borrar los huecos. |
+| PG2 | Gravilla: polvo, perspectiva y apoyo | 1/4 | [observado](documentacion/PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Sombra corta por debajo de cada grupo; suavizar hacia el fondo. | [Comparativa](pruebas/piedras-y-suelo/gravilla/imagenes/PEDREGAL_COMPARATIVA.jpg). [Último ensayo de cara y apoyo](pruebas/piedras-y-suelo/gravilla/imagenes/GRAVILLA_CARAS_APOYO_COMPARATIVA.jpg). Sombras cortas visibles en recorte; queda aislado del resto del suelo. |
 
 ## Pie y sandalia
 
 | ID | Detalle | Nota | Estado | Qué falta o qué conservar | Comparativa y selección |
 |---|---|---:|---|---|---|
-| F1 | Dedo gordo: forma, unión, uña | 1/4 | [orientación cotejada](PLAN_CINCO_DEDOS.md#orientacion-y-apoyo-f1) | Delimitar silueta y apoyo antes del modelado tonal. | [Original y montaje](pruebas/pie/conjunto/encaje/imagenes/PIE_ORIENTACION_COMPARATIVA.jpg). El extremo candidato aún no tiene contorno ni apoyo propios verificables en el montaje; los mapas anteriores no validan F1. |
-| F2 | Segundo dedo: punta, unión, uña | 1/4 | [ensayado en pareja](DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg) | Ajustar el plano distal y fundir el giro hacia el tercer dedo sin un borde duro. | [Comparativa](DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg). Sin promoción. La diferencia de altura no se sostiene sin resolver la unión con el tercero.  [Nueva prueba](pruebas/pie/dedos/conjunto/imagenes/DEDOS_PLANOS_DISTALES_COMPARATIVA.jpg): El plano más corto sigue sin integrarse con F3. |
-| F3 | Tercer dedo: eje, pliegue, uña | 1/4 | [ensayado](PLAN_CINCO_DEDOS.md) | Conservar el eje oblicuo y dar a la uña un borde parcial y blando. | [Comparativa](CINCO_DEDOS_COMPARATIVA.jpg). Uña y eje más distinguibles en el recorte, sin aprobación del acabado. |
-| F4 | Cuarto dedo: proporción, unión, uña | 1/4 | [ensayado](PLAN_CINCO_DEDOS.md) | Acortar y estrechar frente al tercero sin ennegrecer el contacto. | [Comparativa](CINCO_DEDOS_COMPARATIVA.jpg). Sin variante aceptada; la parte anterior sigue lisa y poco diferenciada del tercero. |
-| F5 | Dedo pequeño: visibilidad y apoyo | 1/4 | [ensayado](PLAN_CINCO_DEDOS.md) | Separarlo del vecino con un contacto pequeño y una uña discreta. | [Comparativa](CINCO_DEDOS_COMPARATIVA.jpg). No se distingue bien del vecino. La prueba no cambia el punto de partida.  [Nueva prueba](pruebas/pie/dedos/conjunto/imagenes/DEDOS_PLANOS_DISTALES_COMPARATIVA.jpg): La uña discreta no arregla por sí sola el solape. [Ensayo F5 corregido](pruebas/pie/dedos/f5/imagenes/DEDO_GORDO_FORMA_APOYO_COMPARATIVA.jpg): sigue sin asentarse bien. [Prueba de contacto F5](PIE_DEDO_PEQUENO_CONTACTO_COMPARATIVA.jpg): el reborde claro sigue presente. [Prueba del plano inferior](PIE_DEDO_PEQUENO_PLANO_COMPARATIVA.jpg): el reborde pierde presencia en recorte; la forma de la punta sigue pendiente. [Prueba del contorno distal](PIE_DEDO_PEQUENO_CONTORNO_COMPARATIVA.jpg): el estrechamiento aislado no cambia la lectura de la escena. |
-| F6 | Empeine: piel y textura fina | 2/4 | [ensayado](PLAN_CIERRE_CUERDA_Y_PIE.md) | Quitar el rayado sin aplanar la piel ni extender la sombra del pie. | [Comparativa](CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg). Se atenúa el rayado sin sombrear todo el empeine. El granulado se revisará en su escala. |
-| F7 | Tiras: arco, cruce, costura y cuero | 1/4 | [observado](PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Corregir recorrido y anchos antes del desgaste. | [Comparativa](pruebas/pie/correas/conjunto/recorrido-y-forma/imagenes/TIRAS_DIMENSION_COMPARATIVA.jpg). Pruebas de proporciones registradas; no hay un cruce y una costura aceptados en conjunto. [Prueba del ancho en el giro](PIE_TIRA_EMPEINE_COMPARATIVA.jpg): el canto cambia, pero no recupera los planos del cuero. [Inserción delantera](PIE_CORREA_INSERCION_COMPARATIVA.jpg): base más plana pero el solape aún parece sobrepuesto. [Ancho en el recorrido](PIE_CORREA_ANCHO_COMPARATIVA.jpg): candidato de forma, pendiente de recuperar planos y vetas. [Cara y canto en sepia](PIE_CORREA_PLANOS_COMPARATIVA.jpg): el volumen mejora en recorte; vetas aún pendientes. |
-| F8 | Suela: perfil, canto, costura y apoyo | 1/4 | [observado](PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Separar los planos y comprobar que apoyan antes de marcar costura. | [Comparativa](pruebas/pie/correas/conjunto/recorrido-y-forma/imagenes/PIE_SANDALIA_ESTUDIO.jpg). Hay un canto de trabajo. [Prueba de contacto](pruebas/pie/suela/apoyo/imagenes/PIE_SUELA_CONTACTO_COMPARATIVA.jpg): el apoyo apenas cambia a escala final; separar planos antes de insistir con el sombreado. |
-| F9 | Talón: forma y hueco | 1/4 | [observado](PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Distinguir el giro del talón de la forma de la correa. | [Comparativa](CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg). No hay una corrección independiente del talón aceptada. |
-| F10 | Lazo del tobillo | 1/4 | [observado](PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Aclarar solapes y largos desiguales sin duplicar curvas. | [Comparativa](pruebas/pie/correas/conjunto/recorrido-y-forma/imagenes/TIRAS_COMPARATIVA.jpg). Solo observación de referencia y controles de cuero; el lazo aún no tiene selección. |
-| F11 | Tobillo y pierna: sombra y borde alto | 2/4 | [ensayado](PLAN_CIERRE_CUERDA_Y_PIE.md) | Mantener sombra leve de volumen sin oscurecer toda la pierna. | [Comparativa](PIERNA_SOMBRA_COMPARATIVA.jpg). Se conserva el criterio de sombra leve y continua, no una sombra extendida a toda la piel. |
+| F1 | Dedo gordo: forma, unión, uña | 1/4 | [orientación cotejada](pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#orientacion-y-apoyo-f1) | Delimitar silueta y apoyo antes del modelado tonal. | [Original y montaje](pruebas/pie/conjunto/encaje/imagenes/PIE_ORIENTACION_COMPARATIVA.jpg). El extremo candidato aún no tiene contorno ni apoyo propios verificables en el montaje; los mapas anteriores no validan F1. |
+| F2 | Segundo dedo: punta, unión, uña | 1/4 | [ensayado en pareja](pruebas/pie/dedos/uniones-entre-dedos/imagenes/DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg) | Ajustar el plano distal y fundir el giro hacia el tercer dedo sin un borde duro. | [Comparativa](pruebas/pie/dedos/uniones-entre-dedos/imagenes/DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg). Sin promoción. La diferencia de altura no se sostiene sin resolver la unión con el tercero.  [Nueva prueba](pruebas/pie/dedos/conjunto/imagenes/DEDOS_PLANOS_DISTALES_COMPARATIVA.jpg): El plano más corto sigue sin integrarse con F3. |
+| F3 | Tercer dedo: eje, pliegue, uña | 1/4 | [ensayado](pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md) | Conservar el eje oblicuo y dar a la uña un borde parcial y blando. | [Comparativa](pruebas/pie/dedos/conjunto/imagenes/CINCO_DEDOS_COMPARATIVA.jpg). Uña y eje más distinguibles en el recorte, sin aprobación del acabado. |
+| F4 | Cuarto dedo: proporción, unión, uña | 1/4 | [ensayado](pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md) | Acortar y estrechar frente al tercero sin ennegrecer el contacto. | [Comparativa](pruebas/pie/dedos/conjunto/imagenes/CINCO_DEDOS_COMPARATIVA.jpg). Sin variante aceptada; la parte anterior sigue lisa y poco diferenciada del tercero. |
+| F5 | Dedo pequeño: visibilidad y apoyo | 1/4 | [ensayado](pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md) | Separarlo del vecino con un contacto pequeño y una uña discreta. | [Comparativa](pruebas/pie/dedos/conjunto/imagenes/CINCO_DEDOS_COMPARATIVA.jpg). No se distingue bien del vecino. La prueba no cambia el punto de partida.  [Nueva prueba](pruebas/pie/dedos/conjunto/imagenes/DEDOS_PLANOS_DISTALES_COMPARATIVA.jpg): La uña discreta no arregla por sí sola el solape. [Ensayo F5 corregido](pruebas/pie/dedos/f5/imagenes/DEDO_GORDO_FORMA_APOYO_COMPARATIVA.jpg): sigue sin asentarse bien. [Prueba de contacto F5](pruebas/pie/dedos/f5/imagenes/PIE_DEDO_PEQUENO_CONTACTO_COMPARATIVA.jpg): el reborde claro sigue presente. [Prueba del plano inferior](pruebas/pie/dedos/f5/imagenes/PIE_DEDO_PEQUENO_PLANO_COMPARATIVA.jpg): el reborde pierde presencia en recorte; la forma de la punta sigue pendiente. [Prueba del contorno distal](pruebas/pie/dedos/f5/imagenes/PIE_DEDO_PEQUENO_CONTORNO_COMPARATIVA.jpg): el estrechamiento aislado no cambia la lectura de la escena. |
+| F6 | Empeine: piel y textura fina | 2/4 | [ensayado](pruebas/cuerda/recorrido-y-nudo/revision/PLAN_CIERRE_CUERDA_Y_PIE.md) | Quitar el rayado sin aplanar la piel ni extender la sombra del pie. | [Comparativa](pruebas/cuerda/recorrido-y-nudo/imagenes/CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg). Se atenúa el rayado sin sombrear todo el empeine. El granulado se revisará en su escala. |
+| F7 | Tiras: arco, cruce, costura y cuero | 1/4 | [observado](documentacion/PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Corregir recorrido y anchos antes del desgaste. | [Comparativa](pruebas/pie/correas/conjunto/recorrido-y-forma/imagenes/TIRAS_DIMENSION_COMPARATIVA.jpg). Pruebas de proporciones registradas; no hay un cruce y una costura aceptados en conjunto. [Prueba del ancho en el giro](pruebas/pie/correas/conjunto/recorrido-y-forma/imagenes/PIE_TIRA_EMPEINE_COMPARATIVA.jpg): el canto cambia, pero no recupera los planos del cuero. [Inserción delantera](pruebas/pie/correas/conjunto/recorrido-y-forma/imagenes/PIE_CORREA_INSERCION_COMPARATIVA.jpg): base más plana pero el solape aún parece sobrepuesto. [Ancho en el recorrido](pruebas/pie/correas/conjunto/recorrido-y-forma/imagenes/PIE_CORREA_ANCHO_COMPARATIVA.jpg): candidato de forma, pendiente de recuperar planos y vetas. [Cara y canto en sepia](pruebas/pie/correas/conjunto/material-y-luz/imagenes/PIE_CORREA_PLANOS_COMPARATIVA.jpg): el volumen mejora en recorte; vetas aún pendientes. |
+| F8 | Suela: perfil, canto, costura y apoyo | 1/4 | [observado](documentacion/PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Separar los planos y comprobar que apoyan antes de marcar costura. | [Comparativa](pruebas/pie/correas/conjunto/recorrido-y-forma/imagenes/PIE_SANDALIA_ESTUDIO.jpg). Hay un canto de trabajo. [Prueba de contacto](pruebas/pie/suela/apoyo/imagenes/PIE_SUELA_CONTACTO_COMPARATIVA.jpg): el apoyo apenas cambia a escala final; separar planos antes de insistir con el sombreado. |
+| F9 | Talón: forma y hueco | 1/4 | [observado](documentacion/PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Distinguir el giro del talón de la forma de la correa. | [Comparativa](pruebas/cuerda/recorrido-y-nudo/imagenes/CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg). No hay una corrección independiente del talón aceptada. |
+| F10 | Lazo del tobillo | 1/4 | [observado](documentacion/PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Aclarar solapes y largos desiguales sin duplicar curvas. | [Comparativa](pruebas/pie/correas/conjunto/recorrido-y-forma/imagenes/TIRAS_COMPARATIVA.jpg). Solo observación de referencia y controles de cuero; el lazo aún no tiene selección. |
+| F11 | Tobillo y pierna: sombra y borde alto | 2/4 | [ensayado](pruebas/cuerda/recorrido-y-nudo/revision/PLAN_CIERRE_CUERDA_Y_PIE.md) | Mantener sombra leve de volumen sin oscurecer toda la pierna. | [Comparativa](pruebas/pie/conjunto/encaje/imagenes/PIERNA_SOMBRA_COMPARATIVA.jpg). Se conserva el criterio de sombra leve y continua, no una sombra extendida a toda la piel. |
 
 ## Conjunto
 
 | ID | Detalle | Nota | Estado | Qué falta o qué conservar | Comparativa y selección |
 |---|---|---:|---|---|---|
-| IC | Sepia claro: temperatura y valores | 3/4 | [verificado](PLAN_SEPIA_CUENCO.md) | Conservar el tono del papel y los valores a medida que cambien las capas. | [Comparativa](CUENCO_SEPIA_COMPARATIVA.jpg). El sepia claro es la base seleccionada: conserva prácticamente los valores; 3/4. |
-| IV | Reensamblaje: continuidad y lectura a escala final | — | [pendiente](PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Comparar el montaje final, no una colección de recortes independientes. | [Comparativa](MAPA_MICROESCENA_COMPARADO.jpg). Mapa de revisión, no montaje final. El reensamblaje sigue sin nota. |
+| IC | Sepia claro: temperatura y valores | 3/4 | [verificado](pruebas/cuenco/montaje-y-tono/revision/PLAN_SEPIA_CUENCO.md) | Conservar el tono del papel y los valores a medida que cambien las capas. | [Comparativa](pruebas/cuenco/montaje-y-tono/imagenes/CUENCO_SEPIA_COMPARATIVA.jpg). El sepia claro es la base seleccionada: conserva prácticamente los valores; 3/4. |
+| IV | Reensamblaje: continuidad y lectura a escala final | — | [pendiente](documentacion/PLAN_DESPIECE_MINUCIOSO_CUENCO.md) | Comparar el montaje final, no una colección de recortes independientes. | [Comparativa](pruebas/composicion/estudio-global/imagenes/MAPA_MICROESCENA_COMPARADO.jpg). Mapa de revisión, no montaje final. El reensamblaje sigue sin nota. |
 
 ## Desglose de pruebas, decisiones y comparativas
 
@@ -2422,12 +2424,12 @@ El detalle está dentro del tablero. Los estudios se pueden desplegar por zona; 
 
 **Dictamen:** B reduce el brillo, pero el filo que queda y el perfil todavía son demasiado regulares en el recorte, y a escala de escena no pasa el umbral. C4c permanece en **1/4**. Resulta más útil reconstruir las interrupciones de la silueta y los puntos de contacto que repetir el oscurecimiento. [Código](pruebas/cuenco/boca-y-apoyo/scripts/prueba_labio_apoyo.py).
 
-[![Comparativa: Cuenco: disco, canto, hombros, veta y boca](CUENCO_CANTO_C2A_COMPARATIVA.jpg)](CUENCO_CANTO_C2A_COMPARATIVA.jpg)
+[![Comparativa: Cuenco: disco, canto, hombros, veta y boca](pruebas/cuerda/recorrido-y-nudo/imagenes/CUENCO_CANTO_C2A_COMPARATIVA.jpg)](pruebas/cuerda/recorrido-y-nudo/imagenes/CUENCO_CANTO_C2A_COMPARATIVA.jpg)
 
-- **Disco: silueta, anillos y muescas.** [Recortes C1](MAPA_MICROESCENA_COMPARADO.jpg). Comparar cara alta del disco, canto, anillos interrumpidos y muescas. Los tres están observados: no se completa con la veta del costado ni se asigna una variante.
+- **Disco: silueta, anillos y muescas.** [Recortes C1](pruebas/composicion/estudio-global/imagenes/MAPA_MICROESCENA_COMPARADO.jpg). Comparar cara alta del disco, canto, anillos interrumpidos y muescas. Los tres están observados: no se completa con la veta del costado ni se asigna una variante.
 - **Canto: comparación A/B.** La primera máscara creó un filo doble y se descartó. A reforzó el canto; B dejó una transición más suave. Proteger la cuerda hizo que el cambio quedara en la madera. A cambia 3.650 píxeles y B 3.556 en el recorte, sin alterar el alfa. El espesor todavía no se acredita: C2a queda en 2/4.
-- **Hombros y boca.** [Sombra propia y apoyo separados](CUENCO_SOMBRA_APOYO_COMPARATIVA.jpg). La sombra del cuerpo se observa sin el nuevo contacto, luego con él. El borde inferior gana peso, pero la forma sigue lisa y regular; no se oscurece toda la boca para taparlo.
-- **Veta.** [Lana y madera, A/B](MANTA_Y_CUENCO_MATERIA_SEPIA_COMPARATIVA.jpg). Se descartó la veta inicial brillante y alineada. Los tramos oblicuos interrumpidos son candidatos; falta dar un giro distinto a cada hombro. No se integra.
+- **Hombros y boca.** [Sombra propia y apoyo separados](pruebas/cuenco/montaje-y-tono/imagenes/CUENCO_SOMBRA_APOYO_COMPARATIVA.jpg). La sombra del cuerpo se observa sin el nuevo contacto, luego con él. El borde inferior gana peso, pero la forma sigue lisa y regular; no se oscurece toda la boca para taparlo.
+- **Veta.** [Lana y madera, A/B](pruebas/manta/pliegues-y-volumen/imagenes/MANTA_Y_CUENCO_MATERIA_SEPIA_COMPARATIVA.jpg). Se descartó la veta inicial brillante y alineada. Los tramos oblicuos interrumpidos son candidatos; falta dar un giro distinto a cada hombro. No se integra.
 
 </details>
 
@@ -2447,10 +2449,10 @@ El detalle está dentro del tablero. Los estudios se pueden desplegar por zona; 
 **Dictamen:** B tiene mejor separación que A en el recorte, pero no se aprecia la torsión de los cabos a escala de escena. Ambas quedan como pruebas; R2a sigue en **2/4** y R2b no se reevalúa. Para volver a la cuerda, dibujar primero cada cabo como un volumen individual y después resolver el solape, no limitarse a una trama sobre un cilindro. La siguiente tanda cambia de frente al contraste global.
 
 
-[![Comparativa: Cuerda: caída, lazada, cabos y nudo](CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg)](CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg)
+[![Comparativa: Cuerda: caída, lazada, cabos y nudo](pruebas/cuerda/recorrido-y-nudo/imagenes/CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg)](pruebas/cuerda/recorrido-y-nudo/imagenes/CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg)
 
 - **Recorrido bajo el disco.** Se conserva A como referencia del recorrido: pasa por debajo del cuello en vez de cruzar su cara superior. La prueba de nudo añadió un cruce en la entrada; no queda aprobado porque todavía se ve voluminoso.
-- **Vuelta en el paño y extremos.** [Cordel aislado](pruebas/cuerda/recorrido-y-nudo/imagenes/CORDEL_ESTUDIO.jpg) · [Lomo cruzado](MANTA_PLIEGUE_BAJO_CUERDA_COMPARATIVA.jpg). El arco fijado sirve para observar dónde flota y dónde se apoya; falta resolver la apertura de las hebras y su escala en la escena.
+- **Vuelta en el paño y extremos.** [Cordel aislado](pruebas/cuerda/recorrido-y-nudo/imagenes/CORDEL_ESTUDIO.jpg) · [Lomo cruzado](pruebas/manta/pliegue-bajo-cuerda/imagenes/MANTA_PLIEGUE_BAJO_CUERDA_COMPARATIVA.jpg). El arco fijado sirve para observar dónde flota y dónde se apoya; falta resolver la apertura de las hebras y su escala en la escena.
 - **Cruces en dos sentidos.** Siguiente prueba R2a: separar dos direcciones y alternar qué cabo pasa por encima. Mantener fijo recorrido y grosor. La cuerda debe perder el aspecto de rayado y dejar de verse demasiado clara. No sustituir el volumen con una rejilla.
 
 </details>
@@ -2469,12 +2471,12 @@ El detalle está dentro del tablero. Los estudios se pueden desplegar por zona; 
 ![Comparativa local y lectura a tamaño reducido](pruebas/manta/pliegues-y-volumen/imagenes/MANTA_M2A_MASAS_COMPARATIVA.jpg)
 
 
-[![Comparativa: Manta: perfil, valles, trama, flecos y suela](MANTA_PLIEGUE_BAJO_CUERDA_COMPARATIVA.jpg)](MANTA_PLIEGUE_BAJO_CUERDA_COMPARATIVA.jpg)
+[![Comparativa: Manta: perfil, valles, trama, flecos y suela](pruebas/manta/pliegue-bajo-cuerda/imagenes/MANTA_PLIEGUE_BAJO_CUERDA_COMPARATIVA.jpg)](pruebas/manta/pliegue-bajo-cuerda/imagenes/MANTA_PLIEGUE_BAJO_CUERDA_COMPARATIVA.jpg)
 
-- **Perfil de crestas y gradiente.** [Puntas y grano](MANTA_PUNTAS_GRANO_COMPARATIVA.jpg) · [Transiciones de 12 y 34 px](MANTA_PENDIENTE_GRADIENTE_COMPARATIVA.jpg). A igual salto tonal, B de 34 px alarga la lectura de la ladera en recorte. No se da por corregida la silueta ni por probada una altura distinta al reducir.
+- **Perfil de crestas y gradiente.** [Puntas y grano](pruebas/manta/trama-y-grano/imagenes/MANTA_PUNTAS_GRANO_COMPARATIVA.jpg) · [Transiciones de 12 y 34 px](pruebas/manta/pliegues-y-volumen/imagenes/MANTA_PENDIENTE_GRADIENTE_COMPARATIVA.jpg). A igual salto tonal, B de 34 px alarga la lectura de la ladera en recorte. No se da por corregida la silueta ni por probada una altura distinta al reducir.
 - **Pliegue de la lazada.** Primero se veía una mancha aislada. El segundo ensayo alarga el lomo detrás de la cuerda, sin moverla. Se conserva como prueba artística; la caída y la anchura todavía no coinciden.
-- **Trama alta, baja y suela.** [Alta](MANTA_Y_CUENCO_MATERIA_SEPIA_COMPARATIVA.jpg) · [Bajo la suela](MANTA_TRAMA_SUELA_COMPARATIVA.jpg) · [Perfil y apoyo](MANTA_FORMA_Y_APOYO_COMPARATIVA.jpg). La franja baja se preservó. Debajo de la suela se rompió la repetición pero aún parecen fibras sueltas; no se marca como tejido resuelto. Primero perfil y peso, luego entrelazado.
-- **Flecos.** [Longitud, raíces y sombras](MANTA_FLECOS_DETALLE_COMPARATIVA.jpg). Se descartó ennegrecer las puntas; el contacto se concentra en la raíz. Los mechones son más largos y se cruzan, pero la unión con la trama todavía parece añadida.
+- **Trama alta, baja y suela.** [Alta](pruebas/manta/pliegues-y-volumen/imagenes/MANTA_Y_CUENCO_MATERIA_SEPIA_COMPARATIVA.jpg) · [Bajo la suela](pruebas/pie/suela/canto-y-capas/imagenes/MANTA_TRAMA_SUELA_COMPARATIVA.jpg) · [Perfil y apoyo](pruebas/manta/puntas-y-perfil/imagenes/MANTA_FORMA_Y_APOYO_COMPARATIVA.jpg). La franja baja se preservó. Debajo de la suela se rompió la repetición pero aún parecen fibras sueltas; no se marca como tejido resuelto. Primero perfil y peso, luego entrelazado.
+- **Flecos.** [Longitud, raíces y sombras](pruebas/manta/flecos/imagenes/MANTA_FLECOS_DETALLE_COMPARATIVA.jpg). Se descartó ennegrecer las puntas; el contacto se concentra en la raíz. Los mechones son más largos y se cruzan, pero la unión con la trama todavía parece añadida.
 
 </details>
 
@@ -2495,11 +2497,11 @@ El detalle está dentro del tablero. Los estudios se pueden desplegar por zona; 
 **Dictamen:** B reduce el brillo repetitivo al ampliar, con menos diferencia a escala de escena. En la delantera, la luz aún parece una banda en lugar de separar planos; no se integra. Se conservan 2/4 en P1b y P2a. Si se retoma, construir primero la transición entre caras a partir de sus bordes observados y aplicar la rugosidad después, no intentar arreglar un plano con más granos claros.
 
 
-[![Comparativa: Piedras y camino: caras, rugosidad, polvo y apoyos](PIEDRA_POSTERIOR_ETAPAS.jpg)](PIEDRA_POSTERIOR_ETAPAS.jpg)
+[![Comparativa: Piedras y camino: caras, rugosidad, polvo y apoyos](pruebas/piedras-y-suelo/piedra-trasera/imagenes/PIEDRA_POSTERIOR_ETAPAS.jpg)](pruebas/piedras-y-suelo/piedra-trasera/imagenes/PIEDRA_POSTERIOR_ETAPAS.jpg)
 
-- **Piedra trasera.** [Comparación de la piedra trasera](CUENCO_PIEDRA_POSTERIOR_COMPARATIVA.jpg). Pasadas separadas de perfil, cara alta y apoyo. Se conserva la prueba en la base de trabajo, pero los planos y el peso aún requieren revisión.
-- **Piedra delantera.** [Luz ramificada](PIEDRA_LUZ_RAMIFICADA_COMPARATIVA.jpg) · [Grano](PIEDRA_GRANO_COMPARATIVA.jpg). Los claros separan caras sin líneas. La rama hacia la izquierda sirve de guía, no de diagnóstico aprobado; siguen importando la forma poco puntiaguda y el contacto corto.
-- **Gravilla, polvo y escala.** [Primer pedregal](PEDREGAL_COMPARATIVA.jpg). En el original, piedras grandes aisladas sobre un suelo continuo de partículas y pequeños huecos. A prueba grupos sobre un lecho leve de polvo; B conserva centros y tamaños e incorpora caras y sombras cortas de apoyo. Cambiaron 6.888 píxeles en A y 9.148 en B; el alfa de manta, pie y piedra principal excluyó esas zonas. El claro del lateral no se elimina. No se usaron píxeles del original para pintar.
+- **Piedra trasera.** [Comparación de la piedra trasera](pruebas/piedras-y-suelo/piedra-trasera/imagenes/CUENCO_PIEDRA_POSTERIOR_COMPARATIVA.jpg). Pasadas separadas de perfil, cara alta y apoyo. Se conserva la prueba en la base de trabajo, pero los planos y el peso aún requieren revisión.
+- **Piedra delantera.** [Luz ramificada](pruebas/piedras-y-suelo/piedra-delantera/imagenes/PIEDRA_LUZ_RAMIFICADA_COMPARATIVA.jpg) · [Grano](pruebas/piedras-y-suelo/caras-y-apoyo/imagenes/PIEDRA_GRANO_COMPARATIVA.jpg). Los claros separan caras sin líneas. La rama hacia la izquierda sirve de guía, no de diagnóstico aprobado; siguen importando la forma poco puntiaguda y el contacto corto.
+- **Gravilla, polvo y escala.** [Primer pedregal](pruebas/piedras-y-suelo/gravilla/imagenes/PEDREGAL_COMPARATIVA.jpg). En el original, piedras grandes aisladas sobre un suelo continuo de partículas y pequeños huecos. A prueba grupos sobre un lecho leve de polvo; B conserva centros y tamaños e incorpora caras y sombras cortas de apoyo. Cambiaron 6.888 píxeles en A y 9.148 en B; el alfa de manta, pie y piedra principal excluyó esas zonas. El claro del lateral no se elimina. No se usaron píxeles del original para pintar.
 
 [![Original, antes y variantes de la gravilla](pruebas/piedras-y-suelo/gravilla/imagenes/GRAVILLA_CARAS_APOYO_COMPARATIVA.jpg)](pruebas/piedras-y-suelo/gravilla/imagenes/GRAVILLA_CARAS_APOYO_COMPARATIVA.jpg)
 
@@ -2535,11 +2537,11 @@ El detalle está dentro del tablero. Los estudios se pueden desplegar por zona; 
 **Dictamen:** la uña pequeña se diferencia en ampliación, pero el pie aún parece plano a escala de escena. Al recuperar cuero debajo de F1/F2 se ve un reborde horizontal que el original no tiene. Ninguna variante se integra y no se suben notas. Lo siguiente para el pie no es insistir con sombras: corregir el eje y el escalonamiento de los cinco apoyos en conjunto antes de detallar las uñas.
 
 
-[![Comparativa: Pie y sandalia: cinco dedos, empeine, tiras, suela y lazo](CINCO_DEDOS_COMPARATIVA.jpg)](CINCO_DEDOS_COMPARATIVA.jpg)
+[![Comparativa: Pie y sandalia: cinco dedos, empeine, tiras, suela y lazo](pruebas/pie/dedos/conjunto/imagenes/CINCO_DEDOS_COMPARATIVA.jpg)](pruebas/pie/dedos/conjunto/imagenes/CINCO_DEDOS_COMPARATIVA.jpg)
 
-- **F1–F2: apoyo y geometría.** [Anchuras de sombra](DEDO_GORDO_APOYO_LOCAL_COMPARATIVA.jpg) · [dos giros](DEDO_GORDO_SURCO_GEOMETRIA_COMPARATIVA.jpg) · [reconstrucción conjunta](DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg). La sombra ancha ayuda solo en recorte; la junta oblicua no corrigió el apoyo; la pareja nueva es más lisa que el original. Ninguna permite subir de 1/4. Se rota a otra parte antes de repetir.
+- **F1–F2: apoyo y geometría.** [Anchuras de sombra](pruebas/pie/dedos/f1/imagenes/DEDO_GORDO_APOYO_LOCAL_COMPARATIVA.jpg) · [dos giros](pruebas/pie/dedos/f1/imagenes/DEDO_GORDO_SURCO_GEOMETRIA_COMPARATIVA.jpg) · [reconstrucción conjunta](pruebas/pie/dedos/uniones-entre-dedos/imagenes/DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg). La sombra ancha ayuda solo en recorte; la junta oblicua no corrigió el apoyo; la pareja nueva es más lisa que el original. Ninguna permite subir de 1/4. Se rota a otra parte antes de repetir.
 - **F3–F5: anatomía individual.** La hoja separa cada dedo. No se usa un molde repetido; el pequeño se confunde con el vecino, y el tercero y el cuarto requieren distinguir eje y punta antes de retocar uñas.
-- **Piel y tobillo.** [Comparación piel/pie](CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg) · [sombra de pierna](PIERNA_SOMBRA_COMPARATIVA.jpg). Atenuar el moteado sin ensuciar el empeine. La nueva sombra oscura es solo la unión de los dedos; no se aprueba una banda oscura general.
+- **Piel y tobillo.** [Comparación piel/pie](pruebas/cuerda/recorrido-y-nudo/imagenes/CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg) · [sombra de pierna](pruebas/pie/conjunto/encaje/imagenes/PIERNA_SOMBRA_COMPARATIVA.jpg). Atenuar el moteado sin ensuciar el empeine. La nueva sombra oscura es solo la unión de los dedos; no se aprueba una banda oscura general.
 - **Cuero, suela y lazo.** [Anchos y cruces](pruebas/pie/correas/conjunto/recorrido-y-forma/imagenes/TIRAS_DIMENSION_COMPARATIVA.jpg) · [estudio de sandalia](pruebas/pie/correas/conjunto/recorrido-y-forma/imagenes/PIE_SANDALIA_ESTUDIO.jpg). Separar canto, costuras y apoyo. El lazo del tobillo y el talón no tienen un ensayo independiente aceptado.
 
 </details>
@@ -2547,14 +2549,14 @@ El detalle está dentro del tablero. Los estudios se pueden desplegar por zona; 
 <details open>
 <summary><strong>Conjunto: sepia, contraste global y reensamblaje</strong></summary>
 
-[![Comparativa: Conjunto: sepia, contraste global y reensamblaje](CUENCO_SEPIA_COMPARATIVA.jpg)](CUENCO_SEPIA_COMPARATIVA.jpg)
+[![Comparativa: Conjunto: sepia, contraste global y reensamblaje](pruebas/cuenco/montaje-y-tono/imagenes/CUENCO_SEPIA_COMPARATIVA.jpg)](pruebas/cuenco/montaje-y-tono/imagenes/CUENCO_SEPIA_COMPARATIVA.jpg)
 
 - **Temperatura.** Sepia claro seleccionado como base por sus claros marfil y el matiz de las medias tintas; 3/4. El cambio de temperatura no revalida el dibujo.
 - **Contraste general (6 dic.).** Se comparó el montaje entero con dos curvas sobre las masas de luz; el grano y los bordes finos no se usaron como mando de contraste. Se conservó el matiz sepia: diferencia de `R−B` de como máximo un nivel por píxel fuera de saturación, sin cambiar capas ni formas. Original / antes / A / B: rango P5–P95 de **123,6 / 108,7 / 101,2 / 93,2**. El original abarca más rango en esta medida y tiene medios más oscuros; sus proporciones de fondo tampoco son idénticas. La decisión es contener las luces del estudio, no perseguir el histograma del original ni aclarar todas las sombras.
 - **Decisión.** A reduce el rango global un 6,8 %. En el recorte de piel y suela el P5 pasa de 107,0 a 106,0; en madera y manta pasa de 131,2 a 128,2, no se levantan esas sombras. Visualmente se mantienen el apoyo de la suela y el del cuenco. B oscurece más el papel y agrisa la separación de planos, en especial madera y manta: no se adopta. A queda como referencia para corregir otras partes comparando a escala de escena. No se toca el ORA base ni el arte del libro, IC sigue en 3/4 e IV pendiente.
 
 ![Original, control y A/B para la escena entera](pruebas/cuenco/montaje-y-tono/imagenes/CONTRASTE_GLOBAL_CUENCO_COMPARATIVA.jpg)
-- **Reensamblaje.** [Mapa de zonas](MAPA_MICROESCENA_COMPARADO.jpg) · [editable sepia](CUENCO_MONTAJE_SEPIA.ora). El mapa es evidencia de cotejo, no un ensamblaje final. IV sigue sin puntuar.
+- **Reensamblaje.** [Mapa de zonas](pruebas/composicion/estudio-global/imagenes/MAPA_MICROESCENA_COMPARADO.jpg) · [editable sepia](montajes/CUENCO_MONTAJE_SEPIA.ora). El mapa es evidencia de cotejo, no un ensamblaje final. IV sigue sin puntuar.
 
 </details>
 
@@ -2562,6 +2564,6 @@ El detalle está dentro del tablero. Los estudios se pueden desplegar por zona; 
 
 Después de cada pasada, actualizar **solo las filas que se hayan cotejado** y recalcular las cantidades. Si la prueba mejora un rasgo pero no cambia su nivel, conservar la nota y cambiar la evidencia o el siguiente paso. Solo subir a 3/4 o 4/4 con original, recorte comparable y escena completa sin una regresión relevante. Los elementos sin evidencia suficiente quedan con raya. Actualizar este mismo archivo, no crear un tablero nuevo por versión. Git conserva la evolución.
 
-Regenerar el SVG y la lista global en este mismo directorio con `python generar_grafico_progreso.py`. Registrar con cada nota la referencia, el comparativo, el resultado y el commit; actualizar juntos el tablero y el SVG. El SVG es texto vectorial sin JavaScript y se genera solo con Python estándar. Las notas no se editan por separado.
+Regenerar el SVG y la lista global en este mismo directorio con `python herramientas/generar_grafico_progreso.py`. Registrar con cada nota la referencia, el comparativo, el resultado y el commit; actualizar juntos el tablero y el SVG. El SVG es texto vectorial sin JavaScript y se genera solo con Python estándar. Las notas no se editan por separado.
 
 Al empezar cada tanda, anotar hora y foco real en «Estado de trabajo y horarios»; al terminar, guardar resultado y siguiente acción. No marcar en curso una tanda que solo esté programada. Si la selección o el comparativo cambian, actualizar su fila y el resumen reciente sin subir la nota automáticamente.
