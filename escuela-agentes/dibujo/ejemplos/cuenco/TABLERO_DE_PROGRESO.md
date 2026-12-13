@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 13 dic., tanda 05:00 Madrid · Luz de la plantilla bajo los dedos · 73 pruebas desde la 365 mostrada.
+**Último cotejo para el SVG:** 13 dic., tanda 05:30 Madrid · Apoyos F2 y F3 · 76 pruebas desde la 365 mostrada.
+
+### 13 dic., 05:30 Madrid · Dos sombras de apoyo no corrigen el volumen de F2 y F3
+
+[Cotejo 439–441: recorte, superposición al 50 %, pie y escena](PIE_F2_F3_ASIENTOS_COTEJO.jpg) · [Script](estudio_f2_f3_asientos.py). Se ancla el detalle a las uñas de F2 y F3. En lugar de iluminar todo el frente como en 436–438, se prueban dos sombras cortas debajo de cada giro, con un claro muy leve más allá del contacto. Se conserva todo lo que queda fuera de su pequeña máscara.
+
+| Prueba | Lectura |
+| --- | --- |
+| 439 | Los apoyos se separan en el recorte, pero apenas se leen en el pie. |
+| 440 | Al desplazar y reforzar los acentos, se marcan debajo de los dedos, sin corregir la sensación de flotación. |
+| 441 | El relevo suave llega a la plantilla sin añadir una raya; no cambia el apoyo en el conjunto. |
+
+**Rúbrica v2:** L3g (0,40 nominal), se diferencia el contacto de la sombra más difusa; P5a (0,40), los dedos aún no aparentan cargar peso. Sin peso efectivo fijado, nota nueva ni capa seleccionada. La referencia define el giro también dentro de la piel, no sólo sobre la plantilla. Siguiente: probar la sombra propia en el flanco inferior de un dedo, manteniendo el contorno y la plantilla fijos. A, C y máster intactos.
 
 ### 13 dic., 05:00 Madrid · La plantilla clara no basta para apoyar los dedos
 
