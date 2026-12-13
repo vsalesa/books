@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 13 dic., tanda 02:30 Madrid · Cara superior de A · 58 pruebas desde la 365 mostrada.
+**Último cotejo para el SVG:** 13 dic., tanda 03:00 Madrid · Correa A en una sola cara opaca · 61 pruebas desde la 365 mostrada.
+
+### 13 dic., 03:00 Madrid · La A gana continuidad, pero aún se abomba
+
+[Cotejo 424–426: recorte, superposición al 50 %, pie y escena](PIE_CORREA_A_PLANO_OPACO_COTEJO.jpg) · [Script](estudio_correa_a_plano_opaco.py). Se prueba A como una sola pieza de cuero. El pigmento procede del interior de la copia de estudio, no de la referencia. La zona que tapa B es opaca; sólo el borde está suavizado. Se verificó que el pie fuera de la máscara y por debajo del empalme queda idéntico al control 406.
+
+| Prueba | Lectura |
+| --- | --- |
+| 424 | Reduce el doble borde de 422 y tapa B sin transparencia, pero el giro lejano aún no se asienta. |
+| 425 | Gana anchura visible a tamaño de pie. El lomo queda demasiado convexo y el extremo lejano aún se afina donde debería envolverse. |
+| 426 | Un borde más blando no corrige el abombamiento; a tamaño de pie parece una pieza gruesa en lugar de cuero curvado. |
+
+**Rúbrica v2:** P3c (0,50 nominal), se elimina la transparencia ensayada en 423; F2b (0,80), se recupera parte del ancho pero el perfil se hincha; P5a (0,40), falta el asiento del lado opuesto del empeine. Sin peso efectivo fijado, puntuación nueva ni capa seleccionada. Siguiente: bajar y aplanar sólo la cresta del 424, y cotejar por separado la curva donde se oculta en el lado lejano, sin estrechar la franja. C y máster intactos.
 
 ### 13 dic., 02:30 Madrid · La A pierde cara superior, no sólo contacto
 
