@@ -1,6 +1,6 @@
 # Bowl · What goes into the session context
 
-**Updated: 13 December 2026, 16:00 Madrid.** This sheet shows the working packet, not the complete history or a capacity meter. A studies 476–478 and F2/F3 studies 479–481 were not incorporated. Control 452 remains intact. Use the five-toe plan to resolve F2/F3 contact before adding grain.
+**Updated: 13 December 2026, 16:30 Madrid.** This sheet shows the working packet, not the complete history or a capacity meter. A studies 476–478 and F2/F3 studies 479–481 were not incorporated. Control 452 remains intact. Use the five-toe plan to resolve F2/F3 contact before adding grain.
 
 | Source | What enters and why | What stays out and when it would help |
 | --- | --- | --- |
@@ -32,3 +32,5 @@ The 12:00 session verified the foot controls and the F2/F3 contact zone; straps 
 15:30 session: [roughness on A](../pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#roughness-at-two-scales-500502). Full RAG evidence package for A plus visual comparison. No variant improves the full foot. Rotate to B’s occlusion without modifying A.
 
 16:00 session: [B emerging from under A](../pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#b-emerging-from-under-a-503505). No gain in the full foot. Next, guide for both edges and where they disappear; keep A and C unchanged.
+
+[13 Dec., 16:30 Madrid session](../pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#guide-to-the-edges-of-b): The upper edge of B sits lower in 452 than in the reference; the lower edge does not shift by the same amount. The crop is only approximately registered, and the crossing with A also differs. Do not treat the gap as a lighting defect alone or trace a displacement from the overlay. FTS5 led to the focused review; no need for QMD. Retain 452.

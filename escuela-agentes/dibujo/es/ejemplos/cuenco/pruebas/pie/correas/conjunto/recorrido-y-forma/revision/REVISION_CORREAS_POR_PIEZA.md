@@ -39,3 +39,16 @@ El RAG llevó al control 1/30 y al mapa de piezas. En el recorte del original el
 - [ ] **Siguiente:** trazar por separado en una guía los dos bordes visibles y marcar el punto en que los corta A. Cotejar esa geometría antes de volver a pintar; no rellenar el tramo oculto.
 
 Conservar 452. Pesos efectivos no asignados; 1/30 sin cambios y máster intacto.
+
+## Guía de los bordes de B
+
+**13 dic., tanda 16:30 Madrid.** [Guía de bordes](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/oclusion/imagenes/PIE_CORREA_B_GUIA_BORDES.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/oclusion/scripts/observar_salida_b.py). Ejecutar el script desde el mismo directorio preparado que para 503–505.
+
+El borde superior de B queda más bajo en 452 que en el original; el inferior no se desplaza lo mismo. La alineación del recorte es aproximada y el cruce con A también difiere. No tratar el claro solo como fallo de iluminación ni calcar un desplazamiento de la superposición.
+
+- [x] **Observación:** marcar por separado los dos bordes visibles y sus primeros puntos legibles junto a A. Cian: borde superior; naranja: inferior. Las marcas son aproximadas, no un calco.
+- [ ] **F2b (0,80):** comprobar el ancho aparente tras un registro local con referencias comunes; separar los dos bordes.
+- [ ] **P3c (0,50):** confirmar dónde A tapa cada borde antes de modificar B. Sin repintado.
+- [ ] **Siguiente:** encajar el cruce con dos referencias comunes identificables sin cambiar la escala; si sigue ambiguo, dejar B abierto e inspeccionar su unión cercana con la suela. No se repuntúa L3g (0,40).
+
+Se mantiene 452: 1/30, 12 cotejos desde 491–493, sin cambios de nota ni de máster.

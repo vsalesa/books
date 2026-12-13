@@ -39,3 +39,16 @@ The RAG led to the 1/30 checklist and the map of parts. In the reference crop, t
 - [ ] **Next:** mark the two visible edges separately in a guide and mark where A cuts them off. Compare that geometry before painting again; do not fill in the hidden section.
 
 Keep 452. No effective weights assigned; 1/30 unchanged and master intact.
+
+## Guide to the edges of B
+
+**13 Dec., 16:30 Madrid session.** [Edge guide](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/oclusion/imagenes/PIE_CORREA_B_GUIA_BORDES.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/oclusion/scripts/observar_salida_b.py). Run the script from the same prepared staging directory as 503–505.
+
+The upper edge of B sits lower in 452 than in the reference; the lower edge does not shift by the same amount. The crop is only approximately registered, and the crossing with A also differs. Do not treat the gap as a lighting defect alone or trace a displacement from the overlay.
+
+- [x] **Observation:** mark the two visible edges separately and their first readable points next to A. Cyan marks the upper edge; orange marks the lower. The marks are approximate, not a tracing
+- [ ] **F2b (0.80):** check the apparent width after local registration using shared landmarks; keep the two edges separate.
+- [ ] **P3c (0.50):** confirm where A hides each edge before editing B. No new painting.
+- [ ] **Next:** align the crossing using two identifiable shared landmarks while preserving scale; if it is still ambiguous, leave B open and inspect the near-side junction with the sole. L3g (0.40) is not scored again.
+
+Retain 452; 1/30, 12 comparisons since 491–493, no scoring change and no changes to the master.

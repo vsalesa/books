@@ -33,6 +33,10 @@
 
 **Latest comparison for the SVG:** 13 Dec., 16:00 Madrid session · 503–505, B emerging from under A · 12 new comparisons since submission 491–493.
 
+### Guide to the edges of B
+
+[13 Dec., 16:30 Madrid session](pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#guide-to-the-edges-of-b). The upper edge of B sits lower in 452 than in the reference; the lower edge does not shift by the same amount. The crop is only approximately registered, and the crossing with A also differs. Do not treat the gap as a lighting defect alone or trace a displacement from the overlay. Diagnostic only; no new candidate and the count stays at 12.
+
 ### B emerging from under A 503–505
 
 [Comparison 503–505](../../../common/ejemplos/cuenco/pruebas/pie/correas/b/oclusion/imagenes/PIE_CORREA_B_SALIDA_OCLUSION_COTEJO.jpg) · [Focused review](pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#b-emerging-from-under-a-503505). 503 tests a short contact shadow, 504 separates face and edge, and 505 combines them. The gap at the crossing remains in the full foot.

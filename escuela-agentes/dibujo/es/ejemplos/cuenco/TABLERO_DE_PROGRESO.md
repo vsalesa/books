@@ -33,6 +33,10 @@
 
 **Último cotejo para el SVG:** 13 dic., tanda 16:00 Madrid · 503–505, salida de B bajo A · 12 cotejos nuevos desde el envío 491–493.
 
+### Guía de los bordes de B
+
+[13 dic., tanda 16:30 Madrid](pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#guía-de-los-bordes-de-b). El borde superior de B queda más bajo en 452 que en el original; el inferior no se desplaza lo mismo. La alineación del recorte es aproximada y el cruce con A también difiere. No tratar el claro solo como fallo de iluminación ni calcar un desplazamiento de la superposición. Solo diagnóstico: sin candidato nuevo y se mantienen los 12 cotejos.
+
 ### Salida de B bajo A 503–505
 
 [Cotejo 503–505](../../../common/ejemplos/cuenco/pruebas/pie/correas/b/oclusion/imagenes/PIE_CORREA_B_SALIDA_OCLUSION_COTEJO.jpg) · [Revisión focal](pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#salida-de-b-bajo-a-503505). 503 prueba sombra corta, 504 separa cara y canto y 505 combina ambas. No resuelven el claro en el cruce al ver el pie entero.
