@@ -31,7 +31,11 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 13 Dec., 14:30 Madrid session · 494–496, stitch highlights · 3 new comparisons since submission 491–493.
+**Latest comparison for the SVG:** 13 Dec., 15:00 Madrid session · 497–499, light and scuffing on A’s leather · 6 new comparisons since submission 491–493.
+
+### Face light and scuffing 497–499
+
+[Comparison 497–499](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_LUZ_ROCE_CLAROS_COTEJO.jpg) · [Focused review](pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#face-light-and-scuffing-497499). 497 separates the turn; 498 adds wear clusters; 499 tests microrelief light and shade. The highlight is visible but does not read as worn leather at full-foot scale.
 
 ### Stitch highlights 494–496
 

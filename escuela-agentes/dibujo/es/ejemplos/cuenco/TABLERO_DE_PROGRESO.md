@@ -31,7 +31,11 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 13 dic., tanda 14:30 Madrid · 494–496, brillo del pespunte · 3 cotejos nuevos desde el envío 491–493.
+**Último cotejo para el SVG:** 13 dic., tanda 15:00 Madrid · 497–499, luz y roce en el cuero de A · 6 cotejos nuevos desde el envío 491–493.
+
+### Luz de cara y roce 497–499
+
+[Cotejo 497–499](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_LUZ_ROCE_CLAROS_COTEJO.jpg) · [Revisión focal](pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#luz-de-cara-y-roce-497499). 497 separa el giro; 498 añade grupos de desgaste; 499 prueba luz y sombra de microrelieve. El brillo se ve, pero no se lee como cuero gastado en el pie entero.
 
 ### Brillo del pespunte 494–496
 

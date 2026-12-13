@@ -1,10 +1,10 @@
 # Strap A · Latest study version
 
-**13 December 2026 · 11:30 study session (Madrid).** Latest trials: **476–478**, change of plane and clustered scuffing. **Not incorporated**: the surface still looks flat at the scale of the foot.
+**13 December 2026 · 15:00 study session (Madrid).** Latest trials: **497–499**, face light and scuffing. **Not incorporated**: the reflection does not look like worn leather at full-foot scale.
 
-[![Original, base 452 and trials 476–478: crop, 50% overlay and full foot](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_MASAS_DESGASTE_COTEJO.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_MASAS_DESGASTE_COTEJO.jpg)
+[![Original, base 452 and trials 497–499: crop, 50% overlay and full foot](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_LUZ_ROCE_CLAROS_COTEJO.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_LUZ_ROCE_CLAROS_COTEJO.jpg)
 
-[Review of this trial](costuras/revision/REVISION_ACTUAL.md#turn-and-wear-476478)
+[Review of this trial](costuras/revision/REVISION_ACTUAL.md#face-light-and-scuffing-497499)
 
 **Retained base: 452** (center of the first row). It is the working base, not the finished artwork. Instep coverage remains unchanged. **1 of 7 checks verified**; the master file has not been modified.
 
