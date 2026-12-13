@@ -31,7 +31,12 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 13 dic., revisión 10:58–11:00 Madrid · Anclajes del hilo en A · 473–475 mostradas a las 11:04; 0 cotejos nuevos desde el envío.
+**Último cotejo para el SVG:** 13 dic., tanda 11:30 Madrid · 476–478, giro y roce de A · 3 cotejos nuevos desde el envío 473–475.
+
+### 13 dic., 11:30 Madrid · Giro y roce del cuero de A
+
+[Revisión y notas por prueba](pruebas/pie/correas/a/material-y-luz/revision/MASAS_Y_DESGASTE.md) · [Original, control 452 y variantes](pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_MASAS_DESGASTE_COTEJO.jpg). 476 aclara la cara sin resolver su borde oscuro; 477 no se distingue a tamaño del pie; 478 mantiene el asiento poco convincente. Se conserva 452 como control, sin tocar el máster ni subir puntuaciones.
+
 
 ### 13 dic., revisión 10:58–11:00 Madrid · Unas perforaciones no explican el material
 

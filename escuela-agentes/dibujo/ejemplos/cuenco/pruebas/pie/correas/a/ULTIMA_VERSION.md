@@ -1,8 +1,10 @@
 # Correa A · Última versión de estudio
 
-**13 de diciembre de 2026 · revisión de las 10:58–11:00 (Madrid).** Últimas pruebas: **473–475**, perforaciones, hilo y hebras en el canto. **No incorporadas**: el hilo se distingue en el recorte, pero todavía se pierde al tamaño del pie.
+**13 de diciembre de 2026 · tanda de las 11:30 (Madrid).** Últimas pruebas: **476–478**, giro y roce agrupado. **No incorporadas**: la cara sigue plana al tamaño del pie.
 
-[![Original, base 452 y pruebas 473–475: recorte, superposición al 50 % y pie completo](costuras/imagenes/PIE_CORREA_A_ANCLAJES_HILO_COTEJO.jpg)](costuras/imagenes/PIE_CORREA_A_ANCLAJES_HILO_COTEJO.jpg)
+[![Original, base 452 y pruebas 476–478: recorte, superposición al 50 % y pie completo](material-y-luz/imagenes/PIE_CORREA_A_MASAS_DESGASTE_COTEJO.jpg)](material-y-luz/imagenes/PIE_CORREA_A_MASAS_DESGASTE_COTEJO.jpg)
+
+[Revisión de esta prueba](material-y-luz/revision/MASAS_Y_DESGASTE.md)
 
 **Base que conservo: 452** (centro de la primera fila). Es la base de trabajo, no el acabado. La cobertura del empeine sigue fija. **1 de 7 comprobaciones verificadas**; no se ha modificado el máster.
 
