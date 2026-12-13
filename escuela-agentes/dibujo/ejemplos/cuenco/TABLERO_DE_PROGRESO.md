@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 13 dic., tanda 06:00 Madrid · Sombra propia de F2 · 79 pruebas desde la 365 mostrada.
+**Último cotejo para el SVG:** 13 dic., tanda 06:30 Madrid · Posición de la punta de F2 · 82 pruebas desde la 365 mostrada.
+
+### 13 dic., 06:30 Madrid · Bajar la punta de F2 no recupera su apoyo
+
+[Cotejo 445–447: recorte, superposición al 50 %, pie y escena](PIE_F2_APOYO_SILUETA_COTEJO.jpg) · [Script](estudio_f2_apoyo_silueta.py). En el recorte anclado por las uñas, a la izquierda de F2 la referencia baja hacia un apoyo redondo antes de juntarse con F3, mientras que la copia baja con una diagonal más larga. Se prueban tres desplazamientos geométricos de hasta 4 px, remuestreando sólo el estudio, sin pintar luces ni sombras nuevas ni mover la uña.
+
+| Prueba | Lectura |
+| --- | --- |
+| 445 | Baja 2,5 px y suaviza la diagonal; el apoyo queda prácticamente igual. |
+| 446 | Alarga más el lado izquierdo (4 px) y la punta se lee más redonda en el recorte, pero sin cambio convincente a tamaño de pie. |
+| 447 | Reequilibra los dos lados de la punta; el empalme con F3 aún se aplana. |
+
+**Rúbrica v2:** F1a (1,10 nominal), se conserva el ancla de la uña; F1b (1,10), la inflexión de la punta se acerca parcialmente en 446; P5a (0,40), el apoyo sigue sin pasar el cotejo del pie completo. Sin peso efectivo fijado, nota nueva ni capa seleccionada. Siguiente: retomar A replanteando ambas aristas con anclas a ambos lados del empeine, no desplazando de nuevo la punta de una tira ya incompleta. C y máster intactos.
 
 ### 13 dic., 06:00 Madrid · Oscurecer el flanco no basta para asentar F2
 
