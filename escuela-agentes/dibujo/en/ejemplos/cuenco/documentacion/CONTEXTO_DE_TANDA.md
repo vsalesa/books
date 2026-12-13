@@ -1,6 +1,6 @@
 # Bowl · What goes into the session context
 
-**Updated: 13 December 2026, 17:00 Madrid.** This sheet shows the working packet, not the complete history or a capacity meter. A studies 476–478 and F2/F3 studies 479–481 were not incorporated. Control 452 remains intact. Use the five-toe plan to resolve F2/F3 contact before adding grain.
+**Updated: 13 December 2026, 17:30 Madrid.** This sheet shows the working packet, not the complete history or a capacity meter. A studies 476–478 and F2/F3 studies 479–481 were not incorporated. Control 452 remains intact. Use the five-toe plan to resolve F2/F3 contact before adding grain.
 
 | Source | What enters and why | What stays out and when it would help |
 | --- | --- | --- |
@@ -36,3 +36,5 @@ The 12:00 session verified the foot controls and the F2/F3 contact zone; straps 
 [13 Dec., 16:30 Madrid session](../pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#guide-to-the-edges-of-b): The upper edge of B sits lower in 452 than in the reference; the lower edge does not shift by the same amount. The crop is only approximately registered, and the crossing with A also differs. Do not treat the gap as a lighting defect alone or trace a displacement from the overlay. FTS5 led to the focused review; no need for QMD. Retain 452.
 
 [13 Dec., 17:00 Madrid session](../pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#where-b-meets-the-sole): The contacts of the other straps help orient the comparison, but do not validate a precise alignment at the crossing. At the sole the reference shows a visible leather face that tapers without becoming a line. In 452 the face collapses into a narrow dark point. This is a separate issue from where B emerges behind A. Next: test the taper next to the sole.
+
+[13 Dec., 17:30 Madrid session](../pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#taper-where-b-meets-the-sole-506508): The three tapers widen the end without covering the sole stitching. 506 is less pointed in the crop, but the improvement does not hold at full-foot scale. 507 and 508 widen it further, leaving a dark line that reads as the old edge beside a flat extension. Retain 452. Next: rebuild both visible edges of the taper as a single face, then check contact. Do not widen by adding to just one edge.

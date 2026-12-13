@@ -65,3 +65,17 @@ Los apoyos de las otras correas orientan el cotejo, pero no permiten un registro
 - [ ] **P3c (0,50 nominal):** el cruce con A sigue abierto y no forma parte del ensayo de apoyo.
 
 Sin repintar ni asignar pesos efectivos o nota nueva; se conserva el control 452 y 12 cotejos desde 491–493.
+
+## Remate de B junto a la suela 506–508
+
+**13 dic., tanda 17:30 Madrid.** [Recorte, superposición y pie entero](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento/imagenes/PIE_CORREA_B_REMATE_COTEJO.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento/scripts/estudio_asiento_b.py). Ejecutar el script desde el mismo directorio preparado que para 503–505.
+
+Los tres remates ensanchan el extremo sin cubrir el pespunte. 506 pierde algo de punta en el recorte, pero la mejora no se sostiene en el pie entero. 507 y 508 lo ensanchan más y dejan una línea oscura que parece el borde anterior junto a una extensión plana. Se conserva 452.
+
+- [x] **Áreas protegidas:** ningún píxel cambia fuera de la máscara local. A, C, el cruce y el pespunte de la suela quedan intactos.
+- [ ] **506:** huella moderada; cambia demasiado poco a escala del pie. F2b (0,80 nominal).
+- [ ] **507:** huella media; el borde anterior interrumpe la cara del cuero. F2b sigue pendiente.
+- [ ] **508:** huella ancha; el añadido parece un parche, no un apoyo convincente. P5a (0,40 nominal); no contar dos veces el mismo defecto.
+- [ ] **P3c (0,50 nominal):** cruce con A distinto; no se puntúa aquí.
+
+Siguiente: reconstruir los dos bordes visibles del remate como una sola cara y comprobar su apoyo. No ensanchar añadiendo material a un solo borde. Sin asignar pesos efectivos, cambiar puntuaciones ni editar el máster.

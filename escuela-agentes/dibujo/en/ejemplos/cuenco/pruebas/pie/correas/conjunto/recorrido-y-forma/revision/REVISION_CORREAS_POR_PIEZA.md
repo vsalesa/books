@@ -65,3 +65,17 @@ The contacts of the other straps help orient the comparison, but do not validate
 - [ ] **P3c (0.50 nominal):** crossing with A remains open and is not included in the contact test.
 
 No painting, effective weights or new score; retain control 452 and 12 comparisons since 491–493.
+
+## Taper where B meets the sole 506–508
+
+**13 Dec., 17:30 Madrid session.** [Crop, overlay and full foot](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento/imagenes/PIE_CORREA_B_REMATE_COTEJO.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento/scripts/estudio_asiento_b.py). Run the script from the same prepared staging directory as 503–505.
+
+The three tapers widen the end without covering the sole stitching. 506 is less pointed in the crop, but the improvement does not hold at full-foot scale. 507 and 508 widen it further, leaving a dark line that reads as the old edge beside a flat extension. Retain 452.
+
+- [x] **Protected areas:** no pixels changed outside the local mask. A, C, the crossing and the sole stitches are untouched.
+- [ ] **506:** moderate footprint; too little change at full-foot scale. F2b (0.80 nominal).
+- [ ] **507:** medium footprint; the old edge breaks the leather face. F2b remains open.
+- [ ] **508:** broad footprint; the new area reads as a patch rather than convincing contact. P5a (0.40 nominal); do not count the same flaw twice.
+- [ ] **P3c (0.50 nominal):** different crossing with A; not scored here.
+
+Next: rebuild both visible edges of the taper as a single face, then check contact. Do not widen by adding to just one edge. No effective weights assigned and no scores or master edits.

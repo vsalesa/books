@@ -31,7 +31,11 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 13 Dec., 16:00 Madrid session · 503–505, B emerging from under A · 12 new comparisons since submission 491–493.
+**Latest comparison for the SVG:** 13 Dec., 17:30 Madrid session · Taper where B meets the sole 506–508 · 15 new comparisons since submission 491–493.
+
+### Taper where B meets the sole 506–508
+
+[Comparison 506–508](../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento/imagenes/PIE_CORREA_B_REMATE_COTEJO.jpg) · [Taper where B meets the sole 506–508](pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#taper-where-b-meets-the-sole-506508). The three tapers widen the end without covering the sole stitching. 506 is less pointed in the crop, but the improvement does not hold at full-foot scale. 507 and 508 widen it further, leaving a dark line that reads as the old edge beside a flat extension. Retain 452.
 
 ### Where B meets the sole
 
