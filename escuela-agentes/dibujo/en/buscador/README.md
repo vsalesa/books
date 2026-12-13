@@ -49,3 +49,18 @@ The wiki mirrors the same internal paths. To search just one language, use `sear
 Use the [native graph](../../common/herramientas/graphify-out/graph.json) when you need to trace calls or dependencies between scripts. It was generated with [Graphify](https://github.com/Graphify-Labs/graphify) 0.9.129, without an external model, from nine verified Python files at commit `ea513f2deb4bc8d3b1e7e68b20f7b6f0c766306c`: the search and observation tools and the two bowl reproduction scripts. It excludes historical studies and documentation.
 
 From the Drawing School root: `graphify callers parse --graph common/herramientas/graphify-out/graph.json`. The test found `draw()` and `draw_checklist()` as callers; the command itself flagged top-level calls outside the graph. Verify relationships in the source. For text and decisions keep FTS5 → QMD when needed → original source; the graph is not inserted into SQLite.
+
+## Downloadable indexes
+
+[FTS5 SQLite](../../common/indices/escuela.sqlite) · [QMD semantic SQLite](../../common/indices/qmd.sqlite) · [QMD configuration](../../common/indices/cfg/index.yml). Both are pinned to the 147 Markdown files at `ea513f2deb4bc8d3b1e7e68b20f7b6f0c766306c`, not the artifact branch HEAD. FTS5 works on its own. QMD 2.9.0 needs the [official GGUF](https://huggingface.co/ggml-org/embeddinggemma-300M-GGUF/resolve/main/embeddinggemma-300M-Q8_0.gguf), which is not committed.
+
+From the Drawing School root on this branch, place that GGUF at path `M` below. The adapter verifies its SHA‑256 and the content commit before accepting candidates. Work on a copy when syncing an index. Omit `--semantic-fallback` for normal use; it is only forced here to test the second layer. If context is missing, open the exact source before deciding.
+
+```bash
+D="$(pwd)/common/indices"
+M="$D/cache/qmd/models/hf_ggml-org_embeddinggemma-300M-Q8_0.gguf"
+python common/herramientas/buscador/rag_md.py --db "$D/escuela.sqlite" cascade \
+  "estado de todo el conjunto" --expect-commit ea513f2deb4bc8d3b1e7e68b20f7b6f0c766306c \
+  --qmd-bin "$(command -v qmd)" --qmd-db "$D/qmd.sqlite" --qmd-model "$M" \
+  --qmd-commit ea513f2deb4bc8d3b1e7e68b20f7b6f0c766306c --semantic-fallback
+```

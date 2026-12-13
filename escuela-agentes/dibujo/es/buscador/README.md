@@ -49,3 +49,18 @@ La wiki tiene dos árboles con las mismas rutas internas. Para buscar exclusivam
 Usa el [grafo nativo](../../common/herramientas/graphify-out/graph.json) cuando necesites localizar llamadas o dependencias entre scripts. Se generó con [Graphify](https://github.com/Graphify-Labs/graphify) 0.9.129, sin modelo externo, sobre nueve Python verificados del commit `ea513f2deb4bc8d3b1e7e68b20f7b6f0c766306c`: las herramientas del buscador y de observación y los dos scripts de reproducción del cuenco. No incluye los ensayos históricos ni la documentación.
 
 Desde la raíz de dibujo: `graphify callers parse --graph common/herramientas/graphify-out/graph.json`. La prueba encontró `draw()` y `draw_checklist()` como llamadores; el propio comando señaló llamadas de nivel superior fuera del grafo. Verifica las relaciones con el código. Para texto y decisiones conserva FTS5 → QMD si hace falta → fuente original; el grafo no se inserta en SQLite.
+
+## Índices descargables
+
+[SQLite FTS5](../../common/indices/escuela.sqlite) · [SQLite semántico QMD](../../common/indices/qmd.sqlite) · [configuración QMD](../../common/indices/cfg/index.yml). Ambos están fijados a los 147 Markdown de `ea513f2deb4bc8d3b1e7e68b20f7b6f0c766306c`, no al HEAD de la rama de artefactos. FTS5 funciona solo. QMD 2.9.0 requiere el [GGUF oficial](https://huggingface.co/ggml-org/embeddinggemma-300M-GGUF/resolve/main/embeddinggemma-300M-Q8_0.gguf), que no se versiona.
+
+Desde la raíz de la Escuela de dibujo de esta rama, coloca ese GGUF en la ruta `M` indicada abajo. El adaptador valida su SHA‑256 y el commit antes de aceptar candidatos. Trabaja sobre una copia si vas a sincronizar un índice. Para uso habitual omite `--semantic-fallback`: en este ejemplo se fuerza solo para probar la segunda capa. Si falta contexto, abre la fuente exacta antes de decidir.
+
+```bash
+D="$(pwd)/common/indices"
+M="$D/cache/qmd/models/hf_ggml-org_embeddinggemma-300M-Q8_0.gguf"
+python common/herramientas/buscador/rag_md.py --db "$D/escuela.sqlite" cascade \
+  "estado de todo el conjunto" --expect-commit ea513f2deb4bc8d3b1e7e68b20f7b6f0c766306c \
+  --qmd-bin "$(command -v qmd)" --qmd-db "$D/qmd.sqlite" --qmd-model "$M" \
+  --qmd-commit ea513f2deb4bc8d3b1e7e68b20f7b6f0c766306c --semantic-fallback
+```

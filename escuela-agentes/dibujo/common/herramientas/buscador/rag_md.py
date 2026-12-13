@@ -476,6 +476,28 @@ class Database:
         except (KeyError,TypeError,OSError):
             return "qmd_invalid_configuration",[]
         corpus=dict(self.con.execute("SELECT path,blob FROM docs"))
+        # A published QMD snapshot uses the model's canonical public ID,
+        # not a staging host path. Admit it only with exact local model bytes.
+        model_id=str(model)
+        portable_id="hf:ggml-org/embeddinggemma-300M-GGUF/embeddinggemma-300M-Q8_0.gguf"
+        portable_name="hf_ggml-org_embeddinggemma-300M-Q8_0.gguf"
+        cache_root=db.parent/"cache"
+        try:
+            with sqlite3.connect(db.as_uri()+"?mode=ro",uri=True) as con:
+                raw_ids={r[0] for r in con.execute("SELECT DISTINCT model FROM content_vectors")}
+            if raw_ids=={portable_id}:
+                from hashlib import sha256
+                cache_model=cache_root/"qmd"/"models"/portable_name
+                if cache_model.resolve()!=model.resolve():
+                    return "qmd_portable_model_missing_from_local_cache",[]
+                with model.open("rb") as f:
+                    digest=sha256()
+                    for block in iter(lambda:f.read(1024*1024),b""):digest.update(block)
+                    if digest.hexdigest()!="b5ce9d77a3fc4b3b39ccb5643c36777911cc4eb46a66962eadfa3f5f60490d63":
+                        return "qmd_portable_model_checksum_mismatch",[]
+                model_id=portable_id
+        except (OSError,ValueError,sqlite3.Error):
+            return "qmd_invalid_configuration",[]
         def verified():
             """Bind the entire active QMD collection byte-for-byte, not by an index label."""
             with sqlite3.connect(db.as_uri()+"?mode=ro",uri=True) as con:
@@ -491,13 +513,13 @@ class Database:
                     SELECT v.hash,count(*) FROM content_vectors v
                     WHERE v.model=? GROUP BY v.hash
                     HAVING count(*)=max(total_chunks) AND min(seq)=0 AND max(seq)+1=count(*)
-                    """,(str(model),)))
+                    """,(model_id,)))
                 return all(h in vectors for _,_,h in rows)
         try:
             if not verified():return "stale_or_unverified_qmd_index",[]
             sentence=" ".join(query.split())
             if not sentence:return "qmd_no_candidates",[]
-            env=dict(os.environ,INDEX_PATH=str(db),QMD_EMBED_MODEL=str(model),
+            env=dict(os.environ,INDEX_PATH=str(db),QMD_EMBED_MODEL=model_id,
                      XDG_CACHE_HOME=str(db.parent/"cache"),
                      QMD_CONFIG_DIR=str(qmd.get("config") or db.parent/"cfg"))
             argv=[str(exe),"query",f"lex: {sentence}\nvec: {sentence}","--no-rerank","--no-gpu",
