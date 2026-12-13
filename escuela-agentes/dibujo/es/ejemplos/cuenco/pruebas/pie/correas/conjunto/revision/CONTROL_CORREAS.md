@@ -47,7 +47,7 @@ Al cambiar de foco, actualizar solo las comprobaciones intervenidas y mantener l
 [Observaciones por pieza](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md). No se han dado por válidas las inferencias sobre zonas tapadas.
 
 - [ ] **Tramo lateral y anchura** · **Pendiente: anchura sin verificar**. Conservar su estrechez real; no llevarlo al ancho de A o B.
-- [ ] **Canto hacia el talón** · **Pendiente: observado**. Distinguir el cambio de plano de la sombra del talón.
+- [ ] **Canto hacia el talón** · **Pendiente: ensayado**. Distinguir el cambio de plano de la sombra del talón.
 - [ ] **Canto exterior visible** · **Pendiente: observado**. Seguir el canto hacia la bajada a la suela solo donde sea visible.
 - [ ] **Hilo y desgaste** · **Pendiente: sin cotejo específico**. Registrar qué marcas pertenecen al cuero y cuáles al pespunte inferior.
 - [ ] **Cuero: giro, degradado y brillo** · **Pendiente: ensayado**. Probar acentos cortos del borde y un giro que no se funda en un solo oscuro.
@@ -87,6 +87,24 @@ Rúbrica v2: L2d (0,67 nominal), continuidad del giro; L5c (0,59), aparición y 
 Preparar el grupo pie-correas en un directorio externo vacío, fijando 718b00f50f511ff2269abe8017a53131586f36d1.
 
     python /path/to/estudio_d_giro_apoyo.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
+
+### Límite entre D y el talón 539–541
+
+13 dic., tanda 23:30 Madrid. Se conservó el anclaje local de la suela para comparar, y se ensayó la sombra solo del lado de la piel sin repintar la C, el pespunte ni la suela. Se comparó una sombra ancha, una concentrada y una interrumpida. El original cambia de plano alrededor del talón sin dibujar un arco de sombra uniforme.
+
+[Límite entre D y el talón 539–541](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/imagenes/PIE_CORREA_D_LIMITE_TALON_COTEJO.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/scripts/estudio_d_limite_talon.py).
+
+- [x] **Verificado:** cambian 182, 154 y 170 píxeles, sin cambios fuera de la zona local.
+- [ ] **539, descartado:** la sombra ancha prolonga la cuña oscura, en vez de localizar el apoyo.
+- [ ] **540, descartado:** el acento oscuro no aclara dónde termina el cuero.
+- [ ] **541, descartado:** la interrupción reduce el efecto de raya, pero no cambia la lectura del pie entero.
+- [ ] **Pendiente:** replantear juntos la forma del contacto y las relaciones de valor visibles. No inferir el tramo oculto.
+
+Rúbrica v2: L2d (0,67 nominal), continuidad del giro; L5c (0,59), distribución del límite suave y nítido; P5a (0,40) sigue pendiente y no se puntúa a partir de una sombra aislada. Sin cálculo del peso efectivo; no se duplicó penalización. FTS5 fijado, recorte anclado, superposición diagnóstica al 50 % y pie entero; sin QMD.
+
+Preparar el grupo pie-correas en un directorio externo vacío, fijando 1e09530ecd90025cc3bbe64baac7c6b46aae3e70.
+
+    python /path/to/estudio_d_limite_talon.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
 
 ## Uniones compartidas
 

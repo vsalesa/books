@@ -1,6 +1,6 @@
 # Bowl · What goes into the session context
 
-**Updated: 13 December 2026, 23:00 Madrid.** Packet: side D, control 452, anchored reference and rubric L2d/L5c/P5a. Only the visible turn was compared; the support, hidden join and other areas remain open.
+**Updated: 13 December 2026, 23:30 Madrid.** Packet: side D, control 452, anchored reference and rubric L2d/L5c/P5a. Only the visible skin shadow at the edge was compared; the hidden junction and support remain open.
 
 | Source | What enters and why | What stays out and when it would help |
 | --- | --- | --- |
@@ -60,3 +60,5 @@ The 12:00 session verified the foot controls and the F2/F3 contact zone; straps 
 [13 Dec., 22:30 Madrid session](../pruebas/pie/correas/conjunto/revision/CONTROL_CORREAS.md#visible-landmarks-for-d-at-the-heel): The reference separates the heel-side curve from the supporting face of the sole. In 452 they merge into a wedge and the overlay does not align both contact points. Diagnosis only, with no repaint or inferred link to C; retain 452. Next: independent local anchors for the sole and a check of the visible segment only.
 
 [13 Dec., 23:00 Madrid session](../pruebas/pie/correas/conjunto/revision/CONTROL_CORREAS.md#leather-turn-near-the-d-contact-536538): All three highlights change the crop, but the turn still merges into the dark wedge in the full foot. Retain 452 without raising the score. Next: review how heel skin separates from the visible end of the strip, without adding light to the edge or changing C.
+
+[13 Dec., 23:30 Madrid session](../pruebas/pie/correas/conjunto/revision/CONTROL_CORREAS.md#boundary-between-d-and-the-heel-539541): The shadow darkens the crop but does not separate skin and leather in the full foot. No variant adopted; retain 452. After two D hypotheses without improvement in the full foot, return to A: distinguish the leather reflection on its broad face from the narrow stitch highlight without redrawing the outline.

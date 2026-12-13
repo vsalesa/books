@@ -47,7 +47,7 @@ When shifting focus, update only the checks addressed and leave the others with 
 [Observations by piece](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md). Inferences about hidden areas have not been accepted as valid.
 
 - [ ] **Side section and width** · **Pending: width unverified**. Keep its actual narrowness; do not widen it to match A or B.
-- [ ] **Heel-facing edge** · **Pending: observed**. Distinguish the change of plane from the heel shadow.
+- [ ] **Heel-facing edge** · **Pending: tested**. Distinguish the change of plane from the heel shadow.
 - [ ] **Visible outer edge** · **Pending: observed**. Follow the edge down toward the sole only where visible.
 - [ ] **Thread and wear** · **Pending: no specific comparison**. Record which marks belong to the leather and which belong to the lower topstitching.
 - [ ] **Leather: turn, gradient and highlight** · **Pending: tested**. Try short edge accents and a turn that does not blend into one dark patch.
@@ -87,6 +87,24 @@ Rubric v2: L2d (0.67 nominal), continuity of the turn; L5c (0.59), emergence and
 Prepare the pie-correas group in an empty external directory, pinned to 718b00f50f511ff2269abe8017a53131586f36d1.
 
     python /path/to/estudio_d_giro_apoyo.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
+
+### Boundary between D and the heel 539–541
+
+13 Dec., 23:30 Madrid session. The local sole alignment was kept for comparison only, and the shadow was tested solely on the skin side without repainting C, the topstitching or the sole. A wide, concentrated and interrupted shadow were compared. The reference changes plane around the heel without drawing a uniform arc of shadow.
+
+[Boundary between D and the heel 539–541](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/imagenes/PIE_CORREA_D_LIMITE_TALON_COTEJO.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/scripts/estudio_d_limite_talon.py).
+
+- [x] **Verified:** 182, 154 and 170 pixels change, with no changes outside the local region.
+- [ ] **539, rejected:** the wide shadow extends the dark wedge instead of locating contact.
+- [ ] **540, rejected:** the dark accent does not clarify where the leather ends.
+- [ ] **541, rejected:** the interruption reduces the stripe effect but does not change how the full foot reads.
+- [ ] **Open:** reconsider contact shape together with visible value relationships. Do not infer the hidden segment.
+
+Rubric v2: L2d (0.67 nominal), continuity of the turn; L5c (0.59), distribution of soft and firm edges; P5a (0.40) remains open and is not scored from an isolated shadow. No effective weight calculated or duplicate penalty. Pinned FTS5, aligned crop, diagnostic 50% overlay and full foot; no QMD.
+
+Prepare the pie-correas group in an empty external directory, pinned to 1e09530ecd90025cc3bbe64baac7c6b46aae3e70.
+
+    python /path/to/estudio_d_limite_talon.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
 
 ## Shared junctions
 
