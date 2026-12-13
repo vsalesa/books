@@ -50,7 +50,7 @@ When shifting focus, update only the checks addressed and leave the others with 
 - [ ] **Heel-facing edge** · **Pending: observed**. Distinguish the change of plane from the heel shadow.
 - [ ] **Visible outer edge** · **Pending: observed**. Follow the edge down toward the sole only where visible.
 - [ ] **Thread and wear** · **Pending: no specific comparison**. Record which marks belong to the leather and which belong to the lower topstitching.
-- [ ] **Leather: turn, gradient and highlight** · **Pending**. Try short edge accents and a turn that does not blend into one dark patch.
+- [ ] **Leather: turn, gradient and highlight** · **Pending: tested**. Try short edge accents and a turn that does not blend into one dark patch.
 - [ ] **Descent to the sole and relationship with C** · **Pending**. Verify the visible section; do not assume whether C and D are one or two bands out of sight.
 - [ ] **Overall readability** · **Pending**. Check side continuity without turning it into a solid mass.
 
@@ -69,6 +69,24 @@ Rubric v2: P5a (0.40 nominal), contact point; P3c (0.50), verifiable occlusion; 
 Prepare the pie-correas group in an empty external directory, pinned to 4eb3d470b844d9bd9f819dc6af20168b68ae8e99.
 
     python /path/to/cotejo_d_talon_anclajes.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
+
+### Leather turn near the D contact 536–538
+
+13 Dec., 23:00 Madrid session. Two landmarks roughly aligned the upper face of the sole for comparison only. The reference separates skin, leather and the supporting face through changes of value and edges rather than a continuous bright stripe. A highlight was tested within the visible face of the study, with the leather path, topstitching, sole and C held fixed.
+
+[Leather turn near the D contact 536–538](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/imagenes/PIE_CORREA_D_GIRO_APOYO_COTEJO.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/scripts/estudio_d_giro_apoyo.py).
+
+- [x] **Verified:** 291, 307 and 273 pixels change, exclusively inside the local region.
+- [ ] **536, rejected:** the narrow highlight does not separate the planes in the full foot.
+- [ ] **537, rejected:** the broader highlight flattens the end instead of showing the contact.
+- [ ] **538, rejected:** the highlight fades without resolving how the strip reads.
+- [ ] **Open:** distinguish the end of the inner face and the contact; do not invent the hidden connection.
+
+Rubric v2: L2d (0.67 nominal), continuity of the turn; L5c (0.59), emergence and loss of the edge. P5a (0.40) remains open, not scored through the highlight. No effective weight calculated or duplicate penalty. Pinned FTS5, aligned crop, diagnostic 50% overlay and full foot; QMD not needed.
+
+Prepare the pie-correas group in an empty external directory, pinned to 718b00f50f511ff2269abe8017a53131586f36d1.
+
+    python /path/to/estudio_d_giro_apoyo.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
 
 ## Shared junctions
 

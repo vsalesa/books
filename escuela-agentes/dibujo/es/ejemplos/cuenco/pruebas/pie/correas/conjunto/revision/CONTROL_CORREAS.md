@@ -50,7 +50,7 @@ Al cambiar de foco, actualizar solo las comprobaciones intervenidas y mantener l
 - [ ] **Canto hacia el talón** · **Pendiente: observado**. Distinguir el cambio de plano de la sombra del talón.
 - [ ] **Canto exterior visible** · **Pendiente: observado**. Seguir el canto hacia la bajada a la suela solo donde sea visible.
 - [ ] **Hilo y desgaste** · **Pendiente: sin cotejo específico**. Registrar qué marcas pertenecen al cuero y cuáles al pespunte inferior.
-- [ ] **Cuero: giro, degradado y brillo** · **Pendiente**. Probar acentos cortos del borde y un giro que no se funda en un solo oscuro.
+- [ ] **Cuero: giro, degradado y brillo** · **Pendiente: ensayado**. Probar acentos cortos del borde y un giro que no se funda en un solo oscuro.
 - [ ] **Bajada a suela y relación con C** · **Pendiente**. Verificar el tramo visible; no suponer que C y D son una o dos bandas ocultas.
 - [ ] **Lectura conjunta** · **Pendiente**. Comprobar la continuidad lateral sin convertirla en una masa compacta.
 
@@ -69,6 +69,24 @@ Rúbrica v2: P5a (0,40 nominal), punto de apoyo; P3c (0,50), oclusión comprobab
 Preparar el grupo pie-correas en un directorio externo vacío, fijando 4eb3d470b844d9bd9f819dc6af20168b68ae8e99.
 
     python /path/to/cotejo_d_talon_anclajes.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
+
+### Giro del cuero junto al apoyo D 536–538
+
+13 dic., tanda 23:00 Madrid. Se alineó de forma orientativa la cara alta de la suela mediante dos anclas, solo para el cotejo. El original separa piel, cuero y cara de apoyo por cambios de valor y de canto, no por una raya clara continua. Se ensayó un claro dentro de la cara visible del estudio, con la ruta de cuero, el pespunte, la suela y C congelados.
+
+[Giro del cuero junto al apoyo D 536–538](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/imagenes/PIE_CORREA_D_GIRO_APOYO_COTEJO.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/scripts/estudio_d_giro_apoyo.py).
+
+- [x] **Verificado:** cambian 291, 307 y 273 píxeles, exclusivamente dentro de la zona local.
+- [ ] **536, descartado:** el claro estrecho no separa los planos en el conjunto.
+- [ ] **537, descartado:** el claro más ancho aplana el remate en vez de mostrar el apoyo.
+- [ ] **538, descartado:** el claro se pierde sin resolver la lectura de la banda.
+- [ ] **Pendiente:** deslindar la terminación de la cara interior y el apoyo; no inventar la conexión oculta.
+
+Rúbrica v2: L2d (0,67 nominal), continuidad del giro; L5c (0,59), aparición y pérdida del borde. P5a (0,40) se mantiene pendiente, no evaluado mediante el brillo. Sin peso efectivo calculado ni doble penalización. FTS5 fijado, recorte anclado, superposición diagnóstica al 50 % y pie entero; no se necesitó QMD.
+
+Preparar el grupo pie-correas en un directorio externo vacío, fijando 718b00f50f511ff2269abe8017a53131586f36d1.
+
+    python /path/to/estudio_d_giro_apoyo.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
 
 ## Uniones compartidas
 

@@ -1,6 +1,6 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
-**Actualizado: 13 de diciembre de 2026, 22:30 Madrid.** Paquete: lateral D, control 452, referencia anclada y rúbrica P5a/P3c/L2d. Separar giro, oclusión y suela antes de pintar. El resto de zonas conserva sus pendientes.
+**Actualizado: 13 de diciembre de 2026, 23:00 Madrid.** Paquete: lateral D, control 452, referencia anclada y rúbrica L2d/L5c/P5a. Se comparó solo el giro visible; el apoyo, la unión oculta y el resto de zonas siguen abiertos.
 
 | Fuente | Qué entra y por qué | Qué queda fuera y cuándo sería útil |
 | --- | --- | --- |
@@ -58,3 +58,5 @@ Tanda 16:00: [salida de B bajo A](../pruebas/pie/correas/conjunto/recorrido-y-fo
 [13 dic., tanda 22:00 Madrid](../pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#faceta-sin-raya-distal-en-f2-533535): La raya distal deja de dominar el recorte, pero la faceta más alta sigue pareciendo un brillo de piel y no una uña en el pie entero. Ninguna variante se incorpora; se conserva 452. Dos tandas de luz de uña sin mejora en el pie completo. Rotar a D: aislar el tramo visible del talón y comprobar su apoyo sin inferir por dónde continúa ni reabrir C.
 
 [13 dic., tanda 22:30 Madrid](../pruebas/pie/correas/conjunto/revision/CONTROL_CORREAS.md#anclas-visibles-de-d-junto-al-talón): El original separa la curva lateral del talón y la cara de apoyo de la suela. En 452 se funden en una cuña y la superposición no alinea ambos apoyos. Diagnóstico sin repintar ni inferir la unión con C; se conserva 452. Siguiente: anclas locales independientes para la suela y comprobación del único tramo visible.
+
+[13 dic., tanda 23:00 Madrid](../pruebas/pie/correas/conjunto/revision/CONTROL_CORREAS.md#giro-del-cuero-junto-al-apoyo-d-536538): Los tres claros cambian el recorte, pero el giro todavía se funde con la cuña oscura en el pie entero. Se conserva 452 sin subir la nota. Siguiente: revisar la separación entre la piel del talón y la terminación visible del tramo, sin añadir luz al canto ni alterar C.

@@ -1,6 +1,6 @@
 # Bowl · What goes into the session context
 
-**Updated: 13 December 2026, 22:30 Madrid.** Packet: side D, control 452, anchored reference and rubric P5a/P3c/L2d. Separate turn, occlusion and sole before painting. All other areas retain their open items.
+**Updated: 13 December 2026, 23:00 Madrid.** Packet: side D, control 452, anchored reference and rubric L2d/L5c/P5a. Only the visible turn was compared; the support, hidden join and other areas remain open.
 
 | Source | What enters and why | What stays out and when it would help |
 | --- | --- | --- |
@@ -58,3 +58,5 @@ The 12:00 session verified the foot controls and the F2/F3 contact zone; straps 
 [13 Dec., 22:00 Madrid session](../pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#facet-without-the-distal-stripe-on-f2-533535): The distal stripe no longer dominates the crop, but the higher facet still reads as a skin highlight rather than a nail in the full foot. No variant adopted; retain 452. Two nail-light sessions without improvement in the full foot. Rotate to D: isolate the visible heel segment and check its contact without inferring its hidden route or reopening C.
 
 [13 Dec., 22:30 Madrid session](../pruebas/pie/correas/conjunto/revision/CONTROL_CORREAS.md#visible-landmarks-for-d-at-the-heel): The reference separates the heel-side curve from the supporting face of the sole. In 452 they merge into a wedge and the overlay does not align both contact points. Diagnosis only, with no repaint or inferred link to C; retain 452. Next: independent local anchors for the sole and a check of the visible segment only.
+
+[13 Dec., 23:00 Madrid session](../pruebas/pie/correas/conjunto/revision/CONTROL_CORREAS.md#leather-turn-near-the-d-contact-536538): All three highlights change the crop, but the turn still merges into the dark wedge in the full foot. Retain 452 without raising the score. Next: review how heel skin separates from the visible end of the strip, without adding light to the edge or changing C.
