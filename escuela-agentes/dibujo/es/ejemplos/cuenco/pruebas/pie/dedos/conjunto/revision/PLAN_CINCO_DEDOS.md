@@ -71,3 +71,15 @@ Usar B como prueba de que se puede eliminar el borde doble sin dibujar otra lín
 - [ ] **Siguiente comprobación:** separar el borde de apoyo de la caída real de cada punta. No subir contraste ni añadir grano hasta entender esa transición.
 
 Los pesos efectivos no se han fijado. Sin selección ni cambio de nota.
+
+## Apoyos disparejos F2/F3 482–484
+
+**13 dic., tanda 12:30 Madrid.** Se separaron el giro de cada punta y dos puntos de apoyo oblicuos no simétricos. [Original, control y cotejos a dos escalas](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/f2-f3-asiento/imagenes/PIE_F2_F3_RAICES_COTEJO.jpg) · [Script reproducible](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/f2-f3-asiento/scripts/estudio_apoyos_disparejos_f2_f3.py). Se conservan contorno, uñas, correas y todo lo externo a la máscara.
+ 
+- [x] **Contorno y zonas vecinas preservados.** Cero diferencias fuera de la máscara.
+- [ ] **482, raíces disparejas:** descartada. Los pequeños apoyos separan la sombra en detalle, pero no eliminan la apariencia de flotar. P5a (0,40 nominal).
+- [ ] **483, caídas independientes:** descartada. F2 presenta un plano más claro, pero el giro se aplana en la vista de entrega. L2a (0,79), L2d (0,67).
+- [ ] **484, apoyo y giro:** descartada. Juntos dibujan un arco de sombra más oscuro sin asentar los dedos; L5c (0,59) y P5a no penalizan dos veces ese mismo fallo.
+- [ ] **Siguiente:** después de dos tandas sin mejora en el conjunto, rotar al borde/solape de F4 con F5. No extender F2/F3 ni cambiar uñas, plantilla, correas o notas.
+
+Pesos efectivos no fijados. 452 sigue como control; ninguna candidata se incorpora.

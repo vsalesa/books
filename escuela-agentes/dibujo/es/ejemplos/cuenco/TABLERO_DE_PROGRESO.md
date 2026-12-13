@@ -31,7 +31,12 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 13 dic., tanda 12:00 Madrid · 479–481, apoyo de F2/F3 · 6 cotejos nuevos desde el envío 473–475.
+**Último cotejo para el SVG:** 13 dic., tanda 12:30 Madrid · 482–484, apoyos disparejos F2/F3 · 9 cotejos nuevos desde el envío 473–475.
+
+### 13 dic., tanda 12:30 Madrid · Separar la raíz de la sombra del giro de cada punta
+
+[Cotejo 482–484](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/f2-f3-asiento/imagenes/PIE_F2_F3_RAICES_COTEJO.jpg) · [Plan y revisión focal](pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#apoyos-disparejos-f2f3-482484). 482 fragmenta las sombras pero no elimina la apariencia de flotar. 483 aclara el plano de F2 sin resolver su giro al reducir. 484 deja un arco de sombra más oscuro, no un apoyo convincente. Sin integración, 452 y máster intactos.
+
 
 ### 13 dic., tanda 12:00 Madrid · Acotar el apoyo de F2/F3 antes del grano
 

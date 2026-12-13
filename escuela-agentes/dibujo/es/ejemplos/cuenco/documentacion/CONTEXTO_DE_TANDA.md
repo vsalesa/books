@@ -1,6 +1,6 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
-**Actualizado: 13 de diciembre de 2026, 12:00 Madrid.** Esta ficha muestra el paquete de trabajo, no el historial completo ni un medidor de capacidad. Pruebas 476–478 de A y 479–481 de F2/F3 no incorporadas. El control 452 sigue intacto. Usar el plan de los cinco dedos para decidir el apoyo de F2/F3 antes de añadir grano.
+**Actualizado: 13 de diciembre de 2026, 12:30 Madrid.** Esta ficha muestra el paquete de trabajo, no el historial completo ni un medidor de capacidad. Pruebas 476–478 de A y 479–481 de F2/F3 no incorporadas. El control 452 sigue intacto. Usar el plan de los cinco dedos para decidir el apoyo de F2/F3 antes de añadir grano.
 
 | Fuente | Qué entra y por qué | Qué queda fuera y cuándo sería útil |
 | --- | --- | --- |
@@ -16,3 +16,5 @@
 En la tanda de las 11:30 se recuperó el paquete correa-a del commit bdffab0, sin requisitos ausentes. Se abrieron el original y el control, y se juzgaron tres variantes. No se cargó el historial completo ni se confundió recuperación de fuentes con validación visual.
 
 En la tanda de las 12:00 se verificaron los controles del pie y la zona de apoyo F2/F3; no se reabrieron las correas A ni C. [Plan y revisión focal](../pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#apoyo-f2f3-479481).
+
+Tanda 12:30: las variantes 482–484 tampoco asentaron F2/F3 al reducir. Se mantienen los pendientes y se rota al borde y solape F4/F5.

@@ -31,7 +31,12 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 13 Dec., 12:00 Madrid round · 479–481, F2/F3 contact · 6 new comparisons since 473–475 were sent.
+**Latest comparison for the SVG:** 13 Dec., 12:30 Madrid session · 482–484, uneven F2/F3 contact · 9 new comparisons since submission 473–475.
+
+### 13 Dec., 12:30 Madrid session · Separate each tip turn from the contact-shadow root
+
+[Comparison 482–484](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/f2-f3-asiento/imagenes/PIE_F2_F3_RAICES_COTEJO.jpg) · [Focused review and plan](pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#uneven-f2f3-contact-482484). 482 breaks the shadows into shorter marks but the toes still appear to float. 483 makes F2’s plane clearer without resolving the turn when reduced. 484 forms a darker shadow arc rather than convincing contact. Nothing integrated; control 452 and the master remain intact.
+
 
 ### 13 Dec., 12:00 Madrid round · Define F2/F3 contact before adding grain
 

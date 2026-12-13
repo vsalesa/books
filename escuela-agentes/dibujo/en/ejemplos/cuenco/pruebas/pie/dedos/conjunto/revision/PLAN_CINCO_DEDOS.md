@@ -71,3 +71,15 @@ Use B to show that the double edge can be removed without drawing another shadow
 - [ ] **Next check:** separate the contact edge from each tip's actual value falloff. Do not raise contrast or add grain before understanding the transition.
 
 No effective weights have been set. No candidate selected and no score changed.
+
+## Uneven F2/F3 contact 482–484
+
+**13 December, 12:30 Madrid session.** Tested separate tip turns and two asymmetric, oblique contact roots. [Original, control and comparisons at two scales](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/f2-f3-asiento/imagenes/PIE_F2_F3_RAICES_COTEJO.jpg) · [Reproduction script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/f2-f3-asiento/scripts/estudio_apoyos_disparejos_f2_f3.py). Outlines, nails, straps and everything outside the mask are preserved.
+
+- [x] **Outline and neighbouring areas preserved.** No differences outside the mask.
+- [ ] **482, uneven roots:** rejected. Short contact marks separate the shadows in detail but do not stop the toes appearing to float. P5a (0.40 nominal).
+- [ ] **483, independent tip falloffs:** rejected. F2 has a clearer plane, but its turn flattens at delivery scale. L2a (0.79), L2d (0.67).
+- [ ] **484, contact and tip turn:** rejected. Together they create a darker shadow arc without grounding the toes; L5c (0.59) and P5a do not penalise that same fault twice.
+- [ ] **Next:** after two sessions without an improvement in the whole foot, rotate to the F4 edge and its overlap with F5. Do not extend F2/F3 or change nails, the insole, straps or scores.
+
+Effective weights not assigned. 452 remains the control; no candidate was integrated.
