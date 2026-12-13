@@ -1,6 +1,6 @@
 # Revisión del bodegón: primera vuelta tras la auditoría
 
-[Antes y después, con recortes y prueba con/sin pluma](BODEGON_ESCRITORIO_REVISION.jpg) · [Dibujo en tamaño completo](BODEGON_ESCRITORIO.jpg).
+[Antes y después, con recortes y prueba con/sin pluma](../../../ejemplos/bodegon-escritorio/BODEGON_ESCRITORIO_REVISION.jpg) · [Dibujo en tamaño completo](../../../ejemplos/bodegon-escritorio/BODEGON_ESCRITORIO.jpg).
 [Auditoría de partida y definición de la muestra](https://github.com/vsalesa/books/blob/2570812174b193323d285f6416c386a62d20871e/escuela-agentes/dibujo/ejemplos/bodegon-escritorio/AUDITORIA_RUBRICA.md).
 
 El orden de corrección sale de la rúbrica: paño, respuesta del latón, aristas de loza y acabado del resto. Se conservaron encuadre, iluminación general, forma en planta del tintero y papel dominante de la vela. No se usó generador de imágenes ni píxeles de la referencia. Para el tintero se ensayó la lectura con y sin pluma. En la versión con pluma el uso se lee de lejos; sin pluma se ve mejor la propia tinta. Se conserva la primera por la lectura en la composición, con la segunda opción reproducible desde el mismo script.
@@ -40,7 +40,7 @@ El orden de corrección sale de la rúbrica: paño, respuesta del latón, arista
 
 ## 12 dic. · El tintero tiene pigmento, esmalte y tinta por separado
 
-[Comparación con luz encendida y apagada](BODEGON_TINTERO_ESMALTE_COTEJO.jpg) · [Referencia de material: tintero del Met](https://collectionapi.metmuseum.org/api/collection/v1/iiif/4424/45954/main-image).
+[Comparación con luz encendida y apagada](../../../ejemplos/bodegon-escritorio/BODEGON_TINTERO_ESMALTE_COTEJO.jpg) · [Referencia de material: tintero del Met](https://collectionapi.metmuseum.org/api/collection/v1/iiif/4424/45954/main-image).
 
 En el original se ven depósitos de azul más densos al reunirse las caras, una cubierta crema y puntos donde el borde pierde esmalte. La versión anterior insinuaba loza por el dibujo azul, pero las caras seguían mates. En esta revisión, una luz estrecha del lado derecho recorre el giro, se interrumpe y no perfila todo el objeto. Debajo queda el pigmento: el azul acumulado no desaparece al quitar el brillo nuevo. El oscuro y el reflejo dentro del tintero se conservan; no se vuelven otro reflejo del esmalte.
 

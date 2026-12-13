@@ -3,7 +3,7 @@
 **Resultado: no pasa el control de realismo.** La construcción y el apoyo son más convincentes que la respuesta del material. En la muestra diagnóstica, el recorrido de la trama del paño es el fallo individual de mayor prioridad; el candelabro tiene una silueta clara pero el latón no convence. Esta auditoría no cambia el render ni otorga nota final.
 
 - [Render evaluado, revisión congelada](https://raw.githubusercontent.com/vsalesa/books/425d48d976fac45c7d46bc04502f36c422804783/escuela-agentes/dibujo/ejemplos/bodegon-escritorio/BODEGON_ESCRITORIO.jpg).
-- [Recortes auditados, igual conversión a gris](BODEGON_ESCRITORIO_RECORTES_AUDITORIA.jpg) · [Control de bloqueo y salida del estudio](BODEGON_ESCRITORIO_COTEJO.jpg).
+- [Recortes auditados, igual conversión a gris](../../../ejemplos/bodegon-escritorio/BODEGON_ESCRITORIO_RECORTES_AUDITORIA.jpg) · [Control de bloqueo y salida del estudio](../../../ejemplos/bodegon-escritorio/BODEGON_ESCRITORIO_COTEJO.jpg).
 - [Rúbrica v2 congelada](https://github.com/vsalesa/books/blob/a4cb5e30aecebf68de541321c2c948ca93779582/escuela-agentes/dibujo/skills/copiar-por-observacion/RUBRICA_CORRESPONDENCIA_VISUAL.md).
 - Referencias observadas para rasgos, no para copiar encuadre: [candelabro de latón del Met](https://www.metmuseum.org/art/collection/search/1293), [tintero de loza vidriada del Met](https://www.metmuseum.org/art/collection/search/4424) y [paño en *Dish of Apples* del Met](https://www.metmuseum.org/art/collection/search/437989). La escena propia tiene ventana alta a la derecha y una vela apagada.
 

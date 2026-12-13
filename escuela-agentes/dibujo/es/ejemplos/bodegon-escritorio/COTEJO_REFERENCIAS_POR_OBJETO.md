@@ -1,6 +1,6 @@
 # Bodegón de escritorio: original de referencia sobre cada objeto
 
-[Superposiciones al 50 %](BODEGON_SUPERPOSICIONES.jpg) · [Antes y después del platillo](BODEGON_PLATILLO_COTEJO.jpg) · [Bodegón actualizado](BODEGON_ESCRITORIO.jpg).
+[Superposiciones al 50 %](../../../ejemplos/bodegon-escritorio/BODEGON_SUPERPOSICIONES.jpg) · [Antes y después del platillo](../../../ejemplos/bodegon-escritorio/BODEGON_PLATILLO_COTEJO.jpg) · [Bodegón actualizado](../../../ejemplos/bodegon-escritorio/BODEGON_ESCRITORIO.jpg).
 
 No existe un original de la escena completa. Se ajustan dos anclas por objeto con traslación, escala uniforme y giro, sin estirar la perspectiva. A la izquierda está nuestro estudio; en medio, el recorte de la referencia al 50 %; a la derecha, el recorte aislado. No se convierte el desacuerdo de encuadre, postura o iluminación en una nota de semejanza. Las referencias nuevas se identifican como tales.
 
