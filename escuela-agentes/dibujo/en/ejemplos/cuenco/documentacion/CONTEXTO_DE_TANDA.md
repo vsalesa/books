@@ -1,6 +1,6 @@
 # Bowl · What goes into the session context
 
-**Updated: 13 December 2026, 20:30 Madrid.** Packet: F1, control 452, anchored reference and rubric M1c/M1d/L2g. Overlay and full foot also checked. All other areas retain their open items.
+**Updated: 13 December 2026, 21:00 Madrid.** Packet: F1, control 452, anchored reference and rubric M1c/M1d/L2g. Overlay and full foot also checked. All other areas retain their open items.
 
 | Source | What enters and why | What stays out and when it would help |
 | --- | --- | --- |
@@ -50,3 +50,5 @@ The 12:00 session verified the foot controls and the F2/F3 contact zone; straps 
 [13 Dec., 20:00 Madrid session](../pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#thread-following-the-edge-521523): The interrupted thread now follows the edge in the crop and is visible in the full foot. It still starts abruptly and looks applied to the leather rather than disappearing into it. No trial adopted; retain 452. The two stitch studies leave the attachment unresolved. Rotate to the big toe: test variable graphite grain on the existing shadow without altering shape or nail.
 
 [13 Dec., 20:30 Madrid session](../pruebas/pie/dedos/f1/revision/PLAN_MICRO_DEDO_GORDO.md#paper-reserves-in-f1-524526): Fine reserves disappear when reduced; grouped or stronger reserves show in the crop but form a bright island that does not follow the turn. No improvement holds in the full foot. Retain 452; score unchanged. Next: orient graphite deposits with the plane change and protect the nail.
+
+[13 Dec., 21:00 Madrid session](../pruebas/pie/dedos/f1/revision/PLAN_MICRO_DEDO_GORDO.md#graphite-following-the-turn-of-f1-527529): The short weave disappears; directional passes turn highlights into small scratches rather than graphite paper reserves. No improvement holds in the full foot; retain 452 and the score. After two local texture hypotheses without improvement in the full foot, rotate to the F2 nail without moving its outline: check its plane and where its free edge fades.

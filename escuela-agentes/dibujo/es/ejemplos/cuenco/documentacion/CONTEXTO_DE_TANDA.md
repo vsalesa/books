@@ -1,6 +1,6 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
-**Actualizado: 13 de diciembre de 2026, 20:30 Madrid.** Paquete: F1, control 452, referencia anclada y rúbrica M1c/M1d/L2g. Revisados también la superposición y el pie entero. Las demás zonas conservan sus pendientes.
+**Actualizado: 13 de diciembre de 2026, 21:00 Madrid.** Paquete: F1, control 452, referencia anclada y rúbrica M1c/M1d/L2g. Revisados también la superposición y el pie entero. Las demás zonas conservan sus pendientes.
 
 | Fuente | Qué entra y por qué | Qué queda fuera y cuándo sería útil |
 | --- | --- | --- |
@@ -50,3 +50,5 @@ Tanda 16:00: [salida de B bajo A](../pruebas/pie/correas/conjunto/recorrido-y-fo
 [13 dic., tanda 20:00 Madrid](../pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#hilo-siguiendo-el-canto-521523): El hilo discontinuo ya sigue el canto en el recorte y se distingue en el pie entero. Aún arranca de golpe y parece aplicado sobre el cuero, sin hundirse en él. No se incorpora ninguna prueba; se conserva 452. Las dos tandas del cosido dejan pendiente su anclaje. Rotar al dedo gordo: probar grano variable de grafito en la sombra existente sin cambiar forma ni uña.
 
 [13 dic., tanda 20:30 Madrid](../pruebas/pie/dedos/f1/revision/PLAN_MICRO_DEDO_GORDO.md#reservas-de-papel-en-f1-524526): Las reservas finas se pierden al reducir; las agrupadas o más fuertes se ven en el recorte, pero forman una isla clara que no sigue el giro. Ninguna mejora se sostiene en el pie entero. Se conserva 452 y no sube la nota. Siguiente: orientar el depósito por el cambio de plano y proteger la uña.
+
+[13 dic., tanda 21:00 Madrid](../pruebas/pie/dedos/f1/revision/PLAN_MICRO_DEDO_GORDO.md#grafito-siguiendo-el-giro-de-f1-527529): La trama corta se pierde; las direccionales convierten los claros en pequeños rayones, no en reservas de grafito. Ninguna mejora se sostiene en el pie entero; conservar 452 y la puntuación. Tras dos hipótesis de textura local sin mejora en el conjunto, rotar a la uña de F2 sin desplazar su contorno: revisar su plano y dónde se pierde su borde libre.

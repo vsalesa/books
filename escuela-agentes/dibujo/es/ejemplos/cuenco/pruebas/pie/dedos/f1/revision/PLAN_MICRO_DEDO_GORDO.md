@@ -32,3 +32,21 @@ Rúbrica v2: M1c (0,80 nominal), distribución; M1d (0,80), grano frente a manch
 Preparar el grupo pie-correas en un directorio externo vacío, fijando ad48444951c448430374dd6e0b4a3008cdb1bcdc.
 
     python /path/to/estudio_f1_reservas_papel.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
+
+## Grafito siguiendo el giro de F1 527–529
+
+13 dic., tanda 21:00 Madrid. Se mantuvo 452 y solo se modificó la media tinta lateral: una franja abierta protegida junto a la uña, con el grano orientado tangente a las líneas de igual valor del estudio. Se conservó su media de luminancia y no se usó el original como materia prima, solo como diagnóstico anclado al 50 %.
+
+[Grafito siguiendo el giro de F1 527–529](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/f1/papel-y-grafito/imagenes/PIE_F1_GRAFITO_DIRECCION_COTEJO.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/f1/papel-y-grafito/scripts/estudio_f1_grafito_direccion.py).
+
+- [x] **Verificado:** cambian 392, 431 y 449 píxeles, sin cambios fuera de la máscara.
+- [ ] **527, descartado:** la trama corta no modifica la lectura del flanco en el pie entero.
+- [ ] **528, descartado:** el claro localizado se alarga como un rayón sobre una media tinta todavía lisa.
+- [ ] **529, descartado:** los claros alargados compiten con la lectura de la curva y desaparecen al reducir.
+- [ ] **Pendiente:** rehacer la transición tonal antes de repetir la textura. El apoyo y la uña siguen abiertos.
+
+Rúbrica v2: M1c (0,80 nominal), distribución; M1d (0,80), papel frente a pigmento; L2g (0,45), coherencia con el plano sin duplicar la penalización. Sin cálculo del peso efectivo; F1 sigue en 1/4. FTS5 sobre la revisión fijada; sin QMD.
+
+Preparar el grupo pie-correas en un directorio externo vacío, fijando a0f888ee2c183fb78094975dc9b594f83f3bf051.
+
+    python /path/to/estudio_f1_grafito_direccion.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png

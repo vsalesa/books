@@ -32,3 +32,21 @@ Rubric v2: M1c (0.80 nominal), distribution; M1d (0.80), grain versus staining; 
 Prepare the pie-correas group in an empty external directory, pinned to ad48444951c448430374dd6e0b4a3008cdb1bcdc.
 
     python /path/to/estudio_f1_reservas_papel.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
+
+## Graphite following the turn of F1 527–529
+
+13 Dec., 21:00 Madrid session. Control 452 was kept intact and only the lateral halftone was edited: an open strip protected next to the nail, with grain oriented tangent to equal-value lines in the study. Its mean luminance was preserved, and the original was only used as anchored 50% diagnosis, never as painting input.
+
+[Graphite following the turn of F1 527–529](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/f1/papel-y-grafito/imagenes/PIE_F1_GRAFITO_DIRECCION_COTEJO.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/f1/papel-y-grafito/scripts/estudio_f1_grafito_direccion.py).
+
+- [x] **Verified:** 392, 431 and 449 pixels change, with no changes outside the mask.
+- [ ] **527, rejected:** the short weave does not change the reading of the flank in the full foot.
+- [ ] **528, rejected:** the localized highlight stretches into a scratch over a still-smooth halftone.
+- [ ] **529, rejected:** elongated highlights compete with the curve and disappear when reduced.
+- [ ] **Open:** rebuild the tonal transition before repeating the texture. Support and nail remain open.
+
+Rubric v2: M1c (0.80 nominal), distribution; M1d (0.80), paper versus pigment; L2g (0.45), coherence with the plane without double-penalizing. No effective weight calculated; F1 remains 1/4. FTS5 on the pinned review; no QMD.
+
+Prepare the pie-correas group in an empty external directory, pinned to a0f888ee2c183fb78094975dc9b594f83f3bf051.
+
+    python /path/to/estudio_f1_grafito_direccion.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
