@@ -14,3 +14,21 @@
 **Resultado de la microprueba:** la forma A retrae visualmente la punta, pero deja un reborde claro artificial junto a la suela. B distingue mejor la uña, pero no corrige ese reborde. No se adopta el retoque. Para la próxima prueba, reconstruir explícitamente el contorno conjunto dedo–suela en vez de deformar la mancha de luz existente; luego repetir las tres marcas pequeñas con la forma ya resuelta. No propagar este fallo a otros dedos. En A cambian 1.493 píxeles de la zona; en B, 859 respecto a A. El alfa del montaje y todos los píxeles fuera de la zona delimitada se mantienen. No se integra ninguna capa.
 
 Regenerar desde el montaje sepia fijado en `3c08de5f1df80d54031f039529b3152bcd3b2790`: `python estudio_un_dedo.py CUENCO_MONTAJE_SEPIA.ora --reference original.png --out prueba`. Usa los ensayos previos de `estudio_nudo_y_dedos.py` y `estudio_cuerda_pie_sepia.py`.
+
+## Reservas de papel en F1 524–526
+
+13 dic., tanda 20:30 Madrid. La referencia alterna pequeñas reservas de papel y depósitos de lápiz con densidad desigual, sin borde blanco continuo. El control 452 suaviza esa transición. La superposición al 50 % orienta la zona pero no registra el contorno con precisión de un píxel. Solo se ensayó la media tinta lateral con media tonal conservada; sin retocar proporciones, uña ni correas.
+
+[Reservas de papel en F1 524–526](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/f1/papel-y-grafito/imagenes/PIE_F1_SOMBRA_RESERVAS_COTEJO.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/f1/papel-y-grafito/scripts/estudio_f1_reservas_papel.py).
+
+- [x] **Verificado:** 481, 543 y 619 píxeles cambian respectivamente; todos los píxeles fuera de la máscara son idénticos al control.
+- [ ] **524, descartado:** reservas imperceptibles a escala del pie.
+- [ ] **525, descartado:** grano en recorte sin mejora del flanco en conjunto.
+- [ ] **526, descartado:** se lee como punteado claro, no papel entre trazos.
+- [ ] **Pendiente:** orientar la carga por el plano, no como óvalo. Uña y apoyo siguen abiertos.
+
+Rúbrica v2: M1c (0,80 nominal), distribución; M1d (0,80), grano frente a mancha; L2g (0,45), coherencia de luz en el giro, sin volver a penalizar la distribución. Sin peso efectivo calculado. F1 sigue en 1/4. Comparación asistida por FTS5 fijado, recorte, superposición y pie entero; no se necesitó QMD.
+
+Preparar el grupo pie-correas en un directorio externo vacío, fijando ad48444951c448430374dd6e0b4a3008cdb1bcdc.
+
+    python /path/to/estudio_f1_reservas_papel.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png

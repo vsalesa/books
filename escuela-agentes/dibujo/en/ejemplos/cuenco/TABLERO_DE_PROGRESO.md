@@ -31,7 +31,11 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 13 Dec., 20:00 Madrid session · Thread following the edge 521–523 · 30 new comparisons since submission 491–493.
+**Latest comparison for the SVG:** 13 Dec., 20:30 Madrid session · Paper reserves in F1 524–526 · 33 new comparisons since submission 491–493.
+
+### Paper reserves in F1 524–526
+
+[Paper reserves in F1 524–526](../../../common/ejemplos/cuenco/pruebas/pie/dedos/f1/papel-y-grafito/imagenes/PIE_F1_SOMBRA_RESERVAS_COTEJO.jpg) · [524–526](pruebas/pie/dedos/f1/revision/PLAN_MICRO_DEDO_GORDO.md#paper-reserves-in-f1-524526). Fine reserves disappear when reduced; grouped or stronger reserves show in the crop but form a bright island that does not follow the turn. No improvement holds in the full foot. Retain 452; score unchanged.
 
 ### Thread following the edge 521–523
 
@@ -2481,7 +2485,7 @@ In the records below, “comparison” points to the best available evidence, no
 
 | ID | Detail | Score | Status | What is missing or should be retained | Comparison and selection |
 |---|---|---:|---|---|---|
-| F1 | Big toe: form, junction, nail | 1/4 | [orientation checked](pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#orientacion-y-apoyo-f1) | Delimit silhouette and contact before tonal modeling. | [Original and composite](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/encaje/imagenes/PIE_ORIENTACION_COMPARATIVA.jpg). The candidate tip still lacks verifiable contour and contact; previous maps do not validate F1. |
+| F1 | Big toe: form, junction, nail | 1/4 | [orientation checked](pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#orientacion-y-apoyo-f1) | Delimit silhouette and contact before tonal modeling. · [524–526](../../../common/ejemplos/cuenco/pruebas/pie/dedos/f1/papel-y-grafito/imagenes/PIE_F1_SOMBRA_RESERVAS_COTEJO.jpg) | Reserves 524–526 do not improve the full foot. Retain 452; form, contact and nail remain open. |
 | F2 | Second toe: tip, junction, nail | 1/4 | [paired trial](../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/imagenes/DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg) | Adjust the distal plane and blend the turn toward the third toe with no hard border. | [Comparison](../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/imagenes/DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg). Not promoted. The difference in height does not hold without resolving the junction with the third. [New trial](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/imagenes/DEDOS_PLANOS_DISTALES_COMPARATIVA.jpg): shorter plane still does not join F3. |
 | F3 | Third toe: axis, crease, nail | 1/4 | [tested](pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md) | Keep the oblique axis and give the nail a soft, partial edge. | [Comparison](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/imagenes/CINCO_DEDOS_COMPARATIVA.jpg). Nail and axis clearer in the crop; finish not approved. |
 | F4 | Fourth toe: proportion, junction, nail | 1/4 | [tested](pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md) | Shorten and narrow relative to third toe without blackening contact. | [Comparison](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/imagenes/CINCO_DEDOS_COMPARATIVA.jpg). No accepted variant; the front remains smooth and insufficiently distinct from the third. |

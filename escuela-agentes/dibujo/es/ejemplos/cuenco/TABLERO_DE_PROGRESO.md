@@ -31,7 +31,11 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 13 dic., tanda 20:00 Madrid · Hilo siguiendo el canto 521–523 · 30 cotejos nuevos desde el envío 491–493.
+**Último cotejo para el SVG:** 13 dic., tanda 20:30 Madrid · Reservas de papel en F1 524–526 · 33 cotejos nuevos desde el envío 491–493.
+
+### Reservas de papel en F1 524–526
+
+[Reservas de papel en F1 524–526](../../../common/ejemplos/cuenco/pruebas/pie/dedos/f1/papel-y-grafito/imagenes/PIE_F1_SOMBRA_RESERVAS_COTEJO.jpg) · [524–526](pruebas/pie/dedos/f1/revision/PLAN_MICRO_DEDO_GORDO.md#reservas-de-papel-en-f1-524526). Las reservas finas se pierden al reducir; las agrupadas o más fuertes se ven en el recorte, pero forman una isla clara que no sigue el giro. Ninguna mejora se sostiene en el pie entero. Se conserva 452 y no sube la nota.
 
 ### Hilo siguiendo el canto 521–523
 
@@ -2481,7 +2485,7 @@ En las fichas de abajo, «comparativa» señala la mejor evidencia disponible, n
 
 | ID | Detalle | Nota | Estado | Qué falta o qué conservar | Comparativa y selección |
 |---|---|---:|---|---|---|
-| F1 | Dedo gordo: forma, unión, uña | 1/4 | [orientación cotejada](pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#orientacion-y-apoyo-f1) | Delimitar silueta y apoyo antes del modelado tonal. | [Original y montaje](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/encaje/imagenes/PIE_ORIENTACION_COMPARATIVA.jpg). El extremo candidato aún no tiene contorno ni apoyo propios verificables en el montaje; los mapas anteriores no validan F1. |
+| F1 | Dedo gordo: forma, unión, uña | 1/4 | [orientación cotejada](pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#orientacion-y-apoyo-f1) | Delimitar silueta y apoyo antes del modelado tonal. · [524–526](../../../common/ejemplos/cuenco/pruebas/pie/dedos/f1/papel-y-grafito/imagenes/PIE_F1_SOMBRA_RESERVAS_COTEJO.jpg) | Las reservas 524–526 no mejoran el pie entero. 452 retenido; forma, apoyo y uña siguen abiertos. |
 | F2 | Segundo dedo: punta, unión, uña | 1/4 | [ensayado en pareja](../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/imagenes/DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg) | Ajustar el plano distal y fundir el giro hacia el tercer dedo sin un borde duro. | [Comparativa](../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/imagenes/DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg). Sin promoción. La diferencia de altura no se sostiene sin resolver la unión con el tercero.  [Nueva prueba](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/imagenes/DEDOS_PLANOS_DISTALES_COMPARATIVA.jpg): El plano más corto sigue sin integrarse con F3. |
 | F3 | Tercer dedo: eje, pliegue, uña | 1/4 | [ensayado](pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md) | Conservar el eje oblicuo y dar a la uña un borde parcial y blando. | [Comparativa](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/imagenes/CINCO_DEDOS_COMPARATIVA.jpg). Uña y eje más distinguibles en el recorte, sin aprobación del acabado. |
 | F4 | Cuarto dedo: proporción, unión, uña | 1/4 | [ensayado](pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md) | Acortar y estrechar frente al tercero sin ennegrecer el contacto. | [Comparativa](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/imagenes/CINCO_DEDOS_COMPARATIVA.jpg). Sin variante aceptada; la parte anterior sigue lisa y poco diferenciada del tercero. |

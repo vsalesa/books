@@ -14,3 +14,21 @@
 **Microtrial result:** shape A makes the tip look more retracted but leaves an artificial light rim next to the sole. B defines the nail better but does not fix that rim. The retouch is not adopted. For the next trial, explicitly rebuild the combined toe–sole outline instead of deforming the existing light patch; repeat the three small marks only once the shape is resolved. Do not carry this flaw over to the other toes. In A, 1,493 pixels in the area change; in B, 859 relative to A. The composite's alpha and every pixel outside the designated area remain unchanged. No layer is integrated.
 
 Regenerate from the sepia composite pinned at `3c08de5f1df80d54031f039529b3152bcd3b2790`: `python estudio_un_dedo.py CUENCO_MONTAJE_SEPIA.ora --reference original.png --out prueba`. Uses the earlier trials `estudio_nudo_y_dedos.py` and `estudio_cuerda_pie_sepia.py`.
+
+## Paper reserves in F1 524–526
+
+13 Dec., 20:30 Madrid session. The reference alternates tiny paper reserves and uneven graphite deposits, without a continuous white rim. Control 452 smooths that transition. The 50% overlay locates the area but does not register the outline with pixel accuracy. Only the lateral halftone was tried with mean tone held constant; proportions, nail and straps were untouched.
+
+[Paper reserves in F1 524–526](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/f1/papel-y-grafito/imagenes/PIE_F1_SOMBRA_RESERVAS_COTEJO.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/f1/papel-y-grafito/scripts/estudio_f1_reservas_papel.py).
+
+- [x] **Verified:** 481, 543 and 619 pixels change respectively; all pixels outside the mask are identical to the control.
+- [ ] **524, rejected:** reserves imperceptible at foot scale.
+- [ ] **525, rejected:** grain in the crop without flank improvement in the full foot.
+- [ ] **526, rejected:** reads as bright stippling rather than paper between marks.
+- [ ] **Open:** orient graphite deposits with the plane, not as an oval. Nail and support still open.
+
+Rubric v2: M1c (0.80 nominal), distribution; M1d (0.80), grain versus staining; L2g (0.45), coherence of light through the turn, without penalizing distribution again. No effective weight calculated. F1 remains 1/4. Comparison supported by pinned FTS5, crop, overlay and full foot; QMD not needed.
+
+Prepare the pie-correas group in an empty external directory, pinned to ad48444951c448430374dd6e0b4a3008cdb1bcdc.
+
+    python /path/to/estudio_f1_reservas_papel.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png

@@ -5,7 +5,7 @@
 Una casilla se marca solo con 4/4, un estado verificado y evidencia. Un ensayo, una selección provisional, un 3/4 o una nota ausente no cierran una comprobación.
 Esta lista se genera desde el [tablero](TABLERO_DE_PROGRESO.md#última-evolución-del-dibujo), no se edita por separado.
 
-**Última revisión:** 13 dic., tanda 20:00 Madrid · Hilo siguiendo el canto 521–523 · 30 cotejos nuevos desde el envío 491–493.
+**Última revisión:** 13 dic., tanda 20:30 Madrid · Reservas de papel en F1 524–526 · 33 cotejos nuevos desde el envío 491–493.
 
 ## Cuenco
 
@@ -50,7 +50,7 @@ Esta lista se genera desde el [tablero](TABLERO_DE_PROGRESO.md#última-evolució
 
 ## Pie y sandalia
 
-- [ ] **F1 · Dedo gordo: forma, unión, uña**. Estado: Abierto (1/4; [orientación cotejada](pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#orientacion-y-apoyo-f1)). Comprobación: Delimitar silueta y apoyo antes del modelado tonal. Evidencia: [Original y montaje](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/encaje/imagenes/PIE_ORIENTACION_COMPARATIVA.jpg). El extremo candidato aún no tiene contorno ni apoyo propios verificables en el montaje; los mapas anteriores no validan F1.
+- [ ] **F1 · Dedo gordo: forma, unión, uña**. Estado: Abierto (1/4; [orientación cotejada](pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#orientacion-y-apoyo-f1)). Comprobación: Delimitar silueta y apoyo antes del modelado tonal. · [524–526](../../../common/ejemplos/cuenco/pruebas/pie/dedos/f1/papel-y-grafito/imagenes/PIE_F1_SOMBRA_RESERVAS_COTEJO.jpg) Evidencia: Las reservas 524–526 no mejoran el pie entero. 452 retenido; forma, apoyo y uña siguen abiertos.
 - [ ] **F2 · Segundo dedo: punta, unión, uña**. Estado: Abierto (1/4; [ensayado en pareja](../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/imagenes/DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg)). Comprobación: Ajustar el plano distal y fundir el giro hacia el tercer dedo sin un borde duro. Evidencia: [Comparativa](../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/imagenes/DEDO_GORDO_SEGUNDO_PAR_COMPARATIVA.jpg). Sin promoción. La diferencia de altura no se sostiene sin resolver la unión con el tercero.  [Nueva prueba](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/imagenes/DEDOS_PLANOS_DISTALES_COMPARATIVA.jpg): El plano más corto sigue sin integrarse con F3.
 - [ ] **F3 · Tercer dedo: eje, pliegue, uña**. Estado: Abierto (1/4; [ensayado](pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md)). Comprobación: Conservar el eje oblicuo y dar a la uña un borde parcial y blando. Evidencia: [Comparativa](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/imagenes/CINCO_DEDOS_COMPARATIVA.jpg). Uña y eje más distinguibles en el recorte, sin aprobación del acabado.
 - [ ] **F4 · Cuarto dedo: proporción, unión, uña**. Estado: Abierto (1/4; [ensayado](pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md)). Comprobación: Acortar y estrechar frente al tercero sin ennegrecer el contacto. Evidencia: [Comparativa](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/imagenes/CINCO_DEDOS_COMPARATIVA.jpg). Sin variante aceptada; la parte anterior sigue lisa y poco diferenciada del tercero.
