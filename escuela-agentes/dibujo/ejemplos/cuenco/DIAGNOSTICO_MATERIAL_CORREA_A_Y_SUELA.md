@@ -2,6 +2,9 @@
 
 **13 de diciembre de 2026 · control de estudio 452.** Se conserva la parte de A que ya cubre el empeine. Esto no aprueba la textura, el contacto con la base ni la suela. No se toca C ni el montaje maestro. La hoja siguiente es un diagnóstico, no una variante pintada.
 
+
+> **Precisión posterior:** Víctor identifica la cara como cuero gastado con degradados y brillos, y el aspecto deshilachado como hilos de la unión. Señala costuras con brillos en los dos cantos. Se cotejan como tres componentes: modelado ancho del cuero, desgaste y reflejo del canto, e hilo que emerge en cada costura. Hacer seguimiento visual de ambas antes de pintar; dejar como no visible lo que tape la perspectiva. Esta corrección no cambia la silueta que ya cubre el pie.
+
 ![Original, estudio y superposición al 50 % para tres zonas](PIE_CORREA_A_DIAGNOSTICO_MATERIAL.jpg)
 
 [Script de la hoja de diagnóstico](diagnostico_correa_a_material.py). Mismo tamaño por fila y anclaje local para el asiento; el resto usa la alineación del pie. La superposición localiza diferencias; no es una medición subpíxel ni una fuente de pintura. Los recortes ampliados se leen junto al pie entero de los cotejos previos. No se identifica el material exacto de cada capa del original a partir de una imagen.

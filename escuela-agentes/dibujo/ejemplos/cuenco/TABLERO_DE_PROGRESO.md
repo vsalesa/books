@@ -25,7 +25,20 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 13 dic., tanda 09:30 Madrid · Retorno interior de A · 100 pruebas desde la 365 mostrada.
+**Último cotejo para el SVG:** 13 dic., tanda 10:00 Madrid · Luz, desgaste e hilos de A · 4 pruebas desde el último comparativo mostrado.
+
+### 13 dic., tanda 10:00 Madrid · Separar cuero, brillos y costuras
+
+[Cotejo 466–469: recorte, superposición al 50 %, pie y escena](PIE_CORREA_A_LUZ_Y_UNION_COTEJO.jpg) · [Script](estudio_correa_a_luz_y_union.py). La forma que cubre el empeine queda fija en el control 452. Víctor precisa que ve cuero desgastado, con degradados y brillos, y costuras **en los dos cantos**, con hilos de sujeción que recogen luz y se deshilachan. No se aplica una trama textil al cuerpo del cuero.
+
+| Prueba | Lectura |
+| --- | --- |
+| 466 | El claro curvo da algo de giro al ampliar; todavía es una mancha blanda frente a la estructura del original. |
+| 467 | Los acentos se separan en el recorte, pero sin modelado más amplio parecen manchas, no desgaste. |
+| 468 | La combinación baja un poco la luz en el asiento; no resuelve el cambio de plano ni la lectura a tamaño del pie. |
+| 469 | Los hilos aislados se ven, pero cuelgan de la línea de la suela en vez de continuar el cosido de cada canto de A. No se conserva. |
+
+**Rúbrica v2:** L2d (0,67 nominal), giro insuficiente; M3b (0,80), brillo ancho y acentos todavía no reproducen la respuesta observada; M2d (0,80), no se traza continuidad de las dos costuras en sus uniones. Pesos efectivos no fijados, sin nueva nota ni variante seleccionada. Siguiente: trazar por separado las dos hileras reales en la referencia sin mezcla, marcando dónde nacen, cruzan el giro, se interrumpen y dejan hebras visibles. Después hacer una prueba solo de cosido, sobre el 452 y sin añadir destellos blancos uniformes. C y máster intactos.
 
 ### 13 dic., 09:30 Madrid · Bajar la arista interior no cierra la correa
 
