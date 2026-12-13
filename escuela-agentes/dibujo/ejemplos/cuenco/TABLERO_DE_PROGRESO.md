@@ -25,6 +25,8 @@
 
 [Guía de carpetas y reproducción](herramientas/README.md). Las dependencias compartidas de scripts se cargan en un directorio de trabajo mediante el manifiesto, no se vuelven a poner en la raíz del repo.
 
+[Todas las correas y sus pendientes](pruebas/pie/correas/conjunto/revision/CONTROL_CORREAS.md) · [Qué entra en el contexto de la tanda](documentacion/CONTEXTO_DE_TANDA.md).
+
 ## Última evolución del dibujo
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.

@@ -4,7 +4,7 @@
 
 ## En español
 
-La [revisión autónoma](REVISION_AUTONOMA.md#protocolo-en-español) se ejecuta en cada encargo: inventario por relaciones, registro anterior a pistas y salida con evidencia.
+La [revisión autónoma](REVISION_AUTONOMA.md#protocolo-en-español) se ejecuta en cada encargo: inventario por relaciones, registro anterior a pistas y salida con evidencia. Carga un [paquete de contexto acotado](GESTION_CONTEXTO.md#español) y conserva el [registro de toda la escena](CONTROL_COBERTURA.md#arrastre-de-pendientes--carry-unresolved-items-forward) aunque trabajes una sola zona.
 
 **0 · Verifica capacidades.** Abre una referencia, crea una prueba pequeña con el medio autorizado, expórtala y vuelve a verla. Consulta [Krita/GIMP](EDITORES_Y_PRESION.md) o [dibujo por script, ajustes y diagnóstico](HERRAMIENTAS_Y_CALIDAD.md). Poder generar no equivale a poder corregir una zona del mismo dibujo. Una plataforma de solo texto entrega un análisis, no una pintura. Da a otro agente toda la carpeta a un mismo commit: si su instalador solo descubre SKILL.md, esa entrada enruta a SKILL.en.md cuando se trabaje en inglés. Si no puede seguir enlaces, pásale la carpeta completa. No se presupone ningún editor ni servicio de pago.
 
@@ -37,7 +37,7 @@ Antes de pintar, rellena [uso de la skill y análisis de carencias](PLAN_TECNICA
 
 ## In English
 
-Run the [unassisted review](REVISION_AUTONOMA.md#english) on every assignment: inventory visible relationships, freeze the initial diagnosis before feedback and return evidence.
+Run the [unassisted review](REVISION_AUTONOMA.md#english) on every assignment: inventory visible relationships, freeze the initial diagnosis before feedback and return evidence. Load a [bounded context packet](GESTION_CONTEXTO.md#english) and carry forward the [whole-scene register](CONTROL_COBERTURA.md#arrastre-de-pendientes--carry-unresolved-items-forward), even when editing only one region.
 
 **0 · Verify actual capabilities.** Open a reference, make a small sample with an authorized tool, export it and reopen it. See [Krita/GIMP](EDITORS.en.md) or [drawing by script, settings and diagnosis](TOOLS_AND_QUALITY.en.md). Generating a picture is not the same as editing one area of that same picture. A text-only platform delivers an analysis, not a painting. Give another agent the whole folder at one commit: if its installer only discovers SKILL.md, use that entry to route to SKILL.en.md when working in English. If it cannot follow links, provide the entire folder. No particular editor or paid service is assumed.
 

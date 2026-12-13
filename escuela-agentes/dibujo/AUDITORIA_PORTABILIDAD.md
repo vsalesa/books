@@ -1,5 +1,7 @@
 # Auditoría de portabilidad de la skill de dibujo · 13 de diciembre de 2026
 
+[Contraste de aprendizajes del chat con las guías del repositorio](AUDITORIA_CHAT_A_SKILL.md).
+
 **Base auditada:** commit 476e484b642a7ff64254e64d271b7dfbdb2c8d81, 25 archivos originales del paquete. **Disparador:** Víctor comunicó un resultado insuficiente en un bodegón con Muse y rutas que el agente no llegó a usar. No se recibió la traza de Muse; este informe distingue hallazgos del repositorio de causas todavía no comprobadas en esa plataforma.
 
 | Antes | Cambio y verificación |
