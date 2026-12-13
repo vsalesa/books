@@ -1,0 +1,18 @@
+# Bowl · What goes into the session context
+
+**Updated: 13 December 2026, 12:00 Madrid.** This sheet shows the working packet, not the complete history or a capacity meter. A studies 476–478 and F2/F3 studies 479–481 were not incorporated. Control 452 remains intact. Use the five-toe plan to resolve F2/F3 contact before adding grain.
+
+| Source | What enters and why | What stays out and when it would help |
+| --- | --- | --- |
+| [Latest A study](../pruebas/pie/correas/a/ULTIMA_VERSION.md) and [local checklist](../pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md) | Retained base 452; results of 476–478 and still-open thread work in 473–475; outline fixed; 1/7 verified. | Another variant image only if compared by the same criterion. Studies 473–475 remain archived even though they are not the baseline. |
+| [All strap checks](../pruebas/pie/correas/conjunto/revision/CONTROL_CORREAS.md) and [drawing checklist](../CHECKLIST_REVISION.md) | Carry the summary: focus on A, B/D pending, C has a retained study return but no approved finish, and the rest of the drawing is pending as shown in the checklist. | Do not use crops of areas not being edited. Retrieve them when rotating focus or when a change affects contact, occlusion or shared reading. |
+| [Dashboard](../TABLERO_DE_PROGRESO.md#latest-development-of-the-drawing) | Read the latest entry and the active area's link. Keep a few lines on what not to repeat: parallel scratches, pores without surface planes and thread hanging from the sole. | The complete history exceeds 300,000 characters. It is processed as a file to update the dashboard and chart, not loaded into the drawing review. Reopen a historical study only to use it as a control or avoid repeating a failure. |
+| [Rubric](../../../skills/copiar-por-observacion/RUBRICA_CORRESPONDENCIA_VISUAL.md#light-and-values--22-points) and [mixed materials](../../../skills/copiar-por-observacion/IDENTIFICAR_TEXTURAS.md#mixed-materials-on-one-part) | Extract the relevant criteria: leather turn (L2d), highlight extent, edge and sharpness (M3b), contact (P5a), and M2d/L2g when returning to the thread. | Do not reread or score the other 185 checks in a single subdetail study. Open the relevant leaf when material, area or phase changes. |
+| Original and visual control | Before painting, open the relevant crop of the unblended original and control 452; also review the entire foot in the comparison sheet. | Do not load all historical images. The 36 dependencies generate the study in a temporary directory; downloading them does not mean reading all 36 files together. |
+| Lessons from the discussion | Include the resulting decision: keep leather and stitching separate, inspect both edges, and maintain pending checks outside the focal area. | Do not use the whole chat as a manual. Consolidate new lessons in the case or the skill as appropriate. Omit unrelated conversations. |
+
+**Budget for the next session:** up to six text extracts, 18,000 characters in total and two active comparison sheets. This is not a model limit. If it needs to expand, record the source and reason here. If continuity is lost, reconstruct the goal, pending checks and control from the linked documents before painting again.
+
+The 11:30 session retrieved the correa-a evidence packet from commit bdffab0 with no missing requirements. The original and control were opened and three variants assessed. The full history was not loaded and evidence retrieval was not confused with visual validation.
+
+The 12:00 session verified the foot controls and the F2/F3 contact zone; straps A and C were not reopened. [Focused plan and review](../pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#f2f3-contact-479481).

@@ -1,0 +1,11 @@
+# Fold beneath the rope · shape before weave
+
+**Before drawing.** In the left section of the original, the rope crosses in front of a ridge in the cloth. Inside the loop, a shoulder rises towards the bend; the highlight then broadens and turns towards the bowl, while the receding face drops into an oblique valley. The ridge does not repeat the arc of the rope or keep the same width from end to end. In our version (see the [central pass](../../pliegues-y-volumen/revision/PLAN_PLIEGUES_CENTRO.md)), the lit patches read as isolated; there is no continuous direction to explain them.
+
+**What to take from the [technique plan](../../../../../../skills/copiar-por-observacion/PLAN_TECNICAS.md):** first set the axis and internal turn; then set the broad highlight and asymmetrical value falloff ([glazing and edges](../../../../../../skills/copiar-por-observacion/TECNICAS_PICTORICAS.md)). Do not redraw the thread or the blanket's outer shape. Use a value-only control over the same shape to check that the highlight does not look like a line. Keep the existing weave, fringe, bowl, foot and gravel fixed. Compare at the same width without stretching, with the original on the left; no source is used in the painted layer.
+
+**Result:** the first ridge started inside the loop and looked detached. In the second pass its continuation was drawn on the other side of the rope, narrowing the shoulder where it turns and widening the falloff. With the rope unmoved, the shadow now helps it read as crossing in front, but the original relief is more abrupt and its width more variable. Not integrated. Visually, 36,234 pixels change within x117–426/y276–489, with a P95 of 34/255. Identical alpha: only the blanket layer is recomposited.
+
+**Working rule:** when an object hides a fold, first reconstruct the axis on both sides of the crossing. A highlight beside the rope is not enough: check that the ridge reappears on the other side with a consistent direction and width.
+  
+Regenerate with the composite base pinned at `30e1717b7d28f7c264270852b6bb8d246e3332ad` and the layer `MANTA_PLIEGUES_CENTRO_CAPA.png` from `10019f1ddeffc6dcff62c0f2eb09dff6bd9cb261`: `python pruebas/manta/pliegue-bajo-cuerda/scripts/estudio_pliegue_bajo_cuerda.py base.ora --prior manta-previa.png --reference original.png --out prueba`.

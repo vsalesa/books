@@ -11,7 +11,7 @@
 
 ## Validar la ficha
 
-**Archivos de trabajo:** copia [COBERTURA_PLANTILLA.json](../../../herramientas/observacion/COBERTURA_PLANTILLA.json), completa todas las zonas y `whole_view`, y ejecuta `python verificar_cobertura.py ruta/revision.json` desde el directorio del [validador compartido](../../../herramientas/observacion/verificar_cobertura.py). El código cero indica que todas las zonas están documentadas, no que todos los defectos se hayan resuelto. Si no tienes Python, verifica los mismos campos a mano y no declares una comprobación automática.
+**Archivos de trabajo:** copia [COBERTURA_PLANTILLA.json](../../../common/herramientas/observacion/COBERTURA_PLANTILLA.json), completa todas las zonas y `whole_view`, y ejecuta `python verificar_cobertura.py ruta/revision.json` desde el directorio del [validador compartido](../../../common/herramientas/observacion/verificar_cobertura.py). El código cero indica que todas las zonas están documentadas, no que todos los defectos se hayan resuelto. Si no tienes Python, verifica los mismos campos a mano y no declares una comprobación automática.
 
 ## Comprobación para un ensayo autónomo
 

@@ -1,0 +1,106 @@
+{
+  "whole_view": "BODEGON_COTEJO_PLATO.jpg: same scale before and after, plus three crops.",
+  "visible_regions": [
+    "Wall",
+    "Table: top plane",
+    "Table: edge and front face",
+    "Cloth: ridges and pressure",
+    "Cloth: edge and drape",
+    "Apple: recess and skin",
+    "Pear: skin and support",
+    "Lemon: skin and support",
+    "Plate: well and points of support",
+    "Plate: rim and edge",
+    "Plate: shadow on cloth and wood"
+  ],
+  "reviews": {
+    "Wall": {
+      "crop": "BODEGON_ESTUDIO.jpg, box (x0,y0,x1,y1) (744, 233, 910, 373) at native resolution; compare with the parent revision's JPG at the same scale.",
+      "material": "Matte, clustered grain",
+      "light": "Light higher on the left",
+      "evidence": "The background was unchanged; low contrast keeps it at a distance.",
+      "verdict": "preservar",
+      "next": "Do not increase detail merely to fill space."
+    },
+    "Table: top plane": {
+      "crop": "BODEGON_ESTUDIO.jpg, box (x0,y0,x1,y1) (724, 449, 919, 579) at native resolution; compare with the parent revision's JPG at the same scale.",
+      "material": "Lengthwise wood with interrupted grain",
+      "light": "The lemon's cast shadow falls to the right",
+      "evidence": "The wood is much darker and an irregular join appears. The grain still runs in overly even bands.",
+      "verdict": "iterar",
+      "next": "Vary grain strength and direction board by board without lightening the whole."
+    },
+    "Table: edge and front face": {
+      "crop": "BODEGON_ESTUDIO.jpg, box (x0,y0,x1,y1) (697, 550, 921, 666) at native resolution; compare with the parent revision's JPG at the same scale.",
+      "material": "Top edge and vertical face",
+      "light": "The edge catches light; the lower face stays darker",
+      "evidence": "The dark vertical face, worn edge and top surface remain distinct even at thumbnail size.",
+      "verdict": "pasa",
+      "next": "Keep the geometry of the edge and review its grain when working on the front face."
+    },
+    "Cloth: ridges and pressure": {
+      "crop": "BODEGON_ESTUDIO.jpg, box (x0,y0,x1,y1) (224, 472, 533, 584) at native resolution; compare with the parent revision's JPG at the same scale.",
+      "material": "Linen; weave turns and compresses",
+      "light": "Lights on the ridges, support beneath the pear",
+      "evidence": "An oblique valley in front of the plate, with one ridge disappearing before it touches the other fold. At native resolution the weave follows part of the turn.",
+      "verdict": "iterar",
+      "next": "Refine the transition next to the plate's shadow without smoothing every edge."
+    },
+    "Cloth: edge and drape": {
+      "crop": "BODEGON_ESTUDIO.jpg, box (x0,y0,x1,y1) (154, 564, 647, 683) at native resolution; compare with the parent revision's JPG at the same scale.",
+      "material": "Linen; woven edge and two valleys of different widths",
+      "light": "The cloth crosses the table edge, drapes down and darkens the plane",
+      "evidence": "Two deeper valleys, with unequal slopes and bends at the ends. Light on the wooden edge does not continue as a stripe on the fabric.",
+      "verdict": "iterar",
+      "next": "Reduce the visible symmetry of the valleys if they distract from the fruit."
+    },
+    "Apple: recess and skin": {
+      "crop": "BODEGON_ESTUDIO.jpg, box (x0,y0,x1,y1) (367, 170, 515, 280) at native resolution; compare with the parent revision's JPG at the same scale.",
+      "material": "Smooth skin with a flattened inner opening",
+      "light": "A wider shadow darkens toward the stem base",
+      "evidence": "The recess remains; the overall falloff was deepened and support moves to the metal.",
+      "verdict": "pasa",
+      "next": "Do not increase contrast across the rest of the apple."
+    },
+    "Pear: skin and support": {
+      "crop": "BODEGON_ESTUDIO.jpg, box (x0,y0,x1,y1) (184, 321, 389, 519) at native resolution; compare with the parent revision's JPG at the same scale.",
+      "material": "Matte skin and asymmetrical silhouette",
+      "light": "Short shadow on the plate, not on the linen.",
+      "evidence": "The neck and geometric support are unchanged; the shadow now falls inside the bowl of the plate.",
+      "verdict": "preservar",
+      "next": "Keep its silhouette and observe the precise edge of the contact area."
+    },
+    "Lemon: skin and support": {
+      "crop": "BODEGON_ESTUDIO.jpg, box (x0,y0,x1,y1) (508, 342, 741, 522) at native resolution; compare with the parent revision's JPG at the same scale.",
+      "material": "Rough relief, pores of different sizes",
+      "light": "Dark contact shifted rightward over the metal.",
+      "evidence": "The citrus retains its size and pores. The shadow now falls on the plate, not the wood.",
+      "verdict": "preservar",
+      "next": "Keep the skin and shape; adjust only the metal's bounce light if the comparison calls for it."
+    },
+    "Plate: well and points of support": {
+      "crop": "BODEGON_ESTUDIO.jpg at native scale, box (306, 405, 666, 524).",
+      "material": "Dark pewter without wood grain, with its own irregular patina",
+      "light": "Diffuse reflections with temperature shifts; three points of contact in the well",
+      "evidence": "Lengthwise texture was removed from the metal and separation between the support points was retained. At full scale, the well no longer blends into the board.",
+      "verdict": "pasa",
+      "next": "Check the bounce from the metal beneath the fruit without bringing back a horizontal band."
+    },
+    "Plate: rim and edge": {
+      "crop": "BODEGON_ESTUDIO.jpg at native scale, box (159, 475, 752, 550).",
+      "material": "Curved metal rim with a thin edge",
+      "light": "Arcs of reflected light varying in strength and length",
+      "evidence": "The edge retains localized reflections as the rest is darkened. The front span still reads more regular than the rest of the metal.",
+      "verdict": "iterar",
+      "next": "Refine the continuity of the front reflection without artificially distorting the silhouette."
+    },
+    "Plate: shadow on cloth and wood": {
+      "crop": "BODEGON_ESTUDIO.jpg at native scale, box (171, 507, 732, 569).",
+      "material": "Different receiving surfaces",
+      "light": "Tight contact and broader penumbra beneath the edge",
+      "evidence": "Metal and cloth read separately and the shadow extends over both materials.",
+      "verdict": "pasa",
+      "next": "Do not darken the entire cloth when adjusting one valley."
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "whole_view": "Reference, before, A, and B compared at the same width. Only the local texture changes; the base shape and lighting are preserved.",
+  "visible_regions": [
+    "manta_alta",
+    "manta_lazada",
+    "manta_suela",
+    "manta_baja",
+    "flecos",
+    "cuenco_cuerpo",
+    "cuenco_boca_y_cuello",
+    "cuerda",
+    "piedras",
+    "pie_y_sandalia",
+    "suelo_y_gravilla"
+  ],
+  "reviews": {
+    "manta_alta": {
+      "crop": "Above the neck",
+      "material": "Crosswoven wool",
+      "light": "Light falls away from the crest",
+      "evidence": "A shows crossed threads, still with some repetition",
+      "verdict": "iterar",
+      "next": "Reorient the weave on each face"
+    },
+    "manta_lazada": {
+      "crop": "Inside the curve of the cord",
+      "material": "Coarse wool",
+      "light": "Crest toward the bowl",
+      "evidence": "The clusters still do not turn as they do in the original",
+      "verdict": "iterar",
+      "next": "Compare at two scales"
+    },
+    "manta_suela": {
+      "crop": "Below the sandal",
+      "material": "Compressed wool",
+      "light": "Occlusion under the sole",
+      "evidence": "The working version leaves the fabric insufficiently compressed",
+      "verdict": "iterar",
+      "next": "Review how the foot rests on the blanket"
+    },
+    "manta_baja": {
+      "crop": "Canvas y ≥395",
+      "material": "Wool and edging",
+      "light": "Foreground midtone",
+      "evidence": "This section has texture and is unchanged in this A/B test",
+      "verdict": "preservar",
+      "next": "Use as the control for this pass"
+    },
+    "flecos": {
+      "crop": "Front edge",
+      "material": "Twisted tufts",
+      "light": "Contact shadows",
+      "evidence": "Long-strand tests exist but have not been integrated",
+      "verdict": "iterar",
+      "next": "Verify the attachment at the root"
+    },
+    "cuenco_cuerpo": {
+      "crop": "Tipped bowl wall",
+      "material": "Wood with diagonal grain",
+      "light": "Fixed lateral gradient",
+      "evidence": "B adds visible but still regular grain",
+      "verdict": "iterar",
+      "next": "Mark splits in the grain following the volume"
+    },
+    "cuenco_boca_y_cuello": {
+      "crop": "Lower contact edge and upper ring",
+      "material": "Cut wood",
+      "light": "Short contact shadow under the mouth",
+      "evidence": "The rim is still very regular",
+      "verdict": "iterar",
+      "next": "Work on the shape in a separate pass"
+    },
+    "cuerda": {
+      "crop": "Loop and knot",
+      "material": "Braided fibers",
+      "light": "Touches the wood and crosses the fabric",
+      "evidence": "Unchanged in this surface test",
+      "verdict": "preservar",
+      "next": "Preserve the composition"
+    },
+    "piedras": {
+      "crop": "Foreground and background stones",
+      "material": "Mineral faces",
+      "light": "Contact shadows",
+      "evidence": "Not retouched in the A/B test",
+      "verdict": "fuera_de_alcance",
+      "next": "Compare the two separately"
+    },
+    "pie_y_sandalia": {
+      "crop": "Right side",
+      "material": "Skin and leather",
+      "light": "Sole contact",
+      "evidence": "Unchanged in the A/B test",
+      "verdict": "fuera_de_alcance",
+      "next": "Review in another study"
+    },
+    "suelo_y_gravilla": {
+      "crop": "Around the fabric",
+      "material": "Pebbles and paper",
+      "light": "Small contact areas",
+      "evidence": "A clearer visual hierarchy is still needed",
+      "verdict": "iterar",
+      "next": "Differentiate sizes first, then shadows"
+    }
+  }
+}

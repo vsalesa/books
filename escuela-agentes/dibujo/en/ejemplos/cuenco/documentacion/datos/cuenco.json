@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "referencia": "ndi-mandino-11/ilustraciones/C08_CUENCO_PRUEBA_V1.png",
+  "alcance": "Learning exercise, not final artwork",
+  "marco": {
+    "ancho": 1320,
+    "alto": 646,
+    "unidad": "Width of the observed bowl",
+    "cordel_px_provisional": 10
+  },
+  "reglas": [
+    {
+      "id": "R1-proporciones",
+      "observacion": "Relative sizes of the bowl, foot, and two stones.",
+      "accion": "Use the bowl width as the unit; measure footprints and gaps before drawing fine lines.",
+      "comprobacion": "The foot-to-bowl ratio, the relative thickness of cord and sole, and the gap between bowl and foot all read at thumbnail size.",
+      "estado": "hipótesis",
+      "alcance": "Measurements for this scene; reusable procedure."
+    },
+    {
+      "id": "R2-pie",
+      "observacion": "The toes grow out of the same arch; the leather and sole have thickness.",
+      "accion": "Draw the forefoot as one mass, vary the widths gradually, and shade the leather where it touches skin.",
+      "comprobacion": "The toes, strap, and sole are distinguishable both in close-up and at output size.",
+      "estado": "probada en este ejercicio",
+      "alcance": "This foreshortened view. Not a universal anatomy rule."
+    },
+    {
+      "id": "R3-cordel",
+      "observacion": "The strands switch visible faces as they twist, and some hide others.",
+      "accion": "Alternate three strands along the axis, add loose fibers, and keep the shadow separate.",
+      "comprobacion": "The twist reads in close-up; at output size the cord looks like neither a straight line nor a hose.",
+      "estado": "probada en este ejercicio",
+      "alcance": "Twisted cord. Do not generalize to flat strips or knots."
+    },
+    {
+      "id": "R4-apoyo",
+      "observacion": "The isolated foot has no ground shadow; the old illustration groups the shadows together.",
+      "accion": "Remove the old foot shadow when replacing the foot, recalculate contact under the sole, and adjust the cord shadow to each plane it touches.",
+      "comprobacion": "There is no double shadow or gap under the sole; the shadow falls on the blanket or bowl depending on the section.",
+      "estado": "hipótesis",
+      "alcance": "Assembly pending."
+    },
+    {
+      "id": "R5-cuenco",
+      "observacion": "The periodic grain made the volume read like a printed pattern; the bowl rests on an ellipse.",
+      "accion": "Resolve the projection and contact shadow first; draw discontinuous grain oriented differently on the bowl body and foot.",
+      "comprobacion": "The rim reads in contact, the lighting is legible, and the wood grain does not look repetitive at either scale.",
+      "estado": "probada en este ejercicio",
+      "alcance": "New isolated bowl; the finish still falls short of the cord study.",
+      "revision": {
+        "nivel": "elemento",
+        "estado": "aceptado por Víctor",
+        "alcance": "Isolated tipped bowl, not assembly or transfer",
+        "evidencia_anterior": "escuela-agentes/dibujo/ejemplos/cuenco/ESCUELA_DIBUJO_CUENCO_COMPLETO.jpg",
+        "evidencia_actual": "escuela-agentes/dibujo/ejemplos/cuenco/CUENCO_VOLCADO_ESTUDIO.jpg"
+      }
+    }
+  ],
+  "plan": [
+    {
+      "id": "P1-pie",
+      "depende_de": [],
+      "salida": "Isolated view and 1320x646 layer",
+      "estado": "hecho",
+      "criterio": "The arch, straps, and toes read clearly.",
+      "regla": "R2-pie"
+    },
+    {
+      "id": "P2-cordel",
+      "depende_de": [
+        "P1-pie"
+      ],
+      "salida": "Isolated view, positioned layer, and separate shadow",
+      "estado": "hecho",
+      "criterio": "The twist reads at two scales.",
+      "regla": "R3-cordel"
+    },
+    {
+      "id": "P2b-cuenco",
+      "depende_de": [
+        "P2-cordel"
+      ],
+      "salida": "Tipped bowl, independent layer and shadow",
+      "estado": "hecho",
+      "criterio": "Volume and contact can be verified; this does not mean the finish has been approved.",
+      "regla": "R5-cuenco"
+    },
+    {
+      "id": "P2c-pie",
+      "depende_de": [
+        "P2b-cuenco"
+      ],
+      "salida": "Isolated iterations for structure, form shadows, toes, and sandal joins",
+      "estado": "pendiente",
+      "criterio": "Check axis and foreshortening; model the leg shadow separately from the foot, leather, and ground; verify anatomy, toes, and attachment points close up and at output size before closing out the element.",
+      "regla": "R2-pie",
+      "observacion": "The previous pass changed 10020 pixels in the toes, with no changes outside that area. Víctor asked for improvements to the angle and shape of the leg and foot, the toes, joins, and shadows; he singled out the leg shadow for a separate review.",
+      "pasadas_pendientes": [
+        "Axes and posture: leg, ankle, heel, and plane of the sole",
+        "Calf and ankle form shadows, separate from the foot",
+        "Foot form shadow and toe detail",
+        "Strap joins and contact shadows",
+        "Sole contact and cast shadow"
+      ]
+    },
+    {
+      "id": "P3-proporciones",
+      "depende_de": [
+        "P2c-pie"
+      ],
+      "salida": "Silhouette thumbnail and relative-proportion guide",
+      "estado": "comprobación provisional",
+      "criterio": "Compare bowl to sole, cord to sole edge, and the gap between foot and bowl.",
+      "regla": "R1-proporciones",
+      "observacion": "Bowl 465 px, sole ~410 px; gap of 9 px at y390 with alpha >90."
+    },
+    {
+      "id": "P4-montaje",
+      "depende_de": [
+        "P3-proporciones"
+      ],
+      "salida": "14-layer ORA, flattened view, and comparison with the original",
+      "estado": "primer ensayo sin aprobar",
+      "criterio": "Replace only the layers that have been studied and adjust contact and occlusion. Preserve the original.",
+      "regla": "R4-apoyo"
+    },
+    {
+      "id": "P5-lectura",
+      "depende_de": [
+        "P4-montaje"
+      ],
+      "salida": "Whole-scene comparison",
+      "estado": "pendiente",
+      "criterio": "The scene reads at thumbnail size and materials are distinguishable up close.",
+      "regla": "R1-proporciones",
+      "observacion": "The finish does not pass. Priorities: blanket fold and material, contact points, and leather without a smooth finish."
+    }
+  ],
+  "transferencia": {
+    "estado": "no evaluada",
+    "elige_caso": "Víctor"
+  },
+  "revisiones": {
+    "capa": "Iterate and compare against the reference and the previous version",
+    "elemento": "Check at final size and in close-up",
+    "composicion": "Check scale, surroundings, lighting, contact, and occlusion after bringing the parts together",
+    "regla": "Consolidate only after the review for the appropriate scope passes"
+  },
+  "protocolo_detallado": "escuela-agentes/dibujo/skills/copiar-por-observacion/MANUAL.md"
+}

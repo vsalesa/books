@@ -3,7 +3,7 @@
 **Result: does not pass the realism gate.** Construction and support are more convincing than material response. Within the diagnostic sample, the path of the cloth weave is the single highest-priority failure; the candlestick has a clear silhouette but does not convincingly read as brass. This audit leaves the render unchanged and awards no final score.
 
 - [Evaluated render, frozen revision](https://raw.githubusercontent.com/vsalesa/books/425d48d976fac45c7d46bc04502f36c422804783/escuela-agentes/dibujo/ejemplos/bodegon-escritorio/BODEGON_ESCRITORIO.jpg).
-- [Audited crops, identical grayscale conversion](../../../ejemplos/bodegon-escritorio/BODEGON_ESCRITORIO_RECORTES_AUDITORIA.jpg) · [Study block-in and output control](../../../ejemplos/bodegon-escritorio/BODEGON_ESCRITORIO_COTEJO.jpg).
+- [Audited crops, identical grayscale conversion](../../../common/ejemplos/bodegon-escritorio/BODEGON_ESCRITORIO_RECORTES_AUDITORIA.jpg) · [Study block-in and output control](../../../common/ejemplos/bodegon-escritorio/BODEGON_ESCRITORIO_COTEJO.jpg).
 - [Frozen rubric v2](https://github.com/vsalesa/books/blob/a4cb5e30aecebf68de541321c2c948ca93779582/escuela-agentes/dibujo/skills/copiar-por-observacion/RUBRICA_CORRESPONDENCIA_VISUAL.md).
 - References examined for traits, not to copy framing: [Met brass candlestick](https://www.metmuseum.org/art/collection/search/1293), [Met glazed earthenware inkwell](https://www.metmuseum.org/art/collection/search/4424) and [cloth in the Met's *Dish of Apples*](https://www.metmuseum.org/art/collection/search/437989). This scene has a high window on the right and an extinguished candle.
 

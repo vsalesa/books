@@ -1,6 +1,6 @@
 # Still-life revision: first pass after the audit
 
-[Before and after, with crops and the quill on/off test](../../../ejemplos/bodegon-escritorio/BODEGON_ESCRITORIO_REVISION.jpg) · [Full-size artwork](../../../ejemplos/bodegon-escritorio/BODEGON_ESCRITORIO.jpg).
+[Before and after, with crops and the quill on/off test](../../../common/ejemplos/bodegon-escritorio/BODEGON_ESCRITORIO_REVISION.jpg) · [Full-size artwork](../../../common/ejemplos/bodegon-escritorio/BODEGON_ESCRITORIO.jpg).
 [Baseline audit and sample definition](https://github.com/vsalesa/books/blob/2570812174b193323d285f6416c386a62d20871e/escuela-agentes/dibujo/ejemplos/bodegon-escritorio/AUDITORIA_RUBRICA.md).
 
 The rubric determines the correction order: cloth, brass response, earthenware edges, then remaining finishes. Framing, overall lighting, the inkwell's plan shape and the candle's dominant role were retained. No image generator or reference pixels were used. The inkwell was tested with and without a quill. With it, the inkwell's purpose reads from a distance; without it, the ink itself is easier to see. The first is retained for how it reads in the composition; the other is reproducible with the same script.
@@ -40,7 +40,7 @@ The rubric determines the correction order: cloth, brass response, earthenware e
 
 ## 12 Dec · Pigment, glaze and ink are separate in the inkwell
 
-[Comparison with the light switched on and off](../../../ejemplos/bodegon-escritorio/BODEGON_TINTERO_ESMALTE_COTEJO.jpg) · [Material reference: Met inkwell](https://collectionapi.metmuseum.org/api/collection/v1/iiif/4424/45954/main-image).
+[Comparison with the light switched on and off](../../../common/ejemplos/bodegon-escritorio/BODEGON_TINTERO_ESMALTE_COTEJO.jpg) · [Material reference: Met inkwell](https://collectionapi.metmuseum.org/api/collection/v1/iiif/4424/45954/main-image).
 
 In the original, heavier blue deposits appear where the faces meet, along with a cream coating and spots where the rim loses glaze. The prior version suggested earthenware through the blue design, but the faces remained matte. In this revision a narrow light on the right follows the turn, breaks and does not outline the whole object. Pigment remains below it: the pooled blue does not disappear when the new highlight is disabled. The dark and the reflection inside the inkwell are preserved; they do not become another glaze highlight.
 

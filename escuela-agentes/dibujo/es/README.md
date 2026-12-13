@@ -20,4 +20,4 @@ Para herramientas, ajustes, color y revisión de calidad, usar la [guía técnic
 
 [Buscador Markdown para las tandas](buscador/README.md) · Wiki de conocimiento y evidencias: [Español](wiki/INDEX.md) · [English](../en/wiki/INDEX.md). Las dos vistas leen los mismos archivos versionados; una búsqueda no sustituye al checklist ni a inspeccionar una prueba visual.
 
-[Inventario y criterios de paridad ES/EN](../archivo/AUDITORIA_PORTABILIDAD.md#paridad-de-idiomas-y-control-de-duplicados).
+[Inventario y criterios de paridad ES/EN](archivo/AUDITORIA_PORTABILIDAD.md#paridad-de-idiomas-y-control-de-duplicados).

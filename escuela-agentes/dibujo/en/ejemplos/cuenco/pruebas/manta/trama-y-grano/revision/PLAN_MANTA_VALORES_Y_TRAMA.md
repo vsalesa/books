@@ -1,0 +1,14 @@
+# Blanket: overall values and weave in the fold beneath the rope
+
+**Before painting.** Separate the overall value correction from the contrast correction: the reference reads darker, and its highlights on the cloth do not look like isolated whites. Darkening only the bottom of the fold would repeat the mistake: the artificial highlights would stand out even more. Observe patches of cloth without objects in the crop around the loop, and check the full scene. Do not repaint the rope, stones, bowl or ground.
+
+1. From the [technique plan](../../../../../../skills/copiar-por-observacion/PLAN_TECNICAS.md) and [glazing](../../../../../../skills/copiar-por-observacion/TECNICAS_PICTORICAS.md), use the approach of working by masses: lower the highlights and midtones before drawing the fibres; preserve a readable falloff and the opacity. Check brightness and broad value contrast in the same samples from the working version.
+2. From the [weave beneath the sole](../../../pie/suela/canto-y-capas/revision/PLAN_TRAMA_SUELA.md) and the [fold beneath the rope](../../pliegue-bajo-cuerda/revision/PLAN_PLIEGUE_BAJO_CUERDA.md), use two sets of threads whose direction and spacing change with the relief. Let the strand barely stand proud in the light at each crossing. Test only the cloth inside the loop, without changing its overall tone again. No reference pixels are used in the painting.
+
+**Result:** the first value reduction was discarded because it left the blanket too dark and flat compared with the original. In the second, three approximate samples of cloth around the loop have grayscale medians of 207/208/204 before the change, 184/185/183 in A, and 189/181/185 in the original. This does not demonstrate a photometric or local contrast match: the original retains more varied relief and texture. The weave in B is visible and keeps the medians within 0.2/255 of A, but it does not resolve the turns in the fabric or the transition to the edge. A and B are not integrated into the composite. Alpha is identical; only the Blanket layer changes. A affects 200,060 visible pixels, and B changes 34,451 compared with A.
+
+**Working rule:** if the reference is darker and less bright, correct the value scale before accentuating shadows. Recover definition with short, localised crossings, not whites. Do not force the same contrast on every area.
+
+Regenerate from the composite pinned at `30e1717b7d28f7c264270852b6bb8d246e3332ad` and the layer `MANTA_PLIEGUE_BAJO_CUERDA_CAPA.png` from `a8135e396619a3e52c8dd9e53e98e897715e1d73`: `python pruebas/manta/trama-y-grano/scripts/estudio_manta_valores_y_trama.py base.ora --prior manta-previa.png --reference original.png --out prueba`.
+
+[Next: softer tips and wool grain](PLAN_MANTA_PUNTAS_Y_GRANO.md). Do not assume a mathematical pattern matches the fabric: compare the body, scale, orientation and finish of the threads in the crop.

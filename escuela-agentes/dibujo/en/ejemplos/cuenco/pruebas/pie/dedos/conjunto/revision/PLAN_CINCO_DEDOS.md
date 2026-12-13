@@ -1,0 +1,73 @@
+# Five close-up crops, from the little toe to the big toe
+
+**Orientation correction, 6 Dec.** Víctor identified the crop labeled F1 in the shape and contact trial as the little toe (F5). Do not use that comparison, its mask or its coordinates to paint the big toe. Before reusing the earlier maps, identify both anatomical ends in the original and align them with the composite at the same scale. Correcting a label does not change the scores.
+
+
+Anchors: sole line, strap and gap between toes. The crops overlap to show points of contact, but each edit is limited to its own toe. Anatomical numbering runs from 1 (big toe) to 5 (little toe). These values are observations of a drawn projection, not anatomical measurements; when a mark is barely visible, do not fill in what you cannot see.
+
+| Toe | Shape and position | Junction and phalanx | Nail and grain | Specific test |
+|---|---|---|---|---|
+| 5 · little | In the original it peeks out high and short behind the fourth; in the study it disappears into an elongated light area. | A short junction, with no line rising to the instep. The angle makes the bend hard to see. | A short light edge is visible on the nail; do not fill it in as a white oval. | Retract the tip and restore a small point of contact without making the whole shadow larger. |
+| 4 | In the original the tip is more compact than the third and sits further back; in the study the tips look too similar. | Opens toward the top and separates from the third underneath. Leave a short fold where it is visible. | Small nail with a slight corner; the center is less shiny than the middle nails. | Narrow the tip and check that the junction does not turn into a drawn line. |
+| 3 | Oblique underside and a tip beginning to extend forward; less circular than the current rounded cap. | Put the shadow in the lower gap and at the change of plane, not across the whole phalanx. | Oblique visible nail plate, with a partial edge and a restrained strip of light. | Distinguish it from 4 by length and from 2 by size and height. |
+| 2 | In the reference it extends forward and shows a broad plane at the contact; the study looks like a nearly round dome. | The junction with the big toe has a short shadow below the point of contact. Two fine marks fan out rather than running perfectly parallel. | Nail wider than on 3, with a bevel and a soft edge. | Flatten the contact and add an asymmetrical mark without increasing the instep shadow. |
+| 1 · big | In the original it starts wider under the strap, turns toward its neighbor and ends in a small rounded plane. Study: too round and protruding too far. | The gap with 2 is darker underneath and fades upward. The bend has very short curved marks. | The nail sits nearer the neighboring toe; make it a shape, not an isolated highlight. | Retract the contact while retaining the sole. Do not repeat the light halo from the first trial. |
+
+**Local order:** look at the whole original, enlarge the distal phalanx and the gap, compare anchors, correct one shape, compare again, and only then adjust shadow and nail. After each toe, look at its neighbor again to check for regressions. Judge the full view at the end alongside the crops, not instead of them.
+
+**Results of the trials, one per toe:** the deformation is small and verifiable (5: 446 pixels, 4: 608, 3: 648, 2: 733, 1: 932). The shadows remain at the tips and junctions, not on the instep. The new nail plate can be seen, especially on 3 and 4, but all five are still smoother than the original. Toe 5 still blends into the neighboring skin; 2 needs a flatter tip, and 1 still has a rim that should not be hidden with shadow. The crop reveals a limitation: distorting the old cap preserves its blotchy look; the toe–leather edge needs to be rebuilt first. The trial is not integrated into the master.
+
+Regenerate from the sepia base pinned at `3c08de5f1df80d54031f039529b3152bcd3b2790`: `python estudio_cinco_dedos.py CUENCO_MONTAJE_SEPIA.ora --reference original.png --out prueba`. The rule changes from area to area; do not copy one toe five times.
+
+[Rebuilding the big toe and its contact](PLAN_RECONSTRUCCION_DEDO.md). Test the surface it rests on before reusing local deformation. Not incorporated.
+
+
+## Second reading: planes and contact
+
+Reference on the left; the new trial is compared with the sepia composite without any contrast adjustments. [Reproducible A/B](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/imagenes/DEDOS_PLANOS_DISTALES_COMPARATIVA.jpg) · [code](../../../../../../../../common/ejemplos/cuenco/pruebas/composicion/estudio-global/scripts/prueba_planos_distales.py).
+
+| Toe | Visible difference in the original compared with the study | Action in this session |
+|---|---|---|
+| F1 | The tip turns and has a short area of contact. Its nail is small and off-center, not the large light cap. | B retracts the tip and adds a partial nail; the contact becomes layered. Do not retain. |
+| F2 | The contact plane is oblique and broad; in the study it looks too much like F1. | Shorten the contact and separate nail from bend; the groove with F3 does not change. |
+| F3 | The slanted axis and transition to F2 define the step; in the study it falls into a regular oval. | Frozen as a control; redesign the axis before repainting the nail. |
+| F4 | Shorter and partially hidden; the study gives it almost as much relief as F3. | Frozen; correct how it projects in the group before adding shadow. |
+| F5 | Peeks out high behind F4; the nail is small and does not need a closed outline. | B tries a partial bevel, but does not restore enough overlap. |
+
+**Result:** B is not integrated. The loss of correspondence comes from the shared axis across the row and the contact at each tip, not just from the value of the shadows. Next time, isolate the silhouettes and the surface beneath them first. If a rebuilt edge looks like an added horizontal seam, reject it instead of darkening it.
+
+
+## Contact map F1–F5
+
+[Original, control and masks](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/imagenes/DEDOS_MAPA_APOYOS_COMPARATIVA.jpg) · [reproduction](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/scripts/mapa_apoyos_dedos.py). The original is used only as a visual reference. Panel A tests different axes with the lower contacts spread farther apart; B retracts each tip separately and preserves its root.
+
+Lesson from the comparison: do not force the five contact points onto a diagonal with a constant slope. The observed progression puts F1 and F2 at similar heights while F3–F5 recede unevenly. B is a working guide, not approved execution. Before adding nails and grain, hide the diagnostic outlines and require each toe's slope into the leather plane to read without a double edge; check the crop and the whole view. If it fails, do not add contrast to hide it.
+
+
+## Painted fit over the leather
+
+[Original, before and two painted trials](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/imagenes/DEDOS_ENCAJE_CUERO_COMPARATIVA.jpg) · [reproduction](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/scripts/prueba_encaje_dedos.py).
+
+Use B to show that the double edge can be removed without drawing another shadow line. Do not use it as the final foot: F3 and F4 still merge into a series of similar volumes; F5 does not overlap enough; F1/F2 gain contact but lose the anatomical turn and the original's texture. A local improvement in an edge does not raise an entire toe score. Next approach: paint the valleys from the planes at the bends, using five distinct forms, and only then recover facets and nails. Do not keep changing only the widths of shadows.
+
+
+<a id="orientacion-y-apoyo-f1"></a>
+
+## F1 orientation and contact
+
+- [7 December comparison plate](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/encaje/imagenes/PIE_ORIENTACION_COMPARATIVA.jpg): original on the left and composite on the right, with the same scene window, foot and sole visible, plus a local enlargement. Marker 2 identifies the F5 end Víctor pointed out. Marker 1 is the candidate F1 end, not a confirmation or a paint mask.
+- At that end the original shows a nail and a volume overlapping the adjacent toe. The composite shows a short wedge with no nail or clear separation from the edge. That wedge alone is not enough to match the contact footprint confidently across the two images. The strap and stitched edge help locate the crop, not automatically infer anatomy.
+- Next trial: isolate and trace the sole edge, candidate tip and its junction with the second toe separately in both images. If both the footprint and the boundary with the sole are clear, test a neutral silhouette first and check it at scene scale; only then add a short contact shadow and the nail plane. If the boundary remains ambiguous, do not paint.
+- No changes to the composite, gravel, other toes or book artwork. F1 remains at 1/4. The earlier F1–F5 labels do not validate orientation.
+
+## F2/F3 contact, 479–481
+
+**13 December, 12:00 Madrid session.** Rotated to F2/F3 after two approaches to A that did not improve readability. Original, control 452, anchored crop, 50% overlay and full scene. [Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/f2-f3-asiento/imagenes/PIE_F2_F3_ASIENTO_COTEJO.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/f2-f3-asiento/scripts/estudio_asiento_f2_f3.py). The variants do not incorporate source pixels into the drawing. A, C and the master are unchanged.
+
+- [x] **Outer outline, straps and remainder of the foot preserved.** The value mask was limited to the F2/F3 zone and the receiving plane; no pixels outside it changed.
+- [ ] **479, lighter receiving plane:** rejected. It reduces the dark band locally, but the surface remains smooth and the toes appear to float. P5a (0.40 nominal).
+- [ ] **480, separate contact shadows:** rejected. The separate shadows in the crop do not improve the delivery-scale result, and the junction reads as a continuous strip. P5a (0.40), L5c (0.59); do not penalise the same flaw twice.
+- [ ] **481, form values at the tips:** rejected. The enlarged tonal turn reads less uniformly, but F2/F3 do not feel more grounded in the full foot. L2d (0.67).
+- [ ] **Next check:** separate the contact edge from each tip's actual value falloff. Do not raise contrast or add grain before understanding the transition.
+
+No effective weights have been set. No candidate selected and no score changed.

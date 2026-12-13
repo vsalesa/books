@@ -1,10 +1,10 @@
 # Markdown evidence search · Drawing School
 
-Local agent retrieval: SQLite FTS5, heading-based excerpts, auditable aliases, priority for relevant paths, and **one hop through explicit Markdown links**. It needs no Obsidian, graph service, paid API, or Python package installation. GitHub is authoritative; SQLite is a rebuildable cache. Only versioned Markdown under escuela-agentes/dibujo is indexed, not chats, images, credentials or other projects.
+Local agent retrieval: SQLite FTS5, complete paragraphs under their headings, auditable aliases, priority for relevant paths, and **one hop through explicit Markdown links**. It needs no Obsidian, graph service, paid API, or Python package installation. GitHub is authoritative; SQLite is a rebuildable cache. Only versioned Markdown under escuela-agentes/dibujo is indexed, not chats, images, credentials or other projects.
 
 ## Use
 
-From [the directory holding the shared executable](../../herramientas/buscador/), with Python 3 and SQLite FTS5:
+From [the directory holding the shared executable](../../common/herramientas/buscador/), with Python 3 and SQLite FTS5:
 
 ```bash
 python rag_md.py --db /tmp/escuela.sqlite sync --remote vsalesa/books --ref SHA_COMPLETO
@@ -16,9 +16,17 @@ With a clone, use `sync --clone /path/to/books --ref HEAD`. Only files committed
 
 ## Decisions have requirements, not just a budget
 
-- **Search** has a limit of six results and an 18,000-character hard ceiling for the entire JSON response, usually 6,000. It selects whole lines around the match without fabricating replacements when the evidence does not fit. Use `--mode fts` to compare plain text retrieval; `--scope` and `--kind` filter by path and source class.
+- **Search** has a limit of six results and an 18,000-character hard ceiling for the entire JSON response, usually 6,000. It returns complete paragraphs with the heading and line range, preserving tables and technical recipes as units too. If a necessary unit does not fit, it returns the link rather than fabricating a substitute. Use `--mode fts` to compare plain text retrieval; `--scope` and `--kind` filter by path and source class.
 - **Decision** requires an explicit profile. **correa-a** retrieves the current case and baseline, the focus checklist, a summary of untouched neighbouring parts, the material rule, exact rubric rows, and the original and study links. **transferencia** retrieves the unassisted protocol, transfer test and context check. If a source is missing, the SHA differs, or the budget cannot hold a required section in full, do not decide. Retrieve the missing evidence or use a larger packet.
 - `requires_visual_review` means the index has **not seen** source or study. Open them separately and compare before judging. In nonvisual cases, `requires_review` says the sources were found, not that the answer is approved. Do not infer facts outside the corpus. The canonical checklist controls current state, not an old match.
+
+## Decision cascade
+
+Start with FTS5. Open the required sources in the same language with `decision --lang es` or `decision --lang en`; both trees point to the same images and scripts. For general retrieval, use `cascade --require-path PATH` if you know which document is required, or `--semantic-fallback` if you need to test a paraphrase. QMD is optional, local only and secondary: it proposes documents but cannot replace a required source or an uninspected original. A QMD index at a different commit is rejected; the output says so and the direct paths remain available.
+
+If retrieval does not bring back the full text or evidence is missing, use the commit-pinned link or `source --expect-commit SHA_COMPLETO --path PATH` to open the original Markdown. Use `--from-line` and `--to-line` to see the context around a citation. Failure to retrieve something does not prove it is absent. For code, a local graph such as the one we use with Graphify can also lead to the relevant file; verify by reading the source itself.
+
+To prepare QMD when needed, export the verified corpus with `qmd-export --clone CLONE --expect-commit SHA_COMPLETO --directory CORPUS`, index the local collection and calculate its vectors. To enable it for that snapshot, pass `--qmd-bin`, `--qmd-db`, `--qmd-model` and `--qmd-commit` to `cascade` or `decision`. Without a verified QMD index, continue with FTS5 and direct reading. Do not send the corpus to a remote service.
 
 ## Wiki over the sources, not another source of truth
 

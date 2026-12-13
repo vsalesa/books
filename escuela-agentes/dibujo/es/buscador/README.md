@@ -1,10 +1,10 @@
 # Buscador de evidencia Markdown · Escuela de dibujo
 
-Recuperación local para un agente: SQLite FTS5, fragmentos por encabezado, alias auditables, prioridad a rutas pertinentes y **un salto por enlaces Markdown explícitos**. No requiere Obsidian, servicio de grafos, API de pago ni instalar dependencias Python. GitHub guarda la verdad; una base SQLite es una caché reconstruible. Solo se indexan los Markdown versionados de escuela-agentes/dibujo; no el chat, imágenes, credenciales ni otros proyectos.
+Recuperación local para un agente: SQLite FTS5, párrafos completos con su encabezado, alias auditables, prioridad a rutas pertinentes y **un salto por enlaces Markdown explícitos**. No requiere Obsidian, servicio de grafos, API de pago ni instalar dependencias Python. GitHub guarda la verdad; una base SQLite es una caché reconstruible. Solo se indexan los Markdown versionados de escuela-agentes/dibujo; no el chat, imágenes, credenciales ni otros proyectos.
 
 ## Uso
 
-Desde [el directorio que contiene el ejecutable compartido](../../herramientas/buscador/), con Python 3 y SQLite FTS5:
+Desde [el directorio que contiene el ejecutable compartido](../../common/herramientas/buscador/), con Python 3 y SQLite FTS5:
 
 ```bash
 python rag_md.py --db /tmp/escuela.sqlite sync --remote vsalesa/books --ref SHA_COMPLETO
@@ -16,9 +16,17 @@ Con un clon se puede usar `sync --clone /ruta/a/books --ref HEAD`. Solo cuenta c
 
 ## La decisión tiene requisitos, no solo un presupuesto
 
-- El modo **search** limita a seis resultados y 18.000 caracteres como techo total de JSON, con un valor habitual de 6.000. Selecciona líneas completas alrededor de la coincidencia; si algo no cabe, no inventa un sustituto. `--mode fts` permite comparar texto puro, `--scope` y `--kind` filtran ruta o clase.
+- El modo **search** limita a seis resultados y 18.000 caracteres como techo total de JSON, con un valor habitual de 6.000. Devuelve párrafos completos con su encabezado y rango de líneas, conservando también las tablas y recetas técnicas como unidades. Si no cabe una unidad necesaria, devuelve el enlace y no inventa un sustituto. `--mode fts` permite comparar texto puro, `--scope` y `--kind` filtran ruta o clase.
 - El modo **decision** exige un perfil explícito. Para **correa-a** trae la ficha vigente y control, lista del foco, resumen de las piezas vecinas no intervenidas, regla de material, filas exactas de la rúbrica y enlaces al original y la prueba. Para **transferencia**, trae procedimiento sin pistas, prueba y control de contexto. Si falta una fuente, el SHA no coincide, o el presupuesto no permite incluir una sección necesaria completa, no procede una decisión: recuperar la fuente o pedir un paquete más amplio.
 - `requires_visual_review` significa que el índice **no vio** original y prueba. Ábrelos por separado y coteja antes de juzgar. En los casos no visuales, `requires_review` indica que las fuentes están localizadas, no que la respuesta esté aprobada. Ante consultas fuera de este corpus, no inferir hechos de otro ámbito. Para el estado de trabajo manda la lista canónica, no una coincidencia antigua.
+
+## Cascada de decisión
+
+Empieza con FTS5. Abre las fuentes requeridas del mismo idioma con `decision --lang es` o `decision --lang en`; los dos árboles enlazan a las mismas imágenes y scripts. Para una consulta general usa `cascade --require-path RUTA` si sabes qué documento debe aparecer, o `--semantic-fallback` si necesitas contrastar una paráfrasis. QMD es opcional, solo local y secundario: propone documentos, pero no sustituye un requisito obligatorio ni un original no inspeccionado. Un índice QMD a otro commit se rechaza; la salida queda marcada y se conservan las vías directas.
+
+Si el texto no se recupera íntegro o falta evidencia, usa el enlace fijado al commit o `source --expect-commit SHA_COMPLETO --path RUTA` para abrir el Markdown original. Con `--from-line` y `--to-line` puedes ver el entorno de una cita. Que no aparezca en la búsqueda no demuestra que no exista. Para código, un grafo local como el que usamos con Graphify también puede orientar hacia el archivo; igual se verifica leyendo la fuente.
+
+Para preparar QMD si hace falta: exporta el corpus verificado con `qmd-export --clone CLON --expect-commit SHA_COMPLETO --directory CORPUS`, indexa la colección local y calcula sus vectores. Usa `cascade` o `decision` con `--qmd-bin`, `--qmd-db`, `--qmd-model` y `--qmd-commit` para habilitarlo en ese conjunto. Sin índice QMD verificado, sigue con FTS5 y la lectura directa. No envíes el corpus a un servicio remoto.
 
 ## Wiki sobre las fuentes, no otra fuente de verdad
 

@@ -1,6 +1,6 @@
 # Desk still life: overlaying the reference on each object
 
-[50% overlays](../../../ejemplos/bodegon-escritorio/BODEGON_SUPERPOSICIONES.jpg) · [Tray before and after](../../../ejemplos/bodegon-escritorio/BODEGON_PLATILLO_COTEJO.jpg) · [Updated still life](../../../ejemplos/bodegon-escritorio/BODEGON_ESCRITORIO.jpg).
+[50% overlays](../../../common/ejemplos/bodegon-escritorio/BODEGON_SUPERPOSICIONES.jpg) · [Tray before and after](../../../common/ejemplos/bodegon-escritorio/BODEGON_PLATILLO_COTEJO.jpg) · [Updated still life](../../../common/ejemplos/bodegon-escritorio/BODEGON_ESCRITORIO.jpg).
 
 There is no original for the entire scene. Two anchors per object are matched by translation, uniform scaling and rotation without stretching perspective. Left: our study. Center: 50% reference crop overlay. Right: isolated reference crop. Differences in framing, pose or light are not turned into a similarity score. New references are identified as such.
 

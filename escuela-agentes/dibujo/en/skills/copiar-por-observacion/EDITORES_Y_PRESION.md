@@ -12,7 +12,7 @@ Use a multilayer test file relevant to this task. Record version and available c
 
 Use the same dark color, path, brush preset, white or transparent background, stroke length and comparable speed. Make three strokes (low, high and ramp) plus a no-dynamics control. Hold opacity fixed when testing size; hold size fixed when testing deposition. Save an unscaled, lossless PNG and identify whether inputs came from a tablet, an API or a segment-width calculation. Inspect equally sized crops away from stroke ends unless tips are the specific test. A 1.35 ratio is a calibration threshold here, not an artistic score.
 
-[verificar_presion.py](../../../herramientas/observacion/verificar_presion.py) needs Python and Pillow. Three synthetic tests verified strong/variable response, rejection of equal strokes, and rejection of an empty baseline. It measures mean darkness over white; **it cannot establish input provenance**. The example uses regions for the 760 × 660 experimental sheet; choose different boxes for any differently laid out sheet:
+[verificar_presion.py](../../../common/herramientas/observacion/verificar_presion.py) needs Python and Pillow. Three synthetic tests verified strong/variable response, rejection of equal strokes, and rejection of an empty baseline. It measures mean darkness over white; **it cannot establish input provenance**. The example uses regions for the 760 × 660 experimental sheet; choose different boxes for any differently laid out sheet:
 
 ```bash
 python verificar_presion.py lamina.png --ratio 1.35 \

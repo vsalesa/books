@@ -1,0 +1,33 @@
+# Diagnosis and test method · strap A leather and sandal base
+
+**13 December 2026 · study control 452.** Retain the part of A that already covers the instep. This does not approve the texture, the contact with the base or the sole. Do not edit C or the master composite. The following sheet is a diagnosis, not a painted variant.
+
+
+> **Later clarification:** Víctor identifies the surface as worn leather with gradients and highlights, and the frayed appearance as thread from the seam. He points out stitching and highlights on both edges. Compare three components: broad modeling of the leather, wear and reflection along the edge, and thread emerging from each seam. Trace both seams visually before painting; leave whatever perspective obscures marked as not visible. This correction does not change the outline that already covers the foot.
+
+![Original, study and 50% overlay for three areas](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_DIAGNOSTICO_MATERIAL.jpg)
+
+[Diagnostic sheet script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/scripts/diagnostico_correa_a_material.py). Same size within each row, with a local anchor for the seat; the other areas use the foot alignment. The overlay locates differences; it is not a subpixel measurement or a source for painting. Read the enlarged crops alongside the whole foot in the earlier comparisons. The exact material of each layer in the original cannot be identified from an image.
+
+| Area | Original | Study 452 | Action and acceptance signal |
+| --- | --- | --- | --- |
+| Face over the instep | Mid-sized light and dark patches; strokes change direction as the surface turns. | A long gradient with almost no internal variation; small horizontal marks on the side do not model volume. | First paint three or four tonal groups of unequal sizes within the same outline. They must read at the scale of the foot without making the transition look stamped on. **L2d (0.67)**. |
+| Edge and underside | The edge catches light intermittently. Below it, a dark area turns and fades; visible fibers or breaks are isolated. | A smooth arc without a clear distinction between edge and interior. | Separate face, edge and return into masks without adding another band. Break up the highlight where the plane changes, adding tiny shadows only where there is relief. **M2b (0.80), L2g (0.45)** for separate signals. |
+| Seat on the insole | The strap interrupts the edge; the contact shadow is localized, with changes in its edge and small highlights reappearing away from the contact. | The leather ends against a nearly continuous light line, and the foot looks detached from both the leather and the base. | Rebuild the junction first: darken the contact point and bring the light back beyond it. If a bright gap remains at the contact, the trial fails even if the texture improves. **P5a (0.40)**. |
+| Insole and topstitching | Discernible upper strip with thickness and variation; stitches, gaps and highlights change direction and visibility around the turn. | A light dividing line and very similar stitches, especially at the front. | Separate the top surface from the edge; draw groups of partially worn and obscured stitches in perspective. They must read as thread on a surface, not as a zipper. **M2d (0.80), M4a (0.50)**: continuity through overlap and wear, respectively. |
+| Lower edge of the sole | Lengthwise dark masses broken up by abrasion; an uneven transition to the shadow on the ground. | Smooth bands of near-constant apparent thickness, with a uniform edge. | Rebuild two or three tonal masses along the sole, with breaks caused by changes of plane and scuffing. Add grain last. Do not modify the outline. **M1d (0.80)** to distinguish surface relief from paper grain. |
+
+Nominal weights from the [current rubric](../../../../../../../../skills/copiar-por-observacion/RUBRICA_CORRESPONDENCIA_VISUAL.md), v2 (F20 L22 P13 N12 M16 C10 I7). I assign no effective weight or progress score: this sheet diagnoses problems, and no correction has yet been validated. Do not score the same gap, border or wear twice.
+
+## Why the iterations were not bringing us closer
+
+1. The method enlarged the strap by resampling an already smooth face; the following trials inherited that smooth volume. A high-frequency texture does not restore changes of plane that have been lost.
+2. In 454–456 the gradient toward the seat made the surface lighter but did not make the contact convincing. In 457–459 the hatching built up in the center and looked brushed. In 460–462 the pores and scuff highlights were visible in close-up but disappeared in the whole foot. These are not three routes to the same fix: they rule out **generic gradients**, **repetitive hatching**, and **microdetail without structure**, respectively.
+3. Varying intensity or width within those models increased the number of attempts without changing the cause. The criterion for continuing is not how many comparisons accumulate: it is whether the specific error shrinks without making the foot worse.
+
+## New practice cycle
+
+- **First trial:** make a tight crop of the seat, lock A's outline, and separate face, edge, contact shadow and insole. No grain. Control 452; compare at actual size and at the final scale of the foot, with and without the overlay. Acceptance question: Can we see where the strap meets the base and which plane covers which, without a double edge or a gap of light?
+- **Second trial:** once the seat is settled, rebuild irregular tonal masses on the visible instep face. Work on one variable at a time: first the value and shape of the patches, then direction, and finally fine relief with interrupted highlights and short form shadows.
+- **Third trial:** separate insole, stitches and sole edge. Build the values first, then irregularity and wear; only then add grain that works with skin, leather and ground.
+- **Rule for changing approach:** after two comparable trials with the same flaw and no improvement at final size, stop varying the same parameter. Re-examine the original, change hypotheses (for example, from noise to planes), or move on to the other area. Keep one control per area; record observation → change → result and specify what remains fixed. For notifying the user, the minimum remains ten distinct comparisons and a visible improvement; the diagnosis does not count as a variant.

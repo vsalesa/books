@@ -1,7 +1,7 @@
 # Desk still life: transfer test
 
 
-![Leather-bound book, unlit candle and ceramic inkwell](../../../ejemplos/bodegon-escritorio/BODEGON_ESCRITORIO.jpg)
+![Leather-bound book, unlit candle and ceramic inkwell](../../../common/ejemplos/bodegon-escritorio/BODEGON_ESCRITORIO.jpg)
 
 An original composition made with a script that paints shapes, shadows, layers and marks on a blank canvas. It does not use an image generator or import pixels from the references. This is neither a blind test nor a quality sign-off. It uses no objects from the fruit still life.
 
@@ -22,7 +22,7 @@ The images were found and inspected before drawing. They informed decisions rath
 - The block-in was compared with the support-and-material render. The revision closed the dark gap that made the book float, added physical support and contact shadow to the inkwell, and reduced the brass speckling while defining edge reflections.
 - **What does transfer:** the book, candlestick and inkwell retain their volume in grayscale; leather, wax, metal and glaze read differently. The table grain is not reused for the metal.
 - **What is not considered resolved:** the inkwell's edges are still too regular; some candlestick transitions are still too soft for brass. The folds read at a distance, but the cloth weave is sparse. This does not imply that another agent will reach the same level by following the skill.
-- [Visual control: block-in, values and material crops](../../../ejemplos/bodegon-escritorio/BODEGON_ESCRITORIO_COTEJO.jpg). This example and its evidence are kept here, separate from the core skill.
+- [Visual control: block-in, values and material crops](../../../common/ejemplos/bodegon-escritorio/BODEGON_ESCRITORIO_COTEJO.jpg). This example and its evidence are kept here, separate from the core skill.
 
 Reproduce the current revision (Python with Pillow, NumPy and SciPy): `python pintar_escritorio.py BODEGON_ESCRITORIO.jpg valores.jpg --pluma`. The observations above describe the baseline render.
 

@@ -12,7 +12,7 @@ Usar un editable de prueba del encargo, de varias capas, y registrar la versión
 
 1. **Mismo papel blanco o transparente, idéntico color oscuro, recorrido, longitud, velocidad aproximada y preset.** Si el objetivo es tamaño, mantener opacidad fija. Si es depósito, mantener tamaño fijo. Guardar el PNG sin redimensionar y comparable a 100 %.
 2. **Tres trazos**, bajo, alto y rampa, más control sin dinámica. Registrar si la fuente fue tableta, API programada o tamaño por segmentos. Medir zonas del mismo ancho y alto, evitando extremos salvo que se estudien precisamente las puntas. El umbral 1,35 pertenece a esta calibración, no mide calidad de arte.
-3. [`verificar_presion.py`](../../../herramientas/observacion/verificar_presion.py) requiere Python y Pillow. En esta sesión pasó tres pruebas sintéticas: respuesta fuerte/variable, rechazo de líneas iguales y rechazo de base vacía. Mide oscuridad sobre blanco y **no** identifica la procedencia. Coordenadas para la lámina experimental 760 × 660; en otra lámina elegir las cajas reales e indicarlas en el registro:
+3. [`verificar_presion.py`](../../../common/herramientas/observacion/verificar_presion.py) requiere Python y Pillow. En esta sesión pasó tres pruebas sintéticas: respuesta fuerte/variable, rechazo de líneas iguales y rechazo de base vacía. Mide oscuridad sobre blanco y **no** identifica la procedencia. Coordenadas para la lámina experimental 760 × 660; en otra lámina elegir las cajas reales e indicarlas en el registro:
 
 ```bash
 python verificar_presion.py lamina.png --ratio 1.35 \

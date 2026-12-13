@@ -12,7 +12,7 @@ Use the [drawing review loop](BUCLE_REVISION_VISUAL.md) for sequence, acceptance
 
 ## Validate the record
 
-**Working files:** copy [COBERTURA_PLANTILLA.json](../../../herramientas/observacion/COBERTURA_PLANTILLA.json), fill every region plus nonblank whole_view, then run `python verificar_cobertura.py ruta/revision.json` using [the bundled validator](../../../herramientas/observacion/verificar_cobertura.py). A zero exit code means each region was documented; the pending list can still contain visual failures. Without Python, inspect the same fields manually and do not claim a programmatic pass.
+**Working files:** copy [COBERTURA_PLANTILLA.json](../../../common/herramientas/observacion/COBERTURA_PLANTILLA.json), fill every region plus nonblank whole_view, then run `python verificar_cobertura.py ruta/revision.json` using [the bundled validator](../../../common/herramientas/observacion/verificar_cobertura.py). A zero exit code means each region was documented; the pending list can still contain visual failures. Without Python, inspect the same fields manually and do not claim a programmatic pass.
 
 
 ## Unassisted trial coverage

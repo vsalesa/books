@@ -15,4 +15,4 @@ Conversation history and the experiment archive are not the operational record. 
 ## Check coverage before a decision
 
 
-Use [evidence retrieval](../../../es/buscador/README.md) by task, not indiscriminate truncation. A decision packet separates required sources from optional results: when the current state, criterion or evidence is missing, or a full required section cannot fit, retrieve that missing material before deciding. For visual decisions, open the reference and study from their cited paths before reporting a verdict. The [curated wiki](../../../es/wiki/INDEX.md) guides retrieval; it does not replace primary evidence.
+Use [evidence retrieval](../../buscador/README.md) by task, not indiscriminate truncation. A decision packet separates required sources from optional results: when the current state, criterion or evidence is missing, or a full required section cannot fit, retrieve that missing material before deciding. For visual decisions, open the reference and study from their cited paths before reporting a verdict. The [curated wiki](../../wiki/INDEX.md) guides retrieval; it does not replace primary evidence.

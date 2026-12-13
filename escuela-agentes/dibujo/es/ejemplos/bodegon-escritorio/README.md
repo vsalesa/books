@@ -1,7 +1,7 @@
 # Bodegón de escritorio: prueba de transferencia
 
 
-![Libro de cuero, vela apagada y tintero de cerámica](../../../ejemplos/bodegon-escritorio/BODEGON_ESCRITORIO.jpg)
+![Libro de cuero, vela apagada y tintero de cerámica](../../../common/ejemplos/bodegon-escritorio/BODEGON_ESCRITORIO.jpg)
 
 Composición original hecha con un script que pinta formas, sombras, capas y marcas sobre un lienzo vacío. No usa el generador ni importa píxeles de las referencias. No es una prueba ciega ni una aprobación de calidad. No incluye objetos del bodegón de frutas.
 
@@ -22,7 +22,7 @@ Se buscaron y miraron las imágenes antes de dibujar. Se usaron para entender de
 - Se comparó el bloqueo con el render de apoyo y materiales. La revisión cerró el hueco oscuro que hacía flotar el libro, añadió apoyo físico y sombra de contacto al tintero y redujo el moteado del latón mientras marcó reflejos de borde.
 - **Lo que sí transfiere:** el libro, el candelero y el tintero mantienen sus volúmenes en escala de grises; hay lecturas separadas de cuero, cera, metal y esmalte. La grana de la mesa no se reutiliza para el metal.
 - **Lo que no doy por superado:** el tintero conserva aristas demasiado regulares; en el candelero algunas transiciones todavía son demasiado suaves para latón. Los pliegues se leen de lejos, pero la trama del paño es escasa. No implica que otro agente llegue al mismo nivel por seguir la skill.
-- [Control visual: bloqueo, valores y recortes de materiales](../../../ejemplos/bodegon-escritorio/BODEGON_ESCRITORIO_COTEJO.jpg). El ejemplo y su evidencia viven aquí, separados del núcleo de la skill.
+- [Control visual: bloqueo, valores y recortes de materiales](../../../common/ejemplos/bodegon-escritorio/BODEGON_ESCRITORIO_COTEJO.jpg). El ejemplo y su evidencia viven aquí, separados del núcleo de la skill.
 
 Reproducción de la revisión actual (Python con Pillow, NumPy y SciPy): `python pintar_escritorio.py BODEGON_ESCRITORIO.jpg valores.jpg --pluma`. Las observaciones de la sección anterior describen el render de partida.
 

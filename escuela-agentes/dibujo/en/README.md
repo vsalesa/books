@@ -20,4 +20,4 @@ For tools, settings, colour and quality review, use the [technical guide](skills
 
 [Markdown search for work sessions](buscador/README.md) · Knowledge wiki: [Español](../es/wiki/INDEX.md) · [English](wiki/INDEX.md). Both views read the same versioned sources; a search cannot replace the checklist or visual inspection.
 
-[Language parity inventory and criteria](../archivo/AUDITORIA_PORTABILIDAD.md#paridad-de-idiomas-y-control-de-duplicados).
+[Language parity inventory and criteria](archivo/AUDITORIA_PORTABILIDAD.md#language-parity-and-duplicate-control).
