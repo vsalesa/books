@@ -101,6 +101,15 @@ class RetrievalTest(unittest.TestCase):
   new="c"*40;self.sync(new)
   packet=self.db.decision("hilo","correa-a",want_rev=new,chars=6000)
   self.assertTrue(any("D" in label for label in packet["missing"]))
+ def test_language_first_routes_legacy_decision_to_canonical(self):
+  es=S+"es/skills/copiar-por-observacion/IDENTIFICAR_TEXTURAS.md"
+  en=S+"en/skills/copiar-por-observacion/IDENTIFICAR_TEXTURAS.md"
+  self.documents[es]="# Patina\n\n## Material compuesto en una misma pieza\n\nPátina e hilo.\n"
+  self.documents[en]="# Patina\n\nPatina and thread.\n"
+  self.sync()
+  packet=self.db.decision("hilo","correa-a",want_rev=REV,chars=6000)
+  self.assertTrue(any(x["path"]==es for x in packet["items"]))
+  self.assertEqual([x["path"] for x in self.db.retrieve("patina",mode="fts",lang="en")["items"]],[en])
  def test_outside_evidence(self):
   self.sync()
   out=self.db.retrieve("¿Qué plugins de Obsidian están instalados en mi equipo?")

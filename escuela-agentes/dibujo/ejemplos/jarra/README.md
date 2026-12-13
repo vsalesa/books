@@ -14,4 +14,4 @@ Práctica opcional sobre volumen, material y apoyo. No abre la skill ni acredita
 
 Se cambió solo el asa y sus puntos de unión. El canto interno recibe un reflejo más claro y el barro oscurece donde se junta con el cuerpo. Mejora respecto a la primera versión, que parecía una cinta plana. El cuello y su boca siguen demasiado regulares y el papel está limpio en exceso; la jarra sigue siendo práctica, no un examen aprobado. El histórico de Git permite cotejar ambas versiones en la misma ruta.
 
-[Método general](../../skills/copiar-por-observacion/SKILL.md) · [Otros ejemplos](../README.md).
+[Método general](../../es/skills/copiar-por-observacion/SKILL.md) · [Otros ejemplos](../README.md).

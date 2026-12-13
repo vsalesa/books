@@ -14,7 +14,7 @@ Al cambiar de foco, actualizar solo las comprobaciones intervenidas y mantener l
 - [ ] **Canto hacia los dedos** · **Pendiente: ensayado**. Seguir el costurado desde los anclajes y comprobar dónde entra y sale el hilo; 473–475 no se leen a tamaño final.
 - [ ] **Canto exterior** · **Pendiente: ensayado**. Distinguir hilo y reflejo del cuero; no rellenar los tramos ocultos.
 - [ ] **Hebras junto al apoyo** · **Pendiente: ensayado**. Las hebras tienen que nacer del cosido, no de la línea inferior de la suela.
-- [ ] **Cuero: giro, degradado y brillo** · **Pendiente: foco de la próxima prueba**. Modelar las manchas de desgaste y el giro sin hilos; si solo se aprecia ampliado, no pasa.
+- [ ] **Cuero: giro, degradado y brillo** · **Pendiente: ensayado**. Las 476–478 no mejoran la lectura a tamaño del pie. [Cotejo y siguiente hipótesis](../../a/costuras/revision/REVISION_ACTUAL.md#giro-y-desgaste-476478).
 - [ ] **Unión a la suela y salida lejana** · **Pendiente**. Comprobar el asiento sin borde doble ni claro interpuesto; registrar por separado la parte visible del retorno A2.
 - [ ] **Lectura conjunta** · **Pendiente**. Volver al pie entero y comprobar que el cuero conserva espesor, hilo y apoyo sin tocar C.
 

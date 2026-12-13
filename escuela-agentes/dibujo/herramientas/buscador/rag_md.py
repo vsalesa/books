@@ -74,19 +74,30 @@ ENGLISH_OLD_NAMES = {
     "TOOLS_AND_QUALITY.en.md":"HERRAMIENTAS_Y_CALIDAD.md",
     "WEB_REFERENCES.en.md":"REFERENCIAS_WEB.md",
 }
-def mirror_path(path):
+def mirror_candidates(path):
+    rel=path.removeprefix(DEFAULT_SCOPE)
+    if rel in ("AUDITORIA_PORTABILIDAD.md","AUDITORIA_CHAT_A_SKILL.md"):
+        return (DEFAULT_SCOPE+"archivo/AUDITORIA_PORTABILIDAD.md",)
+    if rel=="AGENTS.md":return (DEFAULT_SCOPE+"es/AGENTS.md",)
     if path.startswith(SKILL):
         leaf=path[len(SKILL):]
-        if leaf.endswith(".en.md"):
-            return DEFAULT_SCOPE+"skills/en/copiar-por-observacion/"+ENGLISH_OLD_NAMES.get(leaf,leaf[:-6]+".md")
-        return DEFAULT_SCOPE+"skills/es/copiar-por-observacion/"+leaf
-    g=DEFAULT_SCOPE+"herramientas/buscador/"
-    if path.startswith(g) and path[len(g):] in {"README.md","PLAN.md","EVALUACION.md"}:
-        return DEFAULT_SCOPE+"docs/es/buscador/"+path[len(g):]
-    w=DEFAULT_SCOPE+"wiki/"
-    if path.startswith(w) and "/" not in path[len(w):]:
-        return w+"es/"+path[len(w):]
-    return None
+        lang="en" if leaf.endswith(".en.md") else "es"
+        if lang=="en":leaf=ENGLISH_OLD_NAMES.get(leaf,leaf[:-6]+".md")
+        sub="copiar-por-observacion/"+leaf
+        return (DEFAULT_SCOPE+lang+"/skills/"+sub,DEFAULT_SCOPE+"skills/"+lang+"/"+sub)
+    g="herramientas/buscador/"
+    if rel.startswith(g) and rel[len(g):] in {"README.md","PLAN.md","EVALUACION.md"}:
+        leaf=rel[len(g):]
+        return (DEFAULT_SCOPE+"es/buscador/"+leaf,DEFAULT_SCOPE+"docs/es/buscador/"+leaf)
+    if rel.startswith("wiki/") and "/" not in rel[5:]:
+        return (DEFAULT_SCOPE+"es/"+rel,DEFAULT_SCOPE+"wiki/es/"+rel[5:])
+    parts=rel.split("/",2)
+    if len(parts)==3 and parts[0] in {"wiki","skills","docs"} and parts[1] in {"es","en"}:
+        section,lang,leaf=parts
+        return (DEFAULT_SCOPE+lang+"/"+(section+"/" if section!="docs" else "")+leaf,)
+    return ()
+def mirror_path(path,index):
+    return next((candidate for candidate in mirror_candidates(path) if candidate in index),None)
 
 MIRROR_ANCHORS = {
     "material-compuesto-en-una-misma-pieza--mixed-materials-on-one-part":"material-compuesto-en-una-misma-pieza",
@@ -94,7 +105,7 @@ MIRROR_ANCHORS = {
 }
 
 def mirrored_source(path,anchor,index):
-    candidate=mirror_path(path)
+    candidate=mirror_path(path,index)
     if candidate in index:return candidate,MIRROR_ANCHORS.get(anchor,anchor)
     return path,anchor
 
@@ -216,7 +227,7 @@ class Database:
             raise ValueError("Invalid or empty Markdown snapshot; current index unchanged.")
         if self.meta("repo") not in (None,repo):raise ValueError("Use a separate index for each repository.")
         present=index
-        index={p:h for p,h in index.items() if mirror_path(p) not in present}
+        index={p:h for p,h in index.items() if mirror_path(p,present) is None}
         old={r[0]:r[1] for r in self.con.execute("SELECT path,blob FROM docs")}
         changed=[p for p in sorted(index) if old.get(p)!=index[p]]
         removed=set(old)-index.keys()
@@ -232,7 +243,7 @@ class Database:
                 self.con.execute("DELETE FROM docs WHERE path=?",(p,))
             for p,t in fresh.items():
                 scope_parts = PurePosixPath(p.removeprefix(DEFAULT_SCOPE)).parts
-                mirrored_en = len(scope_parts)>2 and scope_parts[0] in {"wiki","skills","docs"} and scope_parts[1]=="en"
+                mirrored_en = bool(scope_parts and scope_parts[0]=="en") or (len(scope_parts)>2 and scope_parts[0] in {"wiki","skills","docs"} and scope_parts[1]=="en")
                 lang="en" if mirrored_en or p.endswith(".en.md") else "es-or-shared"
                 self.con.execute("INSERT INTO docs VALUES(?,?,?,?)",(p,index[p],classify(p),lang))
                 for heading,anchor,first,last,body in heading_chunks(t):
@@ -244,7 +255,7 @@ class Database:
                         if (dest:=link_target(p,raw)):
                             self.con.execute("INSERT OR IGNORE INTO links VALUES(?,?,?)",(cid,*mirrored_source(*dest,index)))
             for legacy in sorted(removed):
-                target=mirror_path(legacy)
+                target=mirror_path(legacy,index)
                 if target not in index:continue
                 for cid,a in self.con.execute("SELECT cid,anchor FROM links WHERE target=?",(legacy,)).fetchall():
                     self.con.execute("INSERT OR IGNORE INTO links VALUES(?,?,?)",(cid,target,MIRROR_ANCHORS.get(a,a)))
@@ -358,10 +369,9 @@ class Database:
              "guard":"Retrieved sources are not approval. If any requirement is missing, cannot infer the decision. Verify the cited evidence and inspect original and candidate when the decision is visual.",
              "items":[]}
         dump=lambda x:json.dumps(x,ensure_ascii=False,separators=(",",":"))
+        available={r[0] for r in self.con.execute("SELECT path FROM docs")}
         for label,path,anchor,keys in slots:
-            candidate=mirror_path(path)
-            if candidate and self.con.execute("SELECT 1 FROM docs WHERE path=?",(candidate,)).fetchone():
-                path,anchor=mirrored_source(path,anchor,{candidate})
+            path,anchor=mirrored_source(path,anchor,available)
             rows=list(self.con.execute("SELECT * FROM chunks WHERE path=? AND (?='' OR anchor=?) ORDER BY first,id",(path,anchor,anchor)))
             if not rows:
                 out["missing"].append(label);continue

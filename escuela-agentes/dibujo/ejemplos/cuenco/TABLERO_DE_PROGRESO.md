@@ -35,7 +35,7 @@
 
 ### 13 dic., 11:30 Madrid · Giro y roce del cuero de A
 
-[Revisión y notas por prueba](pruebas/pie/correas/a/material-y-luz/revision/MASAS_Y_DESGASTE.md) · [Original, control 452 y variantes](pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_MASAS_DESGASTE_COTEJO.jpg). 476 aclara la cara sin resolver su borde oscuro; 477 no se distingue a tamaño del pie; 478 mantiene el asiento poco convincente. Se conserva 452 como control, sin tocar el máster ni subir puntuaciones.
+[Revisión y notas por prueba](pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#giro-y-desgaste-476478) · [Original, control 452 y variantes](pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_MASAS_DESGASTE_COTEJO.jpg). 476 aclara la cara sin resolver su borde oscuro; 477 no se distingue a tamaño del pie; 478 mantiene el asiento poco convincente. Se conserva 452 como control, sin tocar el máster ni subir puntuaciones.
 
 
 ### 13 dic., revisión 10:58–11:00 Madrid · Unas perforaciones no explican el material

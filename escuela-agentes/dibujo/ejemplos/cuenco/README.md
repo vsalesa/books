@@ -10,6 +10,6 @@ Caso de estudio opcional. **No es una skill ni una plantilla de composición.** 
 
 [Archivo de pruebas por elemento](ARCHIVO_PRUEBAS.md). Las pruebas históricas se agrupan bajo pruebas/; el tablero es el punto de entrada y mantiene enlaces directos.
 
-La [skill general](../../skills/copiar-por-observacion/SKILL.md) funciona sin este material.
+La [skill general](../../es/skills/copiar-por-observacion/SKILL.md) funciona sin este material.
 
 [Guía de carpetas y reproducción](herramientas/README.md); las imágenes, scripts, montajes y datos viven en sus subcarpetas.

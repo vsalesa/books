@@ -4,7 +4,7 @@
 
 [![Original, base 452 y pruebas 476–478: recorte, superposición al 50 % y pie completo](material-y-luz/imagenes/PIE_CORREA_A_MASAS_DESGASTE_COTEJO.jpg)](material-y-luz/imagenes/PIE_CORREA_A_MASAS_DESGASTE_COTEJO.jpg)
 
-[Revisión de esta prueba](material-y-luz/revision/MASAS_Y_DESGASTE.md)
+[Revisión de esta prueba](costuras/revision/REVISION_ACTUAL.md#giro-y-desgaste-476478)
 
 **Base que conservo: 452** (centro de la primera fila). Es la base de trabajo, no el acabado. La cobertura del empeine sigue fija. **1 de 7 comprobaciones verificadas**; no se ha modificado el máster.
 

@@ -17,7 +17,7 @@
 | Plantilla y pespunte | Franja superior perceptible, con espesor y variación; puntadas, huecos y luces cambian de dirección y visibilidad en el giro. | Línea clara de separación y puntadas muy similares, especialmente en el tramo delantero. | Separar la superficie superior del canto; dibujar grupos de puntadas parcialmente gastados y ocluidos, siguiendo la perspectiva. Deben leerse como hilo sobre una superficie, no como una cremallera. **M2d (0,80), M4a (0,50)**: continuidad en solape y desgaste, respectivamente. |
 | Canto inferior de la suela | Masas oscuras longitudinales, rotas por zonas de abrasión; transición desigual a la sombra apoyada. | Bandas lisas de grosor visual muy constante, con borde uniforme. | Reconstruir dos o tres masas a lo largo de la suela con interrupciones justificadas por giro y roce. El grano va al final. No modificar la silueta. **M1d (0,80)** para distinguir relieve superficial del grano de papel. |
 
-Pesos nominales de la [rúbrica vigente](../../../../../../../../skills/copiar-por-observacion/RUBRICA_CORRESPONDENCIA_VISUAL.md), v2 (F20 L22 P13 N12 M16 C10 I7). No asigno peso efectivo ni nota de progreso: esta hoja diagnostica, todavía no hay corrección validada. No puntúo dos veces un mismo hueco, ribete o desgaste.
+Pesos nominales de la [rúbrica vigente](../../../../../../../../es/skills/copiar-por-observacion/RUBRICA_CORRESPONDENCIA_VISUAL.md), v2 (F20 L22 P13 N12 M16 C10 I7). No asigno peso efectivo ni nota de progreso: esta hoja diagnostica, todavía no hay corrección validada. No puntúo dos veces un mismo hueco, ribete o desgaste.
 
 ## Por qué iterábamos sin acercarnos
 

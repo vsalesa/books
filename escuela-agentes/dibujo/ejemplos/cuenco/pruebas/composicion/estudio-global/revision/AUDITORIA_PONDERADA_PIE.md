@@ -1,6 +1,6 @@
 # Auditoría ponderada del pie y la sandalia · 12 dic.
 
-**Control:** estudio compuesto 247, no máster. [Original y control](../../../pie/correas/conjunto/material-y-luz/imagenes/PIE_CORREA_PLANOS_BAJOS_COTEJO_INTERNO.jpg), dos primeras columnas. Las variantes 268–275 de ese mismo cotejo son ensayos descartados, no forman parte del control. Rúbrica única [v2](../../../../../../skills/copiar-por-observacion/RUBRICA_CORRESPONDENCIA_VISUAL.md), pesos congelados.
+**Control:** estudio compuesto 247, no máster. [Original y control](../../../pie/correas/conjunto/material-y-luz/imagenes/PIE_CORREA_PLANOS_BAJOS_COTEJO_INTERNO.jpg), dos primeras columnas. Las variantes 268–275 de ese mismo cotejo son ensayos descartados, no forman parte del control. Rúbrica única [v2](../../../../../../es/skills/copiar-por-observacion/RUBRICA_CORRESPONDENCIA_VISUAL.md), pesos congelados.
 
 Se revisaron las siete familias en el pie entero (recorte x872–1318 / y0–424), dedos/plantilla (x872–1302 / y303–434) y escena reducida. Coordenadas del estudio; registro del original aproximado. Cada fila usa anclas observables de igual peso **dentro de la variable**: se cuenta cuántas pasan. No se asigna un porcentaje por semejanza de píxel. Las hojas que no se cotejaron se dejan pendientes, no se marcan N/A ni se reparten sus pesos. La proporción de ancho se valora en tres tramos, no en milímetros.
 
