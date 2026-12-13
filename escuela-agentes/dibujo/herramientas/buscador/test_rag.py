@@ -66,6 +66,14 @@ class RetrievalTest(unittest.TestCase):
   self.assertEqual(packet["status"],"missing_context")
   self.assertTrue(packet["missing"])
   self.assertTrue("cannot infer" in packet["guard"])
+ def test_language_directories_filter_mirrors(self):
+  es=S+"wiki/es/MATERIAL.md"
+  en=S+"wiki/en/MATERIAL.md"
+  self.documents[es]="# Patina\n\nCeramica patina.\n"
+  self.documents[en]="# Patina\n\nCeramic patina.\n"
+  self.sync()
+  self.assertEqual([x["path"] for x in self.db.retrieve("patina",lang="en")["items"]],[en])
+  self.assertEqual([x["path"] for x in self.db.retrieve("patina",lang="es-or-shared")["items"]],[es])
  def test_outside_evidence(self):
   self.sync()
   out=self.db.retrieve("¿Qué plugins de Obsidian están instalados en mi equipo?")

@@ -33,3 +33,5 @@ El [índice de síntesis](../../wiki/INDEX.md) aplica una parte del [LLM Wiki de
 - **Obsidian:** interfaz opcional sobre el mismo Markdown. Su CLI depende de la app; la búsqueda de las tandas no.
 - **Embeddings multilingües locales:** alternativa razonable si las paráfrasis o ES/EN fallan en pruebas nuevas. Antes de añadirlos medir si mejoran la recuperación sin ocultar el estado vigente ni introducir mantenimiento injustificado. No se instalaron ni se enviaron documentos a uno.
 - **Índice web estático o GraphDB aparte:** útiles si se requiere buscar en un sitio público construido o explorar grafos complejos, respectivamente. Aquí el índice de archivos y un salto explícito bastan como primera versión comprobada.
+
+La wiki tiene dos árboles con las mismas rutas internas. Para buscar exclusivamente en uno, usa `search "consulta" --scope escuela-agentes/dibujo/wiki/es/ --lang es-or-shared` o `search "query" --scope escuela-agentes/dibujo/wiki/en/ --lang en`. Los paquetes de decisión siguen leyendo sus fuentes de evidencia obligatorias.

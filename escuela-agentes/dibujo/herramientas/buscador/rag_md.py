@@ -199,7 +199,9 @@ class Database:
                 self.con.execute("DELETE FROM fts WHERE rowid IN (SELECT id FROM chunks WHERE path=?)",(p,))
                 self.con.execute("DELETE FROM docs WHERE path=?",(p,))
             for p,t in fresh.items():
-                lang="en" if p.endswith(".en.md") else "es-or-shared"
+                scope_parts = PurePosixPath(p.removeprefix(DEFAULT_SCOPE)).parts
+                mirrored_en = len(scope_parts)>2 and scope_parts[0] in {"wiki","skills","docs"} and scope_parts[1]=="en"
+                lang="en" if mirrored_en or p.endswith(".en.md") else "es-or-shared"
                 self.con.execute("INSERT INTO docs VALUES(?,?,?,?)",(p,index[p],classify(p),lang))
                 for heading,anchor,first,last,body in heading_chunks(t):
                     cu=self.con.execute("INSERT INTO chunks(path,heading,anchor,first,last,body,status) VALUES(?,?,?,?,?,?,?)",

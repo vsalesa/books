@@ -18,4 +18,6 @@ Para herramientas, ajustes, color y revisión de calidad, usar la [guía técnic
 
 [Norma de organización del repositorio de dibujo](AGENTS.md): cada subparte tiene su carpeta con scripts, imágenes y revisión separados; cada revisión conserva una lista con casillas y estado.
 
-[Buscador Markdown para las tandas](herramientas/buscador/README.md) · [Wiki de conocimiento y evidencias](wiki/INDEX.md). Las dos vistas leen los mismos archivos versionados; una búsqueda no sustituye al checklist ni a inspeccionar una prueba visual.
+[Buscador Markdown para las tandas](herramientas/buscador/README.md) · Wiki de conocimiento y evidencias: [Español](wiki/es/INDEX.md) · [English](wiki/en/INDEX.md). Las dos vistas leen los mismos archivos versionados; una búsqueda no sustituye al checklist ni a inspeccionar una prueba visual.
+
+[Inventario y criterios de paridad ES/EN](PARIDAD_DE_IDIOMAS.md).
