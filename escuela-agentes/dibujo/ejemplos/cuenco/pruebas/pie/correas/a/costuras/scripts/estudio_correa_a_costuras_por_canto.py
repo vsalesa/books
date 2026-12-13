@@ -1,6 +1,6 @@
 """Trace each visible seam on the 452 study. Run from the example root.
 
-python pruebas/pie/correas/estudio_correa_a_costuras_por_canto.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
+python pruebas/pie/correas/a/costuras/scripts/estudio_correa_a_costuras_por_canto.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
 """
 from pathlib import Path
 src=Path('estudio_correa_a_flanco_independiente.py')
@@ -65,4 +65,4 @@ for i,(label,m) in enumerate(comp):
     q=aligned if i==0 else m
     panel.paste(q.crop((876,175,1310,434)).resize((210,125)),(x+13,y+291))
     q=(r if i==0 else m).copy();q.thumbnail((86,43));panel.paste(q,(x+224,y+382))
-panel.save('pruebas/pie/correas/PIE_CORREA_A_COSTURAS_POR_CANTO_COTEJO.jpg',quality=84,optimize=True)
+panel.save('pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_COSTURAS_POR_CANTO_COTEJO.jpg',quality=84,optimize=True)

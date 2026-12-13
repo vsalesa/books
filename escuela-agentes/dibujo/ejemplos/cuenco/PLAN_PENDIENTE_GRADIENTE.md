@@ -4,4 +4,4 @@
 
 **Resultado:** a igual salto nominal de 28 niveles, la pendiente máxima ideal de A es 2,56 niveles/px y la de B 0,90 niveles/px, antes de la máscara y el tejido. En el recorte, A corta la cara con más brusquedad; B alarga el giro y hace leer una ladera más continua. No afirmamos una diferencia de altura inequívoca en miniatura: la silueta domina. La regla reutilizable es conservar por separado amplitud y distancia de la transición, y juzgar su efecto junto al ancho real de la cara. La referencia tiene bordes y pliegues encadenados que este ensayo no corrige. No se integra.
 
-Regenerar desde la base `30e1717b7d28f7c264270852b6bb8d246e3332ad` y la capa `MANTA_PUNTAS_GRANO_CAPA.png` de `54f26ae75e521eeb575e9145baa6e659fd21b2a1`: `python pruebas/composicion/estudio_pendiente_gradiente.py base.ora --prior manta-puntas.png --reference original.png --out prueba`.
+Regenerar desde la base `30e1717b7d28f7c264270852b6bb8d246e3332ad` y la capa `MANTA_PUNTAS_GRANO_CAPA.png` de `54f26ae75e521eeb575e9145baa6e659fd21b2a1`: `python pruebas/composicion/estudio-global/scripts/estudio_pendiente_gradiente.py base.ora --prior manta-puntas.png --reference original.png --out prueba`.

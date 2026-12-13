@@ -28,6 +28,41 @@ def parse(src):
         if row and int(row[1])!=scores[str(n)]:raise ValueError(f"El total de {n}/4 no coincide con las filas")
     return groups,scores
 
+def draw_checklist(src):
+    groups,scores=parse(src)
+    counts=sum(scores.values())
+    found={}
+    for line in src.splitlines():
+        if not (m:=ROW.match(line)):
+            continue
+        columns=[v.strip() for v in line.strip("|").split("|")]
+        if len(columns)<6 or not columns[3] or not columns[4] or not columns[5]:
+            raise ValueError(f"{m[1]}: falta estado, prueba siguiente o evidencia")
+        feature,summary,grade,stage,next_step,evidence=columns[:6]
+        complete=grade=="4/4"
+        if complete and (not re.match(r"^\[?(?:validado|verificado|aprobado|aceptado)\b",stage,re.I)
+                         or not re.search(r"\[[^\]]+\]\([^\s)]+\)",evidence)):
+            raise ValueError(f"{feature}: 4/4 exige estado verificado y evidencia enlazada")
+        found[feature]=(summary,grade,stage,next_step,evidence,complete)
+    if len(found)!=counts:
+        raise ValueError("El checklist no cubre todos los detalles")
+    all_done=scores["4"]==counts
+    latest=re.search(r'^\*\*Último cotejo para el SVG:\*\* (.+)$',src,re.M)
+    lines=["# Lista de comprobación · cuenco","",
+           f"**Estado total: {'COMPLETO' if all_done else 'ABIERTO'} · {scores['4']}/{counts} comprobaciones completas.**","",
+           "Una casilla se marca solo con 4/4, un estado verificado y evidencia. Un ensayo, una selección provisional, un 3/4 o una nota ausente no cierran una comprobación.",
+           "Esta lista se genera desde el [tablero](TABLERO_DE_PROGRESO.md#última-evolución-del-dibujo), no se edita por separado.",""]
+    if latest:
+        lines.extend([f"**Última revisión:** {latest[1]}",""])
+    for group,rows in groups:
+        lines.extend(["## "+group,""])
+        for feature,level in rows:
+            summary,grade,stage,next_step,evidence,complete=found[feature]
+            lines.append(f"- [{'x' if complete else ' '}] **{feature} · {summary}**. Estado: {'Completo' if complete else 'Abierto'} ({grade}; {stage}). Comprobación: {next_step} Evidencia: {evidence}")
+        lines.append("")
+    return "\n".join(lines)+"\n"
+
+
 def draw(src):
     groups,scores=parse(src)
     total=sum(scores.values());good=scores["3"]+scores["4"]
@@ -46,7 +81,7 @@ def draw(src):
     items.append('<g font-family="system-ui, DejaVu Sans, sans-serif">')
     text(ins,55,"ESTUDIO DEL CUENCO   /   TABLERO DE CALIDAD",21,"#755943",700)
     text(ins,126,"Correspondencia con el original",52,ink,700)
-    text(ins,176,f"{total} detalles · {good} con correspondencia suficiente · {scores['4']} en 4/4",26,muted)
+    text(ins,176,f"{total} detalles · {good} con correspondencia suficiente · Total {'completo' if scores['4']==total else 'abierto'}: {scores['4']}/{total}",26,muted)
     categories=[("0","No se distingue"),("1","Lejos"),("2","Parcial"),("3","Suficiente"),("4","Meta"),("—","Sin nota")]
     for j,(k,label) in enumerate(categories):
         x=ins+j*229
@@ -79,7 +114,10 @@ if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--tablero",type=Path,default=Path(__file__).with_name("TABLERO_DE_PROGRESO.md"))
     p.add_argument("--out",type=Path,default=Path(__file__).with_name("ESTADO_PROGRESO_CUENCO.svg"))
+    p.add_argument("--checklist",type=Path,help="Ruta de la lista; por defecto junto al SVG")
     a=p.parse_args()
     source=a.tablero.read_text(encoding="utf-8")
-    a.out.write_text(draw(source),encoding="utf-8")
+    vector,checklist=draw(source),draw_checklist(source)
+    a.out.write_text(vector,encoding="utf-8")
+    (a.checklist or a.out.with_name("CHECKLIST_REVISION.md")).write_text(checklist,encoding="utf-8")
     print(dict(parse(source)[1]))
