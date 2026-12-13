@@ -52,3 +52,16 @@ El borde superior de B queda más bajo en 452 que en el original; el inferior no
 - [ ] **Siguiente:** encajar el cruce con dos referencias comunes identificables sin cambiar la escala; si sigue ambiguo, dejar B abierto e inspeccionar su unión cercana con la suela. No se repuntúa L3g (0,40).
 
 Se mantiene 452: 1/30, 12 cotejos desde 491–493, sin cambios de nota ni de máster.
+
+## Asiento de B en la suela
+
+**13 dic., tanda 17:00 Madrid.** [Cotejo del asiento](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento/imagenes/PIE_CORREA_B_COTEJO_ASIENTO.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento/scripts/cotejo_asiento_b.py). Ejecutar el script desde el mismo directorio preparado que para 503–505.
+
+Los apoyos de las otras correas orientan el cotejo, pero no permiten un registro preciso en el cruce. Junto a la suela, el original muestra una cara de cuero visible que se estrecha sin convertirse en una línea. En 452 la cara se reduce a una punta oscura y estrecha. Es un problema distinto de la salida de B detrás de A.
+
+- [x] **Observación:** cotejar el recorte de apoyo y el pie entero; la superposición es solo diagnóstica.
+- [ ] **F2b (0,80 nominal):** cotejar dos cortes transversales antes del remate y conservar una cara de cuero visible donde se estrecha.
+- [ ] **P5a (0,40 nominal):** mantener el extremo apoyado en la suela sin pintar sobre la costura. Ensayar primero el estrechamiento, no los brillos.
+- [ ] **P3c (0,50 nominal):** el cruce con A sigue abierto y no forma parte del ensayo de apoyo.
+
+Sin repintar ni asignar pesos efectivos o nota nueva; se conserva el control 452 y 12 cotejos desde 491–493.

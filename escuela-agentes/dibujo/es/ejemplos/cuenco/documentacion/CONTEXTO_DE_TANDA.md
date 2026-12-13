@@ -1,6 +1,6 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
-**Actualizado: 13 de diciembre de 2026, 16:30 Madrid.** Esta ficha muestra el paquete de trabajo, no el historial completo ni un medidor de capacidad. Pruebas 476–478 de A y 479–481 de F2/F3 no incorporadas. El control 452 sigue intacto. Usar el plan de los cinco dedos para decidir el apoyo de F2/F3 antes de añadir grano.
+**Actualizado: 13 de diciembre de 2026, 17:00 Madrid.** Esta ficha muestra el paquete de trabajo, no el historial completo ni un medidor de capacidad. Pruebas 476–478 de A y 479–481 de F2/F3 no incorporadas. El control 452 sigue intacto. Usar el plan de los cinco dedos para decidir el apoyo de F2/F3 antes de añadir grano.
 
 | Fuente | Qué entra y por qué | Qué queda fuera y cuándo sería útil |
 | --- | --- | --- |
@@ -34,3 +34,5 @@ Tanda 15:30: [aspereza en A](../pruebas/pie/correas/a/costuras/revision/REVISION
 Tanda 16:00: [salida de B bajo A](../pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#salida-de-b-bajo-a-503505). Sin mejora en el pie entero. Siguiente: guía de dos bordes y punto de corte; conservar A y C.
 
 [13 dic., tanda 16:30 Madrid](../pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#guía-de-los-bordes-de-b): El borde superior de B queda más bajo en 452 que en el original; el inferior no se desplaza lo mismo. La alineación del recorte es aproximada y el cruce con A también difiere. No tratar el claro solo como fallo de iluminación ni calcar un desplazamiento de la superposición. FTS5 llevó a la revisión focal; no hizo falta QMD. Se conserva 452.
+
+[13 dic., tanda 17:00 Madrid](../pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#asiento-de-b-en-la-suela): Los apoyos de las otras correas orientan el cotejo, pero no permiten un registro preciso en el cruce. Junto a la suela, el original muestra una cara de cuero visible que se estrecha sin convertirse en una línea. En 452 la cara se reduce a una punta oscura y estrecha. Es un problema distinto de la salida de B detrás de A. Siguiente: ensayar el estrechamiento junto a la suela.

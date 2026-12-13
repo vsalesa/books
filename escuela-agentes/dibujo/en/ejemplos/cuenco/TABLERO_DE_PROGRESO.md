@@ -33,6 +33,10 @@
 
 **Latest comparison for the SVG:** 13 Dec., 16:00 Madrid session · 503–505, B emerging from under A · 12 new comparisons since submission 491–493.
 
+### Where B meets the sole
+
+[Where B meets the sole](pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#where-b-meets-the-sole) (13 Dec., 17:00 Madrid session). The contacts of the other straps help orient the comparison, but do not validate a precise alignment at the crossing. At the sole the reference shows a visible leather face that tapers without becoming a line. In 452 the face collapses into a narrow dark point. This is a separate issue from where B emerges behind A.
+
 ### Guide to the edges of B
 
 [13 Dec., 16:30 Madrid session](pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#guide-to-the-edges-of-b). The upper edge of B sits lower in 452 than in the reference; the lower edge does not shift by the same amount. The crop is only approximately registered, and the crossing with A also differs. Do not treat the gap as a lighting defect alone or trace a displacement from the overlay. Diagnostic only; no new candidate and the count stays at 12.

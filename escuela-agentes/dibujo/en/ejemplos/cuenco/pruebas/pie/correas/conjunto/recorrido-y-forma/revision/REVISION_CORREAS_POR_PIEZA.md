@@ -52,3 +52,16 @@ The upper edge of B sits lower in 452 than in the reference; the lower edge does
 - [ ] **Next:** align the crossing using two identifiable shared landmarks while preserving scale; if it is still ambiguous, leave B open and inspect the near-side junction with the sole. L3g (0.40) is not scored again.
 
 Retain 452; 1/30, 12 comparisons since 491–493, no scoring change and no changes to the master.
+
+## Where B meets the sole
+
+**13 Dec., 17:00 Madrid session.** [Contact comparison](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento/imagenes/PIE_CORREA_B_COTEJO_ASIENTO.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento/scripts/cotejo_asiento_b.py). Run the script from the same prepared staging directory as 503–505.
+
+The contacts of the other straps help orient the comparison, but do not validate a precise alignment at the crossing. At the sole the reference shows a visible leather face that tapers without becoming a line. In 452 the face collapses into a narrow dark point. This is a separate issue from where B emerges behind A.
+
+- [x] **Observation:** compare the contact crop and the full foot; the overlay is diagnostic only.
+- [ ] **F2b (0.80 nominal):** compare two transverse cuts before the end and preserve a visible leather face through the taper.
+- [ ] **P5a (0.40 nominal):** keep the end seated on the sole without painting over its seam. Test the taper first, not highlights.
+- [ ] **P3c (0.50 nominal):** crossing with A remains open and is not included in the contact test.
+
+No painting, effective weights or new score; retain control 452 and 12 comparisons since 491–493.

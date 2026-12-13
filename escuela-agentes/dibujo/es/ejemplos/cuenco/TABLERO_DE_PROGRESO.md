@@ -33,6 +33,10 @@
 
 **Último cotejo para el SVG:** 13 dic., tanda 16:00 Madrid · 503–505, salida de B bajo A · 12 cotejos nuevos desde el envío 491–493.
 
+### Asiento de B en la suela
+
+[Asiento de B en la suela](pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#asiento-de-b-en-la-suela) (13 dic., tanda 17:00 Madrid). Los apoyos de las otras correas orientan el cotejo, pero no permiten un registro preciso en el cruce. Junto a la suela, el original muestra una cara de cuero visible que se estrecha sin convertirse en una línea. En 452 la cara se reduce a una punta oscura y estrecha. Es un problema distinto de la salida de B detrás de A.
+
 ### Guía de los bordes de B
 
 [13 dic., tanda 16:30 Madrid](pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#guía-de-los-bordes-de-b). El borde superior de B queda más bajo en 452 que en el original; el inferior no se desplaza lo mismo. La alineación del recorte es aproximada y el cruce con A también difiere. No tratar el claro solo como fallo de iluminación ni calcar un desplazamiento de la superposición. Solo diagnóstico: sin candidato nuevo y se mantienen los 12 cotejos.
