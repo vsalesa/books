@@ -1,6 +1,10 @@
-# Ejemplos opcionales de ilustración
+# Archivo común de ejemplos
 
-Se consulta esta carpeta **solo** para ver una aplicación concreta de una técnica, cuando sea pertinente al nuevo encargo. No es una parte obligatoria de la skill. No usar estos estudios como referencias por defecto ni cargarlos en una prueba de transferencia sin ejemplos. En un dibujo nuevo mandan el encargo y sus propias referencias.
+[Guía en español](../es/ejemplos/README.md) · [English guide](../en/ejemplos/README.md)
 
-- [Escena del cuenco](cuenco/README.md): referencia original, recortes, bitácora, pruebas, código y montajes de práctica.
-- [Jarra de barro](jarra/README.md): ejemplo independiente de volumen y apoyo con otro material.
+Aquí se conservan las imágenes, los scripts, los editables y las bitácoras originales; ambas guías enlazan a los mismos archivos.
+
+- [Escena del cuenco](cuenco/README.md)
+- [Jarra de barro](jarra/README.md)
+- [Bodegón de frutas](bodegon-frutas/README.md)
+- [Bodegón de escritorio](bodegon-escritorio/README.md)

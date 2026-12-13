@@ -182,6 +182,6 @@ Review the image before reading its author's self-evaluation. Rate **composition
 
 **Mandatory recursive breakdown.** Use the [recursive micro-review](BUCLE_REVISION_VISUAL.md#despiece-recursivo-obligatorio--del-grupo-a-la-microforma) before corrective passes, from scene to object to part to microform, until further subdivision no longer changes a visible drawing decision. Use toe and full-scene examples only if needed to see independent causes; close each item and recheck adjacent parts.
 
-**Optional examples:** open the [example library](../../../ejemplos/README.md) only for a comparable precedent. Do not load it by default or in an unassisted transfer test.
+**Optional examples:** open the [example library](../../ejemplos/README.md) only for a comparable precedent. Do not load it by default or in an unassisted transfer test.
 
 **General correction rules:** use [transferable drawing rules](REGLAS_TRANSFERIBLES.md) when diagnosing shape, contact, value, color, or material. Their tests do not require a previous drawing.

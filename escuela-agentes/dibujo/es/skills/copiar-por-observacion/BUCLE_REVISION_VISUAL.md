@@ -77,7 +77,7 @@ Un recorte no es una hoja terminal si contiene dos rasgos visibles que requieren
 **Ciclo por hoja:** observar ampliado con el vecino → escribir dónde difiere → una microprueba (forma antes de sombra y materia) → comprobar en recorte con el vecino → reensamblar y volver a tamaño final. Si al retocar aparece un borde artificial al reintegrar, no adoptar aunque la ampliación aislada parezca mejor.
 
 
-**Ejemplos opcionales:** consulta el [archivo de ejemplos](../../../ejemplos/README.md) solo si necesitas un precedente comparable. No lo cargues por defecto ni en una prueba de transferencia sin ejemplos.
+**Ejemplos opcionales:** consulta el [archivo de ejemplos](../../ejemplos/README.md) solo si necesitas un precedente comparable. No lo cargues por defecto ni en una prueba de transferencia sin ejemplos.
 
 ## Microdetalle verificable y referencias complementarias
 

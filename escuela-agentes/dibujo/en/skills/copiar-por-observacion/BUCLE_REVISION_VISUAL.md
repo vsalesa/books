@@ -77,7 +77,7 @@ A crop is not a terminal leaf if it contains two visible traits that require dif
 
 **Leaf loop:** inspect enlarged with its neighbor → write down where it differs → test one small change (form before shadow and material) → compare it in the crop alongside the neighbor → reassemble and return to final size. If retouching creates an artificial edge after reassembly, reject it even if the close-up looks better.
 
-**Optional examples:** consult the [example archive](../../../ejemplos/README.md) only if you need a comparable precedent. Do not load it by default or during a transfer test that excludes examples.
+**Optional examples:** consult the [example archive](../../ejemplos/README.md) only if you need a comparable precedent. Do not load it by default or during a transfer test that excludes examples.
 
 ## Verifiable micro-detail and complementary references
 

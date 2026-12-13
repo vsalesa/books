@@ -150,6 +150,6 @@ Entregar el plan junto al estado real: distinguir lo observado, dibujado, probad
 
 **Prueba de transferencia.** Abrir una sesión nueva con el paquete completo fijado a un commit, el encargo y las referencias autorizadas; cargar solo las rutas aplicables. No incluir chats, guiones, activos de casos o respuestas previas. Si se usa un ejemplo, registrar «asistida». La [petición y la prueba de transferencia](PRUEBA_TRANSFERENCIA.md) incluyen encargo listo para copiar, evaluación visual 0–2 por criterio (umbral propuesto 8/10, ningún 0 y 2 en composición, forma y luz), evidencia y reproducibilidad por separado. Un pase solo demuestra ese agente/herramienta/encargo. **No consta una prueba independiente aprobada.**
 
-**Ejemplos opcionales:** consulta el [archivo de ejemplos](../../../ejemplos/README.md) solo si necesitas un precedente comparable. No lo cargues por defecto ni en una prueba de transferencia sin ejemplos.
+**Ejemplos opcionales:** consulta el [archivo de ejemplos](../../ejemplos/README.md) solo si necesitas un precedente comparable. No lo cargues por defecto ni en una prueba de transferencia sin ejemplos.
 
 **Reglas para decidir qué corregir:** consulta [reglas transferibles](REGLAS_TRANSFERIBLES.md) cuando el diagnóstico apunte a forma, apoyo, valor, color o material. Sus pruebas no requieren cargar un dibujo anterior.
