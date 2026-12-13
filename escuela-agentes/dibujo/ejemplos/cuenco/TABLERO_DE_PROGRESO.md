@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 13 dic., tanda 02:00 Madrid · Plano del empeine bajo A · 55 pruebas desde la 365 mostrada.
+**Último cotejo para el SVG:** 13 dic., tanda 02:30 Madrid · Cara superior de A · 58 pruebas desde la 365 mostrada.
+
+### 13 dic., 02:30 Madrid · La A pierde cara superior, no sólo contacto
+
+[Cotejo 421–423: recorte, superposición al 50 %, pie y escena](PIE_CORREA_A_CARA_SUPERIOR_COTEJO.jpg) · [Script](estudio_correa_a_cara_superior.py). Al ampliar el cotejo hacia arriba se ve que la referencia tiene una cara de cuero entre el borde oscuro inferior y la cresta del cruce. La copia 406 reduce gran parte de esa cara a un arco estrecho. En x=1040 el borde superior de 406 ronda y=281, frente a una cresta estimada hacia y=241–247 en la referencia alineada. Es una lectura del recorte, no una medida de similitud. Se reconstruye la cara superior con pigmento del estudio y tres amplitudes, manteniendo el extremo lejano y la base de la suela.
+
+| Prueba | Lectura |
+| --- | --- |
+| 421 | La cara gana cuerpo, pero aún parece un arco estrecho en el conjunto. |
+| 422 | Hace visible el volumen que faltaba a tamaño de pie, pero la cresta deja una transición clara que parece otra tira. |
+| 423 | Recupera más área aproximada de la referencia, pero exagera el pico y deja ver B a través de A. |
+
+**Rúbrica v2:** F1b (1,10 nominal), se detecta una diferencia importante en la curva superior; F2b (0,80), el ancho de 422 se acerca pero no pasa el criterio de una sola pieza; P3a (0,50), 423 falla la oclusión de B. Sin pesos efectivos nuevos, cambio de nota o capa retenida. Próximo: construir un único contorno opaco para la amplitud intermedia. El cuero anterior debe quedar dentro de la misma cara y B debe cortarse en el borde, sin borde fantasma ni transparencia. C y máster intactos.
 
 ### 13 dic., 02:00 Madrid · Cambiar sólo la luz del empeine no cierra el cruce
 
