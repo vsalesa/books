@@ -31,7 +31,11 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 13 Dec., 13:30 Madrid session · 488–490, F4/F5 valley and bounce light · 15 new comparisons since submission 473–475.
+**Latest comparison for the SVG:** 13 Dec., 14:00 Madrid session · 491–493, front edge of the sole · 18 new comparisons since submission 473–475.
+
+### Thickness and fibers 491–493
+
+[Comparison 491–493](../../../common/ejemplos/cuenco/pruebas/pie/suela/canto-y-capas/imagenes/PIE_SUELA_ESPESOR_FIBRAS_COTEJO.jpg) · [Focused review](pruebas/pie/suela/canto-y-capas/revision/REVISION_CANTO_FRONTAL.md#thickness-and-fibers-491493). 491 separates planes, 492 interrupts the relief and 493 adds grouped fibers. The trim still reads as regular at full-foot scale. No variant integrated; scores unchanged.
 
 ### F4/F5 valley and bounce light 488–490
 

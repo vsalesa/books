@@ -31,7 +31,11 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 13 dic., tanda 13:30 Madrid · 488–490, valle y rebote F4/F5 · 15 cotejos nuevos desde el envío 473–475.
+**Último cotejo para el SVG:** 13 dic., tanda 14:00 Madrid · 491–493, canto frontal de la suela · 18 cotejos nuevos desde el envío 473–475.
+
+### Espesor y fibras 491–493
+
+[Cotejo 491–493](../../../common/ejemplos/cuenco/pruebas/pie/suela/canto-y-capas/imagenes/PIE_SUELA_ESPESOR_FIBRAS_COTEJO.jpg) · [Revisión focal](pruebas/pie/suela/canto-y-capas/revision/REVISION_CANTO_FRONTAL.md#espesor-y-fibras-491493). 491 separa planos, 492 interrumpe el relieve y 493 añade fibras agrupadas. No se rompe la lectura de ribete regular a escala del pie. Sin incorporación ni cambio de nota.
 
 ### Valle y rebote F4/F5 488–490
 
