@@ -347,7 +347,7 @@ class Database:
         if not env["items"]:env["status"]="no_match"
         assert len(dump(env))<=chars
         return env
-    def decision(self,query,profile,want_rev=None,chars=8000):
+    def decision(self,query,profile,want_rev=None,chars=16000):
         rev=self.meta("commit");repo=self.meta("repo")
         if not rev or (want_rev and want_rev!=rev):raise ValueError("Current pinned index is required.")
         if profile not in PROFILES or not 2400<=chars<=18000 or len(query)>320:
@@ -377,6 +377,18 @@ class Database:
             url=f"https://github.com/{repo}/blob/{rev}/{quote(path,safe='/')}#L{r['first']}-L{r['last']}"
             text=r["body"] # Mandatory sections are kept intact or flagged missing, never clipped.
             item={"need":label,"path":path,"url":url,"status_reported":r["status"],"text":text}
+            if label=="otras piezas y conjunto":
+                item["subparts"]=[]
+                sections=(("A","a--delantera"),("B","b--empeine"),("C","c--tobillo"),
+                          ("D","d--lateral-del-talón"),("uniones compartidas","uniones-compartidas"))
+                for part,section in sections:
+                    blocks=[b for b in rows if b["anchor"]==section]
+                    if not blocks:
+                        out["missing"].append(f"{label}: {part}")
+                        continue
+                    subtext="\n".join(b["body"] for b in blocks)
+                    item["subparts"].append({"part":part,"text":subtext,"status_reported":evidence_status(subtext),
+                            "url":f"https://github.com/{repo}/blob/{rev}/{quote(path,safe='/')}#L{blocks[0]['first']}-L{blocks[-1]['last']}"})
             if label=="criterio de corrección":
                 request=normalized(query)
                 ids=["L2d","M3b"] if re.search(r"giro|degradad|brillo|desgas|leather|cuero",request) else []
@@ -438,7 +450,7 @@ def main():
     s=p.add_subparsers(dest="action",required=True)
     u=s.add_parser("sync");g=u.add_mutually_exclusive_group(required=True);g.add_argument("--remote");g.add_argument("--clone",type=Path);u.add_argument("--ref",required=True);u.add_argument("--citation-repo",default=DEFAULT_REPO)
     r=s.add_parser("search");r.add_argument("query");r.add_argument("--mode",choices=["fts","hybrid"],default="hybrid");r.add_argument("--limit",type=int,default=5);r.add_argument("--chars",type=int,default=6000);r.add_argument("--scope",default=DEFAULT_SCOPE);r.add_argument("--kind",choices=["current","rule","history"]);r.add_argument("--lang",choices=["en","es-or-shared"]);r.add_argument("--expect-commit")
-    v=s.add_parser("decision");v.add_argument("query");v.add_argument("--profile",choices=PROFILES,required=True);v.add_argument("--chars",type=int,default=12000);v.add_argument("--expect-commit",required=True)
+    v=s.add_parser("decision");v.add_argument("query");v.add_argument("--profile",choices=PROFILES,required=True);v.add_argument("--chars",type=int,default=16000);v.add_argument("--expect-commit",required=True)
     a=p.parse_args()
     db=Database(a.db)
     try:

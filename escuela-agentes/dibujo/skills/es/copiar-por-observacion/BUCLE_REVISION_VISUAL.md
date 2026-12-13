@@ -61,6 +61,15 @@ En la primera observación y al volver a medir, usa la [subskill de Observación
 - Metal mate y madera se confunden: mantener valores de forma fijos y probar **M1** por separado. Un metal no adquiere veta longitudinal por compartir el mismo tono del fondo.
 
 
+### Tres escalas de revisión: capa, elemento y composición
+**Secuencia:** hacer un intento → comparar con la referencia y con el intento anterior → detectar una diferencia que se pueda señalar → cambiar solo la causa de esa diferencia → volver a comparar. Repetir si no pasa. Las tres revisiones son distintas y no se sustituyen:
+
+1. **Capa aislada.** Comparar la contribución sola y encendida/apagada: ¿mejora precisamente volumen, borde, veta, luz o sombra sin estropear otra capa? Guardar el intento en el historial, no la hipótesis como verdad.
+2. **Elemento completo.** Revisar sus capas juntas en detalle y al tamaño que tendrá en la escena. Deben coincidir silueta, material y apoyo. Si la capa pasó pero el elemento no, volver a la capa causante, no retocar todo.
+3. **Composición.** Medir proporciones bajo el mismo encuadre y comparar la miniatura antes de volver al detalle. Confirmar escala relativa, perspectiva, dirección de luz, huecos, apoyos y oclusión. Si dos elementos buenos no encajan, corregir sus relaciones antes de redecorar ambos. Un visto bueno de elemento se conserva para el elemento, nunca se hereda al montaje.
+
+**Cuándo se convierte en aprendizaje.** Al pasar su revisión, archivar una regla breve con evidencia anterior y posterior, qué cambió y dónde aplica. Si solo pasó en una pieza, consolidar la regla para esa pieza con ese alcance. Si el director da el visto bueno, registrar exactamente a qué se refiere. La mejora observada que aún no pasa se queda en el registro de intentos; no se promueve a regla validada. Para declarar transferencia, tiene que pasar en otra escena elegida por el evaluador, retirando una ayuda a la vez.
+
 ## Despiece recursivo obligatorio · del grupo a la microforma
 
 Un recorte no es una hoja terminal si contiene dos rasgos visibles que requieren decisiones distintas: por ejemplo, un dedo contiene punta, unión, uña y marcas de flexión. Recorrer **escena → objeto → subpieza → microforma**; a cada nivel dar un nombre y un recorte con anclas que incluyan parte de la pieza vecina. En cada hoja, registrar contorno/posición, materia/dirección, claro–media tinta–sombra/contacto y qué no se alcanza a observar. Seguir dividiendo mientras el **detalle visible cambie lo que hay que dibujar**; no inventar poros o partes tapadas para completar la tabla. Antes de cerrar el grupo, comprobar que ningún hijo visible quede sin veredicto; un veredicto del grupo no da por resueltos los hijos. Si hay incertidumbre real, dejarla abierta con el motivo.

@@ -78,3 +78,5 @@ Inventario del commit [`bdffab0b`](https://github.com/vsalesa/books/tree/bdffab0
 
 
 Consolidar el contenido reutilizable en la guía canónica de cada tema antes de crear otra. Las auditorías registran evidencia, alcance y decisiones; no son una segunda guía. Los apuntes de una tanda se incorporan a la ficha o tablero existente y el historial de variantes queda en Git.
+
+**Consolidación temática:** el detalle de revisión por capa, elemento y composición vive en el bucle; la entrada de la skill activa ese paso, no vuelve a copiar el procedimiento. La comprobación y el comando de cobertura tienen un único punto en la guía de cobertura. Rúbrica, técnica, estado de caso y síntesis wiki mantienen funciones distintas; un enlace antiguo no constituye una segunda regla vigente.

@@ -101,13 +101,7 @@ Check **detail off → 100% inspection → output size**. If form fails with det
 
 ## Core loop: review at three levels
 
-Make an attempt → compare against both the reference and the previous attempt → point to one visible discrepancy → change one cause → compare again. The three reviews cannot substitute for one another:
-
-1. **Isolated layer:** compare its contribution alone and toggled. Did it improve the intended volume, edge, grain, light or shadow without changing another layer for the worse? Archive the attempt; do not promote the hypothesis as fact.
-2. **Complete element:** check its combined layers at detail and scene scale. Silhouette, material and support must agree. If the layer passed but the element did not, go back to the causal layer rather than retouching everything.
-3. **Composition:** measure relative scale in a matching frame and inspect the thumbnail before re-entering detail. Check perspective, light direction, negative spaces, supports and occlusion. If two otherwise good elements do not fit, fix their relationship. Approval of an element does not approve the montage.
-
-**When a result becomes learning:** Retain a rule only with before/after evidence and an explicit scope. A local pass applies only to that element; name exactly what the director approved. Unresolved visible improvements stay in the attempt log. Transfer requires passing a different scene chosen by the evaluator with supports removed one at a time.
+Run [Layer, element and composition](BUCLE_REVISION_VISUAL.md#three-review-scales-layer-element-and-composition) as separate checks. Record the results in the review loop.
 
 ## Tools and parameters
 

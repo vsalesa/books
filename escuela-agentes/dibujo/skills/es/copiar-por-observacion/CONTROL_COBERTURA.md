@@ -4,10 +4,12 @@
 
 1. **Antes de editar:** recorrer la escena completa, inventariar zonas visibles y separar cada material en sus regiones con comportamiento distinto: en un paño, cada cara del pliegue importante, zona comprimida y borde; en madera, cuerpo, reborde y cuello si son visibles. Incluir objetos secundarios, apoyos y fondo; no usar «manta» como única fila si tiene cara alta, valle y franja baja.
 2. **Después de cada ensayo:** comparar original y versión vigente en la escena entera y a igual ancho por zona. Para cada región escribir recorte, material/dirección, iluminación/contacto, evidencia, veredicto y la siguiente acción. Comunicar las zonas sin resolver aunque nadie las haya mencionado. Si una zona no requiere cambios, marcarla `preservar` con motivo; si no toca en esta vuelta, `fuera_de_alcance` con motivo, no «resuelta».
-3. **Puerta automática:** ejecutar `python verificar_cobertura.py COBERTURA_PLANTILLA.json` desde el directorio del validador compartido, con una copia de la plantilla ya rellenada para el nuevo encargo. Si falta una zona inventariada o un campo, no declarar la revisión cerrada. La escena completa debe figurar en `whole_view`. El script valida cobertura documental; no identifica objetos ni valida calidad visual por sí solo. La lectura independiente del original es una tarea del agente, no del usuario.
+3. **Puerta automática.** Valida los campos de [la ficha de trabajo](#validar-la-ficha): zonas visibles y conjunto en `whole_view`. Si falta alguno, no cierres la revisión. El agente, no el usuario ni el script, inspecciona el original.
 
 4. Si el mismo patrón tapa materiales distintos, volver a sus rasgos observables: lana = dos familias entrecruzadas que cambian de dirección; madera = vetas orientadas que siguen la curva. No dar por resuelto un material por haberlo probado en una sola zona.
 
+
+## Validar la ficha
 
 **Archivos de trabajo:** copia [COBERTURA_PLANTILLA.json](../../copiar-por-observacion/COBERTURA_PLANTILLA.json), completa todas las zonas y `whole_view`, y ejecuta `python verificar_cobertura.py ruta/revision.json` desde el directorio del [validador compartido](../../copiar-por-observacion/verificar_cobertura.py). El código cero indica que todas las zonas están documentadas, no que todos los defectos se hayan resuelto. Si no tienes Python, verifica los mismos campos a mano y no declares una comprobación automática.
 

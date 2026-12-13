@@ -4,11 +4,13 @@
 
 1. **Before editing:** walk the whole scene, inventory visible regions and break each material into parts with distinct behavior: for fabric, inspect each face of the major fold, compressed area and edge; for wood, inspect body, rim and neck when visible. Include background, supporting surfaces and secondary objects. Do not use a single “blanket” row if it has a top face, a valley and a lower strip.
 2. **After each attempt:** compare the original and the current version at scene scale and with equal-width crops for each region. Write crop, material and direction, illumination/contact, evidence, verdict and next action. Report unresolved areas even when the user has not mentioned them. If a region needs no change, record `preservar` with a reason; if it is outside this iteration, record `fuera_de_alcance` with a reason, not “resolved.”
-3. **Automatic gate:** run `python verificar_cobertura.py COBERTURA_PLANTILLA.json` from the directory of the shared validator with a filled-in copy of the template for the task. If a region or required field is missing, do not declare the review finished. Include the whole scene in `whole_view`. The script validates documentation; it neither detects objects nor judges the visual result. Independent reading of the reference is the agent's job, not the user's.
+3. **Automatic gate.** Validate the [working record](#validate-the-record): visible regions and the full scene in `whole_view`. If one is missing, do not close the review. The agent, not the user or the script, inspects the original.
 
 4. If one pattern obscures different materials, return to observable traits: for example, knitted or woven wool may show crossing directional families that change around a fold; visible wood grain follows its own form. Do not approve a material based on just one region.
 
 Use the [drawing review loop](BUCLE_REVISION_VISUAL.md) for sequence, acceptance checks and which stages to reopen when shape changes.
+
+## Validate the record
 
 **Working files:** copy [COBERTURA_PLANTILLA.json](../../copiar-por-observacion/COBERTURA_PLANTILLA.json), fill every region plus nonblank whole_view, then run `python verificar_cobertura.py ruta/revision.json` using [the bundled validator](../../copiar-por-observacion/verificar_cobertura.py). A zero exit code means each region was documented; the pending list can still contain visual failures. Without Python, inspect the same fields manually and do not claim a programmatic pass.
 

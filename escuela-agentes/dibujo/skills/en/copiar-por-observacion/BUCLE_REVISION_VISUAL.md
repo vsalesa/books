@@ -62,6 +62,15 @@ For the initial inspection and any remeasurement, use the [Observation subskill]
 
 <a id="despiece-recursivo-obligatorio--del-grupo-a-la-microforma"></a>
 
+### Three review scales: layer, element and composition
+Make an attempt → compare against both the reference and the previous attempt → point to one visible discrepancy → change one cause → compare again. The three reviews cannot substitute for one another:
+
+1. **Isolated layer:** compare its contribution alone and toggled. Did it improve the intended volume, edge, grain, light or shadow without changing another layer for the worse? Archive the attempt; do not promote the hypothesis as fact.
+2. **Complete element:** check its combined layers at detail and scene scale. Silhouette, material and support must agree. If the layer passed but the element did not, go back to the causal layer rather than retouching everything.
+3. **Composition:** measure relative scale in a matching frame and inspect the thumbnail before re-entering detail. Check perspective, light direction, negative spaces, supports and occlusion. If two otherwise good elements do not fit, fix their relationship. Approval of an element does not approve the montage.
+
+**When a result becomes learning:** Retain a rule only with before/after evidence and an explicit scope. A local pass applies only to that element; name exactly what the director approved. Unresolved visible improvements stay in the attempt log. Transfer requires passing a different scene chosen by the evaluator with supports removed one at a time.
+
 ## Required recursive breakdown · from group to microform
 
 A crop is not a terminal leaf if it contains two visible traits that require different decisions. A toe, for example, has a tip, an attachment, a nail and flexion marks. Walk **scene → object → part → microform**. At every level give the node a name and a crop with anchors that include some of the neighboring part. At each leaf, record contour and position, material and direction, light–midtone–shadow and contact, and anything that cannot be observed. Keep splitting as long as a **visible distinction changes what to draw**. Do not invent pores or hidden parts to fill the table. Before closing a group, make sure every visible child has a verdict. A group verdict does not settle its children. If there is a real uncertainty, leave it open and explain why.

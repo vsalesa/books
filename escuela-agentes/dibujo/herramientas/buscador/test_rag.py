@@ -84,6 +84,23 @@ class RetrievalTest(unittest.TestCase):
   self.assertTrue(any(x["path"]==current for x in answer["items"]))
   hits=self.db.retrieve("Leather",mode="fts",lang="es-or-shared")
   self.assertEqual([x["path"] for x in hits["items"]],[current])
+ def test_decision_cannot_silently_drop_strap_sections(self):
+  path=S+"ejemplos/cuenco/pruebas/pie/correas/conjunto/revision/CONTROL_CORREAS.md"
+  self.documents[path]="# Control\n\nTotal abierto.\n"
+  for heading,text in [
+      ("A · delantera","452 retenida."),("B · empeine","Pendiente B."),
+      ("C · tobillo","365 en estudio."),("D · lateral del talón","Pendiente D."),
+      ("Uniones compartidas","Cruces sin validar.")]:
+   self.documents[path]+="\n## "+heading+"\n\n"+text+"\n"
+  self.sync()
+  packet=self.db.decision("hilo","correa-a",want_rev=REV,chars=6000)
+  coverage=next(x["subparts"] for x in packet["items"] if x["need"]=="otras piezas y conjunto")
+  self.assertEqual(len(coverage),5)
+  self.assertTrue(any("365 en estudio" in part["text"] for part in coverage))
+  self.documents[path]=self.documents[path].split("## D",1)[0]
+  new="c"*40;self.sync(new)
+  packet=self.db.decision("hilo","correa-a",want_rev=new,chars=6000)
+  self.assertTrue(any("D" in label for label in packet["missing"]))
  def test_outside_evidence(self):
   self.sync()
   out=self.db.retrieve("¿Qué plugins de Obsidian están instalados en mi equipo?")

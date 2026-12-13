@@ -108,13 +108,7 @@ Para reproducir detalles finos o combinar fuentes, aplica [microdetalle verifica
 
 ## Núcleo de la escuela: iterar por capas
 
-**Secuencia:** hacer un intento → comparar con la referencia y con el intento anterior → detectar una diferencia que se pueda señalar → cambiar solo la causa de esa diferencia → volver a comparar. Repetir si no pasa. Las tres revisiones son distintas y no se sustituyen:
-
-1. **Capa aislada.** Comparar la contribución sola y encendida/apagada: ¿mejora precisamente volumen, borde, veta, luz o sombra sin estropear otra capa? Guardar el intento en el historial, no la hipótesis como verdad.
-2. **Elemento completo.** Revisar sus capas juntas en detalle y al tamaño que tendrá en la escena. Deben coincidir silueta, material y apoyo. Si la capa pasó pero el elemento no, volver a la capa causante, no retocar todo.
-3. **Composición.** Medir proporciones bajo el mismo encuadre y comparar la miniatura antes de volver al detalle. Confirmar escala relativa, perspectiva, dirección de luz, huecos, apoyos y oclusión. Si dos elementos buenos no encajan, corregir sus relaciones antes de redecorar ambos. Un visto bueno de elemento se conserva para el elemento, nunca se hereda al montaje.
-
-**Cuándo se convierte en aprendizaje.** Al pasar su revisión, archivar una regla breve con evidencia anterior y posterior, qué cambió y dónde aplica. Si solo pasó en una pieza, consolidar la regla para esa pieza con ese alcance. Si el director da el visto bueno, registrar exactamente a qué se refiere. La mejora observada que aún no pasa se queda en el registro de intentos; no se promueve a regla validada. Para declarar transferencia, tiene que pasar en otra escena elegida por el evaluador, retirando una ayuda a la vez.
+Aplica [Capa, elemento y composición](BUCLE_REVISION_VISUAL.md#tres-escalas-de-revisión-capa-elemento-y-composición) como comprobaciones distintas. Guarda los resultados en el registro del bucle.
 
 ## Acabado: llegar al mínimo detalle sin perder la forma
 
