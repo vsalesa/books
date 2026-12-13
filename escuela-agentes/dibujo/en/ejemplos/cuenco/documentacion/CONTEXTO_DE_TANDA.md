@@ -1,6 +1,6 @@
 # Bowl · What goes into the session context
 
-**Updated: 13 December 2026, 22:00 Madrid.** Packet: F2 and its nail, control 452, anchored reference and rubric L5c/L5d/L2g. Overlay and full foot also checked. All other areas retain their open items.
+**Updated: 13 December 2026, 22:30 Madrid.** Packet: side D, control 452, anchored reference and rubric P5a/P3c/L2d. Separate turn, occlusion and sole before painting. All other areas retain their open items.
 
 | Source | What enters and why | What stays out and when it would help |
 | --- | --- | --- |
@@ -56,3 +56,5 @@ The 12:00 session verified the foot controls and the F2/F3 contact zone; straps 
 [13 Dec., 21:30 Madrid session](../pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#plane-and-free-edge-of-the-f2-nail-530532): Changing the highlight and adding a short edge does not turn the stripe into a legible plane. No variant improves the full foot; retain 452 and the score. Next: remove the distal stripe before moving the plate highlight higher; preserve F1, F3 and the sole.
 
 [13 Dec., 22:00 Madrid session](../pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#facet-without-the-distal-stripe-on-f2-533535): The distal stripe no longer dominates the crop, but the higher facet still reads as a skin highlight rather than a nail in the full foot. No variant adopted; retain 452. Two nail-light sessions without improvement in the full foot. Rotate to D: isolate the visible heel segment and check its contact without inferring its hidden route or reopening C.
+
+[13 Dec., 22:30 Madrid session](../pruebas/pie/correas/conjunto/revision/CONTROL_CORREAS.md#visible-landmarks-for-d-at-the-heel): The reference separates the heel-side curve from the supporting face of the sole. In 452 they merge into a wedge and the overlay does not align both contact points. Diagnosis only, with no repaint or inferred link to C; retain 452. Next: independent local anchors for the sole and a check of the visible segment only.

@@ -46,13 +46,29 @@ When shifting focus, update only the checks addressed and leave the others with 
 
 [Observations by piece](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md). Inferences about hidden areas have not been accepted as valid.
 
-- [ ] **Side section and width** · **Pending: out of focus**. Keep its actual narrowness; do not widen it to match A or B.
-- [ ] **Heel-facing edge** · **Pending: no specific comparison**. Distinguish the change of plane from the heel shadow.
-- [ ] **Visible outer edge** · **Pending: no specific comparison**. Follow the edge down toward the sole only where visible.
+- [ ] **Side section and width** · **Pending: width unverified**. Keep its actual narrowness; do not widen it to match A or B.
+- [ ] **Heel-facing edge** · **Pending: observed**. Distinguish the change of plane from the heel shadow.
+- [ ] **Visible outer edge** · **Pending: observed**. Follow the edge down toward the sole only where visible.
 - [ ] **Thread and wear** · **Pending: no specific comparison**. Record which marks belong to the leather and which belong to the lower topstitching.
 - [ ] **Leather: turn, gradient and highlight** · **Pending**. Try short edge accents and a turn that does not blend into one dark patch.
 - [ ] **Descent to the sole and relationship with C** · **Pending**. Verify the visible section; do not assume whether C and D are one or two bands out of sight.
 - [ ] **Overall readability** · **Pending**. Check side continuity without turning it into a solid mass.
+
+### Visible landmarks for D at the heel
+
+13 Dec., 22:30 Madrid session. The reference separates the heel-side curve from the supporting face of the sole. In 452 they merge into a wedge and the overlay does not align both contact points. Diagnosis only, with no repaint or inferred link to C; retain 452. No change to the master, painting, C or score; the diagnosis does not count as a variant.
+
+[Visible landmarks for D at the heel](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/imagenes/PIE_CORREA_D_TALON_ANCLAJES.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/scripts/cotejo_d_talon_anclajes.py).
+
+- [x] **Diagnosis:** observed the visible curve, side transition and sole profile separately.
+- [ ] **Contact:** local registration cannot fix both edges of the join. First anchor the upper edge and back tip of the sole in each image.
+- [ ] **Occlusion:** do not decide or draw the hidden connection between D and C.
+
+Rubric v2: P5a (0.40 nominal), contact point; P3c (0.50), verifiable occlusion; L2d (0.67), turn from face to flank. No effective weights or new scores; do not penalize the same junction twice. The grid and markers are guides, not measurements of the mismatch. Pinned FTS5, crop, 50% overlay and full foot.
+
+Prepare the pie-correas group in an empty external directory, pinned to 4eb3d470b844d9bd9f819dc6af20168b68ae8e99.
+
+    python /path/to/cotejo_d_talon_anclajes.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
 
 ## Shared junctions
 

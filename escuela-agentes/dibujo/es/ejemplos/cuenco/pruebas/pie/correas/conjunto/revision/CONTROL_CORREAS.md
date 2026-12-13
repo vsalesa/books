@@ -46,13 +46,29 @@ Al cambiar de foco, actualizar solo las comprobaciones intervenidas y mantener l
 
 [Observaciones por pieza](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md). No se han dado por válidas las inferencias sobre zonas tapadas.
 
-- [ ] **Tramo lateral y anchura** · **Pendiente: fuera del foco**. Conservar su estrechez real; no llevarlo al ancho de A o B.
-- [ ] **Canto hacia el talón** · **Pendiente: sin cotejo específico**. Distinguir el cambio de plano de la sombra del talón.
-- [ ] **Canto exterior visible** · **Pendiente: sin cotejo específico**. Seguir el canto hacia la bajada a la suela solo donde sea visible.
+- [ ] **Tramo lateral y anchura** · **Pendiente: anchura sin verificar**. Conservar su estrechez real; no llevarlo al ancho de A o B.
+- [ ] **Canto hacia el talón** · **Pendiente: observado**. Distinguir el cambio de plano de la sombra del talón.
+- [ ] **Canto exterior visible** · **Pendiente: observado**. Seguir el canto hacia la bajada a la suela solo donde sea visible.
 - [ ] **Hilo y desgaste** · **Pendiente: sin cotejo específico**. Registrar qué marcas pertenecen al cuero y cuáles al pespunte inferior.
 - [ ] **Cuero: giro, degradado y brillo** · **Pendiente**. Probar acentos cortos del borde y un giro que no se funda en un solo oscuro.
 - [ ] **Bajada a suela y relación con C** · **Pendiente**. Verificar el tramo visible; no suponer que C y D son una o dos bandas ocultas.
 - [ ] **Lectura conjunta** · **Pendiente**. Comprobar la continuidad lateral sin convertirla en una masa compacta.
+
+### Anclas visibles de D junto al talón
+
+13 dic., tanda 22:30 Madrid. El original separa la curva lateral del talón y la cara de apoyo de la suela. En 452 se funden en una cuña y la superposición no alinea ambos apoyos. Diagnóstico sin repintar ni inferir la unión con C; se conserva 452. Sin cambio de máster, pintura, C ni puntuación; el diagnóstico no cuenta como variante.
+
+[Anclas visibles de D junto al talón](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/imagenes/PIE_CORREA_D_TALON_ANCLAJES.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/scripts/cotejo_d_talon_anclajes.py).
+
+- [x] **Diagnóstico:** observadas por separado la curva visible, la transición del lateral y el perfil de suela.
+- [ ] **Apoyo:** el registro local no permite fijar ambos límites de la unión. Anclar primero el borde superior y la punta posterior de la suela en cada imagen.
+- [ ] **Oclusión:** no decidir ni dibujar el enlace oculto entre D y C.
+
+Rúbrica v2: P5a (0,40 nominal), punto de apoyo; P3c (0,50), oclusión comprobable; L2d (0,67), giro de cara a flanco. Sin pesos efectivos ni nueva calificación; no penalizar la misma unión en dos hojas. La cuadrícula y las marcas sirven de orientación, no son medidas del desajuste. FTS5 fijado, recorte, superposición al 50 % y conjunto.
+
+Preparar el grupo pie-correas en un directorio externo vacío, fijando 4eb3d470b844d9bd9f819dc6af20168b68ae8e99.
+
+    python /path/to/cotejo_d_talon_anclajes.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
 
 ## Uniones compartidas
 
