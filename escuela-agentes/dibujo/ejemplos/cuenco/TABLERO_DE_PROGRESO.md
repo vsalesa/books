@@ -23,6 +23,8 @@
 
 ## Última evolución del dibujo
 
+**Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
+
 **Último cotejo para el SVG:** 13 dic., tanda 09:30 Madrid · Retorno interior de A · 100 pruebas desde la 365 mostrada.
 
 ### 13 dic., 09:30 Madrid · Bajar la arista interior no cierra la correa
