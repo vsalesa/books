@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 13 dic., tanda 09:00 Madrid · Poro y roce de A · 97 pruebas desde la 365 mostrada.
+**Último cotejo para el SVG:** 13 dic., tanda 09:30 Madrid · Retorno interior de A · 100 pruebas desde la 365 mostrada.
+
+### 13 dic., 09:30 Madrid · Bajar la arista interior no cierra la correa
+
+[Cotejo 463–465: recorte, superposición al 50 %, pie y escena](PIE_CORREA_A_PLIEGUE_INTERIOR_COTEJO.jpg) · [Script](estudio_correa_a_pliegue_interior.py). Control 452. En el original la cara oscura del retorno y el claro que delimita sobre el pie se distinguen en el recorte. Se ensayó la arista inferior y el claro interior sin tocar la cresta exterior ni el asiento cercano; ningún píxel de la referencia entra en el estudio.
+
+| Prueba | Lectura |
+| --- | --- |
+| 463 | Se ve una ligera caída de la arista interior; la unión se lee todavía como una punta con un codo. |
+| 464 | La arista baja más, pero añade volumen sólido donde en el original se distingue un claro. |
+| 465 | El claro separa algo los planos en el recorte, pero el pie completo sigue mostrando un arco macizo y no cierra al lado lejano. |
+
+**Rúbrica v2:** F1b (1,10 nominal), aparece un codo que no corresponde con la curva observada; P3c (0,50), el claro del original no se reproduce como oclusión al mirar el pie entero. Sin peso efectivo fijado, nueva nota ni variante seleccionada. No acumular más pintura en esa arista: el siguiente cotejo debe reconstruir las dos aristas a la vez con poca altura en el tramo lejano, retirando el arco anterior con la base del estudio. C y máster intactos.
 
 ### 13 dic., 09:00 Madrid · El poro no sustituye al relieve del cuero ni al cierre de A
 
