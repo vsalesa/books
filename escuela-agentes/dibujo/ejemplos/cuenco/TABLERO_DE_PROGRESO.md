@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 13 dic., tanda 01:00 Madrid · Espesor aparente de A · 49 pruebas desde la 365 mostrada.
+**Último cotejo para el SVG:** 13 dic., tanda 01:30 Madrid · Apoyo F4/F5 · 52 pruebas desde la 365 mostrada.
+
+### 13 dic., 01:30 Madrid · Separar la sombra del valor base de la plantilla
+
+[Cotejo 415–417: recorte, superposición al 50 %, pie y escena](PIE_F4_F5_SEPARAR_BANDA_COTEJO.jpg) · [Script](estudio_f4_f5_separar_banda.py). Control de estudio con el giro de F5 de 247 conservado. La referencia se alinea tomando como anclas los centros de las uñas. En el original el oscuro se concentra bajo el encuentro entre los dedos y el apoyo lateral; en el estudio se lee más como una banda horizontal. Esta vez se prueba a reconstruir el plano de plantilla bajo los dedos antes de añadir sombra, sin tocar su silueta, uñas ni correas.
+
+| Prueba | Lectura |
+| --- | --- |
+| 415 | La banda pierde peso, pero la plantilla muestreada queda demasiado lisa. |
+| 416 | Recuperar un contacto puntual lo hace más legible en macro, no en el pie entero. |
+| 417 | El grano cambia el recorte, pero aún no sigue las irregularidades del apoyo ni sostiene el volumen a escala de pie. |
+
+**Rúbrica v2:** P5a (0,40 nominal), sin mejora confirmada de apoyo; L3g (0,40), la banda no se separa limpiamente del contacto y no se suma sobre el mismo fallo; M1d (0,80), el grano aplicado no aporta relieve convincente. Sin pesos efectivos nuevos, cambio de nota o capa retenida. A sigue pendiente. Próximo: cotejar el perfil del empeine que recibe A y su plano diagonal, manteniendo fijas las aristas del cuero. C y máster intactos.
 
 ### 13 dic., 01:00 Madrid · Marcar el giro del cuero no corrige el contacto
 
