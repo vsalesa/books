@@ -111,3 +111,21 @@ The RAG retrieved the previous outcome and the anatomical position of F5. The pi
 - [ ] **Next:** after two sessions without an improvement in the whole foot, pause F4/F5 and inspect the front edge of the sole. Distinguish the top face, compressed edge and fibers without reopening A or C.
 
 Effective weights not set. No acceptance or change of score.
+
+## Plane and free edge of the F2 nail 530–532
+
+13 Dec., 21:30 Madrid session. The reference nail has a bright oblique face supported by a short edge that fades to one side. The control glint sits lower in the overlay and reads as a stripe. The external F2 outline, adjacent joins and sole were held fixed. The trials compared changing plate light alone, adding a partial edge and varying the turn without copying light from the reference.
+
+[Plane and free edge of the F2 nail 530–532](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/f2/una/imagenes/PIE_F2_UNA_PLANO_COTEJO.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/f2/una/scripts/estudio_f2_una_plano.py).
+
+- [x] **Verified:** 73, 103 and 117 pixels change, with no changes outside the mask. Identical rerender.
+- [ ] **530, rejected:** the old bright stripe still dominates the crop.
+- [ ] **531, rejected:** the partial edge is barely distinct and does not anchor the plane.
+- [ ] **532, rejected:** the inner transition changes, but a clearer plate does not read in the full foot.
+- [ ] **Open:** remove the distal stripe first and try a facet higher up without outlining the nail or moving the toe.
+
+Rubric v2: L5d (0.49 nominal) for the plane highlight, L5c (0.59) for the distribution of firm and lost edges. L2g (0.45) checked coherence with volume without duplicate penalties. No effective weight calculated; F2 remains 1/4. Pinned FTS5, aligned crop, diagnostic 50% overlay and full foot; QMD not needed.
+
+Prepare the pie-correas group in an empty external directory, pinned to 16daf51ad14f24b56735928f6325fbe484cb5f7f.
+
+    python /path/to/estudio_f2_una_plano.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png

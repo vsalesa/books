@@ -111,3 +111,21 @@ El RAG recuperó el cierre anterior y la posición anatómica de F5. El plan fij
 - [ ] **Siguiente:** después de dos tandas sin mejora en el conjunto, pausar F4/F5 y examinar el canto frontal de la suela: distinguir cara superior, canto comprimido y fibras, sin reabrir A ni C.
 
 Pesos efectivos sin determinar. Sin aceptación ni cambio de nota.
+
+## Plano y borde libre de la uña F2 530–532
+
+13 dic., tanda 21:30 Madrid. La uña original tiene una cara clara y oblicua sostenida por un canto breve que se pierde hacia un lado. El claro del control queda más bajo en la superposición y se lee como raya. Se mantuvieron el contorno externo de F2, sus uniones y la suela. Se comparó modificar solo la luz de la placa, añadir un canto parcial y variar el giro sin copiar luz del original.
+
+[Plano y borde libre de la uña F2 530–532](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/f2/una/imagenes/PIE_F2_UNA_PLANO_COTEJO.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/f2/una/scripts/estudio_f2_una_plano.py).
+
+- [x] **Verificado:** cambian 73, 103 y 117 píxeles, sin cambios fuera de la máscara. Regeneración idéntica.
+- [ ] **530, descartado:** la raya clara antigua todavía domina el recorte.
+- [ ] **531, descartado:** el borde parcial apenas se distingue y no ancla el plano.
+- [ ] **532, descartado:** cambia la transición interior, pero no se percibe una placa mejor definida en el pie entero.
+- [ ] **Pendiente:** retirar primero la raya distal y probar una faceta más arriba sin delinear la uña ni mover el dedo.
+
+Rúbrica v2: L5d (0,49 nominal) para el claro del plano, L5c (0,59) para distribuir el borde firme y perdido. L2g (0,45) se comprobó como coherencia con el volumen, sin penalizar de nuevo. Sin peso efectivo calculado y F2 sigue en 1/4. FTS5 fijado, recorte anclado, superposición diagnóstica al 50 % y pie entero; no se necesitó QMD.
+
+Preparar el grupo pie-correas en un directorio externo vacío, fijando 16daf51ad14f24b56735928f6325fbe484cb5f7f.
+
+    python /path/to/estudio_f2_una_plano.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png

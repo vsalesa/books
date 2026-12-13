@@ -1,6 +1,6 @@
 # Bowl · What goes into the session context
 
-**Updated: 13 December 2026, 21:00 Madrid.** Packet: F1, control 452, anchored reference and rubric M1c/M1d/L2g. Overlay and full foot also checked. All other areas retain their open items.
+**Updated: 13 December 2026, 21:30 Madrid.** Packet: F2 and its nail, control 452, anchored reference and rubric L5c/L5d/L2g. Overlay and full foot also checked. All other areas retain their open items.
 
 | Source | What enters and why | What stays out and when it would help |
 | --- | --- | --- |
@@ -52,3 +52,5 @@ The 12:00 session verified the foot controls and the F2/F3 contact zone; straps 
 [13 Dec., 20:30 Madrid session](../pruebas/pie/dedos/f1/revision/PLAN_MICRO_DEDO_GORDO.md#paper-reserves-in-f1-524526): Fine reserves disappear when reduced; grouped or stronger reserves show in the crop but form a bright island that does not follow the turn. No improvement holds in the full foot. Retain 452; score unchanged. Next: orient graphite deposits with the plane change and protect the nail.
 
 [13 Dec., 21:00 Madrid session](../pruebas/pie/dedos/f1/revision/PLAN_MICRO_DEDO_GORDO.md#graphite-following-the-turn-of-f1-527529): The short weave disappears; directional passes turn highlights into small scratches rather than graphite paper reserves. No improvement holds in the full foot; retain 452 and the score. After two local texture hypotheses without improvement in the full foot, rotate to the F2 nail without moving its outline: check its plane and where its free edge fades.
+
+[13 Dec., 21:30 Madrid session](../pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#plane-and-free-edge-of-the-f2-nail-530532): Changing the highlight and adding a short edge does not turn the stripe into a legible plane. No variant improves the full foot; retain 452 and the score. Next: remove the distal stripe before moving the plate highlight higher; preserve F1, F3 and the sole.
