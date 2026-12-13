@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 13 dic., tanda 08:30 Madrid · Fibras del asiento de A · 94 pruebas desde la 365 mostrada.
+**Último cotejo para el SVG:** 13 dic., tanda 09:00 Madrid · Poro y roce de A · 97 pruebas desde la 365 mostrada.
+
+### 13 dic., 09:00 Madrid · El poro no sustituye al relieve del cuero ni al cierre de A
+
+[Cotejo 460–462: recorte, superposición al 50 %, pie y escena](PIE_CORREA_A_PORO_ROCE_COTEJO.jpg) · [Script](estudio_correa_a_poro_roce.py). Control 452. Se comparan por separado poros dispersos y pequeños claros de roce en el canto. Los píxeles de la costura, la silueta y la piel se mantienen; el original se usa solo para cotejar.
+
+| Prueba | Lectura |
+| --- | --- |
+| 460 | El moteado se distingue al ampliar, pero se lee como pigmento oscuro, sin el relieve irregular del original. |
+| 461 | Los claros del canto son aislados, no un ribete; dejan el paño interior igual de liso. |
+| 462 | Ambas señales se distinguen en el recorte, pero desaparecen al tamaño del pie y no mejoran el asiento. |
+
+**Rúbrica v2:** M1d (0,80 nominal), el poro no reproduce relieve; M4a (0,50), el roce queda acotado al canto pero no se aprecia a escala final. Peso efectivo no fijado, sin nueva nota ni variante seleccionada. El recorte completo muestra una diferencia mayor pendiente: la salida lejana de A se aplana y pasa por delante del empeine antes de ocultarse en el original; en la copia domina el arco continuo y elevado. Siguiente: cotejar esa trayectoria desde el cruce hasta la oclusión con dos aristas independientes antes de retocar el material. C y máster intactos.
 
 ### 13 dic., 08:30 Madrid · La textura no debe parecer rayado añadido
 
