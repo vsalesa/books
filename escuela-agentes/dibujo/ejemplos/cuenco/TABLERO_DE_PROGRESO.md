@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 13 dic., tanda 03:00 Madrid · Correa A en una sola cara opaca · 61 pruebas desde la 365 mostrada.
+**Último cotejo para el SVG:** 13 dic., tanda 03:30 Madrid · Perfil alto de la correa A · 64 pruebas desde la 365 mostrada.
+
+### 13 dic., 03:30 Madrid · Aplanar la cresta no basta para cerrar A
+
+[Cotejo 427–429: recorte, superposición al 50 %, pie y escena](PIE_CORREA_A_CRESTA_TENDIDA_COTEJO.jpg) · [Script](estudio_correa_a_cresta_tendida.py). Control 424. Se mantiene la cara opaca y su paleta. Sólo se redistribuye la curva alta; por debajo del empalme y fuera de la zona ensayada no se cambia ningún píxel. La superposición muestra que el error de asiento queda en el extremo lejano, no en la parte más alta.
+
+| Prueba | Lectura |
+| --- | --- |
+| 427 | Quita hasta 9 px de altura de la cresta. Se aplana en el recorte, pero el pie completo sigue mostrando un arco separado. |
+| 428 | Traslada volumen hacia el lado lejano y deja una meseta que no está en la referencia. |
+| 429 | Inclinación más gradual hacia el lado lejano; sigue dibujando un bulto justo antes de donde debe girar. |
+
+**Rúbrica v2:** F1b (1,10 nominal), ajustar la curvatura elimina parte del abombamiento, sin corregir la caída; F2b (0,80), mover volumen hacia el extremo no crea por sí mismo un ancho continuo; P5a (0,40), la punta no se pierde detrás del pie. Sin peso efectivo fijado, cambio de puntuación ni capa retenida. Siguiente: comparar la tangente de salida y la oclusión lejana manteniendo fija la cresta, no volver a aumentar la cara completa. C y máster intactos.
 
 ### 13 dic., 03:00 Madrid · La A gana continuidad, pero aún se abomba
 
