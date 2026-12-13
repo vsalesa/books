@@ -43,3 +43,9 @@ El [índice de síntesis](../wiki/INDEX.md) aplica una parte del [LLM Wiki de Ka
 - **Índice web estático o GraphDB aparte:** útiles si se requiere buscar en un sitio público construido o explorar grafos complejos, respectivamente. Aquí el índice de archivos y un salto explícito bastan como primera versión comprobada.
 
 La wiki tiene dos árboles con las mismas rutas internas. Para buscar exclusivamente en uno, usa `search "consulta" --scope escuela-agentes/dibujo/es/wiki/ --lang es-or-shared` o `search "query" --scope escuela-agentes/dibujo/en/wiki/ --lang en`. Los paquetes de decisión siguen leyendo sus fuentes de evidencia obligatorias.
+
+## Graphify para relaciones de código
+
+Usa el [grafo nativo](../../common/herramientas/graphify-out/graph.json) cuando necesites localizar llamadas o dependencias entre scripts. Se generó con [Graphify](https://github.com/Graphify-Labs/graphify) 0.9.129, sin modelo externo, sobre nueve Python verificados del commit `ea513f2deb4bc8d3b1e7e68b20f7b6f0c766306c`: las herramientas del buscador y de observación y los dos scripts de reproducción del cuenco. No incluye los ensayos históricos ni la documentación.
+
+Desde la raíz de dibujo: `graphify callers parse --graph common/herramientas/graphify-out/graph.json`. La prueba encontró `draw()` y `draw_checklist()` como llamadores; el propio comando señaló llamadas de nivel superior fuera del grafo. Verifica las relaciones con el código. Para texto y decisiones conserva FTS5 → QMD si hace falta → fuente original; el grafo no se inserta en SQLite.

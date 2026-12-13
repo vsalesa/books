@@ -43,3 +43,9 @@ The [synthesis index](../wiki/INDEX.md) applies part of [Karpathy's LLM Wiki](ht
 - **Static web index or separate GraphDB:** useful for a public built site or to explore complex graphs, respectively. A file index and one explicit hop suffice for this first verified version.
 
 The wiki mirrors the same internal paths. To search just one language, use `search "consulta" --scope escuela-agentes/dibujo/es/wiki/ --lang es-or-shared` or `search "query" --scope escuela-agentes/dibujo/en/wiki/ --lang en`. Decision packets still read their required evidence.
+
+## Graphify for code relationships
+
+Use the [native graph](../../common/herramientas/graphify-out/graph.json) when you need to trace calls or dependencies between scripts. It was generated with [Graphify](https://github.com/Graphify-Labs/graphify) 0.9.129, without an external model, from nine verified Python files at commit `ea513f2deb4bc8d3b1e7e68b20f7b6f0c766306c`: the search and observation tools and the two bowl reproduction scripts. It excludes historical studies and documentation.
+
+From the Drawing School root: `graphify callers parse --graph common/herramientas/graphify-out/graph.json`. The test found `draw()` and `draw_checklist()` as callers; the command itself flagged top-level calls outside the graph. Verify relationships in the source. For text and decisions keep FTS5 → QMD when needed → original source; the graph is not inserted into SQLite.
