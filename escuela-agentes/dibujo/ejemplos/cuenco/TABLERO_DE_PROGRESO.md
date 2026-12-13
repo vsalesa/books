@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 13 dic., tanda 03:30 Madrid · Perfil alto de la correa A · 64 pruebas desde la 365 mostrada.
+**Último cotejo para el SVG:** 13 dic., tanda 04:00 Madrid · Tangencia del extremo lejano de A · 67 pruebas desde la 365 mostrada.
+
+### 13 dic., 04:00 Madrid · El extremo aislado no corrige la lectura de A
+
+[Cotejo 430–432: original, superposición al 50 %, recorte, pie y escena](PIE_CORREA_A_TANGENCIA_LEJANA_COTEJO.jpg) · [Script](estudio_correa_a_tangencia_lejana.py). Control 424. Se mantiene la cresta y se modifica sólo el contacto del extremo lejano con la piel. Las variantes cambian 395, 396 y 362 píxeles respectivamente; fuera de la zona ensayada no se cambia ningún píxel. Sin trasladar píxeles de la referencia.
+
+| Prueba | Lectura |
+| --- | --- |
+| 430 | El corte oblicuo deja una raya que parece desprendida en el recorte. |
+| 431 | La tangente hace más visible el remate, pero el cuero todavía forma una cuña sobre la piel. |
+| 432 | Las dos aristas evitan la raya separada; el remate queda demasiado romo. Apenas cambia la lectura del pie. |
+
+**Rúbrica v2:** P3a (0,50 nominal), el extremo debe desaparecer detrás del empeine sin raya separada; P5a (0,40), aún no se ve el apoyo a tamaño de pie. Sin peso efectivo fijado, nota nueva ni capa seleccionada. Siguiente: dejar de desplazar la punta y comparar la cara oscura del canto a lo largo del cruce. En el original ese canto se estrecha al girar; en 424 la tira se lee como una sola masa lisa. Mantener el contorno fijo para distinguir volumen tonal de geometría. C y máster intactos.
 
 ### 13 dic., 03:30 Madrid · Aplanar la cresta no basta para cerrar A
 
