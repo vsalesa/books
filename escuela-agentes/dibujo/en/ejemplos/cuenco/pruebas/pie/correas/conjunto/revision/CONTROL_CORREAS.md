@@ -1,6 +1,6 @@
 # Sandal · Checklist for all straps
 
-**Overall status: OPEN · 1/30 checks.** Drawing focus: visible section of B as it emerges under A; all other areas remain visible and retain their open items.
+**Overall status: OPEN · 1/30 checks.** Drawing focus: toe-facing stitching on A; all other areas remain visible and retain their open items.
 
 [Map of the four pieces](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md) · [Latest trial for A](../../a/ULTIMA_VERSION.md) · [Overall drawing checklist](../../../../../CHECKLIST_REVISION.md).
 

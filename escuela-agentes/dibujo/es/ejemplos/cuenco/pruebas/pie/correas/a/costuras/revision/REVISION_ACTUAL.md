@@ -1,6 +1,6 @@
 # Correa A · Lista de la revisión de cantos y material
 
-**Estado: ABIERTA · 1/7 comprobaciones verificadas.** Activa tras los cotejos 500–502 de la tanda de las 15:30 Madrid. Que una prueba termine no aprueba la correa. [Volver al tablero](../../../../../../TABLERO_DE_PROGRESO.md).
+**Estado: ABIERTA · 1/7 comprobaciones verificadas.** Activa tras los cotejos 518–520 de la tanda de las 19:30 Madrid. Que una prueba termine no aprueba la correa. [Volver al tablero](../../../../../../TABLERO_DE_PROGRESO.md).
 
 - [x] **Cobertura del empeine, sin regresión** · **Verificada**. El contorno de la base 452 se mantiene; el script comprueba que la piel y la suela quedan fuera de la zona modificada. [Cotejo](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_COSTURAS_POR_CANTO_COTEJO.jpg).
 - [ ] **Canto hacia los dedos: raíz y paso del hilo** · **Candidato no aceptado**. Después de la hilera 470, se probaron perforaciones 473 y arco de hilo 474; el arco apenas se distingue a tamaño del pie. [Evidencia](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_ANCLAJES_HILO_COTEJO.jpg).
@@ -53,3 +53,16 @@ El paquete del RAG confirmó 452 como control, 1/7 verificaciones de A y 1/30 de
 - [ ] **Siguiente:** después de dos tandas sin mejora en el conjunto, dejar A pendiente y estudiar solo el tramo visible de B justo al salir detrás de A. No cambiar el recorrido de A ni reabrir C.
 
 Pesos efectivos sin determinar. Conservar 452; notas y máster sin cambios.
+
+## Relieve del cosido hacia los dedos 518–520
+
+**13 dic., tanda 19:30 Madrid.** [Recorte, superposición y pie entero](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_RELIEVE_HILO_COTEJO.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/scripts/estudio_relieve_hilo_a.py). Ejecutar desde el directorio preparado con pie-correas, con las entradas de 473–475.
+
+Los tres puentes cortos ganan volumen en el recorte, pero en el pie entero siguen pareciendo puntos sobre el cuero, no un cosido unido al canto. Se conserva 452.
+
+- [x] **Protegido:** cero cambios fuera de la máscara del hilo; forma, piel próxima, suela, B y C intactos.
+- [ ] **518:** los puentes cortos no se leen en el pie entero. M2d (0,80 nominal).
+- [ ] **519:** las sombras separan localmente hilo y cuero, pero no se distingue el paso por el canto a escala del pie. L2g (0,45 nominal).
+- [ ] **520:** los claros más anchos parecen puntos aislados. L5c (0,59 nominal); sin doble penalización.
+
+Siguiente: cotejar la dirección de entrada y salida del hilo con el canto visible. Probar separación y tramos donde se pierde en vez de añadir brillo. Sin pesos efectivos asignados. No cambian notas ni máster.

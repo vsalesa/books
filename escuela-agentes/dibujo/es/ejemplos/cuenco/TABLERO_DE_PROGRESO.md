@@ -31,7 +31,11 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 13 dic., tanda 19:00 Madrid · Fibras comprimidas en el canto frontal 515–517 · 24 cotejos nuevos desde el envío 491–493.
+**Último cotejo para el SVG:** 13 dic., tanda 19:30 Madrid · Relieve del cosido hacia los dedos 518–520 · 27 cotejos nuevos desde el envío 491–493.
+
+### Relieve del cosido hacia los dedos 518–520
+
+[Cotejo 518–520](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_RELIEVE_HILO_COTEJO.jpg) · [Relieve del cosido hacia los dedos 518–520](pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#relieve-del-cosido-hacia-los-dedos-518520). Los tres puentes cortos ganan volumen en el recorte, pero en el pie entero siguen pareciendo puntos sobre el cuero, no un cosido unido al canto. Se conserva 452.
 
 ### Fibras comprimidas en el canto frontal 515–517
 

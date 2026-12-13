@@ -1,6 +1,6 @@
 # Strap A · Edge and material review checklist
 
-**Status: OPEN · 1/7 checks verified.** Active after comparisons 500–502 from the 15:30 Madrid session. Completing a trial does not approve the strap. [Back to the board](../../../../../../TABLERO_DE_PROGRESO.md).
+**Status: OPEN · 1/7 checks verified.** Active after comparisons 518–520 from the 19:30 Madrid session. Completing a trial does not approve the strap. [Back to the board](../../../../../../TABLERO_DE_PROGRESO.md).
 
 - [x] **Instep coverage, no regression** · **Verified**. The outline of base 452 is preserved; the script checks that skin and sole remain outside the modified area. [Comparison](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_COSTURAS_POR_CANTO_COTEJO.jpg).
 - [ ] **Toe-facing edge: thread origin and path** · **Candidate not accepted**. After row 470, holes 473 and thread arc 474 were tried; the arc is barely visible at the scale of the foot. [Evidence](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_ANCLAJES_HILO_COTEJO.jpg).
@@ -53,3 +53,16 @@ The RAG package confirmed control 452, 1/7 checks for A and 1/30 for the group. 
 - [ ] **Next:** after two sessions without an improvement in the whole foot, leave A open and study only the visible stretch of B as it emerges behind A. Do not change A’s path or reopen C.
 
 Effective weights not set. Keep 452; scores and master unchanged.
+
+## Relief of toe-side stitches 518–520
+
+**13 Dec., 19:30 Madrid session.** [Crop, overlay and full foot](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_RELIEVE_HILO_COTEJO.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/scripts/estudio_relieve_hilo_a.py). Run from pie-correas staging with the inputs used for 473–475.
+
+The three short bridges have more volume in the crop, but in the full foot they still read as isolated dots on the leather rather than stitching attached to its edge. Keep 452.
+
+- [x] **Protected:** zero changes outside the stitch mask; shape, neighbouring skin, sole, B and C untouched.
+- [ ] **518:** short bridges are not legible at full-foot scale. M2d (0.80 nominal).
+- [ ] **519:** stronger shadows separate the thread from the leather locally but not from the surrounding edge at scale. L2g (0.45 nominal).
+- [ ] **520:** the wider highlights read as isolated dots. L5c (0.59 nominal); no double penalty.
+
+Next: check the direction of thread entering and leaving the leather against the visible edge. Test variations in spacing and how the thread disappears, rather than adding brightness. No effective weights assigned. Scores and master unchanged.

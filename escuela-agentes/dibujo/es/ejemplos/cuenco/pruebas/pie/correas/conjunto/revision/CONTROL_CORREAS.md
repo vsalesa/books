@@ -1,6 +1,6 @@
 # Sandalia · Control de todas las correas
 
-**Estado total: ABIERTO · 1/30 comprobaciones.** Foco de dibujo: salida visible de B bajo A; todas las demás zonas siguen visibles y conservan sus pendientes.
+**Estado total: ABIERTO · 1/30 comprobaciones.** Foco de dibujo: cosido hacia los dedos de A; todas las demás zonas siguen visibles y conservan sus pendientes.
 
 [Mapa de las cuatro piezas](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md) · [Última prueba de A](../../a/ULTIMA_VERSION.md) · [Checklist global del dibujo](../../../../../CHECKLIST_REVISION.md).
 

@@ -31,7 +31,11 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 13 Dec., 19:00 Madrid session · Compressed fibers at the front edge 515–517 · 24 new comparisons since submission 491–493.
+**Latest comparison for the SVG:** 13 Dec., 19:30 Madrid session · Relief of toe-side stitches 518–520 · 27 new comparisons since submission 491–493.
+
+### Relief of toe-side stitches 518–520
+
+[Comparison 518–520](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_RELIEVE_HILO_COTEJO.jpg) · [Relief of toe-side stitches 518–520](pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#relief-of-toe-side-stitches-518520). The three short bridges have more volume in the crop, but in the full foot they still read as isolated dots on the leather rather than stitching attached to its edge. Keep 452.
 
 ### Compressed fibers at the front edge 515–517
 
