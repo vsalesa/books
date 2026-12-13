@@ -1,12 +1,12 @@
 # Correa A · Lista de la revisión de cantos y material
 
-**Estado: ABIERTA · 1/7 comprobaciones verificadas.** Activa tras los cotejos 497–499 de la tanda de las 15:00 Madrid. Que una prueba termine no aprueba la correa. [Volver al tablero](../../../../../../TABLERO_DE_PROGRESO.md).
+**Estado: ABIERTA · 1/7 comprobaciones verificadas.** Activa tras los cotejos 500–502 de la tanda de las 15:30 Madrid. Que una prueba termine no aprueba la correa. [Volver al tablero](../../../../../../TABLERO_DE_PROGRESO.md).
 
 - [x] **Cobertura del empeine, sin regresión** · **Verificada**. El contorno de la base 452 se mantiene; el script comprueba que la piel y la suela quedan fuera de la zona modificada. [Cotejo](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_COSTURAS_POR_CANTO_COTEJO.jpg).
 - [ ] **Canto hacia los dedos: raíz y paso del hilo** · **Candidato no aceptado**. Después de la hilera 470, se probaron perforaciones 473 y arco de hilo 474; el arco apenas se distingue a tamaño del pie. [Evidencia](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_ANCLAJES_HILO_COTEJO.jpg).
 - [ ] **Canto exterior: tramos visibles y pérdida en el giro** · **Candidato no aceptado**. La 471 se pierde al reducir. Distinguir el cosido del brillo del canto; no rellenar los tramos ocultos.
 - [ ] **Hebras deshilachadas junto al apoyo** · **Candidato no aceptado**. La 475 no mejora la lectura del apoyo. Mantener abierto y no intensificar el hilo antes de corregir las masas del cuero.
-- [ ] **Cuero: degradado ancho, brillo roto y desgaste** · **Candidatos no aceptados**. Las 497–499 no corresponden a escala de entrega. Conservar 452. [Detalle del cotejo](#luz-de-cara-y-roce-497499).
+- [ ] **Cuero: degradado ancho, brillo roto y desgaste** · **Candidatos no aceptados**. Las 500–502 no corresponden a escala de entrega. Conservar 452. [Detalle del cotejo](#aspereza-en-dos-escalas-500502).
 - [ ] **Unión cuero/suela sin borde doble ni hueco** · **Pendiente**. Comparar sección y sombra de contacto con las hebras apagadas sobre el control.
 - [ ] **Lectura conjunta a tamaño de entrega** · **Pendiente**. Los materiales y costuras deben ser legibles juntos, sin tocar C ni promover una prueba que solo funciona al ampliar.
 
@@ -37,5 +37,19 @@ El paquete del RAG confirmó 452 como control, 1/7 verificaciones de A y 1/30 de
 - [ ] **498, desgaste agrupado:** se distinguen cambios locales en el recorte, sin que parezcan roce del cuero a escala de entrega. M4a (0,50 nominal).
 - [ ] **499, giro, roce y pares de microclaro/microsombra:** contraste visible en el pie, pero la cara parece pulida y no cuero gastado. M3b (0,80 nominal); no sumar la misma pérdida a L2d.
 - [ ] **Siguiente:** probar un mapa de asperezas a dos escalas y atenuar la mancha clara ancha antes de volver a coser. Mantener el recorrido de A y ambas costuras pendientes.
+
+Pesos efectivos sin determinar. Conservar 452; notas y máster sin cambios.
+
+## Aspereza en dos escalas 500–502
+
+**13 dic., tanda 15:30 Madrid.** [Original encima al 50 %, control y pie entero](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_ASPEREZA_DOS_ESCALAS_COTEJO.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/scripts/estudio_correa_a_aspereza_dos_escalas.py). Ejecutar `python ruta/al/estudio_correa_a_aspereza_dos_escalas.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png` desde el directorio preparado con `pie-correas` a `78f3c5e5cb0f2783487074645fa715f37cf1bd2d`.
+
+El paquete del RAG confirmó 452 como control, 1/7 verificaciones de A y 1/30 del grupo. La comparación con el original mostró relieve ancho interrumpido y partículas pequeñas que siguen el giro. Se reduce el claro ancho de la prueba anterior y se dibuja relieve medio y fino en la misma cara. No se usa textura procedente de la referencia.
+
+- [x] **Zonas protegidas:** ninguna diferencia fuera de la máscara interior. Piel, suela, costuras, recorrido y C intactos.
+- [ ] **500, relieve medio:** matiza la cara, pero al reducir sigue leyéndose lisa. M3b (0,80 nominal).
+- [ ] **501, relieve medio y grano fino:** el grano permanece visible en el pie entero, pero se lee como un parche orientado verticalmente. M2b (0,80 nominal).
+- [ ] **502, relieve reforzado:** acentúa el parche, sin reproducir las interrupciones ni el desgaste que sigue el giro. L2g (0,45 nominal).
+- [ ] **Siguiente:** después de dos tandas sin mejora en el conjunto, dejar A pendiente y estudiar solo el tramo visible de B justo al salir detrás de A. No cambiar el recorrido de A ni reabrir C.
 
 Pesos efectivos sin determinar. Conservar 452; notas y máster sin cambios.

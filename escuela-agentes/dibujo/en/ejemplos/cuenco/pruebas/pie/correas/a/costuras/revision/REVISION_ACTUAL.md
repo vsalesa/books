@@ -1,12 +1,12 @@
 # Strap A · Edge and material review checklist
 
-**Status: OPEN · 1/7 checks verified.** Active after comparisons 497–499 from the 15:00 Madrid session. Completing a trial does not approve the strap. [Back to the board](../../../../../../TABLERO_DE_PROGRESO.md).
+**Status: OPEN · 1/7 checks verified.** Active after comparisons 500–502 from the 15:30 Madrid session. Completing a trial does not approve the strap. [Back to the board](../../../../../../TABLERO_DE_PROGRESO.md).
 
 - [x] **Instep coverage, no regression** · **Verified**. The outline of base 452 is preserved; the script checks that skin and sole remain outside the modified area. [Comparison](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_COSTURAS_POR_CANTO_COTEJO.jpg).
 - [ ] **Toe-facing edge: thread origin and path** · **Candidate not accepted**. After row 470, holes 473 and thread arc 474 were tried; the arc is barely visible at the scale of the foot. [Evidence](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_ANCLAJES_HILO_COTEJO.jpg).
 - [ ] **Outer edge: visible segments and disappearance around the turn** · **Candidate not accepted**. Trial 471 disappears when reduced. Distinguish the stitching from the edge highlight; do not fill in hidden segments.
 - [ ] **Frayed fibers near the contact point** · **Candidate not accepted**. Trial 475 does not make the contact read more clearly. Leave the check open and do not strengthen the thread before correcting the leather's tonal masses.
-- [ ] **Leather: broad gradient, broken highlight and wear** · **Candidates not accepted**. Trials 497–499 do not match at delivery scale. Keep 452. [Comparison details](#face-light-and-scuffing-497499).
+- [ ] **Leather: broad gradient, broken highlight and wear** · **Candidates not accepted**. Trials 500–502 do not match at delivery scale. Keep 452. [Comparison details](#roughness-at-two-scales-500502).
 - [ ] **Leather–sole junction without a double edge or gap** · **Pending**. Compare the cross-section and contact shadow with the fibers turned off on the control.
 - [ ] **Overall readability at delivery scale** · **Pending**. Materials and stitching must read together, without touching C or advancing a trial that only works enlarged.
 
@@ -37,5 +37,19 @@ The RAG package confirmed control 452, 1/7 checks for A and 1/30 for the group. 
 - [ ] **498, clustered wear:** small variations appear in the crop but do not read as leather wear at delivery scale. M4a (0.50 nominal).
 - [ ] **499, turn, scuffs and paired microglints and shadows:** visible contrast in the foot, but the face looks polished rather than worn. M3b (0.80 nominal); do not count the same fault again under L2d.
 - [ ] **Next:** test roughness at two scales and reduce the broad highlight before returning to stitching. Preserve A’s path; both seams remain pending.
+
+Effective weights not set. Keep 452; scores and master unchanged.
+
+## Roughness at two scales 500–502
+
+**13 Dec., 15:30 Madrid session.** [50% original overlay, control and full foot](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_ASPEREZA_DOS_ESCALAS_COTEJO.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/scripts/estudio_correa_a_aspereza_dos_escalas.py). Run `python path/to/estudio_correa_a_aspereza_dos_escalas.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png` from the directory prepared with `pie-correas` at `78f3c5e5cb0f2783487074645fa715f37cf1bd2d`.
+
+The RAG package confirmed control 452, 1/7 checks for A and 1/30 for the group. Comparison with the reference shows broken broad relief and small particles that follow the turn. This test reduces the broad highlight from the previous test and draws mid-scale and fine relief on the same face. No texture from the reference is used.
+
+- [x] **Protected areas:** no differences outside the interior mask. Skin, sole, seams, strap path and C intact.
+- [ ] **500, mid-scale relief:** softens the surface, but it still reads as smooth on reduction. M3b (0.80 nominal).
+- [ ] **501, mid-scale relief and fine grain:** grain remains visible in the full foot but reads as a vertically oriented patch. M2b (0.80 nominal).
+- [ ] **502, stronger relief:** emphasizes the patch without recreating the breaks or wear that follows the turn. L2g (0.45 nominal).
+- [ ] **Next:** after two sessions without an improvement in the whole foot, leave A open and study only the visible stretch of B as it emerges behind A. Do not change A’s path or reopen C.
 
 Effective weights not set. Keep 452; scores and master unchanged.

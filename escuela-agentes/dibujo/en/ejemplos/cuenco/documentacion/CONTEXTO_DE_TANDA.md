@@ -1,6 +1,6 @@
 # Bowl · What goes into the session context
 
-**Updated: 13 December 2026, 15:00 Madrid.** This sheet shows the working packet, not the complete history or a capacity meter. A studies 476–478 and F2/F3 studies 479–481 were not incorporated. Control 452 remains intact. Use the five-toe plan to resolve F2/F3 contact before adding grain.
+**Updated: 13 December 2026, 15:30 Madrid.** This sheet shows the working packet, not the complete history or a capacity meter. A studies 476–478 and F2/F3 studies 479–481 were not incorporated. Control 452 remains intact. Use the five-toe plan to resolve F2/F3 contact before adding grain.
 
 | Source | What enters and why | What stays out and when it would help |
 | --- | --- | --- |
@@ -28,3 +28,5 @@ The 12:00 session verified the foot controls and the F2/F3 contact zone; straps 
 14:30 session: [stitch highlights](../pruebas/pie/suela/canto-y-capas/revision/REVISION_CANTO_FRONTAL.md#stitch-highlights-494496). Three trials did not improve the full foot; keep 452 and rotate to A’s leather face. The sole stitching remains pending.
 
 15:00 session: [light and scuffing on A](../pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#face-light-and-scuffing-497499). Full RAG evidence package for A plus visual comparison. No variant improves the full-foot read of worn leather.
+
+15:30 session: [roughness on A](../pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#roughness-at-two-scales-500502). Full RAG evidence package for A plus visual comparison. No variant improves the full foot. Rotate to B’s occlusion without modifying A.

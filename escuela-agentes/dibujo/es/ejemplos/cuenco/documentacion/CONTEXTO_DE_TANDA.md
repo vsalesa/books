@@ -1,6 +1,6 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
-**Actualizado: 13 de diciembre de 2026, 15:00 Madrid.** Esta ficha muestra el paquete de trabajo, no el historial completo ni un medidor de capacidad. Pruebas 476–478 de A y 479–481 de F2/F3 no incorporadas. El control 452 sigue intacto. Usar el plan de los cinco dedos para decidir el apoyo de F2/F3 antes de añadir grano.
+**Actualizado: 13 de diciembre de 2026, 15:30 Madrid.** Esta ficha muestra el paquete de trabajo, no el historial completo ni un medidor de capacidad. Pruebas 476–478 de A y 479–481 de F2/F3 no incorporadas. El control 452 sigue intacto. Usar el plan de los cinco dedos para decidir el apoyo de F2/F3 antes de añadir grano.
 
 | Fuente | Qué entra y por qué | Qué queda fuera y cuándo sería útil |
 | --- | --- | --- |
@@ -28,3 +28,5 @@ Tanda 14:00: [canto frontal](../pruebas/pie/suela/canto-y-capas/revision/REVISIO
 Tanda 14:30: [pespunte](../pruebas/pie/suela/canto-y-capas/revision/REVISION_CANTO_FRONTAL.md#brillo-del-pespunte-494496). Tres pruebas sin mejora en el pie entero; conservar 452 y rotar a la cara del cuero de A. La costura de la suela queda pendiente.
 
 Tanda 15:00: [luz y roce en A](../pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#luz-de-cara-y-roce-497499). RAG completo para A, más cotejo visual. Ninguna variante mejora la lectura del cuero gastado en el pie entero.
+
+Tanda 15:30: [aspereza en A](../pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#aspereza-en-dos-escalas-500502). RAG completo para A, más cotejo visual. Ninguna variante mejora el pie entero. Rotar a la oclusión de B sin modificar A.

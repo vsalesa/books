@@ -31,7 +31,11 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 13 dic., tanda 15:00 Madrid · 497–499, luz y roce en el cuero de A · 6 cotejos nuevos desde el envío 491–493.
+**Último cotejo para el SVG:** 13 dic., tanda 15:30 Madrid · 500–502, aspereza en el cuero de A · 9 cotejos nuevos desde el envío 491–493.
+
+### Aspereza en dos escalas 500–502
+
+[Cotejo 500–502](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_ASPEREZA_DOS_ESCALAS_COTEJO.jpg) · [Revisión focal](pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#aspereza-en-dos-escalas-500502). 500 prueba relieve medio y 501–502 añaden grano fino. El grano ya se ve en el pie, pero parece un parche aplicado, no desgaste continuo. No se incorpora.
 
 ### Luz de cara y roce 497–499
 
