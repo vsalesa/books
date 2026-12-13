@@ -31,7 +31,11 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 13 Dec., 15:30 Madrid session · 500–502, roughness on A’s leather · 9 new comparisons since submission 491–493.
+**Latest comparison for the SVG:** 13 Dec., 16:00 Madrid session · 503–505, B emerging from under A · 12 new comparisons since submission 491–493.
+
+### B emerging from under A 503–505
+
+[Comparison 503–505](../../../common/ejemplos/cuenco/pruebas/pie/correas/b/oclusion/imagenes/PIE_CORREA_B_SALIDA_OCLUSION_COTEJO.jpg) · [Focused review](pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#b-emerging-from-under-a-503505). 503 tests a short contact shadow, 504 separates face and edge, and 505 combines them. The gap at the crossing remains in the full foot.
 
 ### Roughness at two scales 500–502
 

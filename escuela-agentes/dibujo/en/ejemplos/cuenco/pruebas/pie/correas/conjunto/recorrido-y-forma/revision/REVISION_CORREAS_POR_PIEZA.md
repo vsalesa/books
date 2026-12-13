@@ -25,3 +25,17 @@ The initial map cut off **A** too early. When the opposite side of the foot is e
 ### Second crop: toward the instep, not just toward the outside
 
 [Annotated crop and 50% original overlay](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/recorrido-y-forma/imagenes/PIE_A2_EMPEINE_SUPERPOSICION.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/recorrido-y-forma/scripts/cotejo_a2_empeine.py). The map at foot scale did not distinguish two clues: **in blue**, the outer return; **in orange**, the diagonal edge that starts below the arc, runs toward the instep and disappears next to the skin. This is the section pointed out in the latest review. In the study the painted arc ends without that transition and leaves a light area. Drawing a second strap there does not fix the patch: first trace the top edge and lower line separately from the arc, check where the visible surface ends and its shadow begins, and leave the occluded part alone. The overlay uses two approximate anchors; the endpoints are not definitive coordinates. **P3c** (0.50 nominal/effective) checks what is visible versus what is obscured; **F2b** (0.80) applies to width only where a plane can be identified. Reserve **L2g** (0.45) for distinguishing the face from edge/shadow; do not assume by rule that every dark area is leather. No new layer, score or print.
+
+## B emerging from under A 503–505
+
+**13 Dec., 16:00 Madrid session.** [50% original overlay, control and full foot](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/oclusion/imagenes/PIE_CORREA_B_SALIDA_OCLUSION_COTEJO.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/oclusion/scripts/estudio_correa_b_salida_oclusion.py). Run `python path/to/estudio_correa_b_salida_oclusion.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png` from the directory prepared with `pie-correas` at `f336254404a1eff0afdd5d0fb4592e7b85cc353c`.
+
+The RAG led to the 1/30 checklist and the map of parts. In the reference crop, the lower edge disappears behind A while B retains a visible face; in 452 a narrow bright gap interrupts this reading. The trial changes shadow and edge light **only inside the visible face of B**, without drawing the hidden section or reusing reference pixels. The overlay is local and is not grounds for reconstructing what is hidden.
+
+- [x] **Protected areas:** no differences outside the interior mask. Geometry, skin, sole and A/C/D unchanged.
+- [ ] **503, short shadow as B emerges:** darkens the start in the crop, but the bright gap still visually separates both pieces in the full foot. L3g (0.40 nominal).
+- [ ] **504, face and lower edge:** creates a local turn without changing where B disappears. L2d (0.67 nominal).
+- [ ] **505, shadow and turn:** changes the tonal transition without resolving occlusion. Keep P3c (0.50 nominal) open; do not count the same fault twice.
+- [ ] **Next:** mark the two visible edges separately in a guide and mark where A cuts them off. Compare that geometry before painting again; do not fill in the hidden section.
+
+Keep 452. No effective weights assigned; 1/30 unchanged and master intact.

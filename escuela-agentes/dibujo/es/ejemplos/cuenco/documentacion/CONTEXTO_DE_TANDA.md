@@ -1,6 +1,6 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
-**Actualizado: 13 de diciembre de 2026, 15:30 Madrid.** Esta ficha muestra el paquete de trabajo, no el historial completo ni un medidor de capacidad. Pruebas 476–478 de A y 479–481 de F2/F3 no incorporadas. El control 452 sigue intacto. Usar el plan de los cinco dedos para decidir el apoyo de F2/F3 antes de añadir grano.
+**Actualizado: 13 de diciembre de 2026, 16:00 Madrid.** Esta ficha muestra el paquete de trabajo, no el historial completo ni un medidor de capacidad. Pruebas 476–478 de A y 479–481 de F2/F3 no incorporadas. El control 452 sigue intacto. Usar el plan de los cinco dedos para decidir el apoyo de F2/F3 antes de añadir grano.
 
 | Fuente | Qué entra y por qué | Qué queda fuera y cuándo sería útil |
 | --- | --- | --- |
@@ -30,3 +30,5 @@ Tanda 14:30: [pespunte](../pruebas/pie/suela/canto-y-capas/revision/REVISION_CAN
 Tanda 15:00: [luz y roce en A](../pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#luz-de-cara-y-roce-497499). RAG completo para A, más cotejo visual. Ninguna variante mejora la lectura del cuero gastado en el pie entero.
 
 Tanda 15:30: [aspereza en A](../pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#aspereza-en-dos-escalas-500502). RAG completo para A, más cotejo visual. Ninguna variante mejora el pie entero. Rotar a la oclusión de B sin modificar A.
+
+Tanda 16:00: [salida de B bajo A](../pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#salida-de-b-bajo-a-503505). Sin mejora en el pie entero. Siguiente: guía de dos bordes y punto de corte; conservar A y C.

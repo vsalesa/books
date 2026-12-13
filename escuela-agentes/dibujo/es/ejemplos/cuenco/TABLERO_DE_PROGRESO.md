@@ -31,7 +31,11 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 13 dic., tanda 15:30 Madrid · 500–502, aspereza en el cuero de A · 9 cotejos nuevos desde el envío 491–493.
+**Último cotejo para el SVG:** 13 dic., tanda 16:00 Madrid · 503–505, salida de B bajo A · 12 cotejos nuevos desde el envío 491–493.
+
+### Salida de B bajo A 503–505
+
+[Cotejo 503–505](../../../common/ejemplos/cuenco/pruebas/pie/correas/b/oclusion/imagenes/PIE_CORREA_B_SALIDA_OCLUSION_COTEJO.jpg) · [Revisión focal](pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#salida-de-b-bajo-a-503505). 503 prueba sombra corta, 504 separa cara y canto y 505 combina ambas. No resuelven el claro en el cruce al ver el pie entero.
 
 ### Aspereza en dos escalas 500–502
 

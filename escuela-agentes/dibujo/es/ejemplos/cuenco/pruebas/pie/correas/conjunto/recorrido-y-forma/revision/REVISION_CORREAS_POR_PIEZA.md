@@ -25,3 +25,17 @@ El mapa inicial cortaba **A** demasiado pronto. Al ampliar el lado opuesto del p
 ### Segundo recorte: hacia el empeine, no sólo hacia el lado exterior
 
 [Recorte anotado y original superpuesto al 50 %](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/recorrido-y-forma/imagenes/PIE_A2_EMPEINE_SUPERPOSICION.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/recorrido-y-forma/scripts/cotejo_a2_empeine.py). El mapa a escala de pie no distinguía dos indicios: **en azul**, la vuelta exterior; **en naranja**, el borde diagonal que nace bajo el arco, se dirige al empeine y se pierde junto a la piel. Éste es el segmento señalado en la última revisión. En el estudio el arco pintado termina sin esa transición y deja un claro. El parche no se soluciona dibujando ahí una segunda tira: primero seguir el borde superior y la línea inferior por separado desde el arco, comprobar dónde termina la superficie visible y dónde empieza su sombra, y reservar la parte tapada. La superposición usa dos anclas aproximadas; los extremos no son coordenadas definitivas. **P3c** (0,50 nominal/efectivo) verifica la parte visible frente a la oclusión; **F2b** (0,80) sólo se aplica al ancho donde existe un plano identificable. **L2g** (0,45) se reserva para separar cara de borde/sombra; no atribuir todo el oscuro a cuero por receta. Sin nueva capa, nota ni impresión.
+
+## Salida de B bajo A 503–505
+
+**13 dic., tanda 16:00 Madrid.** [Original encima al 50 %, control y pie entero](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/oclusion/imagenes/PIE_CORREA_B_SALIDA_OCLUSION_COTEJO.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/oclusion/scripts/estudio_correa_b_salida_oclusion.py). Ejecutar `python ruta/al/estudio_correa_b_salida_oclusion.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png` desde el directorio preparado con `pie-correas` a `f336254404a1eff0afdd5d0fb4592e7b85cc353c`.
+
+El RAG llevó al control 1/30 y al mapa de piezas. En el recorte del original el canto inferior se pierde detrás de A mientras B conserva una cara visible; en 452 un claro estrecho interrumpe esa lectura. Se ensayó la función de la sombra y el canto **solo dentro de la cara visible de B**, sin pintar el tramo oculto ni reutilizar píxeles de la referencia. La superposición es local y no justifica reconstruir lo oculto.
+
+- [x] **Zonas protegidas:** ninguna diferencia fuera de la máscara interior. Geometría, piel, suela y A/C/D no se modifican.
+- [ ] **503, sombra corta al salir de A:** oscurece el arranque en el recorte, pero el claro sigue separando visualmente las piezas en el pie entero. L3g (0,40 nominal).
+- [ ] **504, cara y borde inferior:** da un giro local, pero no altera dónde desaparece B. L2d (0,67 nominal).
+- [ ] **505, sombra y giro:** la transición tonal cambia sin resolver la oclusión. Mantener P3c (0,50 nominal) abierto; no sumar este fallo dos veces.
+- [ ] **Siguiente:** trazar por separado en una guía los dos bordes visibles y marcar el punto en que los corta A. Cotejar esa geometría antes de volver a pintar; no rellenar el tramo oculto.
+
+Conservar 452. Pesos efectivos no asignados; 1/30 sin cambios y máster intacto.
