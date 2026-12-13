@@ -79,3 +79,17 @@ The three tapers widen the end without covering the sole stitching. 506 is less 
 - [ ] **P3c (0.50 nominal):** different crossing with A; not scored here.
 
 Next: rebuild both visible edges of the taper as a single face, then check contact. Do not widen by adding to just one edge. No effective weights assigned and no scores or master edits.
+
+## Continuous face at the end of B 509–511
+
+**13 Dec., 18:00 Madrid session.** [Crop, overlay and full foot](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento/imagenes/PIE_CORREA_B_CARA_CONTINUA_COTEJO.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento/scripts/estudio_asiento_b_cara.py). Run the script from the same prepared staging directory as 506–508.
+
+Repainting both edges instead of adding a strip removes the strongest doubled line, particularly in 510. At full-foot scale the widened area still merges with the dark plane behind it; the edge does not turn clearly into the sole as in the reference. Keep 452 without adopting a trial.
+
+- [x] **Protected areas:** no pixels changed outside the local mask. A, C, the crossing and the sole stitches are untouched.
+- [ ] **509:** shifts the far edge while repainting the full face; less pointed but far from the reference width. F2b (0.80 nominal).
+- [ ] **510:** more balanced widening reduces the old line, but the join at the sole still merges with the surrounding shadow. P5a (0.40 nominal).
+- [ ] **511:** the extra width exaggerates the merge at full-foot scale. No separate penalty.
+- [ ] **P3c (0.50 nominal):** crossing with A remains out of scope and open.
+
+The two taper approaches did not produce a usable result. Leave B open; rotate to the front of the sole and compare edge grain separately from the stitch highlights. No effective weights assigned and no scores or master edits.

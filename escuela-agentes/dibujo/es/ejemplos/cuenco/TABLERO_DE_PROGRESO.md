@@ -31,7 +31,11 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 13 dic., tanda 17:30 Madrid · Remate de B junto a la suela 506–508 · 15 cotejos nuevos desde el envío 491–493.
+**Último cotejo para el SVG:** 13 dic., tanda 18:00 Madrid · Cara continua en el remate de B 509–511 · 18 cotejos nuevos desde el envío 491–493.
+
+### Cara continua en el remate de B 509–511
+
+[Cotejo 509–511](../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento/imagenes/PIE_CORREA_B_CARA_CONTINUA_COTEJO.jpg) · [Cara continua en el remate de B 509–511](pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#cara-continua-en-el-remate-de-b-509511). Repintar los dos bordes en vez de añadir una tira atenúa la doble línea, sobre todo en 510. A escala del pie entero, el área ensanchada aún se funde con el plano oscuro de detrás: el canto no gira claramente al llegar a la suela como en el original. Se conserva 452 sin incorporar una variante.
 
 ### Remate de B junto a la suela 506–508
 

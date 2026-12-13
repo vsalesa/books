@@ -79,3 +79,17 @@ Los tres remates ensanchan el extremo sin cubrir el pespunte. 506 pierde algo de
 - [ ] **P3c (0,50 nominal):** cruce con A distinto; no se puntúa aquí.
 
 Siguiente: reconstruir los dos bordes visibles del remate como una sola cara y comprobar su apoyo. No ensanchar añadiendo material a un solo borde. Sin asignar pesos efectivos, cambiar puntuaciones ni editar el máster.
+
+## Cara continua en el remate de B 509–511
+
+**13 dic., tanda 18:00 Madrid.** [Recorte, superposición y pie entero](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento/imagenes/PIE_CORREA_B_CARA_CONTINUA_COTEJO.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento/scripts/estudio_asiento_b_cara.py). Ejecutar el script desde el mismo directorio preparado que para 506–508.
+
+Repintar los dos bordes en vez de añadir una tira atenúa la doble línea, sobre todo en 510. A escala del pie entero, el área ensanchada aún se funde con el plano oscuro de detrás: el canto no gira claramente al llegar a la suela como en el original. Se conserva 452 sin incorporar una variante.
+
+- [x] **Áreas protegidas:** ningún píxel cambia fuera de la máscara local. A, C, el cruce y el pespunte de la suela quedan intactos.
+- [ ] **509:** desplaza más el borde lejano al repintar la cara entera; menos puntiagudo, pero lejos del ancho del original. F2b (0,80 nominal).
+- [ ] **510:** el ensanche más equilibrado atenúa la línea anterior, pero la unión con la suela aún se funde con la sombra próxima. P5a (0,40 nominal).
+- [ ] **511:** el ancho extra agrava esa fusión a escala del pie. Sin penalización aparte.
+- [ ] **P3c (0,50 nominal):** el cruce con A queda fuera de esta prueba y sigue abierto.
+
+Ninguno de los dos enfoques del remate da un resultado aprovechable. Dejar B pendiente y rotar al canto frontal de la suela: cotejar el grano del canto por separado del brillo del pespunte. Sin asignar pesos efectivos, cambiar puntuaciones ni editar el máster.

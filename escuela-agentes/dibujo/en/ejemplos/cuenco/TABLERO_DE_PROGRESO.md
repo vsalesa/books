@@ -31,7 +31,11 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 13 Dec., 17:30 Madrid session · Taper where B meets the sole 506–508 · 15 new comparisons since submission 491–493.
+**Latest comparison for the SVG:** 13 Dec., 18:00 Madrid session · Continuous face at the end of B 509–511 · 18 new comparisons since submission 491–493.
+
+### Continuous face at the end of B 509–511
+
+[Comparison 509–511](../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento/imagenes/PIE_CORREA_B_CARA_CONTINUA_COTEJO.jpg) · [Continuous face at the end of B 509–511](pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#continuous-face-at-the-end-of-b-509511). Repainting both edges instead of adding a strip removes the strongest doubled line, particularly in 510. At full-foot scale the widened area still merges with the dark plane behind it; the edge does not turn clearly into the sole as in the reference. Keep 452 without adopting a trial.
 
 ### Taper where B meets the sole 506–508
 

@@ -5,7 +5,7 @@
 Tick a box only when it scores 4/4, has verified status and has evidence. A trial, provisional selection, 3/4 or missing score does not close a check.
 This list is generated from the [progress board](TABLERO_DE_PROGRESO.md#latest-development-of-the-drawing); do not edit it separately.
 
-**Latest review:** 13 Dec., 17:30 Madrid session · Taper where B meets the sole 506–508 · 15 new comparisons since submission 491–493.
+**Latest review:** 13 Dec., 18:00 Madrid session · Continuous face at the end of B 509–511 · 18 new comparisons since submission 491–493.
 
 ## Bowl
 
