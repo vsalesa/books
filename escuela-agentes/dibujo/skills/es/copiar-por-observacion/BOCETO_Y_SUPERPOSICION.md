@@ -1,0 +1,22 @@
+# Boceto de construcción y superposición de control
+
+[English version](../../en/copiar-por-observacion/BOCETO_Y_SUPERPOSICION.md)
+
+Usa esta ficha cuando un elemento se vea corto, ancho, plano o repetido, o cuando el color o el sombreado estén ocultando un error de forma. Sirve para anatomía, pliegues, uniones y objetos. El caso concreto, sus coordenadas y sus evidencias se guardan en la carpeta del ejemplo, no aquí.
+
+## Método
+
+1. **Fija el marco antes de dibujar.** Conserva aspecto, punto de vista y coordenadas del recorte. Alinea por dos o más anclas del entorno no intervenido (por ejemplo, un apoyo y un borde), no por el rasgo que intentas corregir. Emplea traslación y, si procede, escala uniforme; registra cualquier corrección. Si los puntos restantes no coinciden por perspectiva o encuadre, marca la comparación como aproximada. No dejes que una deformación local esconda una mala proporción.
+2. **Observa forma, tamaño y solapes por pieza.** Anota eje, relación largo/ancho, estrechamiento, punto más ancho, quiebros y bordes que desaparecen. En anatomía, registra cada unidad en orden visual, confirma su identidad por el solape y distingue las articulaciones de las sombras. Un rasgo pequeño, como una uña, tiene **tamaño relativo, forma propia, eje, escorzo y un borde visible u oculto**. Anota para cada pliegue dónde nace y muere, su dirección, curvatura y longitud; no repitas una pareja de rayas sobre todas las piezas.
+3. **Dibuja sin la referencia bajo la mano.** Haz silueta y límites de solape en una capa; rasgos y pliegues cortos en otra. Comprueba el gesto con detalle apagado. Deja abierto un borde oculto: ni cerrar todos los contornos ni inventar pliegues por el aumento de zoom. No añadas sombra, textura o ruido para corregir una forma.
+
+4. **Superpón después, solo para diagnosticar.** Reúne original, boceto independiente, intento anterior si existe y superposición. Usa colores distintos para contorno, rasgo y pliegue. Alterna la capa, revisa al 100 % y al tamaño final, y vuelve al recorte para anotar el desplazamiento y su causa. Retira la referencia y corrige el boceto por separado: no dibujes sobre la superposición. No exportes capas de referencia o de comparación en el máster. Conserva el cotejo internamente cuando el director no pida verlo.
+5. **Separa aceptación de construcción y acabado.** Solo pasar a valores cuando los anclajes, dimensiones, solapes y formas individuales sean legibles a ambas escalas. Si no pasan, registra qué variable falta y prueba un solo cambio causal por vuelta. Una mejora en el recorte sin mejora visible en la composición no autoriza el acabado, una subida de nota ni la integración.
+
+## Ajustes y verificación por herramienta
+
+- **Krita / GIMP, receta a calibrar:** en un documento de cotejo separado, importa la referencia y el boceto como capas, conserva una guía de anclas y usa modo Normal. Arranca con capa de boceto al **60–75 %** para que se lean a la vez la referencia y las marcas; alterna visibilidad para distinguir desplazamientos; prueba **40–50 %** si se tapa el borde de la referencia. Para el boceto independiente, una punta fina sin textura es suficiente. Guarda KRA o XCF, reabre y comprueba visibilidad por capas. Consulta [presión y editores](EDITORES_Y_PRESION.md) para probar la presión aparte. Esta receta no demuestra presión nativa ni ejecución por CLI en ninguno de los editores.
+- **Pillow, ruta ejecutada:** dibuja curvas cúbicas con puntos manuales en coordenadas del recorte, sobre papel separado. En un lienzo de 1320 × 646 funcionó como estudio un sobremuestreo **6×**, diámetros orientativos de **0,83 px** para el borde, **0,62 px** para el rasgo y **0,48 px** para un pliegue; estrechar los extremos hasta aprox. **44 %** del grosor. Reduce con Lanczos al hacer la hoja. En el cotejo, alfa **≈ 70–76 %** para contornos y rasgos y menor para las anclas. No son valores universales ni equivalen a presión física. El exportado se abrió y el procedimiento se pudo repetir; no demuestra transferencia artística a otro dibujo.
+
+- **Registro mínimo:** herramienta/versión, modo de entrada, lienzo/recorte/anclas, opacidad y grosores realmente usados, salida editable o script, qué diferencia mostró el cotejo y qué falta. Etiqueta por separado `ejecutado`, `funciona en este caso` y `transferido`. Comprueba en una referencia nueva antes de elevar una receta de ejemplo a garantía de calidad.
+

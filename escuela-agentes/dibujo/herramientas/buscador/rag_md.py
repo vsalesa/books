@@ -68,6 +68,36 @@ def blob_id(b):
 def valid_scope(path):
     p=PurePosixPath(path)
     return path.startswith(DEFAULT_SCOPE) and path.endswith(".md") and not p.is_absolute() and ".." not in p.parts and not any(x.startswith(".") for x in p.parts)
+ENGLISH_OLD_NAMES = {
+    "EDITORS.en.md":"EDITORES_Y_PRESION.md",
+    "PAINTING_TECHNIQUES.en.md":"TECNICAS_PICTORICAS.md",
+    "TOOLS_AND_QUALITY.en.md":"HERRAMIENTAS_Y_CALIDAD.md",
+    "WEB_REFERENCES.en.md":"REFERENCIAS_WEB.md",
+}
+def mirror_path(path):
+    if path.startswith(SKILL):
+        leaf=path[len(SKILL):]
+        if leaf.endswith(".en.md"):
+            return DEFAULT_SCOPE+"skills/en/copiar-por-observacion/"+ENGLISH_OLD_NAMES.get(leaf,leaf[:-6]+".md")
+        return DEFAULT_SCOPE+"skills/es/copiar-por-observacion/"+leaf
+    g=DEFAULT_SCOPE+"herramientas/buscador/"
+    if path.startswith(g) and path[len(g):] in {"README.md","PLAN.md","EVALUACION.md"}:
+        return DEFAULT_SCOPE+"docs/es/buscador/"+path[len(g):]
+    w=DEFAULT_SCOPE+"wiki/"
+    if path.startswith(w) and "/" not in path[len(w):]:
+        return w+"es/"+path[len(w):]
+    return None
+
+MIRROR_ANCHORS = {
+    "material-compuesto-en-una-misma-pieza--mixed-materials-on-one-part":"material-compuesto-en-una-misma-pieza",
+    "español":"paquete-de-trabajo",
+}
+
+def mirrored_source(path,anchor,index):
+    candidate=mirror_path(path)
+    if candidate in index:return candidate,MIRROR_ANCHORS.get(anchor,anchor)
+    return path,anchor
+
 def classify(path):
     if PurePosixPath(path).name in CURRENT:return "current"
     if "/skills/" in path:return "rule"
@@ -185,6 +215,8 @@ class Database:
         if not REPO_RE.fullmatch(repo) or not SHA.fullmatch(rev) or not index or any(not valid_scope(p) or not SHA.fullmatch(h) for p,h in index.items()):
             raise ValueError("Invalid or empty Markdown snapshot; current index unchanged.")
         if self.meta("repo") not in (None,repo):raise ValueError("Use a separate index for each repository.")
+        present=index
+        index={p:h for p,h in index.items() if mirror_path(p) not in present}
         old={r[0]:r[1] for r in self.con.execute("SELECT path,blob FROM docs")}
         changed=[p for p in sorted(index) if old.get(p)!=index[p]]
         removed=set(old)-index.keys()
@@ -210,7 +242,13 @@ class Database:
                     self.con.execute("INSERT INTO fts(rowid,title,path_words,body) VALUES(?,?,?,?)",(cid,heading,re.sub(r"[_/.-]+"," ",p),body))
                     for raw in LINK.findall(body):
                         if (dest:=link_target(p,raw)):
-                            self.con.execute("INSERT OR IGNORE INTO links VALUES(?,?,?)",(cid,*dest))
+                            self.con.execute("INSERT OR IGNORE INTO links VALUES(?,?,?)",(cid,*mirrored_source(*dest,index)))
+            for legacy in sorted(removed):
+                target=mirror_path(legacy)
+                if target not in index:continue
+                for cid,a in self.con.execute("SELECT cid,anchor FROM links WHERE target=?",(legacy,)).fetchall():
+                    self.con.execute("INSERT OR IGNORE INTO links VALUES(?,?,?)",(cid,target,MIRROR_ANCHORS.get(a,a)))
+                self.con.execute("DELETE FROM links WHERE target=?",(legacy,))
             self.con.executemany("INSERT OR REPLACE INTO meta VALUES(?,?)",[("repo",repo),("commit",rev)])
         return len(changed),len(removed)
     def retrieve(self,query,mode="hybrid",limit=6,chars=6000,scope=DEFAULT_SCOPE,kind=None,lang=None,want_rev=None):
@@ -321,6 +359,9 @@ class Database:
              "items":[]}
         dump=lambda x:json.dumps(x,ensure_ascii=False,separators=(",",":"))
         for label,path,anchor,keys in slots:
+            candidate=mirror_path(path)
+            if candidate and self.con.execute("SELECT 1 FROM docs WHERE path=?",(candidate,)).fetchone():
+                path,anchor=mirrored_source(path,anchor,{candidate})
             rows=list(self.con.execute("SELECT * FROM chunks WHERE path=? AND (?='' OR anchor=?) ORDER BY first,id",(path,anchor,anchor)))
             if not rows:
                 out["missing"].append(label);continue
@@ -404,7 +445,7 @@ def main():
         if a.action=="sync":
             rev,index,fn=remote(a.remote,a.ref) if a.remote else local(a.clone,a.ref)
             updated,removed=db.sync(a.remote or a.citation_repo,rev,index,fn)
-            print(json.dumps({"commit":rev,"documents":len(index),"updated":updated,"removed":removed}))
+            print(json.dumps({"commit":rev,"documents":db.con.execute("SELECT count(*) FROM docs").fetchone()[0],"updated":updated,"removed":removed}))
         elif a.action=="decision":
             sys.stdout.write(json.dumps(db.decision(a.query,a.profile,a.expect_commit,a.chars),ensure_ascii=False,separators=(",",":")))
         else:

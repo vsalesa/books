@@ -1,33 +1,9 @@
-# Boceto de construcción y superposición de control
+<a id="boceto-de-construcción-y-superposición-de-control"></a>
+<a id="método"></a>
+<a id="ajustes-y-verificación-por-herramienta"></a>
+<a id="english-construction-sketch-and-overlay-qa"></a>
+<a id="tool-settings-and-verification"></a>
 
-Usa esta ficha cuando un elemento se vea corto, ancho, plano o repetido, o cuando el color o el sombreado estén ocultando un error de forma. Sirve para anatomía, pliegues, uniones y objetos. El caso concreto, sus coordenadas y sus evidencias se guardan en la carpeta del ejemplo, no aquí.
+# Documento trasladado
 
-## Método
-
-1. **Fija el marco antes de dibujar.** Conserva aspecto, punto de vista y coordenadas del recorte. Alinea por dos o más anclas del entorno no intervenido (por ejemplo, un apoyo y un borde), no por el rasgo que intentas corregir. Emplea traslación y, si procede, escala uniforme; registra cualquier corrección. Si los puntos restantes no coinciden por perspectiva o encuadre, marca la comparación como aproximada. No dejes que una deformación local esconda una mala proporción.
-2. **Observa forma, tamaño y solapes por pieza.** Anota eje, relación largo/ancho, estrechamiento, punto más ancho, quiebros y bordes que desaparecen. En anatomía, registra cada unidad en orden visual, confirma su identidad por el solape y distingue las articulaciones de las sombras. Un rasgo pequeño, como una uña, tiene **tamaño relativo, forma propia, eje, escorzo y un borde visible u oculto**. Anota para cada pliegue dónde nace y muere, su dirección, curvatura y longitud; no repitas una pareja de rayas sobre todas las piezas.
-3. **Dibuja sin la referencia bajo la mano.** Haz silueta y límites de solape en una capa; rasgos y pliegues cortos en otra. Comprueba el gesto con detalle apagado. Deja abierto un borde oculto: ni cerrar todos los contornos ni inventar pliegues por el aumento de zoom. No añadas sombra, textura o ruido para corregir una forma.
-4. **Superpón después, solo para diagnosticar.** Reúne original, boceto independiente, intento anterior si existe y superposición. Usa colores distintos para contorno, rasgo y pliegue. Alterna la capa, revisa al 100 % y al tamaño final, y vuelve al recorte para anotar el desplazamiento y su causa. Retira la referencia y corrige el boceto por separado: no dibujes sobre la superposición. No exportes capas de referencia o de comparación en el máster. Conserva el cotejo internamente cuando el director no pida verlo.
-5. **Separa aceptación de construcción y acabado.** Solo pasar a valores cuando los anclajes, dimensiones, solapes y formas individuales sean legibles a ambas escalas. Si no pasan, registra qué variable falta y prueba un solo cambio causal por vuelta. Una mejora en el recorte sin mejora visible en la composición no autoriza el acabado, una subida de nota ni la integración.
-
-## Ajustes y verificación por herramienta
-
-- **Krita / GIMP, receta a calibrar:** en un documento de cotejo separado, importa la referencia y el boceto como capas, conserva una guía de anclas y usa modo Normal. Arranca con capa de boceto al **60–75 %** para que se lean a la vez la referencia y las marcas; alterna visibilidad para distinguir desplazamientos; prueba **40–50 %** si se tapa el borde de la referencia. Para el boceto independiente, una punta fina sin textura es suficiente. Guarda KRA o XCF, reabre y comprueba visibilidad por capas. Consulta [presión y editores](EDITORES_Y_PRESION.md) para probar la presión aparte. Esta receta no demuestra presión nativa ni ejecución por CLI en ninguno de los editores.
-- **Pillow, ruta ejecutada:** dibuja curvas cúbicas con puntos manuales en coordenadas del recorte, sobre papel separado. En un lienzo de 1320 × 646 funcionó como estudio un sobremuestreo **6×**, diámetros orientativos de **0,83 px** para el borde, **0,62 px** para el rasgo y **0,48 px** para un pliegue; estrechar los extremos hasta aprox. **44 %** del grosor. Reduce con Lanczos al hacer la hoja. En el cotejo, alfa **≈ 70–76 %** para contornos y rasgos y menor para las anclas. No son valores universales ni equivalen a presión física. El exportado se abrió y el procedimiento se pudo repetir; no demuestra transferencia artística a otro dibujo.
-- **Registro mínimo:** herramienta/versión, modo de entrada, lienzo/recorte/anclas, opacidad y grosores realmente usados, salida editable o script, qué diferencia mostró el cotejo y qué falta. Etiqueta por separado `ejecutado`, `funciona en este caso` y `transferido`. Comprueba en una referencia nueva antes de elevar una receta de ejemplo a garantía de calidad.
-
-## English: construction sketch and overlay QA
-
-Use when an element looks short, wide, flat or repeated, or when color or shading hides a construction problem. Applies to anatomy, folds, joins and props. Keep case coordinates and evidence in the example, not in this guide.
-
-1. **Fix the frame first.** Preserve aspect ratio, view and crop coordinates. Use at least two unchanged anchors outside the correction area (e.g. support and edge), not the feature being measured. Translate and uniformly scale if warranted, and record any transformation. If perspective/framing still differs, label alignment approximate; don't hide a proportion error with local warping.
-2. **Observe form, scale and overlaps per piece.** Record axis, projected length/width, taper, greatest width, turns and disappearing edges. Inventory anatomy in visual order; identify it by overlap, distinguishing joints from shadows. Measure small features relative to their host: nail size, individual shape, axis, foreshortening and visible/hidden edge. Log the start/end, direction, curvature and length of flexion marks. Do not stamp a pair of lines on every unit.
-3. **Draw independently.** Draw silhouette and overlaps on one layer, features and short folds on another. Toggle detail to test gesture. Leave hidden edges open. Zooming in does not license invented folds. Never use shading, texture or noise to compensate for shape.
-4. **Overlay afterward, only to diagnose.** Keep original, independent sketch, previous version if any, and overlay together in a separate QA file. Color-code contour, feature and fold. Toggle and inspect at 100% and output size, and log the cause in the crop. Remove the reference and revise separately, never above the overlay. Keep comparison layers out of the master, and internal if not requested.
-5. **Accept construction separately from finish.** Move to values only when anchors, measurements, occlusion and individual shapes read at both scales. Log the failing variable and one causal test per pass. A zoom-only improvement does not authorize finish, higher score or integration.
-
-### Tool settings and verification
-
-- **Krita/GIMP suggestion, not verified in these apps:** import reference and independent sketch into a separate QA document over an anchor guide. Use Normal with sketch at **60–75%**; toggle, or drop to **40–50%** if the reference edge is hidden. A fine untextured tip suffices for the sketch. Save and reopen KRA/XCF; verify toggling. Test [pressure separately](EDITORS.en.md). This recipe does not prove native pressure or CLI execution.
-- **Pillow, reproduced study:** hand-authored cubic curves on separate paper. On a 1320 × 646 working canvas the study used **6×** supersampling, native widths **0.83, 0.62, 0.48 px** for contour, feature and fold, and taper to around **44%** of thickness. Reduce once using Lanczos for QA. Use about **70–76%** alpha for contour and features, lower for anchors. These are not universal settings or physical pressure. Opening and reproducing the export does not prove artistic transfer.
-- **Minimum record:** actual editor/version, input mode, canvas/crop/anchors, widths and opacity, editable/script, difference and remaining risk. Label executed, works in this case, and transferred separately. Test a new reference before making a general claim.
+[Abre la edición completa en español](../es/copiar-por-observacion/BOCETO_Y_SUPERPOSICION.md).

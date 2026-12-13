@@ -1,41 +1,9 @@
-# Control de cobertura visual / Visual coverage gate
+<a id="control-de-cobertura-visual--visual-coverage-gate"></a>
+<a id="english-visual-coverage-gate"></a>
+<a id="comprobación-para-un-ensayo-autónomo--unassisted-trial-coverage"></a>
+<a id="lista-de-cada-revisión--checklist-for-each-review"></a>
+<a id="arrastre-de-pendientes--carry-unresolved-items-forward"></a>
 
-1. **Antes de editar:** recorrer la escena completa, inventariar zonas visibles y separar cada material en sus regiones con comportamiento distinto: en un paño, cada cara del pliegue importante, zona comprimida y borde; en madera, cuerpo, reborde y cuello si son visibles. Incluir objetos secundarios, apoyos y fondo; no usar «manta» como única fila si tiene cara alta, valle y franja baja.
-2. **Después de cada ensayo:** comparar original y versión vigente en la escena entera y a igual ancho por zona. Para cada región escribir recorte, material/dirección, iluminación/contacto, evidencia, veredicto y la siguiente acción. Comunicar las zonas sin resolver aunque nadie las haya mencionado. Si una zona no requiere cambios, marcarla `preservar` con motivo; si no toca en esta vuelta, `fuera_de_alcance` con motivo, no «resuelta».
-3. **Puerta automática:** ejecutar `python verificar_cobertura.py COBERTURA_PLANTILLA.json` desde el directorio de esta guía, con una copia de la plantilla ya rellenada para el nuevo encargo. Si falta una zona inventariada o un campo, no declarar la revisión cerrada. La escena completa debe figurar en `whole_view`. El script valida cobertura documental; no identifica objetos ni valida calidad visual por sí solo. La lectura independiente del original es una tarea del agente, no del usuario.
-4. Si el mismo patrón tapa materiales distintos, volver a sus rasgos observables: lana = dos familias entrecruzadas que cambian de dirección; madera = vetas orientadas que siguen la curva. No dar por resuelto un material por haberlo probado en una sola zona.
+# Documento trasladado
 
-## English: visual coverage gate
-
-1. **Before editing:** walk the whole scene, inventory visible regions and break each material into parts with distinct behavior: for fabric, inspect each face of the major fold, compressed area and edge; for wood, inspect body, rim and neck when visible. Include background, supporting surfaces and secondary objects. Do not use a single “blanket” row if it has a top face, a valley and a lower strip.
-2. **After each attempt:** compare the original and the current version at scene scale and with equal-width crops for each region. Write crop, material and direction, illumination/contact, evidence, verdict and next action. Report unresolved areas even when the user has not mentioned them. If a region needs no change, record `preservar` with a reason; if it is outside this iteration, record `fuera_de_alcance` with a reason, not “resolved.”
-3. **Automatic gate:** run `python verificar_cobertura.py COBERTURA_PLANTILLA.json` from this guide's directory with a filled-in copy of the template for the task. If a region or required field is missing, do not declare the review finished. Include the whole scene in `whole_view`. The script validates documentation; it neither detects objects nor judges the visual result. Independent reading of the reference is the agent's job, not the user's.
-4. If one pattern obscures different materials, return to observable traits: for example, knitted or woven wool may show crossing directional families that change around a fold; visible wood grain follows its own form. Do not approve a material based on just one region.
-
-Use the [drawing review loop](BUCLE_REVISION_VISUAL.md#english-summary) for sequence, acceptance checks and which stages to reopen when shape changes.
-
-**Archivos de trabajo / Working files:** copy [COBERTURA_PLANTILLA.json](COBERTURA_PLANTILLA.json), fill every region plus nonblank whole_view, then run `python verificar_cobertura.py ruta/revision.json` using [the bundled validator](verificar_cobertura.py). A zero exit code means each region was documented; the pending list can still contain visual failures. Without Python, inspect the same fields manually and do not claim a programmatic pass.
-
-## Comprobación para un ensayo autónomo / Unassisted trial coverage
-
-Usa la [revisión por rasgos y relaciones](REVISION_AUTONOMA.md). Añade inspection_before_feedback al objeto raíz con referencia a la revisión inicial guardada. En cada fila aplicable añade checks, objeto indexado por rasgo. Cada entrada lleva detection, reference, criterion, before_after, output_check, origin (autonomo / usuario / fuente_externa) y decision (corregido / preservado / pendiente / pendiente_critico). El veredicto fuera_de_alcance mantiene su justificación habitual; no se cuenta como aprobado.
-
-Ejecuta `python verificar_cobertura.py revision.json --autonomo` para el cierre documental de un ensayo sin ayuda. Debe señalar datos ausentes, detecciones asistidas y pendientes. El modo sin la opción conserva las revisiones ordinarias. Si una referencia externa se usa para contrastar por iniciativa propia un fallo ya detectado, sigue siendo autónoma la **detección**; si la fuente señala por primera vez el defecto, indica fuente_externa. No marques un rasgo como detectado antes del feedback si no quedó registrado. La herramienta comprueba campos y declaraciones, no su verdad, la granularidad real ni la calidad de la imagen.
-
-**EN:** Record the pre-feedback inspection and a checks map per in-scope region; include diagnosis, reference, criterion, before/after, output test, origin and decision per feature. The optional CLI gate rejects missing entries, assisted diagnoses and unresolved defects. It is not a vision model or proof of independence. Use the same keys in both languages.
-
-
-## Lista de cada revisión / Checklist for each review
-
-Antes de editar, genera una lista específica con una casilla por parte, relación o efecto comprobable; inicializa su estado. Después de cada intento actualiza el estado, la prueba y el enlace. Cada fila debe identificar **objeto/subparte · criterio · estado · evidencia · siguiente acción**. Se marca la casilla solo cuando el criterio aplicable pasa y la evidencia se puede inspeccionar. Las decisiones provisionales, pendientes, bloqueadas o fuera del alcance de la tanda no cierran el total. La parte explícitamente no aplicable se documenta con motivo antes de evaluar y no suma una aprobación. El total solo está completo cuando pasan todas las filas aplicables y la comprobación conjunta a tamaño de salida. Si cambia un ajuste del que dependía una casilla verificada, vuelve a abrirla.
-
-Before editing, create a review-specific list with one checkbox per testable part, relationship or effect and its initial status. After each attempt update status, test and evidence link. Each item must name **object/subpart · criterion · status · evidence · next action**. Check a box only when the applicable criterion passes and its evidence can be inspected. Provisional, pending, blocked and outside-scope-for-this-pass items leave the total open. A genuinely nonapplicable item needs an upfront reason and does not count as a pass. Total completion requires every applicable item and a whole-scene check at output size. If a changed setting invalidates earlier evidence, reopen the box.
-
-- [ ] **[Subparte / subpart]** · [Criterio / criterion] · **Pendiente / Pending** · [Evidencia / evidence] · [Siguiente acción / next action].
-
-
-## Arrastre de pendientes / Carry unresolved items forward
-
-Distingue dos listas: **registro maestro de toda la escena**, con IDs estables, y **foco de esta revisión**, un subconjunto. Antes de empezar, compara el registro actual con el anterior. Toda zona pendiente sigue **[ ]**, incluso fuera del foco; conserva evidencia anterior, motivo y siguiente acción. No vuelvas a puntuar lo que no se observó. Solo cambia el estado de una zona intervenida, de una dependencia invalidada por el cambio o de una comprobación independiente con nueva evidencia. Un “fuera de foco” no se convierte en “no aplicable”; este último solo se admite por alcance explícito y con motivo documentado. Antes de cerrar, comprueba que no desapareció ningún ID pendiente y que una parte aprobada no se tomó por aprobación del objeto entero.
-
-Keep two lists: a **whole-scene master register** with stable IDs, and the **focus of this review**, a subset. Before starting, compare the current register with the preceding one. Every unresolved region stays **[ ]**, including those outside the focus; carry forward prior evidence, reason and next action. Do not rescore unobserved areas. Change a status only when the region was edited, a dependency invalidated its evidence, or an independent check produced new evidence. “Outside this pass's focus” does not become “not applicable”; the latter needs explicit scope and a documented reason. Before closing, check that no pending ID disappeared and that approval of a part is not being treated as approval of the whole object.
+[Abre la edición completa en español](../es/copiar-por-observacion/CONTROL_COBERTURA.md).

@@ -6,4 +6,4 @@ Antes de intervenir, hace falta identificar **la versión que se conserva, los p
 
 - Si no cabe todo, eliminar primero búsquedas suplementarias, duplicados y resúmenes irrelevantes. No recortar a mitad una evidencia necesaria ni llenar el hueco con la nota más parecida.
 - Si falta un dato, marcarlo e indicar cómo obtenerlo. Separar **paquete documental encontrado**, **imagen inspeccionada** y **decisión artística validada**.
-- [Paquete de contexto](../../skills/copiar-por-observacion/GESTION_CONTEXTO.md) · [Conservar pendientes fuera del foco](../../skills/copiar-por-observacion/CONTROL_COBERTURA.md#arrastre-de-pendientes--carry-unresolved-items-forward) · [Detección sin pistas](../../skills/copiar-por-observacion/REVISION_AUTONOMA.md).
+- [Paquete de contexto](../../skills/es/copiar-por-observacion/GESTION_CONTEXTO.md) · [Conservar pendientes fuera del foco](../../skills/es/copiar-por-observacion/CONTROL_COBERTURA.md#arrastre-de-pendientes) · [Detección sin pistas](../../skills/es/copiar-por-observacion/REVISION_AUTONOMA.md).

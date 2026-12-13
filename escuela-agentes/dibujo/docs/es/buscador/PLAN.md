@@ -1,0 +1,4 @@
+1. Mantener el Markdown existente como fuente de verdad. Indexar solo la carpeta de la Escuela de dibujo de un commit fijado, sin chat, imágenes generadas ni API externa de inferencia.
+2. Separar por encabezados y extraer fragmentos acotados. Comparar una búsqueda textual de referencia con recuperación ponderada por encabezados y recorrido acotado de los enlaces Markdown explícitos del mismo commit.
+3. Respetar el presupuesto total de salida. Entregar ruta, SHA citable y rango de líneas, función de la evidencia y motivo. No usar la recuperación como aprobación ni como sustituto de la lista canónica.
+4. Probar indexación desde cero e incremental, versiones antiguas, rutas inválidas, límites de enlaces y de salida; evaluar consultas no usadas para ajustar el método contra el repositorio real. Publicar scripts y pruebas ejecutables, ejemplos y limitaciones medidas; mantener una opción sin dependencias.

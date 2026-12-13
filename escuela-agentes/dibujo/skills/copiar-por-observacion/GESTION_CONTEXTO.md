@@ -1,23 +1,8 @@
-# Paquete de trabajo acotado / Bounded working packet
+<a id="paquete-de-trabajo-acotado--bounded-working-packet"></a>
+<a id="español"></a>
+<a id="english"></a>
+<a id="comprobar-contexto-antes-de-decidir--check-coverage-before-a-decision"></a>
 
-El historial de la conversación y el archivo de pruebas no son el registro operativo. No se presupone que todo el historial sigue disponible. Cifras de caracteres, archivos e imágenes describen el material seleccionado, **no** el espacio restante de la plataforma, ni son garantía de que no haya recortes.
+# Documento trasladado
 
-## Español
-
-- Abre cada revisión con un paquete: **encargo y límites · commit de origen · última versión y control retenido · mapa de pendientes de toda la escena · foco y prueba de esta tanda · extractos de criterios aplicables**. En una hoja de contexto del ejemplo registra por fuente: ruta y sección o rango usado, si se cargó íntegra, resumida, o solo se consultó su estado, qué dato cambia y qué queda fuera.
-- Clasifica lo no cargado: **resumir** cuando cambie decisiones futuras sin necesidad del documento completo (fallos repetidos, formas ya verificadas, prioridades); **recuperar bajo demanda** cuando importe el dato exacto o la imagen; **no usar** cuando se trate de duplicados, versiones superadas o material ajeno al encargo. No borres la evidencia archivada. Indica qué condición haría reabrir cada fuente útil.
-- Presupuesto de trabajo inicial, ajustable por caso: **hasta seis extractos textuales, 18.000 caracteres en conjunto y dos láminas visuales activas**. No es el límite del modelo. La escena completa y el recorte pueden coexistir en una lámina. Si necesitas superar ese paquete, anota por qué y abre una pasada especializada; no añadas todo el historial. Descargar o procesar archivos con un script no significa presentar todos sus contenidos a la vez. Limita la salida de herramientas a filas, diferencias o secciones pertinentes.
-- Cierra con un relevo breve: revisiones, mejor base, variantes descartadas y por qué, pendientes y próxima prueba concreta, enlaces. Si falta contexto, reconstruye ese relevo desde GitHub, valida versión y checklist y no adivines. Si una corrección ya cambió una decisión generalizable, escríbela en la skill y enlázala desde el flujo. No traslades datos privados de conversación ajenos al trabajo.
-
-## English
-
-- Start every review with a packet: **brief and limits · starting commit · latest study and retained control · whole-scene outstanding-items map · current focus and test · applicable criteria excerpts**. In the case context sheet record source path and section/range, whether it was loaded in full, summarized or only consulted for status, the decision it changes and what stays out.
-- Classify unloaded material: **summarize** when it changes future decisions without requiring the whole document (repeated failures, verified forms, priorities); **retrieve on demand** for exact evidence or images; **do not use** for duplicates, superseded versions or material unrelated to the brief. Preserve archival evidence. State what would warrant reopening each useful source.
-- Initial work budget, adjustable by case: **up to six textual excerpts, 18,000 characters total and two active visual sheets**. This is not a model limit. A sheet can contain a matched crop and the full scene. If you need more, record why and open a targeted pass rather than adding the whole history. Downloading or processing files with a script is not the same as presenting their contents all at once. Limit tool output to relevant rows, changes or sections.
-- End with a short handoff: revisions, retained control, rejected approaches and why, outstanding regions and next concrete test, with links. If context is missing, rebuild the handoff from GitHub, confirm the revision and checklist, and do not guess. Put reusable corrections into the skill and route them from the workflow. Do not copy private conversation details unrelated to the work.
-
-## Comprobar contexto antes de decidir / Check coverage before a decision
-
-Usa el [buscador de evidencia](../../herramientas/buscador/README.md) para recuperar por tarea y evitar recortes indiscriminados. Un paquete de decisión separa fuentes obligatorias de resultados opcionales: si falta estado vigente, criterio o evidencia, o si no cabe una sección necesaria completa, recupera ese hueco antes de decidir. Para decisiones visuales, abrir referencia y prueba verificadas por su ruta antes de dar un resultado. La [wiki de síntesis](../../wiki/INDEX.md) orienta la búsqueda; no sustituye la fuente.
-
-Use [evidence retrieval](../../herramientas/buscador/README.md) by task, not indiscriminate truncation. A decision packet separates required sources from optional results: when the current state, criterion or evidence is missing, or a full required section cannot fit, retrieve that missing material before deciding. For visual decisions, open the reference and study from their cited paths before reporting a verdict. The [curated wiki](../../wiki/INDEX.md) guides retrieval; it does not replace primary evidence.
+[Abre la edición completa en español](../es/copiar-por-observacion/GESTION_CONTEXTO.md).

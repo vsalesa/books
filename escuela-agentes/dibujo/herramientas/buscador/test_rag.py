@@ -74,6 +74,16 @@ class RetrievalTest(unittest.TestCase):
   self.sync()
   self.assertEqual([x["path"] for x in self.db.retrieve("patina",lang="en")["items"]],[en])
   self.assertEqual([x["path"] for x in self.db.retrieve("patina",lang="es-or-shared")["items"]],[es])
+ def test_mirror_replaces_legacy_search_copy(self):
+  old=S+"skills/copiar-por-observacion/IDENTIFICAR_TEXTURAS.md"
+  current=S+"skills/es/copiar-por-observacion/IDENTIFICAR_TEXTURAS.md"
+  self.documents[old]="# Redireccion\n\nLeather [Edicion](../es/copiar-por-observacion/IDENTIFICAR_TEXTURAS.md).\n"
+  self.documents[current]="# Material\n\n## Material compuesto en una misma pieza\n\nLeather, hilo y brillo.\n"
+  self.sync()
+  answer=self.db.decision("hilo","correa-a",want_rev=REV,chars=6000)
+  self.assertTrue(any(x["path"]==current for x in answer["items"]))
+  hits=self.db.retrieve("Leather",mode="fts",lang="es-or-shared")
+  self.assertEqual([x["path"] for x in hits["items"]],[current])
  def test_outside_evidence(self):
   self.sync()
   out=self.db.retrieve("¿Qué plugins de Obsidian están instalados en mi equipo?")

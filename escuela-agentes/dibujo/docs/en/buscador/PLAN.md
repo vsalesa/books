@@ -1,0 +1,4 @@
+1. Keep the existing Markdown as source of truth. Index only the drawing-school subtree of a pinned Git snapshot; no chat, no generated images, no external inference API.
+2. Split by headings and bounded excerpts. Compare a literal lexical baseline with heading-weighted lexical retrieval and bounded traversal of explicit same-snapshot Markdown links.
+3. Return no more context than the configured full-output budget, with path, citeable SHA and line range, evidence role and reason. Never use retrieval as an approval or a substitute for reading the canonical checklist.
+4. Test cold and incremental sync, stale snapshots, invalid paths, graph bounds and result budget; benchmark held-out queries on the actual repository. Publish runnable code/tests, examples and measured limitations; preserve a no-dependency fallback.

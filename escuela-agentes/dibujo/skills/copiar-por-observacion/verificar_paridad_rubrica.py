@@ -18,7 +18,9 @@ def extract(path):
 
 if __name__ == "__main__":
     root = Path(__file__).parent
-    left, right = [extract(root / name) for name in FILES]
+    mirror = [root.parent / lang / root.name / FILES[0] for lang in ("es", "en")]
+    paths = mirror if all(p.is_file() for p in mirror) else [root / name for name in FILES]
+    left, right = [extract(p) for p in paths]
     if left != right:
         for i in range(max(len(left), len(right))):
             a = left[i] if i < len(left) else None
