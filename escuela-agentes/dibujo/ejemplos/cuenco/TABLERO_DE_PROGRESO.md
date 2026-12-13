@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 13 dic., tanda 08:00 Madrid · Giro tonal de A hacia la suela · 91 pruebas desde la 365 mostrada.
+**Último cotejo para el SVG:** 13 dic., tanda 08:30 Madrid · Fibras del asiento de A · 94 pruebas desde la 365 mostrada.
+
+### 13 dic., 08:30 Madrid · La textura no debe parecer rayado añadido
+
+[Cotejo 457–459: recorte, superposición al 50 %, pie y escena](PIE_CORREA_A_FIBRAS_ASIENTO_COTEJO.jpg) · [Script](estudio_correa_a_fibras_asiento.py). Control 452. Con la referencia anclada cerca de la suela se distinguen los claros cortos del borde del cuero del pespunte. Se ensayan pequeños relieves agrupados, cada uno con claro y sombra desplazada. El pespunte, la silueta y la piel quedan fuera de la máscara.
+
+| Prueba | Lectura |
+| --- | --- |
+| 457 | La textura apenas aparece en el recorte. |
+| 458 | Hay fibras separadas al ampliar, pero se agrupan como un rayado en el centro, no como desgaste del borde. |
+| 459 | El contraste deja leer los pelos; la dirección excesivamente paralela parece un cepillado. |
+
+**Rúbrica v2:** M2b (0,80 nominal), las fibras no siguen aún el giro hacia el apoyo; L2g (0,45), el par claro-sombra se ve ampliado, pero resulta repetitivo. Sin peso efectivo fijado, nota nueva ni capa seleccionada. Siguiente: no añadir más rayas. Comparar primero dos familias, poro discontinuo del cuerpo y bordes gastados cortos, protegiendo la costura, para que el cuero se lea también al tamaño del pie. C y máster intactos.
 
 ### 13 dic., 08:00 Madrid · El gradiente de A aún no la une a la suela
 
