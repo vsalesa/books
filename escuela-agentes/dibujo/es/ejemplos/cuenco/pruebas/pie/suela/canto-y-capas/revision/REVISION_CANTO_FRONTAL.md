@@ -40,3 +40,16 @@ Los poros agrupados con un labio claro breve dan textura en el recorte, pero el 
 - [ ] **514:** con más intensidad parecen manchas y no cuero comprimido. M4a (0,50 nominal); sin doble penalización.
 
 Siguiente: probar unos pocos grupos oblicuos de fibras comprimidas con intervalos más lisos, en vez de subir el contraste del poro. B y el resto de correas se mantienen intactas. Sin pesos efectivos asignados. No cambian notas ni máster.
+
+## Fibras comprimidas en el canto frontal 515–517
+
+**13 dic., tanda 19:00 Madrid.** [Recorte, superposición y pie entero](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/canto-y-capas/imagenes/PIE_SUELA_FIBRAS_COMPRIMIDAS_COTEJO.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/canto-y-capas/scripts/estudio_fibras_comprimidas_suela.py). Ejecutar desde el directorio preparado con pie-correas, con las mismas entradas que 491–493.
+
+Los grupos oblicuos de fibras evitan las manchas oscuras de 514. En el pie entero, incluso la prueba más intensa sigue leyéndose como bandas paralelas regulares, no como el canto irregular y estratificado del original. Se conserva 452.
+
+- [x] **Protegido:** cero cambios fuera de máscara; pespunte, perfil de la suela, dedos y correas intactos.
+- [ ] **515:** el relieve de fibras aislado se pierde en el pie entero. M1c (0,80 nominal).
+- [ ] **516:** la compresión hace visibles pequeños cortes en el recorte, no en el pie entero. L2g (0,45 nominal).
+- [ ] **517:** el relieve más ancho refuerza las bandas regulares en vez de romper su continuidad. L5c (0,59 nominal); sin doble penalización.
+
+Tras dos enfoques sin mejora en el pie entero, dejar la suela abierta y rotar a un tramo visible del cosido de la correa A, sin modificar su silueta de cuero ni C. Sin pesos efectivos asignados. No cambian notas ni máster.

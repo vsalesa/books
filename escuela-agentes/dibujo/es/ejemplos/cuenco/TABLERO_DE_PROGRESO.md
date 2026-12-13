@@ -31,7 +31,11 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 13 dic., tanda 18:30 Madrid · Grano bajo el pespunte de la suela 512–514 · 21 cotejos nuevos desde el envío 491–493.
+**Último cotejo para el SVG:** 13 dic., tanda 19:00 Madrid · Fibras comprimidas en el canto frontal 515–517 · 24 cotejos nuevos desde el envío 491–493.
+
+### Fibras comprimidas en el canto frontal 515–517
+
+[Cotejo 515–517](../../../common/ejemplos/cuenco/pruebas/pie/suela/canto-y-capas/imagenes/PIE_SUELA_FIBRAS_COMPRIMIDAS_COTEJO.jpg) · [Fibras comprimidas en el canto frontal 515–517](pruebas/pie/suela/canto-y-capas/revision/REVISION_CANTO_FRONTAL.md#fibras-comprimidas-en-el-canto-frontal-515517). Los grupos oblicuos de fibras evitan las manchas oscuras de 514. En el pie entero, incluso la prueba más intensa sigue leyéndose como bandas paralelas regulares, no como el canto irregular y estratificado del original. Se conserva 452.
 
 ### Grano bajo el pespunte de la suela 512–514
 

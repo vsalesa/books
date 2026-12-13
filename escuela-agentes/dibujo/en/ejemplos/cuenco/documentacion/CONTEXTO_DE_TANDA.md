@@ -1,6 +1,6 @@
 # Bowl · What goes into the session context
 
-**Updated: 13 December 2026, 18:30 Madrid.** This sheet shows the working packet, not the complete history or a capacity meter. A studies 476–478 and F2/F3 studies 479–481 were not incorporated. Control 452 remains intact. Use the five-toe plan to resolve F2/F3 contact before adding grain.
+**Updated: 13 December 2026, 19:00 Madrid.** This sheet shows the working packet, not the complete history or a capacity meter. A studies 476–478 and F2/F3 studies 479–481 were not incorporated. Control 452 remains intact. Use the five-toe plan to resolve F2/F3 contact before adding grain.
 
 | Source | What enters and why | What stays out and when it would help |
 | --- | --- | --- |
@@ -42,3 +42,5 @@ The 12:00 session verified the foot controls and the F2/F3 contact zone; straps 
 [13 Dec., 18:00 Madrid session](../pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#continuous-face-at-the-end-of-b-509511): Repainting both edges instead of adding a strip removes the strongest doubled line, particularly in 510. At full-foot scale the widened area still merges with the dark plane behind it; the edge does not turn clearly into the sole as in the reference. Keep 452 without adopting a trial. The two taper approaches did not produce a usable result. Leave B open; rotate to the front of the sole and compare edge grain separately from the stitch highlights.
 
 [13 Dec., 18:30 Madrid session](../pruebas/pie/suela/canto-y-capas/revision/REVISION_CANTO_FRONTAL.md#grain-below-the-sole-stitching-512514): Grouped pores with short lit lips gave texture in the crop, but the original has elongated, interlocking relief. At full-foot scale the tentative grain either vanishes or reads as dark stains; the bands and stitching still dominate. Retain 452. Next: test a few oblique groups of compressed fibers with quieter intervals, instead of increasing pore contrast. B and the other straps remain unchanged.
+
+[13 Dec., 19:00 Madrid session](../pruebas/pie/suela/canto-y-capas/revision/REVISION_CANTO_FRONTAL.md#compressed-fibers-at-the-front-edge-515517): The oblique fiber clusters avoid the dark spots of 514. Even the strongest test still reads as regular parallel bands at full-foot scale, not as the broken, layered edge of the reference. Keep 452. After two approaches without a full-foot gain, leave the sole open and rotate to one visible stitch segment on strap A. Keep its leather silhouette and C untouched.

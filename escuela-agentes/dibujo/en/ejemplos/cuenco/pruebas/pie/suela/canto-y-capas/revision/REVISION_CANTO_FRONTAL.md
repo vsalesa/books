@@ -40,3 +40,16 @@ Grouped pores with short lit lips gave texture in the crop, but the original has
 - [ ] **514:** stronger clusters look like dark stains rather than compressed leather. M4a (0.50 nominal); no double penalty.
 
 Next: test a few oblique groups of compressed fibers with quieter intervals, instead of increasing pore contrast. B and the other straps remain unchanged. No effective weights assigned. Scores and master unchanged.
+
+## Compressed fibers at the front edge 515–517
+
+**13 Dec., 19:00 Madrid session.** [Crop, overlay and full foot](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/canto-y-capas/imagenes/PIE_SUELA_FIBRAS_COMPRIMIDAS_COTEJO.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/canto-y-capas/scripts/estudio_fibras_comprimidas_suela.py). Run from prepared pie-correas staging with the same inputs as 491–493.
+
+The oblique fiber clusters avoid the dark spots of 514. Even the strongest test still reads as regular parallel bands at full-foot scale, not as the broken, layered edge of the reference. Keep 452.
+
+- [x] **Protected:** zero changes outside the mask; stitches, sole outline, toes and straps untouched.
+- [ ] **515:** isolated fiber relief is too slight at full-foot scale. M1c (0.80 nominal).
+- [ ] **516:** compression adds readable short breaks in the crop, not in the full foot. L2g (0.45 nominal).
+- [ ] **517:** wider relief reinforces regular bands instead of breaking their continuity. L5c (0.59 nominal); no double penalty.
+
+After two approaches without a full-foot gain, leave the sole open and rotate to one visible stitch segment on strap A. Keep its leather silhouette and C untouched. No effective weights assigned. Scores and master unchanged.
