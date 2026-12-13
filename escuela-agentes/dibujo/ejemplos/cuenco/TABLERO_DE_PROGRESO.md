@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 13 dic., tanda 07:30 Madrid · Flanco independiente de A · 88 pruebas desde la 365 mostrada.
+**Último cotejo para el SVG:** 13 dic., tanda 08:00 Madrid · Giro tonal de A hacia la suela · 91 pruebas desde la 365 mostrada.
+
+### 13 dic., 08:00 Madrid · El gradiente de A aún no la une a la suela
+
+[Cotejo 454–456: recorte, superposición al 50 %, pie y escena](PIE_CORREA_A_GIRO_SUELA_COTEJO.jpg) · [Script](estudio_correa_a_giro_suela.py). Sobre el ensayo 452 se mantiene fijos el contorno, el pespunte y la piel. Se prueba una banda ancha de luz dentro del cuero con la sombra desplazada hacia el borde. El original en esta hoja mantiene el anclaje general de A, por lo que la superposición orienta sobre el giro, no sobre la coincidencia exacta de cada puntada.
+
+| Prueba | Lectura |
+| --- | --- |
+| 454 | El claro se curva sin crear un filo, pero apenas se distingue del control a tamaño de pie. |
+| 455 | El volumen se lee mejor ampliado; la base sigue pareciendo un bloque separado. |
+| 456 | Aumenta el relieve aparente en el recorte, pero el claro liso no reproduce el cuero gastado ni recupera el apoyo. |
+
+**Rúbrica v2:** L2d (0,67 nominal), el claro diferencia el plano pero no continúa de forma convincente hacia el asiento; P5a (0,40), falta el contacto visible. Sin peso efectivo fijado, nota nueva ni capa seleccionada. Siguiente: alinear localmente por el canto y cotejar qué líneas claras son fibras levantadas y cuáles pertenecen al pespunte. Ensayar sólo las fibras del cuero donde se apoyan, sin repetir el degradado liso. C y máster intactos.
 
 ### 13 dic., 07:30 Madrid · El cuero gana anchura sin deformar la piel vecina
 
