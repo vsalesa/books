@@ -1,6 +1,6 @@
 # Strap A · Edge and material review checklist
 
-**Status: OPEN · 1/7 checks verified.** Active after comparisons 518–520 from the 19:30 Madrid session. Completing a trial does not approve the strap. [Back to the board](../../../../../../TABLERO_DE_PROGRESO.md).
+**Status: OPEN · 1/7 checks verified.** Active after comparisons 521–523 from the 20:00 Madrid session. Completing a trial does not approve the strap. [Back to the board](../../../../../../TABLERO_DE_PROGRESO.md).
 
 - [x] **Instep coverage, no regression** · **Verified**. The outline of base 452 is preserved; the script checks that skin and sole remain outside the modified area. [Comparison](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_COSTURAS_POR_CANTO_COTEJO.jpg).
 - [ ] **Toe-facing edge: thread origin and path** · **Candidate not accepted**. After row 470, holes 473 and thread arc 474 were tried; the arc is barely visible at the scale of the foot. [Evidence](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_ANCLAJES_HILO_COTEJO.jpg).
@@ -66,3 +66,16 @@ The three short bridges have more volume in the crop, but in the full foot they 
 - [ ] **520:** the wider highlights read as isolated dots. L5c (0.59 nominal); no double penalty.
 
 Next: check the direction of thread entering and leaving the leather against the visible edge. Test variations in spacing and how the thread disappears, rather than adding brightness. No effective weights assigned. Scores and master unchanged.
+
+## Thread following the edge 521–523
+
+**13 Dec., 20:00 Madrid session.** [Crop, overlay and full foot](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_GIRO_HILO_COTEJO.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/scripts/estudio_giro_hilo_a.py). Run from pie-correas staging with the inputs used for 518–520.
+
+The interrupted thread now follows the edge in the crop and is visible in the full foot. It still starts abruptly and looks applied to the leather rather than disappearing into it. No trial adopted; retain 452.
+
+- [x] **Protected:** zero changes outside the stitch mask. Shape, skin, stitching on the sole and other straps unchanged.
+- [ ] **521:** thread follows the curve, but its start reads as a cut in the leather. M2d (0.80 nominal).
+- [ ] **522:** moving toward the edge does not resolve where the thread emerges. M2d remains open, no second penalty.
+- [ ] **523:** longer bridges merge into a dark line. L5c (0.59 nominal); leave L2g (0.45 nominal) open without new scoring.
+
+The two stitch studies leave the attachment unresolved. Rotate to the big toe: test variable graphite grain on the existing shadow without altering shape or nail. No effective weights assigned. Scores and master unchanged.

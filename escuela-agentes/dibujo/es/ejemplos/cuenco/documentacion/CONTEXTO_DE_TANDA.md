@@ -1,6 +1,6 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
-**Actualizado: 13 de diciembre de 2026, 19:30 Madrid.** Esta ficha muestra el paquete de trabajo, no el historial completo ni un medidor de capacidad. Pruebas 476–478 de A y 479–481 de F2/F3 no incorporadas. El control 452 sigue intacto. Usar el plan de los cinco dedos para decidir el apoyo de F2/F3 antes de añadir grano.
+**Actualizado: 13 de diciembre de 2026, 20:00 Madrid.** Esta ficha muestra el paquete de trabajo, no el historial completo ni un medidor de capacidad. Pruebas 476–478 de A y 479–481 de F2/F3 no incorporadas. El control 452 sigue intacto. Usar el plan de los cinco dedos para decidir el apoyo de F2/F3 antes de añadir grano.
 
 | Fuente | Qué entra y por qué | Qué queda fuera y cuándo sería útil |
 | --- | --- | --- |
@@ -46,3 +46,5 @@ Tanda 16:00: [salida de B bajo A](../pruebas/pie/correas/conjunto/recorrido-y-fo
 [13 dic., tanda 19:00 Madrid](../pruebas/pie/suela/canto-y-capas/revision/REVISION_CANTO_FRONTAL.md#fibras-comprimidas-en-el-canto-frontal-515517): Los grupos oblicuos de fibras evitan las manchas oscuras de 514. En el pie entero, incluso la prueba más intensa sigue leyéndose como bandas paralelas regulares, no como el canto irregular y estratificado del original. Se conserva 452. Tras dos enfoques sin mejora en el pie entero, dejar la suela abierta y rotar a un tramo visible del cosido de la correa A, sin modificar su silueta de cuero ni C.
 
 [13 dic., tanda 19:30 Madrid](../pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#relieve-del-cosido-hacia-los-dedos-518520): Los tres puentes cortos ganan volumen en el recorte, pero en el pie entero siguen pareciendo puntos sobre el cuero, no un cosido unido al canto. Se conserva 452. Siguiente: cotejar la dirección de entrada y salida del hilo con el canto visible. Probar separación y tramos donde se pierde en vez de añadir brillo.
+
+[13 dic., tanda 20:00 Madrid](../pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#hilo-siguiendo-el-canto-521523): El hilo discontinuo ya sigue el canto en el recorte y se distingue en el pie entero. Aún arranca de golpe y parece aplicado sobre el cuero, sin hundirse en él. No se incorpora ninguna prueba; se conserva 452. Las dos tandas del cosido dejan pendiente su anclaje. Rotar al dedo gordo: probar grano variable de grafito en la sombra existente sin cambiar forma ni uña.

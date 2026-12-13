@@ -31,7 +31,11 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 13 Dec., 19:30 Madrid session · Relief of toe-side stitches 518–520 · 27 new comparisons since submission 491–493.
+**Latest comparison for the SVG:** 13 Dec., 20:00 Madrid session · Thread following the edge 521–523 · 30 new comparisons since submission 491–493.
+
+### Thread following the edge 521–523
+
+[Comparison 521–523](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_GIRO_HILO_COTEJO.jpg) · [Thread following the edge 521–523](pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#thread-following-the-edge-521523). The interrupted thread now follows the edge in the crop and is visible in the full foot. It still starts abruptly and looks applied to the leather rather than disappearing into it. No trial adopted; retain 452.
 
 ### Relief of toe-side stitches 518–520
 

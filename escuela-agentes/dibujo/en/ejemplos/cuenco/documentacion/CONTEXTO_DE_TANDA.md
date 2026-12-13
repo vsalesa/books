@@ -1,6 +1,6 @@
 # Bowl · What goes into the session context
 
-**Updated: 13 December 2026, 19:30 Madrid.** This sheet shows the working packet, not the complete history or a capacity meter. A studies 476–478 and F2/F3 studies 479–481 were not incorporated. Control 452 remains intact. Use the five-toe plan to resolve F2/F3 contact before adding grain.
+**Updated: 13 December 2026, 20:00 Madrid.** This sheet shows the working packet, not the complete history or a capacity meter. A studies 476–478 and F2/F3 studies 479–481 were not incorporated. Control 452 remains intact. Use the five-toe plan to resolve F2/F3 contact before adding grain.
 
 | Source | What enters and why | What stays out and when it would help |
 | --- | --- | --- |
@@ -46,3 +46,5 @@ The 12:00 session verified the foot controls and the F2/F3 contact zone; straps 
 [13 Dec., 19:00 Madrid session](../pruebas/pie/suela/canto-y-capas/revision/REVISION_CANTO_FRONTAL.md#compressed-fibers-at-the-front-edge-515517): The oblique fiber clusters avoid the dark spots of 514. Even the strongest test still reads as regular parallel bands at full-foot scale, not as the broken, layered edge of the reference. Keep 452. After two approaches without a full-foot gain, leave the sole open and rotate to one visible stitch segment on strap A. Keep its leather silhouette and C untouched.
 
 [13 Dec., 19:30 Madrid session](../pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#relief-of-toe-side-stitches-518520): The three short bridges have more volume in the crop, but in the full foot they still read as isolated dots on the leather rather than stitching attached to its edge. Keep 452. Next: check the direction of thread entering and leaving the leather against the visible edge. Test variations in spacing and how the thread disappears, rather than adding brightness.
+
+[13 Dec., 20:00 Madrid session](../pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#thread-following-the-edge-521523): The interrupted thread now follows the edge in the crop and is visible in the full foot. It still starts abruptly and looks applied to the leather rather than disappearing into it. No trial adopted; retain 452. The two stitch studies leave the attachment unresolved. Rotate to the big toe: test variable graphite grain on the existing shadow without altering shape or nail.

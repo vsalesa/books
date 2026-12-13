@@ -31,7 +31,11 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 13 dic., tanda 19:30 Madrid · Relieve del cosido hacia los dedos 518–520 · 27 cotejos nuevos desde el envío 491–493.
+**Último cotejo para el SVG:** 13 dic., tanda 20:00 Madrid · Hilo siguiendo el canto 521–523 · 30 cotejos nuevos desde el envío 491–493.
+
+### Hilo siguiendo el canto 521–523
+
+[Cotejo 521–523](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_GIRO_HILO_COTEJO.jpg) · [Hilo siguiendo el canto 521–523](pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#hilo-siguiendo-el-canto-521523). El hilo discontinuo ya sigue el canto en el recorte y se distingue en el pie entero. Aún arranca de golpe y parece aplicado sobre el cuero, sin hundirse en él. No se incorpora ninguna prueba; se conserva 452.
 
 ### Relieve del cosido hacia los dedos 518–520
 

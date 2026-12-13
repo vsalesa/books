@@ -1,6 +1,6 @@
 # Correa A · Lista de la revisión de cantos y material
 
-**Estado: ABIERTA · 1/7 comprobaciones verificadas.** Activa tras los cotejos 518–520 de la tanda de las 19:30 Madrid. Que una prueba termine no aprueba la correa. [Volver al tablero](../../../../../../TABLERO_DE_PROGRESO.md).
+**Estado: ABIERTA · 1/7 comprobaciones verificadas.** Activa tras los cotejos 521–523 de la tanda de las 20:00 Madrid. Que una prueba termine no aprueba la correa. [Volver al tablero](../../../../../../TABLERO_DE_PROGRESO.md).
 
 - [x] **Cobertura del empeine, sin regresión** · **Verificada**. El contorno de la base 452 se mantiene; el script comprueba que la piel y la suela quedan fuera de la zona modificada. [Cotejo](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_COSTURAS_POR_CANTO_COTEJO.jpg).
 - [ ] **Canto hacia los dedos: raíz y paso del hilo** · **Candidato no aceptado**. Después de la hilera 470, se probaron perforaciones 473 y arco de hilo 474; el arco apenas se distingue a tamaño del pie. [Evidencia](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_ANCLAJES_HILO_COTEJO.jpg).
@@ -66,3 +66,16 @@ Los tres puentes cortos ganan volumen en el recorte, pero en el pie entero sigue
 - [ ] **520:** los claros más anchos parecen puntos aislados. L5c (0,59 nominal); sin doble penalización.
 
 Siguiente: cotejar la dirección de entrada y salida del hilo con el canto visible. Probar separación y tramos donde se pierde en vez de añadir brillo. Sin pesos efectivos asignados. No cambian notas ni máster.
+
+## Hilo siguiendo el canto 521–523
+
+**13 dic., tanda 20:00 Madrid.** [Recorte, superposición y pie entero](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_GIRO_HILO_COTEJO.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/scripts/estudio_giro_hilo_a.py). Ejecutar desde el directorio preparado con pie-correas, con las entradas de 518–520.
+
+El hilo discontinuo ya sigue el canto en el recorte y se distingue en el pie entero. Aún arranca de golpe y parece aplicado sobre el cuero, sin hundirse en él. No se incorpora ninguna prueba; se conserva 452.
+
+- [x] **Protegido:** cero cambios fuera de la máscara del cosido. Forma, piel, pespunte de la suela y otras correas intactos.
+- [ ] **521:** el hilo acompaña la curva, pero su comienzo se lee como un corte en el cuero. M2d (0,80 nominal).
+- [ ] **522:** acercarlo al canto no resuelve de dónde sale. M2d sigue abierto, sin penalizar dos veces.
+- [ ] **523:** al alargar los puentes se funden en una línea oscura. L5c (0,59 nominal); L2g (0,45 nominal) sigue abierto, sin nota nueva.
+
+Las dos tandas del cosido dejan pendiente su anclaje. Rotar al dedo gordo: probar grano variable de grafito en la sombra existente sin cambiar forma ni uña. Sin pesos efectivos asignados. No cambian notas ni máster.
