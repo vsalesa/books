@@ -59,3 +59,15 @@ Usar B como prueba de que se puede eliminar el borde doble sin dibujar otra lín
 - El original muestra en ese extremo una uña y un volumen que se solapa con el dedo contiguo. En el montaje se ve una cuña corta, sin uña ni una separación clara del canto. Las dos imágenes no permiten asignar con confianza la misma huella de contacto valiéndonos solo de esa cuña. La tira y el borde cosido sirven para situar el recorte, no para deducir automáticamente la anatomía.
 - Próxima prueba: aislar y trazar por separado en ambas imágenes el borde de la suela, la punta candidata y su unión con el segundo dedo. Si quedan delimitadas la huella y la frontera con la suela, probar primero una silueta neutra y contrastarla al tamaño de escena; solo entonces añadir sombra de contacto corta y el plano de la uña. Si la frontera sigue ambigua, no pintar.
 - Sin cambios en el montaje, la gravilla, los otros dedos ni el arte del libro. La nota F1 se mantiene en 1/4. Los rótulos F1–F5 históricos no validan la orientación.
+
+## Apoyo F2/F3 479–481
+
+**13 dic., tanda 12:00 Madrid.** Se rota a F2/F3 tras dos enfoques de A que no mejoraron su lectura. Original, control 452, recorte anclado, comparación al 50 % y conjunto. [Lámina](../f2-f3-asiento/imagenes/PIE_F2_F3_ASIENTO_COTEJO.jpg) · [Script](../f2-f3-asiento/scripts/estudio_asiento_f2_f3.py). Las variantes no incorporan referencia al dibujo. Sin tocar A, C ni el máster.
+
+- [x] **Contorno exterior, correas y resto de pie preservados.** Máscara de valores limitada a la zona F2/F3 y su plano receptor; diferencias fuera de la máscara iguales a cero.
+- [ ] **479, plano receptor más claro:** descartada. Reduce localmente la banda oscura, pero la superficie sigue lisa y parece que los dedos flotan. P5a (0,40 nominal).
+- [ ] **480, apoyos por tramo:** descartada. Las sombras separadas del recorte no ganan a escala de entrega y la unión se lee como franja continua. P5a (0,40), L5c (0,59); no duplicar penalización.
+- [ ] **481, valores propios de las puntas:** descartada. Se distingue un giro menos uniforme ampliado, pero F2/F3 no se asientan mejor con el pie entero. L2d (0,67).
+- [ ] **Siguiente comprobación:** separar el borde de apoyo de la caída real de cada punta. No subir contraste ni añadir grano hasta entender esa transición.
+
+Los pesos efectivos no se han fijado. Sin selección ni cambio de nota.

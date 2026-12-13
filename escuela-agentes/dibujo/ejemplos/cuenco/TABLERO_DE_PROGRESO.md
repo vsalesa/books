@@ -31,7 +31,12 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 13 dic., tanda 11:30 Madrid · 476–478, giro y roce de A · 3 cotejos nuevos desde el envío 473–475.
+**Último cotejo para el SVG:** 13 dic., tanda 12:00 Madrid · 479–481, apoyo de F2/F3 · 6 cotejos nuevos desde el envío 473–475.
+
+### 13 dic., tanda 12:00 Madrid · Acotar el apoyo de F2/F3 antes del grano
+
+[Cotejo 479–481](pruebas/pie/dedos/conjunto/f2-f3-asiento/imagenes/PIE_F2_F3_ASIENTO_COTEJO.jpg) · [Plan de los cinco dedos y registro](pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#apoyo-f2f3-479481). El plano receptor de 479 sigue demasiado liso. 480 separa sombras ampliadas pero deja una franja regular. 481 modela suavemente las puntas sin recuperar su apoyo al reducir. Nada integrado; 452 y máster intactos.
+
 
 ### 13 dic., 11:30 Madrid · Giro y roce del cuero de A
 
