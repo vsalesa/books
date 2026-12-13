@@ -31,7 +31,11 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 13 Dec., 12:30 Madrid session · 482–484, uneven F2/F3 contact · 9 new comparisons since submission 473–475.
+**Latest comparison for the SVG:** 13 Dec., 13:00 Madrid session · 485–487, F4/F5 edge and overlap · 12 new comparisons since submission 473–475.
+
+### F4/F5 edge and overlap 485–487
+
+[Comparison 485–487](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/f4-f5-solape/imagenes/PIE_F4_F5_BORDE_SOLAPE_COTEJO.jpg) · [Focused review](pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#f4f5-edge-and-overlap-485487). 485 breaks the band under the toes; 486 turns only the side of F5; 487 combines both. They do not restore overlap or contact in the full foot. Keep 452; scores and master unchanged.
 
 ### 13 Dec., 12:30 Madrid session · Separate each tip turn from the contact-shadow root
 

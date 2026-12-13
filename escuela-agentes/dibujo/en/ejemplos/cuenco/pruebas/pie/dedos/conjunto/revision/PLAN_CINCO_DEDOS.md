@@ -83,3 +83,17 @@ No effective weights have been set. No candidate selected and no score changed.
 - [ ] **Next:** after two sessions without an improvement in the whole foot, rotate to the F4 edge and its overlap with F5. Do not extend F2/F3 or change nails, the insole, straps or scores.
 
 Effective weights not assigned. 452 remains the control; no candidate was integrated.
+
+## F4/F5 edge and overlap 485–487
+
+**13 Dec., 13:00 Madrid session.** [Original, control and comparisons](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/f4-f5-solape/imagenes/PIE_F4_F5_BORDE_SOLAPE_COTEJO.jpg) · [Reproducible script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/f4-f5-solape/scripts/estudio_borde_solape_f4_f5.py). Run `python path/to/estudio_borde_solape_f4_f5.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png` from the directory prepared by the `pie-correas` group of `preparar_prueba.py` pinned to `d0b3a7e8eef8084e57fccc4a96fb06f53c45d8bf`.
+
+Paragraph-level FTS5 retrieved the warning about treating the bright rim as improvement and the earlier fifth-toe finding. Reviewing the plan and the orientation plate confirmed where to work. In the original, shadow collects close to the junction and the underside of each toe turns toward a different point of contact; 452 reads as a nearly continuous soft band. QMD was not needed: the current index and pinned source gave the relevant history; neither judges images on its own.
+
+- [x] **Contour, nails and neighboring areas preserved.** No differences outside the mask.
+- [ ] **485, split the cast shadow.** The crop shows a less uniform band, without better contact at whole-foot scale. L3g (0.40 nominal).
+- [ ] **486, turn the surface of F5.** More localized shadow in the enlarged side plane; it does not restore overlap or improve the full foot. L2d (0.67 nominal).
+- [ ] **487, combine both adjustments.** Planes are a little clearer in the crop, but the edge is still too continuous and the full foot does not sit better. P5a (0.40 nominal); no double counting with L3g.
+- [ ] **Next:** study the shape of the valley and the reflected light separating the two toes without repeating an overall shadow adjustment.
+
+Effective weights not set. Keep 452; no variant integrated.

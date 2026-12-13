@@ -31,7 +31,11 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 13 dic., tanda 12:30 Madrid · 482–484, apoyos disparejos F2/F3 · 9 cotejos nuevos desde el envío 473–475.
+**Último cotejo para el SVG:** 13 dic., tanda 13:00 Madrid · 485–487, borde y solape F4/F5 · 12 cotejos nuevos desde el envío 473–475.
+
+### Borde y solape F4/F5 485–487
+
+[Cotejo 485–487](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/f4-f5-solape/imagenes/PIE_F4_F5_BORDE_SOLAPE_COTEJO.jpg) · [Revisión focal](pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#borde-y-solape-f4f5-485487). 485 corta la franja bajo los dedos; 486 gira solo el lateral de F5; 487 combina ambas. No devuelven el solape ni el apoyo en el pie entero. Se conserva 452; notas y máster intactos.
 
 ### 13 dic., tanda 12:30 Madrid · Separar la raíz de la sombra del giro de cada punta
 

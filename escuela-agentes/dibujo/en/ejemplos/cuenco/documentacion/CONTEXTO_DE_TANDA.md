@@ -1,6 +1,6 @@
 # Bowl · What goes into the session context
 
-**Updated: 13 December 2026, 12:30 Madrid.** This sheet shows the working packet, not the complete history or a capacity meter. A studies 476–478 and F2/F3 studies 479–481 were not incorporated. Control 452 remains intact. Use the five-toe plan to resolve F2/F3 contact before adding grain.
+**Updated: 13 December 2026, 13:00 Madrid.** This sheet shows the working packet, not the complete history or a capacity meter. A studies 476–478 and F2/F3 studies 479–481 were not incorporated. Control 452 remains intact. Use the five-toe plan to resolve F2/F3 contact before adding grain.
 
 | Source | What enters and why | What stays out and when it would help |
 | --- | --- | --- |
@@ -18,3 +18,5 @@ The 11:30 session retrieved the correa-a evidence packet from commit bdffab0 wit
 The 12:00 session verified the foot controls and the F2/F3 contact zone; straps A and C were not reopened. [Focused plan and review](../pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#f2f3-contact-479481).
 
 12:30 session: variants 482–484 did not ground F2/F3 when reduced. Open checks remain unchanged; rotate to the F4/F5 edge and overlap.
+
+13:00 session: pinned FTS5 recovered earlier F5 evidence; the [plan and three trials](../pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#f4f5-edge-and-overlap-485487) were checked. QMD was not needed. No improvement holds at full-foot scale; keep 452.

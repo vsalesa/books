@@ -83,3 +83,17 @@ Los pesos efectivos no se han fijado. Sin selección ni cambio de nota.
 - [ ] **Siguiente:** después de dos tandas sin mejora en el conjunto, rotar al borde/solape de F4 con F5. No extender F2/F3 ni cambiar uñas, plantilla, correas o notas.
 
 Pesos efectivos no fijados. 452 sigue como control; ninguna candidata se incorpora.
+
+## Borde y solape F4/F5 485–487
+
+**13 dic., tanda 13:00 Madrid.** [Original, control y cotejos](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/f4-f5-solape/imagenes/PIE_F4_F5_BORDE_SOLAPE_COTEJO.jpg) · [Script reproducible](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/f4-f5-solape/scripts/estudio_borde_solape_f4_f5.py). Ejecutar `python ruta/al/estudio_borde_solape_f4_f5.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png` desde el directorio preparado con el grupo `pie-correas` de `preparar_prueba.py` fijado a `d0b3a7e8eef8084e57fccc4a96fb06f53c45d8bf`.
+
+La búsqueda FTS5 de párrafos recuperó la advertencia de no dar por bueno el ribete y el antecedente del quinto dedo. La revisión del plan y la lámina de orientación confirmó dónde intervenir. En el original, la sombra se concentra cerca de la unión y el plano inferior de cada dedo gira hacia un apoyo diferente; en 452 se lee una franja suave casi continua. QMD no fue necesario: el índice vigente y la fuente fijada daban los antecedentes; ninguno valora imágenes por sí solo.
+
+- [x] **Contorno, uñas y zonas vecinas preservados.** Cero diferencias fuera de la máscara.
+- [ ] **485, separar la sombra proyectada.** El recorte deja ver una banda menos uniforme, sin mejorar el apoyo en el conjunto. L3g (0,40 nominal).
+- [ ] **486, giro propio de F5.** Sombra más localizada en el flanco ampliado; no recupera el solape ni mejora la lectura del pie. L2d (0,67 nominal).
+- [ ] **487, combinar ambos controles.** El recorte distingue algo mejor los planos, pero persiste un borde demasiado continuo, y no mejora el apoyo en el conjunto. P5a (0,40 nominal), sin doble penalización con L3g.
+- [ ] **Siguiente:** examinar la forma del valle y el rebote que separa ambos dedos, sin repetir un ajuste global de sombra.
+
+Pesos efectivos sin determinar. Mantener 452; ninguna variante incorporada.
