@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 13 dic., tanda 04:30 Madrid · Canto oscuro de A · 70 pruebas desde la 365 mostrada.
+**Último cotejo para el SVG:** 13 dic., tanda 05:00 Madrid · Luz de la plantilla bajo los dedos · 73 pruebas desde la 365 mostrada.
+
+### 13 dic., 05:00 Madrid · La plantilla clara no basta para apoyar los dedos
+
+[Cotejo 436–438: original, superposición al 50 %, recorte, pie y escena](PIE_SUELA_REBOTE_PLANTILLA_COTEJO.jpg) · [Script](estudio_suela_rebote_plantilla.py). En el original se ve un plano claro delante de los dedos, con sombras pequeñas justo en el apoyo; en la copia la sombra se difunde hasta el pespunte. Se ensayan tres repartos de valores dentro de la plantilla sin alterar la silueta, las correas ni el canto exterior.
+
+| Prueba | Lectura |
+| --- | --- |
+| 436 | Separa el claro de la sombra de contacto, pero genera un ribete luminoso demasiado continuo. |
+| 437 | El claro cambia a lo largo del borde; aún parece un degradado aplicado a toda la plantilla. |
+| 438 | El claro intermitente evita parte del ribete, pero los dedos siguen pareciendo suspendidos en el pie completo. |
+
+**Rúbrica v2:** L3g (0,40 nominal), el claro no debe separar la sombra próxima del apoyo; P5a (0,40), la lectura conjunta aún no confirma que apoyen. Son observaciones distintas, sin doble penalización, peso efectivo fijado, nota nueva ni capa seleccionada. Siguiente: cotejar el apoyo individual de dos dedos en vez de añadir otro degradado al frente entero. A, C y máster intactos.
 
 ### 13 dic., 04:30 Madrid · Sombrear el canto no basta para asentar A
 
