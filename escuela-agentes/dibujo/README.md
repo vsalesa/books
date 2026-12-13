@@ -4,7 +4,7 @@ Esto es **apuntalamiento progresivo**, no entrenamiento del LLM. No se modifican
 
 ## Ruta de consulta
 
-Si la tarea parte de una ilustración que se quiere estudiar o rehacer, abrir [copiador por observación](skills/copiar-por-observacion/SKILL.md) antes de dibujar. Consultar el [archivo de ejemplos](ejemplos/README.md) solo para ver una aplicación del método. No activar esta ruta para cambiar una ilustración aprobada.
+Para crear una escena nueva o estudiar una referencia, comienza por [SKILL.md](skills/copiar-por-observacion/SKILL.md) ([English entry](skills/copiar-por-observacion/SKILL.en.md)). Conserva toda esa carpeta a un mismo commit: la entrada abre el [flujo y mapa de rutas bilingüe](skills/copiar-por-observacion/PORTABLE_WORKFLOW.md), no solo un prompt. Los [ejemplos](ejemplos/README.md) son opcionales; exclúyelos de una prueba de transferencia no asistida. No sustituir ilustraciones aprobadas.
 
 Para decidir qué herramienta usar y cómo comprobar su aportación, consultar el [manual operativo detallado](skills/copiar-por-observacion/MANUAL.md).
 

@@ -27,3 +27,5 @@ On every **new composition**, before mark-making, ask yourself of each visible o
 - Produce one row per actionable feature: **part/scale · source/region · feature/status · painting action · test at crop and output size**. Order actions from silhouette/support to values to colour to microdetail. Check the object without texture, then restore material and review in the scene. Keep evidence in the exercise; only generalize tested rules.
 
 **Example (not a reference):** “glossy white mug” is not actionable. Inspect the ellipse of the mouth, whether the far lip is lost in light, how both handle joints tuck into the body, and where the glazed and unglazed surfaces respond differently. Verify the empty block-in first; then confirm the handle highlight turns rather than running continuously through the joint.
+
+**Si la textura cambia la lectura del objeto:** aplica el [protocolo de identificación](../../IDENTIFICAR_TEXTURAS.md) antes de definir material o pincel. / **If texture changes the object read:** run [texture identification](../../IDENTIFICAR_TEXTURAS.md#english) before choosing a material or brush.

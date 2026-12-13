@@ -20,7 +20,7 @@ def audit(s):
             if not isinstance(r.get(field),str) or not r[field].strip():missing.append(f"{name}: falta {field}")
         if r.get("verdict") not in VERDICTS:missing.append(f"{name}: veredicto no válido")
     for name in rows.keys()-set(regions):missing.append(f"{name}: revisión sin zona inventariada")
-    if not s.get("whole_view"):missing.append("Falta revisión del conjunto.")
+    if not isinstance(s.get("whole_view"),str) or not s["whole_view"].strip():missing.append("Falta revisión del conjunto.")
     return missing
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__);p.add_argument("review",type=Path);a=p.parse_args()

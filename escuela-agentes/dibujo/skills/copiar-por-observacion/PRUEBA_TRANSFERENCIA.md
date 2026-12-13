@@ -46,3 +46,11 @@ Evaluar **la imagen primero, sin leer la autocrítica**. Añadir 2–4 riesgos p
 - **Si se quiere saber cuánto ayuda la skill:** encargar, en sesiones separadas cuando sea viable, la misma escena con las mismas referencias y herramientas, una con skill y otra sin ella. Evaluar las salidas sin revelar cuál es cuál y conservar límites de una comparación con pocas muestras. No es requisito para entregar una ilustración, sí para atribuir una mejora a la skill.
 
 `escena · commit skill · referencias · agente/herramienta · ayudas usadas · notas y razones · visto bueno · ruta de la evidencia`. En nuevas versiones, guardar el cambio en Git en vez de duplicar el paquete. Nada de este examen sustituye imágenes aprobadas del libro.
+
+## English
+
+Use a fresh session with one pinned, complete skill folder and the brief plus authorized references. Before painting, report which file you actually opened, which symptom-based routes you followed, and what the platform can inspect, draw, edit and export. If it cannot follow repository links, provide the full folder. Do not feed previous chats or any worked examples in an unassisted run.
+
+> Create a new illustration of **[objects, setting and visual focus]**. Use **[pinned SKILL.en.md and complete folder]** and the authorized sources **[A/role, B/role, C/role]**. Keep **[constraints and allowed tools]**. Open the portable workflow, make the observation and technique records before drawing, then actually draw/export and inspect the result. Return the final image, usable editable or recipe, one before/after with a corresponding crop, and the remaining visually specific issues. Report what you could not verify; do not substitute a prompt for an illustration.
+
+Same quality gate as above: blind visual check first, then reproducibility separately. Passing link checks is not passing transfer. If it fails, log the first missing route, missing tool capability, missing visual rule, or failure despite applying the rule. Re-run the same task after correcting the first failing dependency. Reproduce context loss with a fresh session, not by asking the same session to forget.

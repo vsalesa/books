@@ -15,4 +15,14 @@ Estas reglas se aplican si el diagnóstico las justifica. No incluyen el tamaño
 
 **Cómo generalizar sin sobreprometer:** separar lo observado, qué variable se cambió, qué se mantuvo fijo y en qué casos podría funcionar. Guardar la regla como hipótesis si todavía depende del encuadre, material o editor. Probar en una escena nueva que no reutilice los archivos o parámetros del ejercicio. Si falla, acotar la regla o marcarla como no transferida; conservar las pruebas específicas en sus carpetas.
 
-**English:** Keep only conditional decisions in the core skill: fix shape and contact before detail; rebuild the revealed receiving surface when moving an edge; vary gradient amplitude and distance independently; separate temperature from value; model material structure before adding fine grain. Validate with neighboring shapes and at output scale. Case settings and new-scene transfer results are separate evidence.
+## English
+
+Keep only conditional decisions in the core skill: fix shape and contact before detail; rebuild the revealed receiving surface when moving an edge; vary gradient amplitude and distance independently; separate temperature from value; model material structure before adding fine grain. Validate with neighboring shapes and at output scale. Case settings and new-scene transfer results are separate evidence.
+
+
+| Symptom | First action | Visible gate |
+|---|---|---|
+| Geometry looks artificial | Locate the cause of variation: weight, growth, thickness, wear or compression. Preserve honest symmetry. | A filled silhouette reads naturally without edge noise; neighbouring planes still join. |
+| A junction looks pasted on | Freeze the approved silhouette if it is not the cause. Build face, side, turn and local contact before texture. | Hide all grain and follow both edges into support without a doubled line. |
+| The whole surface is fuzzy or shiny in the same way | Separate mid-scale material structure from paper grain and wear; test how neighbour colour changes with finish and viewing angle. | Compare lit, turning and shaded crops; moving the source changes reflection, not aged pigment. |
+| Two trials leave the same failure | Revisit the cause, switch technique or move to the next unresolved region. Keep the current control. | The next test changes the mechanism, not merely its intensity. |
