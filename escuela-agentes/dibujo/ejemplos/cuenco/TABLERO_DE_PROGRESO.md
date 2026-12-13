@@ -29,7 +29,19 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 13 dic., tanda 10:30 Madrid · Costuras por canto de A · 7 pruebas desde el último comparativo mostrado.
+**Último cotejo para el SVG:** 13 dic., revisión 10:58–11:00 Madrid · Anclajes del hilo en A · 10 pruebas desde el último comparativo mostrado.
+
+### 13 dic., revisión 10:58–11:00 Madrid · Unas perforaciones no explican el material
+
+[Lista de la revisión](pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md) · [Cotejo 473–475](pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_ANCLAJES_HILO_COTEJO.jpg) · [Script](pruebas/pie/correas/a/costuras/scripts/estudio_correa_a_anclajes_hilo.py). Control 452. Se comparan el original anclado, el recorte sin mezcla, la superposición al 50 % y el pie completo. A, C, la piel vecina y la suela quedan fijas fuera de la máscara local. Se comprueba cada raíz por separado; no se interpreta como nativo un punto oscuro que no se distingue en la referencia.
+
+| Prueba | Lectura |
+| --- | --- |
+| 473 | Las perforaciones se leen como puntos oscuros sueltos; no ubican una costura. |
+| 474 | El arco reduce la impresión de raya del 470, pero apenas se lee a escala del pie. |
+| 475 | El extremo irregular se distingue al ampliar, pero se pierde en la cara lisa y no mejora el apoyo. |
+
+**Rúbrica v2:** M2d (0,80 nominal), los anclajes no hacen legible la continuidad; L2g (0,45), los destellos pequeños no modelan la hebra al reducir. Peso efectivo no fijado. Sin selección ni subida de nota. Es la segunda estrategia de cosido que no pasa a tamaño final: no aumentar puntos ni brillo. Siguiente: aislar las masas de desgaste y el giro de la cara del cuero en un recorte sin hilo, mediante grupos de tono y bordes de amplitudes distintas. Mantener el contorno aprobado; volver al cosido cuando la cara no parezca lisa y se vea qué borde lo recibe.
 
 ### 13 dic., 10:30 Madrid · El hilo dibujado debe nacer en el canto
 
