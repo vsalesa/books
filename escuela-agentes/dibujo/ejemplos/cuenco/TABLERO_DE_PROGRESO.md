@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 13 dic., tanda 06:30 Madrid · Posición de la punta de F2 · 82 pruebas desde la 365 mostrada.
+**Último cotejo para el SVG:** 13 dic., tanda 07:00 Madrid · Las dos aristas del flanco de A · 85 pruebas desde la 365 mostrada.
+
+### 13 dic., 07:00 Madrid · El flanco de A también está desplazado
+
+[Cotejo 448–450: recorte, superposición al 50 %, pie y escena](PIE_CORREA_A_TRASLACION_FLANCO_COTEJO.jpg) · [Script](estudio_correa_a_traslacion_flanco.py). Al cotejar el cruce entero con cuadrícula, se ve un segundo problema además del extremo lejano: a la altura y=350, el flanco original ocupa aproximadamente x=1068–1112; en 424, x=1058–1088. Son lecturas visuales del recorte, no medidas de similitud. Se mueven las dos aristas a la vez con los tonos existentes, sin añadir una segunda correa. El remuestreo sólo opera en una zona limitada del estudio; puede desplazar material vecino dentro de esa zona, por eso no se traslada al máster.
+
+| Prueba | Lectura |
+| --- | --- |
+| 448 | Desplaza las dos aristas hacia la suela sin añadir un ribete. Sigue estrecha. |
+| 449 | Recupera anchura aparente, pero la piel junto al borde arrastra un pliegue que parece una muesca. |
+| 450 | Exagera el ensanche y produce una cuña en el apoyo. |
+
+**Rúbrica v2:** F2b (0,80 nominal), el cotejo distingue error de ancho y de posición; F1b (1,10), la curva cerca de la suela no admite estirar desde un solo centro; P3a (0,50), hay que preservar la oclusión de B sin arrastrar piel. Sin peso efectivo fijado, nota nueva ni capa seleccionada. Siguiente: usar las dos aristas observadas como máscara de cuero independiente, dejando piel y puntadas fuera del remuestreo. C y máster intactos.
 
 ### 13 dic., 06:30 Madrid · Bajar la punta de F2 no recupera su apoyo
 
