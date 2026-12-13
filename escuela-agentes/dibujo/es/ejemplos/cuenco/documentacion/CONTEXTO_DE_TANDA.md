@@ -1,6 +1,6 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
-**Actualizado: 13 de diciembre de 2026, 23:30 Madrid.** Paquete: lateral D, control 452, referencia anclada y rúbrica L2d/L5c/P5a. Se comparó solo la sombra visible en la piel junto al borde; la unión oculta y el apoyo siguen abiertos.
+**Actualizado: 14 de diciembre de 2026, 00:00 Madrid.** Paquete: cara ancha de A, control 452, referencia anclada y rúbrica M3b/M4a/L2d. Fijos los cantos, cosido y forma. Se mantienen los pendientes del resto de zonas.
 
 | Fuente | Qué entra y por qué | Qué queda fuera y cuándo sería útil |
 | --- | --- | --- |
@@ -62,3 +62,5 @@ Tanda 16:00: [salida de B bajo A](../pruebas/pie/correas/conjunto/recorrido-y-fo
 [13 dic., tanda 23:00 Madrid](../pruebas/pie/correas/conjunto/revision/CONTROL_CORREAS.md#giro-del-cuero-junto-al-apoyo-d-536538): Los tres claros cambian el recorte, pero el giro todavía se funde con la cuña oscura en el pie entero. Se conserva 452 sin subir la nota. Siguiente: revisar la separación entre la piel del talón y la terminación visible del tramo, sin añadir luz al canto ni alterar C.
 
 [13 dic., tanda 23:30 Madrid](../pruebas/pie/correas/conjunto/revision/CONTROL_CORREAS.md#límite-entre-d-y-el-talón-539541): La sombra vuelve más oscuro el recorte, pero no separa la piel y la correa en el pie entero. Ninguna variante se incorpora; se conserva 452. Tras dos hipótesis de D sin mejora en el conjunto, volver a A: distinguir el reflejo del cuero en su cara ancha del brillo estrecho de la costura, sin volver a dibujar el contorno.
+
+[14 dic., tanda 00:00 Madrid](../pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#reflejo-de-cara-separado-del-cosido-a-542544): Se reduce el brillo lineal, pero los nuevos claros se leen como manchas blandas y no como cuero gastado en el pie entero. Se conserva 452. Siguiente: probar pocas arrugas de compresión, una a una y con distintos finales, en lugar de sumar más manchas de luz.

@@ -1,6 +1,6 @@
 # Bowl · What goes into the session context
 
-**Updated: 13 December 2026, 23:30 Madrid.** Packet: side D, control 452, anchored reference and rubric L2d/L5c/P5a. Only the visible skin shadow at the edge was compared; the hidden junction and support remain open.
+**Updated: 14 December 2026, 00:00 Madrid.** Packet: broad face of A, control 452, anchored reference and rubric M3b/M4a/L2d. Edges, stitching and form held fixed. All other areas retain their open items.
 
 | Source | What enters and why | What stays out and when it would help |
 | --- | --- | --- |
@@ -62,3 +62,5 @@ The 12:00 session verified the foot controls and the F2/F3 contact zone; straps 
 [13 Dec., 23:00 Madrid session](../pruebas/pie/correas/conjunto/revision/CONTROL_CORREAS.md#leather-turn-near-the-d-contact-536538): All three highlights change the crop, but the turn still merges into the dark wedge in the full foot. Retain 452 without raising the score. Next: review how heel skin separates from the visible end of the strip, without adding light to the edge or changing C.
 
 [13 Dec., 23:30 Madrid session](../pruebas/pie/correas/conjunto/revision/CONTROL_CORREAS.md#boundary-between-d-and-the-heel-539541): The shadow darkens the crop but does not separate skin and leather in the full foot. No variant adopted; retain 452. After two D hypotheses without improvement in the full foot, return to A: distinguish the leather reflection on its broad face from the narrow stitch highlight without redrawing the outline.
+
+[14 Dec., 00:00 Madrid session](../pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#face-reflection-separate-from-strap-a-stitching-542544): The linear sheen is reduced, but the new highlights read as soft patches rather than worn leather in the full foot. Retain 452. Next: try a few compression wrinkles one at a time with staggered ends, rather than adding more light patches.

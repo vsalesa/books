@@ -1,12 +1,12 @@
 # Strap A · Edge and material review checklist
 
-**Status: OPEN · 1/7 checks verified.** Active after comparisons 521–523 from the 20:00 Madrid session. Completing a trial does not approve the strap. [Back to the board](../../../../../../TABLERO_DE_PROGRESO.md).
+**Status: OPEN · 1/7 checks verified.** Active after comparisons 542–544 from the 00:00 Madrid session. Completing a trial does not approve the strap. [Back to the board](../../../../../../TABLERO_DE_PROGRESO.md).
 
 - [x] **Instep coverage, no regression** · **Verified**. The outline of base 452 is preserved; the script checks that skin and sole remain outside the modified area. [Comparison](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_COSTURAS_POR_CANTO_COTEJO.jpg).
 - [ ] **Toe-facing edge: thread origin and path** · **Candidate not accepted**. After row 470, holes 473 and thread arc 474 were tried; the arc is barely visible at the scale of the foot. [Evidence](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_ANCLAJES_HILO_COTEJO.jpg).
 - [ ] **Outer edge: visible segments and disappearance around the turn** · **Candidate not accepted**. Trial 471 disappears when reduced. Distinguish the stitching from the edge highlight; do not fill in hidden segments.
 - [ ] **Frayed fibers near the contact point** · **Candidate not accepted**. Trial 475 does not make the contact read more clearly. Leave the check open and do not strengthen the thread before correcting the leather's tonal masses.
-- [ ] **Leather: broad gradient, broken highlight and wear** · **Candidates not accepted**. Trials 500–502 do not match at delivery scale. Keep 452. [Comparison details](#roughness-at-two-scales-500502).
+- [ ] **Leather: broad gradient, broken highlight and wear** · **Candidates not accepted**. Trials 542–544 do not recover worn leather at foot scale. Keep 452. [Comparison details](#face-reflection-separate-from-strap-a-stitching-542544).
 - [ ] **Leather–sole junction without a double edge or gap** · **Pending**. Compare the cross-section and contact shadow with the fibers turned off on the control.
 - [ ] **Overall readability at delivery scale** · **Pending**. Materials and stitching must read together, without touching C or advancing a trial that only works enlarged.
 
@@ -79,3 +79,21 @@ The interrupted thread now follows the edge in the crop and is visible in the fu
 - [ ] **523:** longer bridges merge into a dark line. L5c (0.59 nominal); leave L2g (0.45 nominal) open without new scoring.
 
 The two stitch studies leave the attachment unresolved. Rotate to the big toe: test variable graphite grain on the existing shadow without altering shape or nail. No effective weights assigned. Scores and master unchanged.
+
+## Face reflection separate from strap A stitching 542–544
+
+14 Dec., 00:00 Madrid session. The reference shows uneven highlights on the leather face and smaller, localized stitch highlights. The control's horizontal sheen was first reduced; then separate wear masses were tried inside the face. Stitching, edges, arch opening, sole and skin were held fixed.
+
+[Face reflection separate from strap A stitching 542–544](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_REFLEJO_CARA_COTEJO.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/scripts/estudio_a_reflejo_cara.py).
+
+- [x] **Verified:** 1,087, 1,485 and 1,521 pixels change, all inside the interior mask.
+- [ ] **542, rejected:** the stripe is attenuated but leaves an even smoother face.
+- [ ] **543, rejected:** the islands show in the crop without recovering the material at full-foot scale.
+- [ ] **544, rejected:** grain breaks up the highlights slightly, but they still read as vertical patches.
+- [ ] **Open:** observe where the leather folds and try interrupted compression creases with light and shadow faces. Keep the thread fixed.
+
+Rubric v2: M3b (0.80 nominal), reflection size and sharpness; M4a (0.50), wear corresponding to use; L2d (0.67) checks the turn without penalizing the same patch twice. No effective weight calculated or score changed. Pinned FTS5 packet, aligned crop, diagnostic 50% overlay and full foot; no QMD.
+
+Prepare the pie-correas group in an empty external directory, pinned to b6cfc5e62bd9279f20a9b1cb9e1ee8454ca936f3.
+
+    python /path/to/estudio_a_reflejo_cara.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png

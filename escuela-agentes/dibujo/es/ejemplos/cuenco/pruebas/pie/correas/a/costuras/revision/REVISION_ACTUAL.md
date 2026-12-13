@@ -1,12 +1,12 @@
 # Correa A · Lista de la revisión de cantos y material
 
-**Estado: ABIERTA · 1/7 comprobaciones verificadas.** Activa tras los cotejos 521–523 de la tanda de las 20:00 Madrid. Que una prueba termine no aprueba la correa. [Volver al tablero](../../../../../../TABLERO_DE_PROGRESO.md).
+**Estado: ABIERTA · 1/7 comprobaciones verificadas.** Activa tras los cotejos 542–544 de la tanda de las 00:00 Madrid. Que una prueba termine no aprueba la correa. [Volver al tablero](../../../../../../TABLERO_DE_PROGRESO.md).
 
 - [x] **Cobertura del empeine, sin regresión** · **Verificada**. El contorno de la base 452 se mantiene; el script comprueba que la piel y la suela quedan fuera de la zona modificada. [Cotejo](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_COSTURAS_POR_CANTO_COTEJO.jpg).
 - [ ] **Canto hacia los dedos: raíz y paso del hilo** · **Candidato no aceptado**. Después de la hilera 470, se probaron perforaciones 473 y arco de hilo 474; el arco apenas se distingue a tamaño del pie. [Evidencia](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_ANCLAJES_HILO_COTEJO.jpg).
 - [ ] **Canto exterior: tramos visibles y pérdida en el giro** · **Candidato no aceptado**. La 471 se pierde al reducir. Distinguir el cosido del brillo del canto; no rellenar los tramos ocultos.
 - [ ] **Hebras deshilachadas junto al apoyo** · **Candidato no aceptado**. La 475 no mejora la lectura del apoyo. Mantener abierto y no intensificar el hilo antes de corregir las masas del cuero.
-- [ ] **Cuero: degradado ancho, brillo roto y desgaste** · **Candidatos no aceptados**. Las 500–502 no corresponden a escala de entrega. Conservar 452. [Detalle del cotejo](#aspereza-en-dos-escalas-500502).
+- [ ] **Cuero: degradado ancho, brillo roto y desgaste** · **Candidatos no aceptados**. Las 542–544 no recuperan el cuero gastado a escala del pie. Conservar 452. [Detalle del cotejo](#reflejo-de-cara-separado-del-cosido-a-542544).
 - [ ] **Unión cuero/suela sin borde doble ni hueco** · **Pendiente**. Comparar sección y sombra de contacto con las hebras apagadas sobre el control.
 - [ ] **Lectura conjunta a tamaño de entrega** · **Pendiente**. Los materiales y costuras deben ser legibles juntos, sin tocar C ni promover una prueba que solo funciona al ampliar.
 
@@ -79,3 +79,21 @@ El hilo discontinuo ya sigue el canto en el recorte y se distingue en el pie ent
 - [ ] **523:** al alargar los puentes se funden en una línea oscura. L5c (0,59 nominal); L2g (0,45 nominal) sigue abierto, sin nota nueva.
 
 Las dos tandas del cosido dejan pendiente su anclaje. Rotar al dedo gordo: probar grano variable de grafito en la sombra existente sin cambiar forma ni uña. Sin pesos efectivos asignados. No cambian notas ni máster.
+
+## Reflejo de cara separado del cosido A 542–544
+
+14 dic., tanda 00:00 Madrid. La referencia muestra claros irregulares en la cara del cuero y acentos más puntuales en el cosido. Se redujo primero el brillo horizontal del control; después se ensayaron masas de roce separadas dentro de la cara. La costura, los cantos, la abertura del arco, la suela y la piel quedaron fijos.
+
+[Reflejo de cara separado del cosido A 542–544](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_REFLEJO_CARA_COTEJO.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/scripts/estudio_a_reflejo_cara.py).
+
+- [x] **Verificado:** cambian 1.087, 1.485 y 1.521 píxeles, todos dentro de la máscara interior.
+- [ ] **542, descartado:** la raya se atenúa, pero deja una cara aún más lisa.
+- [ ] **543, descartado:** las islas se distinguen en el recorte, sin recuperar el carácter del material en el conjunto.
+- [ ] **544, descartado:** el granulado rompe un poco los claros, pero siguen leyendo como manchas verticales.
+- [ ] **Pendiente:** observar dónde se dobla el cuero y probar pliegues de compresión discontinuos con cara clara y cara en sombra. Mantener el hilo fijo.
+
+Rúbrica v2: M3b (0,80 nominal), tamaño y nitidez del reflejo; M4a (0,50), correspondencia del desgaste con el uso; L2d (0,67) verifica el giro, sin volver a penalizar la misma mancha. Sin cálculo del peso efectivo; no cambia ninguna nota. Paquete FTS5 fijado, recorte anclado, superposición diagnóstica al 50 % y pie entero; sin QMD.
+
+Preparar el grupo pie-correas en un directorio externo vacío, fijando b6cfc5e62bd9279f20a9b1cb9e1ee8454ca936f3.
+
+    python /path/to/estudio_a_reflejo_cara.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
