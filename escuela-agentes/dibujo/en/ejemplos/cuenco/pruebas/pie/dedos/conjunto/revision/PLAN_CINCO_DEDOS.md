@@ -97,3 +97,17 @@ Paragraph-level FTS5 retrieved the warning about treating the bright rim as impr
 - [ ] **Next:** study the shape of the valley and the reflected light separating the two toes without repeating an overall shadow adjustment.
 
 Effective weights not set. Keep 452; no variant integrated.
+
+## F4/F5 valley and bounce light 488–490
+
+**13 Dec., 13:30 Madrid session.** [50% original overlay, control and full foot](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/f4-f5-solape/imagenes/PIE_F4_F5_VALLE_REBOTE_COTEJO.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/f4-f5-solape/scripts/estudio_valle_rebote_f4_f5.py). Run `python path/to/estudio_valle_rebote_f4_f5.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png` from the directory prepared with `pie-correas` at `17672e56cb850b0693ae9b520b45fdf829ebf5a8`.
+
+The RAG retrieved the previous outcome and the anatomical position of F5. The pinned plan and visual comparison, not the search, guided the decision: in the reference the valley opens as the skin planes turn in different directions. In 452 the join reads as an almost uniform groove. This trial changes light on the toes rather than adding another shadow to the footbed.
+
+- [x] **Control outside the local area:** zero pixels changed outside the mask. Outer contour, sole and straps unchanged.
+- [ ] **488, clearer valley:** the groove shows in the enlargement but reads as a line rather than a change of plane. L5c (0.59 nominal).
+- [ ] **489, one-sided bounce light:** a local light area appears but does not read as volume at full-foot scale. L2f (0.51 nominal).
+- [ ] **490, softer valley and steeper adjacent falloff:** softer in the crop, without better overlap or grounding in the full foot. L2d (0.67 nominal).
+- [ ] **Next:** after two sessions without an improvement in the whole foot, pause F4/F5 and inspect the front edge of the sole. Distinguish the top face, compressed edge and fibers without reopening A or C.
+
+Effective weights not set. No acceptance or change of score.

@@ -31,7 +31,11 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 13 dic., tanda 13:00 Madrid · 485–487, borde y solape F4/F5 · 12 cotejos nuevos desde el envío 473–475.
+**Último cotejo para el SVG:** 13 dic., tanda 13:30 Madrid · 488–490, valle y rebote F4/F5 · 15 cotejos nuevos desde el envío 473–475.
+
+### Valle y rebote F4/F5 488–490
+
+[Cotejo 488–490](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/f4-f5-solape/imagenes/PIE_F4_F5_VALLE_REBOTE_COTEJO.jpg) · [Revisión focal](pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#valle-y-rebote-f4f5-488490). 488 refuerza el valle; 489 le añade rebote; 490 suaviza el valle y oscurece el giro vecino. Ninguna mejora la lectura en el pie entero. Se conserva 452; notas y máster intactos.
 
 ### Borde y solape F4/F5 485–487
 

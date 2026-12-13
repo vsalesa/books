@@ -97,3 +97,17 @@ La búsqueda FTS5 de párrafos recuperó la advertencia de no dar por bueno el r
 - [ ] **Siguiente:** examinar la forma del valle y el rebote que separa ambos dedos, sin repetir un ajuste global de sombra.
 
 Pesos efectivos sin determinar. Mantener 452; ninguna variante incorporada.
+
+## Valle y rebote F4/F5 488–490
+
+**13 dic., tanda 13:30 Madrid.** [Original encima al 50 %, control y pie entero](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/f4-f5-solape/imagenes/PIE_F4_F5_VALLE_REBOTE_COTEJO.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/f4-f5-solape/scripts/estudio_valle_rebote_f4_f5.py). Ejecutar `python ruta/al/estudio_valle_rebote_f4_f5.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png` desde el directorio preparado con `pie-correas` en `17672e56cb850b0693ae9b520b45fdf829ebf5a8`.
+
+El RAG recuperó el cierre anterior y la posición anatómica de F5. El plan fijado y el cotejo, no la búsqueda, guiaron la decisión: en la referencia el valle se abre mientras los planos de piel giran en sentidos distintos. En 452 la unión se lee como un surco casi uniforme. Se probó luz propia, no otra sombra en la plantilla.
+
+- [x] **Control fuera de la zona local:** cero píxeles cambiados fuera de la máscara. Contorno exterior, suela y correas intactos.
+- [ ] **488, valle más legible:** el surco se marca al ampliar, pero se lee como una línea en vez de un cambio de plano. L5c (0,59 nominal).
+- [ ] **489, rebote por un solo lado:** aparece un claro local que no se lee como volumen a escala del pie. L2f (0,51 nominal).
+- [ ] **490, valle más suave y flanco con mayor caída:** más suave en el recorte, sin corregir el solape ni apoyar mejor el pie completo. L2d (0,67 nominal).
+- [ ] **Siguiente:** después de dos tandas sin mejora en el conjunto, pausar F4/F5 y examinar el canto frontal de la suela: distinguir cara superior, canto comprimido y fibras, sin reabrir A ni C.
+
+Pesos efectivos sin determinar. Sin aceptación ni cambio de nota.

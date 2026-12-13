@@ -31,7 +31,11 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 13 Dec., 13:00 Madrid session · 485–487, F4/F5 edge and overlap · 12 new comparisons since submission 473–475.
+**Latest comparison for the SVG:** 13 Dec., 13:30 Madrid session · 488–490, F4/F5 valley and bounce light · 15 new comparisons since submission 473–475.
+
+### F4/F5 valley and bounce light 488–490
+
+[Comparison 488–490](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/f4-f5-solape/imagenes/PIE_F4_F5_VALLE_REBOTE_COTEJO.jpg) · [Focused review](pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#f4f5-valley-and-bounce-light-488490). 488 deepens the valley; 489 adds bounce light; 490 softens the valley and darkens the adjacent turn. None improves the full-foot read. Keep 452; scores and master unchanged.
 
 ### F4/F5 edge and overlap 485–487
 
