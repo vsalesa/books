@@ -1,12 +1,12 @@
 # Strap A · Edge and material review checklist
 
-**Status: OPEN · 1/7 checks verified.** Active after comparisons 542–544 from the 00:00 Madrid session. Completing a trial does not approve the strap. [Back to the board](../../../../../../TABLERO_DE_PROGRESO.md).
+**Status: OPEN · 1/7 checks verified.** Last A session 00:30 Madrid, 545–547; remains pending. [Back to the board](../../../../../../TABLERO_DE_PROGRESO.md).
 
 - [x] **Instep coverage, no regression** · **Verified**. The outline of base 452 is preserved; the script checks that skin and sole remain outside the modified area. [Comparison](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_COSTURAS_POR_CANTO_COTEJO.jpg).
 - [ ] **Toe-facing edge: thread origin and path** · **Candidate not accepted**. After row 470, holes 473 and thread arc 474 were tried; the arc is barely visible at the scale of the foot. [Evidence](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_ANCLAJES_HILO_COTEJO.jpg).
 - [ ] **Outer edge: visible segments and disappearance around the turn** · **Candidate not accepted**. Trial 471 disappears when reduced. Distinguish the stitching from the edge highlight; do not fill in hidden segments.
 - [ ] **Frayed fibers near the contact point** · **Candidate not accepted**. Trial 475 does not make the contact read more clearly. Leave the check open and do not strengthen the thread before correcting the leather's tonal masses.
-- [ ] **Leather: broad gradient, broken highlight and wear** · **Candidates not accepted**. Trials 542–544 do not recover worn leather at foot scale. Keep 452. [Comparison details](#face-reflection-separate-from-strap-a-stitching-542544).
+- [ ] **Leather: broad gradient, broken highlight and wear** · **Candidates not accepted**. The reference has irregular relief integrated across the entire face. The short marks look detached in the crop and still read as scratches on a smooth face in the full foot. Keep 452 and rotate to F3 contact with the sandal held fixed. [Details](#strap-a-compression-creases-545547).
 - [ ] **Leather–sole junction without a double edge or gap** · **Pending**. Compare the cross-section and contact shadow with the fibers turned off on the control.
 - [ ] **Overall readability at delivery scale** · **Pending**. Materials and stitching must read together, without touching C or advancing a trial that only works enlarged.
 
@@ -97,3 +97,21 @@ Rubric v2: M3b (0.80 nominal), reflection size and sharpness; M4a (0.50), wear c
 Prepare the pie-correas group in an empty external directory, pinned to b6cfc5e62bd9279f20a9b1cb9e1ee8454ca936f3.
 
     python /path/to/estudio_a_reflejo_cara.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
+
+## Strap A compression creases 545–547
+
+The reference has irregular relief integrated across the entire face. The short marks look detached in the crop and still read as scratches on a smooth face in the full foot. Keep 452 and rotate to F3 contact with the sandal held fixed.
+
+[Strap A compression creases 545–547](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_PLIEGUES_COMPRESION_COTEJO.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/scripts/estudio_a_pliegues_compresion.py).
+
+- [x] **Verified:** 87, 166 and 252 pixels changed within the inner mask; edges and stitching untouched.
+- [ ] **545, rejected:** the short mark does not convey volume at smaller scale.
+- [ ] **546, rejected:** two light-and-shadow paths read as isolated grooves.
+- [ ] **547, rejected:** soft ends fail to integrate the leather grain.
+- [ ] **Pending:** leave A open; on return, test how relief follows the plane before drawing isolated marks.
+
+Rubric v2: L2g (0.45 nominal), coherent micro-relief lighting and shadow; M4a (0.50), wear consistent with use; L2d (0.67) as a turn check without double penalty. Effective weights not calculated; no changes to scores or master. Highlight/stitch diagnosis was assisted; crease placement was tested without additional input.
+
+Prepare the pie-correas group in an empty external directory, pinning `f232a8158a94795b9b99c93a9923d68175f96d36`.
+
+    python /path/to/estudio_a_pliegues_compresion.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png

@@ -1,12 +1,12 @@
 # Correa A · Lista de la revisión de cantos y material
 
-**Estado: ABIERTA · 1/7 comprobaciones verificadas.** Activa tras los cotejos 542–544 de la tanda de las 00:00 Madrid. Que una prueba termine no aprueba la correa. [Volver al tablero](../../../../../../TABLERO_DE_PROGRESO.md).
+**Estado: ABIERTA · 1/7 comprobaciones verificadas.** Última tanda A 00:30 Madrid, 545–547; queda pendiente. [Volver al tablero](../../../../../../TABLERO_DE_PROGRESO.md).
 
 - [x] **Cobertura del empeine, sin regresión** · **Verificada**. El contorno de la base 452 se mantiene; el script comprueba que la piel y la suela quedan fuera de la zona modificada. [Cotejo](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_COSTURAS_POR_CANTO_COTEJO.jpg).
 - [ ] **Canto hacia los dedos: raíz y paso del hilo** · **Candidato no aceptado**. Después de la hilera 470, se probaron perforaciones 473 y arco de hilo 474; el arco apenas se distingue a tamaño del pie. [Evidencia](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_ANCLAJES_HILO_COTEJO.jpg).
 - [ ] **Canto exterior: tramos visibles y pérdida en el giro** · **Candidato no aceptado**. La 471 se pierde al reducir. Distinguir el cosido del brillo del canto; no rellenar los tramos ocultos.
 - [ ] **Hebras deshilachadas junto al apoyo** · **Candidato no aceptado**. La 475 no mejora la lectura del apoyo. Mantener abierto y no intensificar el hilo antes de corregir las masas del cuero.
-- [ ] **Cuero: degradado ancho, brillo roto y desgaste** · **Candidatos no aceptados**. Las 542–544 no recuperan el cuero gastado a escala del pie. Conservar 452. [Detalle del cotejo](#reflejo-de-cara-separado-del-cosido-a-542544).
+- [ ] **Cuero: degradado ancho, brillo roto y desgaste** · **Candidatos no aceptados**. En el original hay relieve irregular integrado en toda la cara. Las marcas cortas se ven separadas al ampliar y en el pie entero siguen leyendo como rayas sobre una cara lisa. Se conserva 452; se rota al apoyo de F3 con la sandalia fija. [Detalle](#pliegues-de-compresión-a-545547).
 - [ ] **Unión cuero/suela sin borde doble ni hueco** · **Pendiente**. Comparar sección y sombra de contacto con las hebras apagadas sobre el control.
 - [ ] **Lectura conjunta a tamaño de entrega** · **Pendiente**. Los materiales y costuras deben ser legibles juntos, sin tocar C ni promover una prueba que solo funciona al ampliar.
 
@@ -97,3 +97,21 @@ Rúbrica v2: M3b (0,80 nominal), tamaño y nitidez del reflejo; M4a (0,50), corr
 Preparar el grupo pie-correas en un directorio externo vacío, fijando b6cfc5e62bd9279f20a9b1cb9e1ee8454ca936f3.
 
     python /path/to/estudio_a_reflejo_cara.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
+
+## Pliegues de compresión A 545–547
+
+En el original hay relieve irregular integrado en toda la cara. Las marcas cortas se ven separadas al ampliar y en el pie entero siguen leyendo como rayas sobre una cara lisa. Se conserva 452; se rota al apoyo de F3 con la sandalia fija.
+
+[Pliegues de compresión A 545–547](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_PLIEGUES_COMPRESION_COTEJO.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/scripts/estudio_a_pliegues_compresion.py).
+
+- [x] **Verificado:** 87, 166 y 252 píxeles cambian dentro de la máscara interior; bordes y costuras intactos.
+- [ ] **545, descartado:** la marca corta no da volumen al reducir.
+- [ ] **546, descartado:** dos recorridos con luz y sombra se leen como surcos aislados.
+- [ ] **547, descartado:** los remates suaves no integran el grano del cuero.
+- [ ] **Pendiente:** dejar A abierta; al retomarla, probar cómo enlaza el relieve con el plano antes de dibujar marcas sueltas.
+
+Rúbrica v2: L2g (0,45 nominal), coherencia de luz y sombra de microrelieve; M4a (0,50), desgaste según uso; L2d (0,67) como control de giro sin doble penalización. Pesos efectivos no calculados; sin cambios de nota ni máster. Diagnóstico de brillos/cosido asistido; ubicación de los pliegues probada sin indicación adicional.
+
+Preparar el grupo pie-correas en un directorio externo vacío, fijando `f232a8158a94795b9b99c93a9923d68175f96d36`.
+
+    python /path/to/estudio_a_pliegues_compresion.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png

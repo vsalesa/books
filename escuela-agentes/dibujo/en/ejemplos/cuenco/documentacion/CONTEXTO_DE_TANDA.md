@@ -1,6 +1,6 @@
 # Bowl · What goes into the session context
 
-**Updated: 14 December 2026, 00:00 Madrid.** Packet: broad face of A, control 452, anchored reference and rubric M3b/M4a/L2d. Edges, stitching and form held fixed. All other areas retain their open items.
+**Updated: 14 December 2026, 00:30 Madrid.** A session closed without adopting a variant. Next focus: contact shadow beneath F3; consult the five-toe plan, reference, 452 and contact rubric.
 
 | Source | What enters and why | What stays out and when it would help |
 | --- | --- | --- |
@@ -64,3 +64,6 @@ The 12:00 session verified the foot controls and the F2/F3 contact zone; straps 
 [13 Dec., 23:30 Madrid session](../pruebas/pie/correas/conjunto/revision/CONTROL_CORREAS.md#boundary-between-d-and-the-heel-539541): The shadow darkens the crop but does not separate skin and leather in the full foot. No variant adopted; retain 452. After two D hypotheses without improvement in the full foot, return to A: distinguish the leather reflection on its broad face from the narrow stitch highlight without redrawing the outline.
 
 [14 Dec., 00:00 Madrid session](../pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#face-reflection-separate-from-strap-a-stitching-542544): The linear sheen is reduced, but the new highlights read as soft patches rather than worn leather in the full foot. Retain 452. Next: try a few compression wrinkles one at a time with staggered ends, rather than adding more light patches.
+
+
+00:30 Madrid: [Strap A compression creases 545–547](../pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#strap-a-compression-creases-545547). Pinned FTS5, anchored crop, diagnostic 50% overlay and full foot; QMD was not needed. The reference has irregular relief integrated across the entire face. The short marks look detached in the crop and still read as scratches on a smooth face in the full foot. Keep 452 and rotate to F3 contact with the sandal held fixed.

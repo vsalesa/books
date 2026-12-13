@@ -31,7 +31,11 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda 00:00 Madrid · Reflejo de cara separado del cosido A 542–544 · 51 cotejos nuevos desde el envío 491–493.
+**Último cotejo para el SVG:** 14 dic., tanda 00:30 Madrid · Pliegues de compresión A 545–547 · 54 cotejos nuevos desde el envío 491–493.
+
+### Pliegues de compresión A 545–547
+
+[Pliegues de compresión A 545–547](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_PLIEGUES_COMPRESION_COTEJO.jpg) · [545–547](pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#pliegues-de-compresión-a-545547). En el original hay relieve irregular integrado en toda la cara. Las marcas cortas se ven separadas al ampliar y en el pie entero siguen leyendo como rayas sobre una cara lisa. Se conserva 452; se rota al apoyo de F3 con la sandalia fija.
 
 ### Reflejo de cara separado del cosido A 542–544
 

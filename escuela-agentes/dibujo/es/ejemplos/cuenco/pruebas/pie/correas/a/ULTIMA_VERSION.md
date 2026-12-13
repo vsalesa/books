@@ -1,10 +1,10 @@
 # Correa A · Última versión de estudio
 
-**14 dic., tanda 00:00 Madrid.** **542–544.** Se reduce el brillo lineal, pero los nuevos claros se leen como manchas blandas y no como cuero gastado en el pie entero. Se conserva 452.
+**14 dic., tanda 00:30 Madrid.** **545–547.** En el original hay relieve irregular integrado en toda la cara. Las marcas cortas se ven separadas al ampliar y en el pie entero siguen leyendo como rayas sobre una cara lisa. Se conserva 452; se rota al apoyo de F3 con la sandalia fija.
 
-[![Reflejo de cara separado del cosido A 542–544](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_REFLEJO_CARA_COTEJO.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_REFLEJO_CARA_COTEJO.jpg)
+[![Pliegues de compresión A 545–547](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_PLIEGUES_COMPRESION_COTEJO.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_PLIEGUES_COMPRESION_COTEJO.jpg)
 
-[Revisión de esta prueba](costuras/revision/REVISION_ACTUAL.md#reflejo-de-cara-separado-del-cosido-a-542544)
+[Revisión de esta prueba](costuras/revision/REVISION_ACTUAL.md#pliegues-de-compresión-a-545547)
 
 **Base que conservo: 452** (centro de la primera fila). Es la base de trabajo, no el acabado. La cobertura del empeine sigue fija. **1 de 7 comprobaciones verificadas**; no se ha modificado el máster.
 

@@ -31,7 +31,11 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., 00:00 Madrid session · Face reflection separate from strap A stitching 542–544 · 51 new comparisons since submission 491–493.
+**Latest comparison for the SVG:** 14 Dec., 00:30 Madrid session · Strap A compression creases 545–547 · 54 new comparisons since sharing 491–493.
+
+### Strap A compression creases 545–547
+
+[Strap A compression creases 545–547](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_PLIEGUES_COMPRESION_COTEJO.jpg) · [545–547](pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#strap-a-compression-creases-545547). The reference has irregular relief integrated across the entire face. The short marks look detached in the crop and still read as scratches on a smooth face in the full foot. Keep 452 and rotate to F3 contact with the sandal held fixed.
 
 ### Face reflection separate from strap A stitching 542–544
 
