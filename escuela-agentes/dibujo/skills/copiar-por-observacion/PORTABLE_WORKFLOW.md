@@ -20,6 +20,8 @@
 | Materiales, color y realismo | [Perfiles por familia](RUBRICA_CORRESPONDENCIA_VISUAL.md#perfiles-por-familia-qué-activar-y-qué-buscar), [realismo](RUBRICA_CORRESPONDENCIA_VISUAL.md#perfil-transversal-de-realismo), [microdetalle y entorno](BUCLE_REVISION_VISUAL.md#microdetalle-verificable-y-referencias-complementarias) | Color local y mezcla, temperatura, acabado, rebote de vecinos, rugosidad y desgaste. Distinguir mancha, relieve y reflejo. Un metal mate puede reflejar colores con bordes difusos. |
 | Probar con otro agente | [Prueba de transferencia](PRUEBA_TRANSFERENCIA.md) | Commit, fuentes, herramientas y límites; sin historial ni activos de prácticas antiguas, salvo prueba declarada asistida. |
 
+Antes de pintar, rellena [uso de la skill y análisis de carencias](PLAN_TECNICAS.md#uso-de-la-skill-y-análisis-de-carencias): regla extraída, descartada o pendiente, prueba y primera brecha que impide avanzar. Al final actualiza el estado con evidencia.
+
 **2 · Pinta y corta los bucles que no aportan.**
 
 1. Sigue el [bucle de revisión](BUCLE_REVISION_VISUAL.md). Una ficha por rasgo: **objeto/parte · fuente/recorte y anclas · fallo · causa observada o hipótesis · capa/ajuste · qué se mantiene fijo · ID y peso nominal/efectivo o pendiente · prueba en recorte y a tamaño final · decisión y siguiente acción**.
@@ -48,6 +50,8 @@
 | Coarse fibres, cordage or frayed edges | [Weave, bundles and frayed edges](MATERIAL_TELA.md#fibra-basta-cordaje-y-bordes-deshilachados--coarse-fibres-cordage-and-frayed-edges) | Test two material hypotheses in face, turn and edge crops. Identify construction before choosing texture. |
 | Mixed materials / colour / realism | [Object-family profiles](RUBRICA_CORRESPONDENCIA_VISUAL.md#perfiles-por-familia-qué-activar-y-qué-buscar), [realism checks](RUBRICA_CORRESPONDENCIA_VISUAL.md#perfil-transversal-de-realismo), [surface and setting checks](BUCLE_REVISION_VISUAL.md#verifiable-micro-detail-and-complementary-references) | Local colour, mixed hues, thermal shift, finish, reflected neighbour colour, surface texture and justified wear. Distinguish soft reflections from patina. Avoid blanket blur or geometry-plus-noise. |
 | Fresh-session handoff | [Transfer prompt and test](PRUEBA_TRANSFERENCIA.md#english) | Pin the package and log agent, tool, references, any external help and missing capabilities. |
+
+Before painting, complete [rule extraction and gap analysis](PLAN_TECNICAS.md#english-rule-extraction-and-gap-analysis). Name the rules used and not used, why, and the first missing dependency. Update their status with evidence at delivery.
 
 **2 · Paint by causal stages and verify.** Record **object/part · source/crop and anchors · flaw/cause · uncertainty · layer/action/settings · frozen variables · owning criterion and weight · crop + output-size gate · evidence · decision/next**. Use the [review loop](BUCLE_REVISION_VISUAL.md#english-summary). Work from **silhouette/placement → shadows/contact → gradient profiles → material/colour → fine detail → whole scene**. If the approved shape is not the problem, freeze it. On a plastic-looking surface, separate face, edge, turn and contact; then paint mid-scale structure before microtexture. Compare both sides of a turn.
 
