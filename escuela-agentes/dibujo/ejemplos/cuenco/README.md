@@ -1,5 +1,7 @@
 # Ejemplo de observación · escena del cuenco
 
+[Guía en español](../../es/ejemplos/README.md#cuenco-del-recorte-al-conjunto) · [English guide](../../en/ejemplos/README.md#bowl-from-the-crop-back-to-the-full-scene)
+
 Caso de estudio opcional. **No es una skill ni una plantilla de composición.** No consultar al pintar otra escena, salvo que haya una decisión concreta en la que este caso sea un ejemplo pertinente. El original de *El pequeño gran vendedor* no se modificó ni se duplicó.
 
 - [Imagen original de referencia](../../../../ndi-mandino-11/ilustraciones/C08_CUENCO_PRUEBA_V1.png) y [recortes comparados](pruebas/composicion/estudio-global/imagenes/MAPA_MICROESCENA_COMPARADO.jpg).

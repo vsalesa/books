@@ -1,5 +1,7 @@
 # Ejemplo de observación · jarra de barro
 
+[Guía en español](../../es/ejemplos/README.md#jarra-luz-lateral-y-unión-del-asa) · [English guide](../../en/ejemplos/README.md#clay-jug-side-lighting-and-handle-joins)
+
 Práctica opcional sobre volumen, material y apoyo. No abre la skill ni acredita una prueba sin ejemplos.
 
 ## Volumen, material y apoyo

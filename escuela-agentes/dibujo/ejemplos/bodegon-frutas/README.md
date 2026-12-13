@@ -1,5 +1,7 @@
 # Bodegón de frutas · primera prueba de transferencia
 
+[Guía en español](../../es/ejemplos/README.md#frutas-forma-apoyo-y-materiales) · [English guide](../../en/ejemplos/README.md#fruit-shape-contact-and-materials)
+
 Estudio original en color: pera verde inclinada en primer plano, manzana roja detrás y limón a la derecha, sobre una tela que entra por abajo. Una luz lateral alta desde la izquierda. No es una copia de una obra ni una prueba ciega; es una práctica asistida por referencias y la skill. No se usó generador de imágenes ni se importaron píxeles de las obras.
 
 ![Bodegón de pera, manzana y limón](BODEGON_ESTUDIO.jpg)

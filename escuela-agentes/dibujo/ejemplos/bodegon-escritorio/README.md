@@ -1,5 +1,7 @@
 # Bodegón de escritorio: prueba de transferencia
 
+[Guía en español](../../es/ejemplos/README.md#escritorio-materiales-distintos-bajo-una-sola-luz) · [English guide](../../en/ejemplos/README.md#desk-different-materials-under-one-light)
+
 ![Libro de cuero, vela apagada y tintero de cerámica](BODEGON_ESCRITORIO.jpg)
 
 Composición original hecha con un script que pinta formas, sombras, capas y marcas sobre un lienzo vacío. No usa el generador ni importa píxeles de las referencias. No es una prueba ciega ni una aprobación de calidad. No incluye objetos del bodegón de frutas.
