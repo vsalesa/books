@@ -21,7 +21,7 @@
 
 [Mapa de recortes comparados](pruebas/composicion/estudio-global/imagenes/MAPA_MICROESCENA_COMPARADO.jpg) · [Plan de despiece completo](documentacion/PLAN_DESPIECE_MINUCIOSO_CUENCO.md)
 
-[Archivo por elemento y subparte](ARCHIVO_PRUEBAS.md) · [Lista global con casillas y estados](CHECKLIST_REVISION.md) · [Lista de la revisión actual: correa A](pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md). Las pruebas nuevas separan scripts, imágenes y revisión en cada subparte. Cada tanda se abre con su lista y la cierra con evidencia por rasgo, sin marcar el total si queda alguno pendiente.
+[Archivo por elemento y subparte](ARCHIVO_PRUEBAS.md) · [Lista global con casillas y estados](CHECKLIST_REVISION.md) · [Lista de la revisión actual: correa A](pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md) · [Última versión de la correa A](pruebas/pie/correas/a/ULTIMA_VERSION.md). Las pruebas nuevas separan scripts, imágenes y revisión en cada subparte. Cada tanda se abre con su lista y la cierra con evidencia por rasgo, sin marcar el total si queda alguno pendiente.
 
 [Guía de carpetas y reproducción](herramientas/README.md). Las dependencias compartidas de scripts se cargan en un directorio de trabajo mediante el manifiesto, no se vuelven a poner en la raíz del repo.
 
@@ -29,7 +29,7 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 13 dic., revisión 10:58–11:00 Madrid · Anclajes del hilo en A · 10 pruebas desde el último comparativo mostrado.
+**Último cotejo para el SVG:** 13 dic., revisión 10:58–11:00 Madrid · Anclajes del hilo en A · 473–475 mostradas a las 11:04; 0 cotejos nuevos desde el envío.
 
 ### 13 dic., revisión 10:58–11:00 Madrid · Unas perforaciones no explican el material
 
