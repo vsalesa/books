@@ -1,6 +1,6 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
-**Actualizado: 13 de diciembre de 2026, 14:00 Madrid.** Esta ficha muestra el paquete de trabajo, no el historial completo ni un medidor de capacidad. Pruebas 476–478 de A y 479–481 de F2/F3 no incorporadas. El control 452 sigue intacto. Usar el plan de los cinco dedos para decidir el apoyo de F2/F3 antes de añadir grano.
+**Actualizado: 13 de diciembre de 2026, 14:30 Madrid.** Esta ficha muestra el paquete de trabajo, no el historial completo ni un medidor de capacidad. Pruebas 476–478 de A y 479–481 de F2/F3 no incorporadas. El control 452 sigue intacto. Usar el plan de los cinco dedos para decidir el apoyo de F2/F3 antes de añadir grano.
 
 | Fuente | Qué entra y por qué | Qué queda fuera y cuándo sería útil |
 | --- | --- | --- |
@@ -24,3 +24,5 @@ Tanda 13:00: FTS5 fijado recuperó antecedentes de F5; se comprobaron el [plan y
 Tanda 13:30: FTS5 recuperó el relevo de F4/F5. [Tres pruebas de valle y rebote](../pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#valle-y-rebote-f4f5-488490) sin mejora en el pie completo. Mantener 452 y rotar al canto frontal de la suela.
 
 Tanda 14:00: [canto frontal](../pruebas/pie/suela/canto-y-capas/revision/REVISION_CANTO_FRONTAL.md#espesor-y-fibras-491493). Tres pruebas sin mejora a escala del pie. La costura sigue dominando; siguiente, variar su brillo por tramos sin cambiar su recorrido.
+
+Tanda 14:30: [pespunte](../pruebas/pie/suela/canto-y-capas/revision/REVISION_CANTO_FRONTAL.md#brillo-del-pespunte-494496). Tres pruebas sin mejora en el pie entero; conservar 452 y rotar a la cara del cuero de A. La costura de la suela queda pendiente.

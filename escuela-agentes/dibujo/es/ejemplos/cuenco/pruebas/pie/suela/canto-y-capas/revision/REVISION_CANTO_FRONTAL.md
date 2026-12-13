@@ -13,3 +13,17 @@ El RAG recuperó dos ensayos anteriores, donde el mismo brillo recorría todo el
 - [ ] **Siguiente:** probar primero dos interrupciones bien ancladas en el brillo de la costura, alternando raíz y punto visible. Mantener el número de puntadas y no añadir más fibras hasta que el relieve se lea a tamaño del pie.
 
 Pesos efectivos sin determinar. Conservar 452; notas, máster y correas sin cambios.
+
+## Brillo del pespunte 494–496
+
+**13 dic., tanda 14:30 Madrid.** [Original encima al 50 %, control y pie entero](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/canto-y-capas/imagenes/PIE_SUELA_PESPUNTE_TRAMOS_COTEJO.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/canto-y-capas/scripts/estudio_pespunte_por_tramos.py). Ejecutar `python ruta/al/estudio_pespunte_por_tramos.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png` desde el directorio preparado con `pie-correas` en `984a9a9dcdd9f83bd09dfdc5eacd1120f2a1b92e`.
+
+El RAG devolvió la prueba pendiente y la ficha vigente. El original y el control muestran que el hilo no es el único problema: hay una línea clara continua en el cuero que conecta las puntadas. En esta tanda se protegen el perfil y las coordenadas del cosido. Se atenúa solo el brillo en dos tramos sin superponer material de referencia.
+
+- [x] **Zonas protegidas:** ninguna diferencia fuera de la máscara. Dedos, correas y perfil exterior conservados.
+- [ ] **494, reducción de picos:** bajan algunos claros, pero la línea bajo las puntadas sigue uniendo todo el frente. L5c (0,59 nominal).
+- [ ] **495, claros alternos y raíces:** la diferencia se pierde al reducir; el hilo no adquiere espesor convincente. L2g (0,45 nominal).
+- [ ] **496, reducir hilo y línea vecina en los mismos tramos:** cambio más visible en el recorte, insuficiente en el conjunto. M2d (0,80 nominal), sin doble penalización con L5c.
+- [ ] **Siguiente:** después de dos tandas sin mejora en el conjunto, dejar abierto el canto y volver al cuero de A en una sola zona. No cambiar el recorrido ni reabrir C.
+
+Pesos efectivos sin determinar. Conservar 452; notas y máster sin cambios. El cotejo 491–493 fue compartido a las 14:06 Madrid, por petición de estado.

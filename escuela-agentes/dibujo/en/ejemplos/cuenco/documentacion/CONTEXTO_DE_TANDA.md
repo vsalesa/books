@@ -1,6 +1,6 @@
 # Bowl · What goes into the session context
 
-**Updated: 13 December 2026, 14:00 Madrid.** This sheet shows the working packet, not the complete history or a capacity meter. A studies 476–478 and F2/F3 studies 479–481 were not incorporated. Control 452 remains intact. Use the five-toe plan to resolve F2/F3 contact before adding grain.
+**Updated: 13 December 2026, 14:30 Madrid.** This sheet shows the working packet, not the complete history or a capacity meter. A studies 476–478 and F2/F3 studies 479–481 were not incorporated. Control 452 remains intact. Use the five-toe plan to resolve F2/F3 contact before adding grain.
 
 | Source | What enters and why | What stays out and when it would help |
 | --- | --- | --- |
@@ -24,3 +24,5 @@ The 12:00 session verified the foot controls and the F2/F3 contact zone; straps 
 13:30 session: FTS5 retrieved the F4/F5 handoff. [Three valley and bounce-light trials](../pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#f4f5-valley-and-bounce-light-488490) show no gain in the full foot. Keep 452 and rotate to the front edge of the sole.
 
 14:00 session: [front edge of the sole](../pruebas/pie/suela/canto-y-capas/revision/REVISION_CANTO_FRONTAL.md#thickness-and-fibers-491493). Three trials yield no improvement at full-foot scale. Stitching still dominates; next, vary highlights by section without changing its path.
+
+14:30 session: [stitch highlights](../pruebas/pie/suela/canto-y-capas/revision/REVISION_CANTO_FRONTAL.md#stitch-highlights-494496). Three trials did not improve the full foot; keep 452 and rotate to A’s leather face. The sole stitching remains pending.

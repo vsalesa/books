@@ -31,7 +31,11 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 13 Dec., 14:00 Madrid session · 491–493, front edge of the sole · 18 new comparisons since submission 473–475.
+**Latest comparison for the SVG:** 13 Dec., 14:30 Madrid session · 494–496, stitch highlights · 3 new comparisons since submission 491–493.
+
+### Stitch highlights 494–496
+
+[Comparison 494–496](../../../common/ejemplos/cuenco/pruebas/pie/suela/canto-y-capas/imagenes/PIE_SUELA_PESPUNTE_TRAMOS_COTEJO.jpg) · [Focused review](pruebas/pie/suela/canto-y-capas/revision/REVISION_CANTO_FRONTAL.md#stitch-highlights-494496). Highlights were reduced in two sections without redrawing the seam. The break is hinted at in the crop, but the full foot still shows regular trim. Control 452 unchanged.
 
 ### Thickness and fibers 491–493
 

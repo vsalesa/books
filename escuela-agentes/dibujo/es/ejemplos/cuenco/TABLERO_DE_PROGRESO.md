@@ -31,7 +31,11 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 13 dic., tanda 14:00 Madrid · 491–493, canto frontal de la suela · 18 cotejos nuevos desde el envío 473–475.
+**Último cotejo para el SVG:** 13 dic., tanda 14:30 Madrid · 494–496, brillo del pespunte · 3 cotejos nuevos desde el envío 491–493.
+
+### Brillo del pespunte 494–496
+
+[Cotejo 494–496](../../../common/ejemplos/cuenco/pruebas/pie/suela/canto-y-capas/imagenes/PIE_SUELA_PESPUNTE_TRAMOS_COTEJO.jpg) · [Revisión focal](pruebas/pie/suela/canto-y-capas/revision/REVISION_CANTO_FRONTAL.md#brillo-del-pespunte-494496). Se redujo el brillo en dos tramos sin cambiar el dibujo de la costura. La división se insinúa en el recorte, pero el pie entero aún muestra un ribete regular. Control 452 intacto.
 
 ### Espesor y fibras 491–493
 
