@@ -43,6 +43,6 @@ Resultado: reconoció dos entradas y marcó ambas `skipped`; cero extracciones. 
 
 ### Prueba M2a: lomo delantero de la manta
 
-[Comparativa original / A / B con reducción de microdetalle](MANTA_M2A_MASAS_COMPARATIVA.jpg) · [Código](prueba_masas_m2a.py).
+[Comparativa original / A / B con reducción de microdetalle](pruebas/manta/MANTA_M2A_MASAS_COMPARATIVA.jpg) · [Código](pruebas/composicion/prueba_masas_m2a.py).
 
 B añade una masa tonal curvada y corta en la capa de tela; no modifica el grano, el alfa, el perímetro, el resto del dibujo ni el contraste global. En la ventana de medida, los percentiles de luminancia P10/P50/P90 pasan de 131,0/166,5/194,0 a 128,2/161,3/192,9. Se mantiene la cresta clara y mejora la distinción local del valle, pero la caída es demasiado uniforme en relación con el original, incluso al reducir el detalle. **Se conserva como ensayo, M2a sigue en 2/4.** La comprobación en una segunda tela queda pendiente antes de promover la técnica.

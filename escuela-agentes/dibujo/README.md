@@ -15,3 +15,5 @@ Para herramientas, ajustes, color y revisión de calidad, usar la [guía técnic
 **Criterio para consolidar una micro-skill:** repetir un acierto en otro material y encuadre, comprobarlo visualmente y documentar con qué ayuda se logró. No llamar «aprendido» a lo que solo salió una vez o requirió la plantilla del ejercicio. Si falla al retirarla, reinstaurar únicamente esa ayuda y probar de nuevo.
 
 [Archivo de ejemplos](ejemplos/README.md).
+
+[Norma de organización del repositorio de dibujo](AGENTS.md): cada prueba se guarda en la subcarpeta del elemento, no junto al tablero.

@@ -8,4 +8,4 @@
 
 **Regla de trabajo:** si un objeto tapa un pliegue, reconstruir primero el eje en ambos lados del cruce. Una luz junto a la cuerda no basta: comprobar que la cresta reaparece del otro lado en una dirección y con un ancho coherentes.
   
-Regenerar con la base del montaje fijada en `30e1717b7d28f7c264270852b6bb8d246e3332ad` y la capa `MANTA_PLIEGUES_CENTRO_CAPA.png` de `10019f1ddeffc6dcff62c0f2eb09dff6bd9cb261`: `python estudio_pliegue_bajo_cuerda.py base.ora --prior manta-previa.png --reference original.png --out prueba`.
+Regenerar con la base del montaje fijada en `30e1717b7d28f7c264270852b6bb8d246e3332ad` y la capa `MANTA_PLIEGUES_CENTRO_CAPA.png` de `10019f1ddeffc6dcff62c0f2eb09dff6bd9cb261`: `python pruebas/manta/estudio_pliegue_bajo_cuerda.py base.ora --prior manta-previa.png --reference original.png --out prueba`.

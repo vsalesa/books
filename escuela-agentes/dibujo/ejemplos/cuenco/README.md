@@ -8,4 +8,6 @@ Caso de estudio opcional. **No es una skill ni una plantilla de composición.** 
 - [Montaje de 18 capas](CUENCO_MONTAJE_ESTUDIO.ora) y [versión sepia](CUENCO_MONTAJE_SEPIA.ora). El resto de imágenes, capas y scripts de esta carpeta son ensayos; Git conserva las versiones anteriores.
 - [Pruebas históricas de editor de C08](../../../../ndi-mandino-11/video/reels/pruebas/c08-cuenco/README.md), archivo asociado al vídeo. Esta ruta no forma parte del flujo principal de dibujo.
 
+[Archivo de pruebas por elemento](ARCHIVO_PRUEBAS.md). Las pruebas históricas se agrupan bajo pruebas/; el tablero es el punto de entrada y mantiene enlaces directos.
+
 La [skill general](../../skills/copiar-por-observacion/SKILL.md) funciona sin este material.

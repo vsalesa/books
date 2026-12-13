@@ -6,9 +6,9 @@ Estas recetas, imágenes y medidas pertenecen a una escena concreta. Los enlaces
 
 ## Ejercicio 02 · Rehacer una lámina completa a partir de una referencia
 
-[Referencia generada](../../../../ndi-mandino-11/ilustraciones/C08_CUENCO_PRUEBA_V1.png) · [Dibujo de estudio](ESCUELA_DIBUJO_CUENCO_COMPLETO.jpg) · [original de ocho capas](ESCUELA_DIBUJO_CUENCO_COMPLETO.ora) · [fuente](estudio_lamina_cuenco.py).
+[Referencia generada](../../../../ndi-mandino-11/ilustraciones/C08_CUENCO_PRUEBA_V1.png) · [Dibujo de estudio](pruebas/cuenco/ESCUELA_DIBUJO_CUENCO_COMPLETO.jpg) · [original de ocho capas](ESCUELA_DIBUJO_CUENCO_COMPLETO.ora) · [fuente](pruebas/cuenco/estudio_lamina_cuenco.py).
 
-Recreación por observación y dibujo por código, sin calcar, importar, transformar ni reutilizar píxeles de la referencia. Repite el encuadre horizontal y todos los elementos: cuenco volcado, cordel que rodea su pie, dos piedras, manta y flecos, suelo y sandalia de Elian. Regeneración: `python estudio_lamina_cuenco.py` con Python, Pillow y NumPy. Sin generador, sin Actions.
+Recreación por observación y dibujo por código, sin calcar, importar, transformar ni reutilizar píxeles de la referencia. Repite el encuadre horizontal y todos los elementos: cuenco volcado, cordel que rodea su pie, dos piedras, manta y flecos, suelo y sandalia de Elian. Regeneración: `python pruebas/cuenco/estudio_lamina_cuenco.py` con Python, Pillow y NumPy. Sin generador, sin Actions.
 
 **Aprendizaje:** con varios objetos juntos, una sombra uniforme no basta. Piedra, cuenco y suela necesitan sombras estrechas donde de verdad se apoyan; la cuerda necesita la suya siguiendo todo el recorrido. Separar las texturas antes de unificar el contraste evita que piel, madera y lana parezcan lo mismo.
 
@@ -20,19 +20,19 @@ Víctor detectó deformación en el pie, poca definición, proporciones relativa
 
 ### 02a · Pie y sandalia, sin cordel ni montaje
 
-[Estudio aislado](PIE_SANDALIA_ESTUDIO.jpg) · [capa transparente posicionada respecto al encuadre 1320 × 646](PIE_CAPA_1320x646.png) · [fuente](estudio_pie.py). La vista aislada se amplía para juzgar definición; la capa conserva las proporciones para una futura composición, con ancho útil de aproximadamente un tercio del cuadro, similar a la referencia. Ejecutar `python estudio_pie.py` con Pillow y NumPy.
+[Estudio aislado](pruebas/pie/correas/PIE_SANDALIA_ESTUDIO.jpg) · [capa transparente posicionada respecto al encuadre 1320 × 646](PIE_CAPA_1320x646.png) · [fuente](estudio_pie.py). La vista aislada se amplía para juzgar definición; la capa conserva las proporciones para una futura composición, con ancho útil de aproximadamente un tercio del cuadro, similar a la referencia. Ejecutar `python estudio_pie.py` con Pillow y NumPy.
 
 **Aprendizaje de esta pasada:** los dedos pierden naturalidad cuando se dibujan como cinco círculos aislados. Deben salir de un mismo empeine, tener anchos distintos y solaparse en perspectiva. La sandalia gana definición con la suela afinada, sus puntadas y la sombra que dejan las correas sobre la piel. Todavía hay demasiado orden en las puntadas y las uñas; el pie no está aceptado como acabado final. No se rehízo aquí el cordel ni se ensambló una nueva lámina.
 
 ### 02b · Cordel de tres cabos
 
-[Estudio aislado, recorrido y detalle](CORDEL_ESTUDIO.jpg) · [cordel a escala](CORDEL_CAPA_1320x646.png) · [sombra separada](CORDEL_SOMBRA_1320x646.png) · [fuente](estudio_cordel.py). Reproducir con `python estudio_cordel.py` (Pillow, NumPy y SciPy). Sin importar imágenes, sin generador ni Actions.
+[Estudio aislado, recorrido y detalle](pruebas/cuerda/CORDEL_ESTUDIO.jpg) · [cordel a escala](CORDEL_CAPA_1320x646.png) · [sombra separada](CORDEL_SOMBRA_1320x646.png) · [fuente](pruebas/cuerda/estudio_cordel.py). Reproducir con `python pruebas/cuerda/estudio_cordel.py` (Pillow, NumPy y SciPy). Sin importar imágenes, sin generador ni Actions.
 
 La primera lámina sugería el trenzado con rayas superpuestas a un trazo uniforme. Aquí cada cabo pasa por delante y luego queda parcialmente tapado por el siguiente. El giro se orienta a lo largo de la curva; una punta muestra fibras sueltas. Se comprobó a tamaño del encuadre 1320 × 646 y en un detalle a la resolución de dibujo: el cuerpo queda en torno a 10 píxeles de ancho y sigue reconociéndose. Ese grosor es provisional hasta contrastar todas las proporciones. La sombra está separada para que en montaje se puedan distinguir los tramos apoyados en la manta de los que rodean el pie del cuenco. El pie y la lámina completa no cambiaron.
 
 ### 02c · Mejorar el cuenco volcado aislado
 
-[Vista aislada](CUENCO_VOLCADO_ESTUDIO.jpg) · [cuenco a escala](CUENCO_VOLCADO_CAPA_1320x646.png) · [sombra separada](CUENCO_VOLCADO_SOMBRA_1320x646.png) · [fuente](estudio_cuenco_volcado.py). Reproducir con `python estudio_cuenco_volcado.py` (Pillow y NumPy). Capas comprobadas 1320 × 646 con transparencia; el cuenco ocupa un ancho visible de 465 px, provisional hasta la pasada de proporciones.
+[Vista aislada](pruebas/cuenco/CUENCO_VOLCADO_ESTUDIO.jpg) · [cuenco a escala](CUENCO_VOLCADO_CAPA_1320x646.png) · [sombra separada](CUENCO_VOLCADO_SOMBRA_1320x646.png) · [fuente](pruebas/cuenco/estudio_cuenco_volcado.py). Reproducir con `python pruebas/cuenco/estudio_cuenco_volcado.py` (Pillow y NumPy). Capas comprobadas 1320 × 646 con transparencia; el cuenco ocupa un ancho visible de 465 px, provisional hasta la pasada de proporciones.
 
 **Prioridad del director:** la cuerda es lo más conseguido; el pie aislado, segundo; el cuenco necesita más trabajo. No alterar la cuerda para compensar otra pieza. **Aprendizaje de esta pasada:** resolver primero la semiesfera y el plano de apoyo evita un cuenco hecho de manchas. La huella de sombra debe seguir la elipse que toca el suelo, no ser una mancha difusa cerca. Las primeras vetas periódicas parecían impresas; se redujeron y se añadieron vetas discontinuas con direcciones distintas en el casco y en el pie. La forma y el apoyo mejoraron; las superficies todavía son demasiado uniformes comparadas con el cordel. No mezclar todavía las capas.
 
@@ -108,8 +108,8 @@ Ejemplos guardados, consultables para practicar pero excluidos de la prueba sin 
 
 | Código | Valores que están en la fuente | Qué verificar |
 |---|---|---|
-| [Cuenco](estudio_cuenco_volcado.py) | 1320 × 646, S=3, semilla NumPy 13344, proyección de 26° para este casco. | Volumen antes de veta, sombra y objeto separados. No copiar los 26° de oficio. |
-| [Cordel](estudio_cordel.py) | 1320 × 646, S=3, semillas 1391 y 631; trayectoria definida por puntos, tres cabos. | Alternancia de oclusión y fibras a lo largo del eje. Cuerpo de unos 10 px en este estudio, no medida general. |
+| [Cuenco](pruebas/cuenco/estudio_cuenco_volcado.py) | 1320 × 646, S=3, semilla NumPy 13344, proyección de 26° para este casco. | Volumen antes de veta, sombra y objeto separados. No copiar los 26° de oficio. |
+| [Cordel](pruebas/cuerda/estudio_cordel.py) | 1320 × 646, S=3, semillas 1391 y 631; trayectoria definida por puntos, tres cabos. | Alternancia de oclusión y fibras a lo largo del eje. Cuerpo de unos 10 px en este estudio, no medida general. |
 | [Pie](estudio_pie.py) | Trabajo local 450 × 460, S=3, capas RGBA al marco 1320 × 646 con origen local (870,0); semillas 863 y 13793 más el [estado de continuidad](pie_semilla_capas.txt). | Cambiar una zona sin mutar el cuero ni la suela. El PNG de objeto actual **no** incluye sombra de suelo independiente. |
 
 ## Recetas reproducibles de la etapa inicial
@@ -119,14 +119,14 @@ Ejemplos guardados, consultables para practicar pero excluidos de la prueba sin 
 Trabaja en una carpeta escribible que no sea la del manuscrito. Copia el script de GitHub y los archivos auxiliares que indique. Python reutiliza NumPy y Pillow; el cordel usa también SciPy. No requieren imágenes de entrada.
 
 ```bash
-python estudio_cuenco_volcado.py
-python estudio_cordel.py
+python pruebas/cuenco/estudio_cuenco_volcado.py
+python pruebas/cuerda/estudio_cordel.py
 python estudio_pie.py
 ```
 
-- **Cuenco:** [fuente](estudio_cuenco_volcado.py), [vista](CUENCO_VOLCADO_ESTUDIO.jpg), [objeto](CUENCO_VOLCADO_CAPA_1320x646.png) y [sombra](CUENCO_VOLCADO_SOMBRA_1320x646.png). Primero proyección del casco y del pie de madera; después superponer marcas interrumpidas que acompañen el material. Separar sombra para mover el contacto sin contaminar el dibujo.
-- **Cordel:** [fuente](estudio_cordel.py), [vista](CORDEL_ESTUDIO.jpg), [fibra](CORDEL_CAPA_1320x646.png) y [sombra](CORDEL_SOMBRA_1320x646.png). La curva dirige el eje. Tres cabos rotan alrededor de él y se elige cuál tapa a cuál. Las fibras salen en la dirección del giro; en los extremos algunas se abren. Alternar densidad y espaciamiento es mejor que rayar un tubo liso. El grosor cercano a 10 px de esta prueba es provisional, no un valor universal.
-- **Pie:** [fuente](estudio_pie.py), [semilla de las capas no cambiadas](pie_semilla_capas.txt), [vista](PIE_SANDALIA_ESTUDIO.jpg) y [capa](PIE_CAPA_1320x646.png). La semilla se carga desde la misma carpeta que el script para que la suela, las correas y las costuras no se regeneren al tocar los dedos. El dibujo tiene que leerse sin aumentar el contraste de toda la piel. Para verificar un retoque localizado, compara los dos PNG RGBA cuyo marco y posición coinciden; la caja de píxeles distintos debe quedar en la zona que declaraste.
+- **Cuenco:** [fuente](pruebas/cuenco/estudio_cuenco_volcado.py), [vista](pruebas/cuenco/CUENCO_VOLCADO_ESTUDIO.jpg), [objeto](CUENCO_VOLCADO_CAPA_1320x646.png) y [sombra](CUENCO_VOLCADO_SOMBRA_1320x646.png). Primero proyección del casco y del pie de madera; después superponer marcas interrumpidas que acompañen el material. Separar sombra para mover el contacto sin contaminar el dibujo.
+- **Cordel:** [fuente](pruebas/cuerda/estudio_cordel.py), [vista](pruebas/cuerda/CORDEL_ESTUDIO.jpg), [fibra](CORDEL_CAPA_1320x646.png) y [sombra](CORDEL_SOMBRA_1320x646.png). La curva dirige el eje. Tres cabos rotan alrededor de él y se elige cuál tapa a cuál. Las fibras salen en la dirección del giro; en los extremos algunas se abren. Alternar densidad y espaciamiento es mejor que rayar un tubo liso. El grosor cercano a 10 px de esta prueba es provisional, no un valor universal.
+- **Pie:** [fuente](estudio_pie.py), [semilla de las capas no cambiadas](pie_semilla_capas.txt), [vista](pruebas/pie/correas/PIE_SANDALIA_ESTUDIO.jpg) y [capa](PIE_CAPA_1320x646.png). La semilla se carga desde la misma carpeta que el script para que la suela, las correas y las costuras no se regeneren al tocar los dedos. El dibujo tiene que leerse sin aumentar el contraste de toda la piel. Para verificar un retoque localizado, compara los dos PNG RGBA cuyo marco y posición coinciden; la caja de píxeles distintos debe quedar en la zona que declaraste.
 - **Jarra:** [fuente](../../estudio_jarra.py) y [editable](../../ESCUELA_DIBUJO_JARRA.ora). Ensayo de barro: trama de torno corta, poros, reflejo interior del asa y sombra en cada unión. No reutilizar la veta de madera para representar barro.
 - **Cautelas sobre Krita y GIMP.** Se comprobó edición y exportación por capas, y un dibujo aislado con pincel nativo de GIMP. Una exportación idéntica no verifica estilo. La prueba de presión nativa de Krita no quedó validada; no contarla como técnica dominada. No relanzar Actions de esta práctica ni depender de una descarga grande para poder dibujar. El flujo local verificado permite practicar mientras otro método está bloqueado.
 
@@ -183,8 +183,8 @@ Son referencias candidatas para la siguiente observación, no materiales usados 
 
 ## Caso práctico anterior en inglés
 
-[Reference](../../../../ndi-mandino-11/ilustraciones/C08_CUENCO_PRUEBA_V1.png) · [rejected full recreation](ESCUELA_DIBUJO_CUENCO_COMPLETO.jpg). The bowl was accepted in isolation for volume/support; the braided rope is the director's strongest isolated element. The leg/foot is still open: verify slant and form, then independent calf/ankle shadows, foot/toes, and sandal joins before integration. Maintain a common 1320 × 646 frame. Check shoe width vs. bowl width, rope diameter vs. sole thickness, and visible gap. Remove superseded foot shadows and rework contact/occlusion before assembly.
-[Bowl script](estudio_cuenco_volcado.py) (Pillow, NumPy; seed 13344, 26° study-specific projection) · [rope](estudio_cordel.py) (also SciPy; seeds 1391/631) · [foot](estudio_pie.py) (450 × 460 local, full 1320 × 646 at (870,0), seeds 863/13793, needs [layer seed file](pie_semilla_capas.txt); isolated PNG does not contain a separate ground shadow). Run each by filename in a writable folder with prerequisites installed. This is not approved composition or a transfer result.
+[Reference](../../../../ndi-mandino-11/ilustraciones/C08_CUENCO_PRUEBA_V1.png) · [rejected full recreation](pruebas/cuenco/ESCUELA_DIBUJO_CUENCO_COMPLETO.jpg). The bowl was accepted in isolation for volume/support; the braided rope is the director's strongest isolated element. The leg/foot is still open: verify slant and form, then independent calf/ankle shadows, foot/toes, and sandal joins before integration. Maintain a common 1320 × 646 frame. Check shoe width vs. bowl width, rope diameter vs. sole thickness, and visible gap. Remove superseded foot shadows and rework contact/occlusion before assembly.
+[Bowl script](pruebas/cuenco/estudio_cuenco_volcado.py) (Pillow, NumPy; seed 13344, 26° study-specific projection) · [rope](pruebas/cuerda/estudio_cordel.py) (also SciPy; seeds 1391/631) · [foot](estudio_pie.py) (450 × 460 local, full 1320 × 646 at (870,0), seeds 863/13793, needs [layer seed file](pie_semilla_capas.txt); isolated PNG does not contain a separate ground shadow). Run each by filename in a writable folder with prerequisites installed. This is not approved composition or a transfer result.
 
 ## Aplicación de veladura al caso
 

@@ -8,7 +8,7 @@
 
 La primera pasada se llevó la repetición, pero dejó una mancha blanda. Se recuperó definición con menos trazos, algunos más largos y oscuros, sin reforzar el valle ni apagar el claro. La segunda deja ver fibras discontinuas y menos efecto de cremallera en el recorte; todavía se leen como fibras sueltas más que como hilos entrelazados. La trama del original forma grupos que doblan juntos en la cresta: próximo problema a resolver, no resuelto aquí. No se integra al máster.
 
-Verificación: 20.285 píxeles visibles cambiados entre x942–1215 y y378–527; percentil 95 de diferencia 19/255; a escala de valores amplios (suavizado sigma 6 px), desviación máxima 0,71/255. Alfa idéntico. Rehacer con Python, Pillow, NumPy y SciPy: `python estudio_trama_bajo_suela.py base.ora --reference original.png --out trama`, a partir del montaje fijado en `30e1717b7d28f7c264270852b6bb8d246e3332ad`. En el original y la prueba se recorta la zona equivalente y se escala sin estirar. La referencia secundaria solo se observó; ninguna fuente entra en el render.
+Verificación: 20.285 píxeles visibles cambiados entre x942–1215 y y378–527; percentil 95 de diferencia 19/255; a escala de valores amplios (suavizado sigma 6 px), desviación máxima 0,71/255. Alfa idéntico. Rehacer con Python, Pillow, NumPy y SciPy: `python pruebas/pie/suela/estudio_trama_bajo_suela.py base.ora --reference original.png --out trama`, a partir del montaje fijado en `30e1717b7d28f7c264270852b6bb8d246e3332ad`. En el original y la prueba se recorta la zona equivalente y se escala sin estirar. La referencia secundaria solo se observó; ninguna fuente entra en el render.
 
 ## Estado de las demás pasadas
 
