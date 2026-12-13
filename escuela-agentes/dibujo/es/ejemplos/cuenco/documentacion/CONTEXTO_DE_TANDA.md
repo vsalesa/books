@@ -1,6 +1,6 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
-**Actualizado: 13 de diciembre de 2026, 18:00 Madrid.** Esta ficha muestra el paquete de trabajo, no el historial completo ni un medidor de capacidad. Pruebas 476–478 de A y 479–481 de F2/F3 no incorporadas. El control 452 sigue intacto. Usar el plan de los cinco dedos para decidir el apoyo de F2/F3 antes de añadir grano.
+**Actualizado: 13 de diciembre de 2026, 18:30 Madrid.** Esta ficha muestra el paquete de trabajo, no el historial completo ni un medidor de capacidad. Pruebas 476–478 de A y 479–481 de F2/F3 no incorporadas. El control 452 sigue intacto. Usar el plan de los cinco dedos para decidir el apoyo de F2/F3 antes de añadir grano.
 
 | Fuente | Qué entra y por qué | Qué queda fuera y cuándo sería útil |
 | --- | --- | --- |
@@ -40,3 +40,5 @@ Tanda 16:00: [salida de B bajo A](../pruebas/pie/correas/conjunto/recorrido-y-fo
 [13 dic., tanda 17:30 Madrid](../pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#remate-de-b-junto-a-la-suela-506508): Los tres remates ensanchan el extremo sin cubrir el pespunte. 506 pierde algo de punta en el recorte, pero la mejora no se sostiene en el pie entero. 507 y 508 lo ensanchan más y dejan una línea oscura que parece el borde anterior junto a una extensión plana. Se conserva 452. Siguiente: reconstruir los dos bordes visibles del remate como una sola cara y comprobar su apoyo. No ensanchar añadiendo material a un solo borde.
 
 [13 dic., tanda 18:00 Madrid](../pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#cara-continua-en-el-remate-de-b-509511): Repintar los dos bordes en vez de añadir una tira atenúa la doble línea, sobre todo en 510. A escala del pie entero, el área ensanchada aún se funde con el plano oscuro de detrás: el canto no gira claramente al llegar a la suela como en el original. Se conserva 452 sin incorporar una variante. Ninguno de los dos enfoques del remate da un resultado aprovechable. Dejar B pendiente y rotar al canto frontal de la suela: cotejar el grano del canto por separado del brillo del pespunte.
+
+[13 dic., tanda 18:30 Madrid](../pruebas/pie/suela/canto-y-capas/revision/REVISION_CANTO_FRONTAL.md#grano-bajo-el-pespunte-de-la-suela-512514): Los poros agrupados con un labio claro breve dan textura en el recorte, pero el relieve del original es alargado y las marcas se entrelazan. En el pie entero el grano se pierde o se lee como manchas oscuras; las bandas y el pespunte siguen dominando. Se conserva 452. Siguiente: probar unos pocos grupos oblicuos de fibras comprimidas con intervalos más lisos, en vez de subir el contraste del poro. B y el resto de correas se mantienen intactas.

@@ -31,7 +31,11 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 13 dic., tanda 18:00 Madrid · Cara continua en el remate de B 509–511 · 18 cotejos nuevos desde el envío 491–493.
+**Último cotejo para el SVG:** 13 dic., tanda 18:30 Madrid · Grano bajo el pespunte de la suela 512–514 · 21 cotejos nuevos desde el envío 491–493.
+
+### Grano bajo el pespunte de la suela 512–514
+
+[Cotejo 512–514](../../../common/ejemplos/cuenco/pruebas/pie/suela/canto-y-capas/imagenes/PIE_SUELA_GRANO_CONTACTO_COTEJO.jpg) · [Grano bajo el pespunte de la suela 512–514](pruebas/pie/suela/canto-y-capas/revision/REVISION_CANTO_FRONTAL.md#grano-bajo-el-pespunte-de-la-suela-512514). Los poros agrupados con un labio claro breve dan textura en el recorte, pero el relieve del original es alargado y las marcas se entrelazan. En el pie entero el grano se pierde o se lee como manchas oscuras; las bandas y el pespunte siguen dominando. Se conserva 452.
 
 ### Cara continua en el remate de B 509–511
 

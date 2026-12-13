@@ -27,3 +27,16 @@ El RAG devolvió la prueba pendiente y la ficha vigente. El original y el contro
 - [ ] **Siguiente:** después de dos tandas sin mejora en el conjunto, dejar abierto el canto y volver al cuero de A en una sola zona. No cambiar el recorrido ni reabrir C.
 
 Pesos efectivos sin determinar. Conservar 452; notas y máster sin cambios. El cotejo 491–493 fue compartido a las 14:06 Madrid, por petición de estado.
+
+## Grano bajo el pespunte de la suela 512–514
+
+**13 dic., tanda 18:30 Madrid.** [Recorte, superposición y pie entero](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/canto-y-capas/imagenes/PIE_SUELA_GRANO_CONTACTO_COTEJO.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/canto-y-capas/scripts/estudio_grano_canto_suela.py). Ejecutar desde el directorio preparado con pie-correas, con las mismas entradas que 491–493.
+
+Los poros agrupados con un labio claro breve dan textura en el recorte, pero el relieve del original es alargado y las marcas se entrelazan. En el pie entero el grano se pierde o se lee como manchas oscuras; las bandas y el pespunte siguen dominando. Se conserva 452.
+
+- [x] **Protegido:** sin cambios fuera de la máscara. Pespunte, perfil, dedos y correas quedan intactos.
+- [ ] **512:** los poros solos se leen en el recorte. M1c (0,80 nominal).
+- [ ] **513:** los grupos pequeños dan relieve, pero sus labios claros desaparecen al reducir. L2g (0,45 nominal).
+- [ ] **514:** con más intensidad parecen manchas y no cuero comprimido. M4a (0,50 nominal); sin doble penalización.
+
+Siguiente: probar unos pocos grupos oblicuos de fibras comprimidas con intervalos más lisos, en vez de subir el contraste del poro. B y el resto de correas se mantienen intactas. Sin pesos efectivos asignados. No cambian notas ni máster.

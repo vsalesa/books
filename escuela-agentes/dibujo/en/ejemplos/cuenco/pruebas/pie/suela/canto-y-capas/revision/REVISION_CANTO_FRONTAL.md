@@ -27,3 +27,16 @@ The RAG retrieved the pending test and its current review. The original and cont
 - [ ] **Next:** after two sessions without an improvement at full-foot scale, leave the edge open and return to one area of A's leather. Do not change the path or reopen C.
 
 Effective weights not set. Keep 452; scores and master unchanged. Comparison 491–493 was shared on request at 14:06 Madrid.
+
+## Grain below the sole stitching 512–514
+
+**13 Dec., 18:30 Madrid session.** [Crop, overlay and full foot](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/canto-y-capas/imagenes/PIE_SUELA_GRANO_CONTACTO_COTEJO.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/canto-y-capas/scripts/estudio_grano_canto_suela.py). Run from prepared pie-correas staging with the same inputs as 491–493.
+
+Grouped pores with short lit lips gave texture in the crop, but the original has elongated, interlocking relief. At full-foot scale the tentative grain either vanishes or reads as dark stains; the bands and stitching still dominate. Retain 452.
+
+- [x] **Protected:** no changes outside the test mask. Stitching, outline, toes and straps remain untouched.
+- [ ] **512:** pores alone read only in the crop. M1c (0.80 nominal).
+- [ ] **513:** small clusters add relief but the lit lips disappear when reduced. L2g (0.45 nominal).
+- [ ] **514:** stronger clusters look like dark stains rather than compressed leather. M4a (0.50 nominal); no double penalty.
+
+Next: test a few oblique groups of compressed fibers with quieter intervals, instead of increasing pore contrast. B and the other straps remain unchanged. No effective weights assigned. Scores and master unchanged.
