@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 13 dic., tanda 04:00 Madrid · Tangencia del extremo lejano de A · 67 pruebas desde la 365 mostrada.
+**Último cotejo para el SVG:** 13 dic., tanda 04:30 Madrid · Canto oscuro de A · 70 pruebas desde la 365 mostrada.
+
+### 13 dic., 04:30 Madrid · Sombrear el canto no basta para asentar A
+
+[Cotejo 433–435: recorte, superposición al 50 %, pie y escena](PIE_CORREA_A_CANTO_CONTINUO_COTEJO.jpg) · [Script](estudio_correa_a_canto_continuo.py). Control 424. Se mantiene la silueta y se prueba un giro tonal dentro del canto inferior, con ancho perpendicular variable. Cambian 449, 878 y 1184 píxeles respectivamente; fuera de la máscara, el control queda intacto.
+
+| Prueba | Lectura |
+| --- | --- |
+| 433 | El canto se distingue en el recorte, pero el filo fino parece un trazo dibujado por encima. |
+| 434 | La transición más ancha gira mejor hacia el flanco; al tamaño del pie no desaparece el aspecto de puente. |
+| 435 | El rebote interrumpido acentúa el borde claro y le devuelve el aspecto de ribete. |
+
+**Rúbrica v2:** L2d (0,67 nominal), separar el canto lo hace visible, pero el giro no se lee sin un filo añadido; P5a (0,40), el asiento lejano sigue sin resolverse (no se vuelve a puntuar como fallo tonal). Sin peso efectivo fijado, notas nuevas ni capa seleccionada. No conviene insistir en otro ribete: próxima tanda, aislar el contacto de la suela bajo los dedos y volver después al cruce A con una hipótesis distinta. C y máster intactos.
 
 ### 13 dic., 04:00 Madrid · El extremo aislado no corrige la lectura de A
 
