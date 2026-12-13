@@ -27,7 +27,19 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 13 dic., tanda 10:00 Madrid · Luz, desgaste e hilos de A · 4 pruebas desde el último comparativo mostrado.
+**Último cotejo para el SVG:** 13 dic., tanda 10:30 Madrid · Costuras por canto de A · 7 pruebas desde el último comparativo mostrado.
+
+### 13 dic., 10:30 Madrid · El hilo dibujado debe nacer en el canto
+
+[Observación por cantos](pruebas/pie/correas/OBSERVACION_COSTURAS_A.md) · [Cotejo 470–472](pruebas/pie/correas/PIE_CORREA_A_COSTURAS_POR_CANTO_COTEJO.jpg) · [Script](pruebas/pie/correas/estudio_correa_a_costuras_por_canto.py). Control 452. Cada canto se ha examinado por separado en la imagen original, el recorte anclado y la superposición. Se mantienen exactamente el contorno, el pespunte inferior de la suela y la piel. Diagnóstico asistido: la observación de los dos cosidos viene de Víctor.
+
+| Prueba | Lectura |
+| --- | --- |
+| 470 | La hilera hacia los dedos se distingue al ampliar, pero se lee como rasguño sobre la cara en vez de cosido del canto. |
+| 471 | Los acentos exteriores no invaden la suela, pero se pierden a tamaño de uso. No se puede afirmar dónde continúa la costura bajo el giro. |
+| 472 | Dos direcciones quedan separadas ampliadas; el pie completo no muestra una unión de hilo y cuero más convincente. |
+
+**Rúbrica v2:** M2b (0,80 nominal), el hilo debe seguir el giro real; M2d (0,80), no se lee dónde entra o se interrumpe; L2g (0,45), separar luz y microsombra de la hebra en la unión. Sin peso efectivo fijado, nota nueva ni candidato conservado. La disyuntiva no se resuelve subiendo brillo: próxima prueba, observar dos o tres perforaciones visibles y reconstruir solo sus anclajes, claros cortos y hebras que sobresalen. Después seguir el giro hacia arriba; no extender una hilera uniforme. C y máster intactos.
 
 ### 13 dic., tanda 10:00 Madrid · Separar cuero, brillos y costuras
 
