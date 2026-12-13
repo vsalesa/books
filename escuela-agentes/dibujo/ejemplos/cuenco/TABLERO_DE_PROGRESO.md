@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 13 dic., tanda 07:00 Madrid · Las dos aristas del flanco de A · 85 pruebas desde la 365 mostrada.
+**Último cotejo para el SVG:** 13 dic., tanda 07:30 Madrid · Flanco independiente de A · 88 pruebas desde la 365 mostrada.
+
+### 13 dic., 07:30 Madrid · El cuero gana anchura sin deformar la piel vecina
+
+[Cotejo 451–453: recorte, superposición al 50 %, pie y escena](PIE_CORREA_A_FLANCO_INDEPENDIENTE_COTEJO.jpg) · [Script](estudio_correa_a_flanco_independiente.py). Control 424. Se mantiene la arista de A junto a los dedos y se ensancha la opuesta. A diferencia de 448–450, se remuestrea sólo el pigmento interior de la correa y se verifica que las puntadas por debajo de la máscara no cambian. La otra correa permanece igual donde A no la tapa.
+
+| Prueba | Lectura |
+| --- | --- |
+| 451 | El ensanche no arrastra el borde de la piel, pero se queda corto. |
+| 452 | El flanco gana anchura a tamaño de pie sin la muesca de 449; al llegar a la suela aún se convierte en una masa oscura sin giro. |
+| 453 | La expansión adicional tapa más lateral y exagera la cuña en vez de resolver el apoyo. |
+
+**Rúbrica v2:** F2b (0,80 nominal), el control 452 se acerca en ancho sin deformar la zona vecina; P3a (0,50), B se conserva donde no queda detrás; P5a (0,40), falta el giro y el apoyo en la base. Sin peso efectivo fijado, nota nueva ni capa integrada. Conservar 452 como control reproducible para aislar el gradiente de cuero al girar hacia la suela, no presentarlo como un cierre de A. C y máster intactos.
 
 ### 13 dic., 07:00 Madrid · El flanco de A también está desplazado
 
