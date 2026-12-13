@@ -54,3 +54,9 @@ Use a fresh session with one pinned, complete skill folder and the brief plus au
 > Create a new illustration of **[objects, setting and visual focus]**. Use **[pinned SKILL.en.md and complete folder]** and the authorized sources **[A/role, B/role, C/role]**. Keep **[constraints and allowed tools]**. Open the portable workflow, make the observation and technique records before drawing, then actually draw/export and inspect the result. Return the final image, usable editable or recipe, one before/after with a corresponding crop, and the remaining visually specific issues. Report what you could not verify; do not substitute a prompt for an illustration.
 
 Same quality gate as above: blind visual check first, then reproducibility separately. Passing link checks is not passing transfer. If it fails, log the first missing route, missing tool capability, missing visual rule, or failure despite applying the rule. Re-run the same task after correcting the first failing dependency. Reproduce context loss with a fresh session, not by asking the same session to forget.
+
+## Detección sin pistas / Unassisted detection gate
+
+Además del resultado artístico, usar un [diagnóstico con lista de fallos reservada](REVISION_AUTONOMA.md#cómo-comprobar-que-otro-agente-detecta-sin-ayuda). Guardar el primer diagnóstico sin feedback; contrastarlo con la lista del evaluador después. Separar hallazgos autónomos, fallos indicados por el usuario, reparaciones y regresiones. No usar la escena que motivó una regla como prueba de que esa regla se transfiere.
+
+In addition to the artistic output, follow the [unassisted review](REVISION_AUTONOMA.md#english): freeze a diagnosis before unsealing the evaluator's defect list, report misses and regressions, and distinguish permitted creative direction from diagnostic hints.

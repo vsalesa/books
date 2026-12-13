@@ -10,3 +10,11 @@
 Para el orden de revisión, criterios de aceptación y qué reabrir cuando cambia una forma, usar el [bucle de revisión visual](BUCLE_REVISION_VISUAL.md). See the [English summary](BUCLE_REVISION_VISUAL.md#english-summary).
 
 **Archivos de trabajo / Working files:** copy [COBERTURA_PLANTILLA.json](COBERTURA_PLANTILLA.json), fill every region plus nonblank whole_view, then run `python verificar_cobertura.py ruta/revision.json` using [the bundled validator](verificar_cobertura.py). A zero exit code means each region was documented; the pending list can still contain visual failures. Without Python, inspect the same fields manually and do not claim a programmatic pass.
+
+## Comprobación para un ensayo autónomo / Unassisted trial coverage
+
+Usa la [revisión por rasgos y relaciones](REVISION_AUTONOMA.md). Añade inspection_before_feedback al objeto raíz con referencia a la revisión inicial guardada. En cada fila aplicable añade checks, objeto indexado por rasgo. Cada entrada lleva detection, reference, criterion, before_after, output_check, origin (autonomo / usuario / fuente_externa) y decision (corregido / preservado / pendiente / pendiente_critico). El veredicto fuera_de_alcance mantiene su justificación habitual; no se cuenta como aprobado.
+
+Ejecuta `python verificar_cobertura.py revision.json --autonomo` para el cierre documental de un ensayo sin ayuda. Debe señalar datos ausentes, detecciones asistidas y pendientes. El modo sin la opción conserva las revisiones ordinarias. Si una referencia externa se usa para contrastar por iniciativa propia un fallo ya detectado, sigue siendo autónoma la **detección**; si la fuente señala por primera vez el defecto, indica fuente_externa. No marques un rasgo como detectado antes del feedback si no quedó registrado. La herramienta comprueba campos y declaraciones, no su verdad, la granularidad real ni la calidad de la imagen.
+
+**EN:** Record the pre-feedback inspection and a checks map per in-scope region; include diagnosis, reference, criterion, before/after, output test, origin and decision per feature. The optional CLI gate rejects missing entries, assisted diagnoses and unresolved defects. It is not a vision model or proof of independence. Use the same keys in both languages.

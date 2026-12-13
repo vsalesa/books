@@ -4,6 +4,8 @@
 
 ## En español
 
+La [revisión autónoma](REVISION_AUTONOMA.md#protocolo-en-español) se ejecuta en cada encargo: inventario por relaciones, registro anterior a pistas y salida con evidencia.
+
 **0 · Verifica capacidades.** Abre una referencia, crea una prueba pequeña con el medio autorizado, expórtala y vuelve a verla. Consulta [Krita/GIMP](EDITORES_Y_PRESION.md) o [dibujo por script, ajustes y diagnóstico](HERRAMIENTAS_Y_CALIDAD.md). Poder generar no equivale a poder corregir una zona del mismo dibujo. Una plataforma de solo texto entrega un análisis, no una pintura. Da a otro agente toda la carpeta a un mismo commit: si su instalador solo descubre SKILL.md, esa entrada enruta a SKILL.en.md cuando se trabaje en inglés. Si no puede seguir enlaces, pásale la carpeta completa. No se presupone ningún editor ni servicio de pago.
 
 **1 · Abre las rutas aplicables antes del primer trazo.**
@@ -34,6 +36,8 @@ Antes de pintar, rellena [uso de la skill y análisis de carencias](PLAN_TECNICA
 <a id="en"></a>
 
 ## In English
+
+Run the [unassisted review](REVISION_AUTONOMA.md#english) in each task: inventory relationships, freeze the initial diagnosis before feedback, and return evidence.
 
 **0 · Verify actual capabilities.** Open a visual source, make and export an authorized sample, and inspect the file. See [Krita/GIMP controls](EDITORS.en.md) or [tool selection, parameter diagnosis and delivery](HERRAMIENTAS_Y_CALIDAD.md). Distinguish generation, local editing, export and physical pressure. Text alone is not a painting. Give a clean session the full folder at one commit. If its loader recognizes only SKILL.md, use that entry to route to SKILL.en.md. Do not assume it can follow missing links or install a specific editor.
 

@@ -5,6 +5,8 @@ description: "Create a new illustration from visual references, or study a refer
 
 # Observational illustration
 
+**Without user-supplied defects:** run the [unassisted review](REVISION_AUTONOMA.md#english) before presenting a first candidate; inventory relationships and preserve a diagnosis before feedback.
+
 **Start with the [portable execution path and route map](PORTABLE_WORKFLOW.md#en).** Keep the entire folder at one revision. Open [Krita/GIMP recipes](EDITORS.en.md) for native editing; use the [fresh-session transfer test](PRUEBA_TRANSFERENCIA.md#english) for a new agent. The map routes directly to [coverage](CONTROL_COBERTURA.md), [cloth](MATERIAL_TELA.md#english-apply-the-same-material-gate) and the [canonical rubric](RUBRICA_CORRESPONDENCIA_VISUAL.md#english-applying-the-rubric). The techniques below supplement that path.
 
 For a **new composition**, use [Object self-description](subskills/observacion/AUTODESCRIPCION.md#english-object-self-description) before the first stroke: ask what each named object really looks like, research its form and subparts, and derive painting tests.

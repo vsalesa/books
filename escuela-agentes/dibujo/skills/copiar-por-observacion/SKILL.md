@@ -5,6 +5,8 @@ description: "Pintar una escena nueva o estudiar una referencia por observación
 
 # Ilustración por observación
 
+**Sin que el usuario señale fallos:** aplica la [revisión autónoma](REVISION_AUTONOMA.md#protocolo-en-español) antes de presentar la primera versión; inventaría relaciones y conserva un diagnóstico previo a cualquier pista.
+
 **Empieza por el [flujo ejecutable y mapa de rutas](PORTABLE_WORKFLOW.md#es).** Conserva la carpeta completa a la misma revisión. Abre [Krita/GIMP](EDITORES_Y_PRESION.md) si vas a dibujar con editor; sigue la [prueba de transferencia](PRUEBA_TRANSFERENCIA.md) para una sesión nueva sin ejemplos. El flujo conecta [cobertura](CONTROL_COBERTURA.md), [tela](MATERIAL_TELA.md) y [rúbrica vigente](RUBRICA_CORRESPONDENCIA_VISUAL.md) desde el inicio. La técnica que sigue amplía ese recorrido, no lo sustituye.
 
 Para una **composición nueva**, activa la [autodescripción de objetos](subskills/observacion/AUTODESCRIPCION.md) antes del primer trazo: pregunta cómo es cada objeto nombrado, busca forma y detalle por separado y convierte cada rasgo en una prueba.
