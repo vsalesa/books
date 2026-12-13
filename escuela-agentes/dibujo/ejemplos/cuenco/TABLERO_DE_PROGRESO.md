@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 13 dic., tanda 05:30 Madrid · Apoyos F2 y F3 · 76 pruebas desde la 365 mostrada.
+**Último cotejo para el SVG:** 13 dic., tanda 06:00 Madrid · Sombra propia de F2 · 79 pruebas desde la 365 mostrada.
+
+### 13 dic., 06:00 Madrid · Oscurecer el flanco no basta para asentar F2
+
+[Cotejo 442–444: recorte, superposición al 50 %, pie y escena](PIE_F2_GIRO_SOMBRA_PROPIA_COTEJO.jpg) · [Script](estudio_f2_giro_sombra_propia.py). Se comparan tres recorridos de sombra dentro de la piel de F2, ya que las pruebas sobre la plantilla 439–441 no arreglaron el apoyo. El original muestra un giro ancho desde la punta hasta el encuentro con F3, no una raya fina. Se conservan uña, silueta y plantilla; fuera de la máscara los píxeles coinciden con el control.
+
+| Prueba | Lectura |
+| --- | --- |
+| 442 | El giro corto crea un borde oscuro demasiado uniforme debajo de la uña. |
+| 443 | El giro hacia el costado da más volumen en el recorte, pero aún parece marcado por una línea. |
+| 444 | Une mejor el claro con el flanco; no cambia el apoyo a tamaño de pie. |
+
+**Rúbrica v2:** L2d (0,67 nominal), el giro oscuro no debe aislarse como contorno; P5a (0,40), la lectura conjunta aún no muestra un apoyo convincente. Sin pesos efectivos nuevos, nota nueva ni capa seleccionada. Siguiente: comparar geometría y emplazamiento de la punta de F2 por separado, con tonos fijos; en la superposición la profundidad no parece depender sólo de la sombra. A, C y máster intactos.
 
 ### 13 dic., 05:30 Madrid · Dos sombras de apoyo no corrigen el volumen de F2 y F3
 
