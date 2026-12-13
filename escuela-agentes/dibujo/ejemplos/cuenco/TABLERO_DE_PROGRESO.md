@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 13 dic., tanda 00:30 Madrid · Cruce central de A · 46 pruebas desde la 365 mostrada.
+**Último cotejo para el SVG:** 13 dic., tanda 01:00 Madrid · Espesor aparente de A · 49 pruebas desde la 365 mostrada.
+
+### 13 dic., 01:00 Madrid · Marcar el giro del cuero no corrige el contacto
+
+[Cotejo 412–414: recorte, superposición al 50 %, pie y escena](PIE_CORREA_A_ESPESOR_APARENTE_COTEJO.jpg) · [Script](estudio_correa_a_espesor_aparente.py). Se mantiene la silueta de 406 y se cambia sólo la transición entre la cara iluminada y el canto oscuro. Los apoyos, la piel y la suela quedan fuera de la máscara. El original se usa para observar y cotejar, no como fuente de píxeles.
+
+| Prueba | Lectura |
+| --- | --- |
+| 412 | Se distingue mejor la cara del canto, pero el claro queda demasiado continuo. |
+| 413 | Interrumpir el oscuro cerca del cruce evita una línea uniforme; el arco aún se lee separado de la piel. |
+| 414 | El giro progresivo es más suave en macro, sin una mejora verificable a tamaño de pie. |
+
+**Rúbrica v2:** L2d (0,67 nominal), el giro se distingue en macro, no en conjunto; F2b (0,80), cambia el grosor aparente, no la silueta; P5a (0,40), persiste la falta de apoyo. Sin pesos efectivos nuevos, cambio de nota o capa retenida. Para no repetir el mismo ajuste, alternar una tanda a otra zona del pie: revisar el contacto entre el dedo pequeño y el cuarto a partir de 247, comprobando dirección de sombra y grano sin retocar la silueta. Se mantiene A abierta; al retomarla, ensayar la forma del empeine que debe recibirla, no otro ribete. C y máster intactos.
 
 ### 13 dic., 00:30 Madrid · Bajar la corona no resuelve el plano diagonal del empeine
 
