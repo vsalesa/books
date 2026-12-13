@@ -23,7 +23,19 @@
 
 ## Última evolución del dibujo
 
-**Último cotejo para el SVG:** 13 dic., tanda 01:30 Madrid · Apoyo F4/F5 · 52 pruebas desde la 365 mostrada.
+**Último cotejo para el SVG:** 13 dic., tanda 02:00 Madrid · Plano del empeine bajo A · 55 pruebas desde la 365 mostrada.
+
+### 13 dic., 02:00 Madrid · Cambiar sólo la luz del empeine no cierra el cruce
+
+[Cotejo 418–420: recorte, superposición al 50 %, pie y escena](PIE_CORREA_A_EMPEINE_PLANO_COTEJO.jpg) · [Script](estudio_correa_a_empeine_plano.py). Control 406. Se compara el plano triangular de piel bajo A: en el original su luz converge en diagonal hacia la correa; el estudio tiene un claro más aislado. Se cambia sólo el valor de la piel dentro de la máscara y se preservan cuero, bordes y extremos. No se toma pigmento de la referencia.
+
+| Prueba | Lectura |
+| --- | --- |
+| 418 | El gradiente cambia la dirección del plano en el recorte, pero el claro junto a A se sigue leyendo aparte. |
+| 419 | Al reducir ese claro se unifican los tonos, sin sostener el contacto a tamaño de pie. |
+| 420 | La sombra más ancha explica algo mejor el giro en macro, pero no cambia la lectura de puente. |
+
+**Rúbrica v2:** L2b (0,73 nominal), cambia la extensión del oscuro; L2d (0,67), el plano sigue sin girar con el cruce; P5a (0,40), no se valida la impresión de contacto. Sin peso efectivo medido, cambio de nota o capa retenida. Próximo: cotejar el perfil piel/fondo en el tramo del arco central. Si el perfil difiere, ensayar ese borde geométrico por separado; añadir más sombra dentro de la misma silueta no está resolviendo el problema. C y máster intactos.
 
 ### 13 dic., 01:30 Madrid · Separar la sombra del valor base de la plantilla
 
