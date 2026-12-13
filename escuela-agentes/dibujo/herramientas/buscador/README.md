@@ -1,0 +1,35 @@
+# Buscador de evidencia Markdown · Escuela de dibujo
+
+Recuperación local para un agente: SQLite FTS5, fragmentos por encabezado, alias auditables, prioridad a rutas pertinentes y **un salto por enlaces Markdown explícitos**. No requiere Obsidian, servicio de grafos, API de pago ni instalar dependencias Python. GitHub guarda la verdad; una base SQLite es una caché reconstruible. Solo se indexan los Markdown versionados de escuela-agentes/dibujo; no el chat, imágenes, credenciales ni otros proyectos.
+
+## Uso
+
+Desde este directorio, con Python 3 y SQLite FTS5:
+
+```bash
+python rag_md.py --db /tmp/escuela.sqlite sync --remote vsalesa/books --ref SHA_COMPLETO
+python rag_md.py --db /tmp/escuela.sqlite search 'hilo cosido del canto' --expect-commit SHA_COMPLETO --limit 5 --chars 6000
+python rag_md.py --db /tmp/escuela.sqlite decision 'giro y brillo del cuero antes de volver al hilo de la correa A' --profile correa-a --expect-commit SHA_COMPLETO
+```
+
+Con un clon se puede usar `sync --clone /ruta/a/books --ref HEAD`. Solo cuenta contenido confirmado en el commit, no archivos editados en el clon; cada documento remoto se verifica por su hash Git. Repetir al cambiar el SHA: solo se incorporan altas/cambios y se eliminan rutas que ya no están. No se debe versionar el fichero SQLite. El JSON devuelve ruta, enlace fijado al commit con rango de líneas, clase (regla, historial o estado), indicio de estado citado, modo de búsqueda o enlace seguido y texto. Una etiqueta detectada en el texto **no** es una calificación ni una aprobación.
+
+## La decisión tiene requisitos, no solo un presupuesto
+
+- El modo **search** limita a seis resultados y 18.000 caracteres como techo total de JSON, con un valor habitual de 6.000. Selecciona líneas completas alrededor de la coincidencia; si algo no cabe, no inventa un sustituto. `--mode fts` permite comparar texto puro, `--scope` y `--kind` filtran ruta o clase.
+- El modo **decision** exige un perfil explícito. Para **correa-a** trae la ficha vigente y control, lista del foco, resumen de las piezas vecinas no intervenidas, regla de material, filas exactas de la rúbrica y enlaces al original y la prueba. Para **transferencia**, trae procedimiento sin pistas, prueba y control de contexto. Si falta una fuente, el SHA no coincide, o el presupuesto no permite incluir una sección necesaria completa, no procede una decisión: recuperar la fuente o pedir un paquete más amplio.
+- `requires_visual_review` significa que el índice **no vio** original y prueba. Ábrelos por separado y coteja antes de juzgar. En los casos no visuales, `requires_review` indica que las fuentes están localizadas, no que la respuesta esté aprobada. Ante consultas fuera de este corpus, no inferir hechos de otro ámbito. Para el estado de trabajo manda la lista canónica, no una coincidencia antigua.
+
+## Wiki sobre las fuentes, no otra fuente de verdad
+
+El [índice de síntesis](../../wiki/INDEX.md) aplica una parte del [LLM Wiki de Karpathy](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f): fuentes originales versionadas y páginas intermedias breves con reglas, evidencia y límites. No se duplican estados vivos ni se copian conversaciones. FTS5 y los enlaces buscan también en esas síntesis; si hace falta una decisión, se recuperan las fuentes obligatorias igualmente. La curación de la wiki no es automática ni se declara validada una síntesis nueva por el mero hecho de indexarla.
+
+## Pruebas y alternativas
+
+`python -m unittest -q test_rag` prueba cambios incrementales, borrado, estado viejo, alcance, evidencia asistida por enlaces, abstención y el techo de salida. `python evaluar.py --db /tmp/escuela.sqlite --ref SHA_COMPLETO` y `python holdout.py --db /tmp/escuela.sqlite --ref SHA_COMPLETO` comparan métodos. Ver [resultados y límites](EVALUACION.md).
+
+- **FTS5 solo:** simple y bueno para identificadores exactos; pierde sinónimos e idioma.
+- **FTS5 + secciones, alias y enlaces:** elegido para este corpus. Las relaciones son explícitas, así que se puede auditar por qué llegó una prueba.
+- **Obsidian:** interfaz opcional sobre el mismo Markdown. Su CLI depende de la app; la búsqueda de las tandas no.
+- **Embeddings multilingües locales:** alternativa razonable si las paráfrasis o ES/EN fallan en pruebas nuevas. Antes de añadirlos medir si mejoran la recuperación sin ocultar el estado vigente ni introducir mantenimiento injustificado. No se instalaron ni se enviaron documentos a uno.
+- **Índice web estático o GraphDB aparte:** útiles si se requiere buscar en un sitio público construido o explorar grafos complejos, respectivamente. Aquí el índice de archivos y un salto explícito bastan como primera versión comprobada.
