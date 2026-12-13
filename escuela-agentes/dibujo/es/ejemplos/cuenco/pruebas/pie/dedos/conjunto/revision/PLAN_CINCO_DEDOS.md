@@ -129,3 +129,21 @@ Rúbrica v2: L5d (0,49 nominal) para el claro del plano, L5c (0,59) para distrib
 Preparar el grupo pie-correas en un directorio externo vacío, fijando 16daf51ad14f24b56735928f6325fbe484cb5f7f.
 
     python /path/to/estudio_f2_una_plano.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
+
+## Faceta sin raya distal en F2 533–535
+
+13 dic., tanda 22:00 Madrid. Se deshizo la raya clara interpolando dos tonos del propio estudio a sus lados. Sobre esa base se probó una faceta algo más alta, con y sin canto parcial, para no copiar la posición absoluta de la referencia. Se conservó la silueta y no se tocó el apoyo, ni los dedos vecinos, ni las correas.
+
+[Faceta sin raya distal en F2 533–535](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/f2/una/imagenes/PIE_F2_UNA_SIN_RAYA_COTEJO.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/f2/una/scripts/estudio_f2_una_sin_raya.py).
+
+- [x] **Verificado:** cambian 111, 205 y 205 píxeles. El exterior de la máscara permanece idéntico.
+- [ ] **533, descartado:** la raya se difumina, pero el plano queda sin lectura de uña.
+- [ ] **534, descartado:** la faceta proximal se lee como luz blanda de la piel.
+- [ ] **535, descartado:** el canto parcial no diferencia la placa a escala del pie.
+- [ ] **Pendiente:** cuando se retome F2, comprobar cuánto plano de uña queda visible con ese escorzo antes de retocar brillos.
+
+Rúbrica v2: L5d (0,49 nominal), brillo de la placa; L5c (0,59), dónde se pierde su límite. L2g (0,45) solo verifica el volumen, sin doble penalización. Sin peso efectivo calculado. F2 sigue en 1/4. FTS5 fijado y evidencia visual, sin QMD.
+
+Preparar el grupo pie-correas en un directorio externo vacío, fijando 92b2eaa42e9b0d8c7a79d39cc73b51c9eb5938f6.
+
+    python /path/to/estudio_f2_una_sin_raya.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png

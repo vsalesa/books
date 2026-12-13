@@ -129,3 +129,21 @@ Rubric v2: L5d (0.49 nominal) for the plane highlight, L5c (0.59) for the distri
 Prepare the pie-correas group in an empty external directory, pinned to 16daf51ad14f24b56735928f6325fbe484cb5f7f.
 
     python /path/to/estudio_f2_una_plano.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
+
+## Facet without the distal stripe on F2 533–535
+
+13 Dec., 22:00 Madrid session. The bright stripe was removed by interpolating between two tones sampled from the study itself. A slightly higher facet was tried on that base, with and without a partial edge, rather than copying the reference's absolute position. The silhouette, support, neighboring toes and straps were all left unchanged.
+
+[Facet without the distal stripe on F2 533–535](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/f2/una/imagenes/PIE_F2_UNA_SIN_RAYA_COTEJO.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/f2/una/scripts/estudio_f2_una_sin_raya.py).
+
+- [x] **Verified:** 111, 205 and 205 pixels change. The area outside the mask remains identical.
+- [ ] **533, rejected:** the stripe fades, but the plane no longer reads as a nail.
+- [ ] **534, rejected:** the proximal facet reads as soft light on skin.
+- [ ] **535, rejected:** the partial edge does not distinguish the plate at foot scale.
+- [ ] **Open:** when revisiting F2, check how much of the nail plane is visible under that foreshortening before editing highlights.
+
+Rubric v2: L5d (0.49 nominal), plate highlight; L5c (0.59), where its edge fades. L2g (0.45) checks volume only, with no double penalty. No effective weight calculated. F2 remains 1/4. Pinned FTS5 and visual evidence, no QMD.
+
+Prepare the pie-correas group in an empty external directory, pinned to 92b2eaa42e9b0d8c7a79d39cc73b51c9eb5938f6.
+
+    python /path/to/estudio_f2_una_sin_raya.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png

@@ -1,6 +1,6 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
-**Actualizado: 13 de diciembre de 2026, 21:30 Madrid.** Paquete: F2 y su uña, control 452, referencia anclada y rúbrica L5c/L5d/L2g. Revisados también la superposición y el pie entero. Las demás zonas conservan sus pendientes.
+**Actualizado: 13 de diciembre de 2026, 22:00 Madrid.** Paquete: F2 y su uña, control 452, referencia anclada y rúbrica L5c/L5d/L2g. Revisados también la superposición y el pie entero. Las demás zonas conservan sus pendientes.
 
 | Fuente | Qué entra y por qué | Qué queda fuera y cuándo sería útil |
 | --- | --- | --- |
@@ -54,3 +54,5 @@ Tanda 16:00: [salida de B bajo A](../pruebas/pie/correas/conjunto/recorrido-y-fo
 [13 dic., tanda 21:00 Madrid](../pruebas/pie/dedos/f1/revision/PLAN_MICRO_DEDO_GORDO.md#grafito-siguiendo-el-giro-de-f1-527529): La trama corta se pierde; las direccionales convierten los claros en pequeños rayones, no en reservas de grafito. Ninguna mejora se sostiene en el pie entero; conservar 452 y la puntuación. Tras dos hipótesis de textura local sin mejora en el conjunto, rotar a la uña de F2 sin desplazar su contorno: revisar su plano y dónde se pierde su borde libre.
 
 [13 dic., tanda 21:30 Madrid](../pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#plano-y-borde-libre-de-la-uña-f2-530532): Cambiar el claro y añadir un canto corto no convierte la raya en un plano legible. Ninguna variante mejora el pie entero; conservar 452 y la puntuación. Siguiente: retirar la raya distal antes de desplazar el claro de la placa hacia arriba; mantener F1, F3 y la suela.
+
+[13 dic., tanda 22:00 Madrid](../pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#faceta-sin-raya-distal-en-f2-533535): La raya distal deja de dominar el recorte, pero la faceta más alta sigue pareciendo un brillo de piel y no una uña en el pie entero. Ninguna variante se incorpora; se conserva 452. Dos tandas de luz de uña sin mejora en el pie completo. Rotar a D: aislar el tramo visible del talón y comprobar su apoyo sin inferir por dónde continúa ni reabrir C.

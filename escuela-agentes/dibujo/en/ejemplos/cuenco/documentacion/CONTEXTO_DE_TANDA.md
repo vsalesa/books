@@ -1,6 +1,6 @@
 # Bowl · What goes into the session context
 
-**Updated: 13 December 2026, 21:30 Madrid.** Packet: F2 and its nail, control 452, anchored reference and rubric L5c/L5d/L2g. Overlay and full foot also checked. All other areas retain their open items.
+**Updated: 13 December 2026, 22:00 Madrid.** Packet: F2 and its nail, control 452, anchored reference and rubric L5c/L5d/L2g. Overlay and full foot also checked. All other areas retain their open items.
 
 | Source | What enters and why | What stays out and when it would help |
 | --- | --- | --- |
@@ -54,3 +54,5 @@ The 12:00 session verified the foot controls and the F2/F3 contact zone; straps 
 [13 Dec., 21:00 Madrid session](../pruebas/pie/dedos/f1/revision/PLAN_MICRO_DEDO_GORDO.md#graphite-following-the-turn-of-f1-527529): The short weave disappears; directional passes turn highlights into small scratches rather than graphite paper reserves. No improvement holds in the full foot; retain 452 and the score. After two local texture hypotheses without improvement in the full foot, rotate to the F2 nail without moving its outline: check its plane and where its free edge fades.
 
 [13 Dec., 21:30 Madrid session](../pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#plane-and-free-edge-of-the-f2-nail-530532): Changing the highlight and adding a short edge does not turn the stripe into a legible plane. No variant improves the full foot; retain 452 and the score. Next: remove the distal stripe before moving the plate highlight higher; preserve F1, F3 and the sole.
+
+[13 Dec., 22:00 Madrid session](../pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#facet-without-the-distal-stripe-on-f2-533535): The distal stripe no longer dominates the crop, but the higher facet still reads as a skin highlight rather than a nail in the full foot. No variant adopted; retain 452. Two nail-light sessions without improvement in the full foot. Rotate to D: isolate the visible heel segment and check its contact without inferring its hidden route or reopening C.
