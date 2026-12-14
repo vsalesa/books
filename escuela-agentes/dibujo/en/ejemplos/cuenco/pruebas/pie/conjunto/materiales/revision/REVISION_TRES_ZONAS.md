@@ -493,3 +493,24 @@ Replay from a temporary directory with the 631 inputs and five prior scripts:
 ```bash
 python estudio_sandalia_planos_de_asiento.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_y_trama.py
 ```
+
+
+## Interrupted material boundaries 717–722
+
+**14 Dec., 18:00 Madrid session.** 721 breaks the bright rim at the toe and adds a fold on B, but the new light bands obscure the cane and the dark patches look painted on. Keep 690; trial 719 isolates the direction of the B fold for reference. Scores and master unchanged.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_BORDES_ENTRE_PLANOS_COTEJO.jpg) · [Microcrops](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_BORDES_ENTRE_PLANOS_MICRORRECORTES.png) · [Red vs. 690](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_BORDES_ENTRE_PLANOS_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_bordes_entre_planos.py).
+
+- [x] Observed before painting: at the toe, the reference's light face breaks into overlapping groups; at the heel the returns shorten and some edges disappear under the upper sole. B has a diagonal fold at the attachment.
+- [x] Checked six distinct trials against the reference and 690, including the 50% overlay. 721 changes 13,253 pixels. Median values (0–255): platform 183, wall 172, A 165, B 169, D 158. No change to skin, silhouette, cast shadow, A or C; the wall is brighter than B but with little separation.
+- [ ] 717–719: isolate toe, heel and B. The B diagonal reads better as form, but not yet as sewn leather.
+- [ ] 720–722: combine manually traced short faces and returns. 721 interrupts the toe highlight without the heavier patches of 722, but the edge loses much of the cane at whole-foot scale.
+- [ ] Next: preserve the 690 weave under any larger value changes. Redraw side and platform as distinct strokes with a shared shadow at their actual junction; compare an isolated B fold for continuity before adding thread.
+
+Rubric v2: L2d (0.67 nominal), L5c (0.59) and M2d (0.80). No double penalty or score change; effective weights not calculated. FTS5 pinned to the starting commit.
+
+Replay from a temporary directory with the 631 inputs and all six prior scripts in the same folder (the light-plane script calls the 690 script by name):
+
+```bash
+python estudio_sandalia_bordes_entre_planos.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py
+```

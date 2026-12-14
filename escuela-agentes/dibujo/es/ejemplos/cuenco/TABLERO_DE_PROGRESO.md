@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda 17:30 Madrid · Planos de luz en suela y cinchas 709–716 · 26 cotejos desde la lámina 690; sin nuevo envío.
+**Último cotejo para el SVG:** 14 dic., tanda 18:00 Madrid · Bordes interrumpidos entre planos 717–722 · 32 cotejos desde la lámina 690; sin nuevo envío.
+
+### Bordes interrumpidos entre planos 717–722
+
+[Cotejo](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_BORDES_ENTRE_PLANOS_COTEJO.jpg) · [Microrrecortes](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_BORDES_ENTRE_PLANOS_MICRORRECORTES.png) · [Rojo frente a 690](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_BORDES_ENTRE_PLANOS_CAMBIOS.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_bordes_entre_planos.py) · [Revisión y reproducción](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#bordes-interrumpidos-entre-planos-717722).
+
+La 721 rompe el ribete claro en punta y marca un pliegue en B, pero las nuevas franjas apagan la caña y las manchas oscuras parecen pintadas encima. Se conserva 690. La 719 aísla la dirección del pliegue de B como referencia. Nota y máster intactos. Siguiente: conservar el tejido de 690 bajo los cambios amplios de tono. Pintar cara lateral y plataforma con trazos distintos y una sombra compartida justo en la unión; cotejar la continuidad del pliegue de B aislado antes de añadir hilos.
 
 ### Planos de luz en suela y cinchas 709–716
 

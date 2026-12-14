@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., 17:30 Madrid session · Light planes on sole and straps 709–716 · 26 comparisons since image 690; no new image sent.
+**Latest comparison for the SVG:** 14 Dec., 18:00 Madrid session · Interrupted material boundaries 717–722 · 32 comparisons since image 690; no new image sent.
+
+### Interrupted material boundaries 717–722
+
+[Comparison](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_BORDES_ENTRE_PLANOS_COTEJO.jpg) · [Microcrops](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_BORDES_ENTRE_PLANOS_MICRORRECORTES.png) · [Red vs. 690](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_BORDES_ENTRE_PLANOS_CAMBIOS.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_bordes_entre_planos.py) · [Review and replay](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#interrupted-material-boundaries-717722).
+
+721 breaks the bright rim at the toe and adds a fold on B, but the new light bands obscure the cane and the dark patches look painted on. Keep 690; trial 719 isolates the direction of the B fold for reference. Scores and master unchanged. Next: preserve the 690 weave under any larger value changes. Redraw side and platform as distinct strokes with a shared shadow at their actual junction; compare an isolated B fold for continuity before adding thread.
 
 ### Light planes on sole and straps 709–716
 
