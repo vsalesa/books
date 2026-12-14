@@ -433,3 +433,22 @@ Ejecutar en un directorio temporal con el PNG de 631, su lámina y los cinco scr
 ```bash
 python estudio_sandalia_haces_irregulares.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_y_trama.py
 ```
+
+## Caña apilada y atados 697–702
+
+**14 dic., tanda 16:30 Madrid.** Se ensayaron haces longitudinales y atados cortos por separado en punta y talón. Las capas se ven en el recorte, pero al quitar el trenzado de los extremos la punta queda demasiado lisa y el talón no gana lectura en el pie entero. Se conserva 690, sin cambios de nota ni máster.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SUELA_CANA_APILADA_COTEJO.jpg) · [Microrrecortes](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SUELA_CANA_APILADA_MICRORRECORTES.png) · [Rojo frente a 690](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SUELA_CANA_APILADA_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_cana_apilada.py).
+
+- [x] Seis variantes inspeccionadas con original, 690 y superposición al 50 %. 702 cambia 2.262 píxeles de los dos extremos del canto. Las medianas de punta, talón y canto completo se mantienen cerca de 179, 182 y 181; suela clara, plataforma y apoyo intactos.
+- [ ] 697–699: haces por capas, primero aislar punta y talón, luego unir, sin atados.
+- [ ] 700–702: añadir cruces cortos de atado y cotejar. Se lee mejor la dirección longitudinal en detalle, no la unión del material a escala final.
+- [ ] Siguiente: conservar una parte del trenzado de 690 y superponer fibras partidas en dos grupos de cada extremo. Colocar los atados en las transiciones de capa, no sobre un tramo liso. Quedan abiertos el cosido y los demás pendientes.
+
+Rúbrica v2: L2g (0,45 nominal), L5c (0,59) y M2d (0,80); sin doble penalización, pesos efectivos no calculados, calificaciones sin cambio. FTS5 fijado y control de conjunto abierto directamente.
+
+Ejecutar en un directorio temporal con el PNG de 631, su lámina y los cinco scripts previos:
+
+```bash
+python estudio_sandalia_cana_apilada.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_y_trama.py
+```

@@ -1,6 +1,6 @@
 # Sandal · Checklist for all straps
 
-**14 Dec., 16:00 Madrid session:** [Cane bundles at toe and heel 691–696](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#cane-bundles-at-toe-and-heel-691696). Unequal widths and different turns were tried at the toe and heel, without touching the middle of the sole or the leather. The grid breaks up somewhat in the crop, but the whole foot still shows a regular edging rather than the layered cane of the reference. Retain 690 as the study; the master is unchanged.
+**14 Dec., 16:30 Madrid session:** [Stacked cane and bindings 697–702](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#stacked-cane-and-bindings-697702). Longitudinal bundles and short bindings were tested separately at toe and heel. The layers show in the crop, but removing the weave at the ends leaves the toe too smooth and does not improve the heel at full-foot scale. Retain 690, without changing scores or the master.
 
 **14 Dec., live review from 11:49 Madrid:** [Light sole and midtone straps 623–631](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#light-sole-and-midtone-straps-623631). The woven side from toe to heel and the visible platform under the toes and heel are lightened separately. The four visible leather faces are lighter but stay below both sole planes in value. 631 is a value study, not a finished piece: the leather is still too smooth, and broken wear highlights and crossed threads are missing. Keep 452 and leave the master untouched; next, recover those cues without darkening the masses again.
 

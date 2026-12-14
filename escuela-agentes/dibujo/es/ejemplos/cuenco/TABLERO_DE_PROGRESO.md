@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda 16:00 Madrid · Haces de caña en punta y talón 691–696 · 6 cotejos desde la lámina 690; sin nuevo envío.
+**Último cotejo para el SVG:** 14 dic., tanda 16:30 Madrid · Caña apilada y atados 697–702 · 12 cotejos desde la lámina 690; sin nuevo envío.
+
+### Caña apilada y atados 697–702
+
+[Cotejo](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SUELA_CANA_APILADA_COTEJO.jpg) · [Microrrecortes](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SUELA_CANA_APILADA_MICRORRECORTES.png) · [Rojo frente a 690](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SUELA_CANA_APILADA_CAMBIOS.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_cana_apilada.py) · [Revisión con estados](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#caña-apilada-y-atados-697702).
+
+Se ensayaron haces longitudinales y atados cortos por separado en punta y talón. Las capas se ven en el recorte, pero al quitar el trenzado de los extremos la punta queda demasiado lisa y el talón no gana lectura en el pie entero. Se conserva 690, sin cambios de nota ni máster.
 
 ### Haces de caña en punta y talón 691–696
 

@@ -433,3 +433,22 @@ Run from a temporary directory with the 631 PNG, the comparison sheet, and the f
 ```bash
 python estudio_sandalia_haces_irregulares.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_y_trama.py
 ```
+
+## Stacked cane and bindings 697–702
+
+**14 Dec., 16:30 Madrid session.** Longitudinal bundles and short bindings were tested separately at toe and heel. The layers show in the crop, but removing the weave at the ends leaves the toe too smooth and does not improve the heel at full-foot scale. Retain 690, without changing scores or the master.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SUELA_CANA_APILADA_COTEJO.jpg) · [Microcrops](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SUELA_CANA_APILADA_MICRORRECORTES.png) · [Red changes against 690](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SUELA_CANA_APILADA_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_cana_apilada.py).
+
+- [x] Six variants inspected against the reference, 690 and a 50% overlay. 702 changes 2,262 pixels at the two ends of the sole wall. Median values for toe, heel and wall remain around 179, 182 and 181; the light sole, platform and contact are intact.
+- [ ] 697–699: build layered bundles separately at toe and heel, then combine without bindings.
+- [ ] 700–702: add short binding crossings and compare. Longitudinal direction reads better in the detail, but the join does not read at final scale.
+- [ ] Next: retain some of the 690 weave and add split fibres in two groups at each end. Place bindings at layer transitions, not over a smooth stretch. Keep stitching and the other checks open.
+
+Rubric v2: L2g (0.45 nominal), L5c (0.59) and M2d (0.80); no double counting, effective weights not estimated and scores unchanged. FTS5 was pinned and the full-foot control opened directly.
+
+Run from a temporary directory with the 631 PNG, the comparison sheet, and the five earlier scripts:
+
+```bash
+python estudio_sandalia_cana_apilada.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_y_trama.py
+```
