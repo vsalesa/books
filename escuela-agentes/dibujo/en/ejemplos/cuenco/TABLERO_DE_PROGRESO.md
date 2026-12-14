@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., 12:00 Madrid session and live follow-up · Strap wear and crossings 632–642 · 11 comparisons since 631, no new image sent; retain 631 as value control.
+**Latest comparison for the SVG:** 14 Dec., 12:30 Madrid session · Thread anchoring and matte wear 643–650 · 19 comparisons since 631, no new image sent; retain 631 as value control.
+
+### Thread anchoring and matte wear 643–650
+
+[Comparison](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_HILO_CONTINUO_COTEJO.jpg) · [Microcrops](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_HILO_CONTINUO_MICRORRECORTES.png) · [Red changes against 631](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_HILO_CONTINUO_CAMBIOS.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_hilo_continuo.py) · [Review and checklist](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#thread-anchoring-and-matte-wear-643650).
+
+Three trial crossings on A now start at defined holes; the lower thread is interrupted at the actual intersection. Matte wear on B and D reads better in the crop; at full-foot scale it still looks like a band, and the stitches on A do not read as a seam. Retain 631 as the value control, 452 as working baseline and the master unchanged. Next: rebuild two continuous seam runs from the reference rhythm and break up the wear band by redistributing its masses before adding grain.
 
 ### Strap wear and crossings 632–642
 

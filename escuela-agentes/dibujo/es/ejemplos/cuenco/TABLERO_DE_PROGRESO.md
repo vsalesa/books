@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda 12:00 Madrid y continuación en directo · Desgaste y cruces de las cinchas 632–642 · 11 cotejos desde 631, sin nuevo envío de imagen; se conserva 631 como control de tono.
+**Último cotejo para el SVG:** 14 dic., tanda 12:30 Madrid · Anclaje de hilo y desgaste mate 643–650 · 19 cotejos desde 631, sin nuevo envío de imagen; se conserva 631 como control de tono.
+
+### Anclaje de hilo y desgaste mate 643–650
+
+[Cotejo](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_HILO_CONTINUO_COTEJO.jpg) · [Microrrecortes](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_HILO_CONTINUO_MICRORRECORTES.png) · [Rojo frente a 631](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_HILO_CONTINUO_CAMBIOS.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_hilo_continuo.py) · [Revisión con estados](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#anclaje-de-hilo-y-desgaste-mate-643650).
+
+Tres cruces ensayados en A ya parten de perforaciones definidas; la hebra inferior se interrumpe en la intersección real. El desgaste mate de B y D se lee mejor en recorte; a escala del pie aún parece una banda y las puntadas de A no forman un cosido legible. Retener 631 como control tonal, 452 como base y el máster intacto. Siguiente: reconstruir dos tramos de costura continua a partir del ritmo del original y romper la banda de desgaste redistribuyendo sus masas antes de añadir grano.
 
 ### Desgaste y cruces de las cinchas 632–642
 

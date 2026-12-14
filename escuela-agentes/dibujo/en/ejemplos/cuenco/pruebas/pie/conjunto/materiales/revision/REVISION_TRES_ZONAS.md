@@ -274,3 +274,23 @@ Run in a temporary directory with the 631 PNG, comparison sheet and mask script:
 ```bash
 python estudio_sandalia_desgaste_y_cruces.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py
 ```
+
+## Thread anchoring and matte wear 643–650
+
+**14 Dec., 12:30 Madrid session.** Three trial crossings on A now start at defined holes; the lower thread is interrupted at the actual intersection. Matte wear on B and D reads better in the crop; at full-foot scale it still looks like a band, and the stitches on A do not read as a seam. Retain 631 as the value control, 452 as working baseline and the master unchanged. Next: rebuild two continuous seam runs from the reference rhythm and break up the wear band by redistributing its masses before adding grain.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_HILO_CONTINUO_COTEJO.jpg) · [Microcrops](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_HILO_CONTINUO_MICRORRECORTES.png) · [Red changes against 631](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_HILO_CONTINUO_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_hilo_continuo.py).
+
+- [x] **Checks:** 8 variants inspected against the reference, 631 and full foot; 650 changes 2,256 pixels only on A, B and D. C and the sole are untouched. The 50% overlay is diagnostic; no reference pixels were used in painting.
+- [ ] **643–645, thread on A:** compare crossings with and without lower-thread occlusion; review three pairs of bridges. The interruption is now at the right geometric point, but the thread still does not read as a sequence at final scale.
+- [ ] **646–648, leather B/D:** test the matte patches separately and together. Lights better explain the turn in the crop, but become a band at full scale.
+- [ ] **649–650, integration:** neither variant is adopted. The 631 value hierarchy is retained.
+- [ ] **Next:** rebuild stitching rhythm on two visible runs and vary width, edge and orientation of the matte masses. C, sole, toes, blanket and gravel remain open.
+
+Rubric v2: M2d (0.80 nominal) for continuity and occlusion; L2g (0.45) for relief lighting; M3b (0.80) and L5c (0.59) for reflection and edges, without double counting. Effective weights were not estimated and scores are unchanged. FTS5 was pinned; the missing whole-foot control was opened directly.
+
+Run from a temporary directory with the 631 PNG, its comparison sheet and the mask script:
+
+```bash
+python estudio_sandalia_hilo_continuo.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py
+```

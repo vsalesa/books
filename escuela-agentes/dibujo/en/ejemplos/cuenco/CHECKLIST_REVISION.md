@@ -5,7 +5,7 @@
 Tick a box only when it scores 4/4, has verified status and has evidence. A trial, provisional selection, 3/4 or missing score does not close a check.
 This list is generated from the [progress board](TABLERO_DE_PROGRESO.md#latest-development-of-the-drawing); do not edit it separately.
 
-**Latest review:** 14 Dec., 12:00 Madrid session and live follow-up · Strap wear and crossings 632–642 · 11 comparisons since 631, no new image sent; retain 631 as value control.
+**Latest review:** 14 Dec., 12:30 Madrid session · Thread anchoring and matte wear 643–650 · 19 comparisons since 631, no new image sent; retain 631 as value control.
 
 ## Bowl
 

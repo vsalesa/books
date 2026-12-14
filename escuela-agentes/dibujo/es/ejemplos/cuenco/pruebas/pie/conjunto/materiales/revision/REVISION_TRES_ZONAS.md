@@ -274,3 +274,23 @@ Ejecutar en un directorio temporal con el PNG de 631, su lámina y el script de 
 ```bash
 python estudio_sandalia_desgaste_y_cruces.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py
 ```
+
+## Anclaje de hilo y desgaste mate 643–650
+
+**14 dic., tanda 12:30 Madrid.** Tres cruces ensayados en A ya parten de perforaciones definidas; la hebra inferior se interrumpe en la intersección real. El desgaste mate de B y D se lee mejor en recorte; a escala del pie aún parece una banda y las puntadas de A no forman un cosido legible. Retener 631 como control tonal, 452 como base y el máster intacto. Siguiente: reconstruir dos tramos de costura continua a partir del ritmo del original y romper la banda de desgaste redistribuyendo sus masas antes de añadir grano.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_HILO_CONTINUO_COTEJO.jpg) · [Microrrecortes](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_HILO_CONTINUO_MICRORRECORTES.png) · [Rojo frente a 631](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_HILO_CONTINUO_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_hilo_continuo.py).
+
+- [x] **Controles:** 8 variantes inspeccionadas con original, 631 y pie entero; la 650 cambia 2.256 píxeles solo en A, B y D. C y suela intactos. Superposición al 50 % para diagnóstico; no se utilizaron píxeles del original para pintar.
+- [ ] **643–645, hilo A:** comparar cruces sin y con oclusión inferior; revisar tres parejas de puentes. Se resuelve dónde se interrumpe la hebra, pero el hilo todavía no se encadena a escala final.
+- [ ] **646–648, cuero B/D:** los parches mates se ensayan aislados y juntos. Los claros explican mejor el giro en recorte, pero en conjunto se vuelven una banda.
+- [ ] **649–650, integración:** no se adopta ninguna variante. Se conserva la jerarquía clara de la 631.
+- [ ] **Siguiente:** reconstruir el ritmo del cosido en dos tramos visibles y variar anchura, borde y orientación de las masas mates. Se dejan abiertos C, suela, dedos, manta y pedregal.
+
+Rúbrica v2: M2d (0,80 nominal) para continuidad y oclusión; L2g (0,45) para luces del relieve; M3b (0,80) y L5c (0,59) para reflejo y bordes, sin doble penalización. Pesos efectivos no calculados y notas sin cambio. FTS5 fijado; se abrió directamente el control de conjunto que faltaba.
+
+Ejecutar en un directorio temporal con el PNG de 631, su lámina y el script de máscaras:
+
+```bash
+python estudio_sandalia_hilo_continuo.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py
+```

@@ -5,7 +5,7 @@
 Una casilla se marca solo con 4/4, un estado verificado y evidencia. Un ensayo, una selección provisional, un 3/4 o una nota ausente no cierran una comprobación.
 Esta lista se genera desde el [tablero](TABLERO_DE_PROGRESO.md#última-evolución-del-dibujo), no se edita por separado.
 
-**Última revisión:** 14 dic., tanda 12:00 Madrid y continuación en directo · Desgaste y cruces de las cinchas 632–642 · 11 cotejos desde 631, sin nuevo envío de imagen; se conserva 631 como control de tono.
+**Última revisión:** 14 dic., tanda 12:30 Madrid · Anclaje de hilo y desgaste mate 643–650 · 19 cotejos desde 631, sin nuevo envío de imagen; se conserva 631 como control de tono.
 
 ## Cuenco
 
