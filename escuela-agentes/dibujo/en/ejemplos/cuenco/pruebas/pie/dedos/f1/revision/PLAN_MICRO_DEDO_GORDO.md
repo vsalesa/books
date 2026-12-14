@@ -68,3 +68,21 @@ Rubric v2: L2g (0.45 nominal), coherent micro-relief planes; L5c (0.59), firm, s
 Prepare the pie-correas group in an empty external directory, pinning `3a3b80f83f3128a94666d427d4bff7ee45613166`.
 
     python /path/to/estudio_f1_plano_una.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
+
+## Lateral edge of the F1 nail 575–577
+
+**14 Dec., 05:30 Madrid session.** The nail’s lateral edge is clearer in the crop, but merges with the toe crease in the full foot. No variant adopted; retain 452.
+
+[Lateral edge of the F1 nail 575–577](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/f1/una/imagenes/PIE_F1_BORDE_PERDIDO_UNA_COTEJO.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/f1/una/scripts/estudio_f1_borde_perdido_una.py).
+
+- [x] **Verified:** 155, 151 and 167 pixels changed within the inner mask. Toe outline, neighboring toe, sole and straps remain untouched.
+- [ ] **575, rejected:** the interrupted edge is too faint when reduced.
+- [ ] **576, rejected:** the lateral shadow and plane read in the crop, but the nail is no clearer in the full foot.
+- [ ] **577, rejected:** the short dark turn reads more as a crease than as the nail boundary.
+- [ ] **Pending:** keep F1 open after two hypotheses without improvement in the full foot. Do not strengthen the edge without reviewing its position relative to the nail base and side.
+
+Rubric v2: L5c (0.59 nominal), firm, soft or lost edge; L2g (0.45), coherent micro-relief, without double penalty. Effective weights not calculated; no changes to scores or master.
+
+Prepare the pie-correas group in an empty external directory, pinning `e72f86e8052612d66e39c482f40e25ced196cddf`.
+
+    python /path/to/estudio_f1_borde_perdido_una.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png

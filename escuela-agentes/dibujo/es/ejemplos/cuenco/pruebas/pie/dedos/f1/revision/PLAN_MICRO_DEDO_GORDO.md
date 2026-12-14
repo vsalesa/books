@@ -68,3 +68,21 @@ Rúbrica v2: L2g (0,45 nominal), caras coherentes del microrelieve; L5c (0,59), 
 Preparar el grupo pie-correas en un directorio externo vacío, fijando `3a3b80f83f3128a94666d427d4bff7ee45613166`.
 
     python /path/to/estudio_f1_plano_una.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
+
+## Borde lateral de la uña F1 575–577
+
+**14 dic., tanda 05:30 Madrid.** El borde lateral de la uña se distingue al ampliar, pero se confunde con el pliegue del dedo en el pie entero. No se incorpora ninguna variante; se conserva 452.
+
+[Borde lateral de la uña F1 575–577](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/f1/una/imagenes/PIE_F1_BORDE_PERDIDO_UNA_COTEJO.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/f1/una/scripts/estudio_f1_borde_perdido_una.py).
+
+- [x] **Verificado:** cambian 155, 151 y 167 píxeles de la máscara interior. El perfil del dedo, el vecino, la suela y las correas quedan intactos.
+- [ ] **575, descartado:** el borde discontinuo es demasiado tenue al reducir.
+- [ ] **576, descartado:** la sombra lateral y el plano se distinguen en el recorte, pero el pie entero no muestra mejor la uña.
+- [ ] **577, descartado:** el giro oscuro corto se lee más como un pliegue que como el límite de la uña.
+- [ ] **Pendiente:** mantener F1 abierto después de dos hipótesis sin mejora en el conjunto. No intensificar este borde sin revisar su ubicación respecto a la base y al lateral de la uña.
+
+Rúbrica v2: L5c (0,59 nominal), borde firme, suave o perdido; L2g (0,45), coherencia del microrelieve, sin doble penalización. Pesos efectivos no calculados y sin cambios de nota ni máster.
+
+Preparar el grupo pie-correas en un directorio externo vacío, fijando `e72f86e8052612d66e39c482f40e25ced196cddf`.
+
+    python /path/to/estudio_f1_borde_perdido_una.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png

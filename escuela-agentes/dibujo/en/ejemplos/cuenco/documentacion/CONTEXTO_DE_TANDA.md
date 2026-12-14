@@ -1,6 +1,6 @@
 # Bowl · What goes into the session context
 
-**Updated: 14 December 2026, 05:00 Madrid.** Next hypothesis: rebuild just one lateral edge of F1’s nail, keeping the outline fixed and controlling the central highlight first.
+**Updated: 14 December 2026, 05:30 Madrid.** Rotate to the lower stretch of D: check where its shadow merges into the sole and where leather remains visible, without inferring the hidden connection to C.
 
 | Source | What enters and why | What stays out and when it would help |
 | --- | --- | --- |
@@ -94,3 +94,6 @@ The 12:00 session verified the foot controls and the F2/F3 contact zone; straps 
 
 
 05:00 Madrid: [F1 nail plate 572–574](../pruebas/pie/dedos/f1/revision/PLAN_MICRO_DEDO_GORDO.md#f1-nail-plate-572574). Pinned FTS5 recovered the F1 plan; reference, control, crop, 50% overlay and full foot were compared. F1’s nail is a little clearer in the crop, particularly with the short edge, but still merges with a skin highlight in the full foot. No variant adopted; retain 452. Next hypothesis: rebuild just one lateral edge of F1’s nail, keeping the outline fixed and controlling the central highlight first.
+
+
+05:30 Madrid: [Lateral edge of the F1 nail 575–577](../pruebas/pie/dedos/f1/revision/PLAN_MICRO_DEDO_GORDO.md#lateral-edge-of-the-f1-nail-575577). Pinned FTS5 recovered the F1 plan and 572–574; reference, control, crop, 50% overlay and full foot were compared. The nail’s lateral edge is clearer in the crop, but merges with the toe crease in the full foot. No variant adopted; retain 452. Rotate to the lower stretch of D: check where its shadow merges into the sole and where leather remains visible, without inferring the hidden connection to C.

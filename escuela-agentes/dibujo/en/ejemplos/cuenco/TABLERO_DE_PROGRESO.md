@@ -31,7 +31,11 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., 05:00 Madrid session · F1 nail plate 572–574 · 81 new comparisons since sharing 491–493.
+**Latest comparison for the SVG:** 14 Dec., 05:30 Madrid session · Lateral edge of the F1 nail 575–577 · 84 new comparisons since sharing 491–493.
+
+### Lateral edge of the F1 nail 575–577
+
+[Lateral edge of the F1 nail 575–577](../../../common/ejemplos/cuenco/pruebas/pie/dedos/f1/una/imagenes/PIE_F1_BORDE_PERDIDO_UNA_COTEJO.jpg) · [575–577](pruebas/pie/dedos/f1/revision/PLAN_MICRO_DEDO_GORDO.md#lateral-edge-of-the-f1-nail-575577). The nail’s lateral edge is clearer in the crop, but merges with the toe crease in the full foot. No variant adopted; retain 452.
 
 ### F1 nail plate 572–574
 

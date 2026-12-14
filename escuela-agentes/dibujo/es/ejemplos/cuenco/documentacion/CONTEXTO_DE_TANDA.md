@@ -1,6 +1,6 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
-**Actualizado: 14 de diciembre de 2026, 05:00 Madrid.** Próxima hipótesis: reconstruir un solo borde lateral de la uña de F1, manteniendo la silueta y controlando antes el claro central.
+**Actualizado: 14 de diciembre de 2026, 05:30 Madrid.** Se rota al tramo inferior de D: revisar dónde se pierde su sombra en la suela y dónde aún se ve el cuero, sin inferir su conexión oculta con C.
 
 | Fuente | Qué entra y por qué | Qué queda fuera y cuándo sería útil |
 | --- | --- | --- |
@@ -94,3 +94,6 @@ Tanda 16:00: [salida de B bajo A](../pruebas/pie/correas/conjunto/recorrido-y-fo
 
 
 05:00 Madrid: [Plano de la uña F1 572–574](../pruebas/pie/dedos/f1/revision/PLAN_MICRO_DEDO_GORDO.md#plano-de-la-uña-f1-572574). FTS5 al SHA fijado recuperó el plan de F1; se compararon original, control, recorte, 50 % y pie. La uña de F1 se distingue algo mejor en el recorte, sobre todo con el borde corto, pero en el pie entero aún se confunde con un claro de la piel. No se incorpora ninguna variante; se conserva 452. Próxima hipótesis: reconstruir un solo borde lateral de la uña de F1, manteniendo la silueta y controlando antes el claro central.
+
+
+05:30 Madrid: [Borde lateral de la uña F1 575–577](../pruebas/pie/dedos/f1/revision/PLAN_MICRO_DEDO_GORDO.md#borde-lateral-de-la-uña-f1-575577). FTS5 al SHA fijado recuperó el plan de F1 y 572–574; se compararon original, control, recorte, 50 % y pie. El borde lateral de la uña se distingue al ampliar, pero se confunde con el pliegue del dedo en el pie entero. No se incorpora ninguna variante; se conserva 452. Se rota al tramo inferior de D: revisar dónde se pierde su sombra en la suela y dónde aún se ve el cuero, sin inferir su conexión oculta con C.

@@ -31,7 +31,11 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda 05:00 Madrid · Plano de la uña F1 572–574 · 81 cotejos nuevos desde el envío 491–493.
+**Último cotejo para el SVG:** 14 dic., tanda 05:30 Madrid · Borde lateral de la uña F1 575–577 · 84 cotejos nuevos desde el envío 491–493.
+
+### Borde lateral de la uña F1 575–577
+
+[Borde lateral de la uña F1 575–577](../../../common/ejemplos/cuenco/pruebas/pie/dedos/f1/una/imagenes/PIE_F1_BORDE_PERDIDO_UNA_COTEJO.jpg) · [575–577](pruebas/pie/dedos/f1/revision/PLAN_MICRO_DEDO_GORDO.md#borde-lateral-de-la-uña-f1-575577). El borde lateral de la uña se distingue al ampliar, pero se confunde con el pliegue del dedo en el pie entero. No se incorpora ninguna variante; se conserva 452.
 
 ### Plano de la uña F1 572–574
 
