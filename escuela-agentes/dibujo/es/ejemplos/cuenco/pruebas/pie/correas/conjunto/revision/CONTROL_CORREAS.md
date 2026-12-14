@@ -1,6 +1,6 @@
 # Sandalia · Control de todas las correas
 
-**Estado total: ABIERTO · 1/30 comprobaciones.** Foco de dibujo: cara inferior de D junto a la suela; las demás zonas conservan sus pendientes.
+**Estado total: ABIERTO · 1/30 comprobaciones.** Foco de dibujo: cuero y cosido de A sin alterar la forma; las demás zonas conservan sus pendientes.
 
 [Mapa de las cuatro piezas](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md) · [Última prueba de A](../../a/ULTIMA_VERSION.md) · [Checklist global del dibujo](../../../../../CHECKLIST_REVISION.md).
 
@@ -17,6 +17,8 @@ Al cambiar de foco, actualizar solo las comprobaciones intervenidas y mantener l
 - [ ] **Cuero: giro, degradado y brillo** · **Pendiente: ensayado**. Las 476–478 no mejoran la lectura a tamaño del pie. [Cotejo y siguiente hipótesis](../../a/costuras/revision/REVISION_ACTUAL.md#giro-y-desgaste-476478).
 - [ ] **Unión a la suela y salida lejana** · **Pendiente**. Comprobar el asiento sin borde doble ni claro interpuesto; registrar por separado la parte visible del retorno A2.
 - [ ] **Lectura conjunta** · **Pendiente**. Volver al pie entero y comprobar que el cuero conserva espesor, hilo y apoyo sin tocar C.
+
+[Cara del cuero y anclaje del cosido A 581–583](../../a/costuras/revision/REVISION_ACTUAL.md#cara-del-cuero-y-anclaje-del-cosido-a-581583): El degradado central se ve a escala del pie, pero sigue pareciendo un brillo liso. El cosido se distingue al ampliar, no en el pie entero. Ninguna variante se incorpora; se conserva 452.
 
 ## B · empeine
 

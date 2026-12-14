@@ -1,6 +1,6 @@
 # Correa A · Lista de la revisión de cantos y material
 
-**Estado: ABIERTA · 1/7 comprobaciones verificadas.** Última tanda A 04:30 Madrid, 569–571. [Volver al tablero](../../../../../../TABLERO_DE_PROGRESO.md).
+**Estado: ABIERTA · 1/7 comprobaciones verificadas.** Última tanda A 06:30 Madrid, 581–583. [Volver al tablero](../../../../../../TABLERO_DE_PROGRESO.md).
 
 - [x] **Cobertura del empeine, sin regresión** · **Verificada**. El contorno de la base 452 se mantiene; el script comprueba que la piel y la suela quedan fuera de la zona modificada. [Cotejo](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_COSTURAS_POR_CANTO_COTEJO.jpg).
 - [ ] **Canto hacia los dedos: raíz y paso del hilo** · **Candidatos no aceptados**. Las 566–568 suavizan la entrada, pero no hacen legible la unión a escala del pie. [Compresión de las entradas del hilo A 566–568](#compresión-de-las-entradas-del-hilo-a-566568). [Plano de cuero bajo el cosido A 569–571](#plano-de-cuero-bajo-el-cosido-a-569571). El plano de cuero ensayado parece un ribete y no resuelve el anclaje.
@@ -151,3 +151,21 @@ Rúbrica v2: L2d (0,67 nominal), continuidad del giro; L5c (0,59), distribución
 Preparar el grupo pie-correas en un directorio externo vacío, fijando `dab83a106105eebda5ccd64e8ba465707ca5c0a5`.
 
     python /path/to/estudio_a_cuero_bajo_costura.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
+
+## Cara del cuero y anclaje del cosido A 581–583
+
+**14 dic., tanda 06:30 Madrid.** El degradado central se ve a escala del pie, pero sigue pareciendo un brillo liso. El cosido se distingue al ampliar, no en el pie entero. Ninguna variante se incorpora; se conserva 452. Se juzgó un cambio por capa y luego su combinación, sin incorporar píxeles de la referencia. El original presenta un giro gradual y material irregular; en 452 se conserva la forma, pero falta variación en la cara del cuero y no se leen ambos cantos cosidos.
+
+[Cara del cuero y anclaje del cosido A 581–583](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_CARA_Y_ANCLAJE_COTEJO.jpg) · [Vista separada: cambios en rojo frente a 452](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_CARA_Y_ANCLAJE_CAMBIOS.png) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/scripts/estudio_a_cara_y_anclaje.py).
+
+- [x] **Verificado:** máscaras disjuntas; silueta, piel, suela y C intactas.
+- [ ] **581, no integrada:** 1.679 píxeles en la cara; el brillo gira pero sigue liso y demasiado concentrado.
+- [ ] **582, no integrada:** 301 píxeles (183 en el canto interior, 118 en el exterior); se ven entradas y dos hebras locales al ampliar, pero no se lee la puntada en el pie entero.
+- [ ] **583, no integrada:** 1.980 píxeles, ambas capas; no basta con sumarlas para que el acabado se lea.
+- [ ] **Siguiente:** Separar el brillo en planos de desgaste con bordes interrumpidos y comprobar el relieve de la puntada antes de llevar el acabado a las demás correas y a la suela.
+
+Rúbrica v2: L2d (0,67 nominal), giro; M3b (0,80), tamaño y nitidez del reflejo; M2d (0,80), unión del hilo; L2g (0,45), microrelieve. No se estimó peso efectivo ni se puntuó dos veces. Diagnóstico de cosido asistido; FTS5 fijado, fuentes y original verificados, comparación al 50 % y conjunto. Rojo = cambio de píxel contra 452, no mejora ni parte de la pintura.
+
+Preparar el grupo pie-correas en un directorio externo vacío, fijando `c7fa381a6bd0e5edf21cd2441133ca673f10765e`.
+
+    python /path/to/estudio_a_cara_y_anclaje.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png

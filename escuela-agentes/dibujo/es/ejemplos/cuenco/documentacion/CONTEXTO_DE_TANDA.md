@@ -1,6 +1,6 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
-**Actualizado: 14 de diciembre de 2026, 06:00 Madrid.** Próxima tanda: delimitar cuero, plantilla y canto visibles en D antes de intentar otro cambio de luz. A y C no cambian.
+**Actualizado: 14 de diciembre de 2026, 06:30 Madrid.** Separar el brillo en planos de desgaste con bordes interrumpidos y comprobar el relieve de la puntada antes de llevar el acabado a las demás correas y a la suela.
 
 | Fuente | Qué entra y por qué | Qué queda fuera y cuándo sería útil |
 | --- | --- | --- |
@@ -99,3 +99,5 @@ Tanda 16:00: [salida de B bajo A](../pruebas/pie/correas/conjunto/recorrido-y-fo
 05:30 Madrid: [Borde lateral de la uña F1 575–577](../pruebas/pie/dedos/f1/revision/PLAN_MICRO_DEDO_GORDO.md#borde-lateral-de-la-uña-f1-575577). FTS5 al SHA fijado recuperó el plan de F1 y 572–574; se compararon original, control, recorte, 50 % y pie. El borde lateral de la uña se distingue al ampliar, pero se confunde con el pliegue del dedo en el pie entero. No se incorpora ninguna variante; se conserva 452. Se rota al tramo inferior de D: revisar dónde se pierde su sombra en la suela y dónde aún se ve el cuero, sin inferir su conexión oculta con C.
 
 [14 dic., tanda 06:00 Madrid](../pruebas/pie/correas/conjunto/revision/CONTROL_CORREAS.md#cara-inferior-de-d-578580): Las tres variantes aclaran la franja junto al canto, pero el claro sigue pareciendo un borde de la suela, no la cara de cuero de D. Ninguna mejora se sostiene en el pie entero; conservar 452. Próxima tanda: delimitar cuero, plantilla y canto visibles en D antes de intentar otro cambio de luz. A y C no cambian.
+
+[14 dic., tanda 06:30 Madrid](../pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#cara-del-cuero-y-anclaje-del-cosido-a-581583): El degradado central se ve a escala del pie, pero sigue pareciendo un brillo liso. El cosido se distingue al ampliar, no en el pie entero. Ninguna variante se incorpora; se conserva 452. Separar el brillo en planos de desgaste con bordes interrumpidos y comprobar el relieve de la puntada antes de llevar el acabado a las demás correas y a la suela.

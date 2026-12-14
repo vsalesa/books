@@ -31,7 +31,15 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda 06:00 Madrid · Cara inferior de D 578–580 · 87 cotejos nuevos desde el envío 491–493.
+**Último cotejo para el SVG:** 14 dic., tanda 06:30 Madrid · Cara del cuero y anclaje del cosido A 581–583 · 90 cotejos nuevos desde el envío 491–493.
+
+### Cara del cuero y anclaje del cosido A 581–583
+
+[Cara del cuero y anclaje del cosido A 581–583](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_CARA_Y_ANCLAJE_COTEJO.jpg) · [Vista separada: cambios en rojo frente a 452](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_CARA_Y_ANCLAJE_CAMBIOS.png) · [581–583](pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#cara-del-cuero-y-anclaje-del-cosido-a-581583). El degradado central se ve a escala del pie, pero sigue pareciendo un brillo liso. El cosido se distingue al ampliar, no en el pie entero. Ninguna variante se incorpora; se conserva 452.
+
+1. **581 · Cuero:** degradado central.
+2. **582 · Cosido:** entradas y hebras en los cantos.
+3. **583 · Conjunto:** ambas capas, sin tocar la silueta.
 
 ### Cara inferior de D 578–580
 

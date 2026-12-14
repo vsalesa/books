@@ -31,7 +31,15 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., 06:00 Madrid session · Lower face of D 578–580 · 87 new comparisons since sharing 491–493.
+**Latest comparison for the SVG:** 14 Dec., 06:30 Madrid session · Strap A leather face and stitch anchoring 581–583 · 90 new comparisons since sharing 491–493.
+
+### Strap A leather face and stitch anchoring 581–583
+
+[Strap A leather face and stitch anchoring 581–583](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_CARA_Y_ANCLAJE_COTEJO.jpg) · [Separate view: changes in red against 452](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_CARA_Y_ANCLAJE_CAMBIOS.png) · [581–583](pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#strap-a-leather-face-and-stitch-anchoring-581583). The central gradient is visible at foot scale, but still looks like a smooth highlight. Stitching is visible in the crop, not in the full foot. No variant adopted; retain 452.
+
+1. **581 · Leather:** central gradient.
+2. **582 · Stitching:** entries and fibers along the edges.
+3. **583 · Combined:** both layers with no outline change.
 
 ### Lower face of D 578–580
 

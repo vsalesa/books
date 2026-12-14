@@ -1,6 +1,6 @@
 # Sandal · Checklist for all straps
 
-**Overall status: OPEN · 1/30 checks.** Drawing focus: lower face of D next to the sole; all other areas retain their open items.
+**Overall status: OPEN · 1/30 checks.** Drawing focus: leather and stitching on A without changing its shape; all other areas retain their open items.
 
 [Map of the four pieces](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md) · [Latest trial for A](../../a/ULTIMA_VERSION.md) · [Overall drawing checklist](../../../../../CHECKLIST_REVISION.md).
 
@@ -17,6 +17,8 @@ When shifting focus, update only the checks addressed and leave the others with 
 - [ ] **Leather: turn, gradient and highlight** · **Pending: tried**. Trials 476–478 do not read better at foot scale. [Comparison and next hypothesis](../../a/costuras/revision/REVISION_ACTUAL.md#turn-and-wear-476478).
 - [ ] **Junction with the sole and far-side exit** · **Pending**. Check the seat for a double edge or an intervening highlight; record the visible portion of the A2 return separately.
 - [ ] **Overall readability** · **Pending**. Return to the whole foot and check that leather retains thickness, thread and contact without editing C.
+
+[Strap A leather face and stitch anchoring 581–583](../../a/costuras/revision/REVISION_ACTUAL.md#strap-a-leather-face-and-stitch-anchoring-581583): The central gradient is visible at foot scale, but still looks like a smooth highlight. Stitching is visible in the crop, not in the full foot. No variant adopted; retain 452.
 
 ## B · instep
 

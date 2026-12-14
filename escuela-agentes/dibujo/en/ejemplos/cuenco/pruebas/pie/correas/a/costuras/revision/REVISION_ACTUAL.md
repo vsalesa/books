@@ -1,6 +1,6 @@
 # Strap A · Edge and material review checklist
 
-**Status: OPEN · 1/7 checks verified.** Last A session 04:30 Madrid, 569–571. [Back to the board](../../../../../../TABLERO_DE_PROGRESO.md).
+**Status: OPEN · 1/7 checks verified.** Last A session 06:30 Madrid, 581–583. [Back to the board](../../../../../../TABLERO_DE_PROGRESO.md).
 
 - [x] **Instep coverage, no regression** · **Verified**. The outline of base 452 is preserved; the script checks that skin and sole remain outside the modified area. [Comparison](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_COSTURAS_POR_CANTO_COTEJO.jpg).
 - [ ] **Toe-facing edge: thread origin and path** · **Candidates not accepted**. Trials 566–568 soften the entry but do not make the join legible at full-foot scale. [Compression around strap A thread entries 566–568](#compression-around-strap-a-thread-entries-566568). [Leather plane beneath strap A stitching 569–571](#leather-plane-beneath-strap-a-stitching-569571). The tested leather plane looks like piping and does not resolve anchoring.
@@ -151,3 +151,21 @@ Rubric v2: L2d (0.67 nominal), continuity of the turn; L5c (0.59), distribution 
 Prepare the pie-correas group in an empty external directory, pinning `dab83a106105eebda5ccd64e8ba465707ca5c0a5`.
 
     python /path/to/estudio_a_cuero_bajo_costura.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
+
+## Strap A leather face and stitch anchoring 581–583
+
+**14 Dec., 06:30 Madrid session.** The central gradient is visible at foot scale, but still looks like a smooth highlight. Stitching is visible in the crop, not in the full foot. No variant adopted; retain 452. Each layer was reviewed separately and then combined, without incorporating pixels from the reference. The reference has a gradual turn and uneven material; 452 retains the shape, but lacks variation on the leather face and neither stitched edge reads clearly.
+
+[Strap A leather face and stitch anchoring 581–583](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_CARA_Y_ANCLAJE_COTEJO.jpg) · [Separate view: changes in red against 452](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_CARA_Y_ANCLAJE_CAMBIOS.png) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/scripts/estudio_a_cara_y_anclaje.py).
+
+- [x] **Verified:** disjoint masks; outline, skin, sole and C unchanged.
+- [ ] **581, not adopted:** 1,679 pixels on the face; the highlight turns, but remains smooth and too concentrated.
+- [ ] **582, not adopted:** 301 pixels (183 on the inner edge, 118 on the outer edge); entries and two local fibers are visible enlarged, but the stitches do not read in the full foot.
+- [ ] **583, not adopted:** 1,980 pixels across both layers; combining them does not make the finish read.
+- [ ] **Next:** Break up the shine into wear planes with interrupted edges and verify stitch relief before applying the finish to the other straps and the sole.
+
+Rubric v2: L2d (0.67 nominal), turn; M3b (0.80), highlight size and sharpness; M2d (0.80), stitching attachment; L2g (0.45), micro-relief. No effective weight was estimated or score counted twice. Assisted stitching diagnosis; pinned FTS5, checked sources and reference, 50% overlay and full foot. Red = changed pixel against 452, not improvement or paint.
+
+Prepare the pie-correas group in an empty external directory, pinned to `c7fa381a6bd0e5edf21cd2441133ca673f10765e`.
+
+    python /path/to/estudio_a_cara_y_anclaje.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
