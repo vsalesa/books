@@ -254,3 +254,23 @@ Preparar el grupo `pie-correas` en un directorio externo vacío. Añadir los och
 ```bash
 python estudio_sandalia_jerarquia_tonal.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png estudio_a_cara_y_anclaje.py estudio_a_masas_tonales.py estudio_conjunto_cuero_suela.py estudio_conjunto_bordes_material.py estudio_conjunto_planos_de_contacto.py estudio_conjunto_cana_cuero_y_costura.py estudio_conjunto_haces_y_puntadas.py estudio_suela_canto_completo.py
 ```
+
+## Desgaste y cruces de las cinchas 632–642
+
+**14 dic., tanda 12:00 Madrid y continuación en directo.** Se ven más marcas de roce en empeine, cruce y talón sin oscurecer las cinchas ni tocar la suela. A escala del pie, varias marcas se leen como arañazos y los cruces no llegan a parecer un cosido. Mantener 631 como control tonal, 452 como base y el máster intacto. Siguiente: probar parches anchos de desgaste mate en lugar de más trazos, y rehacer pocos cruces desde dos perforaciones con sombra de contacto.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_DESGASTE_Y_CRUCES_COTEJO.jpg) · [Microrrecortes](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_DESGASTE_Y_CRUCES_MICRORRECORTES.png) · [Rojo frente a 631](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_DESGASTE_Y_CRUCES_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_desgaste_y_cruces.py).
+
+- [x] **Controles:** 11 variantes juzgadas con original, 631 y pie entero; la 642 cambia 6.561 píxeles dentro de las máscaras de cuero. La luminosidad media no cae en ninguna cincha. La suela no se editó. El original del cotejo anterior solo se usa como referencia y para la superposición; su registro no valida cambios de contorno.
+- [ ] **632–634:** rasguños de desgaste y pruebas de cruces. Variar contraste mejora el recorte, no cambia la lectura del cosido.
+- [ ] **635–637:** ensayar superficies de roce en A, luego B/D y después juntas. Se distinguen mejor, pero con bordes demasiado lineales.
+- [ ] **638–642:** aislar los cosidos de A y B/D antes de combinar desgaste y cruces. 642 conserva el claro del cuero, pero los hilos siguen demasiado discretos en B y en D domina la línea previa.
+- [ ] **Siguiente:** reconstruir una pequeña cara mate y un cruce en relieve en dos zonas. No añadir arañazos ni aclarar el hilo de manera uniforme.
+
+Rúbrica v2: L2g (0,45 nominal), M2d y M3b (0,80 cada uno); no se estiman pesos efectivos ni se cambian notas. FTS5 fijado; el control de conjunto que faltaba por presupuesto se abrió directamente.
+
+Ejecutar en un directorio temporal con el PNG de 631, su lámina y el script de máscaras:
+
+```bash
+python estudio_sandalia_desgaste_y_cruces.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py
+```

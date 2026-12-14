@@ -1,5 +1,7 @@
 # Sandal · Checklist for all straps
 
+**14 Dec., 12:00 Madrid session and live follow-up:** [Strap wear and crossings 632–642](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#strap-wear-and-crossings-632642). Scuff marks show on the instep, crossing and heel without darkening the straps or touching the sole. In the full foot several read as scratches, and the crossings still do not read as stitching. Retain 631 as the value control, 452 as working baseline and the master unchanged. Next: test broad patches of matte wear instead of more strokes, and rebuild a few crossings from two holes with contact shadow.
+
 **14 Dec., live review from 11:49 Madrid:** [Light sole and midtone straps 623–631](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#light-sole-and-midtone-straps-623631). The woven side from toe to heel and the visible platform under the toes and heel are lightened separately. The four visible leather faces are lighter but stay below both sole planes in value. 631 is a value study, not a finished piece: the leather is still too smooth, and broken wear highlights and crossed threads are missing. Keep 452 and leave the master untouched; next, recover those cues without darkening the masses again.
 
 **Overall status: OPEN · 1/30 checks.** Focus: combined readability of A, D and the sole edge. Other open checks remain pending.

@@ -254,3 +254,23 @@ Prepare the `pie-correas` group in an empty external directory. Add the eight na
 ```bash
 python estudio_sandalia_jerarquia_tonal.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png estudio_a_cara_y_anclaje.py estudio_a_masas_tonales.py estudio_conjunto_cuero_suela.py estudio_conjunto_bordes_material.py estudio_conjunto_planos_de_contacto.py estudio_conjunto_cana_cuero_y_costura.py estudio_conjunto_haces_y_puntadas.py estudio_suela_canto_completo.py
 ```
+
+## Strap wear and crossings 632–642
+
+**14 Dec., 12:00 Madrid session and live follow-up.** Scuff marks show on the instep, crossing and heel without darkening the straps or touching the sole. In the full foot several read as scratches, and the crossings still do not read as stitching. Retain 631 as the value control, 452 as working baseline and the master unchanged. Next: test broad patches of matte wear instead of more strokes, and rebuild a few crossings from two holes with contact shadow.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_DESGASTE_Y_CRUCES_COTEJO.jpg) · [Microcrops](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_DESGASTE_Y_CRUCES_MICRORRECORTES.png) · [Red changes against 631](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_DESGASTE_Y_CRUCES_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_desgaste_y_cruces.py).
+
+- [x] **Checks:** 11 variants judged against reference, 631 and full foot; 642 changes 6,561 pixels within leather masks. Mean luminance did not decrease in any strap. The sole was not edited. The reference from the previous comparison is only used for diagnosis and overlay; alignment does not validate outline changes.
+- [ ] **632–634:** scuffs and crossing tests. Varying contrast improves the crop, not the overall weave read.
+- [ ] **635–637:** face-wear trials on A, then B/D, then combined. More visible, but their edges are too linear.
+- [ ] **638–642:** isolate stitching on A and B/D before adding it to the wear tests. 642 keeps the lighter leather, but stitches are too faint on B and D is dominated by the previous line.
+- [ ] **Next:** rebuild one small matte face and a raised crossing in two zones. Do not add scratches or brighten thread uniformly.
+
+Rubric v2: L2g (0.45 nominal), M2d and M3b (0.80 each); no effective weights estimated or scores changed. Pinned FTS5; the overall control that exceeded the retrieval budget was opened directly.
+
+Run in a temporary directory with the 631 PNG, comparison sheet and mask script:
+
+```bash
+python estudio_sandalia_desgaste_y_cruces.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py
+```

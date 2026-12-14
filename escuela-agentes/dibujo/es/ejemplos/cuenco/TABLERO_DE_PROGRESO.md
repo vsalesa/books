@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., revisión en directo desde las 11:49 Madrid · Suela clara y cinchas en medio tono 623–631 · 631: nueva referencia de estudio; 452 retenida.
+**Último cotejo para el SVG:** 14 dic., tanda 12:00 Madrid y continuación en directo · Desgaste y cruces de las cinchas 632–642 · 11 cotejos desde 631, sin nuevo envío de imagen; se conserva 631 como control de tono.
+
+### Desgaste y cruces de las cinchas 632–642
+
+[Cotejo](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_DESGASTE_Y_CRUCES_COTEJO.jpg) · [Microrrecortes](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_DESGASTE_Y_CRUCES_MICRORRECORTES.png) · [Rojo frente a 631](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_DESGASTE_Y_CRUCES_CAMBIOS.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_desgaste_y_cruces.py) · [Revisión con estados](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#desgaste-y-cruces-de-las-cinchas-632642).
+
+Se ven más marcas de roce en empeine, cruce y talón sin oscurecer las cinchas ni tocar la suela. A escala del pie, varias marcas se leen como arañazos y los cruces no llegan a parecer un cosido. Mantener 631 como control tonal, 452 como base y el máster intacto. Siguiente: probar parches anchos de desgaste mate en lugar de más trazos, y rehacer pocos cruces desde dos perforaciones con sombra de contacto.
 
 ### Suela clara y cinchas en medio tono 623–631
 

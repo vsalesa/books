@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., live review from 11:49 Madrid · Light sole and midtone straps 623–631 · 631: new study reference; 452 retained.
+**Latest comparison for the SVG:** 14 Dec., 12:00 Madrid session and live follow-up · Strap wear and crossings 632–642 · 11 comparisons since 631, no new image sent; retain 631 as value control.
+
+### Strap wear and crossings 632–642
+
+[Comparison](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_DESGASTE_Y_CRUCES_COTEJO.jpg) · [Microcrops](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_DESGASTE_Y_CRUCES_MICRORRECORTES.png) · [Red changes against 631](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_DESGASTE_Y_CRUCES_CAMBIOS.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_desgaste_y_cruces.py) · [Review and checklist](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#strap-wear-and-crossings-632642).
+
+Scuff marks show on the instep, crossing and heel without darkening the straps or touching the sole. In the full foot several read as scratches, and the crossings still do not read as stitching. Retain 631 as the value control, 452 as working baseline and the master unchanged. Next: test broad patches of matte wear instead of more strokes, and rebuild a few crossings from two holes with contact shadow.
 
 ### Light sole and midtone straps 623–631
 
