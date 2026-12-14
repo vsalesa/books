@@ -1,6 +1,6 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
-**Actualizado: 14 de diciembre de 2026, 02:00 Madrid.** Próxima hipótesis: separar la sombra al lado del remate de B, sin añadir brillo lineal ni cambiar el contorno, A o C.
+**Actualizado: 14 de diciembre de 2026, 02:30 Madrid.** Se rota al canto frontal de la suela: comprobar si la alternancia de espesor visible rompe las bandas paralelas sin tocar el pespunte.
 
 | Fuente | Qué entra y por qué | Qué queda fuera y cuándo sería útil |
 | --- | --- | --- |
@@ -76,3 +76,6 @@ Tanda 16:00: [salida de B bajo A](../pruebas/pie/correas/conjunto/recorrido-y-fo
 
 
 02:00 Madrid: [Giro tonal en el asiento de B 554–556](../pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#giro-tonal-en-el-asiento-de-b-554556). FTS5 al SHA fijado localizó 509–511; se verificaron original, control, recorte, 50 % y pie. La cara de B gana algo de luz en el recorte, pero el remate sigue leyendo como una punta estrecha en el pie entero. No se incorpora ninguna variante; se conserva 452. Próxima hipótesis: separar la sombra al lado del remate de B, sin añadir brillo lineal ni cambiar el contorno, A o C.
+
+
+02:30 Madrid: [Plano contiguo al asiento de B 557–559](../pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#plano-contiguo-al-asiento-de-b-557559). FTS5 al SHA fijado: antecedente visual y plan de B; recorte, 50 % y pie entero comprobados. La sombra contigua y el rebote distinguen algo mejor los planos en el recorte, pero el remate de B sigue estrecho y oscuro en el pie entero. No se incorpora ninguna variante; se conserva 452. Se rota al canto frontal de la suela: comprobar si la alternancia de espesor visible rompe las bandas paralelas sin tocar el pespunte.

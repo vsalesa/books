@@ -111,3 +111,21 @@ Rúbrica v2: L2d (0,67 nominal), continuidad del giro; P5a (0,40), anclaje en su
 Preparar el grupo pie-correas en un directorio externo vacío, fijando `4afa139132c76e74a32ac46264c7364375742a83`.
 
     python /path/to/estudio_asiento_b_giro_tonal.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
+
+## Plano contiguo al asiento de B 557–559
+
+**14 dic., tanda 02:30 Madrid.** La sombra contigua y el rebote distinguen algo mejor los planos en el recorte, pero el remate de B sigue estrecho y oscuro en el pie entero. No se incorpora ninguna variante; se conserva 452.
+
+[Plano contiguo al asiento de B 557–559](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento/imagenes/PIE_CORREA_B_PLANO_CONTIGUO_COTEJO.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento/scripts/estudio_asiento_b_plano_contiguo.py).
+
+- [x] **Verificado:** 152, 347 y 341 píxeles cambian solo a los lados del remate; cuero, pespunte, A y C quedan intactos.
+- [ ] **557, descartado:** atenuar la luz de un lado alarga la sombra, pero no aclara el asiento.
+- [ ] **558, descartado:** el rebote opuesto deja un claro local que se pierde al reducir.
+- [ ] **559, descartado:** el valle junto al rebote no recupera el ancho visible del remate.
+- [ ] **Pendiente:** dejar B abierta; el fallo persiste tras probar por separado su cara y la superficie que la recibe.
+
+Rúbrica v2: P5a (0,40 nominal), anclaje en suela; L3f (0,45), recorrido de la sombra al cambiar de plano, como diagnóstico sin doble penalización. Sin pesos efectivos calculados ni cambios de nota o máster.
+
+Preparar el grupo pie-correas en un directorio externo vacío, fijando `50d3ea7d11642e7c82fbad250a727ffa16f0e69a`.
+
+    python /path/to/estudio_asiento_b_plano_contiguo.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png

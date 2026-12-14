@@ -31,7 +31,11 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., 02:00 Madrid session · Tonal turn at the seat of B 554–556 · 63 new comparisons since sharing 491–493.
+**Latest comparison for the SVG:** 14 Dec., 02:30 Madrid session · Adjacent plane at the seat of B 557–559 · 66 new comparisons since sharing 491–493.
+
+### Adjacent plane at the seat of B 557–559
+
+[Adjacent plane at the seat of B 557–559](../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento/imagenes/PIE_CORREA_B_PLANO_CONTIGUO_COTEJO.jpg) · [557–559](pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#adjacent-plane-at-the-seat-of-b-557559). The neighboring shadow and bounce separate the planes slightly better in the crop, but the end of B still looks narrow and dark in the full foot. No variant adopted; keep 452.
 
 ### Tonal turn at the seat of B 554–556
 

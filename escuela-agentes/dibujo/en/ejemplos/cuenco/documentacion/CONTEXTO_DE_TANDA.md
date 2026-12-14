@@ -1,6 +1,6 @@
 # Bowl · What goes into the session context
 
-**Updated: 14 December 2026, 02:00 Madrid.** Next hypothesis: separate the shadow beside the end of B without adding a linear highlight or changing the outline, A or C.
+**Updated: 14 December 2026, 02:30 Madrid.** Rotate to the sole’s front edge: test whether varying the visible thickness breaks the parallel bands without touching the stitching.
 
 | Source | What enters and why | What stays out and when it would help |
 | --- | --- | --- |
@@ -76,3 +76,6 @@ The 12:00 session verified the foot controls and the F2/F3 contact zone; straps 
 
 
 02:00 Madrid: [Tonal turn at the seat of B 554–556](../pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#tonal-turn-at-the-seat-of-b-554556). Pinned FTS5 located 509–511; reference, control, crop, 50% overlay and full foot were checked. The face of B picks up some light in the crop, but the end still reads as a narrow point in the full foot. No variant adopted; keep 452. Next hypothesis: separate the shadow beside the end of B without adding a linear highlight or changing the outline, A or C.
+
+
+02:30 Madrid: [Adjacent plane at the seat of B 557–559](../pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#adjacent-plane-at-the-seat-of-b-557559). Pinned FTS5: prior visual evidence and B plan; crop, 50% overlay and full foot checked. The neighboring shadow and bounce separate the planes slightly better in the crop, but the end of B still looks narrow and dark in the full foot. No variant adopted; keep 452. Rotate to the sole’s front edge: test whether varying the visible thickness breaks the parallel bands without touching the stitching.

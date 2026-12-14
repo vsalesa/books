@@ -111,3 +111,21 @@ Rubric v2: L2d (0.67 nominal), continuity of the turn; P5a (0.40), sole contact.
 Prepare the pie-correas group in an empty external directory, pinning `4afa139132c76e74a32ac46264c7364375742a83`.
 
     python /path/to/estudio_asiento_b_giro_tonal.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
+
+## Adjacent plane at the seat of B 557–559
+
+**14 Dec., 02:30 Madrid session.** The neighboring shadow and bounce separate the planes slightly better in the crop, but the end of B still looks narrow and dark in the full foot. No variant adopted; keep 452.
+
+[Adjacent plane at the seat of B 557–559](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento/imagenes/PIE_CORREA_B_PLANO_CONTIGUO_COTEJO.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento/scripts/estudio_asiento_b_plano_contiguo.py).
+
+- [x] **Verified:** 152, 347 and 341 pixels changed only beside the end; leather, stitching, A and C remain untouched.
+- [ ] **557, rejected:** reducing light on one side lengthens the shadow without clarifying the seat.
+- [ ] **558, rejected:** the opposite bounce leaves a local highlight that disappears when reduced.
+- [ ] **559, rejected:** the valley beside the bounce does not recover the visible width of the end.
+- [ ] **Pending:** leave B open; the defect remains after testing the face and the receiving surface separately.
+
+Rubric v2: P5a (0.40 nominal), sole contact; L3f (0.45), shadow path across planes, as a diagnostic without double penalty. No effective weights calculated or changes to scores or master.
+
+Prepare the pie-correas group in an empty external directory, pinning `50d3ea7d11642e7c82fbad250a727ffa16f0e69a`.
+
+    python /path/to/estudio_asiento_b_plano_contiguo.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png

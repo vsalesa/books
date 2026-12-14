@@ -31,7 +31,11 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda 02:00 Madrid · Giro tonal en el asiento de B 554–556 · 63 cotejos nuevos desde el envío 491–493.
+**Último cotejo para el SVG:** 14 dic., tanda 02:30 Madrid · Plano contiguo al asiento de B 557–559 · 66 cotejos nuevos desde el envío 491–493.
+
+### Plano contiguo al asiento de B 557–559
+
+[Plano contiguo al asiento de B 557–559](../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento/imagenes/PIE_CORREA_B_PLANO_CONTIGUO_COTEJO.jpg) · [557–559](pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#plano-contiguo-al-asiento-de-b-557559). La sombra contigua y el rebote distinguen algo mejor los planos en el recorte, pero el remate de B sigue estrecho y oscuro en el pie entero. No se incorpora ninguna variante; se conserva 452.
 
 ### Giro tonal en el asiento de B 554–556
 
