@@ -137,3 +137,22 @@ Rúbrica v2: A, M1b y M3b (0,80 nominal cada uno); B, L2d (0,67) y M2b (0,80). F
 Preparar `pie-correas` en directorio externo vacío (`f2bef7d965d32d249f3840de2d03e525c0cf9f4c`).
 
     python /path/to/estudio_conjunto_desgaste_caras.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png /path/to/estudio_a_cara_y_anclaje.py /path/to/estudio_a_masas_tonales.py /path/to/estudio_conjunto_cuero_suela.py /path/to/estudio_conjunto_bordes_material.py /path/to/estudio_conjunto_costura_y_solape.py
+
+## Desgaste siguiendo el giro de A y B 608–610
+
+**14 dic., tanda 10:00 Madrid.** La 609 elimina el parche oscuro de las pruebas anteriores, pero lo sustituye por un reflejo continuo que parece cuero pulido. En B el brillo también recorre demasiada longitud. No mejora la correspondencia con el original en el pie entero y se mantiene la 452.
+
+[Cotejo a escala de pie y 50 %](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_DESGASTE_CURVATURA_COTEJO.jpg) · [Microrrecortes](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_DESGASTE_CURVATURA_MICRORRECORTES.png) · [Cambios en rojo frente a 589](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_DESGASTE_CURVATURA_CAMBIOS.png) · [Script reproducible](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_conjunto_desgaste_curvatura.py).
+
+- [x] **Controles técnicos:** en 609, 2.203 píxeles cambian en A y 1.182 en B frente a 589. Las máscaras no se cruzan y los cantos cosidos, piel, C, D y suela están protegidos. El rojo identifica cambios, no aciertos.
+- [ ] **608 · Desgaste sin grano:** las marcas intermedias no rompen el reflejo largo; de lejos parece un material más liso.
+- [ ] **609 · Desgaste y grano leve:** se eliminan el parche de A y las salpicaduras de B de 606. En el recorte aún domina una franja clara sobre el giro; la lectura no mejora al reducir.
+- [ ] **610 · Tonos más contenidos:** reduce la intensidad, no resuelve la continuidad del claro. El 50 % muestra que en el original hay claros breves interrumpidos por zonas mates, no un brillo longitudinal. Ninguna prueba se integra.
+
+Rúbrica v2: A, M1b y M3b (0,80 nominal cada uno); B, L2d (0,67) y M2b (0,80). FTS5 fijado; se verificaron directamente control y cotejos de B omitidos por presupuesto. Sin QMD, pesos efectivos ni doble penalización; no se cambia nota.
+
+**Siguiente:** Después de dos enfoques en las caras, rotar a suela y talón sin añadir franjas ni ruido: situar primero los contactos claros y oscuros reales con tres secciones transversales. Dejar pendientes los claros cortos y apagados del cuero de A y B y conservar los recorridos y costuras.
+
+Preparar `pie-correas` en directorio externo vacío (`eccbd8b8c44019a251b3a55b139ef70076aa97b3`).
+
+    python /path/to/estudio_conjunto_desgaste_curvatura.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png /path/to/estudio_a_cara_y_anclaje.py /path/to/estudio_a_masas_tonales.py /path/to/estudio_conjunto_cuero_suela.py /path/to/estudio_conjunto_bordes_material.py /path/to/estudio_conjunto_costura_y_solape.py /path/to/estudio_conjunto_desgaste_caras.py

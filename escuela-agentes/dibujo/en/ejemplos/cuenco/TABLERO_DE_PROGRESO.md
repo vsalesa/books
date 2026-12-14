@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., 09:30 Madrid session · Wear in the visible faces of A and B 605–607 · 18 new comparisons since sharing 589.
+**Latest comparison for the SVG:** 14 Dec., 10:00 Madrid session · Wear following the turn of A and B 608–610 · 21 new comparisons since sharing 589.
+
+### Wear following the turn of A and B 608–610
+
+[Full-foot and 50% comparison](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_DESGASTE_CURVATURA_COTEJO.jpg) · [Microcrops](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_DESGASTE_CURVATURA_MICRORRECORTES.png) · [Changes in red against 589](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_DESGASTE_CURVATURA_CAMBIOS.png) · [Reproducible script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_conjunto_desgaste_curvatura.py) · [Review with statuses](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#wear-following-the-turn-of-a-and-b-608610).
+
+609 removes the dark patch from the earlier studies, but replaces it with a continuous highlight that looks like polished leather. B’s highlight also runs too far. Whole-foot correspondence with the reference does not improve, and 452 is retained. After two approaches to the faces, rotate to sole and heel without adding stripes or noise: locate real light and dark contacts in three cross-sections first. Keep short, muted highlights on A and B open and retain strap paths and stitching.
 
 ### Wear in the visible faces of A and B 605–607
 

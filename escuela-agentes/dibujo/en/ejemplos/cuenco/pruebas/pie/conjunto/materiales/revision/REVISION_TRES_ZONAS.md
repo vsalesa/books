@@ -137,3 +137,22 @@ Rubric v2: A, M1b and M3b (0.80 nominal each); B, L2d (0.67) and M2b (0.80). Pin
 Prepare `pie-correas` in an empty external directory (`f2bef7d965d32d249f3840de2d03e525c0cf9f4c`).
 
     python /path/to/estudio_conjunto_desgaste_caras.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png /path/to/estudio_a_cara_y_anclaje.py /path/to/estudio_a_masas_tonales.py /path/to/estudio_conjunto_cuero_suela.py /path/to/estudio_conjunto_bordes_material.py /path/to/estudio_conjunto_costura_y_solape.py
+
+## Wear following the turn of A and B 608–610
+
+**14 Dec., 10:00 Madrid session.** 609 removes the dark patch from the earlier studies, but replaces it with a continuous highlight that looks like polished leather. B’s highlight also runs too far. Whole-foot correspondence with the reference does not improve, and 452 is retained.
+
+[Full-foot and 50% comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_DESGASTE_CURVATURA_COTEJO.jpg) · [Microcrops](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_DESGASTE_CURVATURA_MICRORRECORTES.png) · [Changes in red against 589](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_DESGASTE_CURVATURA_CAMBIOS.png) · [Reproducible script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_conjunto_desgaste_curvatura.py).
+
+- [x] **Technical checks:** in 609 versus 589, 2,203 pixels change on A and 1,182 on B. The masks do not cross; stitched edges, skin, C, D and sole remain protected. Red flags changes, not improvements.
+- [ ] **608 · Wear with no grain:** medium-sized marks do not break the long highlight; at a distance the material looks smoother.
+- [ ] **609 · Wear with restrained grain:** removes 606’s patch on A and speckles on B. A light band still dominates the turn in the crop, with no better reading when reduced.
+- [ ] **610 · More restrained values:** lowers intensity but does not break the continuous highlight. The 50% overlay shows short areas of light separated by matte leather in the reference, not a lengthwise highlight. No trial is integrated.
+
+Rubric v2: A, M1b and M3b (0.80 nominal each); B, L2d (0.67) and M2b (0.80). Pinned FTS5; B’s controls and comparisons omitted by the budget were checked directly. No QMD, effective weighting or duplicate penalty; scores unchanged.
+
+**Next:** After two approaches to the faces, rotate to sole and heel without adding stripes or noise: locate real light and dark contacts in three cross-sections first. Keep short, muted highlights on A and B open and retain strap paths and stitching.
+
+Prepare `pie-correas` in an empty external directory (`eccbd8b8c44019a251b3a55b139ef70076aa97b3`).
+
+    python /path/to/estudio_conjunto_desgaste_curvatura.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png /path/to/estudio_a_cara_y_anclaje.py /path/to/estudio_a_masas_tonales.py /path/to/estudio_conjunto_cuero_suela.py /path/to/estudio_conjunto_bordes_material.py /path/to/estudio_conjunto_costura_y_solape.py /path/to/estudio_conjunto_desgaste_caras.py

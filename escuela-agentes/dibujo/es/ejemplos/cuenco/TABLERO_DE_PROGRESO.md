@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda 09:30 Madrid · Desgaste en las caras vistas de A y B 605–607 · 18 cotejos nuevos desde el envío de 589.
+**Último cotejo para el SVG:** 14 dic., tanda 10:00 Madrid · Desgaste siguiendo el giro de A y B 608–610 · 21 cotejos nuevos desde el envío de 589.
+
+### Desgaste siguiendo el giro de A y B 608–610
+
+[Cotejo a escala de pie y 50 %](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_DESGASTE_CURVATURA_COTEJO.jpg) · [Microrrecortes](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_DESGASTE_CURVATURA_MICRORRECORTES.png) · [Cambios en rojo frente a 589](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_DESGASTE_CURVATURA_CAMBIOS.png) · [Script reproducible](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_conjunto_desgaste_curvatura.py) · [Revisión con estados](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#desgaste-siguiendo-el-giro-de-a-y-b-608610).
+
+La 609 elimina el parche oscuro de las pruebas anteriores, pero lo sustituye por un reflejo continuo que parece cuero pulido. En B el brillo también recorre demasiada longitud. No mejora la correspondencia con el original en el pie entero y se mantiene la 452. Después de dos enfoques en las caras, rotar a suela y talón sin añadir franjas ni ruido: situar primero los contactos claros y oscuros reales con tres secciones transversales. Dejar pendientes los claros cortos y apagados del cuero de A y B y conservar los recorridos y costuras.
 
 ### Desgaste en las caras vistas de A y B 605–607
 
