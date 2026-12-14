@@ -1,6 +1,6 @@
 # Sandalia · Control de todas las correas
 
-**Estado total: ABIERTO · 1/30 comprobaciones.** Foco de dibujo: asiento de B sobre la suela; las demás zonas conservan sus pendientes.
+**Estado total: ABIERTO · 1/30 comprobaciones.** Foco de dibujo: cara inferior de D junto a la suela; las demás zonas conservan sus pendientes.
 
 [Mapa de las cuatro piezas](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md) · [Última prueba de A](../../a/ULTIMA_VERSION.md) · [Checklist global del dibujo](../../../../../CHECKLIST_REVISION.md).
 
@@ -50,9 +50,30 @@ Al cambiar de foco, actualizar solo las comprobaciones intervenidas y mantener l
 - [ ] **Canto hacia el talón** · **Pendiente: ensayado**. Distinguir el cambio de plano de la sombra del talón.
 - [ ] **Canto exterior visible** · **Pendiente: observado**. Seguir el canto hacia la bajada a la suela solo donde sea visible.
 - [ ] **Hilo y desgaste** · **Pendiente: sin cotejo específico**. Registrar qué marcas pertenecen al cuero y cuáles al pespunte inferior.
-- [ ] **Cuero: giro, degradado y brillo** · **Pendiente: ensayado**. Probar acentos cortos del borde y un giro que no se funda en un solo oscuro.
+- [ ] **Cuero: giro, degradado y brillo** · **Pendiente: ensayado**. Se ensayó un valor intermedio en 578–580; no se separa cuero de canto. Delimitar las caras visibles antes de repintar.
 - [ ] **Bajada a suela y relación con C** · **Pendiente**. Verificar el tramo visible; no suponer que C y D son una o dos bandas ocultas.
 - [ ] **Lectura conjunta** · **Pendiente**. Comprobar la continuidad lateral sin convertirla en una masa compacta.
+
+### Cara inferior de D 578–580
+
+14 dic., tanda 06:00 Madrid. La referencia muestra un flanco estrecho que se pierde antes del pespunte. Se ensayó un aumento local de valor, no una sombra nueva sobre la piel. El filtro por luminosidad no identifica por sí mismo el material: seleccionó también valores de la plantilla junto a la suela. El anclaje por dos puntos sirve para observar el giro, no para deducir qué pasa detrás de C.
+
+- [x] **Verificado:** 260, 250 y 237 píxeles cambian; cero fuera de la máscara local.
+- [ ] **578, descartado:** la cara ancha prolonga el claro del canto.
+- [ ] **579, descartado:** reducir el claro en el centro no separa el cuero del canto.
+- [ ] **580, descartado:** la transición se pierde al reducir a pie entero.
+- [ ] **Pendiente:** delimitar primero las caras de cuero, plantilla y suela visibles; comprobar dónde se toca cada una. No pintar a través de una oclusión.
+
+Rúbrica v2: L2d (0,67 nominal), continuidad del giro; L5c (0,59), distribución del borde tonal; P5a (0,40), contacto pendiente. Sin cálculo del peso efectivo; no se puntuó dos veces. FTS5 fijado, fuentes y láminas abiertas, superposición diagnóstica al 50 % y pie entero; sin QMD.
+
+[Cara inferior de D 578–580](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/imagenes/PIE_CORREA_D_CARA_INFERIOR_COTEJO.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/scripts/estudio_d_cara_inferior.py).
+
+Desde el directorio externo preparado con el grupo `pie-correas` del commit `1a5cc18759baf2c658845d40a97f39caca91fb4e`:
+
+```bash
+python /path/to/estudio_d_cara_inferior.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
+```
+
 
 ### Anclas visibles de D junto al talón
 

@@ -1,6 +1,6 @@
 # Sandal · Checklist for all straps
 
-**Overall status: OPEN · 1/30 checks.** Drawing focus: B where it meets the sole; all other areas retain their open items.
+**Overall status: OPEN · 1/30 checks.** Drawing focus: lower face of D next to the sole; all other areas retain their open items.
 
 [Map of the four pieces](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md) · [Latest trial for A](../../a/ULTIMA_VERSION.md) · [Overall drawing checklist](../../../../../CHECKLIST_REVISION.md).
 
@@ -50,9 +50,30 @@ When shifting focus, update only the checks addressed and leave the others with 
 - [ ] **Heel-facing edge** · **Pending: tested**. Distinguish the change of plane from the heel shadow.
 - [ ] **Visible outer edge** · **Pending: observed**. Follow the edge down toward the sole only where visible.
 - [ ] **Thread and wear** · **Pending: no specific comparison**. Record which marks belong to the leather and which belong to the lower topstitching.
-- [ ] **Leather: turn, gradient and highlight** · **Pending: tested**. Try short edge accents and a turn that does not blend into one dark patch.
+- [ ] **Leather: turn, gradient and highlight** · **Pending: tested**. An intermediate value was tried in 578–580; it does not separate leather from the edge. Delineate the visible faces before repainting.
 - [ ] **Descent to the sole and relationship with C** · **Pending**. Verify the visible section; do not assume whether C and D are one or two bands out of sight.
 - [ ] **Overall readability** · **Pending**. Check side continuity without turning it into a solid mass.
+
+### Lower face of D 578–580
+
+14 Dec., 06:00 Madrid session. The reference shows a narrow side face that disappears before the topstitching. The trial raised values locally instead of adding a new shadow on the skin. A luminance filter does not identify materials on its own: it also selected footbed values beside the sole. Two-point registration helps inspect the turn, not deduce what is hidden behind C.
+
+- [x] **Verified:** 260, 250 and 237 pixels change; zero outside the local mask.
+- [ ] **578, rejected:** the wide face extends the highlight on the edge.
+- [ ] **579, rejected:** reducing the central highlight does not separate leather from the edge.
+- [ ] **580, rejected:** the transition disappears at full-foot scale.
+- [ ] **Pending:** first delineate the visible faces of leather, footbed and sole; check where each touches. Do not paint through an occlusion.
+
+Rubric v2: L2d (0.67 nominal), continuity of the turn; L5c (0.59), tonal-edge distribution; P5a (0.40), contact still pending. No effective-weight calculation and no duplicate scoring. Pinned FTS5, sources and sheets opened, 50% diagnostic overlay and whole foot; no QMD.
+
+[Lower face of D 578–580](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/imagenes/PIE_CORREA_D_CARA_INFERIOR_COTEJO.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/scripts/estudio_d_cara_inferior.py).
+
+From the external directory prepared with the `pie-correas` group at commit `1a5cc18759baf2c658845d40a97f39caca91fb4e`:
+
+```bash
+python /path/to/estudio_d_cara_inferior.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
+```
+
 
 ### Visible landmarks for D at the heel
 

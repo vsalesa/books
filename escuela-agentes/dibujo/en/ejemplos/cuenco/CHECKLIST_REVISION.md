@@ -5,7 +5,7 @@
 Tick a box only when it scores 4/4, has verified status and has evidence. A trial, provisional selection, 3/4 or missing score does not close a check.
 This list is generated from the [progress board](TABLERO_DE_PROGRESO.md#latest-development-of-the-drawing); do not edit it separately.
 
-**Latest review:** 14 Dec., 05:30 Madrid session · Lateral edge of the F1 nail 575–577 · 84 new comparisons since sharing 491–493.
+**Latest review:** 14 Dec., 06:00 Madrid session · Lower face of D 578–580 · 87 new comparisons since sharing 491–493.
 
 ## Bowl
 

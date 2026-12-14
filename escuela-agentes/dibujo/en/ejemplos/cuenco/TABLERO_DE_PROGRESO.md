@@ -31,7 +31,11 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., 05:30 Madrid session · Lateral edge of the F1 nail 575–577 · 84 new comparisons since sharing 491–493.
+**Latest comparison for the SVG:** 14 Dec., 06:00 Madrid session · Lower face of D 578–580 · 87 new comparisons since sharing 491–493.
+
+### Lower face of D 578–580
+
+[Lower face of D 578–580](../../../common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/imagenes/PIE_CORREA_D_CARA_INFERIOR_COTEJO.jpg) · [578–580](pruebas/pie/correas/conjunto/revision/CONTROL_CORREAS.md#lower-face-of-d-578580). All three trials lighten the strip beside the edge, but the highlight still reads as the edge of the sole, not the leather face of D. No gain holds on the whole foot; retain 452.
 
 ### Lateral edge of the F1 nail 575–577
 

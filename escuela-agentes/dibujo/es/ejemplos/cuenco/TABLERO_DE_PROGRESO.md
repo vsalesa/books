@@ -31,7 +31,11 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda 05:30 Madrid · Borde lateral de la uña F1 575–577 · 84 cotejos nuevos desde el envío 491–493.
+**Último cotejo para el SVG:** 14 dic., tanda 06:00 Madrid · Cara inferior de D 578–580 · 87 cotejos nuevos desde el envío 491–493.
+
+### Cara inferior de D 578–580
+
+[Cara inferior de D 578–580](../../../common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/imagenes/PIE_CORREA_D_CARA_INFERIOR_COTEJO.jpg) · [578–580](pruebas/pie/correas/conjunto/revision/CONTROL_CORREAS.md#cara-inferior-de-d-578580). Las tres variantes aclaran la franja junto al canto, pero el claro sigue pareciendo un borde de la suela, no la cara de cuero de D. Ninguna mejora se sostiene en el pie entero; conservar 452.
 
 ### Borde lateral de la uña F1 575–577
 

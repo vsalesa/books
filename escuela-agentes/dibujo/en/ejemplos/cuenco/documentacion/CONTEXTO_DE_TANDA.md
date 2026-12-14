@@ -1,6 +1,6 @@
 # Bowl · What goes into the session context
 
-**Updated: 14 December 2026, 05:30 Madrid.** Rotate to the lower stretch of D: check where its shadow merges into the sole and where leather remains visible, without inferring the hidden connection to C.
+**Updated: 14 December 2026, 06:00 Madrid.** Next session: delineate visible leather, footbed and edge at D before attempting another value correction. A and C remain unchanged.
 
 | Source | What enters and why | What stays out and when it would help |
 | --- | --- | --- |
@@ -97,3 +97,5 @@ The 12:00 session verified the foot controls and the F2/F3 contact zone; straps 
 
 
 05:30 Madrid: [Lateral edge of the F1 nail 575–577](../pruebas/pie/dedos/f1/revision/PLAN_MICRO_DEDO_GORDO.md#lateral-edge-of-the-f1-nail-575577). Pinned FTS5 recovered the F1 plan and 572–574; reference, control, crop, 50% overlay and full foot were compared. The nail’s lateral edge is clearer in the crop, but merges with the toe crease in the full foot. No variant adopted; retain 452. Rotate to the lower stretch of D: check where its shadow merges into the sole and where leather remains visible, without inferring the hidden connection to C.
+
+[14 Dec., 06:00 Madrid session](../pruebas/pie/correas/conjunto/revision/CONTROL_CORREAS.md#lower-face-of-d-578580): All three trials lighten the strip beside the edge, but the highlight still reads as the edge of the sole, not the leather face of D. No gain holds on the whole foot; retain 452. Next session: delineate visible leather, footbed and edge at D before attempting another value correction. A and C remain unchanged.
