@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda 08:00 Madrid · Planos receptores bajo talón y dedos 596–598 · 9 cotejos nuevos desde el envío de 589.
+**Último cotejo para el SVG:** 14 dic., tanda 08:30 Madrid · Anclajes del hilo de A y solape de B 599–601 · 12 cotejos nuevos desde el envío de 589.
+
+### Anclajes del hilo de A y solape de B 599–601
+
+[Cotejo a escala de pie y 50 %](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_COSTURA_SOLAPE_COTEJO.jpg) · [Microrrecortes](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_COSTURA_SOLAPE_MICRORRECORTES.png) · [Cambios en rojo frente a 589](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_COSTURA_SOLAPE_CAMBIOS.png) · [Script reproducible](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_conjunto_costura_y_solape.py) · [Revisión con estados](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#anclajes-del-hilo-de-a-y-solape-de-b-599601).
+
+La 600 separa las entradas del hilo en los dos cantos de A, pero parecen perforaciones, no puntadas que unen el cuero. Al oscurecer B aparece una cuña junto al cruce; en el pie entero no desaparece el filo claro de A. Ninguna variante sustituye la 452. En A, dibujar primero el pequeño puente del hilo que une dos orificios y su sombra de contacto. En B, registrar las uniones en T por ambos lados del cruce antes de repartir valores entre las dos caras; no profundizar la cuña. Suela y D mantienen sus pendientes.
 
 ### Planos receptores bajo talón y dedos 596–598
 

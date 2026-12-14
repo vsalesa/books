@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., 08:00 Madrid session · Receiving planes beneath heel and toes 596–598 · 9 new comparisons since sharing 589.
+**Latest comparison for the SVG:** 14 Dec., 08:30 Madrid session · A stitch anchors and B overlap 599–601 · 12 new comparisons since sharing 589.
+
+### A stitch anchors and B overlap 599–601
+
+[Full-foot and 50% comparison](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_COSTURA_SOLAPE_COTEJO.jpg) · [Microcrops](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_COSTURA_SOLAPE_MICRORRECORTES.png) · [Changes in red against 589](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_COSTURA_SOLAPE_CAMBIOS.png) · [Reproducible script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_conjunto_costura_y_solape.py) · [Review with statuses](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#a-stitch-anchors-and-b-overlap-599601).
+
+600 separates thread entry points on both edges of A, but they read as holes rather than stitches holding the leather together. Darkening B produces a wedge at the overlap; A’s light edge remains visible at whole-foot size. No variant replaces 452. On A, draw the short bridge of thread joining two holes and its contact shadow first. On B, register the T-junctions on both sides of the overlap before distributing values across the two faces; do not deepen the wedge. The sole and D stay open.
 
 ### Receiving planes beneath heel and toes 596–598
 

@@ -5,7 +5,7 @@
 Una casilla se marca solo con 4/4, un estado verificado y evidencia. Un ensayo, una selección provisional, un 3/4 o una nota ausente no cierran una comprobación.
 Esta lista se genera desde el [tablero](TABLERO_DE_PROGRESO.md#última-evolución-del-dibujo), no se edita por separado.
 
-**Última revisión:** 14 dic., tanda 08:00 Madrid · Planos receptores bajo talón y dedos 596–598 · 9 cotejos nuevos desde el envío de 589.
+**Última revisión:** 14 dic., tanda 08:30 Madrid · Anclajes del hilo de A y solape de B 599–601 · 12 cotejos nuevos desde el envío de 589.
 
 ## Cuenco
 

@@ -80,3 +80,22 @@ Rúbrica v2: L5c (0,59 nominal), P5a (0,40), M1b y M2c (0,80 cada uno). FTS5 fij
 Preparar `pie-correas` en directorio externo vacío (`30b63214f2a52c0ce899565317ba0eba27a8d7e3`).
 
     python /path/to/estudio_conjunto_plantilla_contacto.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png /path/to/estudio_a_cara_y_anclaje.py /path/to/estudio_a_masas_tonales.py /path/to/estudio_conjunto_cuero_suela.py /path/to/estudio_conjunto_bordes_material.py /path/to/estudio_conjunto_planos_de_contacto.py
+
+## Anclajes del hilo de A y solape de B 599–601
+
+**14 dic., tanda 08:30 Madrid.** La 600 separa las entradas del hilo en los dos cantos de A, pero parecen perforaciones, no puntadas que unen el cuero. Al oscurecer B aparece una cuña junto al cruce; en el pie entero no desaparece el filo claro de A. Ninguna variante sustituye la 452.
+
+[Cotejo a escala de pie y 50 %](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_COSTURA_SOLAPE_COTEJO.jpg) · [Microrrecortes](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_COSTURA_SOLAPE_MICRORRECORTES.png) · [Cambios en rojo frente a 589](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_COSTURA_SOLAPE_CAMBIOS.png) · [Script reproducible](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_conjunto_costura_y_solape.py).
+
+- [x] **Controles técnicos:** máscaras separadas para B y los dos cantos de A. La 600 cambia 854 píxeles en B, 207 en el canto interior de A y 175 en el exterior, frente a 589. Cara de A, C, D, piel, suela y contornos intactos; el rojo marca cambios, no aciertos.
+- [ ] **599 · Anclajes emparejados y sombra en B:** se distinguen los dos cantos al ampliar, pero los extremos oscuros del hilo dominan sobre su tramo visible.
+- [ ] **600 · Más relieve del cosido y menos sombra en B:** es la prueba del recorte. Mejora la visibilidad de las perforaciones, no la unión del hilo con el cuero; no se integra.
+- [ ] **601 · Sombra más profunda en B:** la sombra forma una cuña más evidente. El 50 % muestra que los puntos donde B desaparece bajo A no están alineados con el original. Oscurecer solo B no corrige el solape.
+
+Rúbrica v2: A, M2c y M2d (0,80 nominal cada uno); B, P3a (0,50), L2d (0,67) como diagnóstico del giro. FTS5 fijado; la información de B y sus controles, omitida por el presupuesto del perfil, se abrió directamente. Sin QMD, pesos efectivos ni doble penalización; no se cambia nota.
+
+**Siguiente:** En A, dibujar primero el pequeño puente del hilo que une dos orificios y su sombra de contacto. En B, registrar las uniones en T por ambos lados del cruce antes de repartir valores entre las dos caras; no profundizar la cuña. Suela y D mantienen sus pendientes.
+
+Preparar `pie-correas` en directorio externo vacío (`5793e23fd3db5b98ef79f3444c6ffd6d83cae0ba`).
+
+    python /path/to/estudio_conjunto_costura_y_solape.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png /path/to/estudio_a_cara_y_anclaje.py /path/to/estudio_a_masas_tonales.py /path/to/estudio_conjunto_cuero_suela.py /path/to/estudio_conjunto_bordes_material.py

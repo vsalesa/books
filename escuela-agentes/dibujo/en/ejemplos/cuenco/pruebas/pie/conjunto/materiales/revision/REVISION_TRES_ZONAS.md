@@ -80,3 +80,22 @@ Rubric v2: L5c (0.59 nominal), P5a (0.40), M1b and M2c (0.80 each). Pinned FTS5,
 Prepare `pie-correas` in an empty external directory (`30b63214f2a52c0ce899565317ba0eba27a8d7e3`).
 
     python /path/to/estudio_conjunto_plantilla_contacto.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png /path/to/estudio_a_cara_y_anclaje.py /path/to/estudio_a_masas_tonales.py /path/to/estudio_conjunto_cuero_suela.py /path/to/estudio_conjunto_bordes_material.py /path/to/estudio_conjunto_planos_de_contacto.py
+
+## A stitch anchors and B overlap 599–601
+
+**14 Dec., 08:30 Madrid session.** 600 separates thread entry points on both edges of A, but they read as holes rather than stitches holding the leather together. Darkening B produces a wedge at the overlap; A’s light edge remains visible at whole-foot size. No variant replaces 452.
+
+[Full-foot and 50% comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_COSTURA_SOLAPE_COTEJO.jpg) · [Microcrops](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_COSTURA_SOLAPE_MICRORRECORTES.png) · [Changes in red against 589](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_COSTURA_SOLAPE_CAMBIOS.png) · [Reproducible script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_conjunto_costura_y_solape.py).
+
+- [x] **Technical checks:** separate masks for B and both edges of A. In 600, 854 pixels change on B, 207 on A’s inner edge and 175 on its outer edge, versus 589. A’s face, C, D, skin, sole and contours are untouched; red indicates changes, not improvements.
+- [ ] **599 · Paired anchors and B shadow:** both edges can be distinguished on enlargement, but the dark stitch ends dominate the exposed thread.
+- [ ] **600 · Stronger stitch relief and less B shadow:** the crop example. The holes read more clearly, but the thread still does not join the leather; not integrated.
+- [ ] **601 · Deeper shadow on B:** the shadow makes a more obvious wedge. The 50% overlay shows that the points at which B passes under A do not align with the reference. Darkening B alone does not correct the overlap.
+
+Rubric v2: A, M2c and M2d (0.80 nominal each); B, P3a (0.50), L2d (0.67) as a turning diagnostic. Pinned FTS5; B’s evidence and controls, omitted by the profile’s budget, were opened directly. No QMD, effective weighting or duplicate penalty; scores unchanged.
+
+**Next:** On A, draw the short bridge of thread joining two holes and its contact shadow first. On B, register the T-junctions on both sides of the overlap before distributing values across the two faces; do not deepen the wedge. The sole and D stay open.
+
+Prepare `pie-correas` in an empty external directory (`5793e23fd3db5b98ef79f3444c6ffd6d83cae0ba`).
+
+    python /path/to/estudio_conjunto_costura_y_solape.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png /path/to/estudio_a_cara_y_anclaje.py /path/to/estudio_a_masas_tonales.py /path/to/estudio_conjunto_cuero_suela.py /path/to/estudio_conjunto_bordes_material.py
