@@ -514,3 +514,24 @@ Reproducir desde un directorio temporal con las entradas de 631 y los seis scrip
 ```bash
 python estudio_sandalia_bordes_entre_planos.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py
 ```
+
+
+## Uniones de la suela a partir del original 723–728
+
+**14 dic., tanda 18:30 Madrid.** La 728 conserva la trama clara y añade uniones oblicuas cortas en punta y talón. Se distinguen ampliadas, pero el pliegue de B queda estrecho y los atados no conectan con claridad los planos a tamaño de pie. Se conserva 690, sin cambios de nota ni máster.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_UNIONES_OBSERVADAS_COTEJO.jpg) · [Microrrecortes](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_UNIONES_OBSERVADAS_MICRORRECORTES.png) · [Rojo frente a 690](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_UNIONES_OBSERVADAS_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_uniones_observadas.py).
+
+- [x] Se abrió el original del manifiesto a 1820×864. Se alineó el pie con el recorte anterior mediante transformación afín (correlación de luminancia 0,998). El original alineado solo se usa como diagnóstico. Presenta costuras oblicuas con retornos cortos en sombra y fibras longitudinales debajo, no una hilera de puntos.
+- [x] Se cotejaron seis pruebas distintas con original y 690, incluida la superposición al 50 %. 728 cambia 2.803 píxeles. Medianas (0–255): plataforma 171, canto 181, A 165, B 167, D 157. Piel, silueta, sombra proyectada, A, C y D intactos.
+- [ ] 723–725: aislar punta, talón y B. Se conservan los extremos claros, pero B necesita algo más que un filo acentuado.
+- [ ] 726–728: combinar uniones con sombra corta de asiento y mantener la trama clara. En el pie entero el perfil interior de la suela todavía parece uniforme.
+- [ ] Siguiente: medir en el recorte nativo la profundidad visible de las caras unidas y probar una transición con otra forma, no otra fila de claros pequeños. Si sigue sin leerse, rotar a D.
+
+Rúbrica v2: L2g (0,45 nominal), L2d (0,67) y M2d (0,80). Sin doble penalización ni cambio de nota; pesos efectivos no calculados. FTS5 fijado al commit inicial.
+
+Reproducir desde un directorio temporal con las entradas de 631, los seis scripts previos en la misma carpeta y original.png del manifiesto pie-correas:
+
+```bash
+python estudio_sandalia_uniones_observadas.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py original.png
+```

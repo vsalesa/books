@@ -514,3 +514,24 @@ Replay from a temporary directory with the 631 inputs and all six prior scripts 
 ```bash
 python estudio_sandalia_bordes_entre_planos.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py
 ```
+
+
+## Sole joins from the original 723–728
+
+**14 Dec., 18:30 Madrid session.** 728 keeps the light weave while adding oblique short joins at toe and heel. Fine changes are visible enlarged, but the strap B fold is still too narrow and the joints do not clearly connect the planes at full-foot scale. Keep 690; scores and master unchanged.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_UNIONES_OBSERVADAS_COTEJO.jpg) · [Microcrops](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_UNIONES_OBSERVADAS_MICRORRECORTES.png) · [Red vs. 690](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_UNIONES_OBSERVADAS_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_uniones_observadas.py).
+
+- [x] Reopened the original from the manifest at 1820×864. Registered the foot by affine transform against the old crop (luma correlation 0.998). The registered original is for diagnostics only. The original shows oblique stitches with short shaded returns; their underlying fibers run lengthwise rather than following a dotted rim.
+- [x] Six distinct trials checked against the reference and 690, with a 50% overlay. 728 changes 2,803 pixels. Median values (0–255): shelf 171, wall 181, A 165, B 167, D 157. No changes to skin, silhouette, cast shadow, A, C or D.
+- [ ] 723–725: isolate toe, heel and B. The lighter ends remain distinct, but the B fold needs more than a narrow accent.
+- [ ] 726–728: combine joins with short contact shadows while retaining the bright base weave. Check at full-foot scale: the horizon of the sole still looks too even.
+- [ ] Next: use the native crop to measure the visible depth of the joined faces; test a single structural transition with a genuinely different shape, and move to D if that still does not read. Avoid another row of small highlights.
+
+Rubric v2: L2g (0.45 nominal), L2d (0.67) and M2d (0.80). No double penalty or score change; effective weights not calculated. FTS5 pinned to the starting commit.
+
+Run in a temporary directory with the 631 inputs, six prior scripts in the same folder and original.png from the pie-correas manifest:
+
+```bash
+python estudio_sandalia_uniones_observadas.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py original.png
+```

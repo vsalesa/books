@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., 18:00 Madrid session · Interrupted material boundaries 717–722 · 32 comparisons since image 690; no new image sent.
+**Latest comparison for the SVG:** 14 Dec., 18:30 Madrid session · Sole joins from the original 723–728 · 38 comparisons since image 690; no new image sent.
+
+### Sole joins from the original 723–728
+
+[Comparison](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_UNIONES_OBSERVADAS_COTEJO.jpg) · [Microcrops](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_UNIONES_OBSERVADAS_MICRORRECORTES.png) · [Red vs. 690](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_UNIONES_OBSERVADAS_CAMBIOS.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_uniones_observadas.py) · [Review and replay](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#sole-joins-from-the-original-723728).
+
+728 keeps the light weave while adding oblique short joins at toe and heel. Fine changes are visible enlarged, but the strap B fold is still too narrow and the joints do not clearly connect the planes at full-foot scale. Keep 690; scores and master unchanged. Next: use the native crop to measure the visible depth of the joined faces; test a single structural transition with a genuinely different shape, and move to D if that still does not read. Avoid another row of small highlights.
 
 ### Interrupted material boundaries 717–722
 

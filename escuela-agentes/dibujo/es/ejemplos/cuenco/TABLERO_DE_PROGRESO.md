@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda 18:00 Madrid · Bordes interrumpidos entre planos 717–722 · 32 cotejos desde la lámina 690; sin nuevo envío.
+**Último cotejo para el SVG:** 14 dic., tanda 18:30 Madrid · Uniones de la suela a partir del original 723–728 · 38 cotejos desde la lámina 690; sin nuevo envío.
+
+### Uniones de la suela a partir del original 723–728
+
+[Cotejo](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_UNIONES_OBSERVADAS_COTEJO.jpg) · [Microrrecortes](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_UNIONES_OBSERVADAS_MICRORRECORTES.png) · [Rojo frente a 690](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_UNIONES_OBSERVADAS_CAMBIOS.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_uniones_observadas.py) · [Revisión y reproducción](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#uniones-de-la-suela-a-partir-del-original-723728).
+
+La 728 conserva la trama clara y añade uniones oblicuas cortas en punta y talón. Se distinguen ampliadas, pero el pliegue de B queda estrecho y los atados no conectan con claridad los planos a tamaño de pie. Se conserva 690, sin cambios de nota ni máster. Siguiente: medir en el recorte nativo la profundidad visible de las caras unidas y probar una transición con otra forma, no otra fila de claros pequeños. Si sigue sin leerse, rotar a D.
 
 ### Bordes interrumpidos entre planos 717–722
 
