@@ -1,6 +1,6 @@
 # Bowl · What goes into the session context
 
-**Updated: 14 December 2026, 04:00 Madrid.** Next hypothesis: rebuild a short section of the leather plane supporting the toe-facing stitching before adjusting the stitches again. Keep A’s outline and all of C fixed.
+**Updated: 14 December 2026, 04:30 Madrid.** Rotate to the big toe F1: distinguish the nail plane from skin highlights, keeping the outline fixed and withholding grain until volume is verified.
 
 | Source | What enters and why | What stays out and when it would help |
 | --- | --- | --- |
@@ -88,3 +88,6 @@ The 12:00 session verified the foot controls and the F2/F3 contact zone; straps 
 
 
 04:00 Madrid: [Compression around strap A thread entries 566–568](../pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#compression-around-strap-a-thread-entries-566568). Pinned FTS5 packet; reference, control, crop, 50% overlay and full foot checked. The thread entries no longer look sharply cut in the crop, but the stitches disappear in the full foot. No variant adopted; retain 452. Next hypothesis: rebuild a short section of the leather plane supporting the toe-facing stitching before adjusting the stitches again. Keep A’s outline and all of C fixed.
+
+
+04:30 Madrid: [Leather plane beneath strap A stitching 569–571](../pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#leather-plane-beneath-strap-a-stitching-569571). Pinned FTS5 packet; reference, control, crop, 50% overlay and full foot checked. The leather highlight beside the stitching is visible in the crop, but looks like smooth added piping in the full foot. No variant adopted; retain 452. Rotate to the big toe F1: distinguish the nail plane from skin highlights, keeping the outline fixed and withholding grain until volume is verified.

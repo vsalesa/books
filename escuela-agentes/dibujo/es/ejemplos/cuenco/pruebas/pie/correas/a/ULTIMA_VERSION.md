@@ -1,10 +1,10 @@
 # Correa A · Última versión de estudio
 
-**14 dic., tanda 04:00 Madrid.** **566–568.** Las entradas del hilo dejan de verse como un corte abrupto en el recorte, pero las puntadas se pierden en el pie entero. No se incorpora ninguna variante; se conserva 452.
+**14 dic., tanda 04:30 Madrid.** **569–571.** El claro del cuero junto al cosido se distingue al ampliar, pero en el pie entero parece un ribete liso añadido. No se incorpora ninguna variante; se conserva 452.
 
-[![Compresión de las entradas del hilo A 566–568](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_COMPRESION_HILO_COTEJO.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_COMPRESION_HILO_COTEJO.jpg)
+[![Plano de cuero bajo el cosido A 569–571](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_CUERO_BAJO_COSTURA_COTEJO.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_CUERO_BAJO_COSTURA_COTEJO.jpg)
 
-[Revisión de esta prueba](costuras/revision/REVISION_ACTUAL.md#compresión-de-las-entradas-del-hilo-a-566568)
+[Revisión de esta prueba](costuras/revision/REVISION_ACTUAL.md#plano-de-cuero-bajo-el-cosido-a-569571)
 
 **Base que conservo: 452** (centro de la primera fila). Es la base de trabajo, no el acabado. La cobertura del empeine sigue fija. **1 de 7 comprobaciones verificadas**; no se ha modificado el máster.
 

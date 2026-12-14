@@ -1,9 +1,9 @@
 # Strap A · Edge and material review checklist
 
-**Status: OPEN · 1/7 checks verified.** Last A session 04:00 Madrid, 566–568. [Back to the board](../../../../../../TABLERO_DE_PROGRESO.md).
+**Status: OPEN · 1/7 checks verified.** Last A session 04:30 Madrid, 569–571. [Back to the board](../../../../../../TABLERO_DE_PROGRESO.md).
 
 - [x] **Instep coverage, no regression** · **Verified**. The outline of base 452 is preserved; the script checks that skin and sole remain outside the modified area. [Comparison](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_COSTURAS_POR_CANTO_COTEJO.jpg).
-- [ ] **Toe-facing edge: thread origin and path** · **Candidates not accepted**. Trials 566–568 soften the entry but do not make the join legible at full-foot scale. [Compression around strap A thread entries 566–568](#compression-around-strap-a-thread-entries-566568).
+- [ ] **Toe-facing edge: thread origin and path** · **Candidates not accepted**. Trials 566–568 soften the entry but do not make the join legible at full-foot scale. [Compression around strap A thread entries 566–568](#compression-around-strap-a-thread-entries-566568). [Leather plane beneath strap A stitching 569–571](#leather-plane-beneath-strap-a-stitching-569571). The tested leather plane looks like piping and does not resolve anchoring.
 - [ ] **Outer edge: visible segments and disappearance around the turn** · **Candidate not accepted**. Trial 471 disappears when reduced. Distinguish the stitching from the edge highlight; do not fill in hidden segments.
 - [ ] **Frayed fibers near the contact point** · **Candidate not accepted**. Trial 475 does not make the contact read more clearly. Leave the check open and do not strengthen the thread before correcting the leather's tonal masses.
 - [ ] **Leather: broad gradient, broken highlight and wear** · **Candidates not accepted**. The reference has irregular relief integrated across the entire face. The short marks look detached in the crop and still read as scratches on a smooth face in the full foot. Keep 452 and rotate to F3 contact with the sandal held fixed. [Details](#strap-a-compression-creases-545547).
@@ -133,3 +133,21 @@ Rubric v2: M2d (0.80 nominal), continuity of the join; L2g (0.45), coherent micr
 Prepare the pie-correas group in an empty external directory, pinning `9645c849082ee5dc21c2ea434532da387484aba2`.
 
     python /path/to/estudio_hilo_a_compresion.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
+
+## Leather plane beneath strap A stitching 569–571
+
+**14 Dec., 04:30 Madrid session.** The leather highlight beside the stitching is visible in the crop, but looks like smooth added piping in the full foot. No variant adopted; retain 452.
+
+[Leather plane beneath strap A stitching 569–571](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_CUERO_BAJO_COSTURA_COTEJO.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/scripts/estudio_a_cuero_bajo_costura.py).
+
+- [x] **Verified:** 410, 466 and 479 pixels changed within the inner mask. No stitches were added; outline, sole and C were untouched.
+- [ ] **569, rejected:** a broad highlight creates a soft, nearly vertical stripe.
+- [ ] **570, rejected:** the second turn is visible in the crop but extends the stripe when reduced.
+- [ ] **571, rejected:** stronger contrast emphasizes piping rather than compressed leather.
+- [ ] **Pending:** leave the edge of A open; two consecutive hypotheses did not resolve the join.
+
+Rubric v2: L2d (0.67 nominal), continuity of the turn; L5c (0.59), distribution of tonal edges, without double penalty. M2d (0.80) remains open: no thread was painted. Effective weights not calculated; no changes to scores or master.
+
+Prepare the pie-correas group in an empty external directory, pinning `dab83a106105eebda5ccd64e8ba465707ca5c0a5`.
+
+    python /path/to/estudio_a_cuero_bajo_costura.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png

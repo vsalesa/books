@@ -1,9 +1,9 @@
 # Correa A · Lista de la revisión de cantos y material
 
-**Estado: ABIERTA · 1/7 comprobaciones verificadas.** Última tanda A 04:00 Madrid, 566–568. [Volver al tablero](../../../../../../TABLERO_DE_PROGRESO.md).
+**Estado: ABIERTA · 1/7 comprobaciones verificadas.** Última tanda A 04:30 Madrid, 569–571. [Volver al tablero](../../../../../../TABLERO_DE_PROGRESO.md).
 
 - [x] **Cobertura del empeine, sin regresión** · **Verificada**. El contorno de la base 452 se mantiene; el script comprueba que la piel y la suela quedan fuera de la zona modificada. [Cotejo](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_COSTURAS_POR_CANTO_COTEJO.jpg).
-- [ ] **Canto hacia los dedos: raíz y paso del hilo** · **Candidatos no aceptados**. Las 566–568 suavizan la entrada, pero no hacen legible la unión a escala del pie. [Compresión de las entradas del hilo A 566–568](#compresión-de-las-entradas-del-hilo-a-566568).
+- [ ] **Canto hacia los dedos: raíz y paso del hilo** · **Candidatos no aceptados**. Las 566–568 suavizan la entrada, pero no hacen legible la unión a escala del pie. [Compresión de las entradas del hilo A 566–568](#compresión-de-las-entradas-del-hilo-a-566568). [Plano de cuero bajo el cosido A 569–571](#plano-de-cuero-bajo-el-cosido-a-569571). El plano de cuero ensayado parece un ribete y no resuelve el anclaje.
 - [ ] **Canto exterior: tramos visibles y pérdida en el giro** · **Candidato no aceptado**. La 471 se pierde al reducir. Distinguir el cosido del brillo del canto; no rellenar los tramos ocultos.
 - [ ] **Hebras deshilachadas junto al apoyo** · **Candidato no aceptado**. La 475 no mejora la lectura del apoyo. Mantener abierto y no intensificar el hilo antes de corregir las masas del cuero.
 - [ ] **Cuero: degradado ancho, brillo roto y desgaste** · **Candidatos no aceptados**. En el original hay relieve irregular integrado en toda la cara. Las marcas cortas se ven separadas al ampliar y en el pie entero siguen leyendo como rayas sobre una cara lisa. Se conserva 452; se rota al apoyo de F3 con la sandalia fija. [Detalle](#pliegues-de-compresión-a-545547).
@@ -133,3 +133,21 @@ Rúbrica v2: M2d (0,80 nominal), continuidad de la unión; L2g (0,45), microreli
 Preparar el grupo pie-correas en un directorio externo vacío, fijando `9645c849082ee5dc21c2ea434532da387484aba2`.
 
     python /path/to/estudio_hilo_a_compresion.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
+
+## Plano de cuero bajo el cosido A 569–571
+
+**14 dic., tanda 04:30 Madrid.** El claro del cuero junto al cosido se distingue al ampliar, pero en el pie entero parece un ribete liso añadido. No se incorpora ninguna variante; se conserva 452.
+
+[Plano de cuero bajo el cosido A 569–571](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_CUERO_BAJO_COSTURA_COTEJO.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/scripts/estudio_a_cuero_bajo_costura.py).
+
+- [x] **Verificado:** cambian 410, 466 y 479 píxeles dentro de la máscara interior. No se añadieron puntadas ni se tocaron la silueta, la suela o C.
+- [ ] **569, descartado:** un claro ancho crea una franja suave casi vertical.
+- [ ] **570, descartado:** el segundo giro se ve en recorte pero da continuidad a la franja al reducir.
+- [ ] **571, descartado:** aumentar el contraste acentúa la apariencia de ribete, no de cuero comprimido.
+- [ ] **Pendiente:** dejar el canto de A abierto; dos hipótesis seguidas no resolvieron la unión.
+
+Rúbrica v2: L2d (0,67 nominal), continuidad del giro; L5c (0,59), distribución de bordes tonales, sin doble penalización. M2d (0,80) sigue abierto: no se pintó hilo. Pesos efectivos no calculados, sin cambios de nota ni máster.
+
+Preparar el grupo pie-correas en un directorio externo vacío, fijando `dab83a106105eebda5ccd64e8ba465707ca5c0a5`.
+
+    python /path/to/estudio_a_cuero_bajo_costura.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png

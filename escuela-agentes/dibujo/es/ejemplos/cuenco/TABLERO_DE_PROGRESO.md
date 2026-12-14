@@ -31,7 +31,11 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda 04:00 Madrid · Compresión de las entradas del hilo A 566–568 · 75 cotejos nuevos desde el envío 491–493.
+**Último cotejo para el SVG:** 14 dic., tanda 04:30 Madrid · Plano de cuero bajo el cosido A 569–571 · 78 cotejos nuevos desde el envío 491–493.
+
+### Plano de cuero bajo el cosido A 569–571
+
+[Plano de cuero bajo el cosido A 569–571](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_CUERO_BAJO_COSTURA_COTEJO.jpg) · [569–571](pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#plano-de-cuero-bajo-el-cosido-a-569571). El claro del cuero junto al cosido se distingue al ampliar, pero en el pie entero parece un ribete liso añadido. No se incorpora ninguna variante; se conserva 452.
 
 ### Compresión de las entradas del hilo A 566–568
 

@@ -31,7 +31,11 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., 04:00 Madrid session · Compression around strap A thread entries 566–568 · 75 new comparisons since sharing 491–493.
+**Latest comparison for the SVG:** 14 Dec., 04:30 Madrid session · Leather plane beneath strap A stitching 569–571 · 78 new comparisons since sharing 491–493.
+
+### Leather plane beneath strap A stitching 569–571
+
+[Leather plane beneath strap A stitching 569–571](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_CUERO_BAJO_COSTURA_COTEJO.jpg) · [569–571](pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#leather-plane-beneath-strap-a-stitching-569571). The leather highlight beside the stitching is visible in the crop, but looks like smooth added piping in the full foot. No variant adopted; retain 452.
 
 ### Compression around strap A thread entries 566–568
 
