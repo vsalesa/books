@@ -1,5 +1,7 @@
 # Sandalia · Control de todas las correas
 
+**14 dic., revisión en directo desde las 11:49 Madrid:** [Suela clara y cinchas en medio tono 623–631](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#suela-clara-y-cinchas-en-medio-tono-623631). Se aclaran por separado el canto tejido de punta a talón y la plataforma visible bajo los dedos y el talón. Las cuatro caras visibles de cuero suben de tono, pero quedan por debajo de ambos planos de la suela. 631 es una prueba de valores, no un acabado: el cuero aún queda demasiado liso, faltan los brillos rotos del desgaste y los cruces del hilo. Conservar 452 y no cambiar el máster; el siguiente paso es recuperar esas señales sin oscurecer otra vez las masas.
+
 **Estado total: ABIERTO · 1/30 comprobaciones.** Foco: lectura conjunta de A, D y canto de la suela. Los otros pendientes siguen abiertos.
 
 [Mapa de las cuatro piezas](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md) · [Última prueba de A](../../a/ULTIMA_VERSION.md) · [Checklist global del dibujo](../../../../../CHECKLIST_REVISION.md).

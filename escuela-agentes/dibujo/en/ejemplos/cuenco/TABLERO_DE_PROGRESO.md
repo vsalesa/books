@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., 11:30 Madrid session · Sole fibers and contact 620–622 · 3/10 since the last delivery (618); retain 618 as study control and 452 as the working baseline.
+**Latest comparison for the SVG:** 14 Dec., live review from 11:49 Madrid · Light sole and midtone straps 623–631 · 631: new study reference; 452 retained.
+
+### Light sole and midtone straps 623–631
+
+[Comparison and 50% overlay](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg) · [Microcrops](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_JERARQUIA_TONAL_MICRORRECORTES.png) · [Red changes against 618](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_JERARQUIA_TONAL_CAMBIOS.png) · [Nine trials](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_JERARQUIA_TONAL_VARIANTES.jpg) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_jerarquia_tonal.py) · [Review and checklist](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#light-sole-and-midtone-straps-623631).
+
+The woven side from toe to heel and the visible platform under the toes and heel are lightened separately. The four visible leather faces are lighter but stay below both sole planes in value. 631 is a value study, not a finished piece: the leather is still too smooth, and broken wear highlights and crossed threads are missing. Keep 452 and leave the master untouched; next, recover those cues without darkening the masses again.
 
 ### Sole fibers and contact 620–622
 

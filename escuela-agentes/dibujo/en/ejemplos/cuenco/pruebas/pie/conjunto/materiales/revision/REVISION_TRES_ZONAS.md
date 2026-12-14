@@ -233,3 +233,24 @@ Prepare the `pie-correas` group in an empty external directory. Add the eight na
 ```bash
 python estudio_suela_fibra_y_apoyo.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png estudio_a_cara_y_anclaje.py estudio_a_masas_tonales.py estudio_conjunto_cuero_suela.py estudio_conjunto_bordes_material.py estudio_conjunto_planos_de_contacto.py estudio_conjunto_cana_cuero_y_costura.py estudio_conjunto_haces_y_puntadas.py estudio_suela_canto_completo.py
 ```
+
+## Light sole and midtone straps 623–631
+
+**14 Dec., live review from 11:49 Madrid.** The woven side from toe to heel and the visible platform under the toes and heel are lightened separately. The four visible leather faces are lighter but stay below both sole planes in value. 631 is a value study, not a finished piece: the leather is still too smooth, and broken wear highlights and crossed threads are missing. Keep 452 and leave the master untouched; next, recover those cues without darkening the masses again.
+
+[Comparison and 50% overlay](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg) · [Microcrops](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_JERARQUIA_TONAL_MICRORRECORTES.png) · [Red changes against 618](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_JERARQUIA_TONAL_CAMBIOS.png) · [Nine trials](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_JERARQUIA_TONAL_VARIANTES.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_jerarquia_tonal.py).
+
+- [x] **Technical check:** nine inspected trials; 26,604 pixels differ between 618 and 631 inside the traced masks. The 50% reference overlay is for diagnosis only.
+- [x] **Trial value hierarchy:** median luminance in masks (0–255), side 158→178 and platform 137→172; leather A 134→161, B 140→161, ankle 142→159, and heel 112→153. This does not establish texture correspondence.
+- [ ] **623–624:** wall only, then wall and platform. The first leaves a dark mass above the wall.
+- [ ] **625–627:** isolate A, combine A/B, and look at the heel and ankle separately. Changes are visible, but treating only one group leaves darkness in the other.
+- [ ] **628–631:** joint 628–629 flatten the leather; 630 preserves relief better, but the platform stays darker than A. 631 restores the hierarchy without moving outlines. Retain as a value study only.
+- [ ] **Pending:** worn leather with broken highlights, crossed stitches, and the weave through the heel turn. Not approved or integrated.
+
+Rubric v2: L2d (0.67 nominal), L5c (0.59), M2b/M2d and M3b (0.80 each); P5a (0.40) is a contact check, not counted twice. Effective weights not computed and scores unchanged.
+
+Prepare the `pie-correas` group in an empty external directory. Add the eight named scripts from the same commit or this review commit, and run there:
+
+```bash
+python estudio_sandalia_jerarquia_tonal.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png estudio_a_cara_y_anclaje.py estudio_a_masas_tonales.py estudio_conjunto_cuero_suela.py estudio_conjunto_bordes_material.py estudio_conjunto_planos_de_contacto.py estudio_conjunto_cana_cuero_y_costura.py estudio_conjunto_haces_y_puntadas.py estudio_suela_canto_completo.py
+```

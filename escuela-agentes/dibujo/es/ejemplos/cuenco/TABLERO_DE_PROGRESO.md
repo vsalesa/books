@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda de las 11:30 Madrid · Fibra y apoyo de la suela 620–622 · 3/10 desde el último envío (618); se conserva 618 como control de estudio y 452 como base retenida.
+**Último cotejo para el SVG:** 14 dic., revisión en directo desde las 11:49 Madrid · Suela clara y cinchas en medio tono 623–631 · 631: nueva referencia de estudio; 452 retenida.
+
+### Suela clara y cinchas en medio tono 623–631
+
+[Cotejo y superposición al 50 %](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg) · [Microrrecortes](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_JERARQUIA_TONAL_MICRORRECORTES.png) · [Rojo frente a 618](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_JERARQUIA_TONAL_CAMBIOS.png) · [Nueve pruebas](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_JERARQUIA_TONAL_VARIANTES.jpg) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_jerarquia_tonal.py) · [Revisión con estados](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#suela-clara-y-cinchas-en-medio-tono-623631).
+
+Se aclaran por separado el canto tejido de punta a talón y la plataforma visible bajo los dedos y el talón. Las cuatro caras visibles de cuero suben de tono, pero quedan por debajo de ambos planos de la suela. 631 es una prueba de valores, no un acabado: el cuero aún queda demasiado liso, faltan los brillos rotos del desgaste y los cruces del hilo. Conservar 452 y no cambiar el máster; el siguiente paso es recuperar esas señales sin oscurecer otra vez las masas.
 
 ### Fibra y apoyo de la suela 620–622
 

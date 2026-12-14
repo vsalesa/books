@@ -5,7 +5,7 @@
 Tick a box only when it scores 4/4, has verified status and has evidence. A trial, provisional selection, 3/4 or missing score does not close a check.
 This list is generated from the [progress board](TABLERO_DE_PROGRESO.md#latest-development-of-the-drawing); do not edit it separately.
 
-**Latest review:** 14 Dec., 11:30 Madrid session · Sole fibers and contact 620–622 · 3/10 since the last delivery (618); retain 618 as study control and 452 as the working baseline.
+**Latest review:** 14 Dec., live review from 11:49 Madrid · Light sole and midtone straps 623–631 · 631: new study reference; 452 retained.
 
 ## Bowl
 

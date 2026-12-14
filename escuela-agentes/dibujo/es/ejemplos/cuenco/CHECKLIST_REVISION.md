@@ -5,7 +5,7 @@
 Una casilla se marca solo con 4/4, un estado verificado y evidencia. Un ensayo, una selección provisional, un 3/4 o una nota ausente no cierran una comprobación.
 Esta lista se genera desde el [tablero](TABLERO_DE_PROGRESO.md#última-evolución-del-dibujo), no se edita por separado.
 
-**Última revisión:** 14 dic., tanda de las 11:30 Madrid · Fibra y apoyo de la suela 620–622 · 3/10 desde el último envío (618); se conserva 618 como control de estudio y 452 como base retenida.
+**Última revisión:** 14 dic., revisión en directo desde las 11:49 Madrid · Suela clara y cinchas en medio tono 623–631 · 631: nueva referencia de estudio; 452 retenida.
 
 ## Cuenco
 

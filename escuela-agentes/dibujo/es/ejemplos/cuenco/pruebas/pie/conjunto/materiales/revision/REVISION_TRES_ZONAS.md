@@ -233,3 +233,24 @@ Preparar el grupo `pie-correas` en un directorio externo vacío. Añadir los och
 ```bash
 python estudio_suela_fibra_y_apoyo.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png estudio_a_cara_y_anclaje.py estudio_a_masas_tonales.py estudio_conjunto_cuero_suela.py estudio_conjunto_bordes_material.py estudio_conjunto_planos_de_contacto.py estudio_conjunto_cana_cuero_y_costura.py estudio_conjunto_haces_y_puntadas.py estudio_suela_canto_completo.py
 ```
+
+## Suela clara y cinchas en medio tono 623–631
+
+**14 dic., revisión en directo desde las 11:49 Madrid.** Se aclaran por separado el canto tejido de punta a talón y la plataforma visible bajo los dedos y el talón. Las cuatro caras visibles de cuero suben de tono, pero quedan por debajo de ambos planos de la suela. 631 es una prueba de valores, no un acabado: el cuero aún queda demasiado liso, faltan los brillos rotos del desgaste y los cruces del hilo. Conservar 452 y no cambiar el máster; el siguiente paso es recuperar esas señales sin oscurecer otra vez las masas.
+
+[Cotejo y superposición al 50 %](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg) · [Microrrecortes](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_JERARQUIA_TONAL_MICRORRECORTES.png) · [Rojo frente a 618](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_JERARQUIA_TONAL_CAMBIOS.png) · [Nueve pruebas](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_JERARQUIA_TONAL_VARIANTES.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_jerarquia_tonal.py).
+
+- [x] **Cotejo técnico:** nueve pruebas inspeccionadas; 26.604 píxeles cambian entre 618 y 631 en las máscaras trazadas. Superposición del original al 50 % solo diagnóstica.
+- [x] **Jerarquía de valores de la prueba:** medianas de luminosidad en máscaras (0–255), canto 158→178 y plataforma 137→172; cuero A 134→161, B 140→161, tobillo 142→159 y talón 112→153. No implica correspondencia de textura.
+- [ ] **623–624:** canto solo, luego canto y plataforma. La primera deja una masa oscura sobre el canto.
+- [ ] **625–627:** aislar A, cruzar A/B y revisar por separado talón y tobillo. La diferencia se ve, pero tratar solo un grupo deja negrura en el otro.
+- [ ] **628–631:** al corregir en conjunto, 628–629 dejan el cuero plano; 630 preserva mejor el relieve, pero la plataforma queda debajo de A. 631 restablece la jerarquía sin mover contornos. Retenerla solo como estudio tonal.
+- [ ] **Pendiente:** cuero con desgaste y brillos discontinuos, puntadas cruzadas y trama del canto en el giro. No aprobado ni integrado.
+
+Rúbrica v2: L2d (0,67 nominal), L5c (0,59), M2b/M2d y M3b (0,80 cada uno); P5a (0,40) como control de apoyo, no duplicado. Pesos efectivos no calculados y notas sin cambio.
+
+Preparar el grupo `pie-correas` en un directorio externo vacío. Añadir los ocho scripts explícitos desde el mismo commit o el de esta revisión y ejecutar allí:
+
+```bash
+python estudio_sandalia_jerarquia_tonal.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png estudio_a_cara_y_anclaje.py estudio_a_masas_tonales.py estudio_conjunto_cuero_suela.py estudio_conjunto_bordes_material.py estudio_conjunto_planos_de_contacto.py estudio_conjunto_cana_cuero_y_costura.py estudio_conjunto_haces_y_puntadas.py estudio_suela_canto_completo.py
+```

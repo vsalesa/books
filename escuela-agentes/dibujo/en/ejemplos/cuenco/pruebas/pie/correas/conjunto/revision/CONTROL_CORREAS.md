@@ -1,5 +1,7 @@
 # Sandal · Checklist for all straps
 
+**14 Dec., live review from 11:49 Madrid:** [Light sole and midtone straps 623–631](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#light-sole-and-midtone-straps-623631). The woven side from toe to heel and the visible platform under the toes and heel are lightened separately. The four visible leather faces are lighter but stay below both sole planes in value. 631 is a value study, not a finished piece: the leather is still too smooth, and broken wear highlights and crossed threads are missing. Keep 452 and leave the master untouched; next, recover those cues without darkening the masses again.
+
 **Overall status: OPEN · 1/30 checks.** Focus: combined readability of A, D and the sole edge. Other open checks remain pending.
 
 [Map of the four pieces](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md) · [Latest trial for A](../../a/ULTIMA_VERSION.md) · [Overall drawing checklist](../../../../../CHECKLIST_REVISION.md).
