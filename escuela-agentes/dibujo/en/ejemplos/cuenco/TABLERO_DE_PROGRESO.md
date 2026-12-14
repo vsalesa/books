@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., 18:30 Madrid session · Sole joins from the original 723–728 · 38 comparisons since image 690; no new image sent.
+**Latest comparison for the SVG:** 14 Dec., 19:00 Madrid session · Turn and seat of straps B and D 729–736 · 46 comparisons since image 690; no new image sent.
+
+### Turn and seat of straps B and D 729–736
+
+[Comparison](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_GIRO_CUERO_BD_COTEJO.jpg) · [Microcrops](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_GIRO_CUERO_BD_MICRORRECORTES.png) · [Red vs. 690](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_GIRO_CUERO_BD_CAMBIOS.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_giro_cuero_bd.py) · [Review and replay](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#turn-and-seat-of-straps-b-and-d-729736).
+
+736 separates the faces and adds depth at the heel, but the B highlight is still too long and D still looks too smooth. Keep 690; 736 only verifies the value structure. The sole wall, scores and master are unchanged. Next: preserve the stronger cast and turning shadows while testing broad matte wear zones and short attached thread highlights separately. Do not blanket the two pieces with the same texture.
 
 ### Sole joins from the original 723–728
 

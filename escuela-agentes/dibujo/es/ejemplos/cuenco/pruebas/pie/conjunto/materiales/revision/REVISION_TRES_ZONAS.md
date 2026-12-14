@@ -535,3 +535,25 @@ Reproducir desde un directorio temporal con las entradas de 631, los seis script
 ```bash
 python estudio_sandalia_uniones_observadas.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py original.png
 ```
+
+
+## Giro y asiento de las cinchas B y D 729–736
+
+**14 dic., tanda 19:00 Madrid.** La 736 separa los planos y da más volumen en el talón, pero el brillo de B sigue demasiado largo y D aún parece pulida. Se conserva 690; 736 solo sirve de control de volumen. Sin cambios en canto de suela, nota ni máster.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_GIRO_CUERO_BD_COTEJO.jpg) · [Microrrecortes](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_GIRO_CUERO_BD_MICRORRECORTES.png) · [Rojo frente a 690](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_GIRO_CUERO_BD_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_giro_cuero_bd.py).
+
+- [x] Diagnóstico previo en dos recortes nativos. B gira hacia abajo en el apoyo, sobre una cuña oscura. D tiene un labio interno claro y fino con canal oscuro hacia la piel y una cara ancha hacia fuera. Son señales distintas del cosido.
+- [x] Se cotejaron ocho pruebas distintas con original y 690, incluida la superposición al 50 %. 736 cambia 3.896 píxeles. Medianas (0–255): plataforma 171, canto 182, A 165, B 168, D 161. Fuera del cuero solo cambia una sombra corta de asiento en la plataforma. Piel, silueta, sombra proyectada bajo la suela, A y C intactos.
+- [ ] 729–731: aislar las caras de B y D y ensayar la sombra de asiento de B.
+- [ ] 732–734: combinar los anchos variables de las caras. Quedan brillos demasiado largos.
+- [ ] 735–736: atenuar la cara de D, interrumpir la luz del borde interior y profundizar el giro de B. El espesor se lee mejor, pero aún no parece cuero gastado y cosido.
+- [ ] Siguiente: conservar las sombras de apoyo y giro, probar por separado desgaste mate en planos anchos y claros cortos de hilos anclados. No dar a las dos piezas la misma textura uniforme.
+
+Rúbrica v2: L2d (0,67 nominal), L5c (0,59) y P5a (0,40). Sin doble penalización ni cambio de nota; pesos efectivos no calculados. FTS5 fijado al commit inicial.
+
+Reproducir en un directorio temporal con las entradas de 631, los seis scripts previos en la misma carpeta y original.png del manifiesto pie-correas:
+
+```bash
+python estudio_sandalia_giro_cuero_bd.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py original.png
+```

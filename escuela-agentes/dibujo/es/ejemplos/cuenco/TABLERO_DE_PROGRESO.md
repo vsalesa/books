@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda 18:30 Madrid · Uniones de la suela a partir del original 723–728 · 38 cotejos desde la lámina 690; sin nuevo envío.
+**Último cotejo para el SVG:** 14 dic., tanda 19:00 Madrid · Giro y asiento de las cinchas B y D 729–736 · 46 cotejos desde la lámina 690; sin nuevo envío.
+
+### Giro y asiento de las cinchas B y D 729–736
+
+[Cotejo](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_GIRO_CUERO_BD_COTEJO.jpg) · [Microrrecortes](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_GIRO_CUERO_BD_MICRORRECORTES.png) · [Rojo frente a 690](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_GIRO_CUERO_BD_CAMBIOS.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_giro_cuero_bd.py) · [Revisión y reproducción](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#giro-y-asiento-de-las-cinchas-b-y-d-729736).
+
+La 736 separa los planos y da más volumen en el talón, pero el brillo de B sigue demasiado largo y D aún parece pulida. Se conserva 690; 736 solo sirve de control de volumen. Sin cambios en canto de suela, nota ni máster. Siguiente: conservar las sombras de apoyo y giro, probar por separado desgaste mate en planos anchos y claros cortos de hilos anclados. No dar a las dos piezas la misma textura uniforme.
 
 ### Uniones de la suela a partir del original 723–728
 

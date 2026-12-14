@@ -535,3 +535,25 @@ Run in a temporary directory with the 631 inputs, six prior scripts in the same 
 ```bash
 python estudio_sandalia_uniones_observadas.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py original.png
 ```
+
+
+## Turn and seat of straps B and D 729–736
+
+**14 Dec., 19:00 Madrid session.** 736 separates the faces and adds depth at the heel, but the B highlight is still too long and D still looks too smooth. Keep 690; 736 only verifies the value structure. The sole wall, scores and master are unchanged.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_GIRO_CUERO_BD_COTEJO.jpg) · [Microcrops](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_GIRO_CUERO_BD_MICRORRECORTES.png) · [Red vs. 690](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_GIRO_CUERO_BD_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_giro_cuero_bd.py).
+
+- [x] Diagnosed two native crops before painting. B turns down at its seating point over a dark wedge. D has a fine light inner lip with a dark channel toward the skin and a broader face farther out. These are separate from thread.
+- [x] Eight distinct trials checked against the reference and 690, with a 50% overlay. 736 changes 3,896 pixels. Median values (0–255): shelf 171, wall 182, A 165, B 168, D 161. The only non-leather change is a small seat shadow on the platform. No changes to skin, silhouette, cast shadow below the sole, A or C.
+- [ ] 729–731: isolate the B and D faces, and test the B seating shadow.
+- [ ] 732–734: combine variable face widths. The bright marks become too long.
+- [ ] 735–736: subdue the D face, break the inner-edge light and deepen the B return. The thickness reads better, not yet as worn stitched leather.
+- [ ] Next: preserve the stronger cast and turning shadows while testing broad matte wear zones and short attached thread highlights separately. Do not blanket the two pieces with the same texture.
+
+Rubric v2: L2d (0.67 nominal), L5c (0.59) and P5a (0.40). No double penalty or score change; effective weights not calculated. FTS5 pinned to the starting commit.
+
+Replay in a temporary directory with the 631 inputs, six prior scripts in the same folder and original.png from the pie-correas manifest:
+
+```bash
+python estudio_sandalia_giro_cuero_bd.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py original.png
+```
