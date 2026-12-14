@@ -61,3 +61,22 @@ Rúbrica v2: D L5c (0,59 nominal), P5a (0,40); suela M1b y M2c (0,80 nominal cad
 Preparar `pie-correas` en directorio externo vacío (`dfef425106deb43e2ca13a0327bb51a47e8b48e4`).
 
     python /path/to/estudio_conjunto_planos_de_contacto.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png /path/to/estudio_a_cara_y_anclaje.py /path/to/estudio_a_masas_tonales.py /path/to/estudio_conjunto_cuero_suela.py /path/to/estudio_conjunto_bordes_material.py
+
+## Planos receptores bajo talón y dedos 596–598
+
+**14 dic., tanda 08:00 Madrid.** La 597 separa la plantilla del canto al ampliar, pero el claro queda demasiado bajo respecto al apoyo de los dedos. En el talón casi desaparece a escala de pie y no ancla la tira como en el original. Ninguna variante sustituye la 452.
+
+[Cotejo a escala de pie y 50 %](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_PLANTILLA_CONTACTO_COTEJO.jpg) · [Microrrecortes](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_PLANTILLA_CONTACTO_MICRORRECORTES.png) · [Cambios en rojo frente a 589](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_PLANTILLA_CONTACTO_CAMBIOS.png) · [Script reproducible](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_conjunto_plantilla_contacto.py).
+
+- [x] **Controles técnicos:** talón, plantilla delantera y canto separados. La 597 cambia 163, 600 y 1.227 píxeles, respectivamente, frente a 589. El rojo identifica cambios, no aciertos. La piel, la correa A, sus dos cantos cosidos y C quedan intactos; el original solo se usa como referencia.
+- [ ] **596 · Solo planos receptores:** el claro se ve en recorte, pero queda como ribete encima del pespunte. Al reducir no aporta peso a los dedos.
+- [ ] **597 · Plano más canto:** el refuerzo intermitente evita el nuevo surco oscuro de 594; todavía no consigue ni la rugosidad de la suela original ni el apoyo del talón.
+- [ ] **598 · Más contraste en el canto y talón:** el cambio apenas gana lectura a tamaño de pie. El 50 % deja ver que el área clara del original tiene más profundidad entre dedos y pespunte, no solo más blanco. Sin integración.
+
+Rúbrica v2: L5c (0,59 nominal), P5a (0,40), M1b y M2c (0,80 cada uno). FTS5 fijado, recortes y pie entero cotejados; sin QMD. Sin pesos efectivos calculados ni doble penalización, nota sin cambio.
+
+**Siguiente:** Después de dos enfoques sin mejora conjunta en D y suela, rotar a la salida de B y al cosido de A, en capas separadas. D y suela quedan pendientes: identificar puntos de apoyo reales antes de extender luces; A y C conservan su forma.
+
+Preparar `pie-correas` en directorio externo vacío (`30b63214f2a52c0ce899565317ba0eba27a8d7e3`).
+
+    python /path/to/estudio_conjunto_plantilla_contacto.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png /path/to/estudio_a_cara_y_anclaje.py /path/to/estudio_a_masas_tonales.py /path/to/estudio_conjunto_cuero_suela.py /path/to/estudio_conjunto_bordes_material.py /path/to/estudio_conjunto_planos_de_contacto.py

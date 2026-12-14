@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda 07:30 Madrid · Planos de contacto en talón y suela 593–595 · 6 cotejos nuevos desde el envío de 589.
+**Último cotejo para el SVG:** 14 dic., tanda 08:00 Madrid · Planos receptores bajo talón y dedos 596–598 · 9 cotejos nuevos desde el envío de 589.
+
+### Planos receptores bajo talón y dedos 596–598
+
+[Cotejo a escala de pie y 50 %](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_PLANTILLA_CONTACTO_COTEJO.jpg) · [Microrrecortes](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_PLANTILLA_CONTACTO_MICRORRECORTES.png) · [Cambios en rojo frente a 589](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_PLANTILLA_CONTACTO_CAMBIOS.png) · [Script reproducible](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_conjunto_plantilla_contacto.py) · [Revisión con estados](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#planos-receptores-bajo-talón-y-dedos-596598).
+
+La 597 separa la plantilla del canto al ampliar, pero el claro queda demasiado bajo respecto al apoyo de los dedos. En el talón casi desaparece a escala de pie y no ancla la tira como en el original. Ninguna variante sustituye la 452. Después de dos enfoques sin mejora conjunta en D y suela, rotar a la salida de B y al cosido de A, en capas separadas. D y suela quedan pendientes: identificar puntos de apoyo reales antes de extender luces; A y C conservan su forma.
 
 ### Planos de contacto en talón y suela 593–595
 

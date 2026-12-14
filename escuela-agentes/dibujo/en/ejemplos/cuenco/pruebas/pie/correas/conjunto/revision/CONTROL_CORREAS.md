@@ -141,3 +141,5 @@ Prepare the pie-correas group in an empty external directory, pinned to 1e09530e
 - [ ] **Crossings and contact across the entire sandal** · **Pending**. Compare A, B, C and D together with toes, skin and sole at the scale of the foot and of delivery.
 
 - [ ] **Heel D and sole: contact planes** · [14 Dec., 07:30 Madrid session](../../../../../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#contact-planes-at-heel-and-sole-593595). The new map separates heel and sole wall. In 594 the separation shows at whole-foot scale, but the D shadow still reads as a drawn seam and the front wall as a light band; fibres do not resolve that. 452 remains the retained base.
+
+- [ ] **D and sole: receiving planes** · [Comparisons 596–598](../../../../../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#receiving-planes-beneath-heel-and-toes-596598). 597 separates footbed from sidewall in the enlargement, but the light area sits too low relative to the toe contact. At the heel it almost disappears at full-foot size and does not anchor the strap as in the reference. No variant replaces 452.

@@ -141,3 +141,5 @@ Preparar el grupo pie-correas en un directorio externo vacío, fijando 1e09530ec
 - [ ] **Cruces y apoyo de toda la sandalia** · **Pendiente**. Comparar A, B, C y D juntos con los dedos, piel y suela al tamaño del pie y de la entrega.
 
 - [ ] **Talón D y suela: planos de contacto** · [14 dic., tanda 07:30 Madrid](../../../../../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#planos-de-contacto-en-talón-y-suela-593595). El nuevo mapa separa talón y canto de la suela. En 594 la separación se nota en el pie entero, pero la sombra en D aún se lee como una junta dibujada y el canto delantero como una franja clara; las fibras no lo resuelven. 452 sigue como base.
+
+- [ ] **D y suela: planos receptores** · [Cotejos 596–598](../../../../../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#planos-receptores-bajo-talón-y-dedos-596598). La 597 separa la plantilla del canto al ampliar, pero el claro queda demasiado bajo respecto al apoyo de los dedos. En el talón casi desaparece a escala de pie y no ancla la tira como en el original. Ninguna variante sustituye la 452.

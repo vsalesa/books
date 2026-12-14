@@ -61,3 +61,22 @@ Rubric v2: D L5c (0.59 nominal), P5a (0.40); sole M1b and M2c (0.80 nominal each
 Prepare `pie-correas` in an empty external directory (`dfef425106deb43e2ca13a0327bb51a47e8b48e4`).
 
     python /path/to/estudio_conjunto_planos_de_contacto.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png /path/to/estudio_a_cara_y_anclaje.py /path/to/estudio_a_masas_tonales.py /path/to/estudio_conjunto_cuero_suela.py /path/to/estudio_conjunto_bordes_material.py
+
+## Receiving planes beneath heel and toes 596–598
+
+**14 Dec., 08:00 Madrid session.** 597 separates footbed from sidewall in the enlargement, but the light area sits too low relative to the toe contact. At the heel it almost disappears at full-foot size and does not anchor the strap as in the reference. No variant replaces 452.
+
+[Full-foot and 50% comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_PLANTILLA_CONTACTO_COTEJO.jpg) · [Microcrops](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_PLANTILLA_CONTACTO_MICRORRECORTES.png) · [Changes in red against 589](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_PLANTILLA_CONTACTO_CAMBIOS.png) · [Reproducible script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_conjunto_plantilla_contacto.py).
+
+- [x] **Technical checks:** heel, front footbed and sidewall are separate. In 597, 163, 600 and 1,227 pixels change respectively versus 589. Red flags changes, not improvements. Skin, strap A, both stitched edges and C remain untouched; the original is used only as reference.
+- [ ] **596 · Receiving planes only:** the light area shows on enlargement but reads as piping above the stitch. At reduced scale it does not give the toes weight.
+- [ ] **597 · Plane plus sidewall:** the intermittent treatment avoids 594’s new dark furrow, but still misses the original sole’s roughness and the heel support.
+- [ ] **598 · Stronger wall and heel contrast:** barely gains legibility at full-foot size. The 50% overlay shows that the original light area has more depth between toes and stitch, not just more white. No integration.
+
+Rubric v2: L5c (0.59 nominal), P5a (0.40), M1b and M2c (0.80 each). Pinned FTS5, checked crops and whole-foot view; no QMD. No effective weight calculated or duplicate penalty, scores unchanged.
+
+**Next:** After two approaches without a whole-foot gain on D and the sole, move to B’s exit and A’s stitching on separate layers. D and the sole stay open: identify actual contact points before extending highlights. Keep A and C’s shapes.
+
+Prepare `pie-correas` in an empty external directory (`30b63214f2a52c0ce899565317ba0eba27a8d7e3`).
+
+    python /path/to/estudio_conjunto_plantilla_contacto.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png /path/to/estudio_a_cara_y_anclaje.py /path/to/estudio_a_masas_tonales.py /path/to/estudio_conjunto_cuero_suela.py /path/to/estudio_conjunto_bordes_material.py /path/to/estudio_conjunto_planos_de_contacto.py

@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., 07:30 Madrid session · Contact planes at heel and sole 593–595 · 6 new comparisons since sharing 589.
+**Latest comparison for the SVG:** 14 Dec., 08:00 Madrid session · Receiving planes beneath heel and toes 596–598 · 9 new comparisons since sharing 589.
+
+### Receiving planes beneath heel and toes 596–598
+
+[Full-foot and 50% comparison](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_PLANTILLA_CONTACTO_COTEJO.jpg) · [Microcrops](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_PLANTILLA_CONTACTO_MICRORRECORTES.png) · [Changes in red against 589](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_PLANTILLA_CONTACTO_CAMBIOS.png) · [Reproducible script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_conjunto_plantilla_contacto.py) · [Review with statuses](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#receiving-planes-beneath-heel-and-toes-596598).
+
+597 separates footbed from sidewall in the enlargement, but the light area sits too low relative to the toe contact. At the heel it almost disappears at full-foot size and does not anchor the strap as in the reference. No variant replaces 452. After two approaches without a whole-foot gain on D and the sole, move to B’s exit and A’s stitching on separate layers. D and the sole stay open: identify actual contact points before extending highlights. Keep A and C’s shapes.
 
 ### Contact planes at heel and sole 593–595
 
