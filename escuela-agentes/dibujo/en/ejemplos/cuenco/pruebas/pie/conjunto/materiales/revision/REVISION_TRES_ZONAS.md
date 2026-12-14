@@ -374,3 +374,22 @@ Run from a temporary directory with the 631 PNG, the comparison sheet, and the t
 ```bash
 python estudio_sandalia_perforaciones_de_canto.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py
 ```
+
+## Thread spans between leather joins 679–684
+
+**14 Dec., 15:00 Madrid session.** Longer arcs were tested between perforations on A and B, allowing thread to vanish behind the leather and reappear. The strands connect better in the crop, but blend into the strap tone at full-foot scale. Retain 672 for B/D, 657 as texture control, 631 as value control, 452 as working baseline and the master unchanged.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_HEBRAS_ENCADENADAS_COTEJO.jpg) · [Microcrops](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_HEBRAS_ENCADENADAS_MICRORRECORTES.png) · [Red changes against 672](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_HEBRAS_ENCADENADAS_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_hebras_encadenadas.py).
+
+- [x] Six variants inspected against the reference, 672 and a 50% overlay. 683 changes 356 pixels only on A/B; D, C, skin and sole remain untouched.
+- [ ] 679–681: isolate the arch on A, a plain thread on B, then the crossing on B interrupted at the intersection.
+- [ ] 682–684: inspect two groups of strands over the leather, with width and contrast changes. The crop gains continuity, but no new baseline is adopted.
+- [ ] Next: switch to leather volume on A and the cane weave on the bright edge of the sole. Keep stitching open; stop testing isolated dots or lines on B until its supporting plane reads more clearly.
+
+Rubric v2: L2g (0.45 nominal), L5c (0.59) and M2d (0.80); no double counting, effective weights not estimated and scores unchanged. FTS5 was pinned and the full-foot control opened directly.
+
+Run from a temporary directory with the 631 PNG, the comparison sheet, and the three earlier scripts:
+
+```bash
+python estudio_sandalia_hebras_encadenadas.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py
+```

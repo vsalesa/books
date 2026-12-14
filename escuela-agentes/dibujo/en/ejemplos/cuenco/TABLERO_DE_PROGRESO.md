@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., 14:30 Madrid session · Perforations along the leather edge 673–678 · 6 comparisons since the 672 sheet; no new image sent.
+**Latest comparison for the SVG:** 14 Dec., 15:00 Madrid session · Thread spans between leather joins 679–684 · 12 comparisons since the 672 sheet; no new image sent.
+
+### Thread spans between leather joins 679–684
+
+[Comparison](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_HEBRAS_ENCADENADAS_COTEJO.jpg) · [Microcrops](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_HEBRAS_ENCADENADAS_MICRORRECORTES.png) · [Red changes against 672](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_HEBRAS_ENCADENADAS_CAMBIOS.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_hebras_encadenadas.py) · [Review and checklist](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#thread-spans-between-leather-joins-679684).
+
+Longer arcs were tested between perforations on A and B, allowing thread to vanish behind the leather and reappear. The strands connect better in the crop, but blend into the strap tone at full-foot scale. Retain 672 for B/D, 657 as texture control, 631 as value control, 452 as working baseline and the master unchanged.
 
 ### Perforations along the leather edge 673–678
 

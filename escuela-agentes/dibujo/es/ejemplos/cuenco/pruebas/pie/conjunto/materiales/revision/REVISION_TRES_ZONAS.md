@@ -374,3 +374,22 @@ Ejecutar en un directorio temporal con el PNG de 631, su lámina y los tres scri
 ```bash
 python estudio_sandalia_perforaciones_de_canto.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py
 ```
+
+## Hebras entre uniones del cuero 679–684
+
+**14 dic., tanda 15:00 Madrid.** Probé arcos más largos entre perforaciones en A y B, dejando que el hilo se pierda tras el cuero y reaparezca. En recorte las hebras tienen mejor continuidad, pero en el pie entero vuelven a perderse en el tono de la cinta. Se conserva 672 para B/D, 657 como control de textura, 631 de tono, 452 como base y el máster intacto.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_HEBRAS_ENCADENADAS_COTEJO.jpg) · [Microrrecortes](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_HEBRAS_ENCADENADAS_MICRORRECORTES.png) · [Rojo frente a 672](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_HEBRAS_ENCADENADAS_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_hebras_encadenadas.py).
+
+- [x] Seis variantes inspeccionadas con original, 672 y superposición al 50 %. 683 cambia 356 píxeles solo en A/B; D, C, la piel y la suela están intactos.
+- [ ] 679–681: aislar arco en A, hilo simple en B y después cruce de B con interrupción en la intersección.
+- [ ] 682–684: cotejar dos grupos de hebras sobre el cuero, con variación de anchura y contraste. El recorte gana continuidad, pero no se adopta una nueva base.
+- [ ] Siguiente: rotar al volumen del cuero de A y a la trama de caña en el canto claro. Mantener el cosido abierto; no seguir ensayando puntos o rayas en B hasta que se distinga mejor el plano que los recibe.
+
+Rúbrica v2: L2g (0,45 nominal), L5c (0,59) y M2d (0,80); sin doble penalización, pesos efectivos no calculados, calificaciones sin cambio. FTS5 fijado y control de conjunto abierto directamente.
+
+Ejecutar en un directorio temporal con el PNG de 631, su lámina y los tres scripts previos:
+
+```bash
+python estudio_sandalia_hebras_encadenadas.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py
+```

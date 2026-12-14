@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda 14:30 Madrid · Perforaciones en el canto del cuero 673–678 · 6 cotejos desde la lámina 672; sin nuevo envío.
+**Último cotejo para el SVG:** 14 dic., tanda 15:00 Madrid · Hebras entre uniones del cuero 679–684 · 12 cotejos desde la lámina 672; sin nuevo envío.
+
+### Hebras entre uniones del cuero 679–684
+
+[Cotejo](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_HEBRAS_ENCADENADAS_COTEJO.jpg) · [Microrrecortes](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_HEBRAS_ENCADENADAS_MICRORRECORTES.png) · [Rojo frente a 672](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_HEBRAS_ENCADENADAS_CAMBIOS.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_hebras_encadenadas.py) · [Revisión con estados](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#hebras-entre-uniones-del-cuero-679684).
+
+Probé arcos más largos entre perforaciones en A y B, dejando que el hilo se pierda tras el cuero y reaparezca. En recorte las hebras tienen mejor continuidad, pero en el pie entero vuelven a perderse en el tono de la cinta. Se conserva 672 para B/D, 657 como control de textura, 631 de tono, 452 como base y el máster intacto.
 
 ### Perforaciones en el canto del cuero 673–678
 

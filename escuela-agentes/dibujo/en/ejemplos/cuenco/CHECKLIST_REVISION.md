@@ -5,7 +5,7 @@
 Tick a box only when it scores 4/4, has verified status and has evidence. A trial, provisional selection, 3/4 or missing score does not close a check.
 This list is generated from the [progress board](TABLERO_DE_PROGRESO.md#latest-development-of-the-drawing); do not edit it separately.
 
-**Latest review:** 14 Dec., 14:30 Madrid session · Perforations along the leather edge 673–678 · 6 comparisons since the 672 sheet; no new image sent.
+**Latest review:** 14 Dec., 15:00 Madrid session · Thread spans between leather joins 679–684 · 12 comparisons since the 672 sheet; no new image sent.
 
 ## Bowl
 
