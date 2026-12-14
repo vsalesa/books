@@ -578,3 +578,24 @@ Replay in a temporary directory with the 631 inputs, seven prior scripts in the 
 ```bash
 python estudio_sandalia_desgaste_y_costura_bd.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_giro_cuero_bd.py original.png
 ```
+
+
+## Measured face widths on straps A and B 745–750
+
+**14 Dec., 20:00 Madrid session.** 749 narrows the dark section on A and tests a distinct B overlap shadow, but A still reads as a polished band at full-foot scale. Keep 690; 749 is only a plane-width study. No change to sole, scores or master.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_ANCHO_TONAL_AB_COTEJO.jpg) · [Microcrops](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_ANCHO_TONAL_AB_MICRORRECORTES.png) · [Red vs. 690](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_ANCHO_TONAL_AB_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_ancho_tonal_ab.py).
+
+- [x] Read two cuts in the registered native image before painting. At y330, the inner edge-to-face transition appears between x1062 and x1068, and at y360 between x1070 and x1076, in working-image coordinates. In 631 the broad dark rim uses about 12–13 px rather than about 6. These are local observations, not a license to move the outlines. B has a continuous oblique shadow under A.
+- [x] Inspected six variants against the native reference and 690, including the 50% overlay. 749 changes 4,228 pixels from 690: 3,541 in A and 687 in B. Median values (0–255): shelf 171, wall 182, A 167, B 161, D 157. Only A and B are edited; skin, outline, C and D are unchanged.
+- [ ] 745–747: isolate A rim width and B overlap.
+- [ ] 748–750: combine face and rim values at the measured widths. The strip narrows, but the light still does not look like worn leather.
+- [ ] Next: preserve the narrow rim and divide the face into irregular dark, middle and light patches according to observed wear, rather than adding a broad highlight to the same axis. Compare both visible edges independently.
+
+Rubric v2: L2d (0.67 nominal), L5c (0.59) and M2d (0.80). No double penalty or score change; effective weights not calculated. FTS5 pinned to the starting commit; opened the full strap checklist directly to supplement the retrieved context.
+
+Replay in a temporary directory with the 631 inputs, six prior scripts in the same folder and original.png from the pie-correas manifest:
+
+```bash
+python estudio_sandalia_ancho_tonal_ab.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py original.png
+```

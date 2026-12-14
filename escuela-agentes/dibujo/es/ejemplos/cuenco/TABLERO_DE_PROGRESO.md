@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda 19:30 Madrid · Desgaste mate y puntadas cortas en B y D 737–744 · 54 cotejos desde la lámina 690; sin nuevo envío.
+**Último cotejo para el SVG:** 14 dic., tanda 20:00 Madrid · Anchos de los planos en cinchas A y B 745–750 · 60 cotejos desde la lámina 690; sin nuevo envío.
+
+### Anchos de los planos en cinchas A y B 745–750
+
+[Cotejo](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_ANCHO_TONAL_AB_COTEJO.jpg) · [Microrrecortes](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_ANCHO_TONAL_AB_MICRORRECORTES.png) · [Rojo frente a 690](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_ANCHO_TONAL_AB_CAMBIOS.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_ancho_tonal_ab.py) · [Revisión y reproducción](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#anchos-de-los-planos-en-cinchas-a-y-b-745750).
+
+La 749 estrecha el oscuro de A y ensaya una sombra de solape distinta en B, pero A aún parece una banda pulida a tamaño de pie. Se conserva 690; 749 es solo un estudio de ancho de planos. Sin cambios en suela, nota ni máster. Siguiente: conservar el canto estrecho y dividir la cara en zonas irregulares de oscuro, medio y claro según el desgaste observado, en vez de añadir otro brillo ancho al mismo eje. Cotejar ambos cantos visibles por separado.
 
 ### Desgaste mate y puntadas cortas en B y D 737–744
 

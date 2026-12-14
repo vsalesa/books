@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., 19:30 Madrid session · Matte wear and short stitches on B and D 737–744 · 54 comparisons since image 690; no new image sent.
+**Latest comparison for the SVG:** 14 Dec., 20:00 Madrid session · Measured face widths on straps A and B 745–750 · 60 comparisons since image 690; no new image sent.
+
+### Measured face widths on straps A and B 745–750
+
+[Comparison](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_ANCHO_TONAL_AB_COTEJO.jpg) · [Microcrops](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_ANCHO_TONAL_AB_MICRORRECORTES.png) · [Red vs. 690](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_ANCHO_TONAL_AB_CAMBIOS.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_ancho_tonal_ab.py) · [Review and replay](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#measured-face-widths-on-straps-a-and-b-745750).
+
+749 narrows the dark section on A and tests a distinct B overlap shadow, but A still reads as a polished band at full-foot scale. Keep 690; 749 is only a plane-width study. No change to sole, scores or master. Next: preserve the narrow rim and divide the face into irregular dark, middle and light patches according to observed wear, rather than adding a broad highlight to the same axis. Compare both visible edges independently.
 
 ### Matte wear and short stitches on B and D 737–744
 

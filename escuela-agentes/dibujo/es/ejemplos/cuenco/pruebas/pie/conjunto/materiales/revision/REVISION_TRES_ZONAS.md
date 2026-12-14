@@ -578,3 +578,24 @@ Reproducir en un directorio temporal con las entradas de 631, los siete scripts 
 ```bash
 python estudio_sandalia_desgaste_y_costura_bd.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_giro_cuero_bd.py original.png
 ```
+
+
+## Anchos de los planos en cinchas A y B 745–750
+
+**14 dic., tanda 20:00 Madrid.** La 749 estrecha el oscuro de A y ensaya una sombra de solape distinta en B, pero A aún parece una banda pulida a tamaño de pie. Se conserva 690; 749 es solo un estudio de ancho de planos. Sin cambios en suela, nota ni máster.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_ANCHO_TONAL_AB_COTEJO.jpg) · [Microrrecortes](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_ANCHO_TONAL_AB_MICRORRECORTES.png) · [Rojo frente a 690](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_ANCHO_TONAL_AB_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_ancho_tonal_ab.py).
+
+- [x] Se leyeron dos cortes del original nativo alineado antes de pintar. En y330 el paso de canto interior a cara va aproximadamente de x1062 a x1068; en y360, de x1070 a x1076, en coordenadas del estudio. En 631 la banda oscura ocupa unos 12–13 px en lugar de unos 6. Son medidas locales, no permiso para mover contornos. B tiene una sombra oblicua continua bajo A.
+- [x] Se cotejaron seis variantes frente al original nativo y a 690, incluida superposición al 50 %. 749 cambia 4.228 píxeles respecto a 690: 3.541 en A y 687 en B. Medianas (0–255): plataforma 171, canto 182, A 167, B 161, D 157. Solo se intervino A y B; piel, silueta, C y D intactos.
+- [ ] 745–747: aislar el ancho del canto de A y el solape de B.
+- [ ] 748–750: combinar valores de cara y canto con los anchos observados. Se estrecha la franja, pero la luz todavía no parece cuero gastado.
+- [ ] Siguiente: conservar el canto estrecho y dividir la cara en zonas irregulares de oscuro, medio y claro según el desgaste observado, en vez de añadir otro brillo ancho al mismo eje. Cotejar ambos cantos visibles por separado.
+
+Rúbrica v2: L2d (0,67 nominal), L5c (0,59) y M2d (0,80). Sin doble penalización ni cambio de nota; pesos efectivos no calculados. FTS5 fijado al commit inicial; se abrió directamente el control de todas las correas para completar el contexto.
+
+Reproducir en un directorio temporal con las entradas de 631, los seis scripts previos en la misma carpeta y original.png del manifiesto pie-correas:
+
+```bash
+python estudio_sandalia_ancho_tonal_ab.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py original.png
+```
