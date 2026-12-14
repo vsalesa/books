@@ -750,3 +750,19 @@ Run in a temporary directory with the conjunto/materiales tree (631 scripts and 
 ```bash
 python estudio_f1_f2_contactos.py /path/to/conjunto/materiales/scripts original.png
 ```
+
+## F1 contact and F2 and F3 planes 799–804
+
+**15 Dec., 00:30 Madrid session.** 803 tests the cast shadow on the footbed and the transition between toes separately. The shadow is still detached from the tip along part of its path and F2 does not gain the original’s profile. 803 remains a study and 690 the overall control; the master is intact.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F1_F3_APOYO_Y_PLANOS_COTEJO.jpg) · [Microcrops](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F1_F3_APOYO_Y_PLANOS_MICRORRECORTES.png) · [Red against 690](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F1_F3_APOYO_Y_PLANOS_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/scripts/estudio_apoyo_f1_transicion_f2_f3.py)
+
+- [x] Diagnostic comparison: registered reference, 690, six variants and a 50% overlay. F1 is on the right, with F2 and F3 to its left.
+- [ ] F1 contact: 799 narrows the cast shadow; 800 widens it. The light strip between tip and shadow still reads as a gap. The sole edge is unchanged.
+- [ ] F2/F3 step: 801 adjusts the side plane; 802 adds a short reflected light. No folds were added; the outline discrepancy is still visible in the overlay.
+- [ ] Integration: 803 combines the short falloff with the plane change: 1,093 pixels against 690 (274 on the footbed, 819 on F2/F3). 804 widens the shadow and reads more clearly as a band. Neither is sufficient at whole-foot size; the sole, straps and 452 are intact.
+- [ ] Next: mark the actual F1–F3 contact points and measure the offset of the lower edge before touching shadows or grain. If the profile differs, resolve geometry first on a separate study copy without changing the master.
+
+Current rubric at `1c0efe6380917857dc59ad1d864de15cda7e2bc2`: P5a 0.40 (contact), L3e 0.55 (penumbra), L3g 0.40 (continuity), L2d 0.67 (turn). Nominal weights; effective weights not calculated. Continuity does not penalize the same contact defect twice. No score increase.
+
+Reproduce from the working directory with the diagnostic reference and the 690 dependencies: `python /ruta/scripts/estudio_apoyo_f1_transicion_f2_f3.py /ruta/materiales/scripts original.png 803`.

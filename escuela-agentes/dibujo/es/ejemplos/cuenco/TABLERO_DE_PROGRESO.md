@@ -31,7 +31,9 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 15 dic., tanda 00:00 Madrid · Sombra y flexión entre F1 y F2 793–798 · 108 cotejos desde la lámina 690; sin nuevo envío.
+**Último cotejo para el SVG:** 15 dic., tanda 00:30 Madrid · Apoyo de F1 y planos de F2 y F3 799–804 · 114 cotejos desde la lámina 690; sin nuevo envío.
+
+**15 dic., tanda 00:30 Madrid:** [Apoyo de F1 y planos de F2 y F3 799–804](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#apoyo-de-f1-y-planos-de-f2-y-f3-799804). 803 comprueba la sombra sobre la plantilla y la transición entre dedos por separado. La sombra aún se separa de la punta en parte del recorrido y F2 no gana el perfil del original. 803 queda en estudio; 690, control general; máster intacto.
 
 **15 dic., tanda 00:00 Madrid:** [Sombra y flexión entre F1 y F2 793–798](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#sombra-y-flexión-entre-f1-y-f2-793798). 797 prueba giro sombreado en el dedo gordo y flexión corta en el segundo. La sombra aún parece una mancha en el pie entero y el segundo conserva su terminación redonda. 797 queda como estudio; 690, control general; máster intacto.
 

@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**15 Dec., 00:30 Madrid session:** [F1 contact and F2 and F3 planes 799–804](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#f1-contact-and-f2-and-f3-planes-799804). 803 tests the cast shadow on the footbed and the transition between toes separately. The shadow is still detached from the tip along part of its path and F2 does not gain the original’s profile. 803 remains a study and 690 the overall control; the master is intact.
+
 **15 Dec., 00:00 Madrid session:** [Shading and flexion on F1 and F2 793–798](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#shading-and-flexion-on-f1-and-f2-793798). 797 tests a shaded turn on the big toe and a short flexion mark on the second toe. At whole-foot size the shadow still reads as a patch and the second toe keeps its rounded end. 797 remains a study and 690 the overall control; the master is intact.
 
 **14 Dec., 23:30 Madrid session:** [Upper lip and toe plane 787–792](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#upper-lip-and-toe-plane-787792). 791 breaks a section of the heel’s upper highlight without touching the lateral peak, but the whole foot still reads as having a trim. At the toe it darkens a plane of the cane without giving it the reference’s thickness. 791 remains a study and 690 the overall control; the master is intact.

@@ -31,7 +31,9 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 15 Dec., 00:00 Madrid session · Shading and flexion on F1 and F2 793–798 · 108 comparisons since image 690; no new image sent.
+**Latest comparison for the SVG:** 15 Dec., 00:30 Madrid session · F1 contact and F2 and F3 planes 799–804 · 114 comparisons since image 690; no new image sent.
+
+**15 Dec., 00:30 Madrid session:** [F1 contact and F2 and F3 planes 799–804](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#f1-contact-and-f2-and-f3-planes-799804). 803 tests the cast shadow on the footbed and the transition between toes separately. The shadow is still detached from the tip along part of its path and F2 does not gain the original’s profile. 803 remains a study and 690 the overall control; the master is intact.
 
 **15 Dec., 00:00 Madrid session:** [Shading and flexion on F1 and F2 793–798](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#shading-and-flexion-on-f1-and-f2-793798). 797 tests a shaded turn on the big toe and a short flexion mark on the second toe. At whole-foot size the shadow still reads as a patch and the second toe keeps its rounded end. 797 remains a study and 690 the overall control; the master is intact.
 

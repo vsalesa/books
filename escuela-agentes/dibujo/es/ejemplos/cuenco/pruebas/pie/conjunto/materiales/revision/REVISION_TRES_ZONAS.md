@@ -750,3 +750,19 @@ Ejecutar en un directorio temporal con el árbol conjunto/materiales (scripts e 
 ```bash
 python estudio_f1_f2_contactos.py /ruta/a/conjunto/materiales/scripts original.png
 ```
+
+## Apoyo de F1 y planos de F2 y F3 799–804
+
+**15 dic., tanda 00:30 Madrid.** 803 comprueba la sombra sobre la plantilla y la transición entre dedos por separado. La sombra aún se separa de la punta en parte del recorrido y F2 no gana el perfil del original. 803 queda en estudio; 690, control general; máster intacto.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F1_F3_APOYO_Y_PLANOS_COTEJO.jpg) · [Microrrecortes](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F1_F3_APOYO_Y_PLANOS_MICRORRECORTES.png) · [Rojo frente a 690](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F1_F3_APOYO_Y_PLANOS_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/scripts/estudio_apoyo_f1_transicion_f2_f3.py)
+
+- [x] Cotejo diagnóstico: original registrado, 690, seis variantes y superposición al 50 %. F1 queda a la derecha; F2 y F3, a su izquierda.
+- [ ] Apoyo de F1: 799 estrecha la proyección; 800 la ensancha; el tramo claro entre punta y sombra sigue leyendo como una separación. El borde de la suela no cambió.
+- [ ] Escalón F2/F3: 801 ajusta el flanco; 802 añade luz reflejada corta. No se dibujan más pliegues; la diferencia de contorno sigue visible en la superposición.
+- [ ] Integración: 803 combina caída corta y cambio de plano: 1.093 px respecto a 690 (274 de plantilla, 819 de F2/F3). 804 amplía la sombra y la convierte más claramente en una banda. A tamaño del pie ninguna es una mejora suficiente; suela, correas y 452 intactas.
+- [ ] Próximo: marcar los puntos de contacto reales de F1–F3 y medir el desplazamiento del borde inferior antes de tocar sombras o grano. Si el perfil no coincide, resolver primero la geometría en una copia de estudio separada, sin alterar el máster.
+
+Rúbrica vigente en `1c0efe6380917857dc59ad1d864de15cda7e2bc2`: P5a 0,40 (contacto), L3e 0,55 (penumbra), L3g 0,40 (continuidad), L2d 0,67 (giro). Pesos nominales, efectivos no calculados; la continuidad no vuelve a penalizar la misma falta de contacto. Sin subida de nota.
+
+Regeneración desde el directorio de trabajo, con el original de diagnóstico y las dependencias de 690: `python /ruta/scripts/estudio_apoyo_f1_transicion_f2_f3.py /ruta/materiales/scripts original.png 803`.

@@ -5,7 +5,7 @@
 Una casilla se marca solo con 4/4, un estado verificado y evidencia. Un ensayo, una selección provisional, un 3/4 o una nota ausente no cierran una comprobación.
 Esta lista se genera desde el [tablero](TABLERO_DE_PROGRESO.md#última-evolución-del-dibujo), no se edita por separado.
 
-**Última revisión:** 15 dic., tanda 00:00 Madrid · Sombra y flexión entre F1 y F2 793–798 · 108 cotejos desde la lámina 690; sin nuevo envío.
+**Última revisión:** 15 dic., tanda 00:30 Madrid · Apoyo de F1 y planos de F2 y F3 799–804 · 114 cotejos desde la lámina 690; sin nuevo envío.
 
 ## Cuenco
 
