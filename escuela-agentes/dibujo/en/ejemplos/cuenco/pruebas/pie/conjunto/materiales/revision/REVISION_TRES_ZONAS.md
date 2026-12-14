@@ -452,3 +452,23 @@ Run from a temporary directory with the 631 PNG, the comparison sheet, and the f
 ```bash
 python estudio_sandalia_cana_apilada.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_y_trama.py
 ```
+
+
+## Split cane fibers and hidden ties 703–708
+
+**14 Dec., 17:00 Madrid session.** Split ends and partially hidden ties were tested over the 690 weave. At full-foot scale the edge still looks too even and the ties do not read as connections; retain 690. The sole stays lighter than the straps, and neither scores nor the master change.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/materiales/imagenes/PIE_SUELA_FIBRAS_PARTIDAS_COTEJO.jpg) · [Microcrops](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/materiales/imagenes/PIE_SUELA_FIBRAS_PARTIDAS_MICRORRECORTES.png) · [Red vs. 690](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/materiales/imagenes/PIE_SUELA_FIBRAS_PARTIDAS_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/materiales/scripts/estudio_sandalia_fibras_partidas.py).
+
+- [x] Compared six distinct trials against the reference and 690, including the 50% overlay. 708 changes 523 pixels, only 5 outside the wall in the platform junction strip. Median values: wall 181, toe 180, heel 182, strap A 165. Skin, straps, silhouette and support shadow are unchanged.
+- [ ] 703–705: test split ends separately at the toe and heel, then combine. Local differences are visible in closeup, not at full-foot scale.
+- [ ] 706–708: partly hide the ties and combine them with fibers. The marks do not connect the two planes visibly at final scale.
+- [ ] Next: switch to B to separate the thread relief from the turned leather edge. Leave the heel weave open; do not repeat small additions to the same grid.
+
+Rubric v2: L2g (0.45 nominal), L5c (0.59) and M2d (0.80). No double penalty or score change; effective weights not calculated. FTS5 pinned to the starting commit.
+
+From a temporary directory, pass the 631 PNG, the comparison image and the scripts from the prior series:
+
+```bash
+python estudio_sandalia_fibras_partidas.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_y_trama.py
+```

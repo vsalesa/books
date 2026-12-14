@@ -452,3 +452,23 @@ Ejecutar en un directorio temporal con el PNG de 631, su lámina y los cinco scr
 ```bash
 python estudio_sandalia_cana_apilada.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_y_trama.py
 ```
+
+
+## Fibras partidas y atados ocultos 703–708
+
+**14 dic., tanda 17:00 Madrid.** Se probaron fibras partidas y atados parcialmente ocultos sobre la trama de 690. En el pie entero el canto sigue demasiado uniforme y no se leen los atados como uniones; se conserva 690. La suela sigue más clara que las cinchas. Sin cambios de nota ni máster.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/materiales/imagenes/PIE_SUELA_FIBRAS_PARTIDAS_COTEJO.jpg) · [Microrrecortes](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/materiales/imagenes/PIE_SUELA_FIBRAS_PARTIDAS_MICRORRECORTES.png) · [Rojo frente a 690](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/materiales/imagenes/PIE_SUELA_FIBRAS_PARTIDAS_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/materiales/scripts/estudio_sandalia_fibras_partidas.py).
+
+- [x] Se cotejaron seis pruebas distintas con original y 690, incluida la superposición al 50 %. 708 cambia 523 píxeles, solo 5 fuera del canto en la franja de unión con la plataforma. Medianas: canto 181, punta 180, talón 182, correa A 165. Sin cambios en piel, correas, silueta ni sombra de apoyo.
+- [ ] 703–705: probar extremos partidos por separado en punta y talón, y después combinarlos. Se notan cambios en detalle, no a tamaño del pie.
+- [ ] 706–708: ocultar parte de los atados y combinarlos con las fibras. Las marcas no enlazan de forma legible los dos planos a escala final.
+- [ ] Siguiente: rotar a B para separar el relieve del hilo del giro del canto de cuero. Dejar abierta la trama del talón, sin repetir pequeños añadidos a la misma retícula.
+
+Rúbrica v2: L2g (0,45 nominal), L5c (0,59) y M2d (0,80). Sin doble penalización ni cambio de nota; pesos efectivos no calculados. FTS5 fijado al commit inicial.
+
+Desde un directorio temporal, pasa el PNG de 631, su cotejo y los scripts de las series anteriores:
+
+```bash
+python estudio_sandalia_fibras_partidas.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_y_trama.py
+```

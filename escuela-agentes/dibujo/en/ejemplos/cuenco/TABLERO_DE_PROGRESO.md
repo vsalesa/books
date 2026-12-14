@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., 16:30 Madrid session · Stacked cane and bindings 697–702 · 12 comparisons since the 690 sheet; no new image sent.
+**Latest comparison for the SVG:** 14 Dec., 17:00 Madrid session · Split cane fibers and hidden ties 703–708 · 18 comparisons since image 690; no new image sent.
+
+### Split cane fibers and hidden ties 703–708
+
+[Comparison](../../../common/ejemplos/cuenco/pruebas/pie/suela/materiales/imagenes/PIE_SUELA_FIBRAS_PARTIDAS_COTEJO.jpg) · [Microcrops](../../../common/ejemplos/cuenco/pruebas/pie/suela/materiales/imagenes/PIE_SUELA_FIBRAS_PARTIDAS_MICRORRECORTES.png) · [Red vs. 690](../../../common/ejemplos/cuenco/pruebas/pie/suela/materiales/imagenes/PIE_SUELA_FIBRAS_PARTIDAS_CAMBIOS.png) · [Review and replay](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#split-cane-fibers-and-hidden-ties-703708).
+
+Split ends and partially hidden ties were tested over the 690 weave. At full-foot scale the edge still looks too even and the ties do not read as connections; retain 690. The sole stays lighter than the straps, and neither scores nor the master change. Next: switch to B to separate the thread relief from the turned leather edge. Leave the heel weave open; do not repeat small additions to the same grid.
 
 ### Stacked cane and bindings 697–702
 

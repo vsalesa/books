@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda 16:30 Madrid · Caña apilada y atados 697–702 · 12 cotejos desde la lámina 690; sin nuevo envío.
+**Último cotejo para el SVG:** 14 dic., tanda 17:00 Madrid · Fibras partidas y atados ocultos 703–708 · 18 cotejos desde la lámina 690; sin nuevo envío.
+
+### Fibras partidas y atados ocultos 703–708
+
+[Cotejo](../../../common/ejemplos/cuenco/pruebas/pie/suela/materiales/imagenes/PIE_SUELA_FIBRAS_PARTIDAS_COTEJO.jpg) · [Microrrecortes](../../../common/ejemplos/cuenco/pruebas/pie/suela/materiales/imagenes/PIE_SUELA_FIBRAS_PARTIDAS_MICRORRECORTES.png) · [Rojo frente a 690](../../../common/ejemplos/cuenco/pruebas/pie/suela/materiales/imagenes/PIE_SUELA_FIBRAS_PARTIDAS_CAMBIOS.png) · [Revisión y reproducción](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#fibras-partidas-y-atados-ocultos-703708).
+
+Se probaron fibras partidas y atados parcialmente ocultos sobre la trama de 690. En el pie entero el canto sigue demasiado uniforme y no se leen los atados como uniones; se conserva 690. La suela sigue más clara que las cinchas. Sin cambios de nota ni máster. Siguiente: rotar a B para separar el relieve del hilo del giro del canto de cuero. Dejar abierta la trama del talón, sin repetir pequeños añadidos a la misma retícula.
 
 ### Caña apilada y atados 697–702
 
