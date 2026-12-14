@@ -1,5 +1,7 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**14 dic., tanda 22:00 Madrid:** [Reconstrucción del canto del talón 769–774](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#reconstrucción-del-canto-del-talón-769774). En 773 se sustituyó parte del canto con valores locales y se ensayó una sombra más ancha en la plataforma. La línea más clara quedó fuera de esa sustitución: en el pie entero aún manda el ribete. 773 queda en estudio; 690, control general. No cambiaron las correas ni el máster.
+
 **14 dic., tanda 21:30 Madrid:** [Haces del talón y mapa del solape de B 763–768](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#haces-del-talón-y-mapa-del-solape-de-b-763768). 766 distingue varios haces en el recorte del talón, pero en el pie entero aún manda el ribete. El mapa de B muestra que el canto y el apoyo convergen en el original; en la copia se cruzan antes de llegar al retorno. No se repintó la correa. 766 queda como estudio, 690 sigue de control y el máster queda intacto.
 
 **14 dic., tanda 21:00 Madrid:** [Unión de B y planos del talón 757–762](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#unión-de-b-y-planos-del-talón-757762). En 761 la sombra de B sigue su borde inferior en vez de cruzarle la cara por el medio; en el talón se distinguen los planos ampliados, pero el pie entero aún muestra un ribete. 761 es estudio, 690 sigue de control y el máster no se tocó.

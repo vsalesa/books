@@ -656,3 +656,22 @@ Reproduce in a temporary directory with the same files as 761 and this script, p
 ```bash
 python estudio_suela_haces_talon.py estudio_sandalia_union_b_talon.py estudio_sandalia_masas_ab.py estudio_sandalia_ancho_tonal_ab.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py original.png
 ```
+
+## Heel sidewall reconstruction 769–774
+
+**14 Dec., 22:00 Madrid session.** 773 replaced part of the sidewall with local values and tested a broader shadow on the platform. The brightest line sat outside that replacement: the trim still dominates in the whole foot. 773 remains a study and 690 the overall control. The straps and master are unchanged.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/reconstruccion-canto/imagenes/PIE_SANDALIA_RECONSTRUIR_CANTO_COTEJO.jpg) · [Microcrops](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/reconstruccion-canto/imagenes/PIE_SANDALIA_RECONSTRUIR_CANTO_MICRORRECORTES.png) · [Red changes from 761](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/reconstruccion-canto/imagenes/PIE_SANDALIA_RECONSTRUIR_CANTO_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/reconstruccion-canto/scripts/estudio_suela_reconstruir_canto.py).
+
+- [x] Compared the whole foot, heel crop and 50% overlay. In the reference, the upper light breaks as material turns and is tied; 761 has a continuous highlight and an almost parallel dark seam. The study platform also looks flat by the heel.
+- [x] 769/770 replaced a band using adjacent tonal values from 761’s sidewall (no reference pixels). 771 tested four new sections in that band; 772 isolated the platform shadow; 773 combined both zones and 774 increased the range. All six were inspected. Both 773 zones are visible on enlargement, but the actual light ridge is still above the replaced band; pushing 774 harder does not break it and darkens the platform.
+- [x] Compared with 761 there are 1,895 changed pixels: 1,440 on the platform and 455 on the sidewall. Medians 170.0 and 182.0 versus A/B/D 164.2 / 162.5 / 157.1. Skin, toe, outline and straps unchanged.
+- [ ] Pending: locate the tonal ridge separately from the stitching and verify that the next mask covers the cause, not the neighbouring area. Rotate to D before trying the same band again.
+
+Rubric v2: L2d (0.67 nominal), L5c (0.59), M2d (0.80). No double penalty, new score or estimated effective weights. FTS5 pinned to the starting commit and checked against the case sheets.
+
+Reproduce in a temporary directory with the same files as 761 and the new script, passing the three prior scripts in the order shown.
+
+```bash
+python estudio_suela_reconstruir_canto.py estudio_sandalia_union_b_talon.py estudio_sandalia_masas_ab.py estudio_sandalia_ancho_tonal_ab.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py original.png
+```

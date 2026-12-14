@@ -656,3 +656,22 @@ Reproducir en un directorio temporal con los mismos archivos que en 761 y este s
 ```bash
 python estudio_suela_haces_talon.py estudio_sandalia_union_b_talon.py estudio_sandalia_masas_ab.py estudio_sandalia_ancho_tonal_ab.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py original.png
 ```
+
+## Reconstrucción del canto del talón 769–774
+
+**14 dic., tanda 22:00 Madrid.** En 773 se sustituyó parte del canto con valores locales y se ensayó una sombra más ancha en la plataforma. La línea más clara quedó fuera de esa sustitución: en el pie entero aún manda el ribete. 773 queda en estudio; 690, control general. No cambiaron las correas ni el máster.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/reconstruccion-canto/imagenes/PIE_SANDALIA_RECONSTRUIR_CANTO_COTEJO.jpg) · [Microrrecortes](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/reconstruccion-canto/imagenes/PIE_SANDALIA_RECONSTRUIR_CANTO_MICRORRECORTES.png) · [Rojo frente a 761](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/reconstruccion-canto/imagenes/PIE_SANDALIA_RECONSTRUIR_CANTO_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/reconstruccion-canto/scripts/estudio_suela_reconstruir_canto.py).
+
+- [x] Se compararon el pie entero, el recorte de talón y la superposición al 50 %. En el original la luz superior se rompe cuando el material gira y se ata; la 761 tiene un claro corrido y una junta oscura casi paralela. La plataforma de la copia además parece plana al lado del talón.
+- [x] 769/770 sustituyeron una banda usando tonos adyacentes del mismo flanco de la 761 (sin píxeles de la referencia). 771 probó cuatro tramos nuevos en esa banda; 772 aisló la sombra de plataforma; 773 combinó las dos zonas y 774 aumentó amplitud. Las seis se inspeccionaron. La 773 contiene dos zonas distinguibles ampliadas, pero la cresta clara verdadera sigue encima de la banda sustituida; aumentar fuerza en 774 no la corta y oscurece la plataforma.
+- [x] Frente a 761 hay 1.895 cambios de píxel: 1.440 en plataforma y 455 en flanco. Medianas: 170,0 y 182,0, frente a A/B/D 164,2 / 162,5 / 157,1. Piel, punta, silueta y correas sin cambios.
+- [ ] Pendiente: localizar la cresta tonal por separado del cosido y verificar que la futura máscara cubra la causa, no la zona vecina. Rotar a D antes de repetir otra prueba de la misma banda.
+
+Rúbrica v2: L2d (0,67 nominal), L5c (0,59), M2d (0,80). Sin doble penalización, nota nueva ni estimación de pesos efectivos. FTS5 fijado al commit inicial y cotejado con las fichas del caso.
+
+Reproducir en un directorio temporal con los mismos archivos que en 761 y el script nuevo; pasar los tres scripts previos en el orden indicado.
+
+```bash
+python estudio_suela_reconstruir_canto.py estudio_sandalia_union_b_talon.py estudio_sandalia_masas_ab.py estudio_sandalia_ancho_tonal_ab.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py original.png
+```

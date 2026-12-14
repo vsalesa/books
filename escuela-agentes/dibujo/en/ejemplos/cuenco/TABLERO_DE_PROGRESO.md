@@ -31,7 +31,9 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., 21:30 Madrid session · Heel bundles and B overlap map 763–768 · 78 comparisons since image 690; no new image sent.
+**Latest comparison for the SVG:** 14 Dec., 22:00 Madrid session · Heel sidewall reconstruction 769–774 · 84 comparisons since image 690; no new image sent.
+
+**14 Dec., 22:00 Madrid session:** [Heel sidewall reconstruction 769–774](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#heel-sidewall-reconstruction-769774). 773 replaced part of the sidewall with local values and tested a broader shadow on the platform. The brightest line sat outside that replacement: the trim still dominates in the whole foot. 773 remains a study and 690 the overall control. The straps and master are unchanged.
 
 **14 Dec., 21:30 Madrid session:** [Heel bundles and B overlap map 763–768](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#heel-bundles-and-b-overlap-map-763768). 766 separates several bundles in the heel crop, but the trim still dominates in the whole foot. The B map shows that the lower edge and support converge in the reference; in the study they cross before reaching the return. The strap was not repainted. 766 remains a study, 690 stays as the control and the master is intact.
 

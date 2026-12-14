@@ -5,7 +5,7 @@
 Una casilla se marca solo con 4/4, un estado verificado y evidencia. Un ensayo, una selección provisional, un 3/4 o una nota ausente no cierran una comprobación.
 Esta lista se genera desde el [tablero](TABLERO_DE_PROGRESO.md#última-evolución-del-dibujo), no se edita por separado.
 
-**Última revisión:** 14 dic., tanda 21:30 Madrid · Haces del talón y mapa del solape de B 763–768 · 78 cotejos desde la lámina 690; sin nuevo envío.
+**Última revisión:** 14 dic., tanda 22:00 Madrid · Reconstrucción del canto del talón 769–774 · 84 cotejos desde la lámina 690; sin nuevo envío.
 
 ## Cuenco
 

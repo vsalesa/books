@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**14 Dec., 22:00 Madrid session:** [Heel sidewall reconstruction 769–774](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#heel-sidewall-reconstruction-769774). 773 replaced part of the sidewall with local values and tested a broader shadow on the platform. The brightest line sat outside that replacement: the trim still dominates in the whole foot. 773 remains a study and 690 the overall control. The straps and master are unchanged.
+
 **14 Dec., 21:30 Madrid session:** [Heel bundles and B overlap map 763–768](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#heel-bundles-and-b-overlap-map-763768). 766 separates several bundles in the heel crop, but the trim still dominates in the whole foot. The B map shows that the lower edge and support converge in the reference; in the study they cross before reaching the return. The strap was not repainted. 766 remains a study, 690 stays as the control and the master is intact.
 
 **14 Dec., 21:00 Madrid session:** [B join and heel planes 757–762](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#b-join-and-heel-planes-757762). In 761, B’s shadow follows its lower edge rather than crossing the middle of its face; the heel planes separate in close-up, but the whole foot still shows a trim-like band. 761 is a study, 690 remains the control and the master was not touched.
