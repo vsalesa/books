@@ -213,3 +213,23 @@ Rubric v2: L5c (0.59 nominal), P5a (0.40), M1b, M2b and M2c (0.80 each). Reposit
 Prepare `pie-correas` in an empty external directory (`a2ac590778168762fe4fd8f7d90210cce8b7ba58`).
 
     python /path/to/estudio_suela_canto_completo.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png /path/to/estudio_a_cara_y_anclaje.py /path/to/estudio_a_masas_tonales.py /path/to/estudio_conjunto_cuero_suela.py /path/to/estudio_conjunto_bordes_material.py /path/to/estudio_conjunto_planos_de_contacto.py /path/to/estudio_conjunto_cana_cuero_y_costura.py /path/to/estudio_conjunto_haces_y_puntadas.py
+
+## Sole fibers and contact 620–622
+
+**14 Dec., 11:30 Madrid session.** Shorter bundles show in the midsole and heel at crop scale, but the continuous rim and parallel line under the stitching persist in the whole foot. The silhouette is unchanged, and the sole wall was not darkened again. Keep 618 as the sole control and 452 as the working baseline. Next: map the woven face separately from actual ground contact instead of adding another layer of grain to the rim.
+
+[Comparison and 50% overlay](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SUELA_FIBRA_Y_APOYO_COTEJO.jpg) · [Microcrops](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SUELA_FIBRA_Y_APOYO_MICRORRECORTES.png) · [Red changes against 618](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SUELA_FIBRA_Y_APOYO_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_suela_fibra_y_apoyo.py).
+
+- [x] **Technical checks:** 944 / 3,750 / 3,837 pixels change against 618 for 620 / 621 / 622, always within the visible sole wall below the stitching. No reference pixels were used as paint. Red indicates changes against 618, not against the original.
+- [ ] **620 · Heel:** locally separates fiber and reduces some highlights. The continuous line holds in the whole foot.
+- [ ] **621 · Midsole and heel:** shorter bundles with alternating shadows. Visible when enlarged, but read as two bands at smaller scale.
+- [ ] **622 · Transition:** extends the change toward the toe without removing the 618 weave. Still reads as a rim in the whole foot; not adopted.
+- [ ] **Pending:** rebuild the distinction between contact and sole wall; strap leather and stitching were not edited.
+
+Rubric v2: tonal edge L5c (0.59); orientation, compression and continuity M2b/M2c/M2d (0.80 each); P5a (0.40) and L3g (0.40) are contact checks, with no double penalty for the same issue. Nominal weights, effective weights not computed, no score changes.
+
+Prepare the `pie-correas` group in an empty external directory. Add the eight named scripts from the same commit or this review commit, and run there:
+
+```bash
+python estudio_suela_fibra_y_apoyo.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png estudio_a_cara_y_anclaje.py estudio_a_masas_tonales.py estudio_conjunto_cuero_suela.py estudio_conjunto_bordes_material.py estudio_conjunto_planos_de_contacto.py estudio_conjunto_cana_cuero_y_costura.py estudio_conjunto_haces_y_puntadas.py estudio_suela_canto_completo.py
+```

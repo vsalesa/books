@@ -1,5 +1,7 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**14 dic., tanda de las 11:30 Madrid:** [Fibra y apoyo de la suela 620–622](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#fibra-y-apoyo-de-la-suela-620622). FTS5 fijado al commit inicial devolvió precedentes; el cotejo vigente se abrió en el tablero y se comprobó en las láminas de 618 y 620–622. No se usó QMD. Se ven haces más cortos en el centro y el talón bajo ampliación, pero en el pie entero persisten el ribete continuo y la línea paralela bajo el pespunte. No cambié la silueta ni volví a oscurecer el canto. Mantengo 618 como control de suela y 452 como base retenida. Siguiente: dibujar por separado la cara tejida y dónde toca de verdad el suelo; no sumar otra capa de grano al ribete.
+
 **Actualizado: 14 de diciembre de 2026, 07:00 Madrid.** Cambiar de método: mapear antes de pintar la unión visible de D con la plantilla y las dos capas completas de la suela; en A separar desgaste de sombra de forma, sin aumentar la fuerza de las manchas. Mantener el cosido protegido.
 
 | Fuente | Qué entra y por qué | Qué queda fuera y cuándo sería útil |

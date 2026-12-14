@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**14 Dec., 11:30 Madrid session:** [Sole fibers and contact 620–622](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#sole-fibers-and-contact-620622). FTS5 pinned to the starting commit returned prior studies; the current comparison was read from the board and checked on the 618 and 620–622 sheets. QMD was not used. Shorter bundles show in the midsole and heel at crop scale, but the continuous rim and parallel line under the stitching persist in the whole foot. The silhouette is unchanged, and the sole wall was not darkened again. Keep 618 as the sole control and 452 as the working baseline. Next: map the woven face separately from actual ground contact instead of adding another layer of grain to the rim.
+
 **Updated: 14 December 2026, 07:00 Madrid.** Change method: before painting, map the visible D–footbed junction and both full sole layers; on A, distinguish wear from form shadow without intensifying the blotches. Keep the stitching protected.
 
 | Source | What enters and why | What stays out and when it would help |

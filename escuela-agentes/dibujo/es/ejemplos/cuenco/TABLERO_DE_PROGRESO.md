@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., revisión en directo desde las 11:10 Madrid · Canto completo de la suela de punta a talón 617–619 · Referencia de esta entrega: 618; nuevo recuento desde la entrega.
+**Último cotejo para el SVG:** 14 dic., tanda de las 11:30 Madrid · Fibra y apoyo de la suela 620–622 · 3/10 desde el último envío (618); se conserva 618 como control de estudio y 452 como base retenida.
+
+### Fibra y apoyo de la suela 620–622
+
+[Cotejo y superposición al 50 %](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SUELA_FIBRA_Y_APOYO_COTEJO.jpg) · [Microrrecortes](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SUELA_FIBRA_Y_APOYO_MICRORRECORTES.png) · [Rojo frente a 618](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SUELA_FIBRA_Y_APOYO_CAMBIOS.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_suela_fibra_y_apoyo.py) · [Revisión con estados](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#fibra-y-apoyo-de-la-suela-620622).
+
+Se ven haces más cortos en el centro y el talón bajo ampliación, pero en el pie entero persisten el ribete continuo y la línea paralela bajo el pespunte. No cambié la silueta ni volví a oscurecer el canto. Mantengo 618 como control de suela y 452 como base retenida. Siguiente: dibujar por separado la cara tejida y dónde toca de verdad el suelo; no sumar otra capa de grano al ribete.
 
 ### Canto completo de la suela de punta a talón 617–619
 

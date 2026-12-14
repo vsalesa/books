@@ -213,3 +213,23 @@ Rúbrica v2: L5c (0,59 nominal), P5a (0,40), M1b, M2b y M2c (0,80 cada uno). Con
 Preparar `pie-correas` en directorio externo vacío (`a2ac590778168762fe4fd8f7d90210cce8b7ba58`).
 
     python /path/to/estudio_suela_canto_completo.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png /path/to/estudio_a_cara_y_anclaje.py /path/to/estudio_a_masas_tonales.py /path/to/estudio_conjunto_cuero_suela.py /path/to/estudio_conjunto_bordes_material.py /path/to/estudio_conjunto_planos_de_contacto.py /path/to/estudio_conjunto_cana_cuero_y_costura.py /path/to/estudio_conjunto_haces_y_puntadas.py
+
+## Fibra y apoyo de la suela 620–622
+
+**14 dic., tanda de las 11:30 Madrid.** Se ven haces más cortos en el centro y el talón bajo ampliación, pero en el pie entero persisten el ribete continuo y la línea paralela bajo el pespunte. No cambié la silueta ni volví a oscurecer el canto. Mantengo 618 como control de suela y 452 como base retenida. Siguiente: dibujar por separado la cara tejida y dónde toca de verdad el suelo; no sumar otra capa de grano al ribete.
+
+[Cotejo y superposición al 50 %](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SUELA_FIBRA_Y_APOYO_COTEJO.jpg) · [Microrrecortes](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SUELA_FIBRA_Y_APOYO_MICRORRECORTES.png) · [Rojo frente a 618](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SUELA_FIBRA_Y_APOYO_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_suela_fibra_y_apoyo.py).
+
+- [x] **Controles técnicos:** 944 / 3.750 / 3.837 píxeles cambian respecto a 618 para 620 / 621 / 622, siempre dentro del canto visible, por debajo del pespunte. Nada del original se usó como pintura. El rojo se compara con 618, no con el original.
+- [ ] **620 · Talón:** separa localmente la fibra y reduce parte del claro. No rompe la línea continua en el pie.
+- [ ] **621 · Centro y talón:** haces de menor longitud y sombras intercaladas. Se ven al ampliar, pero con dos bandas al reducir.
+- [ ] **622 · Transición:** extiende el cambio hacia la punta sin borrar el tejido de 618. En el conjunto sigue pareciendo un ribete; no se integra.
+- [ ] **Pendiente:** rehacer lectura de contacto versus canto; cuero y cosido de las correas no intervenidos.
+
+Rúbrica v2: borde tonal L5c (0,59); orientación, compresión y continuidad M2b/M2c/M2d (0,80 cada uno); P5a (0,40) y L3g (0,40) son controles de contacto, sin penalizar el mismo fallo dos veces. Pesos nominales, efectivos no calculados, sin cambios de nota.
+
+Preparar el grupo `pie-correas` en un directorio externo vacío. Añadir los ocho scripts explícitos desde el mismo commit o el de esta revisión y ejecutar allí:
+
+```bash
+python estudio_suela_fibra_y_apoyo.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png estudio_a_cara_y_anclaje.py estudio_a_masas_tonales.py estudio_conjunto_cuero_suela.py estudio_conjunto_bordes_material.py estudio_conjunto_planos_de_contacto.py estudio_conjunto_cana_cuero_y_costura.py estudio_conjunto_haces_y_puntadas.py estudio_suela_canto_completo.py
+```
