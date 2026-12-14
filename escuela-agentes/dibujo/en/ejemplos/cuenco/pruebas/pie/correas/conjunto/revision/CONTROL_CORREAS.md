@@ -22,6 +22,8 @@ When shifting focus, update only the checks addressed and leave the others with 
 
 [Strap A leather tonal masses 584–586](../../a/costuras/revision/REVISION_ACTUAL.md#strap-a-leather-tonal-masses-584586): 585 gives more volume than 583 at foot scale without moving the outline. The light and dark areas are still too continuous to read as worn leather. Keep 585 as a volume candidate; it does not replace 452.
 
+[Instep, heel and sole 587–589](../../../../../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md): 589 breaks up part of the shine on A, partly separates heel leather, and makes the sole edge less uniform. At foot scale the heel and sole still appear banded; the wear on A does not read as natural leather. Retain 452; 585 remains the volume control.
+
 ## B · instep
 
 [Observations by piece](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md). Inferences about hidden areas have not been accepted as valid.

@@ -5,7 +5,7 @@
 Tick a box only when it scores 4/4, has verified status and has evidence. A trial, provisional selection, 3/4 or missing score does not close a check.
 This list is generated from the [progress board](TABLERO_DE_PROGRESO.md#latest-development-of-the-drawing); do not edit it separately.
 
-**Latest review:** 14 Dec., manual session started at 06:34 Madrid · Strap A leather tonal masses 584–586 · 3 new comparisons since sharing 583.
+**Latest review:** 14 Dec., manual review started at 06:39 Madrid · Instep, heel and sole 587–589 · 3 new comparisons since sharing 585.
 
 ## Bowl
 

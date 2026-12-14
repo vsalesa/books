@@ -1,14 +1,14 @@
 # Strap A · Latest study version
 
-**14 Dec., manual session started at 06:34 Madrid.** **584–586.** 585 gives more volume than 583 at foot scale without moving the outline. The light and dark areas are still too continuous to read as worn leather. Keep 585 as a volume candidate; it does not replace 452.
+**14 Dec., manual review started at 06:39 Madrid.** **587–589.** 589 breaks up part of the shine on A, partly separates heel leather, and makes the sole edge less uniform. At foot scale the heel and sole still appear banded; the wear on A does not read as natural leather. Retain 452; 585 remains the volume control.
 
-[![Strap A leather tonal masses 584–586](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_MASAS_TONALES_COTEJO.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_MASAS_TONALES_COTEJO.jpg)
+[![Instep, heel and sole 587–589](../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_TRES_ZONAS_MATERIALES_COTEJO.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_TRES_ZONAS_MATERIALES_COTEJO.jpg)
 
-[Separate view: changes in red against 583](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_MASAS_TONALES_CAMBIOS.png) · [Review with the list of changes](costuras/revision/REVISION_ACTUAL.md#strap-a-leather-tonal-masses-584586).
+[Separate view: changes in red against 585](../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_TRES_ZONAS_MATERIALES_CAMBIOS.png) · [Microcrops](../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_TRES_ZONAS_MATERIALES_MICRORRECORTES.png) · [List of changes](../../../../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md).
 
-**Next:** Use 585 as the volume control and break the light band into two or three wear planes with a more localized contact shadow. Stitching on both edges, loose fibers, the other straps and the sole are still pending.
+**Next:** Reduce the bright heel line, turn the marks on A into irregular surface planes, and break up the sole edge without repainting the topstitching. Thread and the other straps remain pending.
 
-**Retained base: 452** (center of the first row). It is the working base, not the finished artwork. Instep coverage remains unchanged. **1 of 7 checks verified**; the master file has not been modified.
+**Retained base: 452**. It is the working base, not the finished artwork. Instep coverage remains unchanged. **1 of 7 checks verified**; the master file has not been modified.
 
 [Strap A checklist](costuras/revision/REVISION_ACTUAL.md) · [Full progress board](../../../../TABLERO_DE_PROGRESO.md#latest-development-of-the-drawing)
 

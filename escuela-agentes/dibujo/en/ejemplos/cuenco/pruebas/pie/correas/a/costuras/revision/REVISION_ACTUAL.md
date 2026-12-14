@@ -1,6 +1,6 @@
 # Strap A · Edge and material review checklist
 
-**Status: OPEN · 1/7 checks verified.** Last A session 06:34 Madrid, 584–586. [Back to the board](../../../../../../TABLERO_DE_PROGRESO.md).
+**Status: OPEN · 1/7 checks verified.** Last A session 06:39 Madrid, 587–589. [Back to the board](../../../../../../TABLERO_DE_PROGRESO.md).
 
 - [x] **Instep coverage, no regression** · **Verified**. The outline of base 452 is preserved; the script checks that skin and sole remain outside the modified area. [Comparison](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_COSTURAS_POR_CANTO_COTEJO.jpg).
 - [ ] **Toe-facing edge: thread origin and path** · **Candidates not accepted**. Trials 566–568 soften the entry but do not make the join legible at full-foot scale. [Compression around strap A thread entries 566–568](#compression-around-strap-a-thread-entries-566568). [Leather plane beneath strap A stitching 569–571](#leather-plane-beneath-strap-a-stitching-569571). The tested leather plane looks like piping and does not resolve anchoring.
@@ -187,3 +187,5 @@ A three-value map covers the visible lower face: broad light, turning midtone an
 Use an empty external directory prepared with `pie-correas` (`7f27ddf1e868bd8f9953f14512da2a4043481075`):
 
     python /path/to/estudio_a_masas_tonales.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png /path/to/estudio_a_cara_y_anclaje.py
+
+[Instep, heel and sole 587–589](../../../../../../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md): 589 breaks up part of the shine on A, partly separates heel leather, and makes the sole edge less uniform. At foot scale the heel and sole still appear banded; the wear on A does not read as natural leather. Retain 452; 585 remains the volume control. Reduce the bright heel line, turn the marks on A into irregular surface planes, and break up the sole edge without repainting the topstitching. Thread and the other straps remain pending.

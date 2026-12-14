@@ -31,7 +31,11 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., manual session started at 06:34 Madrid · Strap A leather tonal masses 584–586 · 3 new comparisons since sharing 583.
+**Latest comparison for the SVG:** 14 Dec., manual review started at 06:39 Madrid · Instep, heel and sole 587–589 · 3 new comparisons since sharing 585.
+
+### Instep, heel and sole 587–589
+
+[Instep, heel and sole 587–589](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_TRES_ZONAS_MATERIALES_COTEJO.jpg) · [Separate view: changes in red against 585](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_TRES_ZONAS_MATERIALES_CAMBIOS.png) · [Microcrops](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_TRES_ZONAS_MATERIALES_MICRORRECORTES.png) · [587–589](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md). 589 breaks up part of the shine on A, partly separates heel leather, and makes the sole edge less uniform. At foot scale the heel and sole still appear banded; the wear on A does not read as natural leather. Retain 452; 585 remains the volume control.
 
 ### Strap A leather tonal masses 584–586
 

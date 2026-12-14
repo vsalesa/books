@@ -31,7 +31,11 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda manual iniciada a las 06:34 Madrid · Masas tonales del cuero A 584–586 · 3 cotejos nuevos desde el envío de 583.
+**Último cotejo para el SVG:** 14 dic., revisión manual iniciada a las 06:39 Madrid · Empeine, talón y suela 587–589 · 3 cotejos nuevos desde el envío de 585.
+
+### Empeine, talón y suela 587–589
+
+[Empeine, talón y suela 587–589](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_TRES_ZONAS_MATERIALES_COTEJO.jpg) · [Vista separada: cambios en rojo frente a 585](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_TRES_ZONAS_MATERIALES_CAMBIOS.png) · [Microrrecortes](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_TRES_ZONAS_MATERIALES_MICRORRECORTES.png) · [587–589](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md). La 589 rompe parte del brillo en A, separa parcialmente el cuero del talón y quita uniformidad al canto de la suela. A escala del pie aún se leen bandas en el talón y la suela; en A el desgaste no parece cuero natural. Se mantiene la 452; la 585 sigue como control de volumen.
 
 ### Masas tonales del cuero A 584–586
 

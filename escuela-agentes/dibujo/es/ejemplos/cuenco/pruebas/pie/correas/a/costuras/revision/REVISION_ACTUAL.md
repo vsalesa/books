@@ -1,6 +1,6 @@
 # Correa A · Lista de la revisión de cantos y material
 
-**Estado: ABIERTA · 1/7 comprobaciones verificadas.** Última tanda A 06:34 Madrid, 584–586. [Volver al tablero](../../../../../../TABLERO_DE_PROGRESO.md).
+**Estado: ABIERTA · 1/7 comprobaciones verificadas.** Última tanda A 06:39 Madrid, 587–589. [Volver al tablero](../../../../../../TABLERO_DE_PROGRESO.md).
 
 - [x] **Cobertura del empeine, sin regresión** · **Verificada**. El contorno de la base 452 se mantiene; el script comprueba que la piel y la suela quedan fuera de la zona modificada. [Cotejo](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_COSTURAS_POR_CANTO_COTEJO.jpg).
 - [ ] **Canto hacia los dedos: raíz y paso del hilo** · **Candidatos no aceptados**. Las 566–568 suavizan la entrada, pero no hacen legible la unión a escala del pie. [Compresión de las entradas del hilo A 566–568](#compresión-de-las-entradas-del-hilo-a-566568). [Plano de cuero bajo el cosido A 569–571](#plano-de-cuero-bajo-el-cosido-a-569571). El plano de cuero ensayado parece un ribete y no resuelve el anclaje.
@@ -187,3 +187,5 @@ Se aplicó un mapa de tres valores en toda la cara inferior visible: luz ancha, 
 Usar un directorio externo vacío preparado con `pie-correas` (`7f27ddf1e868bd8f9953f14512da2a4043481075`):
 
     python /path/to/estudio_a_masas_tonales.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png /path/to/estudio_a_cara_y_anclaje.py
+
+[Empeine, talón y suela 587–589](../../../../../../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md): La 589 rompe parte del brillo en A, separa parcialmente el cuero del talón y quita uniformidad al canto de la suela. A escala del pie aún se leen bandas en el talón y la suela; en A el desgaste no parece cuero natural. Se mantiene la 452; la 585 sigue como control de volumen. Reducir la línea clara del talón, convertir las marcas de A en planos irregulares y llevar un borde roto a la suela sin repintar el pespunte. Los hilos y las demás correas siguen pendientes.

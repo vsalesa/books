@@ -22,6 +22,8 @@ Al cambiar de foco, actualizar solo las comprobaciones intervenidas y mantener l
 
 [Masas tonales del cuero A 584–586](../../a/costuras/revision/REVISION_ACTUAL.md#masas-tonales-del-cuero-a-584586): La 585 da más volumen a tamaño del pie que la 583, sin mover el contorno. El claro y el oscuro siguen demasiado continuos para leerse como cuero gastado. La 585 queda como candidata de volumen; no sustituye a la 452.
 
+[Empeine, talón y suela 587–589](../../../../../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md): La 589 rompe parte del brillo en A, separa parcialmente el cuero del talón y quita uniformidad al canto de la suela. A escala del pie aún se leen bandas en el talón y la suela; en A el desgaste no parece cuero natural. Se mantiene la 452; la 585 sigue como control de volumen.
+
 ## B · empeine
 
 [Observaciones por pieza](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md). No se han dado por válidas las inferencias sobre zonas tapadas.
