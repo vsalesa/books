@@ -637,3 +637,22 @@ Reproducir con los mismos archivos que en 755 en un directorio temporal; pasar a
 ```bash
 python estudio_sandalia_union_b_talon.py estudio_sandalia_masas_ab.py estudio_sandalia_ancho_tonal_ab.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py original.png
 ```
+
+## Haces del talón y mapa del solape de B 763–768
+
+**14 dic., tanda 21:30 Madrid.** 766 distingue varios haces en el recorte del talón, pero en el pie entero aún manda el ribete. El mapa de B muestra que el canto y el apoyo convergen en el original; en la copia se cruzan antes de llegar al retorno. No se repintó la correa. 766 queda como estudio, 690 sigue de control y el máster queda intacto.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_HACES_TALON_COTEJO.jpg) · [Microrrecortes](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_HACES_TALON_MICRORRECORTES.png) · [Rojo frente a 761](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_HACES_TALON_CAMBIOS.png) · [Mapa de contacto de B](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_HACES_TALON_MAPA_SOLAPE.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_suela_haces_talon.py).
+
+- [x] Se leyó el original nativo ampliado antes de pintar. El claro del talón se alterna con cantos cortos y alguna terminación que cruza al plano superior; la 761 tiene un claro continuo debajo. En B se marcaron dos anclas homólogas por separado (entra bajo A y retorno) y se siguió el borde bajo B y el apoyo; no se deformó la pintura ni se calcó sobre ella. El diagrama es una lectura aproximada, no una medición de distancia.
+- [x] Se cotejaron 763 (caras de cuatro haces), 764 (+ flancos en sombra), 765 (+ vetas cortas y extremos), 766 (+ una transición en la punta), 767 (mayor amplitud: vuelven a parecer marcas repetidas) y 768 (relieve moderado sin punta). En 766 los extremos se individualizan al ampliar, pero no rompen el ribete a escala de pie. El intento en punta oscurece la costura, sin crear más espesor aparente.
+- [x] 766 cambia 1.062 píxeles desde 761 (462 de plataforma, 600 de flanco). Medianas: 172,2 / 181,0 (plataforma / flanco), 164,2 / 162,5 / 157,1 (A/B/D). Sin cambios en correas, piel, silueta, nota ni máster.
+- [ ] Pendiente: sustituir un tramo claro continuo en vez de superponerle más fibras. Cotejar también el anchísimo plano claro junto al talón. El hueco bajo B no se corrige con otra sombra interior; distinguir su geometría de la pequeña unión tonal válida.
+
+Rúbrica v2: L2g (0,45 nominal), L5c (0,59), M2d (0,80), P5a (0,40). Sin doble penalización, nota nueva ni estimación de pesos efectivos. FTS5 fijado al commit inicial; se consultaron checklist y control de correas.
+
+Reproducir en un directorio temporal con los mismos archivos que en 761 y este script; pasar los tres scripts previos en el orden indicado.
+
+```bash
+python estudio_suela_haces_talon.py estudio_sandalia_union_b_talon.py estudio_sandalia_masas_ab.py estudio_sandalia_ancho_tonal_ab.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py original.png
+```

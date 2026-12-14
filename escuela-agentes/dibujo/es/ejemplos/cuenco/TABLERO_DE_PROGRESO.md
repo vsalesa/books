@@ -31,7 +31,9 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda 21:00 Madrid · Unión de B y planos del talón 757–762 · 72 cotejos desde la lámina 690; sin nuevo envío.
+**Último cotejo para el SVG:** 14 dic., tanda 21:30 Madrid · Haces del talón y mapa del solape de B 763–768 · 78 cotejos desde la lámina 690; sin nuevo envío.
+
+**14 dic., tanda 21:30 Madrid:** [Haces del talón y mapa del solape de B 763–768](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#haces-del-talón-y-mapa-del-solape-de-b-763768). 766 distingue varios haces en el recorte del talón, pero en el pie entero aún manda el ribete. El mapa de B muestra que el canto y el apoyo convergen en el original; en la copia se cruzan antes de llegar al retorno. No se repintó la correa. 766 queda como estudio, 690 sigue de control y el máster queda intacto.
 
 **14 dic., tanda 21:00 Madrid:** [Unión de B y planos del talón 757–762](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#unión-de-b-y-planos-del-talón-757762). En 761 la sombra de B sigue su borde inferior en vez de cruzarle la cara por el medio; en el talón se distinguen los planos ampliados, pero el pie entero aún muestra un ribete. 761 es estudio, 690 sigue de control y el máster no se tocó.
 

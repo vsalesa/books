@@ -637,3 +637,22 @@ To reproduce, use the same files as 755 in a temporary directory, passing both p
 ```bash
 python estudio_sandalia_union_b_talon.py estudio_sandalia_masas_ab.py estudio_sandalia_ancho_tonal_ab.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py original.png
 ```
+
+## Heel bundles and B overlap map 763–768
+
+**14 Dec., 21:30 Madrid session.** 766 separates several bundles in the heel crop, but the trim still dominates in the whole foot. The B map shows that the lower edge and support converge in the reference; in the study they cross before reaching the return. The strap was not repainted. 766 remains a study, 690 stays as the control and the master is intact.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_HACES_TALON_COTEJO.jpg) · [Microcrops](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_HACES_TALON_MICRORRECORTES.png) · [Red changes from 761](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_HACES_TALON_CAMBIOS.png) · [B contact map](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_HACES_TALON_MAPA_SOLAPE.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_suela_haces_talon.py).
+
+- [x] The enlarged native reference was inspected before painting. The light on the heel alternates with short edges and some ends that cross onto the upper plane; 761 has a continuous light below it. On B, two matching anchors were marked independently (tucks under A and return), tracing the lower edge and support without warping or copying onto the painting. The diagram is an approximate reading, not a distance measurement.
+- [x] Compared 763 (four bundle faces), 764 (+ shaded side planes), 765 (+ short fibres and ends), 766 (+ one transition at the toe), 767 (greater range, which again looks repetitive), and 768 (moderate relief without the toe). In 766 the ends look distinct when enlarged but fail to break the trim at whole-foot size. The toe test darkens the stitching without making the sole look thicker.
+- [x] 766 changes 1,062 pixels from 761 (462 on the platform and 600 on the sidewall). Medians: 172.2 / 181.0 (platform / sidewall), 164.2 / 162.5 / 157.1 (A/B/D). No changes to the straps, skin, outline, score or master.
+- [ ] Pending: replace a stretch of continuous light instead of overlaying more fibres. Compare the overly wide bright plane by the heel too. The gap below B will not be fixed by another interior shadow; distinguish its geometry from the small valid tonal join.
+
+Rubric v2: L2g (0.45 nominal), L5c (0.59), M2d (0.80), P5a (0.40). No double penalty, new score or estimated effective weights. FTS5 was pinned to the starting commit; the checklist and strap controls were consulted.
+
+Reproduce in a temporary directory with the same files as 761 and this script, passing the three prior scripts in the order shown.
+
+```bash
+python estudio_suela_haces_talon.py estudio_sandalia_union_b_talon.py estudio_sandalia_masas_ab.py estudio_sandalia_ancho_tonal_ab.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py original.png
+```
