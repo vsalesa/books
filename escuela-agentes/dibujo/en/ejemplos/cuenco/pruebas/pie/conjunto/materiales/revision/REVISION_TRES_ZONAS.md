@@ -314,3 +314,23 @@ Run from a temporary directory with the 631 PNG, its comparison sheet and the ma
 ```bash
 python estudio_sandalia_ritmo_de_costura.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py
 ```
+
+## Stitch roots and heel highlights 658–663
+
+**14 Dec., 13:30 Madrid session.** The A and B stitch roots are dark with short strands in the crop. Round points on D were reduced without erasing the edge. At full-foot scale the change is insufficient: some points on D still read as beads, and on B the stitches are hard to distinguish from the grain. 657 remains the texture candidate; scores, baseline 452 and the master are unchanged.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_RAICES_PUNTADA_COTEJO.jpg) · [Microcrops](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_RAICES_PUNTADA_MICRORRECORTES.png) · [Red changes against 657](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_RAICES_PUNTADA_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_raices_de_puntada.py).
+
+- [x] Six trials, the reference, 657 and a 50% overlay were inspected. Only A, B and D are modified; C and the sole are unchanged.
+- [ ] 658–659: attenuate small highlights on D without extending a dark band.
+- [ ] 660–661: distinguish perforation, shadow and strand on A/B; the change is visible in the crop but uneven in the full foot.
+- [ ] 662–663: combine conditions and replace some highlights on D with short strands. No new baseline is adopted.
+- [ ] Next: treat the sewn edge on D as a strip of leather turning in space with gaps for the thread; on B, separate grain from the join before repainting the seam. Keep all other checks open.
+
+Rubric v2: M2d (0.80 nominal), L2g (0.45), M3b (0.80) and L5c (0.59); no double counting, effective weights not estimated and scores unchanged. FTS5 was pinned and the full-foot control opened directly.
+
+Run from a temporary directory with the 631 PNG, the comparison sheet, and the two earlier scripts:
+
+```bash
+python estudio_sandalia_raices_de_puntada.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py
+```

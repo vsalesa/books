@@ -314,3 +314,23 @@ Ejecutar en un directorio temporal con el PNG de 631, su lámina y el script de 
 ```bash
 python estudio_sandalia_ritmo_de_costura.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py
 ```
+
+## Raíces de puntada y luces del talón 658–663
+
+**14 dic., tanda 13:30 Madrid.** Las puntadas de A y B tienen entradas oscuras y hebras cortas en recorte. En D se redujeron los puntos redondos sin borrar el canto. El cambio no basta a tamaño del pie: algunos puntos de D aún se leen como cuentas y en B la puntada no se distingue del grano. 657 queda como candidata de textura; no se cambia nota, base 452 ni máster.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_RAICES_PUNTADA_COTEJO.jpg) · [Microrrecortes](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_RAICES_PUNTADA_MICRORRECORTES.png) · [Rojo frente a 657](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_RAICES_PUNTADA_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_raices_de_puntada.py).
+
+- [x] Inspeccionadas seis pruebas, original, 657 y superposición al 50 %. Solo se modifican A, B y D; C y la suela no cambiaron.
+- [ ] 658–659: atenuación de las luces puntuales de D, sin extender una banda oscura.
+- [ ] 660–661: diferenciar perforación, sombra y hebra en A/B; el cambio se aprecia en recorte pero es irregular en el conjunto.
+- [ ] 662–663: unir condiciones y reemplazar algunos brillos de D por hebras cortas. No se adopta una nueva base.
+- [ ] Siguiente: en D tratar el borde cosido como una tira de cuero que se dobla, con huecos para el hilo; en B aislar el grano de la franja de unión antes de repintar el cosido. Mantener todos los demás pendientes.
+
+Rúbrica v2: M2d (0,80 nominal), L2g (0,45), M3b (0,80) y L5c (0,59); sin doble penalización, pesos efectivos no calculados, calificaciones sin cambio. FTS5 fijado y control de conjunto abierto directamente.
+
+Ejecutar en un directorio temporal con el PNG de 631, su lámina y los dos scripts previos:
+
+```bash
+python estudio_sandalia_raices_de_puntada.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py
+```

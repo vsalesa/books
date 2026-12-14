@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., 13:00 Madrid session · Stitch rhythm and directional grain 651–657 · 26 comparisons since 631 up to this sheet; 657 is a study, not the master.
+**Latest comparison for the SVG:** 14 Dec., 13:30 Madrid session · Stitch roots and heel highlights 658–663 · 6 comparisons since 657, no new image sent.
+
+### Stitch roots and heel highlights 658–663
+
+[Comparison](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_RAICES_PUNTADA_COTEJO.jpg) · [Microcrops](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_RAICES_PUNTADA_MICRORRECORTES.png) · [Red changes against 657](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_RAICES_PUNTADA_CAMBIOS.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_raices_de_puntada.py) · [Review and checklist](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#stitch-roots-and-heel-highlights-658663).
+
+The A and B stitch roots are dark with short strands in the crop. Round points on D were reduced without erasing the edge. At full-foot scale the change is insufficient: some points on D still read as beads, and on B the stitches are hard to distinguish from the grain. 657 remains the texture candidate; scores, baseline 452 and the master are unchanged.
 
 ### Stitch rhythm and directional grain 651–657
 

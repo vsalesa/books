@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda 13:00 Madrid · Ritmo de costura y grano direccional 651–657 · 26 cotejos desde 631 hasta esta lámina; 657 es un estudio, no el máster.
+**Último cotejo para el SVG:** 14 dic., tanda 13:30 Madrid · Raíces de puntada y luces del talón 658–663 · 6 cotejos desde 657, sin nuevo envío de imagen.
+
+### Raíces de puntada y luces del talón 658–663
+
+[Cotejo](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_RAICES_PUNTADA_COTEJO.jpg) · [Microrrecortes](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_RAICES_PUNTADA_MICRORRECORTES.png) · [Rojo frente a 657](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_RAICES_PUNTADA_CAMBIOS.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_raices_de_puntada.py) · [Revisión con estados](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#raices-de-puntada-y-luces-del-talon-658663).
+
+Las puntadas de A y B tienen entradas oscuras y hebras cortas en recorte. En D se redujeron los puntos redondos sin borrar el canto. El cambio no basta a tamaño del pie: algunos puntos de D aún se leen como cuentas y en B la puntada no se distingue del grano. 657 queda como candidata de textura; no se cambia nota, base 452 ni máster.
 
 ### Ritmo de costura y grano direccional 651–657
 
