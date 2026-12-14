@@ -393,3 +393,23 @@ Ejecutar en un directorio temporal con el PNG de 631, su lámina y los tres scri
 ```bash
 python estudio_sandalia_hebras_encadenadas.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py
 ```
+
+## Volumen del empeine y trama de caña 685–690
+
+**14 dic., tanda 15:30 Madrid.** La 690 hace visible la trama cruzada en el canto claro, sobre todo de punta a centro, y da más volumen al giro del cuero de A sin añadir otra raya. Se aprecia en recorte y pie entero. El cruce aún es demasiado regular y pierde lectura en el talón. Se mantiene la suela más clara, B/D de 672, 657 como control de textura, 631 de tono, 452 como base y el máster intacto.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_PLANOS_TRAMA_COTEJO.jpg) · [Microrrecortes](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_PLANOS_TRAMA_MICRORRECORTES.png) · [Rojo frente a 672](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_PLANOS_TRAMA_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_planos_y_trama.py).
+
+- [x] Seis variantes inspeccionadas con original, 672 y superposición al 50 %. 690 cambia 10.296 píxeles, 3.406 del canto. Las medianas de suela y A quedan en 181 y 165; la plataforma y la sombra de asiento no se intervienen.
+- [ ] 685–686: comparar dos distribuciones anchas de luces y sombras en A antes de pintar textura. Se lee mejor el giro; no se modifican las puntadas.
+- [ ] 687–688: comparar dos intensidades de haces alternos en el canto, sin editar cuero. Mejora la lectura del entramado, aún regular.
+- [ ] 689–690: integrar ambas señales. Guardar 690 como estudio; no se toca el máster ni se sube la nota.
+- [ ] Siguiente: romper el patrón de retícula con haces anchos y estrechos, extremos hundidos y grupos de caña orientados a las curvas de punta y talón. Sigue pendiente el cosido de las cinchas.
+
+Rúbrica v2: L2d (0,67 nominal), L2g (0,45), L5c (0,59) y M2d (0,80); sin doble penalización, pesos efectivos no calculados, calificaciones sin cambio. FTS5 fijado y control de conjunto abierto directamente.
+
+Ejecutar en un directorio temporal con el PNG de 631, su lámina y los cuatro scripts previos:
+
+```bash
+python estudio_sandalia_planos_y_trama.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py
+```

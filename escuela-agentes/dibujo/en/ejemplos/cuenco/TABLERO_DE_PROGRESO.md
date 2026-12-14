@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., 15:00 Madrid session · Thread spans between leather joins 679–684 · 12 comparisons since the 672 sheet; no new image sent.
+**Latest comparison for the SVG:** 14 Dec., 15:30 Madrid session · Instep volume and cane weave 685–690 · 18 comparisons since the 672 sheet up to this review.
+
+### Instep volume and cane weave 685–690
+
+[Comparison](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_PLANOS_TRAMA_COTEJO.jpg) · [Microcrops](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_PLANOS_TRAMA_MICRORRECORTES.png) · [Red changes against 672](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_PLANOS_TRAMA_CAMBIOS.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_planos_y_trama.py) · [Review and checklist](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#instep-volume-and-cane-weave-685690).
+
+690 makes the crossing weave visible in the bright wall of the sole, particularly from toe to midsole, and gives the turn in strap A more volume without adding another line. Both are visible in the crop and full foot. The crossings are still too regular and lose definition at the heel. The sole is kept lighter, with B/D from 672, 657 as texture control, 631 as value control, 452 as working baseline and the master unchanged.
 
 ### Thread spans between leather joins 679–684
 

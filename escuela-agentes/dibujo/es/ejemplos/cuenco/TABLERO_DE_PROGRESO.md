@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda 15:00 Madrid · Hebras entre uniones del cuero 679–684 · 12 cotejos desde la lámina 672; sin nuevo envío.
+**Último cotejo para el SVG:** 14 dic., tanda 15:30 Madrid · Volumen del empeine y trama de caña 685–690 · 18 cotejos desde la lámina 672 hasta esta revisión.
+
+### Volumen del empeine y trama de caña 685–690
+
+[Cotejo](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_PLANOS_TRAMA_COTEJO.jpg) · [Microrrecortes](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_PLANOS_TRAMA_MICRORRECORTES.png) · [Rojo frente a 672](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_PLANOS_TRAMA_CAMBIOS.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_planos_y_trama.py) · [Revisión con estados](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#volumen-del-empeine-y-trama-de-caña-685690).
+
+La 690 hace visible la trama cruzada en el canto claro, sobre todo de punta a centro, y da más volumen al giro del cuero de A sin añadir otra raya. Se aprecia en recorte y pie entero. El cruce aún es demasiado regular y pierde lectura en el talón. Se mantiene la suela más clara, B/D de 672, 657 como control de textura, 631 de tono, 452 como base y el máster intacto.
 
 ### Hebras entre uniones del cuero 679–684
 

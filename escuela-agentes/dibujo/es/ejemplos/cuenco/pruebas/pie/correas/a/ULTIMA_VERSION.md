@@ -1,10 +1,10 @@
 # Correa A · Última versión de estudio
 
-**14 dic., tanda 15:00 Madrid.** Probé arcos más largos entre perforaciones en A y B, dejando que el hilo se pierda tras el cuero y reaparezca. En recorte las hebras tienen mejor continuidad, pero en el pie entero vuelven a perderse en el tono de la cinta. Se conserva 672 para B/D, 657 como control de textura, 631 de tono, 452 como base y el máster intacto.
+**14 dic., tanda 15:30 Madrid.** La 690 hace visible la trama cruzada en el canto claro, sobre todo de punta a centro, y da más volumen al giro del cuero de A sin añadir otra raya. Se aprecia en recorte y pie entero. El cruce aún es demasiado regular y pierde lectura en el talón. Se mantiene la suela más clara, B/D de 672, 657 como control de textura, 631 de tono, 452 como base y el máster intacto.
 
-![679–684](../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_HEBRAS_ENCADENADAS_COTEJO.jpg)
+![685–690](../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_PLANOS_TRAMA_COTEJO.jpg)
 
-[Cotejo](../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_HEBRAS_ENCADENADAS_COTEJO.jpg) · [Microrrecortes](../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_HEBRAS_ENCADENADAS_MICRORRECORTES.png) · [Rojo frente a 672](../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_HEBRAS_ENCADENADAS_CAMBIOS.png) · [Script](../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_hebras_encadenadas.py) · [Revisión con estados](../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#hebras-entre-uniones-del-cuero-679684).
+[Cotejo](../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_PLANOS_TRAMA_COTEJO.jpg) · [Microrrecortes](../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_PLANOS_TRAMA_MICRORRECORTES.png) · [Rojo frente a 672](../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_PLANOS_TRAMA_CAMBIOS.png) · [Script](../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_planos_y_trama.py) · [Revisión con estados](../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#volumen-del-empeine-y-trama-de-caña-685690).
 
 **Base que conservo: 452**. Es la base de trabajo, no el acabado. La cobertura del empeine sigue fija. **1 de 7 comprobaciones verificadas**; no se ha modificado el máster.
 

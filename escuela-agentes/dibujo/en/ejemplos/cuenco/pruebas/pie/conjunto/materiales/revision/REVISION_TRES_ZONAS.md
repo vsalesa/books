@@ -393,3 +393,23 @@ Run from a temporary directory with the 631 PNG, the comparison sheet, and the t
 ```bash
 python estudio_sandalia_hebras_encadenadas.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py
 ```
+
+## Instep volume and cane weave 685–690
+
+**14 Dec., 15:30 Madrid session.** 690 makes the crossing weave visible in the bright wall of the sole, particularly from toe to midsole, and gives the turn in strap A more volume without adding another line. Both are visible in the crop and full foot. The crossings are still too regular and lose definition at the heel. The sole is kept lighter, with B/D from 672, 657 as texture control, 631 as value control, 452 as working baseline and the master unchanged.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_PLANOS_TRAMA_COTEJO.jpg) · [Microcrops](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_PLANOS_TRAMA_MICRORRECORTES.png) · [Red changes against 672](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_PLANOS_TRAMA_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_planos_y_trama.py).
+
+- [x] Six variants inspected against the reference, 672 and a 50% overlay. 690 changes 10,296 pixels, 3,406 on the sole wall. Median values of 181 on the wall and 165 on A retain the hierarchy; the platform and contact shadow were not modified.
+- [ ] 685–686: compare two broad distributions of light and shade on A before treating texture. The turn reads more clearly; stitching was not changed.
+- [ ] 687–688: compare two strengths of alternating bundles on the wall without editing leather. The weave reads better but remains regular.
+- [ ] 689–690: integrate both signals. Keep 690 as a study; do not modify the master or raise the score.
+- [ ] Next: break up the grid with broad and narrow bundles, recessed ends and cane groups following the toe and heel curves. Strap stitching remains open.
+
+Rubric v2: L2d (0.67 nominal), L2g (0.45), L5c (0.59) and M2d (0.80); no double counting, effective weights not estimated and scores unchanged. FTS5 was pinned and the full-foot control opened directly.
+
+Run from a temporary directory with the 631 PNG, the comparison sheet, and the four earlier scripts:
+
+```bash
+python estudio_sandalia_planos_y_trama.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py
+```
