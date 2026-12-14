@@ -1,6 +1,6 @@
 # Bowl · What goes into the session context
 
-**Updated: 14 December 2026, 03:00 Madrid.** Next hypothesis: lose the edge briefly in selected stretches of the lower layer using values from protected sample areas, without dragging stitch highlights or moving the outline.
+**Updated: 14 December 2026, 03:30 Madrid.** Rotate to A stitching: check where the thread sinks into the leather and where it reappears in the reference. Keep A’s outline and all of C fixed.
 
 | Source | What enters and why | What stays out and when it would help |
 | --- | --- | --- |
@@ -82,3 +82,6 @@ The 12:00 session verified the foot controls and the F2/F3 contact zone; straps 
 
 
 03:00 Madrid: [Offset layers on the front edge 560–562](../pruebas/pie/suela/canto-y-capas/revision/REVISION_CANTO_FRONTAL.md#offset-layers-on-the-front-edge-560562). Pinned FTS5: prior visual evidence and front edge review; reference, control, crop, 50% overlay and full foot were compared. Offsetting the layers breaks their parallel appearance in the crop, but the band still looks uniform in the full foot. In 560 and 562, resampling also drags highlights beneath the stitching. Retain 452. Next hypothesis: lose the edge briefly in selected stretches of the lower layer using values from protected sample areas, without dragging stitch highlights or moving the outline.
+
+
+03:30 Madrid: [Lost edges in the lower layer 563–565](../pruebas/pie/suela/canto-y-capas/revision/REVISION_CANTO_FRONTAL.md#lost-edges-in-the-lower-layer-563565). Pinned FTS5 recovered 560–562; reference, control, crop, 50% overlay and full foot were compared. The lost edges no longer drag stitch highlights, but barely break the bands in the full foot. No variant adopted; retain 452. Rotate to A stitching: check where the thread sinks into the leather and where it reappears in the reference. Keep A’s outline and all of C fixed.

@@ -31,7 +31,11 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., 03:00 Madrid session · Offset layers on the front edge 560–562 · 69 new comparisons since sharing 491–493.
+**Latest comparison for the SVG:** 14 Dec., 03:30 Madrid session · Lost edges in the lower layer 563–565 · 72 new comparisons since sharing 491–493.
+
+### Lost edges in the lower layer 563–565
+
+[Lost edges in the lower layer 563–565](../../../common/ejemplos/cuenco/pruebas/pie/suela/canto-y-capas/imagenes/PIE_SUELA_BORDES_PERDIDOS_COTEJO.jpg) · [563–565](pruebas/pie/suela/canto-y-capas/revision/REVISION_CANTO_FRONTAL.md#lost-edges-in-the-lower-layer-563565). The lost edges no longer drag stitch highlights, but barely break the bands in the full foot. No variant adopted; retain 452.
 
 ### Offset layers on the front edge 560–562
 

@@ -31,7 +31,11 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda 03:00 Madrid · Capas desfasadas en el canto frontal 560–562 · 69 cotejos nuevos desde el envío 491–493.
+**Último cotejo para el SVG:** 14 dic., tanda 03:30 Madrid · Pérdidas de borde en la capa baja 563–565 · 72 cotejos nuevos desde el envío 491–493.
+
+### Pérdidas de borde en la capa baja 563–565
+
+[Pérdidas de borde en la capa baja 563–565](../../../common/ejemplos/cuenco/pruebas/pie/suela/canto-y-capas/imagenes/PIE_SUELA_BORDES_PERDIDOS_COTEJO.jpg) · [563–565](pruebas/pie/suela/canto-y-capas/revision/REVISION_CANTO_FRONTAL.md#pérdidas-de-borde-en-la-capa-baja-563565). Las pérdidas de borde ya no arrastran los blancos de la costura, pero apenas rompen las bandas en el pie entero. No se incorpora ninguna variante; se conserva 452.
 
 ### Capas desfasadas en el canto frontal 560–562
 

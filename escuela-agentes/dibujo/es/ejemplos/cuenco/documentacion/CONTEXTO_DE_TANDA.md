@@ -1,6 +1,6 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
-**Actualizado: 14 de diciembre de 2026, 03:00 Madrid.** Próxima hipótesis: hacer pérdidas cortas de borde en la capa baja con valores de zonas seguras, sin arrastrar el brillo de la costura ni mover el contorno.
+**Actualizado: 14 de diciembre de 2026, 03:30 Madrid.** Se rota al cosido de A: comprobar en el original dónde la hebra se hunde en el cuero y dónde reaparece. Mantener el contorno de A y toda C.
 
 | Fuente | Qué entra y por qué | Qué queda fuera y cuándo sería útil |
 | --- | --- | --- |
@@ -82,3 +82,6 @@ Tanda 16:00: [salida de B bajo A](../pruebas/pie/correas/conjunto/recorrido-y-fo
 
 
 03:00 Madrid: [Capas desfasadas en el canto frontal 560–562](../pruebas/pie/suela/canto-y-capas/revision/REVISION_CANTO_FRONTAL.md#capas-desfasadas-en-el-canto-frontal-560562). FTS5 al SHA fijado: antecedente visual y revisión del canto; se compararon original, control, recorte, 50 % y pie. Desfasar las capas rompe el paralelismo al ampliar, pero el pie entero conserva la banda uniforme. En 560 y 562 el remuestreo llega a arrastrar claros bajo el pespunte. Se conserva 452. Próxima hipótesis: hacer pérdidas cortas de borde en la capa baja con valores de zonas seguras, sin arrastrar el brillo de la costura ni mover el contorno.
+
+
+03:30 Madrid: [Pérdidas de borde en la capa baja 563–565](../pruebas/pie/suela/canto-y-capas/revision/REVISION_CANTO_FRONTAL.md#pérdidas-de-borde-en-la-capa-baja-563565). FTS5 al SHA fijado recuperó 560–562; se compararon original, control, recorte, 50 % y pie. Las pérdidas de borde ya no arrastran los blancos de la costura, pero apenas rompen las bandas en el pie entero. No se incorpora ninguna variante; se conserva 452. Se rota al cosido de A: comprobar en el original dónde la hebra se hunde en el cuero y dónde reaparece. Mantener el contorno de A y toda C.

@@ -71,3 +71,21 @@ Rúbrica v2: L5c (0,59 nominal), dónde se endurece, suaviza o pierde el borde; 
 Preparar el grupo pie-correas en un directorio externo vacío, fijando `1759b928d653696117aa530c56f79a05c228507f`.
 
     python /path/to/estudio_suela_capas_desfasadas.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
+
+## Pérdidas de borde en la capa baja 563–565
+
+**14 dic., tanda 03:30 Madrid.** Las pérdidas de borde ya no arrastran los blancos de la costura, pero apenas rompen las bandas en el pie entero. No se incorpora ninguna variante; se conserva 452.
+
+[Pérdidas de borde en la capa baja 563–565](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/canto-y-capas/imagenes/PIE_SUELA_BORDES_PERDIDOS_COTEJO.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/canto-y-capas/scripts/estudio_suela_bordes_perdidos.py).
+
+- [x] **Verificado:** cambian 299, 430 y 454 píxeles dentro de la capa baja. El muestreo y la salida excluyen la costura; el contorno queda intacto.
+- [ ] **563, descartado:** las dos pérdidas son casi imperceptibles al reducir.
+- [ ] **564, descartado:** la tercera interrupción no rompe la lectura de banda continua.
+- [ ] **565, descartado:** una pérdida más intensa suaviza el canto en el recorte, sin recuperar el aspecto irregular del original.
+- [ ] **Pendiente:** dejar el canto abierto; no seguir aumentando el difuminado sobre las mismas bandas.
+
+Rúbrica v2: L5c (0,59 nominal), borde firme, suave o perdido; M4a (0,50), correspondencia del desgaste con su causa. Sin doble penalización, cálculo de pesos efectivos ni cambio de nota o máster.
+
+Preparar el grupo pie-correas en un directorio externo vacío, fijando `d3429077f9bd7c660ab6ea4fd2443cf39ff05a66`.
+
+    python /path/to/estudio_suela_bordes_perdidos.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png

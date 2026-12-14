@@ -71,3 +71,21 @@ Rubric v2: L5c (0.59 nominal), where edges are firm, soft or lost; M4a (0.50), w
 Prepare the pie-correas group in an empty external directory, pinning `1759b928d653696117aa530c56f79a05c228507f`.
 
     python /path/to/estudio_suela_capas_desfasadas.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
+
+## Lost edges in the lower layer 563–565
+
+**14 Dec., 03:30 Madrid session.** The lost edges no longer drag stitch highlights, but barely break the bands in the full foot. No variant adopted; retain 452.
+
+[Lost edges in the lower layer 563–565](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/canto-y-capas/imagenes/PIE_SUELA_BORDES_PERDIDOS_COTEJO.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/canto-y-capas/scripts/estudio_suela_bordes_perdidos.py).
+
+- [x] **Verified:** 299, 430 and 454 pixels changed within the lower layer. Both sampling and output exclude stitching; the outline remains intact.
+- [ ] **563, rejected:** the two lost edges are almost imperceptible when reduced.
+- [ ] **564, rejected:** the third interruption does not break the continuous band.
+- [ ] **565, rejected:** stronger softening affects the edge in the crop without recovering the irregular appearance of the reference.
+- [ ] **Pending:** leave the edge open; do not keep increasing blur over the same bands.
+
+Rubric v2: L5c (0.59 nominal), firm, soft or lost edge; M4a (0.50), wear consistent with its cause. No double penalty, effective weight calculation or changes to scores or master.
+
+Prepare the pie-correas group in an empty external directory, pinning `d3429077f9bd7c660ab6ea4fd2443cf39ff05a66`.
+
+    python /path/to/estudio_suela_bordes_perdidos.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
