@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., 13:30 Madrid session · Stitch roots and heel highlights 658–663 · 6 comparisons since 657, no new image sent.
+**Latest comparison for the SVG:** 14 Dec., 14:00 Madrid session · Rebuilt edge and heel stitching 664–672 · 15 comparisons since the 657 sheet up to this review.
+
+### Rebuilt edge and heel stitching 664–672
+
+[Comparison](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_CANTOS_COSIDO_COTEJO.jpg) · [Microcrops](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_CANTOS_COSIDO_MICRORRECORTES.png) · [Red changes against 657](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_CANTOS_COSIDO_CAMBIOS.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_cantos_y_cosido.py) · [Review and checklist](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#rebuilt-edge-and-heel-stitching-664672).
+
+On the 672 heel, the row of white dots no longer dominates: I first corrected its location on the map, then repainted the leather across that stretch before stitching. On B I separated the edge from the face without touching the sole or A. The change is visible in the whole foot, but the thread on B is still faint. 672 is a trial; retain 657 as texture control, 631 as value control, 452 as working baseline and the master unchanged.
 
 ### Stitch roots and heel highlights 658–663
 

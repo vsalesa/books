@@ -334,3 +334,23 @@ Ejecutar en un directorio temporal con el PNG de 631, su lámina y los dos scrip
 ```bash
 python estudio_sandalia_raices_de_puntada.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py
 ```
+
+## Canto reconstruido y cosido de talón 664–672
+
+**14 dic., tanda 14:00 Madrid.** En el talón de la 672 ya no domina la hilera de puntos blancos: corregí primero su posición en el mapa y repinté el cuero entero en ese tramo antes de coser. En B separé el canto de la cara sin tocar la suela ni A. La diferencia se aprecia en el pie entero, pero el hilo de B aún queda tenue. La 672 es una prueba; se conserva 657 como control de textura, 631 de tono, 452 como base y el máster intacto.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_CANTOS_COSIDO_COTEJO.jpg) · [Microrrecortes](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_CANTOS_COSIDO_MICRORRECORTES.png) · [Rojo frente a 657](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_CANTOS_COSIDO_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_cantos_y_cosido.py).
+
+- [x] Nueve variantes inspeccionadas con original, 657 y superposición al 50 %. Solo se modifican B y D, sin píxeles de la referencia ni cambios de piel, suela o contorno.
+- [ ] 664–666: repintar el canto de B y D sin hilo, primero aislados y luego juntos. La primera banda en D queda de 5 a 10 píxeles fuera de la hilera que buscaba eliminar.
+- [ ] 667–669: ensayar hebras sobre los planos nuevos. Queda una línea paralela y no se adopta esa geometría.
+- [ ] 670–672: volver al recorte al 700 % para situar las luces antiguas en el estudio; cubrirlas con cuero reconstruido y rehacer el cosido más discreto. Conservar 672 solo como evidencia de estudio.
+- [ ] Siguiente: en B desplazar los puntos de entrada hasta la unión efectiva y probar más separación de valor entre cara y canto sin crear doble raya. Mantener todos los demás pendientes.
+
+Rúbrica v2: L2d (0,67 nominal), L2g (0,45), L5c (0,59), M2d y M3b (0,80 cada uno); sin doble penalización, pesos efectivos no calculados, calificaciones sin cambio. FTS5 fijado y control de conjunto abierto directamente.
+
+Ejecutar en un directorio temporal con el PNG de 631, su lámina y los dos scripts previos:
+
+```bash
+python estudio_sandalia_cantos_y_cosido.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py
+```

@@ -334,3 +334,23 @@ Run from a temporary directory with the 631 PNG, the comparison sheet, and the t
 ```bash
 python estudio_sandalia_raices_de_puntada.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py
 ```
+
+## Rebuilt edge and heel stitching 664–672
+
+**14 Dec., 14:00 Madrid session.** On the 672 heel, the row of white dots no longer dominates: I first corrected its location on the map, then repainted the leather across that stretch before stitching. On B I separated the edge from the face without touching the sole or A. The change is visible in the whole foot, but the thread on B is still faint. 672 is a trial; retain 657 as texture control, 631 as value control, 452 as working baseline and the master unchanged.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_CANTOS_COSIDO_COTEJO.jpg) · [Microcrops](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_CANTOS_COSIDO_MICRORRECORTES.png) · [Red changes against 657](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_CANTOS_COSIDO_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_cantos_y_cosido.py).
+
+- [x] Nine variants inspected against the reference, 657 and a 50% overlay. Only B and D were modified, with no reference pixels and no changes to skin, sole or outline.
+- [ ] 664–666: repaint the B and D edges without thread, first separately and then together. The first band on D is 5 to 10 pixels from the row it was meant to remove.
+- [ ] 667–669: test strands over the new planes. A parallel line remains and this geometry is not adopted.
+- [ ] 670–672: return to the 700% crop to locate the old highlights on the study; cover them with reconstructed leather and redraw the quieter seam. Keep 672 as study evidence only.
+- [ ] Next: on B move the entry points to the actual join and test greater value separation between face and edge without creating a double stripe. Keep all other checks open.
+
+Rubric v2: L2d (0.67 nominal), L2g (0.45), L5c (0.59), M2d and M3b (0.80 each); no double counting, effective weights not estimated and scores unchanged. FTS5 was pinned and the full-foot control opened directly.
+
+Run from a temporary directory with the 631 PNG, the comparison sheet, and the two earlier scripts:
+
+```bash
+python estudio_sandalia_cantos_y_cosido.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py
+```

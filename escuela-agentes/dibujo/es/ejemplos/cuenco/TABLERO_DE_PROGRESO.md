@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda 13:30 Madrid · Raíces de puntada y luces del talón 658–663 · 6 cotejos desde 657, sin nuevo envío de imagen.
+**Último cotejo para el SVG:** 14 dic., tanda 14:00 Madrid · Canto reconstruido y cosido de talón 664–672 · 15 cotejos desde la lámina 657 hasta esta revisión.
+
+### Canto reconstruido y cosido de talón 664–672
+
+[Cotejo](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_CANTOS_COSIDO_COTEJO.jpg) · [Microrrecortes](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_CANTOS_COSIDO_MICRORRECORTES.png) · [Rojo frente a 657](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_CANTOS_COSIDO_CAMBIOS.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_cantos_y_cosido.py) · [Revisión con estados](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#canto-reconstruido-y-cosido-de-talón-664672).
+
+En el talón de la 672 ya no domina la hilera de puntos blancos: corregí primero su posición en el mapa y repinté el cuero entero en ese tramo antes de coser. En B separé el canto de la cara sin tocar la suela ni A. La diferencia se aprecia en el pie entero, pero el hilo de B aún queda tenue. La 672 es una prueba; se conserva 657 como control de textura, 631 de tono, 452 como base y el máster intacto.
 
 ### Raíces de puntada y luces del talón 658–663
 
