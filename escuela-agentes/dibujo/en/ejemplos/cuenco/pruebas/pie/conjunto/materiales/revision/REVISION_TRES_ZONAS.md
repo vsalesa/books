@@ -294,3 +294,23 @@ Run from a temporary directory with the 631 PNG, its comparison sheet and the ma
 ```bash
 python estudio_sandalia_hilo_continuo.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py
 ```
+
+## Stitch rhythm and directional grain 651–657
+
+**14 Dec., 13:00 Madrid session.** 657 replaces the smooth leather on A, B and the heel with small highlights and shadows that follow the turn, visible at full-foot scale too. It retains a lighter sole and adds uneven seam runs on both edges of A and on B/D. The texture begins to read as wear, but the seams still need definition and D retains overly round highlights. 631 remains the value control, 452 the baseline and the master unchanged.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_RITMO_COSTURA_COTEJO.jpg) · [Microcrops](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_RITMO_COSTURA_MICRORRECORTES.png) · [Red changes against 631](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_RITMO_COSTURA_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_ritmo_de_costura.py).
+
+- [x] **Checks:** 7 variants inspected against the reference, 631 and full foot. Masks for A, B and D were verified; C and the sole were unchanged. The 50% overlay is diagnostic, with no reference pixels used in painting.
+- [ ] **651–653, stitching:** separate A from B/D and then combine the seam routes with crossings and stitches that fade into shadow. Rhythm is better, but the relief is still weak at full-foot scale.
+- [ ] **654–656, material:** the difference is visible in the full foot, but stronger texture makes the reflection look like watercolour mottling.
+- [ ] **657, study candidate:** short, directional light/dark creases and less diffuse mottling than 656. Not integrated or scored.
+- [ ] **Next:** integrate thread and leather without thickening the cord: define individual exits and break up the round heel highlights; check again in the crop and full foot. C, sole, toes, blanket and gravel remain open.
+
+Rubric v2: M2d (0.80 nominal) for continuity and occlusion; L2g (0.45) for relief lighting; M3b (0.80) and L5c (0.59) for reflection and edges, without double counting. Effective weights were not estimated and scores are unchanged. FTS5 was pinned; the missing whole-foot control was opened directly.
+
+Run from a temporary directory with the 631 PNG, its comparison sheet and the mask script:
+
+```bash
+python estudio_sandalia_ritmo_de_costura.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py
+```

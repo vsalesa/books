@@ -294,3 +294,23 @@ Ejecutar en un directorio temporal con el PNG de 631, su lámina y el script de 
 ```bash
 python estudio_sandalia_hilo_continuo.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py
 ```
+
+## Ritmo de costura y grano direccional 651–657
+
+**14 dic., tanda 13:00 Madrid.** La 657 cambia el cuero liso de A, B y talón por una superficie con luces y sombras pequeñas orientadas al giro, visible también en el pie entero. Conserva la suela más clara y añade tramos de costura irregulares en los dos bordes de A y en B/D. La textura empieza a leerse como desgaste, pero aún queda cosido por definir y en D quedan brillos demasiado redondos. 631 sigue como control tonal, 452 como base y el máster intacto.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_RITMO_COSTURA_COTEJO.jpg) · [Microrrecortes](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_RITMO_COSTURA_MICRORRECORTES.png) · [Rojo frente a 631](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_RITMO_COSTURA_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_ritmo_de_costura.py).
+
+- [x] **Controles:** 7 variantes inspeccionadas con original, 631 y pie entero. Se verificaron máscaras de A, B y D; C y la suela no cambiaron. Superposición al 50 % solo diagnóstica, sin usar píxeles de la referencia para pintar.
+- [ ] **651–653, costura:** separar A de B/D y después combinar los recorridos con cruces y puntadas que se apagan en sombra. Mejor ritmo, aún poco relieve en el conjunto.
+- [ ] **654–656, material:** el cambio se ve en el pie entero, pero con textura más fuerte el reflejo toma aspecto de moteado de acuarela.
+- [ ] **657, candidato de estudio:** surcos claros/oscuros cortos orientados y menos mancha difusa que 656. No se integra ni se puntúa.
+- [ ] **Siguiente:** integrar hilo y cuero sin engordar el cordón: definir salidas aisladas y romper los brillos redondos del talón; revisar de nuevo recorte y conjunto. C, suela, dedos, manta y pedregal siguen abiertos.
+
+Rúbrica v2: M2d (0,80 nominal) para continuidad y oclusión; L2g (0,45) para luces del relieve; M3b (0,80) y L5c (0,59) para reflejo y bordes, sin doble penalización. Pesos efectivos no calculados y notas sin cambio. FTS5 fijado; se abrió directamente el control de conjunto que faltaba.
+
+Ejecutar en un directorio temporal con el PNG de 631, su lámina y el script de máscaras:
+
+```bash
+python estudio_sandalia_ritmo_de_costura.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py
+```

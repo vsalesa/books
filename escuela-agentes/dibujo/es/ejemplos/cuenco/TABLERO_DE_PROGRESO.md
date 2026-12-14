@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda 12:30 Madrid · Anclaje de hilo y desgaste mate 643–650 · 19 cotejos desde 631, sin nuevo envío de imagen; se conserva 631 como control de tono.
+**Último cotejo para el SVG:** 14 dic., tanda 13:00 Madrid · Ritmo de costura y grano direccional 651–657 · 26 cotejos desde 631 hasta esta lámina; 657 es un estudio, no el máster.
+
+### Ritmo de costura y grano direccional 651–657
+
+[Cotejo](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_RITMO_COSTURA_COTEJO.jpg) · [Microrrecortes](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_RITMO_COSTURA_MICRORRECORTES.png) · [Rojo frente a 631](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_RITMO_COSTURA_CAMBIOS.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_ritmo_de_costura.py) · [Revisión con estados](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#ritmo-de-costura-y-grano-direccional-651657).
+
+La 657 cambia el cuero liso de A, B y talón por una superficie con luces y sombras pequeñas orientadas al giro, visible también en el pie entero. Conserva la suela más clara y añade tramos de costura irregulares en los dos bordes de A y en B/D. La textura empieza a leerse como desgaste, pero aún queda cosido por definir y en D quedan brillos demasiado redondos. 631 sigue como control tonal, 452 como base y el máster intacto.
 
 ### Anclaje de hilo y desgaste mate 643–650
 

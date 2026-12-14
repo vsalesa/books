@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., 12:30 Madrid session · Thread anchoring and matte wear 643–650 · 19 comparisons since 631, no new image sent; retain 631 as value control.
+**Latest comparison for the SVG:** 14 Dec., 13:00 Madrid session · Stitch rhythm and directional grain 651–657 · 26 comparisons since 631 up to this sheet; 657 is a study, not the master.
+
+### Stitch rhythm and directional grain 651–657
+
+[Comparison](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_RITMO_COSTURA_COTEJO.jpg) · [Microcrops](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_RITMO_COSTURA_MICRORRECORTES.png) · [Red changes against 631](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_RITMO_COSTURA_CAMBIOS.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_ritmo_de_costura.py) · [Review and checklist](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#stitch-rhythm-and-directional-grain-651657).
+
+657 replaces the smooth leather on A, B and the heel with small highlights and shadows that follow the turn, visible at full-foot scale too. It retains a lighter sole and adds uneven seam runs on both edges of A and on B/D. The texture begins to read as wear, but the seams still need definition and D retains overly round highlights. 631 remains the value control, 452 the baseline and the master unchanged.
 
 ### Thread anchoring and matte wear 643–650
 
