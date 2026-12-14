@@ -1,6 +1,6 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
-**Actualizado: 14 de diciembre de 2026, revisión iniciada 06:39 Madrid.** Reducir la línea clara del talón, convertir las marcas de A en planos irregulares y llevar un borde roto a la suela sin repintar el pespunte. Los hilos y las demás correas siguen pendientes.
+**Actualizado: 14 de diciembre de 2026, 07:00 Madrid.** Cambiar de método: mapear antes de pintar la unión visible de D con la plantilla y las dos capas completas de la suela; en A separar desgaste de sombra de forma, sin aumentar la fuerza de las manchas. Mantener el cosido protegido.
 
 | Fuente | Qué entra y por qué | Qué queda fuera y cuándo sería útil |
 | --- | --- | --- |
@@ -105,3 +105,5 @@ Tanda 16:00: [salida de B bajo A](../pruebas/pie/correas/conjunto/recorrido-y-fo
 [14 dic., tanda manual iniciada a las 06:34 Madrid](../pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#masas-tonales-del-cuero-a-584586): La 585 da más volumen a tamaño del pie que la 583, sin mover el contorno. El claro y el oscuro siguen demasiado continuos para leerse como cuero gastado. La 585 queda como candidata de volumen; no sustituye a la 452. Tomar la 585 como control de volumen y romper la banda de luz en dos o tres planos de desgaste, con una sombra de asiento más localizada. El cosido de ambos cantos, las hebras, las demás correas y la suela siguen pendientes.
 
 [14 dic., revisión manual iniciada a las 06:39 Madrid](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md): La 589 rompe parte del brillo en A, separa parcialmente el cuero del talón y quita uniformidad al canto de la suela. A escala del pie aún se leen bandas en el talón y la suela; en A el desgaste no parece cuero natural. Se mantiene la 452; la 585 sigue como control de volumen. Reducir la línea clara del talón, convertir las marcas de A en planos irregulares y llevar un borde roto a la suela sin repintar el pespunte. Los hilos y las demás correas siguen pendientes.
+
+[14 dic., tanda 07:00 Madrid](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#bordes-partidos-en-empeine-talón-y-suela-590592): En la 591 el brillo del empeine se fragmenta, pero las sombras parecen manchas. Atenuar la línea del talón y romper el canto de la suela se nota al ampliar, no en el pie entero. No se integra ninguna variante; 452 sigue como base. Cambiar de método: mapear antes de pintar la unión visible de D con la plantilla y las dos capas completas de la suela; en A separar desgaste de sombra de forma, sin aumentar la fuerza de las manchas. Mantener el cosido protegido.

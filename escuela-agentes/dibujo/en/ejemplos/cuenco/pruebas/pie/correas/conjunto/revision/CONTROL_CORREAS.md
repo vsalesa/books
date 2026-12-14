@@ -1,6 +1,6 @@
 # Sandal · Checklist for all straps
 
-**Overall status: OPEN · 1/30 checks.** Drawing focus: leather and stitching on A without changing its shape; all other areas retain their open items.
+**Overall status: OPEN · 1/30 checks.** Focus: combined readability of A, D and the sole edge. Other open checks remain pending.
 
 [Map of the four pieces](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md) · [Latest trial for A](../../a/ULTIMA_VERSION.md) · [Overall drawing checklist](../../../../../CHECKLIST_REVISION.md).
 
@@ -23,6 +23,8 @@ When shifting focus, update only the checks addressed and leave the others with 
 [Strap A leather tonal masses 584–586](../../a/costuras/revision/REVISION_ACTUAL.md#strap-a-leather-tonal-masses-584586): 585 gives more volume than 583 at foot scale without moving the outline. The light and dark areas are still too continuous to read as worn leather. Keep 585 as a volume candidate; it does not replace 452.
 
 [Instep, heel and sole 587–589](../../../../../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md): 589 breaks up part of the shine on A, partly separates heel leather, and makes the sole edge less uniform. At foot scale the heel and sole still appear banded; the wear on A does not read as natural leather. Retain 452; 585 remains the volume control.
+
+[Interrupted edges on instep, heel and sole 590–592](../../../../../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#interrupted-edges-on-instep-heel-and-sole-590592): In 591 the instep highlight is broken up, but the shadows read as blotches. Reducing the heel line and breaking up the sole edge are noticeable enlarged, not in the full foot. No variant adopted; 452 remains the retained base.
 
 ## B · instep
 

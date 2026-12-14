@@ -1,6 +1,6 @@
 # Bowl · What goes into the session context
 
-**Updated: 14 December 2026, review started 06:39 Madrid.** Reduce the bright heel line, turn the marks on A into irregular surface planes, and break up the sole edge without repainting the topstitching. Thread and the other straps remain pending.
+**Updated: 14 December 2026, 07:00 Madrid.** Change method: before painting, map the visible D–footbed junction and both full sole layers; on A, distinguish wear from form shadow without intensifying the blotches. Keep the stitching protected.
 
 | Source | What enters and why | What stays out and when it would help |
 | --- | --- | --- |
@@ -105,3 +105,5 @@ The 12:00 session verified the foot controls and the F2/F3 contact zone; straps 
 [14 Dec., manual session started at 06:34 Madrid](../pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#strap-a-leather-tonal-masses-584586): 585 gives more volume than 583 at foot scale without moving the outline. The light and dark areas are still too continuous to read as worn leather. Keep 585 as a volume candidate; it does not replace 452. Use 585 as the volume control and break the light band into two or three wear planes with a more localized contact shadow. Stitching on both edges, loose fibers, the other straps and the sole are still pending.
 
 [14 Dec., manual review started at 06:39 Madrid](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md): 589 breaks up part of the shine on A, partly separates heel leather, and makes the sole edge less uniform. At foot scale the heel and sole still appear banded; the wear on A does not read as natural leather. Retain 452; 585 remains the volume control. Reduce the bright heel line, turn the marks on A into irregular surface planes, and break up the sole edge without repainting the topstitching. Thread and the other straps remain pending.
+
+[14 Dec., 07:00 Madrid session](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#interrupted-edges-on-instep-heel-and-sole-590592): In 591 the instep highlight is broken up, but the shadows read as blotches. Reducing the heel line and breaking up the sole edge are noticeable enlarged, not in the full foot. No variant adopted; 452 remains the retained base. Change method: before painting, map the visible D–footbed junction and both full sole layers; on A, distinguish wear from form shadow without intensifying the blotches. Keep the stitching protected.

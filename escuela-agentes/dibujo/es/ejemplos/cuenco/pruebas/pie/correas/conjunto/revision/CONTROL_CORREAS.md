@@ -1,6 +1,6 @@
 # Sandalia · Control de todas las correas
 
-**Estado total: ABIERTO · 1/30 comprobaciones.** Foco de dibujo: cuero y cosido de A sin alterar la forma; las demás zonas conservan sus pendientes.
+**Estado total: ABIERTO · 1/30 comprobaciones.** Foco: lectura conjunta de A, D y canto de la suela. Los otros pendientes siguen abiertos.
 
 [Mapa de las cuatro piezas](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md) · [Última prueba de A](../../a/ULTIMA_VERSION.md) · [Checklist global del dibujo](../../../../../CHECKLIST_REVISION.md).
 
@@ -23,6 +23,8 @@ Al cambiar de foco, actualizar solo las comprobaciones intervenidas y mantener l
 [Masas tonales del cuero A 584–586](../../a/costuras/revision/REVISION_ACTUAL.md#masas-tonales-del-cuero-a-584586): La 585 da más volumen a tamaño del pie que la 583, sin mover el contorno. El claro y el oscuro siguen demasiado continuos para leerse como cuero gastado. La 585 queda como candidata de volumen; no sustituye a la 452.
 
 [Empeine, talón y suela 587–589](../../../../../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md): La 589 rompe parte del brillo en A, separa parcialmente el cuero del talón y quita uniformidad al canto de la suela. A escala del pie aún se leen bandas en el talón y la suela; en A el desgaste no parece cuero natural. Se mantiene la 452; la 585 sigue como control de volumen.
+
+[Bordes partidos en empeine, talón y suela 590–592](../../../../../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#bordes-partidos-en-empeine-talón-y-suela-590592): En la 591 el brillo del empeine se fragmenta, pero las sombras parecen manchas. Atenuar la línea del talón y romper el canto de la suela se nota al ampliar, no en el pie entero. No se integra ninguna variante; 452 sigue como base.
 
 ## B · empeine
 

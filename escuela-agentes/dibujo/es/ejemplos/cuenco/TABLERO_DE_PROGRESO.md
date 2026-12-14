@@ -31,7 +31,11 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., revisión manual iniciada a las 06:39 Madrid · Empeine, talón y suela 587–589 · 3 cotejos nuevos desde el envío de 585.
+**Último cotejo para el SVG:** 14 dic., tanda 07:00 Madrid · Bordes partidos en empeine, talón y suela 590–592 · 3 cotejos nuevos desde el envío de 589.
+
+### Bordes partidos en empeine, talón y suela 590–592
+
+[Bordes partidos en empeine, talón y suela 590–592](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_BORDES_MATERIAL_COTEJO.jpg) · [Vista separada: cambios en rojo frente a 589](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_BORDES_MATERIAL_CAMBIOS.png) · [Microrrecortes](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_BORDES_MATERIAL_MICRORRECORTES.png) · [590–592](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#bordes-partidos-en-empeine-talón-y-suela-590592). En la 591 el brillo del empeine se fragmenta, pero las sombras parecen manchas. Atenuar la línea del talón y romper el canto de la suela se nota al ampliar, no en el pie entero. No se integra ninguna variante; 452 sigue como base.
 
 ### Empeine, talón y suela 587–589
 

@@ -31,7 +31,11 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., manual review started at 06:39 Madrid · Instep, heel and sole 587–589 · 3 new comparisons since sharing 585.
+**Latest comparison for the SVG:** 14 Dec., 07:00 Madrid session · Interrupted edges on instep, heel and sole 590–592 · 3 new comparisons since sharing 589.
+
+### Interrupted edges on instep, heel and sole 590–592
+
+[Interrupted edges on instep, heel and sole 590–592](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_BORDES_MATERIAL_COTEJO.jpg) · [Separate view: changes in red against 589](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_BORDES_MATERIAL_CAMBIOS.png) · [Microcrops](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_BORDES_MATERIAL_MICRORRECORTES.png) · [590–592](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#interrupted-edges-on-instep-heel-and-sole-590592). In 591 the instep highlight is broken up, but the shadows read as blotches. Reducing the heel line and breaking up the sole edge are noticeable enlarged, not in the full foot. No variant adopted; 452 remains the retained base.
 
 ### Instep, heel and sole 587–589
 
