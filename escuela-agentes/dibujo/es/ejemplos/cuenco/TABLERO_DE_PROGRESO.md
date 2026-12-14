@@ -31,7 +31,11 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda 04:30 Madrid · Plano de cuero bajo el cosido A 569–571 · 78 cotejos nuevos desde el envío 491–493.
+**Último cotejo para el SVG:** 14 dic., tanda 05:00 Madrid · Plano de la uña F1 572–574 · 81 cotejos nuevos desde el envío 491–493.
+
+### Plano de la uña F1 572–574
+
+[Plano de la uña F1 572–574](../../../common/ejemplos/cuenco/pruebas/pie/dedos/f1/una/imagenes/PIE_F1_PLANO_UNA_COTEJO.jpg) · [572–574](pruebas/pie/dedos/f1/revision/PLAN_MICRO_DEDO_GORDO.md#plano-de-la-uña-f1-572574). La uña de F1 se distingue algo mejor en el recorte, sobre todo con el borde corto, pero en el pie entero aún se confunde con un claro de la piel. No se incorpora ninguna variante; se conserva 452.
 
 ### Plano de cuero bajo el cosido A 569–571
 

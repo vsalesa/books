@@ -1,6 +1,6 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
-**Actualizado: 14 de diciembre de 2026, 04:30 Madrid.** Se rota al dedo gordo F1: distinguir el plano de la uña de la luz de la piel, conservando el contorno y sin añadir grano hasta comprobar el volumen.
+**Actualizado: 14 de diciembre de 2026, 05:00 Madrid.** Próxima hipótesis: reconstruir un solo borde lateral de la uña de F1, manteniendo la silueta y controlando antes el claro central.
 
 | Fuente | Qué entra y por qué | Qué queda fuera y cuándo sería útil |
 | --- | --- | --- |
@@ -91,3 +91,6 @@ Tanda 16:00: [salida de B bajo A](../pruebas/pie/correas/conjunto/recorrido-y-fo
 
 
 04:30 Madrid: [Plano de cuero bajo el cosido A 569–571](../pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#plano-de-cuero-bajo-el-cosido-a-569571). Paquete FTS5 fijado; original, control, recorte, 50 % y pie comprobados. El claro del cuero junto al cosido se distingue al ampliar, pero en el pie entero parece un ribete liso añadido. No se incorpora ninguna variante; se conserva 452. Se rota al dedo gordo F1: distinguir el plano de la uña de la luz de la piel, conservando el contorno y sin añadir grano hasta comprobar el volumen.
+
+
+05:00 Madrid: [Plano de la uña F1 572–574](../pruebas/pie/dedos/f1/revision/PLAN_MICRO_DEDO_GORDO.md#plano-de-la-uña-f1-572574). FTS5 al SHA fijado recuperó el plan de F1; se compararon original, control, recorte, 50 % y pie. La uña de F1 se distingue algo mejor en el recorte, sobre todo con el borde corto, pero en el pie entero aún se confunde con un claro de la piel. No se incorpora ninguna variante; se conserva 452. Próxima hipótesis: reconstruir un solo borde lateral de la uña de F1, manteniendo la silueta y controlando antes el claro central.

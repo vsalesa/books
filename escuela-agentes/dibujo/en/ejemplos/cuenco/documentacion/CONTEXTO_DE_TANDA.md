@@ -1,6 +1,6 @@
 # Bowl · What goes into the session context
 
-**Updated: 14 December 2026, 04:30 Madrid.** Rotate to the big toe F1: distinguish the nail plane from skin highlights, keeping the outline fixed and withholding grain until volume is verified.
+**Updated: 14 December 2026, 05:00 Madrid.** Next hypothesis: rebuild just one lateral edge of F1’s nail, keeping the outline fixed and controlling the central highlight first.
 
 | Source | What enters and why | What stays out and when it would help |
 | --- | --- | --- |
@@ -91,3 +91,6 @@ The 12:00 session verified the foot controls and the F2/F3 contact zone; straps 
 
 
 04:30 Madrid: [Leather plane beneath strap A stitching 569–571](../pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#leather-plane-beneath-strap-a-stitching-569571). Pinned FTS5 packet; reference, control, crop, 50% overlay and full foot checked. The leather highlight beside the stitching is visible in the crop, but looks like smooth added piping in the full foot. No variant adopted; retain 452. Rotate to the big toe F1: distinguish the nail plane from skin highlights, keeping the outline fixed and withholding grain until volume is verified.
+
+
+05:00 Madrid: [F1 nail plate 572–574](../pruebas/pie/dedos/f1/revision/PLAN_MICRO_DEDO_GORDO.md#f1-nail-plate-572574). Pinned FTS5 recovered the F1 plan; reference, control, crop, 50% overlay and full foot were compared. F1’s nail is a little clearer in the crop, particularly with the short edge, but still merges with a skin highlight in the full foot. No variant adopted; retain 452. Next hypothesis: rebuild just one lateral edge of F1’s nail, keeping the outline fixed and controlling the central highlight first.

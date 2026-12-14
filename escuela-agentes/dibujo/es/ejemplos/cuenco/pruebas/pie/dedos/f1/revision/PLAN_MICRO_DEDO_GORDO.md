@@ -50,3 +50,21 @@ Rúbrica v2: M1c (0,80 nominal), distribución; M1d (0,80), papel frente a pigme
 Preparar el grupo pie-correas en un directorio externo vacío, fijando a0f888ee2c183fb78094975dc9b594f83f3bf051.
 
     python /path/to/estudio_f1_grafito_direccion.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
+
+## Plano de la uña F1 572–574
+
+**14 dic., tanda 05:00 Madrid.** La uña de F1 se distingue algo mejor en el recorte, sobre todo con el borde corto, pero en el pie entero aún se confunde con un claro de la piel. No se incorpora ninguna variante; se conserva 452.
+
+[Plano de la uña F1 572–574](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/f1/una/imagenes/PIE_F1_PLANO_UNA_COTEJO.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/f1/una/scripts/estudio_f1_plano_una.py).
+
+- [x] **Verificado:** cambian 197, 210 y 202 píxeles dentro de la máscara. El perfil del dedo, el vecino, la suela y las correas quedan intactos.
+- [ ] **572, descartado:** el claro del plano se parece a un brillo de piel.
+- [ ] **573, descartado:** el borde libre corto se distingue al ampliar, pero se pierde al reducir.
+- [ ] **574, descartado:** el lateral ayuda en recorte, pero el centro sigue pareciendo un óvalo luminoso.
+- [ ] **Pendiente:** probar el límite de la uña hacia el dedo vecino y perder el borde opuesto dentro de la piel, manteniendo el claro central más bajo.
+
+Rúbrica v2: L2g (0,45 nominal), caras coherentes del microrelieve; L5c (0,59), borde firme, suave o perdido. Sin doble penalización, cálculo de pesos efectivos ni cambios de nota o máster.
+
+Preparar el grupo pie-correas en un directorio externo vacío, fijando `3a3b80f83f3128a94666d427d4bff7ee45613166`.
+
+    python /path/to/estudio_f1_plano_una.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png

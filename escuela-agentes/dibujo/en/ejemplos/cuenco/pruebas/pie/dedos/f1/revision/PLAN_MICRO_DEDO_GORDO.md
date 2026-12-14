@@ -50,3 +50,21 @@ Rubric v2: M1c (0.80 nominal), distribution; M1d (0.80), paper versus pigment; L
 Prepare the pie-correas group in an empty external directory, pinned to a0f888ee2c183fb78094975dc9b594f83f3bf051.
 
     python /path/to/estudio_f1_grafito_direccion.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
+
+## F1 nail plate 572–574
+
+**14 Dec., 05:00 Madrid session.** F1’s nail is a little clearer in the crop, particularly with the short edge, but still merges with a skin highlight in the full foot. No variant adopted; retain 452.
+
+[F1 nail plate 572–574](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/f1/una/imagenes/PIE_F1_PLANO_UNA_COTEJO.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/f1/una/scripts/estudio_f1_plano_una.py).
+
+- [x] **Verified:** 197, 210 and 202 pixels changed within the mask. Toe outline, neighbor, sole and straps remain untouched.
+- [ ] **572, rejected:** the plate highlight still reads as skin shine.
+- [ ] **573, rejected:** the short free edge is visible in the crop but disappears when reduced.
+- [ ] **574, rejected:** the flank helps in the crop, but the center still reads as a bright oval.
+- [ ] **Pending:** test the nail boundary toward the neighboring toe and let the opposite edge merge into skin, keeping the central highlight lower.
+
+Rubric v2: L2g (0.45 nominal), coherent micro-relief planes; L5c (0.59), firm, soft or lost edge. No double penalty, effective weight calculation or changes to scores or master.
+
+Prepare the pie-correas group in an empty external directory, pinning `3a3b80f83f3128a94666d427d4bff7ee45613166`.
+
+    python /path/to/estudio_f1_plano_una.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png

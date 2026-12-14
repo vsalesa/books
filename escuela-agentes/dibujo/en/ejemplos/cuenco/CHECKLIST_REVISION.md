@@ -5,7 +5,7 @@
 Tick a box only when it scores 4/4, has verified status and has evidence. A trial, provisional selection, 3/4 or missing score does not close a check.
 This list is generated from the [progress board](TABLERO_DE_PROGRESO.md#latest-development-of-the-drawing); do not edit it separately.
 
-**Latest review:** 14 Dec., 04:30 Madrid session · Leather plane beneath strap A stitching 569–571 · 78 new comparisons since sharing 491–493.
+**Latest review:** 14 Dec., 05:00 Madrid session · F1 nail plate 572–574 · 81 new comparisons since sharing 491–493.
 
 ## Bowl
 
