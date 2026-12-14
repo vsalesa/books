@@ -165,3 +165,21 @@ Rúbrica v2: P5a (0,40 nominal), anclaje real; L3e (0,55), crecimiento de la pen
 Preparar el grupo pie-correas en un directorio externo vacío, fijando `76f1e54e37b515df3ef8e6e2f845b398d1845bd1`.
 
     python /path/to/estudio_f3_penumbra.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
+
+## Plano receptor entre F3 y F2 551–553
+
+**14 dic., tanda 01:30 Madrid.** El claro abre un intervalo al ampliar, pero se lee como un halo liso, no como una superficie que recibe el peso de los dedos. Ninguna variante mejora el pie entero; se conserva 452.
+
+[Plano receptor entre F3 y F2 551–553](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/f3/apoyo/imagenes/PIE_F3_PLANO_RECEPTOR_COTEJO.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/f3/apoyo/scripts/estudio_f3_plano_receptor.py).
+
+- [x] **Verificado:** cambian 430, 586 y 573 píxeles dentro del plano delimitado; los dedos, las correas y el canto cosido quedan intactos.
+- [ ] **551, descartado:** el claro localizado se pierde a escala del pie.
+- [ ] **552, descartado:** el rebote oblicuo aclara más superficie, pero aplana el apoyo.
+- [ ] **553, descartado:** el contacto más oscuro conserva una banda blanda, sin separar F3 de F2.
+- [ ] **Pendiente:** F3 queda abierto tras las dos últimas hipótesis; no compensar con más contraste.
+
+Rúbrica v2: P5a (0,40 nominal), anclaje real; L2f (0,51), amplitud y valor del rebote. Sin pesos efectivos calculados ni doble penalización por el mismo fallo. Resultado del cotejo visual, sin cambio de nota ni máster.
+
+Preparar el grupo pie-correas en un directorio externo vacío, fijando `9e0c46c03df053d314b14a25151c4215292a1023`.
+
+    python /path/to/estudio_f3_plano_receptor.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png

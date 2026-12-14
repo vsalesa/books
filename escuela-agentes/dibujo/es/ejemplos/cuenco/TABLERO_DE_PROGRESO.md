@@ -31,7 +31,11 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda 01:00 Madrid · Penumbra bajo F3 548–550 · 57 cotejos nuevos desde el envío 491–493.
+**Último cotejo para el SVG:** 14 dic., tanda 01:30 Madrid · Plano receptor entre F3 y F2 551–553 · 60 cotejos nuevos desde el envío 491–493.
+
+### Plano receptor entre F3 y F2 551–553
+
+[Plano receptor entre F3 y F2 551–553](../../../common/ejemplos/cuenco/pruebas/pie/dedos/f3/apoyo/imagenes/PIE_F3_PLANO_RECEPTOR_COTEJO.jpg) · [551–553](pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#plano-receptor-entre-f3-y-f2-551553). El claro abre un intervalo al ampliar, pero se lee como un halo liso, no como una superficie que recibe el peso de los dedos. Ninguna variante mejora el pie entero; se conserva 452.
 
 ### Penumbra bajo F3 548–550
 

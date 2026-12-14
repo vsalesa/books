@@ -1,6 +1,6 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
-**Actualizado: 14 de diciembre de 2026, 01:00 Madrid.** F3 abierto; conservar 452 y revisar el plano receptor entre los puntos de apoyo sin oscurecer toda la franja. Correas, uñas y perfil fijos.
+**Actualizado: 14 de diciembre de 2026, 01:30 Madrid.** Se rota al asiento de B junto a la suela: distinguir el plano de cuero que sigue visible de la sombra de contacto, sin tocar A ni C.
 
 | Fuente | Qué entra y por qué | Qué queda fuera y cuándo sería útil |
 | --- | --- | --- |
@@ -70,3 +70,6 @@ Tanda 16:00: [salida de B bajo A](../pruebas/pie/correas/conjunto/recorrido-y-fo
 
 
 01:00 Madrid: [Penumbra bajo F3 548–550](../pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#penumbra-bajo-f3-548550). FTS5 al SHA fijado localizó el plan; se verificaron original, control, recorte, 50 %, pie y escena. La penumbra se distingue al ampliar, pero se funde con la franja continua que ya hay bajo los dedos. No mejora el apoyo de F3 en el pie entero. Se conserva 452.
+
+
+01:30 Madrid: [Plano receptor entre F3 y F2 551–553](../pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#plano-receptor-entre-f3-y-f2-551553). FTS5 al SHA fijado localizó el plan; se verificaron original, control, recorte, 50 %, pie y escena. El claro abre un intervalo al ampliar, pero se lee como un halo liso, no como una superficie que recibe el peso de los dedos. Ninguna variante mejora el pie entero; se conserva 452. Se rota al asiento de B junto a la suela: distinguir el plano de cuero que sigue visible de la sombra de contacto, sin tocar A ni C.

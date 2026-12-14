@@ -1,6 +1,6 @@
 # Bowl · What goes into the session context
 
-**Updated: 14 December 2026, 01:00 Madrid.** F3 remains open; keep 452 and review the receiving plane between contact points without darkening the whole band. Straps, nails and outline held fixed.
+**Updated: 14 December 2026, 01:30 Madrid.** Rotate to B where it meets the sole: distinguish the remaining visible leather plane from the contact shadow without changing A or C.
 
 | Source | What enters and why | What stays out and when it would help |
 | --- | --- | --- |
@@ -70,3 +70,6 @@ The 12:00 session verified the foot controls and the F2/F3 contact zone; straps 
 
 
 01:00 Madrid: [Penumbra beneath F3 548–550](../pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#penumbra-beneath-f3-548550). Pinned FTS5 located the plan; reference, control, crop, 50% overlay, full foot and scene were checked. The penumbra is visible in the crop but merges with the continuous band already beneath the toes. F3 does not read as better grounded in the full foot. Keep 452.
+
+
+01:30 Madrid: [Receiving plane between F3 and F2 551–553](../pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#receiving-plane-between-f3-and-f2-551553). Pinned FTS5 located the plan; reference, control, crop, 50% overlay, full foot and scene were checked. The highlight opens a gap in the crop, but reads as a smooth halo rather than a surface that supports the toes. No variant improves the full foot; retain 452. Rotate to B where it meets the sole: distinguish the remaining visible leather plane from the contact shadow without changing A or C.

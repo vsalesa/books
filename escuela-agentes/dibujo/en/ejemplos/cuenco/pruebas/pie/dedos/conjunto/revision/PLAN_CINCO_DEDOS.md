@@ -165,3 +165,21 @@ Rubric v2: P5a (0.40 nominal), actual contact anchor; L3e (0.55), penumbra growt
 Prepare the pie-correas group in an empty external directory, pinning `76f1e54e37b515df3ef8e6e2f845b398d1845bd1`.
 
     python /path/to/estudio_f3_penumbra.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
+
+## Receiving plane between F3 and F2 551–553
+
+**14 Dec., 01:30 Madrid session.** The highlight opens a gap in the crop, but reads as a smooth halo rather than a surface that supports the toes. No variant improves the full foot; retain 452.
+
+[Receiving plane between F3 and F2 551–553](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/f3/apoyo/imagenes/PIE_F3_PLANO_RECEPTOR_COTEJO.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/f3/apoyo/scripts/estudio_f3_plano_receptor.py).
+
+- [x] **Verified:** 430, 586 and 573 pixels changed within the masked surface; toes, straps and stitched rim are untouched.
+- [ ] **551, rejected:** the local highlight disappears at full-foot scale.
+- [ ] **552, rejected:** the oblique bounce brightens more of the surface, but flattens the contact.
+- [ ] **553, rejected:** the darker contact leaves a soft band without separating F3 from F2.
+- [ ] **Pending:** F3 remains open after the last two hypotheses; do not compensate with more contrast.
+
+Rubric v2: P5a (0.40 nominal), actual contact anchor; L2f (0.51), bounce extent and value. No effective weights calculated or double penalty for the same defect. Visual comparison result, with no change to scores or master.
+
+Prepare the pie-correas group in an empty external directory, pinning `9e0c46c03df053d314b14a25151c4215292a1023`.
+
+    python /path/to/estudio_f3_plano_receptor.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
