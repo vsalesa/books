@@ -5,7 +5,7 @@
 Tick a box only when it scores 4/4, has verified status and has evidence. A trial, provisional selection, 3/4 or missing score does not close a check.
 This list is generated from the [progress board](TABLERO_DE_PROGRESO.md#latest-development-of-the-drawing); do not edit it separately.
 
-**Latest review:** 14 Dec., live review from 10:27 Madrid · Cane-like sole, worn leather and crossed stitches 611–613 · Comparison for this delivery: 612; new count starts there.
+**Latest review:** 14 Dec., 11:00 Madrid session · Short fibre bundles and stitch anchors 614–616 · 3 new comparisons since sharing 612.
 
 ## Bowl
 

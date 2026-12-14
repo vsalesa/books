@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., revisión en directo desde las 10:27 Madrid · Suela de fibra, cuero gastado y puntadas cruzadas 611–613 · Referencia de esta entrega: 612; recuento nuevo a partir de ella.
+**Último cotejo para el SVG:** 14 dic., tanda 11:00 Madrid · Haces cortos y anclaje de las puntadas 614–616 · 3 cotejos nuevos desde el envío de 612.
+
+### Haces cortos y anclaje de las puntadas 614–616
+
+[Cotejo a escala de pie y 50 %](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_HACES_PUNTADAS_COTEJO.jpg) · [Microrrecortes](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_HACES_PUNTADAS_MICRORRECORTES.png) · [Cambios en rojo frente a 612](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_HACES_PUNTADAS_CAMBIOS.png) · [Script reproducible](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_conjunto_haces_y_puntadas.py) · [Revisión con estados](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#haces-cortos-y-anclaje-de-las-puntadas-614616).
+
+En 615 desaparecen las vetas largas de 612: se ven haces cortos incluso en el pie entero, pero sus extremos oscuros parecen muescas demasiado grandes. Las puntadas de A tienen anclajes más definidos al ampliar y siguen sin leerse como hilo a tamaño final. Se conserva 452. En la suela reducir contraste y tamaño de los extremos, agrupar varios haces bajo un mismo plano y recuperar el canto superior sin tocar el pespunte. En A dejar algunos cruces parcialmente tapados por el cuero y variar su luz, no oscurecer todos los anclajes. Talón y B siguen pendientes.
 
 ### Suela de fibra, cuero gastado y puntadas cruzadas 611–613
 

@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., live review from 10:27 Madrid · Cane-like sole, worn leather and crossed stitches 611–613 · Comparison for this delivery: 612; new count starts there.
+**Latest comparison for the SVG:** 14 Dec., 11:00 Madrid session · Short fibre bundles and stitch anchors 614–616 · 3 new comparisons since sharing 612.
+
+### Short fibre bundles and stitch anchors 614–616
+
+[Full-foot and 50% comparison](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_HACES_PUNTADAS_COTEJO.jpg) · [Microcrops](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_HACES_PUNTADAS_MICRORRECORTES.png) · [Changes in red against 612](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_HACES_PUNTADAS_CAMBIOS.png) · [Reproducible script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_conjunto_haces_y_puntadas.py) · [Review with statuses](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#short-fibre-bundles-and-stitch-anchors-614616).
+
+In 615, 612’s continuous streaks are gone: short bundles show at whole-foot size, but their dark ends read as oversized notches. A’s stitch anchors are clearer on enlargement and still do not read as thread at final size. 452 is retained. On the sole, reduce endpoint contrast and size, group several bundles under a common plane and restore the top ledge without touching the stitching. On A, partly hide some crossings behind the leather and vary their light instead of darkening all anchors. Heel and B remain open.
 
 ### Cane-like sole, worn leather and crossed stitches 611–613
 

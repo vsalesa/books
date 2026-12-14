@@ -175,3 +175,22 @@ Rubric v2: A, L2d (0.67 nominal), M3b and M2d (0.80 each); fibre, M1b and M2b (0
 Prepare `pie-correas` in an empty external directory (`a960adbba9aff7ac33a3fa40d9bb31a4d913017a`).
 
     python /path/to/estudio_conjunto_cana_cuero_y_costura.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png /path/to/estudio_a_cara_y_anclaje.py /path/to/estudio_a_masas_tonales.py /path/to/estudio_conjunto_cuero_suela.py /path/to/estudio_conjunto_bordes_material.py /path/to/estudio_conjunto_planos_de_contacto.py
+
+## Short fibre bundles and stitch anchors 614–616
+
+**14 Dec., 11:00 Madrid session.** In 615, 612’s continuous streaks are gone: short bundles show at whole-foot size, but their dark ends read as oversized notches. A’s stitch anchors are clearer on enlargement and still do not read as thread at final size. 452 is retained.
+
+[Full-foot and 50% comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_HACES_PUNTADAS_COTEJO.jpg) · [Microcrops](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_HACES_PUNTADAS_MICRORRECORTES.png) · [Changes in red against 612](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_HACES_PUNTADAS_CAMBIOS.png) · [Reproducible script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_conjunto_haces_y_puntadas.py).
+
+- [x] **Technical checks:** in 615 versus 612, 393 pixels change on A’s two stitched edges and 1,345 on the sole. A’s face, heel, other straps, skin and sole stitching remain untouched. Crop, 50% overlay and full foot checked; red marks changes, not improvements.
+- [ ] **614 · Bundles with low-contrast stitches:** removes the single long grain on the front, but breaks stand out more than cane-like fibres.
+- [ ] **615 · Anchors and crossings:** entry points begin to show in the crop, not in the whole foot. Bundles look cut into the wall rather than compressed together.
+- [ ] **616 · Stronger endpoints and darker sole:** loses fibre detail at reduced size and moves further from the requested lighter value. No study is integrated.
+
+Rubric v2: A, M2c and M2d (0.80 nominal each); sole, M1b and M2b (0.80 each). Repository checks and reference verified directly. No QMD, effective weighting or duplicate penalty, score and master unchanged.
+
+**Next:** On the sole, reduce endpoint contrast and size, group several bundles under a common plane and restore the top ledge without touching the stitching. On A, partly hide some crossings behind the leather and vary their light instead of darkening all anchors. Heel and B remain open.
+
+Prepare `pie-correas` in an empty external directory (`82d6ba8d33c399d9a7a2d035c3dd6d3b36d105d3`).
+
+    python /path/to/estudio_conjunto_haces_y_puntadas.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png /path/to/estudio_a_cara_y_anclaje.py /path/to/estudio_a_masas_tonales.py /path/to/estudio_conjunto_cuero_suela.py /path/to/estudio_conjunto_bordes_material.py /path/to/estudio_conjunto_planos_de_contacto.py /path/to/estudio_conjunto_cana_cuero_y_costura.py

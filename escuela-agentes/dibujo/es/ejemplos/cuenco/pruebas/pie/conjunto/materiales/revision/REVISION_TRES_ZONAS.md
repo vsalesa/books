@@ -175,3 +175,22 @@ Rúbrica v2: A, L2d (0,67 nominal), M3b y M2d (0,80 cada uno); fibra, M1b y M2b 
 Preparar `pie-correas` en directorio externo vacío (`a960adbba9aff7ac33a3fa40d9bb31a4d913017a`).
 
     python /path/to/estudio_conjunto_cana_cuero_y_costura.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png /path/to/estudio_a_cara_y_anclaje.py /path/to/estudio_a_masas_tonales.py /path/to/estudio_conjunto_cuero_suela.py /path/to/estudio_conjunto_bordes_material.py /path/to/estudio_conjunto_planos_de_contacto.py
+
+## Haces cortos y anclaje de las puntadas 614–616
+
+**14 dic., tanda 11:00 Madrid.** En 615 desaparecen las vetas largas de 612: se ven haces cortos incluso en el pie entero, pero sus extremos oscuros parecen muescas demasiado grandes. Las puntadas de A tienen anclajes más definidos al ampliar y siguen sin leerse como hilo a tamaño final. Se conserva 452.
+
+[Cotejo a escala de pie y 50 %](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_HACES_PUNTADAS_COTEJO.jpg) · [Microrrecortes](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_HACES_PUNTADAS_MICRORRECORTES.png) · [Cambios en rojo frente a 612](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_HACES_PUNTADAS_CAMBIOS.png) · [Script reproducible](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_conjunto_haces_y_puntadas.py).
+
+- [x] **Controles técnicos:** en 615 cambian 393 píxeles de los dos cantos cosidos de A y 1.345 de la suela frente a 612. Cara de A, talón, las demás cintas, piel y pespunte de suela intactos. Se revisó recorte, 50 % y pie entero; rojo significa cambio, no acierto.
+- [ ] **614 · Haces con puntadas poco contrastadas:** el frente pierde la veta única, pero los quiebros destacan más que las fibras de caña.
+- [ ] **615 · Anclajes y cruces:** las entradas empiezan a verse en el recorte, no se distinguen en el conjunto. Los haces parecen tallados en el canto en vez de comprimidos en él.
+- [ ] **616 · Extremos más marcados y suela más oscura:** pierde detalle de fibra al reducir y vuelve a alejarse del valor claro solicitado. Ninguna prueba se integra.
+
+Rúbrica v2: A, M2c y M2d (0,80 nominal cada uno); suela, M1b y M2b (0,80 cada uno). Controles del repositorio y referencia verificados directamente. Sin QMD, pesos efectivos ni doble penalización, nota y máster sin cambios.
+
+**Siguiente:** En la suela reducir contraste y tamaño de los extremos, agrupar varios haces bajo un mismo plano y recuperar el canto superior sin tocar el pespunte. En A dejar algunos cruces parcialmente tapados por el cuero y variar su luz, no oscurecer todos los anclajes. Talón y B siguen pendientes.
+
+Preparar `pie-correas` en directorio externo vacío (`82d6ba8d33c399d9a7a2d035c3dd6d3b36d105d3`).
+
+    python /path/to/estudio_conjunto_haces_y_puntadas.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png /path/to/estudio_a_cara_y_anclaje.py /path/to/estudio_a_masas_tonales.py /path/to/estudio_conjunto_cuero_suela.py /path/to/estudio_conjunto_bordes_material.py /path/to/estudio_conjunto_planos_de_contacto.py /path/to/estudio_conjunto_cana_cuero_y_costura.py
