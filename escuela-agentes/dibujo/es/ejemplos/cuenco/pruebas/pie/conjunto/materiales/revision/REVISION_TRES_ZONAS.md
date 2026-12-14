@@ -557,3 +557,24 @@ Reproducir en un directorio temporal con las entradas de 631, los seis scripts p
 ```bash
 python estudio_sandalia_giro_cuero_bd.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py original.png
 ```
+
+
+## Desgaste mate y puntadas cortas en B y D 737–744
+
+**14 dic., tanda 19:30 Madrid.** La 744 rompe tramos de brillo y ancla puntadas en B y D, pero al reducir todavía parecen arañazos. Se conserva 690, con 736 como control de volumen. Sin cambios en suela, nota ni máster.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_DESGASTE_Y_COSTURA_BD_COTEJO.jpg) · [Microrrecortes](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_DESGASTE_Y_COSTURA_BD_MICRORRECORTES.png) · [Rojo frente a 736](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_DESGASTE_Y_COSTURA_BD_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_desgaste_y_costura_bd.py).
+
+- [x] Observación en el original alineado: el desgaste cruza la cara iluminada; el hilo es más fino y termina en agujeros junto a la unión. Se pintaron ambas señales por separado.
+- [x] Ocho pruebas inspeccionadas frente al original nativo y a 736, incluida superposición al 50 %. 744 cambia 1.843 píxeles respecto a 736. Medianas (0–255): plataforma 171, canto 182, A 165, B 164, D 157. Solo se intervino B y D.
+- [ ] 737–740: aislar desgaste mate por cincha y probar puntadas cortas sin desgaste.
+- [ ] 741–744: combinar desgaste e hilo, y probar marcas direccionales más largas con sombra propia y espaciado desigual. Perforaciones y desgaste no se distinguen bien a tamaño de pie.
+- [ ] Siguiente: medir el ancho y la posición del cosido respecto al giro del cuero en el original nativo. Si las dos señales no caben bien, ensayar en otra cincha en lugar de subir el contraste.
+
+Rúbrica v2: L2g (0,45 nominal), M2d (0,80) y M3b (0,80). Sin doble penalización ni cambio de nota; pesos efectivos no calculados. FTS5 fijado al commit inicial.
+
+Reproducir en un directorio temporal con las entradas de 631, los siete scripts previos en la misma carpeta y original.png del manifiesto pie-correas:
+
+```bash
+python estudio_sandalia_desgaste_y_costura_bd.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_giro_cuero_bd.py original.png
+```

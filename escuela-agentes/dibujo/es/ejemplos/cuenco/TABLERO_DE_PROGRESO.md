@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda 19:00 Madrid · Giro y asiento de las cinchas B y D 729–736 · 46 cotejos desde la lámina 690; sin nuevo envío.
+**Último cotejo para el SVG:** 14 dic., tanda 19:30 Madrid · Desgaste mate y puntadas cortas en B y D 737–744 · 54 cotejos desde la lámina 690; sin nuevo envío.
+
+### Desgaste mate y puntadas cortas en B y D 737–744
+
+[Cotejo](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_DESGASTE_Y_COSTURA_BD_COTEJO.jpg) · [Microrrecortes](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_DESGASTE_Y_COSTURA_BD_MICRORRECORTES.png) · [Rojo frente a 736](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_DESGASTE_Y_COSTURA_BD_CAMBIOS.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_desgaste_y_costura_bd.py) · [Revisión y reproducción](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#desgaste-mate-y-puntadas-cortas-en-b-y-d-737744).
+
+La 744 rompe tramos de brillo y ancla puntadas en B y D, pero al reducir todavía parecen arañazos. Se conserva 690, con 736 como control de volumen. Sin cambios en suela, nota ni máster. Siguiente: medir el ancho y la posición del cosido respecto al giro del cuero en el original nativo. Si las dos señales no caben bien, ensayar en otra cincha en lugar de subir el contraste.
 
 ### Giro y asiento de las cinchas B y D 729–736
 

@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., 19:00 Madrid session · Turn and seat of straps B and D 729–736 · 46 comparisons since image 690; no new image sent.
+**Latest comparison for the SVG:** 14 Dec., 19:30 Madrid session · Matte wear and short stitches on B and D 737–744 · 54 comparisons since image 690; no new image sent.
+
+### Matte wear and short stitches on B and D 737–744
+
+[Comparison](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_DESGASTE_Y_COSTURA_BD_COTEJO.jpg) · [Microcrops](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_DESGASTE_Y_COSTURA_BD_MICRORRECORTES.png) · [Red vs. 736](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_DESGASTE_Y_COSTURA_BD_CAMBIOS.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_desgaste_y_costura_bd.py) · [Review and replay](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#matte-wear-and-short-stitches-on-b-and-d-737744).
+
+744 interrupts some glossy sections and gives the threads near B and D endpoints, but they still look like scratches when reduced. Keep 690; 736 remains the lighting control. No change to sole, scores or master. Next: diagnose the width and position of the seam against the leather turn at native scale before any further stitching. If the geometry does not support a clear stitch, test on another strap rather than increasing contrast.
 
 ### Turn and seat of straps B and D 729–736
 

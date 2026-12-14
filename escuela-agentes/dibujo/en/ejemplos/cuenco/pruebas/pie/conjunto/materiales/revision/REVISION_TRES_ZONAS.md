@@ -557,3 +557,24 @@ Replay in a temporary directory with the 631 inputs, six prior scripts in the sa
 ```bash
 python estudio_sandalia_giro_cuero_bd.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py original.png
 ```
+
+
+## Matte wear and short stitches on B and D 737–744
+
+**14 Dec., 19:30 Madrid session.** 744 interrupts some glossy sections and gives the threads near B and D endpoints, but they still look like scratches when reduced. Keep 690; 736 remains the lighting control. No change to sole, scores or master.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_DESGASTE_Y_COSTURA_BD_COTEJO.jpg) · [Microcrops](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_DESGASTE_Y_COSTURA_BD_MICRORRECORTES.png) · [Red vs. 736](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_DESGASTE_Y_COSTURA_BD_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_desgaste_y_costura_bd.py).
+
+- [x] Observed in the registered original: leather wear crosses the lit face, while thread is narrower and ends in holes along the seam. The two signals were rendered separately.
+- [x] Inspected eight trials against native reference and 736, including the 50% overlay. 744 changes 1,843 pixels from 736. Median values (0–255): shelf 171, wall 182, A 165, B 164, D 157. The intervention is limited to B and D.
+- [ ] 737–740: isolate matte wear on each strap and test short stitches without wear.
+- [ ] 741–744: combine wear and thread, then test longer directional marks with their own dark faces and varied spacing. Punctures and wear do not separate reliably at full-foot size.
+- [ ] Next: diagnose the width and position of the seam against the leather turn at native scale before any further stitching. If the geometry does not support a clear stitch, test on another strap rather than increasing contrast.
+
+Rubric v2: L2g (0.45 nominal), M2d (0.80) and M3b (0.80). No double penalty or score change; effective weights not calculated. FTS5 pinned to the starting commit.
+
+Replay in a temporary directory with the 631 inputs, seven prior scripts in the same folder and original.png from the pie-correas manifest:
+
+```bash
+python estudio_sandalia_desgaste_y_costura_bd.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_giro_cuero_bd.py original.png
+```
