@@ -1,12 +1,12 @@
 # Strap A · Latest study version
 
-**14 Dec., 09:00 Madrid session.** **602–604.** In 603 the thread reads as a span between anchors on enlargement, but disappears at whole-foot size. The overlap avoids the earlier dark wedge, although a bright line remains between the straps. No variant replaces 452.
+**14 Dec., 09:30 Madrid session.** **605–607.** For the first time on these two faces the finish change is clear at reduced size, but A looks like a dark patch and B looks speckled. The reference spreads wear through the turn and leaves quieter areas. No variant replaces 452.
 
-[![Thread bridges and overlap anchors 602–604](../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_PUENTES_CRUCE_COTEJO.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_PUENTES_CRUCE_COTEJO.jpg)
+[![Wear in the visible faces of A and B 605–607](../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_DESGASTE_CARAS_COTEJO.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_DESGASTE_CARAS_COTEJO.jpg)
 
-[Full-foot and 50% comparison](../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_PUENTES_CRUCE_COTEJO.jpg) · [Microcrops](../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_PUENTES_CRUCE_MICRORRECORTES.png) · [Changes in red against 589](../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_PUENTES_CRUCE_CAMBIOS.png) · [Reproducible script](../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_conjunto_puentes_y_cruce.py) · [Review with statuses](../../../../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#thread-bridges-and-overlap-anchors-602604).
+[Full-foot and 50% comparison](../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_DESGASTE_CARAS_COTEJO.jpg) · [Microcrops](../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_DESGASTE_CARAS_MICRORRECORTES.png) · [Changes in red against 589](../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_DESGASTE_CARAS_CAMBIOS.png) · [Reproducible script](../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_conjunto_desgaste_caras.py) · [Review with statuses](../../../../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#wear-in-the-visible-faces-of-a-and-b-605607).
 
-**Next:** Keep stitching and overlap open: study the leather across A’s whole visible face and B’s distal half, without repeating lines or dots. Separate wear from form contrast and check it on the whole foot before returning to stitching. D and sole remain open.
+**Next:** Work on the extent of wear first: map shoulder, turn and seat on A and B using patches of light that do not track the mask edge. Then try medium-sized marks that explain abrasion, with fine grain only as a finishing layer. Keep stitching and C, and the open checks for D and sole.
 
 **Retained base: 452**. It is the working base, not the finished artwork. Instep coverage remains unchanged. **1 of 7 checks verified**; the master file has not been modified.
 

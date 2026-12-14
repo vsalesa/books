@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., 09:00 Madrid session · Thread bridges and overlap anchors 602–604 · 15 new comparisons since sharing 589.
+**Latest comparison for the SVG:** 14 Dec., 09:30 Madrid session · Wear in the visible faces of A and B 605–607 · 18 new comparisons since sharing 589.
+
+### Wear in the visible faces of A and B 605–607
+
+[Full-foot and 50% comparison](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_DESGASTE_CARAS_COTEJO.jpg) · [Microcrops](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_DESGASTE_CARAS_MICRORRECORTES.png) · [Changes in red against 589](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_DESGASTE_CARAS_CAMBIOS.png) · [Reproducible script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_conjunto_desgaste_caras.py) · [Review with statuses](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#wear-in-the-visible-faces-of-a-and-b-605607).
+
+For the first time on these two faces the finish change is clear at reduced size, but A looks like a dark patch and B looks speckled. The reference spreads wear through the turn and leaves quieter areas. No variant replaces 452. Work on the extent of wear first: map shoulder, turn and seat on A and B using patches of light that do not track the mask edge. Then try medium-sized marks that explain abrasion, with fine grain only as a finishing layer. Keep stitching and C, and the open checks for D and sole.
 
 ### Thread bridges and overlap anchors 602–604
 

@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda 09:00 Madrid · Puentes del hilo y anclas del cruce 602–604 · 15 cotejos nuevos desde el envío de 589.
+**Último cotejo para el SVG:** 14 dic., tanda 09:30 Madrid · Desgaste en las caras vistas de A y B 605–607 · 18 cotejos nuevos desde el envío de 589.
+
+### Desgaste en las caras vistas de A y B 605–607
+
+[Cotejo a escala de pie y 50 %](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_DESGASTE_CARAS_COTEJO.jpg) · [Microrrecortes](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_DESGASTE_CARAS_MICRORRECORTES.png) · [Cambios en rojo frente a 589](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_DESGASTE_CARAS_CAMBIOS.png) · [Script reproducible](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_conjunto_desgaste_caras.py) · [Revisión con estados](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#desgaste-en-las-caras-vistas-de-a-y-b-605607).
+
+Por primera vez en estas dos caras el cambio de acabado se ve claramente al reducir, pero en A parece un parche oscuro y en B una zona salpicada. El original reparte el desgaste por el giro y deja tramos tranquilos. Ninguna variante sustituye la 452. Trabajar primero la extensión del desgaste: mapear hombro, giro y arranque de A y B con contornos de luz que no coincidan con el borde de la máscara. Después probar marcas de tamaño medio que expliquen el roce; usar grano fino solo como remate. Se conservan las costuras, C y los pendientes de D y suela.
 
 ### Puentes del hilo y anclas del cruce 602–604
 

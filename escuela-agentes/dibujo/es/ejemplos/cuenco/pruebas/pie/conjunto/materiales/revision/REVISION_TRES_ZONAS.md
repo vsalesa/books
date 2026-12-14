@@ -118,3 +118,22 @@ Rúbrica v2: A, M2b y M2d (0,80 nominal cada uno); cruce A–B, P3a (0,50), L5c 
 Preparar `pie-correas` en directorio externo vacío (`1be26596a9e25a4c67cc64c7e41914ce79a505c1`).
 
     python /path/to/estudio_conjunto_puentes_y_cruce.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png /path/to/estudio_a_cara_y_anclaje.py /path/to/estudio_a_masas_tonales.py /path/to/estudio_conjunto_cuero_suela.py /path/to/estudio_conjunto_bordes_material.py /path/to/estudio_conjunto_costura_y_solape.py
+
+## Desgaste en las caras vistas de A y B 605–607
+
+**14 dic., tanda 09:30 Madrid.** Por primera vez en estas dos caras el cambio de acabado se ve claramente al reducir, pero en A parece un parche oscuro y en B una zona salpicada. El original reparte el desgaste por el giro y deja tramos tranquilos. Ninguna variante sustituye la 452.
+
+[Cotejo a escala de pie y 50 %](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_DESGASTE_CARAS_COTEJO.jpg) · [Microrrecortes](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_DESGASTE_CARAS_MICRORRECORTES.png) · [Cambios en rojo frente a 589](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_DESGASTE_CARAS_CAMBIOS.png) · [Script reproducible](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_conjunto_desgaste_caras.py).
+
+- [x] **Controles técnicos:** en 606 cambian 2.062 píxeles de A y 1.063 de B frente a 589. Cara interior y punta de B no se inventan; cosido, contornos, piel, C, D y suela intactos. Se comprobó el recorte, el 50 % y el pie entero. El rojo indica cambios, no aciertos.
+- [ ] **605 · Tonos y grano sin arrugas:** identifica la superficie trabajada, pero A ya queda demasiado delimitada por el borde de la máscara.
+- [ ] **606 · Roce con pequeñas arrugas orientadas:** quita el acabado uniforme, pero el relieve de A parece un parche agregado. B pierde parte del brillo liso a costa de un punteado difícil de asociar al giro.
+- [ ] **607 · Más textura, menos modelado:** el grano destaca aún más que el volumen. No se integra ninguna prueba.
+
+Rúbrica v2: A, M1b y M3b (0,80 nominal cada uno); B, L2d (0,67) y M2b (0,80). FTS5 fijado; se verificaron directamente control y cotejos de B omitidos por presupuesto. Sin QMD, pesos efectivos ni doble penalización; no se cambia nota.
+
+**Siguiente:** Trabajar primero la extensión del desgaste: mapear hombro, giro y arranque de A y B con contornos de luz que no coincidan con el borde de la máscara. Después probar marcas de tamaño medio que expliquen el roce; usar grano fino solo como remate. Se conservan las costuras, C y los pendientes de D y suela.
+
+Preparar `pie-correas` en directorio externo vacío (`f2bef7d965d32d249f3840de2d03e525c0cf9f4c`).
+
+    python /path/to/estudio_conjunto_desgaste_caras.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png /path/to/estudio_a_cara_y_anclaje.py /path/to/estudio_a_masas_tonales.py /path/to/estudio_conjunto_cuero_suela.py /path/to/estudio_conjunto_bordes_material.py /path/to/estudio_conjunto_costura_y_solape.py

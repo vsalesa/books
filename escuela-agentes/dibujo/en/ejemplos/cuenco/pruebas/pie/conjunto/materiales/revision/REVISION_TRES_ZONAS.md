@@ -118,3 +118,22 @@ Rubric v2: A, M2b and M2d (0.80 nominal each); A–B overlap, P3a (0.50), L5c (0
 Prepare `pie-correas` in an empty external directory (`1be26596a9e25a4c67cc64c7e41914ce79a505c1`).
 
     python /path/to/estudio_conjunto_puentes_y_cruce.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png /path/to/estudio_a_cara_y_anclaje.py /path/to/estudio_a_masas_tonales.py /path/to/estudio_conjunto_cuero_suela.py /path/to/estudio_conjunto_bordes_material.py /path/to/estudio_conjunto_costura_y_solape.py
+
+## Wear in the visible faces of A and B 605–607
+
+**14 Dec., 09:30 Madrid session.** For the first time on these two faces the finish change is clear at reduced size, but A looks like a dark patch and B looks speckled. The reference spreads wear through the turn and leaves quieter areas. No variant replaces 452.
+
+[Full-foot and 50% comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_DESGASTE_CARAS_COTEJO.jpg) · [Microcrops](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_DESGASTE_CARAS_MICRORRECORTES.png) · [Changes in red against 589](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_DESGASTE_CARAS_CAMBIOS.png) · [Reproducible script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_conjunto_desgaste_caras.py).
+
+- [x] **Technical checks:** in 606, 2,062 pixels change on A and 1,063 on B versus 589. No hidden B face or tip is invented; stitching, contours, skin, C, D and sole are untouched. Crop, 50% overlay and full foot checked. Red marks changes, not improvements.
+- [ ] **605 · Value and grain without creases:** identifies the worked surface, but A is already too clearly delimited by the mask edge.
+- [ ] **606 · Abrasion with small directional creases:** removes the uniform finish, but A’s relief reads as an added patch. B loses some of its smooth gloss at the cost of speckle that does not read as part of the turn.
+- [ ] **607 · More texture, less modelling:** grain stands out even more than volume. None of the studies is integrated.
+
+Rubric v2: A, M1b and M3b (0.80 nominal each); B, L2d (0.67) and M2b (0.80). Pinned FTS5; B’s controls and comparisons omitted by the budget were checked directly. No QMD, effective weighting or duplicate penalty; scores unchanged.
+
+**Next:** Work on the extent of wear first: map shoulder, turn and seat on A and B using patches of light that do not track the mask edge. Then try medium-sized marks that explain abrasion, with fine grain only as a finishing layer. Keep stitching and C, and the open checks for D and sole.
+
+Prepare `pie-correas` in an empty external directory (`f2bef7d965d32d249f3840de2d03e525c0cf9f4c`).
+
+    python /path/to/estudio_conjunto_desgaste_caras.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png /path/to/estudio_a_cara_y_anclaje.py /path/to/estudio_a_masas_tonales.py /path/to/estudio_conjunto_cuero_suela.py /path/to/estudio_conjunto_bordes_material.py /path/to/estudio_conjunto_costura_y_solape.py
