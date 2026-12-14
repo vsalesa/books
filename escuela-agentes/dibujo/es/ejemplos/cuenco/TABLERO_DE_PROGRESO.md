@@ -31,7 +31,11 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda 06:30 Madrid · Cara del cuero y anclaje del cosido A 581–583 · 90 cotejos nuevos desde el envío 491–493.
+**Último cotejo para el SVG:** 14 dic., tanda manual iniciada a las 06:34 Madrid · Masas tonales del cuero A 584–586 · 3 cotejos nuevos desde el envío de 583.
+
+### Masas tonales del cuero A 584–586
+
+[Masas tonales del cuero A 584–586](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_MASAS_TONALES_COTEJO.jpg) · [Vista separada: cambios en rojo frente a 583](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_MASAS_TONALES_CAMBIOS.png) · [584–586](pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#masas-tonales-del-cuero-a-584586). La 585 da más volumen a tamaño del pie que la 583, sin mover el contorno. El claro y el oscuro siguen demasiado continuos para leerse como cuero gastado. La 585 queda como candidata de volumen; no sustituye a la 452.
 
 ### Cara del cuero y anclaje del cosido A 581–583
 

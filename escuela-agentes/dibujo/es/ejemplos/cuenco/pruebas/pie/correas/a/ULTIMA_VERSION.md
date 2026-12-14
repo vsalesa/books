@@ -1,12 +1,12 @@
 # Correa A · Última versión de estudio
 
-**14 dic., tanda 06:30 Madrid.** **581–583.** El degradado central se ve a escala del pie, pero sigue pareciendo un brillo liso. El cosido se distingue al ampliar, no en el pie entero. Ninguna variante se incorpora; se conserva 452.
+**14 dic., tanda manual iniciada a las 06:34 Madrid.** **584–586.** La 585 da más volumen a tamaño del pie que la 583, sin mover el contorno. El claro y el oscuro siguen demasiado continuos para leerse como cuero gastado. La 585 queda como candidata de volumen; no sustituye a la 452.
 
-[![Cara del cuero y anclaje del cosido A 581–583](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_CARA_Y_ANCLAJE_COTEJO.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_CARA_Y_ANCLAJE_COTEJO.jpg)
+[![Masas tonales del cuero A 584–586](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_MASAS_TONALES_COTEJO.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_MASAS_TONALES_COTEJO.jpg)
 
-[Vista separada: cambios en rojo frente a 452](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_CARA_Y_ANCLAJE_CAMBIOS.png) · [Revisión con la lista de cambios](costuras/revision/REVISION_ACTUAL.md#cara-del-cuero-y-anclaje-del-cosido-a-581583).
+[Vista separada: cambios en rojo frente a 583](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_MASAS_TONALES_CAMBIOS.png) · [Revisión con la lista de cambios](costuras/revision/REVISION_ACTUAL.md#masas-tonales-del-cuero-a-584586).
 
-**Siguiente:** Separar el brillo en planos de desgaste con bordes interrumpidos y comprobar el relieve de la puntada antes de llevar el acabado a las demás correas y a la suela.
+**Siguiente:** Tomar la 585 como control de volumen y romper la banda de luz en dos o tres planos de desgaste, con una sombra de asiento más localizada. El cosido de ambos cantos, las hebras, las demás correas y la suela siguen pendientes.
 
 **Base que conservo: 452** (centro de la primera fila). Es la base de trabajo, no el acabado. La cobertura del empeine sigue fija. **1 de 7 comprobaciones verificadas**; no se ha modificado el máster.
 

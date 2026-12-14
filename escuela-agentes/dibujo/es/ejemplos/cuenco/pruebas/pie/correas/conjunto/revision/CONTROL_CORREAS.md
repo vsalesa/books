@@ -20,6 +20,8 @@ Al cambiar de foco, actualizar solo las comprobaciones intervenidas y mantener l
 
 [Cara del cuero y anclaje del cosido A 581–583](../../a/costuras/revision/REVISION_ACTUAL.md#cara-del-cuero-y-anclaje-del-cosido-a-581583): El degradado central se ve a escala del pie, pero sigue pareciendo un brillo liso. El cosido se distingue al ampliar, no en el pie entero. Ninguna variante se incorpora; se conserva 452.
 
+[Masas tonales del cuero A 584–586](../../a/costuras/revision/REVISION_ACTUAL.md#masas-tonales-del-cuero-a-584586): La 585 da más volumen a tamaño del pie que la 583, sin mover el contorno. El claro y el oscuro siguen demasiado continuos para leerse como cuero gastado. La 585 queda como candidata de volumen; no sustituye a la 452.
+
 ## B · empeine
 
 [Observaciones por pieza](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md). No se han dado por válidas las inferencias sobre zonas tapadas.

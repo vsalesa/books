@@ -1,6 +1,6 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
-**Actualizado: 14 de diciembre de 2026, 06:30 Madrid.** Separar el brillo en planos de desgaste con bordes interrumpidos y comprobar el relieve de la puntada antes de llevar el acabado a las demás correas y a la suela.
+**Actualizado: 14 de diciembre de 2026, tanda iniciada 06:34 Madrid.** Tomar la 585 como control de volumen y romper la banda de luz en dos o tres planos de desgaste, con una sombra de asiento más localizada. El cosido de ambos cantos, las hebras, las demás correas y la suela siguen pendientes.
 
 | Fuente | Qué entra y por qué | Qué queda fuera y cuándo sería útil |
 | --- | --- | --- |
@@ -101,3 +101,5 @@ Tanda 16:00: [salida de B bajo A](../pruebas/pie/correas/conjunto/recorrido-y-fo
 [14 dic., tanda 06:00 Madrid](../pruebas/pie/correas/conjunto/revision/CONTROL_CORREAS.md#cara-inferior-de-d-578580): Las tres variantes aclaran la franja junto al canto, pero el claro sigue pareciendo un borde de la suela, no la cara de cuero de D. Ninguna mejora se sostiene en el pie entero; conservar 452. Próxima tanda: delimitar cuero, plantilla y canto visibles en D antes de intentar otro cambio de luz. A y C no cambian.
 
 [14 dic., tanda 06:30 Madrid](../pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#cara-del-cuero-y-anclaje-del-cosido-a-581583): El degradado central se ve a escala del pie, pero sigue pareciendo un brillo liso. El cosido se distingue al ampliar, no en el pie entero. Ninguna variante se incorpora; se conserva 452. Separar el brillo en planos de desgaste con bordes interrumpidos y comprobar el relieve de la puntada antes de llevar el acabado a las demás correas y a la suela.
+
+[14 dic., tanda manual iniciada a las 06:34 Madrid](../pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#masas-tonales-del-cuero-a-584586): La 585 da más volumen a tamaño del pie que la 583, sin mover el contorno. El claro y el oscuro siguen demasiado continuos para leerse como cuero gastado. La 585 queda como candidata de volumen; no sustituye a la 452. Tomar la 585 como control de volumen y romper la banda de luz en dos o tres planos de desgaste, con una sombra de asiento más localizada. El cosido de ambos cantos, las hebras, las demás correas y la suela siguen pendientes.

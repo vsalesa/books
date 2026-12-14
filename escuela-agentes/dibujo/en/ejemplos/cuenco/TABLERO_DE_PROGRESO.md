@@ -31,7 +31,11 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., 06:30 Madrid session · Strap A leather face and stitch anchoring 581–583 · 90 new comparisons since sharing 491–493.
+**Latest comparison for the SVG:** 14 Dec., manual session started at 06:34 Madrid · Strap A leather tonal masses 584–586 · 3 new comparisons since sharing 583.
+
+### Strap A leather tonal masses 584–586
+
+[Strap A leather tonal masses 584–586](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_MASAS_TONALES_COTEJO.jpg) · [Separate view: changes in red against 583](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_MASAS_TONALES_CAMBIOS.png) · [584–586](pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#strap-a-leather-tonal-masses-584586). 585 gives more volume than 583 at foot scale without moving the outline. The light and dark areas are still too continuous to read as worn leather. Keep 585 as a volume candidate; it does not replace 452.
 
 ### Strap A leather face and stitch anchoring 581–583
 

@@ -1,6 +1,6 @@
 # Correa A · Lista de la revisión de cantos y material
 
-**Estado: ABIERTA · 1/7 comprobaciones verificadas.** Última tanda A 06:30 Madrid, 581–583. [Volver al tablero](../../../../../../TABLERO_DE_PROGRESO.md).
+**Estado: ABIERTA · 1/7 comprobaciones verificadas.** Última tanda A 06:34 Madrid, 584–586. [Volver al tablero](../../../../../../TABLERO_DE_PROGRESO.md).
 
 - [x] **Cobertura del empeine, sin regresión** · **Verificada**. El contorno de la base 452 se mantiene; el script comprueba que la piel y la suela quedan fuera de la zona modificada. [Cotejo](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_COSTURAS_POR_CANTO_COTEJO.jpg).
 - [ ] **Canto hacia los dedos: raíz y paso del hilo** · **Candidatos no aceptados**. Las 566–568 suavizan la entrada, pero no hacen legible la unión a escala del pie. [Compresión de las entradas del hilo A 566–568](#compresión-de-las-entradas-del-hilo-a-566568). [Plano de cuero bajo el cosido A 569–571](#plano-de-cuero-bajo-el-cosido-a-569571). El plano de cuero ensayado parece un ribete y no resuelve el anclaje.
@@ -169,3 +169,21 @@ Rúbrica v2: L2d (0,67 nominal), giro; M3b (0,80), tamaño y nitidez del reflejo
 Preparar el grupo pie-correas en un directorio externo vacío, fijando `c7fa381a6bd0e5edf21cd2441133ca673f10765e`.
 
     python /path/to/estudio_a_cara_y_anclaje.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
+
+## Masas tonales del cuero A 584–586
+
+**14 dic., tanda manual iniciada a las 06:34 Madrid.** La 585 da más volumen a tamaño del pie que la 583, sin mover el contorno. El claro y el oscuro siguen demasiado continuos para leerse como cuero gastado. La 585 queda como candidata de volumen; no sustituye a la 452.
+
+[Masas tonales del cuero A 584–586](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_MASAS_TONALES_COTEJO.jpg) · [Vista separada: cambios en rojo frente a 583](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_MASAS_TONALES_CAMBIOS.png) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/scripts/estudio_a_masas_tonales.py) · [Dependencia 581–583](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/scripts/estudio_a_cara_y_anclaje.py).
+
+- [x] **Verificado:** al aumentar la separación luz–sombra no cambian los dos cantos cosidos, la forma, la piel ni la suela.
+- [ ] **584, no integrada:** 2.406 píxeles cambian respecto a 583; la sombra de flanco oscurece demasiado y parece una banda añadida.
+- [ ] **585, candidata:** 2.394 píxeles; el medio tono más ancho hace más legible la curvatura en el pie entero, pero el reflejo todavía es demasiado continuo.
+- [ ] **586, no integrada:** 2.367 píxeles; llevar el oscuro al asiento acentúa una cuña en la base en lugar de explicar mejor el cuero.
+- [ ] **Siguiente:** Tomar la 585 como control de volumen y romper la banda de luz en dos o tres planos de desgaste, con una sombra de asiento más localizada. El cosido de ambos cantos, las hebras, las demás correas y la suela siguen pendientes.
+
+Se aplicó un mapa de tres valores en toda la cara inferior visible: luz ancha, medio tono curvo y flanco oscuro, sin repintar el hilo de 583. Rúbrica v2: L2d (0,67 nominal), giro; L5c (0,59), distribución tonal de bordes; M3b (0,80), tamaño y nitidez del reflejo. M2d sigue abierto. Sin peso efectivo calculado ni doble penalización, sin cambios de nota. FTS5 fijado, cotejo al 50 % y pie entero. Rojo = cambio respecto a 583, no pixel de la obra.
+
+Usar un directorio externo vacío preparado con `pie-correas` (`7f27ddf1e868bd8f9953f14512da2a4043481075`):
+
+    python /path/to/estudio_a_masas_tonales.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png /path/to/estudio_a_cara_y_anclaje.py

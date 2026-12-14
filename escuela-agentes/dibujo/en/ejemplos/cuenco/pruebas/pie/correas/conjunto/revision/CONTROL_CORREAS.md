@@ -20,6 +20,8 @@ When shifting focus, update only the checks addressed and leave the others with 
 
 [Strap A leather face and stitch anchoring 581–583](../../a/costuras/revision/REVISION_ACTUAL.md#strap-a-leather-face-and-stitch-anchoring-581583): The central gradient is visible at foot scale, but still looks like a smooth highlight. Stitching is visible in the crop, not in the full foot. No variant adopted; retain 452.
 
+[Strap A leather tonal masses 584–586](../../a/costuras/revision/REVISION_ACTUAL.md#strap-a-leather-tonal-masses-584586): 585 gives more volume than 583 at foot scale without moving the outline. The light and dark areas are still too continuous to read as worn leather. Keep 585 as a volume candidate; it does not replace 452.
+
 ## B · instep
 
 [Observations by piece](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md). Inferences about hidden areas have not been accepted as valid.

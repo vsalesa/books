@@ -1,12 +1,12 @@
 # Strap A · Latest study version
 
-**14 Dec., 06:30 Madrid session.** **581–583.** The central gradient is visible at foot scale, but still looks like a smooth highlight. Stitching is visible in the crop, not in the full foot. No variant adopted; retain 452.
+**14 Dec., manual session started at 06:34 Madrid.** **584–586.** 585 gives more volume than 583 at foot scale without moving the outline. The light and dark areas are still too continuous to read as worn leather. Keep 585 as a volume candidate; it does not replace 452.
 
-[![Strap A leather face and stitch anchoring 581–583](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_CARA_Y_ANCLAJE_COTEJO.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_CARA_Y_ANCLAJE_COTEJO.jpg)
+[![Strap A leather tonal masses 584–586](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_MASAS_TONALES_COTEJO.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_MASAS_TONALES_COTEJO.jpg)
 
-[Separate view: changes in red against 452](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_CARA_Y_ANCLAJE_CAMBIOS.png) · [Review with the list of changes](costuras/revision/REVISION_ACTUAL.md#strap-a-leather-face-and-stitch-anchoring-581583).
+[Separate view: changes in red against 583](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_MASAS_TONALES_CAMBIOS.png) · [Review with the list of changes](costuras/revision/REVISION_ACTUAL.md#strap-a-leather-tonal-masses-584586).
 
-**Next:** Break up the shine into wear planes with interrupted edges and verify stitch relief before applying the finish to the other straps and the sole.
+**Next:** Use 585 as the volume control and break the light band into two or three wear planes with a more localized contact shadow. Stitching on both edges, loose fibers, the other straps and the sole are still pending.
 
 **Retained base: 452** (center of the first row). It is the working base, not the finished artwork. Instep coverage remains unchanged. **1 of 7 checks verified**; the master file has not been modified.
 

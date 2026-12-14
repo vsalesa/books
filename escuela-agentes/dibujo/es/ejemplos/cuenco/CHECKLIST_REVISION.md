@@ -5,7 +5,7 @@
 Una casilla se marca solo con 4/4, un estado verificado y evidencia. Un ensayo, una selección provisional, un 3/4 o una nota ausente no cierran una comprobación.
 Esta lista se genera desde el [tablero](TABLERO_DE_PROGRESO.md#última-evolución-del-dibujo), no se edita por separado.
 
-**Última revisión:** 14 dic., tanda 06:30 Madrid · Cara del cuero y anclaje del cosido A 581–583 · 90 cotejos nuevos desde el envío 491–493.
+**Última revisión:** 14 dic., tanda manual iniciada a las 06:34 Madrid · Masas tonales del cuero A 584–586 · 3 cotejos nuevos desde el envío de 583.
 
 ## Cuenco
 
