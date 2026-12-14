@@ -732,3 +732,21 @@ Reproduce in a temporary directory with the same files as 779 and the new script
 ```bash
 python estudio_suela_labio_y_punta.py estudio_correa_d_asiento.py estudio_sandalia_union_b_talon.py estudio_sandalia_masas_ab.py estudio_sandalia_ancho_tonal_ab.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py original.png
 ```
+
+## Shading and flexion on F1 and F2 793–798
+
+**15 Dec., 00:00 Madrid session.** 797 tests a shaded turn on the big toe and a short flexion mark on the second toe. At whole-foot size the shadow still reads as a patch and the second toe keeps its rounded end. 797 remains a study and 690 the overall control; the master is intact.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F1_F2_CONTACTOS_COTEJO.jpg) · [Microcrops](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F1_F2_CONTACTOS_MICRORRECORTES.png) · [Red changes from 690](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F1_F2_CONTACTOS_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/scripts/estudio_f1_f2_contactos.py).
+
+- [x] Checked the order against the five-toe plan: F1 is the broad toe next to strap A on the right of the crop; F2 is immediately adjacent. In the reference F1’s lower shadow disappears into the light, and the folds on F2 fan out rather than running parallel. The 690 study still has a more rounded F2 and straight marks.
+- [x] Inspected 793 (F1 shadow), 794 (short bounce), 795 (F2 flexion), 796 (both zones without grain), 797 (paper gaps within the shadow) and 798 (higher contrast), including the whole foot and 50% overlay. 797 changes 673 px from 690: 501 on F1 and 172 on F2; nails, outline, straps, sole and master were not edited.
+- [ ] Pending: the F1 mask leaves a tonal end that reads as a patch. Distinguish form shadow from cast shadow under the tip before adding texture; check the step between F2 and F3 separately rather than painting more folds onto the same dome.
+
+Rubric v2: L2d (0.67 nominal), L2g (0.45), L5c (0.59). No double penalty, new score or estimated effective weights. FTS5 pinned to the starting commit and checked against the anatomy plan and checklist.
+
+Run in a temporary directory with the conjunto/materiales tree (631 scripts and images) and original.png from the manifest.
+
+```bash
+python estudio_f1_f2_contactos.py /path/to/conjunto/materiales/scripts original.png
+```

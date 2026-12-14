@@ -1,5 +1,7 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**15 dic., tanda 00:00 Madrid:** [Sombra y flexión entre F1 y F2 793–798](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#sombra-y-flexión-entre-f1-y-f2-793798). 797 prueba giro sombreado en el dedo gordo y flexión corta en el segundo. La sombra aún parece una mancha en el pie entero y el segundo conserva su terminación redonda. 797 queda como estudio; 690, control general; máster intacto.
+
 **14 dic., tanda 23:30 Madrid:** [Labio superior y plano de punta 787–792](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#labio-superior-y-plano-de-punta-787792). 791 corta un tramo del claro superior del talón sin tocar el pico lateral, pero en el pie entero aún se lee el ribete. En la punta oscurece un plano de la caña sin darle el espesor de la referencia. 791 queda en estudio; 690, control general; máster intacto.
 
 **14 dic., tanda 23:00 Madrid:** [Cortes de luz en D y en el talón 781–786](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#cortes-de-luz-en-d-y-en-el-talón-781786). Los cortes del talón encuentran máximos a ambos lados de la junta: no hay una sola cresta que se pueda quitar de una pasada. La 785 quiebra algunos tramos, pero el pie entero aún muestra un ribete. En D persiste una diferencia de perfil, no solo de sombra. 785 queda en estudio; 690, control general; máster intacto.

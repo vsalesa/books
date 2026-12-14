@@ -732,3 +732,21 @@ Reproducir en un directorio temporal con los mismos archivos que en 779 y el nue
 ```bash
 python estudio_suela_labio_y_punta.py estudio_correa_d_asiento.py estudio_sandalia_union_b_talon.py estudio_sandalia_masas_ab.py estudio_sandalia_ancho_tonal_ab.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py original.png
 ```
+
+## Sombra y flexión entre F1 y F2 793–798
+
+**15 dic., tanda 00:00 Madrid.** 797 prueba giro sombreado en el dedo gordo y flexión corta en el segundo. La sombra aún parece una mancha en el pie entero y el segundo conserva su terminación redonda. 797 queda como estudio; 690, control general; máster intacto.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F1_F2_CONTACTOS_COTEJO.jpg) · [Microrrecortes](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F1_F2_CONTACTOS_MICRORRECORTES.png) · [Rojo frente a 690](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F1_F2_CONTACTOS_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/scripts/estudio_f1_f2_contactos.py).
+
+- [x] Se verificó el orden con el plan de cinco dedos: F1 es el dedo ancho junto a la correa A, a la derecha del recorte; F2 es su vecino inmediato. En el original la sombra inferior de F1 se pierde hacia la luz; en F2 las marcas de falange se abren y no son paralelas. El montaje 690 conserva un F2 más redondo y marcas rectas.
+- [x] Se inspeccionaron 793 (sombra F1), 794 (rebote corto), 795 (flexión F2), 796 (ambas zonas lisas), 797 (reservas de papel dentro de la sombra) y 798 (contraste mayor), con pie entero y superposición al 50 %. La 797 cambia 673 px desde 690: 501 en F1 y 172 en F2; no se tocó uña, silueta, correas, suela ni máster.
+- [ ] Pendiente: la máscara de F1 produce una terminación tonal que se percibe como parche. Antes de insistir con textura, distinguir la sombra propia y la sombra proyectada bajo la punta; comprobar por separado el escalón entre F2 y F3 en vez de añadir pliegues a la misma cúpula.
+
+Rúbrica v2: L2d (0,67 nominal), L2g (0,45), L5c (0,59). Sin doble penalización, nota nueva ni estimación de pesos efectivos. FTS5 fijado al commit inicial y cotejado con el plan anatómico y el checklist.
+
+Ejecutar en un directorio temporal con el árbol conjunto/materiales (scripts e imágenes de 631) y original.png del manifiesto.
+
+```bash
+python estudio_f1_f2_contactos.py /ruta/a/conjunto/materiales/scripts original.png
+```

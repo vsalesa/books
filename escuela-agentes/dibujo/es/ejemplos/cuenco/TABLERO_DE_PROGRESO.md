@@ -31,7 +31,9 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda 23:30 Madrid · Labio superior y plano de punta 787–792 · 102 cotejos desde la lámina 690; sin nuevo envío.
+**Último cotejo para el SVG:** 15 dic., tanda 00:00 Madrid · Sombra y flexión entre F1 y F2 793–798 · 108 cotejos desde la lámina 690; sin nuevo envío.
+
+**15 dic., tanda 00:00 Madrid:** [Sombra y flexión entre F1 y F2 793–798](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#sombra-y-flexión-entre-f1-y-f2-793798). 797 prueba giro sombreado en el dedo gordo y flexión corta en el segundo. La sombra aún parece una mancha en el pie entero y el segundo conserva su terminación redonda. 797 queda como estudio; 690, control general; máster intacto.
 
 **14 dic., tanda 23:30 Madrid:** [Labio superior y plano de punta 787–792](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#labio-superior-y-plano-de-punta-787792). 791 corta un tramo del claro superior del talón sin tocar el pico lateral, pero en el pie entero aún se lee el ribete. En la punta oscurece un plano de la caña sin darle el espesor de la referencia. 791 queda en estudio; 690, control general; máster intacto.
 

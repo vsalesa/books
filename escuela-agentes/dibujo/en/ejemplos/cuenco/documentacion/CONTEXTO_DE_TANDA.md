@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**15 Dec., 00:00 Madrid session:** [Shading and flexion on F1 and F2 793–798](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#shading-and-flexion-on-f1-and-f2-793798). 797 tests a shaded turn on the big toe and a short flexion mark on the second toe. At whole-foot size the shadow still reads as a patch and the second toe keeps its rounded end. 797 remains a study and 690 the overall control; the master is intact.
+
 **14 Dec., 23:30 Madrid session:** [Upper lip and toe plane 787–792](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#upper-lip-and-toe-plane-787792). 791 breaks a section of the heel’s upper highlight without touching the lateral peak, but the whole foot still reads as having a trim. At the toe it darkens a plane of the cane without giving it the reference’s thickness. 791 remains a study and 690 the overall control; the master is intact.
 
 **14 Dec., 23:00 Madrid session:** [Light cross-sections on D and heel 781–786](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#light-cross-sections-on-d-and-heel-781786). The heel cuts find peaks on both sides of the join: there is no single ridge to remove in one pass. 785 breaks some sections, but the whole foot still shows a trim-like band. D still differs in profile, not just shading. 785 is a study; 690 remains the overall control; the master is intact.
