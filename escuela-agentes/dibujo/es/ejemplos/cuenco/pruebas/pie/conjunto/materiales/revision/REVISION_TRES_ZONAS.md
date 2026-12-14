@@ -413,3 +413,23 @@ Ejecutar en un directorio temporal con el PNG de 631, su lámina y los cuatro sc
 ```bash
 python estudio_sandalia_planos_y_trama.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py
 ```
+
+## Haces de caña en punta y talón 691–696
+
+**14 dic., tanda 16:00 Madrid.** Se ensayaron haces de ancho desigual y vueltas distintas en punta y talón sin tocar el centro de la suela ni el cuero. Se rompe algo la retícula en el recorte, pero el pie entero aún muestra un ribete regular, no la caña estratificada del original. 690 se conserva como estudio; no se toca el máster.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SUELA_HACES_IRREGULARES_COTEJO.jpg) · [Microrrecortes](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SUELA_HACES_IRREGULARES_MICRORRECORTES.png) · [Rojo frente a 690](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SUELA_HACES_IRREGULARES_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_haces_irregulares.py).
+
+- [x] Seis variantes inspeccionadas con original, 690 y superposición al 50 %. 696 cambia 1.972 píxeles solo en los extremos del canto. Medianas punta 179, talón 182, canto total 181; sombra de apoyo y plataforma intactas.
+- [ ] 691: probar punta aislada; la trama se dobla, pero aún recuerda a un tejido regular.
+- [ ] 692–693: en talón, variar profundidad de remates y fuerza. El tejido se distingue en recorte, pero todavía se pierde a tamaño de pie.
+- [ ] 694–696: combinar extremos sin mover el centro. Conservar 690; ninguna variante sustituye al control.
+- [ ] Siguiente: abandonar la retícula y dibujar haces longitudinales apilados con cruces cortos de atado y extremos partidos, sobre todo en el giro del talón. Mantener el tono claro y el cosido pendiente.
+
+Rúbrica v2: L2g (0,45 nominal), L5c (0,59) y M2d (0,80); sin doble penalización, pesos efectivos no calculados, calificaciones sin cambio. FTS5 fijado y control de conjunto abierto directamente.
+
+Ejecutar en un directorio temporal con el PNG de 631, su lámina y los cinco scripts previos:
+
+```bash
+python estudio_sandalia_haces_irregulares.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_y_trama.py
+```

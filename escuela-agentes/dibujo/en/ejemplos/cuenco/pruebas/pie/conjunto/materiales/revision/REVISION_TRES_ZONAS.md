@@ -413,3 +413,23 @@ Run from a temporary directory with the 631 PNG, the comparison sheet, and the f
 ```bash
 python estudio_sandalia_planos_y_trama.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py
 ```
+
+## Cane bundles at toe and heel 691–696
+
+**14 Dec., 16:00 Madrid session.** Unequal widths and different turns were tried at the toe and heel, without touching the middle of the sole or the leather. The grid breaks up somewhat in the crop, but the whole foot still shows a regular edging rather than the layered cane of the reference. Retain 690 as the study; the master is unchanged.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SUELA_HACES_IRREGULARES_COTEJO.jpg) · [Microcrops](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SUELA_HACES_IRREGULARES_MICRORRECORTES.png) · [Red changes against 690](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SUELA_HACES_IRREGULARES_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_haces_irregulares.py).
+
+- [x] Six variants inspected against the reference, 690 and a 50% overlay. 696 changes 1,972 pixels confined to the terminal sections of the sole wall. Median values: toe 179, heel 182, complete wall 181; contact shadow and platform untouched.
+- [ ] 691: isolate the toe; the weave turns, but it still looks regular.
+- [ ] 692–693: vary end depth and strength on the heel. The weave reads in the crop but still disappears at full-foot scale.
+- [ ] 694–696: combine the ends without moving the middle. Retain 690; none replaces the control.
+- [ ] Next: abandon the grid for stacked longitudinal bundles with short binding crosses and split ends, particularly at the heel turn. Keep the sole light and stitching open.
+
+Rubric v2: L2g (0.45 nominal), L5c (0.59) and M2d (0.80); no double counting, effective weights not estimated and scores unchanged. FTS5 was pinned and the full-foot control opened directly.
+
+Run from a temporary directory with the 631 PNG, the comparison sheet, and the five earlier scripts:
+
+```bash
+python estudio_sandalia_haces_irregulares.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_y_trama.py
+```

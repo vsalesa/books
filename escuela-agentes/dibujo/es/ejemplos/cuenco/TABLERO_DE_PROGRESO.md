@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda 15:30 Madrid · Volumen del empeine y trama de caña 685–690 · 18 cotejos desde la lámina 672 hasta esta revisión.
+**Último cotejo para el SVG:** 14 dic., tanda 16:00 Madrid · Haces de caña en punta y talón 691–696 · 6 cotejos desde la lámina 690; sin nuevo envío.
+
+### Haces de caña en punta y talón 691–696
+
+[Cotejo](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SUELA_HACES_IRREGULARES_COTEJO.jpg) · [Microrrecortes](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SUELA_HACES_IRREGULARES_MICRORRECORTES.png) · [Rojo frente a 690](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SUELA_HACES_IRREGULARES_CAMBIOS.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_haces_irregulares.py) · [Revisión con estados](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#haces-de-caña-en-punta-y-talón-691696).
+
+Se ensayaron haces de ancho desigual y vueltas distintas en punta y talón sin tocar el centro de la suela ni el cuero. Se rompe algo la retícula en el recorte, pero el pie entero aún muestra un ribete regular, no la caña estratificada del original. 690 se conserva como estudio; no se toca el máster.
 
 ### Volumen del empeine y trama de caña 685–690
 

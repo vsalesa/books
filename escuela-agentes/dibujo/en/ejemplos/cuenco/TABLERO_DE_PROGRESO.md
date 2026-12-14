@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., 15:30 Madrid session · Instep volume and cane weave 685–690 · 18 comparisons since the 672 sheet up to this review.
+**Latest comparison for the SVG:** 14 Dec., 16:00 Madrid session · Cane bundles at toe and heel 691–696 · 6 comparisons since the 690 sheet; no new image sent.
+
+### Cane bundles at toe and heel 691–696
+
+[Comparison](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SUELA_HACES_IRREGULARES_COTEJO.jpg) · [Microcrops](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SUELA_HACES_IRREGULARES_MICRORRECORTES.png) · [Red changes against 690](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SUELA_HACES_IRREGULARES_CAMBIOS.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_haces_irregulares.py) · [Review and checklist](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#cane-bundles-at-toe-and-heel-691696).
+
+Unequal widths and different turns were tried at the toe and heel, without touching the middle of the sole or the leather. The grid breaks up somewhat in the crop, but the whole foot still shows a regular edging rather than the layered cane of the reference. Retain 690 as the study; the master is unchanged.
 
 ### Instep volume and cane weave 685–690
 
