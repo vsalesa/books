@@ -41,3 +41,23 @@ Rúbrica v2: A, L2d (0,67 nominal), M3b (0,80); D, L5c (0,59), P5a (0,40); suela
 Preparar `pie-correas` en directorio externo vacío (`1695318f68926da58727295d84ee1310eeebff84`).
 
     python /path/to/estudio_conjunto_bordes_material.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png /path/to/estudio_a_cara_y_anclaje.py /path/to/estudio_a_masas_tonales.py /path/to/estudio_conjunto_cuero_suela.py
+
+## Planos de contacto en talón y suela 593–595
+
+**14 dic., tanda 07:30 Madrid.** El nuevo mapa separa talón y canto de la suela. En 594 la separación se nota en el pie entero, pero la sombra en D aún se lee como una junta dibujada y el canto delantero como una franja clara; las fibras no lo resuelven. 452 sigue como base.
+
+[Cotejo a escala de pie y 50 %](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_PLANOS_CONTACTO_COTEJO.jpg) · [Microrrecortes](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_PLANOS_CONTACTO_MICRORRECORTES.png) · [Cambios en rojo frente a 589](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_PLANOS_CONTACTO_CAMBIOS.png) · [Script reproducible](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_conjunto_planos_de_contacto.py).
+
+- [x] **Control técnico verificado:** el mapa del original guía pero no entra en la pintura; máscaras disjuntas, A y sus dos cantos cosidos intactos y ningún cambio fuera del contacto de D y el canto delantero. En 594 cambian 233 y 1.416 píxeles, respectivamente, frente a 589. La máscara roja indica cambios, no aciertos.
+- [ ] **593 · Valores sin fibra:** dibuja un contacto más oscuro en D y una cara de espesor en la suela. La sombra queda demasiado continua; el plano receptor no gana lectura.
+- [ ] **594 · Valores y fibra orientada:** el acento entre capas ya se ve en el pie entero, pero como una franja. La fibra distingue algunos segmentos al ampliar y se pierde al reducir. Es la prueba del recorte, no candidata para integración.
+- [ ] **595 · Más diferencia entre planos:** oscurecer más el contacto y aclarar el espesor acentúa la junta e intensifica el aspecto de banda.
+- [ ] **Correspondencia con el original:** el original tiene plantilla clara antes del cosido y un canto rugoso sin una franja nueva tan dominante. El 50 % señala que el registro del talón es aproximado: faltan anclas del apoyo, no solo del extremo de la suela. Las tres se quedan en estudio. Las demás zonas mantienen su estado.
+
+Rúbrica v2: D L5c (0,59 nominal), P5a (0,40); suela M1b y M2c (0,80 nominal cada uno). Sin peso efectivo calculado ni doble penalización, sin cambios de nota. FTS5 fijado, recorte anclado, comparación al 50 % diagnóstica y pie entero; sin QMD.
+
+**Siguiente:** En D, corregir el registro local y recuperar la superficie receptora de luz antes de oscurecer el contacto. En la suela, reconstruir el plano superior que recibe los dedos y el canto como dos planos, dejando de insistir solo debajo del pespunte. El empeine A y su cosido no se tocaron y siguen pendientes.
+
+Preparar `pie-correas` en directorio externo vacío (`dfef425106deb43e2ca13a0327bb51a47e8b48e4`).
+
+    python /path/to/estudio_conjunto_planos_de_contacto.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png /path/to/estudio_a_cara_y_anclaje.py /path/to/estudio_a_masas_tonales.py /path/to/estudio_conjunto_cuero_suela.py /path/to/estudio_conjunto_bordes_material.py

@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda 07:00 Madrid · Bordes partidos en empeine, talón y suela 590–592 · 3 cotejos nuevos desde el envío de 589.
+**Último cotejo para el SVG:** 14 dic., tanda 07:30 Madrid · Planos de contacto en talón y suela 593–595 · 6 cotejos nuevos desde el envío de 589.
+
+### Planos de contacto en talón y suela 593–595
+
+[Cotejo a escala de pie y 50 %](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_PLANOS_CONTACTO_COTEJO.jpg) · [Microrrecortes](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_PLANOS_CONTACTO_MICRORRECORTES.png) · [Cambios en rojo frente a 589](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_PLANOS_CONTACTO_CAMBIOS.png) · [Script reproducible](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_conjunto_planos_de_contacto.py) · [Revisión con estados](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#planos-de-contacto-en-talón-y-suela-593595).
+
+El nuevo mapa separa talón y canto de la suela. En 594 la separación se nota en el pie entero, pero la sombra en D aún se lee como una junta dibujada y el canto delantero como una franja clara; las fibras no lo resuelven. 452 sigue como base. En D, corregir el registro local y recuperar la superficie receptora de luz antes de oscurecer el contacto. En la suela, reconstruir el plano superior que recibe los dedos y el canto como dos planos, dejando de insistir solo debajo del pespunte. El empeine A y su cosido no se tocaron y siguen pendientes.
 
 ### Bordes partidos en empeine, talón y suela 590–592
 

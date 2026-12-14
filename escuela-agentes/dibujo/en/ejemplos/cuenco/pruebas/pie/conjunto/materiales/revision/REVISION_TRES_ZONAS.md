@@ -41,3 +41,23 @@ Rubric v2: A, L2d (0.67 nominal), M3b (0.80); D, L5c (0.59), P5a (0.40); sole, M
 Prepare `pie-correas` in an empty external directory (`1695318f68926da58727295d84ee1310eeebff84`).
 
     python /path/to/estudio_conjunto_bordes_material.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png /path/to/estudio_a_cara_y_anclaje.py /path/to/estudio_a_masas_tonales.py /path/to/estudio_conjunto_cuero_suela.py
+
+## Contact planes at heel and sole 593–595
+
+**14 Dec., 07:30 Madrid session.** The new map separates heel and sole wall. In 594 the separation shows at whole-foot scale, but the D shadow still reads as a drawn seam and the front wall as a light band; fibres do not resolve that. 452 remains the retained base.
+
+[Full-foot and 50% comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_PLANOS_CONTACTO_COTEJO.jpg) · [Microcrops](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_PLANOS_CONTACTO_MICRORRECORTES.png) · [Changes in red against 589](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_PLANOS_CONTACTO_CAMBIOS.png) · [Reproducible script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_conjunto_planos_de_contacto.py).
+
+- [x] **Technical check verified:** the reference map guides but does not enter the painting; masks are disjoint, A and both its stitched edges are intact, and no pixels change outside D contact and front wall. In 594 they change by 233 and 1,416 pixels respectively versus 589. The red mask shows change, not improvement.
+- [ ] **593 · Values without fibre:** establishes darker D contact and a sole wall thickness plane. The shadow is too continuous and the receiving plane does not read better.
+- [ ] **594 · Values and directional fibre:** the accent between layers is visible at whole-foot size, but as a band. Fibre differentiates a few segments on enlargement and disappears when reduced. It is the crop example, not a candidate for integration.
+- [ ] **595 · Stronger plane separation:** deepening contact and lightening the thickness plane accentuate the seam and the band effect.
+- [ ] **Correspondence with the reference:** the reference has a light footbed above the stitching and a rough wall without such a dominant new stripe. The 50% overlay shows approximate heel registration: contact anchors, not just sole tip anchors, are needed. All three are study only. Other areas keep their status.
+
+Rubric v2: D L5c (0.59 nominal), P5a (0.40); sole M1b and M2c (0.80 nominal each). No effective weighting calculated or duplicate penalty, no score changes. Pinned FTS5, anchored crop, diagnostic 50% overlay and full foot checked; no QMD.
+
+**Next:** On D, correct the local registration and restore the light-receiving surface before deepening the contact. On the sole, rebuild the toe-bearing top and wall as separate planes rather than working only below the stitching. Instep A and its stitching were untouched and remain open.
+
+Prepare `pie-correas` in an empty external directory (`dfef425106deb43e2ca13a0327bb51a47e8b48e4`).
+
+    python /path/to/estudio_conjunto_planos_de_contacto.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png /path/to/estudio_a_cara_y_anclaje.py /path/to/estudio_a_masas_tonales.py /path/to/estudio_conjunto_cuero_suela.py /path/to/estudio_conjunto_bordes_material.py

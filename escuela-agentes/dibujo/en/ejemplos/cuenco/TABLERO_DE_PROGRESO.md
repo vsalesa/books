@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., 07:00 Madrid session · Interrupted edges on instep, heel and sole 590–592 · 3 new comparisons since sharing 589.
+**Latest comparison for the SVG:** 14 Dec., 07:30 Madrid session · Contact planes at heel and sole 593–595 · 6 new comparisons since sharing 589.
+
+### Contact planes at heel and sole 593–595
+
+[Full-foot and 50% comparison](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_PLANOS_CONTACTO_COTEJO.jpg) · [Microcrops](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_PLANOS_CONTACTO_MICRORRECORTES.png) · [Changes in red against 589](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_PLANOS_CONTACTO_CAMBIOS.png) · [Reproducible script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_conjunto_planos_de_contacto.py) · [Review with statuses](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#contact-planes-at-heel-and-sole-593595).
+
+The new map separates heel and sole wall. In 594 the separation shows at whole-foot scale, but the D shadow still reads as a drawn seam and the front wall as a light band; fibres do not resolve that. 452 remains the retained base. On D, correct the local registration and restore the light-receiving surface before deepening the contact. On the sole, rebuild the toe-bearing top and wall as separate planes rather than working only below the stitching. Instep A and its stitching were untouched and remain open.
 
 ### Interrupted edges on instep, heel and sole 590–592
 
