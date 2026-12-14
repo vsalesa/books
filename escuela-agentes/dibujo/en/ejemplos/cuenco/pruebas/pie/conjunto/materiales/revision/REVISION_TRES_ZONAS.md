@@ -99,3 +99,22 @@ Rubric v2: A, M2c and M2d (0.80 nominal each); B, P3a (0.50), L2d (0.67) as a tu
 Prepare `pie-correas` in an empty external directory (`5793e23fd3db5b98ef79f3444c6ffd6d83cae0ba`).
 
     python /path/to/estudio_conjunto_costura_y_solape.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png /path/to/estudio_a_cara_y_anclaje.py /path/to/estudio_a_masas_tonales.py /path/to/estudio_conjunto_cuero_suela.py /path/to/estudio_conjunto_bordes_material.py
+
+## Thread bridges and overlap anchors 602–604
+
+**14 Dec., 09:00 Madrid session.** In 603 the thread reads as a span between anchors on enlargement, but disappears at whole-foot size. The overlap avoids the earlier dark wedge, although a bright line remains between the straps. No variant replaces 452.
+
+[Full-foot and 50% comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_PUENTES_CRUCE_COTEJO.jpg) · [Microcrops](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_PUENTES_CRUCE_MICRORRECORTES.png) · [Changes in red against 589](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_PUENTES_CRUCE_CAMBIOS.png) · [Reproducible script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_conjunto_puentes_y_cruce.py).
+
+- [x] **Technical checks:** in 603 versus 589, 225 and 179 pixels change on the edges of A, 108 on its edge near the overlap and 738 on B; masks are separate. C, D, skin, sole and contours are untouched; red marks changes. Local reference registration uses two approximate anchors and is for comparison only.
+- [ ] **602 · Bridges with no extra fibres:** the exposed thread is more continuous than in 600 when enlarged, but does not read at foot size.
+- [ ] **603 · Bridges and short fibres:** the extra fibres blend into the edge when reduced. It is the crop example, not a candidate for integration. Lightening B’s face avoids 601’s wedge, but the bright edge between the masks keeps displacing the overlap.
+- [ ] **604 · Stronger values on both planes:** reinforces A’s edge without recovering the observed volume at the overlap. No hidden section is repainted and the variation is not integrated.
+
+Rubric v2: A, M2b and M2d (0.80 nominal each); A–B overlap, P3a (0.50), L5c (0.59). Pinned FTS5; B’s controls and comparisons omitted by the budget were checked directly. No QMD, effective weighting or duplicate penalty; scores unchanged.
+
+**Next:** Keep stitching and overlap open: study the leather across A’s whole visible face and B’s distal half, without repeating lines or dots. Separate wear from form contrast and check it on the whole foot before returning to stitching. D and sole remain open.
+
+Prepare `pie-correas` in an empty external directory (`1be26596a9e25a4c67cc64c7e41914ce79a505c1`).
+
+    python /path/to/estudio_conjunto_puentes_y_cruce.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png /path/to/estudio_a_cara_y_anclaje.py /path/to/estudio_a_masas_tonales.py /path/to/estudio_conjunto_cuero_suela.py /path/to/estudio_conjunto_bordes_material.py /path/to/estudio_conjunto_costura_y_solape.py

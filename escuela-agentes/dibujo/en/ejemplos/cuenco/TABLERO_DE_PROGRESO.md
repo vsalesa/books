@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., 08:30 Madrid session · A stitch anchors and B overlap 599–601 · 12 new comparisons since sharing 589.
+**Latest comparison for the SVG:** 14 Dec., 09:00 Madrid session · Thread bridges and overlap anchors 602–604 · 15 new comparisons since sharing 589.
+
+### Thread bridges and overlap anchors 602–604
+
+[Full-foot and 50% comparison](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_PUENTES_CRUCE_COTEJO.jpg) · [Microcrops](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_PUENTES_CRUCE_MICRORRECORTES.png) · [Changes in red against 589](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_PUENTES_CRUCE_CAMBIOS.png) · [Reproducible script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_conjunto_puentes_y_cruce.py) · [Review with statuses](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#thread-bridges-and-overlap-anchors-602604).
+
+In 603 the thread reads as a span between anchors on enlargement, but disappears at whole-foot size. The overlap avoids the earlier dark wedge, although a bright line remains between the straps. No variant replaces 452. Keep stitching and overlap open: study the leather across A’s whole visible face and B’s distal half, without repeating lines or dots. Separate wear from form contrast and check it on the whole foot before returning to stitching. D and sole remain open.
 
 ### A stitch anchors and B overlap 599–601
 

@@ -99,3 +99,22 @@ Rúbrica v2: A, M2c y M2d (0,80 nominal cada uno); B, P3a (0,50), L2d (0,67) com
 Preparar `pie-correas` en directorio externo vacío (`5793e23fd3db5b98ef79f3444c6ffd6d83cae0ba`).
 
     python /path/to/estudio_conjunto_costura_y_solape.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png /path/to/estudio_a_cara_y_anclaje.py /path/to/estudio_a_masas_tonales.py /path/to/estudio_conjunto_cuero_suela.py /path/to/estudio_conjunto_bordes_material.py
+
+## Puentes del hilo y anclas del cruce 602–604
+
+**14 dic., tanda 09:00 Madrid.** En la 603 el hilo se lee como un tramo entre anclajes al ampliar, pero se pierde al ver el pie entero. El cruce evita la cuña oscura anterior, aunque queda una línea clara entre las dos correas. Ninguna variante sustituye la 452.
+
+[Cotejo a escala de pie y 50 %](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_PUENTES_CRUCE_COTEJO.jpg) · [Microrrecortes](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_PUENTES_CRUCE_MICRORRECORTES.png) · [Cambios en rojo frente a 589](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_PUENTES_CRUCE_CAMBIOS.png) · [Script reproducible](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_conjunto_puentes_y_cruce.py).
+
+- [x] **Controles técnicos:** en 603, respecto a 589, cambian 225 y 179 píxeles en los cantos de A, 108 en su borde próximo al cruce y 738 en B; máscaras separadas. C, D, piel, suela y contornos intactos; el rojo marca cambios. El registro local del original usa dos anclas aproximadas y solo sirve para el cotejo.
+- [ ] **602 · Puentes sin fibras extras:** la unión del hilo es más continua que en 600 de cerca, pero no se distingue al tamaño del pie.
+- [ ] **603 · Puentes y hebras cortas:** las hebras adicionales se confunden con el borde al reducir. Es la prueba del recorte, no candidata para integración. Al aclarar la cara de B ya no aparece la cuña de 601, pero el filo claro entre las máscaras sigue desplazando la unión.
+- [ ] **604 · Más valor en ambos planos:** refuerza el borde de A sin recuperar el volumen observado en el cruce. No se repinta el tramo oculto ni se integra la variante.
+
+Rúbrica v2: A, M2b y M2d (0,80 nominal cada uno); cruce A–B, P3a (0,50), L5c (0,59). FTS5 fijado; se verificaron directamente control y cotejos de B omitidos por presupuesto. Sin QMD, pesos efectivos ni doble penalización; no se cambia nota.
+
+**Siguiente:** Dejar el cosido y el cruce abiertos: ampliar el estudio del cuero a toda la cara visible de A y a la mitad distal de B, sin repetir líneas ni puntos. Separar desgaste de contraste de forma y comprobarlo en el pie entero antes de volver al hilo. D y suela siguen pendientes.
+
+Preparar `pie-correas` en directorio externo vacío (`1be26596a9e25a4c67cc64c7e41914ce79a505c1`).
+
+    python /path/to/estudio_conjunto_puentes_y_cruce.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png /path/to/estudio_a_cara_y_anclaje.py /path/to/estudio_a_masas_tonales.py /path/to/estudio_conjunto_cuero_suela.py /path/to/estudio_conjunto_bordes_material.py /path/to/estudio_conjunto_costura_y_solape.py

@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda 08:30 Madrid · Anclajes del hilo de A y solape de B 599–601 · 12 cotejos nuevos desde el envío de 589.
+**Último cotejo para el SVG:** 14 dic., tanda 09:00 Madrid · Puentes del hilo y anclas del cruce 602–604 · 15 cotejos nuevos desde el envío de 589.
+
+### Puentes del hilo y anclas del cruce 602–604
+
+[Cotejo a escala de pie y 50 %](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_PUENTES_CRUCE_COTEJO.jpg) · [Microrrecortes](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_PUENTES_CRUCE_MICRORRECORTES.png) · [Cambios en rojo frente a 589](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_PUENTES_CRUCE_CAMBIOS.png) · [Script reproducible](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_conjunto_puentes_y_cruce.py) · [Revisión con estados](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#puentes-del-hilo-y-anclas-del-cruce-602604).
+
+En la 603 el hilo se lee como un tramo entre anclajes al ampliar, pero se pierde al ver el pie entero. El cruce evita la cuña oscura anterior, aunque queda una línea clara entre las dos correas. Ninguna variante sustituye la 452. Dejar el cosido y el cruce abiertos: ampliar el estudio del cuero a toda la cara visible de A y a la mitad distal de B, sin repetir líneas ni puntos. Separar desgaste de contraste de forma y comprobarlo en el pie entero antes de volver al hilo. D y suela siguen pendientes.
 
 ### Anclajes del hilo de A y solape de B 599–601
 
