@@ -713,3 +713,22 @@ Reproduce in a temporary directory with the same files as 779 and the new script
 ```bash
 python estudio_cortes_d_y_suela.py estudio_correa_d_asiento.py estudio_sandalia_union_b_talon.py estudio_sandalia_masas_ab.py estudio_sandalia_ancho_tonal_ab.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py original.png
 ```
+
+## Upper lip and toe plane 787–792
+
+**14 Dec., 23:30 Madrid session.** 791 breaks a section of the heel’s upper highlight without touching the lateral peak, but the whole foot still reads as having a trim. At the toe it darkens a plane of the cane without giving it the reference’s thickness. 791 remains a study and 690 the overall control; the master is intact.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/reconstruccion-canto/imagenes/PIE_SANDALIA_LABIO_Y_PUNTA_COTEJO.jpg) · [Microcrops](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/reconstruccion-canto/imagenes/PIE_SANDALIA_LABIO_Y_PUNTA_MICRORRECORTES.png) · [Red changes from 779](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/reconstruccion-canto/imagenes/PIE_SANDALIA_LABIO_Y_PUNTA_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/reconstruccion-canto/scripts/estudio_suela_labio_y_punta.py).
+
+- [x] Used the 781–786 cuts to distinguish two signals, not interpolate between them. At x1243 and x1258 the mask covers the upper lip peaks at −3 px; all three +4 px samples and all of x1228 have zero coverage. The toe was tested separately as two asymmetric faces with no added fibres.
+- [x] Inspected 787/788, reduced upper highlight; 789, reduction with a short lit end; 790, isolated toe planes; 791, both tests; and 792, stronger version. Checked crop, whole foot and 50% overlay. The lateral trim survives the lip change, and the toe test does not increase apparent thickness.
+- [x] 791 changes 502 px from 779 (123 at the heel and 379 at the toe). Platform/sidewall medians 171.4/180.9 versus A/B/D 164.2/162.5/158.1. No straps were repainted and no source pixels were used.
+- [ ] Pending: set aside trim corrections and study other foot areas. If returning to the sole, reconstruct its thickness and contact relationship rather than retouching the same line.
+
+Rubric v2: L2d (0.67 nominal), L5c (0.59), M2d (0.80). No double penalty, new score or estimated effective weights. FTS5 pinned to the starting commit and checked against the case sheets.
+
+Reproduce in a temporary directory with the same files as 779 and the new script, passing the four prior scripts in the order shown.
+
+```bash
+python estudio_suela_labio_y_punta.py estudio_correa_d_asiento.py estudio_sandalia_union_b_talon.py estudio_sandalia_masas_ab.py estudio_sandalia_ancho_tonal_ab.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py original.png
+```

@@ -5,7 +5,7 @@
 Una casilla se marca solo con 4/4, un estado verificado y evidencia. Un ensayo, una selección provisional, un 3/4 o una nota ausente no cierran una comprobación.
 Esta lista se genera desde el [tablero](TABLERO_DE_PROGRESO.md#última-evolución-del-dibujo), no se edita por separado.
 
-**Última revisión:** 14 dic., tanda 23:00 Madrid · Cortes de luz en D y en el talón 781–786 · 96 cotejos desde la lámina 690; sin nuevo envío.
+**Última revisión:** 14 dic., tanda 23:30 Madrid · Labio superior y plano de punta 787–792 · 102 cotejos desde la lámina 690; sin nuevo envío.
 
 ## Cuenco
 

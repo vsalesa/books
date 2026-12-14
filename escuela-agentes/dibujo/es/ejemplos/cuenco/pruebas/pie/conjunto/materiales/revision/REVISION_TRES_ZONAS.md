@@ -713,3 +713,22 @@ Reproducir en un directorio temporal con los mismos archivos que en 779 y el nue
 ```bash
 python estudio_cortes_d_y_suela.py estudio_correa_d_asiento.py estudio_sandalia_union_b_talon.py estudio_sandalia_masas_ab.py estudio_sandalia_ancho_tonal_ab.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py original.png
 ```
+
+## Labio superior y plano de punta 787–792
+
+**14 dic., tanda 23:30 Madrid.** 791 corta un tramo del claro superior del talón sin tocar el pico lateral, pero en el pie entero aún se lee el ribete. En la punta oscurece un plano de la caña sin darle el espesor de la referencia. 791 queda en estudio; 690, control general; máster intacto.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/reconstruccion-canto/imagenes/PIE_SANDALIA_LABIO_Y_PUNTA_COTEJO.jpg) · [Microrrecortes](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/reconstruccion-canto/imagenes/PIE_SANDALIA_LABIO_Y_PUNTA_MICRORRECORTES.png) · [Rojo frente a 779](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/reconstruccion-canto/imagenes/PIE_SANDALIA_LABIO_Y_PUNTA_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/reconstruccion-canto/scripts/estudio_suela_labio_y_punta.py).
+
+- [x] Se usaron los cortes de 781–786 para distinguir dos señales, no interpolarlas. En x1243 y x1258 la máscara cubre los picos del labio a −3 px; las tres muestras a +4 px y todo x1228 tienen cobertura cero. La punta se ensayó aparte como dos caras asimétricas, sin añadir fibras.
+- [x] Se inspeccionaron 787/788, reducción del claro superior; 789, reducción con extremo claro corto; 790, dos planos de punta aislados; 791, ambas pruebas; 792, versión más fuerte. Vista ampliada, pie entero y superposición al 50 %. El ribete lateral sobrevive al cambio del labio y la prueba de punta no aumenta el espesor aparente.
+- [x] 791 cambia 502 px respecto a 779 (123 en talón, 379 en punta). Medianas plataforma/flanco 171,4/180,9 frente a A/B/D 164,2/162,5/158,1. No se repintaron las correas ni se tomaron píxeles de la referencia.
+- [ ] Pendiente: aparcar las correcciones de ribete y estudiar otras zonas del pie. Si se retoma la suela, reconstruir la relación de espesor y de apoyo, no retocar la misma línea.
+
+Rúbrica v2: L2d (0,67 nominal), L5c (0,59), M2d (0,80). Sin doble penalización, nota nueva ni estimación de pesos efectivos. FTS5 fijado al commit inicial y cotejado con las fichas del caso.
+
+Reproducir en un directorio temporal con los mismos archivos que en 779 y el nuevo script; pasar los cuatro scripts previos en el orden indicado.
+
+```bash
+python estudio_suela_labio_y_punta.py estudio_correa_d_asiento.py estudio_sandalia_union_b_talon.py estudio_sandalia_masas_ab.py estudio_sandalia_ancho_tonal_ab.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py original.png
+```

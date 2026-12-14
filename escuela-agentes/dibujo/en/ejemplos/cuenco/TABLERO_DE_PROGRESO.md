@@ -31,7 +31,9 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., 23:00 Madrid session · Light cross-sections on D and heel 781–786 · 96 comparisons since image 690; no new image sent.
+**Latest comparison for the SVG:** 14 Dec., 23:30 Madrid session · Upper lip and toe plane 787–792 · 102 comparisons since image 690; no new image sent.
+
+**14 Dec., 23:30 Madrid session:** [Upper lip and toe plane 787–792](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#upper-lip-and-toe-plane-787792). 791 breaks a section of the heel’s upper highlight without touching the lateral peak, but the whole foot still reads as having a trim. At the toe it darkens a plane of the cane without giving it the reference’s thickness. 791 remains a study and 690 the overall control; the master is intact.
 
 **14 Dec., 23:00 Madrid session:** [Light cross-sections on D and heel 781–786](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#light-cross-sections-on-d-and-heel-781786). The heel cuts find peaks on both sides of the join: there is no single ridge to remove in one pass. 785 breaks some sections, but the whole foot still shows a trim-like band. D still differs in profile, not just shading. 785 is a study; 690 remains the overall control; the master is intact.
 
