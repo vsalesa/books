@@ -1,5 +1,7 @@
 # Sandalia · Control de todas las correas
 
+**14 dic., tanda 22:30 Madrid:** [Giro de la correa D y asiento en el talón 775–780](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#giro-de-la-correa-d-y-asiento-en-el-talón-775780). 779 rompe parte del brillo de D y coloca una sombra corta bajo el apoyo. El cambio se lee ampliado, pero a tamaño de pie D todavía parece una curva lisa, sin el canto de cuero del original. 779 queda en estudio, 690 sigue de control general y el máster no se tocó.
+
 **14 dic., tanda 21:30 Madrid:** [Haces del talón y mapa del solape de B 763–768](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#haces-del-talón-y-mapa-del-solape-de-b-763768). 766 distingue varios haces en el recorte del talón, pero en el pie entero aún manda el ribete. El mapa de B muestra que el canto y el apoyo convergen en el original; en la copia se cruzan antes de llegar al retorno. No se repintó la correa. 766 queda como estudio, 690 sigue de control y el máster queda intacto.
 
 **14 dic., tanda 21:00 Madrid:** [Unión de B y planos del talón 757–762](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#unión-de-b-y-planos-del-talón-757762). En 761 la sombra de B sigue su borde inferior en vez de cruzarle la cara por el medio; en el talón se distinguen los planos ampliados, pero el pie entero aún muestra un ribete. 761 es estudio, 690 sigue de control y el máster no se tocó.

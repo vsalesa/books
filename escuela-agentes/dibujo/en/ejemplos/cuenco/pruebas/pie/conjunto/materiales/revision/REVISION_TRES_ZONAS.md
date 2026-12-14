@@ -675,3 +675,22 @@ Reproduce in a temporary directory with the same files as 761 and the new script
 ```bash
 python estudio_suela_reconstruir_canto.py estudio_sandalia_union_b_talon.py estudio_sandalia_masas_ab.py estudio_sandalia_ancho_tonal_ab.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py original.png
 ```
+
+## Strap D turn and heel seat 775–780
+
+**14 Dec., 22:30 Madrid session.** 779 interrupts part of D’s highlight and places a short shadow beneath its contact. The change reads in close-up, but at whole-foot size D still looks like a smooth curve without the leather edge in the reference. 779 remains a study and 690 the overall control; the master was not touched.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/material-y-asiento/imagenes/PIE_CORREA_D_ASIENTO_COTEJO.jpg) · [Microcrops](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/material-y-asiento/imagenes/PIE_CORREA_D_ASIENTO_MICRORRECORTES.png) · [Red changes from 761](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/material-y-asiento/imagenes/PIE_CORREA_D_ASIENTO_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/material-y-asiento/scripts/estudio_correa_d_asiento.py).
+
+- [x] Compared the whole foot, the upper turn of D, its seat, and a 50% overlay. In the reference, the narrow inner edge darkens as it turns towards the heel and parts of the lit face are broad. In 761 the face and seat highlights merge into one smooth curve.
+- [x] 775 tested the matte face; 776 separated the turn facets; 777 isolated the contact shadow. 778 combined turn and shadow; 779 added short bounce light on the footbed; 780 increased the range and made the edge hard again. All six were inspected. 779 separates face and seat in the crop without recovering the leather’s character on the whole foot.
+- [x] 779 changes 1,630 pixels from 761 (1,295 on D and 335 on the footbed). Medians: 171.5 and 181.2 (platform/sidewall) versus 164.2 / 162.5 / 158.1 (A/B/D). A/B/C, skin, outline and cane sidewall were preserved. No reference pixels were used.
+- [ ] Pending: locate and measure the strip of inner edge independently on several cuts across the turn. Do not add stitching over the remaining regular highlight.
+
+Rubric v2: L2d (0.67 nominal), L5c (0.59), M3b (0.80) and P5a (0.40). No double penalty, new score or estimated effective weights. FTS5 pinned to the starting commit and checked against the case sheets.
+
+Reproduce in a temporary directory with the same files as 761 and the new script, passing the three prior scripts in the order shown.
+
+```bash
+python estudio_correa_d_asiento.py estudio_sandalia_union_b_talon.py estudio_sandalia_masas_ab.py estudio_sandalia_ancho_tonal_ab.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py original.png
+```

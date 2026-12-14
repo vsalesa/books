@@ -675,3 +675,22 @@ Reproducir en un directorio temporal con los mismos archivos que en 761 y el scr
 ```bash
 python estudio_suela_reconstruir_canto.py estudio_sandalia_union_b_talon.py estudio_sandalia_masas_ab.py estudio_sandalia_ancho_tonal_ab.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py original.png
 ```
+
+## Giro de la correa D y asiento en el talón 775–780
+
+**14 dic., tanda 22:30 Madrid.** 779 rompe parte del brillo de D y coloca una sombra corta bajo el apoyo. El cambio se lee ampliado, pero a tamaño de pie D todavía parece una curva lisa, sin el canto de cuero del original. 779 queda en estudio, 690 sigue de control general y el máster no se tocó.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/material-y-asiento/imagenes/PIE_CORREA_D_ASIENTO_COTEJO.jpg) · [Microrrecortes](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/material-y-asiento/imagenes/PIE_CORREA_D_ASIENTO_MICRORRECORTES.png) · [Rojo frente a 761](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/material-y-asiento/imagenes/PIE_CORREA_D_ASIENTO_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/material-y-asiento/scripts/estudio_correa_d_asiento.py).
+
+- [x] Se compararon el pie entero, el giro alto de D, su asiento y la superposición al 50 %. En el original el canto interior estrecho se oscurece donde vuelve hacia el talón; la cara iluminada es ancha a tramos. En 761 el claro de cara y el de apoyo se unen en una curva lisa.
+- [x] 775 probó la cara mate; 776, la separación de facetas de giro; 777, solo la sombra de asiento. 778 combinó giro y sombra; 779 añadió un reflejo corto sobre la plantilla; 780 aumentó amplitud y volvió a endurecer el borde. Las seis se inspeccionaron. La 779 separa cara y asiento en recorte, sin recuperar el carácter del cuero en el pie entero.
+- [x] 779 cambia 1.630 píxeles desde 761 (1.295 en D, 335 en plantilla). Medianas: 171,5 y 181,2 (plataforma/flanco) frente a 164,2 / 162,5 / 158,1 (A/B/D). Se conservaron A/B/C, piel, silueta y canto de caña. No se usaron píxeles del original.
+- [ ] Pendiente: ubicar y medir de forma independiente la franja del canto interior en varios cortes del giro. No añadir cosido sobre el brillo regular que queda.
+
+Rúbrica v2: L2d (0,67 nominal), L5c (0,59), M3b (0,80) y P5a (0,40). Sin doble penalización, nota nueva ni estimación de pesos efectivos. FTS5 fijado al commit inicial y cotejado con las fichas del caso.
+
+Reproducir en un directorio temporal con los mismos archivos que en 761 y el script nuevo; pasar los tres scripts previos en el orden indicado.
+
+```bash
+python estudio_correa_d_asiento.py estudio_sandalia_union_b_talon.py estudio_sandalia_masas_ab.py estudio_sandalia_ancho_tonal_ab.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py original.png
+```

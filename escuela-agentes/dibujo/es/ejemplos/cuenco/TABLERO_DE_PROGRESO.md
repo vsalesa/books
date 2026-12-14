@@ -31,7 +31,9 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda 22:00 Madrid · Reconstrucción del canto del talón 769–774 · 84 cotejos desde la lámina 690; sin nuevo envío.
+**Último cotejo para el SVG:** 14 dic., tanda 22:30 Madrid · Giro de la correa D y asiento en el talón 775–780 · 90 cotejos desde la lámina 690; sin nuevo envío.
+
+**14 dic., tanda 22:30 Madrid:** [Giro de la correa D y asiento en el talón 775–780](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#giro-de-la-correa-d-y-asiento-en-el-talón-775780). 779 rompe parte del brillo de D y coloca una sombra corta bajo el apoyo. El cambio se lee ampliado, pero a tamaño de pie D todavía parece una curva lisa, sin el canto de cuero del original. 779 queda en estudio, 690 sigue de control general y el máster no se tocó.
 
 **14 dic., tanda 22:00 Madrid:** [Reconstrucción del canto del talón 769–774](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#reconstrucción-del-canto-del-talón-769774). En 773 se sustituyó parte del canto con valores locales y se ensayó una sombra más ancha en la plataforma. La línea más clara quedó fuera de esa sustitución: en el pie entero aún manda el ribete. 773 queda en estudio; 690, control general. No cambiaron las correas ni el máster.
 

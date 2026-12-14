@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**14 Dec., 22:30 Madrid session:** [Strap D turn and heel seat 775–780](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#strap-d-turn-and-heel-seat-775780). 779 interrupts part of D’s highlight and places a short shadow beneath its contact. The change reads in close-up, but at whole-foot size D still looks like a smooth curve without the leather edge in the reference. 779 remains a study and 690 the overall control; the master was not touched.
+
 **14 Dec., 22:00 Madrid session:** [Heel sidewall reconstruction 769–774](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#heel-sidewall-reconstruction-769774). 773 replaced part of the sidewall with local values and tested a broader shadow on the platform. The brightest line sat outside that replacement: the trim still dominates in the whole foot. 773 remains a study and 690 the overall control. The straps and master are unchanged.
 
 **14 Dec., 21:30 Madrid session:** [Heel bundles and B overlap map 763–768](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#heel-bundles-and-b-overlap-map-763768). 766 separates several bundles in the heel crop, but the trim still dominates in the whole foot. The B map shows that the lower edge and support converge in the reference; in the study they cross before reaching the return. The strap was not repainted. 766 remains a study, 690 stays as the control and the master is intact.
