@@ -472,3 +472,24 @@ Desde un directorio temporal, pasa el PNG de 631, su cotejo y los scripts de las
 ```bash
 python estudio_sandalia_fibras_partidas.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_y_trama.py
 ```
+
+
+## Planos de luz en suela y cinchas 709–716
+
+**14 dic., tanda 17:30 Madrid.** La 716 da más espesor a la suela a tamaño de pie, pero la luz delantera aún parece un ribete continuo y el giro de las cinchas B y D sigue demasiado liso. Se conserva 690; 716 queda solo como estudio de luz. Sin cambios de nota ni máster.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_PLANOS_DE_ASIENTO_COTEJO.jpg) · [Microrrecortes](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_PLANOS_DE_ASIENTO_MICRORRECORTES.png) · [Rojo frente a 690](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_PLANOS_DE_ASIENTO_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_planos_de_asiento.py).
+
+- [x] Observación previa a la pintura: el original tiene una luz interrumpida en la plataforma, una sombra corta justo debajo y una cara ancha que gira hacia la parte inferior. B y D cambian de valor con el giro del cuero, no reflejan uniformemente.
+- [x] Se cotejaron ocho pruebas distintas con original y 690, incluida la superposición al 50 %. 716 cambia 13.427 píxeles. Medianas (0–255): plataforma 183, canto 176, A 165, B 168, D 160. Piel, contorno, sombra de apoyo, A y C intactos. Sin grano ni hilo nuevos.
+- [ ] 709–712: aislar plataforma, canto, B y D. Las pruebas aisladas no conectan los planos del material.
+- [ ] 713–716: combinar los planos de valor. En 714 se acercan demasiado los tonos de canto y B; 715 levanta el canto pero lo aplana. 716 muestra el grosor en punta y conserva la jerarquía, pero las uniones no tienen suficiente irregularidad a escala final.
+- [ ] Siguiente: unir la cara clara y la que gira con un borde perdido a tramos y una sombra corta localizada, por separado en punta y talón. En B, reconstruir un pliegue definido donde apoya en la suela antes de volver al cosido.
+
+Rúbrica v2: L2d (0,67 nominal), L5c (0,59) y M2d (0,80). Sin doble penalización ni cambio de nota; pesos efectivos no calculados. FTS5 fijado al commit inicial.
+
+Reproducir desde un directorio temporal con las entradas de 631 y los cinco scripts previos:
+    
+```bash
+python estudio_sandalia_planos_de_asiento.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_y_trama.py
+```

@@ -472,3 +472,24 @@ From a temporary directory, pass the 631 PNG, the comparison image and the scrip
 ```bash
 python estudio_sandalia_fibras_partidas.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_y_trama.py
 ```
+
+
+## Light planes on sole and straps 709–716
+
+**14 Dec., 17:30 Madrid session.** 716 gives the sole more thickness at full-foot scale, but the front highlight still looks like a continuous rim and the turns on straps B and D are too smooth. Keep 690; use 716 only as a lighting study. No change to scores or master.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_PLANOS_DE_ASIENTO_COTEJO.jpg) · [Microcrops](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_PLANOS_DE_ASIENTO_MICRORRECORTES.png) · [Red vs. 690](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_PLANOS_DE_ASIENTO_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_planos_de_asiento.py).
+
+- [x] Observed before painting: the original has a broken shelf highlight, a short shadow just below it and a wider face turning beneath it. B and D change with the leather's turn rather than reflecting uniformly.
+- [x] Checked eight distinct trials against the reference and 690, including the 50% overlay. 716 changes 13,427 pixels. Median values (0–255): shelf 183, wall 176, A 165, B 168, D 160. Skin, outline, contact shadow, A and C unchanged. No new grain or thread.
+- [ ] 709–712: isolate the shelf, sole side, B and D. The solo passes leave the material's planes disconnected.
+- [ ] 713–716: combine value planes. 714 brings the wall too close to B in value; 715 lifts the wall but flattens it. 716 shows the toe's thickness and retains the tonal hierarchy; the joins are not irregular enough to be convincing at viewing size.
+- [ ] Next: join the lit and turned faces with a broken, uneven boundary and a short local shadow, independently at the toe and heel. On B, repaint a definite fold where it bears against the sole before trying stitching again.
+
+Rubric v2: L2d (0.67 nominal), L5c (0.59) and M2d (0.80). No double penalty or score change; effective weights not calculated. FTS5 pinned to the starting commit.
+
+Replay from a temporary directory with the 631 inputs and five prior scripts:
+    
+```bash
+python estudio_sandalia_planos_de_asiento.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_y_trama.py
+```

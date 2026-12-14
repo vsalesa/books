@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., 17:00 Madrid session · Split cane fibers and hidden ties 703–708 · 18 comparisons since image 690; no new image sent.
+**Latest comparison for the SVG:** 14 Dec., 17:30 Madrid session · Light planes on sole and straps 709–716 · 26 comparisons since image 690; no new image sent.
+
+### Light planes on sole and straps 709–716
+
+[Comparison](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_PLANOS_DE_ASIENTO_COTEJO.jpg) · [Microcrops](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_PLANOS_DE_ASIENTO_MICRORRECORTES.png) · [Red vs. 690](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_PLANOS_DE_ASIENTO_CAMBIOS.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_planos_de_asiento.py) · [Review and replay](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#light-planes-on-sole-and-straps-709716).
+
+716 gives the sole more thickness at full-foot scale, but the front highlight still looks like a continuous rim and the turns on straps B and D are too smooth. Keep 690; use 716 only as a lighting study. No change to scores or master. Next: join the lit and turned faces with a broken, uneven boundary and a short local shadow, independently at the toe and heel. On B, repaint a definite fold where it bears against the sole before trying stitching again.
 
 ### Split cane fibers and hidden ties 703–708
 

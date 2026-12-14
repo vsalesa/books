@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda 17:00 Madrid · Fibras partidas y atados ocultos 703–708 · 18 cotejos desde la lámina 690; sin nuevo envío.
+**Último cotejo para el SVG:** 14 dic., tanda 17:30 Madrid · Planos de luz en suela y cinchas 709–716 · 26 cotejos desde la lámina 690; sin nuevo envío.
+
+### Planos de luz en suela y cinchas 709–716
+
+[Cotejo](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_PLANOS_DE_ASIENTO_COTEJO.jpg) · [Microrrecortes](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_PLANOS_DE_ASIENTO_MICRORRECORTES.png) · [Rojo frente a 690](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_PLANOS_DE_ASIENTO_CAMBIOS.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_planos_de_asiento.py) · [Revisión y reproducción](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#planos-de-luz-en-suela-y-cinchas-709716).
+
+La 716 da más espesor a la suela a tamaño de pie, pero la luz delantera aún parece un ribete continuo y el giro de las cinchas B y D sigue demasiado liso. Se conserva 690; 716 queda solo como estudio de luz. Sin cambios de nota ni máster. Siguiente: unir la cara clara y la que gira con un borde perdido a tramos y una sombra corta localizada, por separado en punta y talón. En B, reconstruir un pliegue definido donde apoya en la suela antes de volver al cosido.
 
 ### Fibras partidas y atados ocultos 703–708
 
