@@ -1,10 +1,10 @@
 # Strap A · Latest study version
 
-**14 Dec., 00:30 Madrid session.** **545–547.** The reference has irregular relief integrated across the entire face. The short marks look detached in the crop and still read as scratches on a smooth face in the full foot. Keep 452 and rotate to F3 contact with the sandal held fixed.
+**14 Dec., 04:00 Madrid session.** **566–568.** The thread entries no longer look sharply cut in the crop, but the stitches disappear in the full foot. No variant adopted; retain 452.
 
-[![Strap A compression creases 545–547](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_PLIEGUES_COMPRESION_COTEJO.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_PLIEGUES_COMPRESION_COTEJO.jpg)
+[![Compression around strap A thread entries 566–568](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_COMPRESION_HILO_COTEJO.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_COMPRESION_HILO_COTEJO.jpg)
 
-[Review of this trial](costuras/revision/REVISION_ACTUAL.md#strap-a-compression-creases-545547)
+[Review of this trial](costuras/revision/REVISION_ACTUAL.md#compression-around-strap-a-thread-entries-566568)
 
 **Retained base: 452** (center of the first row). It is the working base, not the finished artwork. Instep coverage remains unchanged. **1 of 7 checks verified**; the master file has not been modified.
 

@@ -1,6 +1,6 @@
 # Bowl · What goes into the session context
 
-**Updated: 14 December 2026, 03:30 Madrid.** Rotate to A stitching: check where the thread sinks into the leather and where it reappears in the reference. Keep A’s outline and all of C fixed.
+**Updated: 14 December 2026, 04:00 Madrid.** Next hypothesis: rebuild a short section of the leather plane supporting the toe-facing stitching before adjusting the stitches again. Keep A’s outline and all of C fixed.
 
 | Source | What enters and why | What stays out and when it would help |
 | --- | --- | --- |
@@ -85,3 +85,6 @@ The 12:00 session verified the foot controls and the F2/F3 contact zone; straps 
 
 
 03:30 Madrid: [Lost edges in the lower layer 563–565](../pruebas/pie/suela/canto-y-capas/revision/REVISION_CANTO_FRONTAL.md#lost-edges-in-the-lower-layer-563565). Pinned FTS5 recovered 560–562; reference, control, crop, 50% overlay and full foot were compared. The lost edges no longer drag stitch highlights, but barely break the bands in the full foot. No variant adopted; retain 452. Rotate to A stitching: check where the thread sinks into the leather and where it reappears in the reference. Keep A’s outline and all of C fixed.
+
+
+04:00 Madrid: [Compression around strap A thread entries 566–568](../pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#compression-around-strap-a-thread-entries-566568). Pinned FTS5 packet; reference, control, crop, 50% overlay and full foot checked. The thread entries no longer look sharply cut in the crop, but the stitches disappear in the full foot. No variant adopted; retain 452. Next hypothesis: rebuild a short section of the leather plane supporting the toe-facing stitching before adjusting the stitches again. Keep A’s outline and all of C fixed.

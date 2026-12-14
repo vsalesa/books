@@ -1,9 +1,9 @@
 # Strap A · Edge and material review checklist
 
-**Status: OPEN · 1/7 checks verified.** Last A session 00:30 Madrid, 545–547; remains pending. [Back to the board](../../../../../../TABLERO_DE_PROGRESO.md).
+**Status: OPEN · 1/7 checks verified.** Last A session 04:00 Madrid, 566–568. [Back to the board](../../../../../../TABLERO_DE_PROGRESO.md).
 
 - [x] **Instep coverage, no regression** · **Verified**. The outline of base 452 is preserved; the script checks that skin and sole remain outside the modified area. [Comparison](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_COSTURAS_POR_CANTO_COTEJO.jpg).
-- [ ] **Toe-facing edge: thread origin and path** · **Candidate not accepted**. After row 470, holes 473 and thread arc 474 were tried; the arc is barely visible at the scale of the foot. [Evidence](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_ANCLAJES_HILO_COTEJO.jpg).
+- [ ] **Toe-facing edge: thread origin and path** · **Candidates not accepted**. Trials 566–568 soften the entry but do not make the join legible at full-foot scale. [Compression around strap A thread entries 566–568](#compression-around-strap-a-thread-entries-566568).
 - [ ] **Outer edge: visible segments and disappearance around the turn** · **Candidate not accepted**. Trial 471 disappears when reduced. Distinguish the stitching from the edge highlight; do not fill in hidden segments.
 - [ ] **Frayed fibers near the contact point** · **Candidate not accepted**. Trial 475 does not make the contact read more clearly. Leave the check open and do not strengthen the thread before correcting the leather's tonal masses.
 - [ ] **Leather: broad gradient, broken highlight and wear** · **Candidates not accepted**. The reference has irregular relief integrated across the entire face. The short marks look detached in the crop and still read as scratches on a smooth face in the full foot. Keep 452 and rotate to F3 contact with the sandal held fixed. [Details](#strap-a-compression-creases-545547).
@@ -115,3 +115,21 @@ Rubric v2: L2g (0.45 nominal), coherent micro-relief lighting and shadow; M4a (0
 Prepare the pie-correas group in an empty external directory, pinning `f232a8158a94795b9b99c93a9923d68175f96d36`.
 
     python /path/to/estudio_a_pliegues_compresion.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
+
+## Compression around strap A thread entries 566–568
+
+**14 Dec., 04:00 Madrid session.** The thread entries no longer look sharply cut in the crop, but the stitches disappear in the full foot. No variant adopted; retain 452.
+
+[Compression around strap A thread entries 566–568](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_COMPRESION_HILO_COTEJO.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/scripts/estudio_hilo_a_compresion.py).
+
+- [x] **Verified:** 98, 151 and 150 pixels changed within the stitching mask. Outline, skin, sole and other straps are untouched.
+- [ ] **566, rejected:** three groups leave faint highlights without reading as thread when reduced.
+- [ ] **567, rejected:** the partly sunk stitch reads in the crop but its path disappears in the full foot.
+- [ ] **568, rejected:** stronger highlights reveal isolated accents without showing where the thread is held.
+- [ ] **Pending:** first test the small strip of leather compressed beside the edge; add thread only where needed.
+
+Rubric v2: M2d (0.80 nominal), continuity of the join; L2g (0.45), coherent micro-relief, without double penalty. Effective weights not calculated; no changes to scores or master. Stitching diagnosis was assisted; depression position and extent were tested without further guidance.
+
+Prepare the pie-correas group in an empty external directory, pinning `9645c849082ee5dc21c2ea434532da387484aba2`.
+
+    python /path/to/estudio_hilo_a_compresion.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png

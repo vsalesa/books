@@ -1,10 +1,10 @@
 # Correa A · Última versión de estudio
 
-**14 dic., tanda 00:30 Madrid.** **545–547.** En el original hay relieve irregular integrado en toda la cara. Las marcas cortas se ven separadas al ampliar y en el pie entero siguen leyendo como rayas sobre una cara lisa. Se conserva 452; se rota al apoyo de F3 con la sandalia fija.
+**14 dic., tanda 04:00 Madrid.** **566–568.** Las entradas del hilo dejan de verse como un corte abrupto en el recorte, pero las puntadas se pierden en el pie entero. No se incorpora ninguna variante; se conserva 452.
 
-[![Pliegues de compresión A 545–547](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_PLIEGUES_COMPRESION_COTEJO.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_PLIEGUES_COMPRESION_COTEJO.jpg)
+[![Compresión de las entradas del hilo A 566–568](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_COMPRESION_HILO_COTEJO.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_COMPRESION_HILO_COTEJO.jpg)
 
-[Revisión de esta prueba](costuras/revision/REVISION_ACTUAL.md#pliegues-de-compresión-a-545547)
+[Revisión de esta prueba](costuras/revision/REVISION_ACTUAL.md#compresión-de-las-entradas-del-hilo-a-566568)
 
 **Base que conservo: 452** (centro de la primera fila). Es la base de trabajo, no el acabado. La cobertura del empeine sigue fija. **1 de 7 comprobaciones verificadas**; no se ha modificado el máster.
 

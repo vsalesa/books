@@ -1,6 +1,6 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
-**Actualizado: 14 de diciembre de 2026, 03:30 Madrid.** Se rota al cosido de A: comprobar en el original dónde la hebra se hunde en el cuero y dónde reaparece. Mantener el contorno de A y toda C.
+**Actualizado: 14 de diciembre de 2026, 04:00 Madrid.** Próxima hipótesis: reconstruir un tramo corto del plano que sostiene el cosido hacia los dedos antes de ajustar otra vez las puntadas. Mantener el contorno de A y toda C.
 
 | Fuente | Qué entra y por qué | Qué queda fuera y cuándo sería útil |
 | --- | --- | --- |
@@ -85,3 +85,6 @@ Tanda 16:00: [salida de B bajo A](../pruebas/pie/correas/conjunto/recorrido-y-fo
 
 
 03:30 Madrid: [Pérdidas de borde en la capa baja 563–565](../pruebas/pie/suela/canto-y-capas/revision/REVISION_CANTO_FRONTAL.md#pérdidas-de-borde-en-la-capa-baja-563565). FTS5 al SHA fijado recuperó 560–562; se compararon original, control, recorte, 50 % y pie. Las pérdidas de borde ya no arrastran los blancos de la costura, pero apenas rompen las bandas en el pie entero. No se incorpora ninguna variante; se conserva 452. Se rota al cosido de A: comprobar en el original dónde la hebra se hunde en el cuero y dónde reaparece. Mantener el contorno de A y toda C.
+
+
+04:00 Madrid: [Compresión de las entradas del hilo A 566–568](../pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#compresión-de-las-entradas-del-hilo-a-566568). Paquete FTS5 fijado; original, control, recorte, 50 % y pie comprobados. Las entradas del hilo dejan de verse como un corte abrupto en el recorte, pero las puntadas se pierden en el pie entero. No se incorpora ninguna variante; se conserva 452. Próxima hipótesis: reconstruir un tramo corto del plano que sostiene el cosido hacia los dedos antes de ajustar otra vez las puntadas. Mantener el contorno de A y toda C.

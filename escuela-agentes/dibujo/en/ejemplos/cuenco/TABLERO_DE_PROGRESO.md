@@ -31,7 +31,11 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., 03:30 Madrid session · Lost edges in the lower layer 563–565 · 72 new comparisons since sharing 491–493.
+**Latest comparison for the SVG:** 14 Dec., 04:00 Madrid session · Compression around strap A thread entries 566–568 · 75 new comparisons since sharing 491–493.
+
+### Compression around strap A thread entries 566–568
+
+[Compression around strap A thread entries 566–568](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_COMPRESION_HILO_COTEJO.jpg) · [566–568](pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#compression-around-strap-a-thread-entries-566568). The thread entries no longer look sharply cut in the crop, but the stitches disappear in the full foot. No variant adopted; retain 452.
 
 ### Lost edges in the lower layer 563–565
 

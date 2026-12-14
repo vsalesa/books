@@ -1,9 +1,9 @@
 # Correa A · Lista de la revisión de cantos y material
 
-**Estado: ABIERTA · 1/7 comprobaciones verificadas.** Última tanda A 00:30 Madrid, 545–547; queda pendiente. [Volver al tablero](../../../../../../TABLERO_DE_PROGRESO.md).
+**Estado: ABIERTA · 1/7 comprobaciones verificadas.** Última tanda A 04:00 Madrid, 566–568. [Volver al tablero](../../../../../../TABLERO_DE_PROGRESO.md).
 
 - [x] **Cobertura del empeine, sin regresión** · **Verificada**. El contorno de la base 452 se mantiene; el script comprueba que la piel y la suela quedan fuera de la zona modificada. [Cotejo](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_COSTURAS_POR_CANTO_COTEJO.jpg).
-- [ ] **Canto hacia los dedos: raíz y paso del hilo** · **Candidato no aceptado**. Después de la hilera 470, se probaron perforaciones 473 y arco de hilo 474; el arco apenas se distingue a tamaño del pie. [Evidencia](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_ANCLAJES_HILO_COTEJO.jpg).
+- [ ] **Canto hacia los dedos: raíz y paso del hilo** · **Candidatos no aceptados**. Las 566–568 suavizan la entrada, pero no hacen legible la unión a escala del pie. [Compresión de las entradas del hilo A 566–568](#compresión-de-las-entradas-del-hilo-a-566568).
 - [ ] **Canto exterior: tramos visibles y pérdida en el giro** · **Candidato no aceptado**. La 471 se pierde al reducir. Distinguir el cosido del brillo del canto; no rellenar los tramos ocultos.
 - [ ] **Hebras deshilachadas junto al apoyo** · **Candidato no aceptado**. La 475 no mejora la lectura del apoyo. Mantener abierto y no intensificar el hilo antes de corregir las masas del cuero.
 - [ ] **Cuero: degradado ancho, brillo roto y desgaste** · **Candidatos no aceptados**. En el original hay relieve irregular integrado en toda la cara. Las marcas cortas se ven separadas al ampliar y en el pie entero siguen leyendo como rayas sobre una cara lisa. Se conserva 452; se rota al apoyo de F3 con la sandalia fija. [Detalle](#pliegues-de-compresión-a-545547).
@@ -115,3 +115,21 @@ Rúbrica v2: L2g (0,45 nominal), coherencia de luz y sombra de microrelieve; M4a
 Preparar el grupo pie-correas en un directorio externo vacío, fijando `f232a8158a94795b9b99c93a9923d68175f96d36`.
 
     python /path/to/estudio_a_pliegues_compresion.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
+
+## Compresión de las entradas del hilo A 566–568
+
+**14 dic., tanda 04:00 Madrid.** Las entradas del hilo dejan de verse como un corte abrupto en el recorte, pero las puntadas se pierden en el pie entero. No se incorpora ninguna variante; se conserva 452.
+
+[Compresión de las entradas del hilo A 566–568](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_COMPRESION_HILO_COTEJO.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/scripts/estudio_hilo_a_compresion.py).
+
+- [x] **Verificado:** cambian 98, 151 y 150 píxeles dentro de la máscara del cosido. Contorno, piel, suela y otras correas quedan intactos.
+- [ ] **566, descartado:** tres grupos dejan puntos de luz tenues, sin lectura de hilo al reducir.
+- [ ] **567, descartado:** la puntada parcialmente hundida se distingue en recorte, pero el recorrido se pierde en conjunto.
+- [ ] **568, descartado:** el claro más intenso hace visibles acentos aislados sin mostrar dónde se sujeta el hilo.
+- [ ] **Pendiente:** probar primero el pequeño plano de cuero que se comprime junto al canto; añadir hilo solo en los tramos necesarios.
+
+Rúbrica v2: M2d (0,80 nominal), continuidad de la unión; L2g (0,45), microrelieve coherente, sin doble penalización. Pesos efectivos no calculados y sin cambios de nota ni máster. Diagnóstico del cosido asistido; la posición y amplitud de las depresiones se probaron sin indicación adicional.
+
+Preparar el grupo pie-correas en un directorio externo vacío, fijando `9645c849082ee5dc21c2ea434532da387484aba2`.
+
+    python /path/to/estudio_hilo_a_compresion.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
