@@ -31,7 +31,9 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., 22:30 Madrid session · Strap D turn and heel seat 775–780 · 90 comparisons since image 690; no new image sent.
+**Latest comparison for the SVG:** 14 Dec., 23:00 Madrid session · Light cross-sections on D and heel 781–786 · 96 comparisons since image 690; no new image sent.
+
+**14 Dec., 23:00 Madrid session:** [Light cross-sections on D and heel 781–786](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#light-cross-sections-on-d-and-heel-781786). The heel cuts find peaks on both sides of the join: there is no single ridge to remove in one pass. 785 breaks some sections, but the whole foot still shows a trim-like band. D still differs in profile, not just shading. 785 is a study; 690 remains the overall control; the master is intact.
 
 **14 Dec., 22:30 Madrid session:** [Strap D turn and heel seat 775–780](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#strap-d-turn-and-heel-seat-775780). 779 interrupts part of D’s highlight and places a short shadow beneath its contact. The change reads in close-up, but at whole-foot size D still looks like a smooth curve without the leather edge in the reference. 779 remains a study and 690 the overall control; the master was not touched.
 

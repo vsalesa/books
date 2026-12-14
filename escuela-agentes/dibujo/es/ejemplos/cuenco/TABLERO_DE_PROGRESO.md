@@ -31,7 +31,9 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda 22:30 Madrid · Giro de la correa D y asiento en el talón 775–780 · 90 cotejos desde la lámina 690; sin nuevo envío.
+**Último cotejo para el SVG:** 14 dic., tanda 23:00 Madrid · Cortes de luz en D y en el talón 781–786 · 96 cotejos desde la lámina 690; sin nuevo envío.
+
+**14 dic., tanda 23:00 Madrid:** [Cortes de luz en D y en el talón 781–786](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#cortes-de-luz-en-d-y-en-el-talón-781786). Los cortes del talón encuentran máximos a ambos lados de la junta: no hay una sola cresta que se pueda quitar de una pasada. La 785 quiebra algunos tramos, pero el pie entero aún muestra un ribete. En D persiste una diferencia de perfil, no solo de sombra. 785 queda en estudio; 690, control general; máster intacto.
 
 **14 dic., tanda 22:30 Madrid:** [Giro de la correa D y asiento en el talón 775–780](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#giro-de-la-correa-d-y-asiento-en-el-talón-775780). 779 rompe parte del brillo de D y coloca una sombra corta bajo el apoyo. El cambio se lee ampliado, pero a tamaño de pie D todavía parece una curva lisa, sin el canto de cuero del original. 779 queda en estudio, 690 sigue de control general y el máster no se tocó.
 

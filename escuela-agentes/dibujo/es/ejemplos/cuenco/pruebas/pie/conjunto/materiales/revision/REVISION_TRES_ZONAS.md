@@ -694,3 +694,22 @@ Reproducir en un directorio temporal con los mismos archivos que en 761 y el scr
 ```bash
 python estudio_correa_d_asiento.py estudio_sandalia_union_b_talon.py estudio_sandalia_masas_ab.py estudio_sandalia_ancho_tonal_ab.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py original.png
 ```
+
+## Cortes de luz en D y en el talón 781–786
+
+**14 dic., tanda 23:00 Madrid.** Los cortes del talón encuentran máximos a ambos lados de la junta: no hay una sola cresta que se pueda quitar de una pasada. La 785 quiebra algunos tramos, pero el pie entero aún muestra un ribete. En D persiste una diferencia de perfil, no solo de sombra. 785 queda en estudio; 690, control general; máster intacto.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_CORTES_D_SUELA_COTEJO.jpg) · [Microrrecortes](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_CORTES_D_SUELA_MICRORRECORTES.png) · [Rojo frente a 779](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_CORTES_D_SUELA_CAMBIOS.png) · [Mapa de cortes](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_CORTES_D_SUELA_MAPA.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_cortes_d_y_suela.py).
+
+- [x] Se cotejaron tres cortes transversales de D (arriba, centro y retorno) en original, 761 y 779. Los dos primeros alcanzan fondo claro en la copia mientras aún recorren el cuero de la referencia. La misma posición en el lienzo no equivale al mismo lugar de la pieza. En D solo se ensayó la sombra interior donde ya había material.
+- [x] Se tomaron seis cortes verticales en torno a la junta de la 779. El máximo local cae +4, −2, +4, −3, −3 y +4 px respecto al límite de plataforma, de izquierda a derecha (x1198/1213/1228/1243/1258/1273). Los puntos rojos señalan máximos; no son una línea de cosido ni deben unirse como una única cresta.
+- [x] Se inspeccionaron 781/782 (sustitución estrecha de valores del estudio), 783 (rellenos cortos de luz), 784 (solo D), 785 (ambas zonas) y 786 (mayor amplitud). 785 cambia 979 px frente a 779: 385 en D y 594 en la unión de la suela. Medianas plataforma/flanco 171,5/181,2; A/B/D 164,2/162,5/156,5. Protegidos A/B/C y el máster. No se incorporaron píxeles de la referencia.
+- [ ] Pendiente: separar en el diagnóstico los máximos del labio de arriba y los de la cara lateral. No volver a intervenir D para compensar con sombra un contorno que se conserva.
+
+Rúbrica v2: L2d (0,67 nominal), L5c (0,59), M2d (0,80). Sin doble penalización, nota nueva ni estimación de pesos efectivos. FTS5 fijado al commit inicial y cotejado con las fichas del caso.
+
+Reproducir en un directorio temporal con los mismos archivos que en 779 y el nuevo script; pasar los cuatro scripts previos en el orden indicado.
+
+```bash
+python estudio_cortes_d_y_suela.py estudio_correa_d_asiento.py estudio_sandalia_union_b_talon.py estudio_sandalia_masas_ab.py estudio_sandalia_ancho_tonal_ab.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py original.png
+```

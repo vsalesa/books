@@ -694,3 +694,22 @@ Reproduce in a temporary directory with the same files as 761 and the new script
 ```bash
 python estudio_correa_d_asiento.py estudio_sandalia_union_b_talon.py estudio_sandalia_masas_ab.py estudio_sandalia_ancho_tonal_ab.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py original.png
 ```
+
+## Light cross-sections on D and heel 781–786
+
+**14 Dec., 23:00 Madrid session.** The heel cuts find peaks on both sides of the join: there is no single ridge to remove in one pass. 785 breaks some sections, but the whole foot still shows a trim-like band. D still differs in profile, not just shading. 785 is a study; 690 remains the overall control; the master is intact.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_CORTES_D_SUELA_COTEJO.jpg) · [Microcrops](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_CORTES_D_SUELA_MICRORRECORTES.png) · [Red changes from 779](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_CORTES_D_SUELA_CAMBIOS.png) · [Cross-section map](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_CORTES_D_SUELA_MAPA.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_cortes_d_y_suela.py).
+
+- [x] Compared three cross-sections of D (upper, middle and return) on the reference, 761 and 779. The first two reach the light background in the study while crossing leather on the reference. The same canvas position is not the same place on the part. On D only the inner shadow where material already existed was tested.
+- [x] Took six vertical cuts around the seam of 779. The local peak is +4, −2, +4, −3, −3 and +4 px from the platform edge, left to right (x1198/1213/1228/1243/1258/1273). The red dots are peaks, not the stitching line; they should not be joined into a single ridge.
+- [x] Inspected 781/782 (narrow replacement of study values), 783 (short light patches), 784 (D only), 785 (both zones) and 786 (stronger changes). 785 changes 979 px from 779: 385 on D and 594 at the sole join. Platform/sidewall medians 171.5/181.2; A/B/D 164.2/162.5/156.5. A/B/C and the master were protected. No reference pixels were incorporated.
+- [ ] Pending: separate peaks of the upper lip and side face in the diagnosis. Do not try to offset D’s retained outline with further shading.
+
+Rubric v2: L2d (0.67 nominal), L5c (0.59), M2d (0.80). No double penalty, new score or estimated effective weights. FTS5 pinned to the starting commit and checked against the case sheets.
+
+Reproduce in a temporary directory with the same files as 779 and the new script, passing the four prior scripts in the order shown.
+
+```bash
+python estudio_cortes_d_y_suela.py estudio_correa_d_asiento.py estudio_sandalia_union_b_talon.py estudio_sandalia_masas_ab.py estudio_sandalia_ancho_tonal_ab.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py original.png
+```
