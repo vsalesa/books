@@ -1,6 +1,6 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
-**Actualizado: 14 de diciembre de 2026, 02:30 Madrid.** Se rota al canto frontal de la suela: comprobar si la alternancia de espesor visible rompe las bandas paralelas sin tocar el pespunte.
+**Actualizado: 14 de diciembre de 2026, 03:00 Madrid.** Próxima hipótesis: hacer pérdidas cortas de borde en la capa baja con valores de zonas seguras, sin arrastrar el brillo de la costura ni mover el contorno.
 
 | Fuente | Qué entra y por qué | Qué queda fuera y cuándo sería útil |
 | --- | --- | --- |
@@ -79,3 +79,6 @@ Tanda 16:00: [salida de B bajo A](../pruebas/pie/correas/conjunto/recorrido-y-fo
 
 
 02:30 Madrid: [Plano contiguo al asiento de B 557–559](../pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#plano-contiguo-al-asiento-de-b-557559). FTS5 al SHA fijado: antecedente visual y plan de B; recorte, 50 % y pie entero comprobados. La sombra contigua y el rebote distinguen algo mejor los planos en el recorte, pero el remate de B sigue estrecho y oscuro en el pie entero. No se incorpora ninguna variante; se conserva 452. Se rota al canto frontal de la suela: comprobar si la alternancia de espesor visible rompe las bandas paralelas sin tocar el pespunte.
+
+
+03:00 Madrid: [Capas desfasadas en el canto frontal 560–562](../pruebas/pie/suela/canto-y-capas/revision/REVISION_CANTO_FRONTAL.md#capas-desfasadas-en-el-canto-frontal-560562). FTS5 al SHA fijado: antecedente visual y revisión del canto; se compararon original, control, recorte, 50 % y pie. Desfasar las capas rompe el paralelismo al ampliar, pero el pie entero conserva la banda uniforme. En 560 y 562 el remuestreo llega a arrastrar claros bajo el pespunte. Se conserva 452. Próxima hipótesis: hacer pérdidas cortas de borde en la capa baja con valores de zonas seguras, sin arrastrar el brillo de la costura ni mover el contorno.

@@ -53,3 +53,21 @@ The oblique fiber clusters avoid the dark spots of 514. Even the strongest test 
 - [ ] **517:** wider relief reinforces regular bands instead of breaking their continuity. L5c (0.59 nominal); no double penalty.
 
 After two approaches without a full-foot gain, leave the sole open and rotate to one visible stitch segment on strap A. Keep its leather silhouette and C untouched. No effective weights assigned. Scores and master unchanged.
+
+## Offset layers on the front edge 560–562
+
+**14 Dec., 03:00 Madrid session.** Offsetting the layers breaks their parallel appearance in the crop, but the band still looks uniform in the full foot. In 560 and 562, resampling also drags highlights beneath the stitching. Retain 452.
+
+[Offset layers on the front edge 560–562](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/canto-y-capas/imagenes/PIE_SUELA_CAPAS_DESFASADAS_COTEJO.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/canto-y-capas/scripts/estudio_suela_capas_desfasadas.py).
+
+- [x] **Verified:** 1,026, 937 and 1,333 pixels changed within the inner mask. The stitch line and outer outline did not move.
+- [ ] **560, rejected:** the upper layer drags highlights beneath the stitches and reads as wavy piping.
+- [ ] **561, rejected:** lower-layer variation does not change the full-foot read.
+- [ ] **562, rejected:** offsetting both layers retains the banding and drags the piping.
+- [ ] **Pending:** keep the lower-layer gaps separate from the stitching in the sampling area as well as in the output mask.
+
+Rubric v2: L5c (0.59 nominal), where edges are firm, soft or lost; M4a (0.50), wear placed according to its cause. No double penalty, effective weights, or changes to scores or master.
+
+Prepare the pie-correas group in an empty external directory, pinning `1759b928d653696117aa530c56f79a05c228507f`.
+
+    python /path/to/estudio_suela_capas_desfasadas.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png

@@ -31,7 +31,11 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., 02:30 Madrid session · Adjacent plane at the seat of B 557–559 · 66 new comparisons since sharing 491–493.
+**Latest comparison for the SVG:** 14 Dec., 03:00 Madrid session · Offset layers on the front edge 560–562 · 69 new comparisons since sharing 491–493.
+
+### Offset layers on the front edge 560–562
+
+[Offset layers on the front edge 560–562](../../../common/ejemplos/cuenco/pruebas/pie/suela/canto-y-capas/imagenes/PIE_SUELA_CAPAS_DESFASADAS_COTEJO.jpg) · [560–562](pruebas/pie/suela/canto-y-capas/revision/REVISION_CANTO_FRONTAL.md#offset-layers-on-the-front-edge-560562). Offsetting the layers breaks their parallel appearance in the crop, but the band still looks uniform in the full foot. In 560 and 562, resampling also drags highlights beneath the stitching. Retain 452.
 
 ### Adjacent plane at the seat of B 557–559
 

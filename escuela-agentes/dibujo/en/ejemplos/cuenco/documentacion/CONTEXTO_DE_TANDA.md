@@ -1,6 +1,6 @@
 # Bowl · What goes into the session context
 
-**Updated: 14 December 2026, 02:30 Madrid.** Rotate to the sole’s front edge: test whether varying the visible thickness breaks the parallel bands without touching the stitching.
+**Updated: 14 December 2026, 03:00 Madrid.** Next hypothesis: lose the edge briefly in selected stretches of the lower layer using values from protected sample areas, without dragging stitch highlights or moving the outline.
 
 | Source | What enters and why | What stays out and when it would help |
 | --- | --- | --- |
@@ -79,3 +79,6 @@ The 12:00 session verified the foot controls and the F2/F3 contact zone; straps 
 
 
 02:30 Madrid: [Adjacent plane at the seat of B 557–559](../pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#adjacent-plane-at-the-seat-of-b-557559). Pinned FTS5: prior visual evidence and B plan; crop, 50% overlay and full foot checked. The neighboring shadow and bounce separate the planes slightly better in the crop, but the end of B still looks narrow and dark in the full foot. No variant adopted; keep 452. Rotate to the sole’s front edge: test whether varying the visible thickness breaks the parallel bands without touching the stitching.
+
+
+03:00 Madrid: [Offset layers on the front edge 560–562](../pruebas/pie/suela/canto-y-capas/revision/REVISION_CANTO_FRONTAL.md#offset-layers-on-the-front-edge-560562). Pinned FTS5: prior visual evidence and front edge review; reference, control, crop, 50% overlay and full foot were compared. Offsetting the layers breaks their parallel appearance in the crop, but the band still looks uniform in the full foot. In 560 and 562, resampling also drags highlights beneath the stitching. Retain 452. Next hypothesis: lose the edge briefly in selected stretches of the lower layer using values from protected sample areas, without dragging stitch highlights or moving the outline.

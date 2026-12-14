@@ -31,7 +31,11 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda 02:30 Madrid · Plano contiguo al asiento de B 557–559 · 66 cotejos nuevos desde el envío 491–493.
+**Último cotejo para el SVG:** 14 dic., tanda 03:00 Madrid · Capas desfasadas en el canto frontal 560–562 · 69 cotejos nuevos desde el envío 491–493.
+
+### Capas desfasadas en el canto frontal 560–562
+
+[Capas desfasadas en el canto frontal 560–562](../../../common/ejemplos/cuenco/pruebas/pie/suela/canto-y-capas/imagenes/PIE_SUELA_CAPAS_DESFASADAS_COTEJO.jpg) · [560–562](pruebas/pie/suela/canto-y-capas/revision/REVISION_CANTO_FRONTAL.md#capas-desfasadas-en-el-canto-frontal-560562). Desfasar las capas rompe el paralelismo al ampliar, pero el pie entero conserva la banda uniforme. En 560 y 562 el remuestreo llega a arrastrar claros bajo el pespunte. Se conserva 452.
 
 ### Plano contiguo al asiento de B 557–559
 

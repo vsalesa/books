@@ -53,3 +53,21 @@ Los grupos oblicuos de fibras evitan las manchas oscuras de 514. En el pie enter
 - [ ] **517:** el relieve más ancho refuerza las bandas regulares en vez de romper su continuidad. L5c (0,59 nominal); sin doble penalización.
 
 Tras dos enfoques sin mejora en el pie entero, dejar la suela abierta y rotar a un tramo visible del cosido de la correa A, sin modificar su silueta de cuero ni C. Sin pesos efectivos asignados. No cambian notas ni máster.
+
+## Capas desfasadas en el canto frontal 560–562
+
+**14 dic., tanda 03:00 Madrid.** Desfasar las capas rompe el paralelismo al ampliar, pero el pie entero conserva la banda uniforme. En 560 y 562 el remuestreo llega a arrastrar claros bajo el pespunte. Se conserva 452.
+
+[Capas desfasadas en el canto frontal 560–562](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/canto-y-capas/imagenes/PIE_SUELA_CAPAS_DESFASADAS_COTEJO.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/canto-y-capas/scripts/estudio_suela_capas_desfasadas.py).
+
+- [x] **Verificado:** cambian 1.026, 937 y 1.333 píxeles dentro de la máscara interior. La línea del pespunte y el contorno externo no se mueven.
+- [ ] **560, descartado:** la capa superior arrastra claros debajo de las puntadas y se lee como un ribete ondulado.
+- [ ] **561, descartado:** la variación inferior no cambia la lectura del pie entero.
+- [ ] **562, descartado:** el desfase de las dos capas conserva el efecto de bandas y arrastra el ribete.
+- [ ] **Pendiente:** separar las interrupciones de la capa inferior del pespunte también en el área de muestreo, no solo en la máscara de salida.
+
+Rúbrica v2: L5c (0,59 nominal), dónde se endurece, suaviza o pierde el borde; M4a (0,50), desgaste situado por causa. Sin doble penalización, pesos efectivos, cambios de nota ni máster.
+
+Preparar el grupo pie-correas en un directorio externo vacío, fijando `1759b928d653696117aa530c56f79a05c228507f`.
+
+    python /path/to/estudio_suela_capas_desfasadas.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
