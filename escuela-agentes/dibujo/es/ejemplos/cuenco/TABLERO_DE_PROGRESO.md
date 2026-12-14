@@ -31,7 +31,11 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda 00:30 Madrid · Pliegues de compresión A 545–547 · 54 cotejos nuevos desde el envío 491–493.
+**Último cotejo para el SVG:** 14 dic., tanda 01:00 Madrid · Penumbra bajo F3 548–550 · 57 cotejos nuevos desde el envío 491–493.
+
+### Penumbra bajo F3 548–550
+
+[Penumbra bajo F3 548–550](../../../common/ejemplos/cuenco/pruebas/pie/dedos/f3/apoyo/imagenes/PIE_F3_PENUMBRA_COTEJO.jpg) · [548–550](pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#penumbra-bajo-f3-548550). La penumbra se distingue al ampliar, pero se funde con la franja continua que ya hay bajo los dedos. No mejora el apoyo de F3 en el pie entero. Se conserva 452.
 
 ### Pliegues de compresión A 545–547
 

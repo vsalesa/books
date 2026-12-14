@@ -31,7 +31,11 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., 00:30 Madrid session · Strap A compression creases 545–547 · 54 new comparisons since sharing 491–493.
+**Latest comparison for the SVG:** 14 Dec., 01:00 Madrid session · Penumbra beneath F3 548–550 · 57 new comparisons since sharing 491–493.
+
+### Penumbra beneath F3 548–550
+
+[Penumbra beneath F3 548–550](../../../common/ejemplos/cuenco/pruebas/pie/dedos/f3/apoyo/imagenes/PIE_F3_PENUMBRA_COTEJO.jpg) · [548–550](pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#penumbra-beneath-f3-548550). The penumbra is visible in the crop but merges with the continuous band already beneath the toes. F3 does not read as better grounded in the full foot. Keep 452.
 
 ### Strap A compression creases 545–547
 

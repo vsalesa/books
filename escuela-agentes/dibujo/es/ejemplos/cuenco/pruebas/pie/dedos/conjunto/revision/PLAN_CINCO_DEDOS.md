@@ -147,3 +147,21 @@ Rúbrica v2: L5d (0,49 nominal), brillo de la placa; L5c (0,59), dónde se pierd
 Preparar el grupo pie-correas en un directorio externo vacío, fijando 92b2eaa42e9b0d8c7a79d39cc73b51c9eb5938f6.
 
     python /path/to/estudio_f2_una_sin_raya.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
+
+## Penumbra bajo F3 548–550
+
+**14 dic., tanda 01:00 Madrid.** La penumbra se distingue al ampliar, pero se funde con la franja continua que ya hay bajo los dedos. No mejora el apoyo de F3 en el pie entero. Se conserva 452.
+
+[Penumbra bajo F3 548–550](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/f3/apoyo/imagenes/PIE_F3_PENUMBRA_COTEJO.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/f3/apoyo/scripts/estudio_f3_penumbra.py).
+
+- [x] **Verificado:** cambian 115, 288 y 358 píxeles solo bajo F3. Piel, uñas, correas y pespunte conservados.
+- [ ] **548, descartado:** la sombra corta se pierde al reducir.
+- [ ] **549, descartado:** la penumbra creciente se distingue en recorte, pero no interrumpe la franja continua.
+- [ ] **550, descartado:** el apoyo asimétrico no se separa de la sombra vecina en el pie entero.
+- [ ] **Siguiente:** reconstruir el plano receptor entre los apoyos, en vez de añadir otra sombra encima de la franja; no tocar uñas ni silueta. Cotejar el claro entre F3 y F2, no solo el oscuro debajo.
+
+Rúbrica v2: P5a (0,40 nominal), anclaje real; L3e (0,55), crecimiento de la penumbra como diagnóstico, sin penalizar de nuevo el fallo de contacto. Pesos efectivos no calculados. Detección de esta franja a partir del cotejo; sin cambio de nota ni máster.
+
+Preparar el grupo pie-correas en un directorio externo vacío, fijando `76f1e54e37b515df3ef8e6e2f845b398d1845bd1`.
+
+    python /path/to/estudio_f3_penumbra.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png

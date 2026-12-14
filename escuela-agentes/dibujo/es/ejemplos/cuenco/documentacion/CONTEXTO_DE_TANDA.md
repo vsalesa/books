@@ -1,6 +1,6 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
-**Actualizado: 14 de diciembre de 2026, 00:30 Madrid.** Se cierra la tanda de A sin aceptar variante. Próximo foco: sombra de contacto bajo F3; consultar el plan de cinco dedos, el original, 452 y la rúbrica de apoyo.
+**Actualizado: 14 de diciembre de 2026, 01:00 Madrid.** F3 abierto; conservar 452 y revisar el plano receptor entre los puntos de apoyo sin oscurecer toda la franja. Correas, uñas y perfil fijos.
 
 | Fuente | Qué entra y por qué | Qué queda fuera y cuándo sería útil |
 | --- | --- | --- |
@@ -67,3 +67,6 @@ Tanda 16:00: [salida de B bajo A](../pruebas/pie/correas/conjunto/recorrido-y-fo
 
 
 00:30 Madrid: [Pliegues de compresión A 545–547](../pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#pliegues-de-compresión-a-545547). FTS5 al SHA fijado, recorte anclado, superposición diagnóstica al 50 % y pie entero; no fue necesario QMD. En el original hay relieve irregular integrado en toda la cara. Las marcas cortas se ven separadas al ampliar y en el pie entero siguen leyendo como rayas sobre una cara lisa. Se conserva 452; se rota al apoyo de F3 con la sandalia fija.
+
+
+01:00 Madrid: [Penumbra bajo F3 548–550](../pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#penumbra-bajo-f3-548550). FTS5 al SHA fijado localizó el plan; se verificaron original, control, recorte, 50 %, pie y escena. La penumbra se distingue al ampliar, pero se funde con la franja continua que ya hay bajo los dedos. No mejora el apoyo de F3 en el pie entero. Se conserva 452.

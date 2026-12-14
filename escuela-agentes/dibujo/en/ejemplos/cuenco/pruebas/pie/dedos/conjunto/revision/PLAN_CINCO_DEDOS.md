@@ -147,3 +147,21 @@ Rubric v2: L5d (0.49 nominal), plate highlight; L5c (0.59), where its edge fades
 Prepare the pie-correas group in an empty external directory, pinned to 92b2eaa42e9b0d8c7a79d39cc73b51c9eb5938f6.
 
     python /path/to/estudio_f2_una_sin_raya.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
+
+## Penumbra beneath F3 548–550
+
+**14 Dec., 01:00 Madrid session.** The penumbra is visible in the crop but merges with the continuous band already beneath the toes. F3 does not read as better grounded in the full foot. Keep 452.
+
+[Penumbra beneath F3 548–550](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/f3/apoyo/imagenes/PIE_F3_PENUMBRA_COTEJO.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/f3/apoyo/scripts/estudio_f3_penumbra.py).
+
+- [x] **Verified:** only 115, 288 and 358 pixels beneath F3 changed. Skin, nails, straps and stitching preserved.
+- [ ] **548, rejected:** the short contact shadow disappears at smaller scale.
+- [ ] **549, rejected:** the widening penumbra reads in the crop but does not break the continuous band.
+- [ ] **550, rejected:** the asymmetric contact does not separate from the adjacent shadow in the full foot.
+- [ ] **Next:** rebuild the receiving plane between contact points instead of layering another shadow onto the band; keep nails and silhouette fixed. Compare the light gap between F3 and F2, not just the dark beneath.
+
+Rubric v2: P5a (0.40 nominal), actual contact anchor; L3e (0.55), penumbra growth as a diagnostic, without penalizing the contact defect twice. Effective weights not calculated. Band identified from the comparison; no change to scores or master.
+
+Prepare the pie-correas group in an empty external directory, pinning `76f1e54e37b515df3ef8e6e2f845b398d1845bd1`.
+
+    python /path/to/estudio_f3_penumbra.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png

@@ -1,6 +1,6 @@
 # Bowl · What goes into the session context
 
-**Updated: 14 December 2026, 00:30 Madrid.** A session closed without adopting a variant. Next focus: contact shadow beneath F3; consult the five-toe plan, reference, 452 and contact rubric.
+**Updated: 14 December 2026, 01:00 Madrid.** F3 remains open; keep 452 and review the receiving plane between contact points without darkening the whole band. Straps, nails and outline held fixed.
 
 | Source | What enters and why | What stays out and when it would help |
 | --- | --- | --- |
@@ -67,3 +67,6 @@ The 12:00 session verified the foot controls and the F2/F3 contact zone; straps 
 
 
 00:30 Madrid: [Strap A compression creases 545–547](../pruebas/pie/correas/a/costuras/revision/REVISION_ACTUAL.md#strap-a-compression-creases-545547). Pinned FTS5, anchored crop, diagnostic 50% overlay and full foot; QMD was not needed. The reference has irregular relief integrated across the entire face. The short marks look detached in the crop and still read as scratches on a smooth face in the full foot. Keep 452 and rotate to F3 contact with the sandal held fixed.
+
+
+01:00 Madrid: [Penumbra beneath F3 548–550](../pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#penumbra-beneath-f3-548550). Pinned FTS5 located the plan; reference, control, crop, 50% overlay, full foot and scene were checked. The penumbra is visible in the crop but merges with the continuous band already beneath the toes. F3 does not read as better grounded in the full foot. Keep 452.
