@@ -31,7 +31,9 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., 20:30 Madrid session · Asymmetric masses and turn shadow on straps A and B 751–756 · 66 comparisons since image 690; no new image sent.
+**Latest comparison for the SVG:** 14 Dec., 21:00 Madrid session · B join and heel planes 757–762 · 72 comparisons since image 690; no new image sent.
+
+**14 Dec., 21:00 Madrid session:** [B join and heel planes 757–762](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#b-join-and-heel-planes-757762). In 761, B’s shadow follows its lower edge rather than crossing the middle of its face; the heel planes separate in close-up, but the whole foot still shows a trim-like band. 761 is a study, 690 remains the control and the master was not touched.
 
 **14 Dec., 20:30 Madrid session:** [Asymmetric masses and turn shadow on straps A and B 751–756](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#asymmetric-masses-and-turn-shadow-on-straps-a-and-b-751756). 755 breaks up the highlight on A with a wide matte zone and a lower dark wedge; on B it tests a short shadow under the overlap. At whole-foot size they still look like smooth straps, not stitched leather. 755 remains a study; 690 stays as the overall control. Sole, C/D, scores and master are unchanged. Next: compare B’s returning edge and where its face disappears behind A; the painted occlusion may leave a mark without explaining the volume. If it does not improve, rotate to separating the platform from the cane sidewall at the heel.
 

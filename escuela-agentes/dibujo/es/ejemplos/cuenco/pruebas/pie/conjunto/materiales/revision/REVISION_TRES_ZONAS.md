@@ -618,3 +618,22 @@ Reproducir con los mismos archivos de la prueba 749 en un directorio temporal; a
 ```bash
 python estudio_sandalia_masas_ab.py estudio_sandalia_ancho_tonal_ab.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py original.png
 ```
+
+## Unión de B y planos del talón 757–762
+
+**14 dic., tanda 21:00 Madrid.** En 761 la sombra de B sigue su borde inferior en vez de cruzarle la cara por el medio; en el talón se distinguen los planos ampliados, pero el pie entero aún muestra un ribete. 761 es estudio, 690 sigue de control y el máster no se tocó.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_UNION_B_TALON_COTEJO.jpg) · [Microrrecortes](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_UNION_B_TALON_MICRORRECORTES.png) · [Rojo frente a 755](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_UNION_B_TALON_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_union_b_talon.py).
+
+- [x] Se compararon el pie entero, B aislada, el talón y la superposición al 50 %. En el original el canto bajo B tiene relieve visible y converge con A; en el estudio el arco deja un hueco distinto. El borde de la suela original parece construido por capas; la banda clara del estudio es continua.
+- [x] 757 probó cara y borde relativo a la forma real de B; 758 añadió el contacto localizado con A. 759 aisló plataforma y sombra; 760 añadió haces a la cara del talón. 761 combinó las dos zonas y 762 ensayó más contraste: endurece el ribete, no recupera el tejido.
+- [x] La 761 cambia 2.716 píxeles desde 755: B 1.506, plataforma 709 y flanco 501. Las medianas de plataforma y flanco (171,9 y 181,2) siguen sobre A/B/D (164,2 / 162,5 / 157,1). A, C/D, piel, punta y máster intactos.
+- [ ] Pendiente: localizar en el solape cuáles separaciones corresponden a contacto y cuáles a que la geometría difiere. El tono solo no resuelve ese hueco. En el talón, ensayar los haces como unidades con terminación y retorno, no añadir contraste a la banda continua.
+
+Rúbrica v2: L2d (0,67 nominal), L5c (0,59), M2d (0,80) y P5a (0,40). Sin doble penalización, nota nueva ni estimación de pesos efectivos. FTS5 fijado al commit inicial y checklist y control de las correas abiertos directamente.
+
+Reproducir con los mismos archivos que en 755 en un directorio temporal; pasar ambos scripts previos en el orden indicado.
+
+```bash
+python estudio_sandalia_union_b_talon.py estudio_sandalia_masas_ab.py estudio_sandalia_ancho_tonal_ab.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py original.png
+```

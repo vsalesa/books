@@ -618,3 +618,22 @@ To reproduce, use the same files as test 749 in a temporary directory, passing t
 ```bash
 python estudio_sandalia_masas_ab.py estudio_sandalia_ancho_tonal_ab.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py original.png
 ```
+
+## B join and heel planes 757–762
+
+**14 Dec., 21:00 Madrid session.** In 761, B’s shadow follows its lower edge rather than crossing the middle of its face; the heel planes separate in close-up, but the whole foot still shows a trim-like band. 761 is a study, 690 remains the control and the master was not touched.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_UNION_B_TALON_COTEJO.jpg) · [Microcrops](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_UNION_B_TALON_MICRORRECORTES.png) · [Red changes from 755](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_UNION_B_TALON_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_union_b_talon.py).
+
+- [x] Checked the whole foot, isolated B, the heel and a 50% overlay. In the reference B’s lower edge has visible relief and meets A; the study’s arch leaves a different gap. The reference sole edge reads as layers; the study’s light band is continuous.
+- [x] 757 tested face and edge relative to B’s actual shape; 758 added local contact with A. 759 isolated the platform and shadow; 760 added bundles to the heel face. 761 combined both zones and 762 tested higher contrast: it hardens the trim, not restoring the weave.
+- [x] 761 changes 2,716 pixels from 755: B 1,506, platform 709 and sidewall 501. The platform and sidewall medians (171.9 and 181.2) remain above A/B/D (164.2 / 162.5 / 157.1). A, C/D, skin, toe and master are intact.
+- [ ] Pending: distinguish overlap gaps caused by contact from gaps caused by different geometry. Tone alone does not close that gap. At the heel, test bundles as units with endpoints and turns, rather than adding contrast to a continuous band.
+
+Rubric v2: L2d (0.67 nominal), L5c (0.59), M2d (0.80) and P5a (0.40). No double penalty, new score or estimated effective weights. FTS5 was pinned to the starting commit and both the checklist and the strap-control sheet were opened directly.
+
+To reproduce, use the same files as 755 in a temporary directory, passing both prior scripts in the order shown.
+
+```bash
+python estudio_sandalia_union_b_talon.py estudio_sandalia_masas_ab.py estudio_sandalia_ancho_tonal_ab.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py original.png
+```
