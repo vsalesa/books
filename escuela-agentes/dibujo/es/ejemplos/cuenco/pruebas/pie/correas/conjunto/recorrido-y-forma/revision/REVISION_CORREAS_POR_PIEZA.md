@@ -93,3 +93,21 @@ Repintar los dos bordes en vez de añadir una tira atenúa la doble línea, sobr
 - [ ] **P3c (0,50 nominal):** el cruce con A queda fuera de esta prueba y sigue abierto.
 
 Ninguno de los dos enfoques del remate da un resultado aprovechable. Dejar B pendiente y rotar al canto frontal de la suela: cotejar el grano del canto por separado del brillo del pespunte. Sin asignar pesos efectivos, cambiar puntuaciones ni editar el máster.
+
+## Giro tonal en el asiento de B 554–556
+
+**14 dic., tanda 02:00 Madrid.** La cara de B gana algo de luz en el recorte, pero el remate sigue leyendo como una punta estrecha en el pie entero. No se incorpora ninguna variante; se conserva 452.
+
+[Giro tonal en el asiento de B 554–556](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento/imagenes/PIE_CORREA_B_GIRO_TONAL_COTEJO.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento/scripts/estudio_asiento_b_giro_tonal.py).
+
+- [x] **Verificado:** 188, 184 y 195 píxeles cambian dentro de la cara delimitada; el contorno, el pespunte, A y C quedan intactos.
+- [ ] **554, descartado:** la luz queda corta antes de alcanzar el asiento.
+- [ ] **555, descartado:** al oscurecer el contacto, el remate vuelve a fundirse con el valor vecino.
+- [ ] **556, descartado:** el flanco se distingue al ampliar, pero no evita la lectura de punta en el pie entero.
+- [ ] **Pendiente:** separar el valor de la superficie contigua del cuero que llega a la suela; no volver a ensanchar el contorno para compensar.
+
+Rúbrica v2: L2d (0,67 nominal), continuidad del giro; P5a (0,40), anclaje en suela. P3c (0,50) queda abierto fuera de esta prueba; no se cambió el cruce con A. Sin pesos efectivos calculados, doble penalización, cambios de nota ni máster.
+
+Preparar el grupo pie-correas en un directorio externo vacío, fijando `4afa139132c76e74a32ac46264c7364375742a83`.
+
+    python /path/to/estudio_asiento_b_giro_tonal.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png

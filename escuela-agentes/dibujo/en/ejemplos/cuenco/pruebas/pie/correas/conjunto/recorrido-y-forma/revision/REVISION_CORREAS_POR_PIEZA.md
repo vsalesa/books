@@ -93,3 +93,21 @@ Repainting both edges instead of adding a strip removes the strongest doubled li
 - [ ] **P3c (0.50 nominal):** crossing with A remains out of scope and open.
 
 The two taper approaches did not produce a usable result. Leave B open; rotate to the front of the sole and compare edge grain separately from the stitch highlights. No effective weights assigned and no scores or master edits.
+
+## Tonal turn at the seat of B 554–556
+
+**14 Dec., 02:00 Madrid session.** The face of B picks up some light in the crop, but the end still reads as a narrow point in the full foot. No variant adopted; keep 452.
+
+[Tonal turn at the seat of B 554–556](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento/imagenes/PIE_CORREA_B_GIRO_TONAL_COTEJO.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento/scripts/estudio_asiento_b_giro_tonal.py).
+
+- [x] **Verified:** 188, 184 and 195 pixels changed within the masked face; the outline, stitching, A and C remain untouched.
+- [ ] **554, rejected:** the light falls short before reaching the seat.
+- [ ] **555, rejected:** darkening the contact causes the tip to merge into the neighboring value again.
+- [ ] **556, rejected:** the flank is clearer in the crop but still reads as a point in the full foot.
+- [ ] **Pending:** separate the adjacent surface value from the leather meeting the sole; do not widen the outline again to compensate.
+
+Rubric v2: L2d (0.67 nominal), continuity of the turn; P5a (0.40), sole contact. P3c (0.50) remains open outside this trial; the crossing with A was not changed. No effective weights calculated, double penalty, or changes to scores or master.
+
+Prepare the pie-correas group in an empty external directory, pinning `4afa139132c76e74a32ac46264c7364375742a83`.
+
+    python /path/to/estudio_asiento_b_giro_tonal.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png

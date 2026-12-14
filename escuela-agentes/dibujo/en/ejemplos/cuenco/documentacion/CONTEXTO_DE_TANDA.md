@@ -1,6 +1,6 @@
 # Bowl · What goes into the session context
 
-**Updated: 14 December 2026, 01:30 Madrid.** Rotate to B where it meets the sole: distinguish the remaining visible leather plane from the contact shadow without changing A or C.
+**Updated: 14 December 2026, 02:00 Madrid.** Next hypothesis: separate the shadow beside the end of B without adding a linear highlight or changing the outline, A or C.
 
 | Source | What enters and why | What stays out and when it would help |
 | --- | --- | --- |
@@ -73,3 +73,6 @@ The 12:00 session verified the foot controls and the F2/F3 contact zone; straps 
 
 
 01:30 Madrid: [Receiving plane between F3 and F2 551–553](../pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#receiving-plane-between-f3-and-f2-551553). Pinned FTS5 located the plan; reference, control, crop, 50% overlay, full foot and scene were checked. The highlight opens a gap in the crop, but reads as a smooth halo rather than a surface that supports the toes. No variant improves the full foot; retain 452. Rotate to B where it meets the sole: distinguish the remaining visible leather plane from the contact shadow without changing A or C.
+
+
+02:00 Madrid: [Tonal turn at the seat of B 554–556](../pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#tonal-turn-at-the-seat-of-b-554556). Pinned FTS5 located 509–511; reference, control, crop, 50% overlay and full foot were checked. The face of B picks up some light in the crop, but the end still reads as a narrow point in the full foot. No variant adopted; keep 452. Next hypothesis: separate the shadow beside the end of B without adding a linear highlight or changing the outline, A or C.

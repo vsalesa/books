@@ -1,6 +1,6 @@
 # Sandal · Checklist for all straps
 
-**Overall status: OPEN · 1/30 checks.** Drawing focus: toe-facing stitching on A; all other areas remain visible and retain their open items.
+**Overall status: OPEN · 1/30 checks.** Drawing focus: B where it meets the sole; all other areas retain their open items.
 
 [Map of the four pieces](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md) · [Latest trial for A](../../a/ULTIMA_VERSION.md) · [Overall drawing checklist](../../../../../CHECKLIST_REVISION.md).
 
@@ -27,7 +27,7 @@ When shifting focus, update only the checks addressed and leave the others with 
 - [ ] **Outer edge** · **Pending: no specific comparison**. Compare changes in visibility as it approaches A, without duplicating edges.
 - [ ] **Thread and wear** · **Pending: no specific comparison**. Separate visible fibers, pores and wear; do not inherit A's pattern.
 - [ ] **Leather: turn, gradient and highlight** · **Pending: out of focus**. Check the visible plane and the darkening at the end against the uniform arc.
-- [ ] **Crossing beneath A and near-side seat** · **Pending: crossing tested**. Trials 503–505 did not resolve the bright gap at the crossing. [Comparison](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#b-emerging-from-under-a-503505). Confirm where B disappears behind A and where it makes contact without adding a separate piece.
+- [ ] **Crossing beneath A and near-side seat** · **Pending: crossing tested**. Trials 503–505 did not resolve the bright gap at the crossing. [Comparison](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#b-emerging-from-under-a-503505). Confirm where B disappears behind A and where it makes contact without adding a separate piece. [Tonal turn at the seat of B 554–556](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#tonal-turn-at-the-seat-of-b-554556). Tonal turn tested without resolving the seat; the check remains open.
 - [ ] **Overall readability** · **Pending**. Check that B retains its own path and disappears naturally beneath A.
 
 ## C · ankle

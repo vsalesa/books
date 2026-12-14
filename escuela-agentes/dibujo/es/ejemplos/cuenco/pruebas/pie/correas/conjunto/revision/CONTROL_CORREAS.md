@@ -1,6 +1,6 @@
 # Sandalia · Control de todas las correas
 
-**Estado total: ABIERTO · 1/30 comprobaciones.** Foco de dibujo: cosido hacia los dedos de A; todas las demás zonas siguen visibles y conservan sus pendientes.
+**Estado total: ABIERTO · 1/30 comprobaciones.** Foco de dibujo: asiento de B sobre la suela; las demás zonas conservan sus pendientes.
 
 [Mapa de las cuatro piezas](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md) · [Última prueba de A](../../a/ULTIMA_VERSION.md) · [Checklist global del dibujo](../../../../../CHECKLIST_REVISION.md).
 
@@ -27,7 +27,7 @@ Al cambiar de foco, actualizar solo las comprobaciones intervenidas y mantener l
 - [ ] **Canto exterior** · **Pendiente: sin cotejo específico**. Cotejar sus cambios de visibilidad al acercarse a A y no duplicar aristas.
 - [ ] **Hilo y desgaste** · **Pendiente: sin cotejo específico**. Separar hebras observables, poro y desgaste; no heredar el patrón de A.
 - [ ] **Cuero: giro, degradado y brillo** · **Pendiente: fuera del foco**. Comprobar el plano visible y el oscurecimiento en el remate frente al arco uniforme.
-- [ ] **Cruce bajo A y asiento cercano** · **Pendiente: ensayado en el cruce**. Las pruebas 503–505 no resolvieron el claro del cruce. [Cotejo](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#salida-de-b-bajo-a-503505). Confirmar dónde desaparece B detrás de A y dónde se apoya, sin añadir otra pieza.
+- [ ] **Cruce bajo A y asiento cercano** · **Pendiente: ensayado en el cruce**. Las pruebas 503–505 no resolvieron el claro del cruce. [Cotejo](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#salida-de-b-bajo-a-503505). Confirmar dónde desaparece B detrás de A y dónde se apoya, sin añadir otra pieza. [Giro tonal en el asiento de B 554–556](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#giro-tonal-en-el-asiento-de-b-554556). El giro tonal se ensayó sin resolver el asiento; la comprobación sigue abierta.
 - [ ] **Lectura conjunta** · **Pendiente**. Revisar que B conserve su propia trayectoria y se pierda de forma natural bajo A.
 
 ## C · tobillo

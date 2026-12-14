@@ -1,6 +1,6 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
-**Actualizado: 14 de diciembre de 2026, 01:30 Madrid.** Se rota al asiento de B junto a la suela: distinguir el plano de cuero que sigue visible de la sombra de contacto, sin tocar A ni C.
+**Actualizado: 14 de diciembre de 2026, 02:00 Madrid.** Próxima hipótesis: separar la sombra al lado del remate de B, sin añadir brillo lineal ni cambiar el contorno, A o C.
 
 | Fuente | Qué entra y por qué | Qué queda fuera y cuándo sería útil |
 | --- | --- | --- |
@@ -73,3 +73,6 @@ Tanda 16:00: [salida de B bajo A](../pruebas/pie/correas/conjunto/recorrido-y-fo
 
 
 01:30 Madrid: [Plano receptor entre F3 y F2 551–553](../pruebas/pie/dedos/conjunto/revision/PLAN_CINCO_DEDOS.md#plano-receptor-entre-f3-y-f2-551553). FTS5 al SHA fijado localizó el plan; se verificaron original, control, recorte, 50 %, pie y escena. El claro abre un intervalo al ampliar, pero se lee como un halo liso, no como una superficie que recibe el peso de los dedos. Ninguna variante mejora el pie entero; se conserva 452. Se rota al asiento de B junto a la suela: distinguir el plano de cuero que sigue visible de la sombra de contacto, sin tocar A ni C.
+
+
+02:00 Madrid: [Giro tonal en el asiento de B 554–556](../pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#giro-tonal-en-el-asiento-de-b-554556). FTS5 al SHA fijado localizó 509–511; se verificaron original, control, recorte, 50 % y pie. La cara de B gana algo de luz en el recorte, pero el remate sigue leyendo como una punta estrecha en el pie entero. No se incorpora ninguna variante; se conserva 452. Próxima hipótesis: separar la sombra al lado del remate de B, sin añadir brillo lineal ni cambiar el contorno, A o C.

@@ -31,7 +31,11 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda 01:30 Madrid · Plano receptor entre F3 y F2 551–553 · 60 cotejos nuevos desde el envío 491–493.
+**Último cotejo para el SVG:** 14 dic., tanda 02:00 Madrid · Giro tonal en el asiento de B 554–556 · 63 cotejos nuevos desde el envío 491–493.
+
+### Giro tonal en el asiento de B 554–556
+
+[Giro tonal en el asiento de B 554–556](../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento/imagenes/PIE_CORREA_B_GIRO_TONAL_COTEJO.jpg) · [554–556](pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#giro-tonal-en-el-asiento-de-b-554556). La cara de B gana algo de luz en el recorte, pero el remate sigue leyendo como una punta estrecha en el pie entero. No se incorpora ninguna variante; se conserva 452.
 
 ### Plano receptor entre F3 y F2 551–553
 
