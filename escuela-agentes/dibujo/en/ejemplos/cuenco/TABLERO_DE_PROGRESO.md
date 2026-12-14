@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., 11:00 Madrid session · Short fibre bundles and stitch anchors 614–616 · 3 new comparisons since sharing 612.
+**Latest comparison for the SVG:** 14 Dec., live review from 11:10 Madrid · Full sole wall from toe to heel 617–619 · Comparison for this delivery: 618; new count begins after delivery.
+
+### Full sole wall from toe to heel 617–619
+
+[Full-foot and 50% comparison](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SUELA_CANTO_COMPLETO_COTEJO.jpg) · [Microcrops](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SUELA_CANTO_COMPLETO_MICRORRECORTES.png) · [Changes in red against 612](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SUELA_CANTO_COMPLETO_CAMBIOS.png) · [Reproducible script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_suela_canto_completo.py) · [Review with statuses](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#full-sole-wall-from-toe-to-heel-617619).
+
+Víctor saw the dark band and asked to extend the weave along the whole sole. In 618 I lightened the visible wall from toe to heel and extended short bundles through the middle and rear turn. The change shows at whole-foot size, not only in the crop. The heel still reads too evenly; not integrated, 452 remains the retained base. Break up the continuous heel highlight and restore bundles of varying thickness and direction without darkening the whole sole again. Separate the woven plane from contact shadow. Leather and stitching on the straps are still open and were untouched in this review.
 
 ### Short fibre bundles and stitch anchors 614–616
 

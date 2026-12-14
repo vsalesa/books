@@ -194,3 +194,22 @@ Rúbrica v2: A, M2c y M2d (0,80 nominal cada uno); suela, M1b y M2b (0,80 cada u
 Preparar `pie-correas` en directorio externo vacío (`82d6ba8d33c399d9a7a2d035c3dd6d3b36d105d3`).
 
     python /path/to/estudio_conjunto_haces_y_puntadas.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png /path/to/estudio_a_cara_y_anclaje.py /path/to/estudio_a_masas_tonales.py /path/to/estudio_conjunto_cuero_suela.py /path/to/estudio_conjunto_bordes_material.py /path/to/estudio_conjunto_planos_de_contacto.py /path/to/estudio_conjunto_cana_cuero_y_costura.py
+
+## Canto completo de la suela de punta a talón 617–619
+
+**14 dic., revisión en directo desde las 11:10 Madrid.** Víctor vio la franja oscura y pidió extender el tejido a toda la suela. En 618 aclaré el canto visible desde la punta hasta el talón y extendí los haces cortos al centro y a la curva trasera. El cambio se ve en el pie entero, no solo en el recorte. Aún se lee demasiado regular en el talón, no se integra; 452 sigue retenida.
+
+[Cotejo a escala de pie y 50 %](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SUELA_CANTO_COMPLETO_COTEJO.jpg) · [Microrrecortes](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SUELA_CANTO_COMPLETO_MICRORRECORTES.png) · [Cambios en rojo frente a 612](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SUELA_CANTO_COMPLETO_CAMBIOS.png) · [Script reproducible](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_suela_canto_completo.py).
+
+- [x] **Controles técnicos:** 618 cambia 4.056 píxeles frente a 612 dentro del canto delimitado. Se corrigieron límites de la primera prueba con secciones del tramo de apoyo. Se conservan las cintas y no se pinta la cara oculta de la suela. Los recortes muestran punta, centro y talón a igual escala dentro de cada comparación.
+- [ ] **617 · Corrección de valor moderada:** ayuda a leer el tejido a lo largo del canto, pero aún queda más peso oscuro debajo.
+- [ ] **618 · Corrección más decidida:** es la muestra elegida para distinguir el cambio de valor de la textura local. En punta y centro tiene continuidad; el tramo posterior sigue más nítido y uniforme de lo deseable.
+- [ ] **619 · Más relieve, menos claridad:** las fibras se distinguen al ampliar, pero se recupera parte de la franja que Víctor quería quitar.
+
+Rúbrica v2: L5c (0,59 nominal), P5a (0,40), M1b, M2b y M2c (0,80 cada uno). Controles del repositorio y referencia verificados directamente. Sin pesos efectivos calculados ni doble penalización, nota y máster sin cambios.
+
+**Siguiente:** Romper el claro continuo del talón y recuperar allí haces con espesores y direcciones distintas sin volver a oscurecer toda la base. Separar el plano tejido de la sombra de apoyo. Cuero y cosido de las cintas siguen pendientes y no se tocaron en esta revisión.
+
+Preparar `pie-correas` en directorio externo vacío (`a2ac590778168762fe4fd8f7d90210cce8b7ba58`).
+
+    python /path/to/estudio_suela_canto_completo.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png /path/to/estudio_a_cara_y_anclaje.py /path/to/estudio_a_masas_tonales.py /path/to/estudio_conjunto_cuero_suela.py /path/to/estudio_conjunto_bordes_material.py /path/to/estudio_conjunto_planos_de_contacto.py /path/to/estudio_conjunto_cana_cuero_y_costura.py /path/to/estudio_conjunto_haces_y_puntadas.py

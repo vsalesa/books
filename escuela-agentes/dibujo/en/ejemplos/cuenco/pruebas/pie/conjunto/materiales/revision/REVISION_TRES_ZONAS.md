@@ -194,3 +194,22 @@ Rubric v2: A, M2c and M2d (0.80 nominal each); sole, M1b and M2b (0.80 each). Re
 Prepare `pie-correas` in an empty external directory (`82d6ba8d33c399d9a7a2d035c3dd6d3b36d105d3`).
 
     python /path/to/estudio_conjunto_haces_y_puntadas.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png /path/to/estudio_a_cara_y_anclaje.py /path/to/estudio_a_masas_tonales.py /path/to/estudio_conjunto_cuero_suela.py /path/to/estudio_conjunto_bordes_material.py /path/to/estudio_conjunto_planos_de_contacto.py /path/to/estudio_conjunto_cana_cuero_y_costura.py
+
+## Full sole wall from toe to heel 617–619
+
+**14 Dec., live review from 11:10 Madrid.** Víctor saw the dark band and asked to extend the weave along the whole sole. In 618 I lightened the visible wall from toe to heel and extended short bundles through the middle and rear turn. The change shows at whole-foot size, not only in the crop. The heel still reads too evenly; not integrated, 452 remains the retained base.
+
+[Full-foot and 50% comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SUELA_CANTO_COMPLETO_COTEJO.jpg) · [Microcrops](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SUELA_CANTO_COMPLETO_MICRORRECORTES.png) · [Changes in red against 612](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SUELA_CANTO_COMPLETO_CAMBIOS.png) · [Reproducible script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_suela_canto_completo.py).
+
+- [x] **Technical checks:** 618 changes 4,056 pixels versus 612 inside the mapped wall. The initial limits were corrected with cross-sections of the contact area. Straps are kept and the unseen underside is not painted. Crops show the toe, middle and heel at matching scales within each comparison.
+- [ ] **617 · Moderate lift:** helps the weave read along the wall, but the darker area beneath still carries more weight.
+- [ ] **618 · Stronger lift:** selected to distinguish the value change from local texture. Continues through the toe and middle; the rear still reads sharper and more uniform than desired.
+- [ ] **619 · More relief, less lift:** strands show on enlargement but some of the band Víctor wanted to remove returns.
+
+Rubric v2: L5c (0.59 nominal), P5a (0.40), M1b, M2b and M2c (0.80 each). Repository checks and reference verified directly. No effective weighting calculated or duplicate penalty, score and master unchanged.
+
+**Next:** Break up the continuous heel highlight and restore bundles of varying thickness and direction without darkening the whole sole again. Separate the woven plane from contact shadow. Leather and stitching on the straps are still open and were untouched in this review.
+
+Prepare `pie-correas` in an empty external directory (`a2ac590778168762fe4fd8f7d90210cce8b7ba58`).
+
+    python /path/to/estudio_suela_canto_completo.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png /path/to/estudio_a_cara_y_anclaje.py /path/to/estudio_a_masas_tonales.py /path/to/estudio_conjunto_cuero_suela.py /path/to/estudio_conjunto_bordes_material.py /path/to/estudio_conjunto_planos_de_contacto.py /path/to/estudio_conjunto_cana_cuero_y_costura.py /path/to/estudio_conjunto_haces_y_puntadas.py

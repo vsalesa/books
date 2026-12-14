@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda 11:00 Madrid · Haces cortos y anclaje de las puntadas 614–616 · 3 cotejos nuevos desde el envío de 612.
+**Último cotejo para el SVG:** 14 dic., revisión en directo desde las 11:10 Madrid · Canto completo de la suela de punta a talón 617–619 · Referencia de esta entrega: 618; nuevo recuento desde la entrega.
+
+### Canto completo de la suela de punta a talón 617–619
+
+[Cotejo a escala de pie y 50 %](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SUELA_CANTO_COMPLETO_COTEJO.jpg) · [Microrrecortes](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SUELA_CANTO_COMPLETO_MICRORRECORTES.png) · [Cambios en rojo frente a 612](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SUELA_CANTO_COMPLETO_CAMBIOS.png) · [Script reproducible](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_suela_canto_completo.py) · [Revisión con estados](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#canto-completo-de-la-suela-de-punta-a-talón-617619).
+
+Víctor vio la franja oscura y pidió extender el tejido a toda la suela. En 618 aclaré el canto visible desde la punta hasta el talón y extendí los haces cortos al centro y a la curva trasera. El cambio se ve en el pie entero, no solo en el recorte. Aún se lee demasiado regular en el talón, no se integra; 452 sigue retenida. Romper el claro continuo del talón y recuperar allí haces con espesores y direcciones distintas sin volver a oscurecer toda la base. Separar el plano tejido de la sombra de apoyo. Cuero y cosido de las cintas siguen pendientes y no se tocaron en esta revisión.
 
 ### Haces cortos y anclaje de las puntadas 614–616
 
