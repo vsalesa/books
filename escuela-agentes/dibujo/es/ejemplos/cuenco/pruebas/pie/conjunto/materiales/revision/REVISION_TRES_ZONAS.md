@@ -156,3 +156,22 @@ Rúbrica v2: A, M1b y M3b (0,80 nominal cada uno); B, L2d (0,67) y M2b (0,80). F
 Preparar `pie-correas` en directorio externo vacío (`eccbd8b8c44019a251b3a55b139ef70076aa97b3`).
 
     python /path/to/estudio_conjunto_desgaste_curvatura.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png /path/to/estudio_a_cara_y_anclaje.py /path/to/estudio_a_masas_tonales.py /path/to/estudio_conjunto_cuero_suela.py /path/to/estudio_conjunto_bordes_material.py /path/to/estudio_conjunto_costura_y_solape.py /path/to/estudio_conjunto_desgaste_caras.py
+
+## Suela de fibra, cuero gastado y puntadas cruzadas 611–613
+
+**14 dic., revisión en directo desde las 10:27 Madrid.** Partí de la 589 que señaló Víctor. En 612 aclaro las sombras amplias del empeine y el talón, dibujo puntadas curvas que se cruzan y sustituyo parte de las bandas de la suela por fibras. El canto ya no es tan plano, pero las fibras todavía forman recorridos demasiado largos y el cuero no tiene el desgaste del original. 452 sigue como base.
+
+[Cotejo a escala de pie y 50 %](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CANA_CUERO_COSTURA_COTEJO.jpg) · [Microrrecortes](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CANA_CUERO_COSTURA_MICRORRECORTES.png) · [Cambios en rojo frente a 589](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CANA_CUERO_COSTURA_CAMBIOS.png) · [Script reproducible](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_conjunto_cana_cuero_y_costura.py).
+
+- [x] **Controles técnicos:** en 612 cambian frente a 589 2.657 píxeles de la cara de A, 378 en sus zonas de cosido, 1.457 en el canto delantero de la suela y 314 en el cuero del talón. Piel, contornos, C y puntada de la suela se preservan. El rojo marca cambios, no aciertos.
+- [ ] **611:** aclara A y añade relieve de fibra al frente; el talón no se modifica.
+- [ ] **612:** recupera valor en el talón sin aclarar la piel. Los cruces de A se distinguen en detalle pero aún no parecen un hilo que entra y sale del cuero. La suela gana textura a tamaño de pie, pero el grosor y la dirección de las fibras siguen demasiado parejos.
+- [ ] **613:** más luz en cuero y talón no mejora la separación en el apoyo. Sigue sin haber sustituta de 452.
+
+Rúbrica v2: A, L2d (0,67 nominal), M3b y M2d (0,80 cada uno); fibra, M1b y M2b (0,80 cada uno); D, L5c (0,59). FTS5 fijado; control y pendientes abiertos directamente para completar el contexto. Sin QMD, pesos efectivos ni doble penalización, nota y máster sin cambios.
+
+**Siguiente:** En la suela, construir haces cortos de caña con extremos, quiebros y fibras que se pierden en sombra, no más vetas longitudinales. En A, sacar los cruces del hilo de la textura de la cara y unir sus extremos al cuero; trasladar el acabado al resto de cintas con sus propios claros y oscuros.
+
+Preparar `pie-correas` en directorio externo vacío (`a960adbba9aff7ac33a3fa40d9bb31a4d913017a`).
+
+    python /path/to/estudio_conjunto_cana_cuero_y_costura.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png /path/to/estudio_a_cara_y_anclaje.py /path/to/estudio_a_masas_tonales.py /path/to/estudio_conjunto_cuero_suela.py /path/to/estudio_conjunto_bordes_material.py /path/to/estudio_conjunto_planos_de_contacto.py

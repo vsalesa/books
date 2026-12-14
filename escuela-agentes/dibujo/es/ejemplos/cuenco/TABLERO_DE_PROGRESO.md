@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda 10:00 Madrid · Desgaste siguiendo el giro de A y B 608–610 · 21 cotejos nuevos desde el envío de 589.
+**Último cotejo para el SVG:** 14 dic., revisión en directo desde las 10:27 Madrid · Suela de fibra, cuero gastado y puntadas cruzadas 611–613 · Referencia de esta entrega: 612; recuento nuevo a partir de ella.
+
+### Suela de fibra, cuero gastado y puntadas cruzadas 611–613
+
+[Cotejo a escala de pie y 50 %](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CANA_CUERO_COSTURA_COTEJO.jpg) · [Microrrecortes](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CANA_CUERO_COSTURA_MICRORRECORTES.png) · [Cambios en rojo frente a 589](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CANA_CUERO_COSTURA_CAMBIOS.png) · [Script reproducible](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_conjunto_cana_cuero_y_costura.py) · [Revisión con estados](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#suela-de-fibra-cuero-gastado-y-puntadas-cruzadas-611613).
+
+Partí de la 589 que señaló Víctor. En 612 aclaro las sombras amplias del empeine y el talón, dibujo puntadas curvas que se cruzan y sustituyo parte de las bandas de la suela por fibras. El canto ya no es tan plano, pero las fibras todavía forman recorridos demasiado largos y el cuero no tiene el desgaste del original. 452 sigue como base. En la suela, construir haces cortos de caña con extremos, quiebros y fibras que se pierden en sombra, no más vetas longitudinales. En A, sacar los cruces del hilo de la textura de la cara y unir sus extremos al cuero; trasladar el acabado al resto de cintas con sus propios claros y oscuros.
 
 ### Desgaste siguiendo el giro de A y B 608–610
 

@@ -156,3 +156,22 @@ Rubric v2: A, M1b and M3b (0.80 nominal each); B, L2d (0.67) and M2b (0.80). Pin
 Prepare `pie-correas` in an empty external directory (`eccbd8b8c44019a251b3a55b139ef70076aa97b3`).
 
     python /path/to/estudio_conjunto_desgaste_curvatura.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png /path/to/estudio_a_cara_y_anclaje.py /path/to/estudio_a_masas_tonales.py /path/to/estudio_conjunto_cuero_suela.py /path/to/estudio_conjunto_bordes_material.py /path/to/estudio_conjunto_costura_y_solape.py /path/to/estudio_conjunto_desgaste_caras.py
+
+## Cane-like sole, worn leather and crossed stitches 611–613
+
+**14 Dec., live review from 10:27 Madrid.** I started from 589, which Víctor pointed out. In 612 I lift the broad shadows on the instep and heel, draw curved stitches that cross, and replace some of the sole bands with fibres. The sole wall is less flat, but its fibres still run too long and the leather lacks the wear in the reference. 452 remains the retained base.
+
+[Full-foot and 50% comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CANA_CUERO_COSTURA_COTEJO.jpg) · [Microcrops](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CANA_CUERO_COSTURA_MICRORRECORTES.png) · [Changes in red against 589](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CANA_CUERO_COSTURA_CAMBIOS.png) · [Reproducible script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_conjunto_cana_cuero_y_costura.py).
+
+- [x] **Technical checks:** in 612 versus 589, 2,657 pixels change on A’s face, 378 in its stitching zones, 1,457 on the front sole wall and 314 on the heel leather. Skin, contours, C and sole stitching are preserved. Red flags changes, not improvements.
+- [ ] **611:** lifts A and adds front fibre relief; the heel is unchanged.
+- [ ] **612:** lifts heel values without lightening skin. The crossings on A are visible in detail but still do not read as thread entering and exiting the leather. Sole texture can be seen at whole-foot size, but fibre thickness and direction are still too uniform.
+- [ ] **613:** further lightening the leather and heel does not clarify where it rests. There is still no replacement for 452.
+
+Rubric v2: A, L2d (0.67 nominal), M3b and M2d (0.80 each); fibre, M1b and M2b (0.80 each); D, L5c (0.59). Pinned FTS5; control and pending checks opened directly to complete the context. No QMD, effective weighting or duplicate penalty, score and master unchanged.
+
+**Next:** On the sole, build short cane-like fibre bundles with ends, breaks and fibres lost in shadow, not more lengthwise streaks. On A, separate crossing stitches from the face texture and anchor their ends in the leather; transfer the finish to the other straps using their own lights and darks.
+
+Prepare `pie-correas` in an empty external directory (`a960adbba9aff7ac33a3fa40d9bb31a4d913017a`).
+
+    python /path/to/estudio_conjunto_cana_cuero_y_costura.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png /path/to/estudio_a_cara_y_anclaje.py /path/to/estudio_a_masas_tonales.py /path/to/estudio_conjunto_cuero_suela.py /path/to/estudio_conjunto_bordes_material.py /path/to/estudio_conjunto_planos_de_contacto.py

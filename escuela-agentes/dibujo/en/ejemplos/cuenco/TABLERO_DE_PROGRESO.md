@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., 10:00 Madrid session · Wear following the turn of A and B 608–610 · 21 new comparisons since sharing 589.
+**Latest comparison for the SVG:** 14 Dec., live review from 10:27 Madrid · Cane-like sole, worn leather and crossed stitches 611–613 · Comparison for this delivery: 612; new count starts there.
+
+### Cane-like sole, worn leather and crossed stitches 611–613
+
+[Full-foot and 50% comparison](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CANA_CUERO_COSTURA_COTEJO.jpg) · [Microcrops](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CANA_CUERO_COSTURA_MICRORRECORTES.png) · [Changes in red against 589](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CANA_CUERO_COSTURA_CAMBIOS.png) · [Reproducible script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_conjunto_cana_cuero_y_costura.py) · [Review with statuses](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#cane-like-sole-worn-leather-and-crossed-stitches-611613).
+
+I started from 589, which Víctor pointed out. In 612 I lift the broad shadows on the instep and heel, draw curved stitches that cross, and replace some of the sole bands with fibres. The sole wall is less flat, but its fibres still run too long and the leather lacks the wear in the reference. 452 remains the retained base. On the sole, build short cane-like fibre bundles with ends, breaks and fibres lost in shadow, not more lengthwise streaks. On A, separate crossing stitches from the face texture and anchor their ends in the leather; transfer the finish to the other straps using their own lights and darks.
 
 ### Wear following the turn of A and B 608–610
 
