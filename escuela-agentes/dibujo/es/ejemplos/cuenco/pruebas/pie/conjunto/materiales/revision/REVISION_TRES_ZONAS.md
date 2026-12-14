@@ -354,3 +354,23 @@ Ejecutar en un directorio temporal con el PNG de 631, su lámina y los dos scrip
 ```bash
 python estudio_sandalia_cantos_y_cosido.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py
 ```
+
+## Perforaciones en el canto del cuero 673–678
+
+**14 dic., tanda 14:30 Madrid.** Se colocaron las ranuras de B junto al canto observado y se probaron por separado la sombra, el hilo corto y el cruce. D conserva el cuero repintado y recibe solo acentos. En recorte las perforaciones se distinguen, pero a tamaño del pie el hilo de B aún no se lee de forma convincente. Se conserva 672 para B/D, 657 como control de textura, 631 de tono, 452 como base y el máster intacto.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_PERFORACIONES_CANTO_COTEJO.jpg) · [Microrrecortes](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_PERFORACIONES_CANTO_MICRORRECORTES.png) · [Rojo frente a 672](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_PERFORACIONES_CANTO_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_perforaciones_de_canto.py).
+
+- [x] Seis variantes inspeccionadas con original, 672 y superposición al 50 %. Solo se modifican B y D, sin píxeles de la referencia ni cambios de piel, suela o contorno.
+- [ ] 673–675: orificios irregulares en B sin hilo, con hebra, y con un segundo hilo que queda por debajo en cruces seleccionados. Se distinguen mejor los puntos de contacto al ampliar, no se valida la lectura a tamaño final.
+- [ ] 676: entradas y salidas discretas en D sin reconstruir el talón de nuevo.
+- [ ] 677–678: comparación conjunta; las puntadas de B no forman todavía un cosido legible a escala final, por lo que conservamos 672.
+- [ ] Siguiente: dejar de reforzar puntos sueltos en B; reconstruir el recorrido de una hebra más larga por dos o tres uniones reales, tomando como señal el giro de la cinta. Si reaparece la raya, rotar a A manteniendo los pendientes.
+
+Rúbrica v2: L2g (0,45 nominal), L5c (0,59), M2d (0,80) y M3b (0,80); sin doble penalización, pesos efectivos no calculados, calificaciones sin cambio. FTS5 fijado y control de conjunto abierto directamente.
+
+Ejecutar en un directorio temporal con el PNG de 631, su lámina y los tres scripts previos:
+
+```bash
+python estudio_sandalia_perforaciones_de_canto.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py
+```

@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 14 Dec., 14:00 Madrid session · Rebuilt edge and heel stitching 664–672 · 15 comparisons since the 657 sheet up to this review.
+**Latest comparison for the SVG:** 14 Dec., 14:30 Madrid session · Perforations along the leather edge 673–678 · 6 comparisons since the 672 sheet; no new image sent.
+
+### Perforations along the leather edge 673–678
+
+[Comparison](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_PERFORACIONES_CANTO_COTEJO.jpg) · [Microcrops](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_PERFORACIONES_CANTO_MICRORRECORTES.png) · [Red changes against 672](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_PERFORACIONES_CANTO_CAMBIOS.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_perforaciones_de_canto.py) · [Review and checklist](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#perforations-along-the-leather-edge-673678).
+
+The B slits were placed next to the observed edge; shadow, short thread and crossings were tested separately. D retains the repainted leather with only local accents. The perforations read in the crop, but the B thread still does not read convincingly at full-foot scale. Retain 672 for B/D, 657 as texture control, 631 as value control, 452 as working baseline and the master unchanged.
 
 ### Rebuilt edge and heel stitching 664–672
 

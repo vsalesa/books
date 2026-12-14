@@ -354,3 +354,23 @@ Run from a temporary directory with the 631 PNG, the comparison sheet, and the t
 ```bash
 python estudio_sandalia_cantos_y_cosido.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py
 ```
+
+## Perforations along the leather edge 673–678
+
+**14 Dec., 14:30 Madrid session.** The B slits were placed next to the observed edge; shadow, short thread and crossings were tested separately. D retains the repainted leather with only local accents. The perforations read in the crop, but the B thread still does not read convincingly at full-foot scale. Retain 672 for B/D, 657 as texture control, 631 as value control, 452 as working baseline and the master unchanged.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_PERFORACIONES_CANTO_COTEJO.jpg) · [Microcrops](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_PERFORACIONES_CANTO_MICRORRECORTES.png) · [Red changes against 672](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_PERFORACIONES_CANTO_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_perforaciones_de_canto.py).
+
+- [x] Six variants inspected against the reference, 672 and a 50% overlay. Only B and D were modified, with no reference pixels and no changes to skin, sole or outline.
+- [ ] 673–675: irregular holes on B without thread, with a strand, and with a second thread passing underneath at selected crossings. The points of contact read better enlarged, but not at final scale.
+- [ ] 676: discreet thread entries and exits in D without repainting the heel again.
+- [ ] 677–678: combined comparison; the stitches on B still do not read as a seam at final scale, so 672 is retained.
+- [ ] Next: stop strengthening isolated dots on B; draw a longer strand through two or three actual joins using the turn of the strap as a guide. If a stripe reappears, switch to A while keeping the open checks.
+
+Rubric v2: L2g (0.45 nominal), L5c (0.59), M2d (0.80) and M3b (0.80); no double counting, effective weights not estimated and scores unchanged. FTS5 was pinned and the full-foot control opened directly.
+
+Run from a temporary directory with the 631 PNG, the comparison sheet, and the three earlier scripts:
+
+```bash
+python estudio_sandalia_perforaciones_de_canto.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py
+```

@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda 14:00 Madrid · Canto reconstruido y cosido de talón 664–672 · 15 cotejos desde la lámina 657 hasta esta revisión.
+**Último cotejo para el SVG:** 14 dic., tanda 14:30 Madrid · Perforaciones en el canto del cuero 673–678 · 6 cotejos desde la lámina 672; sin nuevo envío.
+
+### Perforaciones en el canto del cuero 673–678
+
+[Cotejo](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_PERFORACIONES_CANTO_COTEJO.jpg) · [Microrrecortes](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_PERFORACIONES_CANTO_MICRORRECORTES.png) · [Rojo frente a 672](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_CORREAS_PERFORACIONES_CANTO_CAMBIOS.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_perforaciones_de_canto.py) · [Revisión con estados](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#perforaciones-en-el-canto-del-cuero-673678).
+
+Se colocaron las ranuras de B junto al canto observado y se probaron por separado la sombra, el hilo corto y el cruce. D conserva el cuero repintado y recibe solo acentos. En recorte las perforaciones se distinguen, pero a tamaño del pie el hilo de B aún no se lee de forma convincente. Se conserva 672 para B/D, 657 como control de textura, 631 de tono, 452 como base y el máster intacto.
 
 ### Canto reconstruido y cosido de talón 664–672
 
