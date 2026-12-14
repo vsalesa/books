@@ -599,3 +599,22 @@ Replay in a temporary directory with the 631 inputs, six prior scripts in the sa
 ```bash
 python estudio_sandalia_ancho_tonal_ab.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py original.png
 ```
+
+## Asymmetric masses and turn shadow on straps A and B 751–756
+
+**14 Dec., 20:30 Madrid session.** 755 breaks up the highlight on A with a wide matte zone and a lower dark wedge; on B it tests a short shadow under the overlap. At whole-foot size they still look like smooth straps, not stitched leather. 755 remains a study; 690 stays as the overall control. Sole, C/D, scores and master are unchanged. Next: compare B’s returning edge and where its face disappears behind A; the painted occlusion may leave a mark without explaining the volume. If it does not improve, rotate to separating the platform from the cane sidewall at the heel.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_MASAS_AB_COTEJO.jpg) · [Microcrops](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_MASAS_AB_MICRORRECORTES.png) · [Red changes from 749](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_MASAS_AB_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_masas_ab.py).
+
+- [x] The native reference and 690 were compared at whole-foot and crop scale, plus a 50% overlay. In the reference A does not have a continuous central highlight: there are slanted highlights above, a broad matte face and a darker lower return. B tucks under A with an angled dark edge, not a parallel line running end to end.
+- [x] 751 isolated the matte mass; 752 isolated A’s dark wedge; 753 isolated B’s short occlusion. 754 combined five zones on A; 755 combined them with B; 756 tested a stronger tonal range. All six were inspected. 756 muddies the return and 755 separates the values better, but B still looks like a curved strip without a convincing edge plane and A still does not look like stitched leather at reduced scale.
+- [x] 755 changes 4,068 pixels from 749 (3,413 on A, 655 on B). Medians on a 0–255 scale: platform 171.2, sidewall 181.8, A 164.2, B 161.6, D 157.1. No reference pixels were painted in, and the diff does not affect C/D, skin, sole or silhouette.
+- [ ] The B/A join and the material as a whole remain open. Do not add stitches or grain to hide a volume problem.
+
+Rubric v2: L2d (0.67 nominal), L5c (0.59), M2d (0.80), M3b (0.80). No double penalty, score change or effective weight calculation. FTS5 synced to the initial commit and the strap-control sheet was read directly to cover missing context.
+
+To reproduce, use the same files as test 749 in a temporary directory, passing the 749 script before its arguments.
+
+```bash
+python estudio_sandalia_masas_ab.py estudio_sandalia_ancho_tonal_ab.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py original.png
+```

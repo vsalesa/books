@@ -599,3 +599,22 @@ Reproducir en un directorio temporal con las entradas de 631, los seis scripts p
 ```bash
 python estudio_sandalia_ancho_tonal_ab.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py original.png
 ```
+
+## Masas asimétricas y sombra de giro en A y B 751–756
+
+**14 dic., tanda 20:30 Madrid.** La 755 interrumpe el brillo de A con una zona mate ancha y una cuña oscura baja; en B ensaya una sombra corta bajo el solape. En el pie entero aún se leen como cintas lisas, no como cuero cosido. 755 queda de estudio; 690, control general. Suela, C/D, calificaciones y máster intactos. Siguiente: cotejar el borde de retorno de B y dónde se pierde su cara detrás de A; la oclusión dibujada puede dejar marca sin explicar el volumen. Si no mejora, rotar a la separación de plataforma y caña en el talón.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_MASAS_AB_COTEJO.jpg) · [Microrrecortes](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_MASAS_AB_MICRORRECORTES.png) · [Rojo frente a 749](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_MASAS_AB_CAMBIOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_masas_ab.py).
+
+- [x] Se comparó el original nativo y 690 a escala de pie, recorte y superposición al 50 %. En el original A no tiene un brillo continuo centrado: hay claros oblicuos arriba, una cara mate amplia y un retorno inferior más oscuro. B se mete bajo A con borde oblicuo y oscuro, no con una raya paralela de lado a lado.
+- [x] 751 aisló la masa mate; 752, la cuña oscura de A; 753, la oclusión corta de B. 754 combinó cinco zonas de A; 755 las unió con B; 756 probó mayor amplitud. Las seis se inspeccionaron. La 756 ensucia el retorno y la 755 distingue más valores, pero B sigue pareciendo una cinta curva sin canto convincente y A todavía no parece cuero cosido al reducir.
+- [x] 755 cambia 4.068 píxeles desde 749 (3.413 en A, 655 en B). Medianas en 0–255: plataforma 171,2, canto 181,8, A 164,2, B 161,6, D 157,1. No se repintó la referencia y el dif no afecta C/D, piel, suela ni silueta.
+- [ ] La unión B/A y el material completo quedan abiertos. No añadir puntadas ni grano para tapar un fallo de volumen.
+    
+Rúbrica v2: L2d (0,67 nominal), L5c (0,59), M2d (0,80), M3b (0,80). Sin doble penalización, cambio de nota o cálculo de pesos efectivos. FTS5 sincronizado al commit inicial y control de las correas leído directamente para cubrir lo omitido.
+
+Reproducir con los mismos archivos de la prueba 749 en un directorio temporal; anteponer el script 749 a sus argumentos.
+
+```bash
+python estudio_sandalia_masas_ab.py estudio_sandalia_ancho_tonal_ab.py PIE_SANDALIA_JERARQUIA_TONAL_ESTUDIO.png PIE_SANDALIA_JERARQUIA_TONAL_COTEJO.jpg estudio_sandalia_jerarquia_tonal.py estudio_sandalia_ritmo_de_costura.py estudio_sandalia_cantos_y_cosido.py estudio_suela_canto_completo.py estudio_sandalia_planos_de_asiento.py original.png
+```

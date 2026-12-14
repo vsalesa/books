@@ -31,7 +31,9 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 14 dic., tanda 20:00 Madrid · Anchos de los planos en cinchas A y B 745–750 · 60 cotejos desde la lámina 690; sin nuevo envío.
+**Último cotejo para el SVG:** 14 dic., tanda 20:30 Madrid · Masas asimétricas y sombra de giro en A y B 751–756 · 66 cotejos desde la lámina 690; sin nuevo envío.
+
+**14 dic., tanda 20:30 Madrid:** [Masas asimétricas y sombra de giro en A y B 751–756](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#masas-asimétricas-y-sombra-de-giro-en-a-y-b-751756). La 755 interrumpe el brillo de A con una zona mate ancha y una cuña oscura baja; en B ensaya una sombra corta bajo el solape. En el pie entero aún se leen como cintas lisas, no como cuero cosido. 755 queda de estudio; 690, control general. Suela, C/D, calificaciones y máster intactos. Siguiente: cotejar el borde de retorno de B y dónde se pierde su cara detrás de A; la oclusión dibujada puede dejar marca sin explicar el volumen. Si no mejora, rotar a la separación de plataforma y caña en el talón.
 
 ### Anchos de los planos en cinchas A y B 745–750
 
