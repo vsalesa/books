@@ -33,7 +33,15 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 15 dic., 22:30 Madrid · Entrada de B y curva interior de D 988 · 35 cotejos desde la lámina 953.
+**Último cotejo para el SVG:** 15 dic., 23:00 Madrid · Perfiles de A a D 989 · 36 cotejos desde la lámina 953.
+
+### Perfiles de A a D 989
+
+989 es una prueba: 18 puntos recorridos antes de dibujar, nueve correcciones nuevas y una reversión en una salida (4.345 píxeles frente a 988). Conserva D3 y D5; la 982 y el máster 452 no cambian. Las 18 casillas siguen pendientes.
+
+[Registro numerado de los 18 puntos](pruebas/pie/correas/conjunto/barrido-abcd/revision/REVISION_989.md) · [Pie entero/rojo](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/barrido-abcd/imagenes/CORREAS_989_PIE.jpg) · [A](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/barrido-abcd/imagenes/CORREAS_989_A.jpg) · [B](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/barrido-abcd/imagenes/CORREAS_989_B.jpg) · [C](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/barrido-abcd/imagenes/CORREAS_989_C.jpg) · [D](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/barrido-abcd/imagenes/CORREAS_989_D.jpg) · [Lecturas](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/barrido-abcd/datos/medidas_989.csv) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/barrido-abcd/scripts/lote_curvas_989.py)
+
+No repetir deformaciones locales en A3, B4 ni C4. Separar las capas de piel, cuero y plantilla y comprobar continuidad en los empalmes visibles. Mantener el barrido completo antes de la siguiente ejecución.
 
 ### Entrada de B y curva interior de D 988
 

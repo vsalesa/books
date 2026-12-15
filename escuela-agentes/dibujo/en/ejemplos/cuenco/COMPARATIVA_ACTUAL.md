@@ -1,6 +1,6 @@
 # Current drawing comparison
 
-**Study 988 · red vs 987.** D3 improves the inner turn; B1 is rejected because it lightens the shadow without resolving the junction. D5 remains partial. 982 remains the baseline and the master is unchanged.
+**Study 989 · red vs 988.** 989 is a study: all 18 points reviewed before painting, nine new corrections and one rollback in a single output (4,345 pixels vs 988). D3 and D5 preserved; 982 and master 452 unchanged. All 18 boxes still open.
 
 ## Which strap is which
 
@@ -16,7 +16,9 @@
 
 **Junction diagnostic:** [B1, B3, B4, D1 and D3 on 987](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/imagenes/SONDAS_UNIONES_987.jpg). Cyan lines are scan guides, not new edges. No repainting.
 
-[![Whole foot/red](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/perfiles-b1-d3/imagenes/PIE_PERFILES_988_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/perfiles-b1-d3/imagenes/PIE_PERFILES_988_PIE.jpg)
+[![989](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/barrido-abcd/imagenes/CORREAS_989_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/barrido-abcd/imagenes/CORREAS_989_PIE.jpg)
+
+[Numbered record of all 18 points](pruebas/pie/correas/conjunto/barrido-abcd/revision/REVISION_989.md) · [Whole foot/red](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/barrido-abcd/imagenes/CORREAS_989_PIE.jpg) · [A](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/barrido-abcd/imagenes/CORREAS_989_A.jpg) · [B](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/barrido-abcd/imagenes/CORREAS_989_B.jpg) · [C](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/barrido-abcd/imagenes/CORREAS_989_C.jpg) · [D](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/barrido-abcd/imagenes/CORREAS_989_D.jpg) · [Readings](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/barrido-abcd/datos/medidas_989.csv) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/barrido-abcd/scripts/lote_curvas_989.py)
 
 **Batch 988:** [Whole foot/red](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/perfiles-b1-d3/imagenes/PIE_PERFILES_988_PIE.jpg) · [B1](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/perfiles-b1-d3/imagenes/PIE_PERFILES_988_B1.jpg) · [D3](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/perfiles-b1-d3/imagenes/PIE_PERFILES_988_D3.jpg) · [Readings](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/perfiles-b1-d3/datos/medida_988.csv) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/perfiles-b1-d3/scripts/lote_perfiles_988.py)
 

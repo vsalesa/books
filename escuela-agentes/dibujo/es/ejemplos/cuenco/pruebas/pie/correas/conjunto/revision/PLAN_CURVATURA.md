@@ -1,5 +1,9 @@
 # Perfiles de las correas · 18 correcciones pendientes
 
+**Seguimiento 989:** 989 es una prueba: 18 puntos recorridos antes de dibujar, nueve correcciones nuevas y una reversión en una salida (4.345 píxeles frente a 988). Conserva D3 y D5; la 982 y el máster 452 no cambian. Las 18 casillas siguen pendientes.
+
+[Repaso completo A1–D5 y resultados](../barrido-abcd/revision/REVISION_989.md)
+
 **Seguimiento 988:** 988 es un estudio, 987 fue su base inmediata y 982 sigue como base de pintura. Una salida, 663 píxeles cambiados: 28 B1 y 635 D3. D5 y máster 452 intactos. Las 18 casillas siguen abiertas, no cambia la nota.
 
 [Pie entero/rojo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/perfiles-b1-d3/imagenes/PIE_PERFILES_988_PIE.jpg) · [B1](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/perfiles-b1-d3/imagenes/PIE_PERFILES_988_B1.jpg) · [D3](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/perfiles-b1-d3/imagenes/PIE_PERFILES_988_D3.jpg) · [Lecturas](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/perfiles-b1-d3/datos/medida_988.csv) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/perfiles-b1-d3/scripts/lote_perfiles_988.py)

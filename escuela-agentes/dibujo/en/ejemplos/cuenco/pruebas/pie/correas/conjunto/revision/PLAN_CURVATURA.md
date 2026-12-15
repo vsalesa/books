@@ -1,5 +1,9 @@
 # Strap outlines · 18 pending corrections
 
+**989 follow-up:** 989 is a study: all 18 points reviewed before painting, nine new corrections and one rollback in a single output (4,345 pixels vs 988). D3 and D5 preserved; 982 and master 452 unchanged. All 18 boxes still open.
+
+[Full A1–D5 preflight and results](../barrido-abcd/revision/REVISION_989.md)
+
 **988 follow-up:** 988 is a study, 987 was its immediate baseline, and 982 remains the painting base. One output, 663 pixels changed: 28 at B1 and 635 at D3. D5 and master 452 unchanged. All 18 boxes remain open; scores unchanged.
 
 [Whole foot/red](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/perfiles-b1-d3/imagenes/PIE_PERFILES_988_PIE.jpg) · [B1](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/perfiles-b1-d3/imagenes/PIE_PERFILES_988_B1.jpg) · [D3](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/perfiles-b1-d3/imagenes/PIE_PERFILES_988_D3.jpg) · [Readings](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/perfiles-b1-d3/datos/medida_988.csv) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/perfiles-b1-d3/scripts/lote_perfiles_988.py)
