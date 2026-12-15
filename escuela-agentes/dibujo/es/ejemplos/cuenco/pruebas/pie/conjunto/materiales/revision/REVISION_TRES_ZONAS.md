@@ -1543,3 +1543,22 @@ En 44 alturas fijas a 2 px, se midió cada imagen limpia sin proyectar lo oculto
 ```sh
 python common/ejemplos/cuenco/pruebas/pie/correas/d/perfil-exterior/scripts/diagnosticar_continuidad_d.py /path/original.png common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_SEPARADOS_ESTUDIO.png common/ejemplos/cuenco/pruebas/pie/correas/d/perfil-exterior/imagenes/PIE_D_PERFIL_EXTERIOR_ESTUDIO.png /path/output
 ```
+
+## Piel de F1 junto a A 986
+
+**(corrección) A/F1:** revertí solo el arrastre de píxeles de la 981 en la piel junto al dedo. Se atenúa la banda borrosa, pero queda una junta triangular y la unión no gana naturalidad a tamaño de pie entero.
+
+**Estado:** 282 píxeles de 982 cambian, todos heredados de 981 en la máscara. No es un ajuste de ancho: no hay dos bordes homólogos. 986 no se incorpora; 982 base de estudio, 452 máster intacto, diagonal sin tocar. N1 parcial, N2/N3 no aceptados, N4 sin medir, nota igual.
+
+La máscara se limita a una franja vertical de 34 píxeles del plano receptor; solo se restauran píxeles 981 que llegaron intactos a 982. Ningún cambio en x≥1063 ni fuera de la máscara. La transición de y=369 reaparece en x=1052,62, igual que en 980; no hay lectura homóloga del original allí. Las lecturas que saltaban a x≈1063,4 en y=371–375 pasan a no medibles; no es una corrección de anchura. F1b (1,10) y F2b (0,80), pesos nominales v2; sin pesos efectivos ni nueva nota.
+
+- [x] Verificado: procedencia de píxeles de 981 y alcance limitado al receptor.
+- [ ] Pendiente: unión A/F1/plantilla y dos bordes homólogos.
+
+**Siguiente:** no repetir la restauración de píxeles. Antes de pintar, separar el remate inferior de A, la piel de F1 y el hueco de plantilla como tres formas observables.
+
+[Pie entero/rojo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/imagenes/PIE_A_REVERSION_PIEL_F1_PIE.jpg) · [Detalle A/F1](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/imagenes/PIE_A_REVERSION_PIEL_F1_A.jpg) · [Lecturas](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/datos/medida_986.csv) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/scripts/recuperar_piel_a_f1.py)
+
+```sh
+python common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/scripts/recuperar_piel_a_f1.py common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_CATORCE_ENCAJES_ESTUDIO.png common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_ESTUDIO.png common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_SEPARADOS_ESTUDIO.png /path/original.png /path/output
+```

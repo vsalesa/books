@@ -1543,3 +1543,22 @@ At 44 fixed heights 2 px apart, each clean image was measured without projecting
 ```sh
 python common/ejemplos/cuenco/pruebas/pie/correas/d/perfil-exterior/scripts/diagnosticar_continuidad_d.py /path/original.png common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_SEPARADOS_ESTUDIO.png common/ejemplos/cuenco/pruebas/pie/correas/d/perfil-exterior/imagenes/PIE_D_PERFIL_EXTERIOR_ESTUDIO.png /path/output
 ```
+
+## F1 skin next to A 986
+
+**(correction) A/F1:** rolled back only the pixel drag introduced in 981 on the skin by the toe. The blurred band weakens, but a triangular joint remains and the connection still looks unnatural at whole-foot scale.
+
+**Status:** 282 pixels change from 982, all inherited from 981 within the mask. This is not a width adjustment: there are no two homologous edges. 986 is not integrated; 982 remains the study baseline, master 452 unchanged, instep diagonal untouched. N1 partial, N2/N3 not accepted, N4 not measured, no score change.
+
+The mask is limited to the receiver across a 34-pixel vertical span; only 981 pixels carried unchanged into 982 are restored. No change at x≥1063 or outside the mask. The transition at y=369 is detected again at x=1052.62 as in 980; no homologous reference edge is detected there. Readings that jumped to x≈1063.4 at y=371–375 now abstain; this is not a width correction. F1b (1.10) and F2b (0.80), nominal v2 weights; no effective weights or new score.
+
+- [x] Verified: 981 pixel provenance and edits limited to the receiver.
+- [ ] Pending: A/F1/footbed join and two homologous edges.
+
+**Next:** do not repeat the pixel rollback. Before painting, separate the lower end of A, the F1 skin and the footbed opening into three observable shapes.
+
+[Whole foot/red](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/imagenes/PIE_A_REVERSION_PIEL_F1_PIE.jpg) · [A/F1 detail](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/imagenes/PIE_A_REVERSION_PIEL_F1_A.jpg) · [Readings](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/datos/medida_986.csv) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/scripts/recuperar_piel_a_f1.py)
+
+```sh
+python common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/scripts/recuperar_piel_a_f1.py common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_CATORCE_ENCAJES_ESTUDIO.png common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_ESTUDIO.png common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_SEPARADOS_ESTUDIO.png /path/original.png /path/output
+```

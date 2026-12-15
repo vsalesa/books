@@ -1,10 +1,10 @@
 # Current drawing comparison
 
-**Study 985 · red vs 982.** D’s mid-outline moves closer to the reference but develops a step. Not adopted; 982 remains the baseline and the master is unchanged.
+**Study 986 · red vs 982.** Less smearing on the skin next to A; the lower join is unresolved. Not adopted, 982 remains the baseline and the master is unchanged.
 
-[![Current drawing comparison](../../../common/ejemplos/cuenco/pruebas/pie/correas/d/perfil-exterior/imagenes/PIE_D_PERFIL_EXTERIOR_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/d/perfil-exterior/imagenes/PIE_D_PERFIL_EXTERIOR_PIE.jpg)
+[![Current drawing comparison](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/imagenes/PIE_A_REVERSION_PIEL_F1_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/imagenes/PIE_A_REVERSION_PIEL_F1_PIE.jpg)
 
-**Details:** [Strap D](../../../common/ejemplos/cuenco/pruebas/pie/correas/d/perfil-exterior/imagenes/PIE_D_PERFIL_EXTERIOR_D.jpg) · [Measurements](../../../common/ejemplos/cuenco/pruebas/pie/correas/d/perfil-exterior/datos/medida_985.csv) · [Study 984](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/receptor-expuesto/imagenes/PIE_C_RECEPTOR_RECONSTRUIDO_C.jpg)
+**Details:** [Whole foot/red](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/imagenes/PIE_A_REVERSION_PIEL_F1_PIE.jpg) · [A/F1 detail](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/imagenes/PIE_A_REVERSION_PIEL_F1_A.jpg) · [Readings](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/datos/medida_986.csv) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/scripts/recuperar_piel_a_f1.py)
 
 [How the edges were measured](pruebas/pie/correas/conjunto/anchos-registrados/revision/MEDICION_COMPROBABLE.md) · [History](TABLERO_DE_PROGRESO.md)
 

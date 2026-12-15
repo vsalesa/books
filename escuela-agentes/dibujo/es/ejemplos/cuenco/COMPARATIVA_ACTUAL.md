@@ -1,10 +1,10 @@
 # Comparativa actual del dibujo
 
-**Estudio 985 · rojo frente a 982.** El centro del contorno de D se acerca al original, pero aparece un escalón. No adoptado; 982 sigue de base y el máster no se ha modificado.
+**Estudio 986 · rojo frente a 982.** Menos arrastre en la piel junto a A; la junta inferior sigue sin resolverse. No adoptado, 982 sigue de base y el máster no se ha modificado.
 
-[![Comparativa actual del dibujo](../../../common/ejemplos/cuenco/pruebas/pie/correas/d/perfil-exterior/imagenes/PIE_D_PERFIL_EXTERIOR_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/d/perfil-exterior/imagenes/PIE_D_PERFIL_EXTERIOR_PIE.jpg)
+[![Comparativa actual del dibujo](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/imagenes/PIE_A_REVERSION_PIEL_F1_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/imagenes/PIE_A_REVERSION_PIEL_F1_PIE.jpg)
 
-**Detalles:** [Correa D](../../../common/ejemplos/cuenco/pruebas/pie/correas/d/perfil-exterior/imagenes/PIE_D_PERFIL_EXTERIOR_D.jpg) · [Medidas](../../../common/ejemplos/cuenco/pruebas/pie/correas/d/perfil-exterior/datos/medida_985.csv) · [Estudio 984](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/receptor-expuesto/imagenes/PIE_C_RECEPTOR_RECONSTRUIDO_C.jpg)
+**Detalles:** [Pie entero/rojo](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/imagenes/PIE_A_REVERSION_PIEL_F1_PIE.jpg) · [Detalle A/F1](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/imagenes/PIE_A_REVERSION_PIEL_F1_A.jpg) · [Lecturas](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/datos/medida_986.csv) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/scripts/recuperar_piel_a_f1.py)
 
 [Cómo se han medido los bordes](pruebas/pie/correas/conjunto/anchos-registrados/revision/MEDICION_COMPROBABLE.md) · [Historial](TABLERO_DE_PROGRESO.md)
 

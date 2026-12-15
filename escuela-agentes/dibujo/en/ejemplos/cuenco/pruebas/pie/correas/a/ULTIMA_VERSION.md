@@ -1,5 +1,13 @@
 # Strap A · Latest study version
 
+**15 Dec., 20:30 Madrid · F1 skin next to A 986 · 33 comparisons since study 953.** **(correction) A/F1:** rolled back only the pixel drag introduced in 981 on the skin by the toe. The blurred band weakens, but a triangular joint remains and the connection still looks unnatural at whole-foot scale. **Status:** 282 pixels change from 982, all inherited from 981 within the mask. This is not a width adjustment: there are no two homologous edges. 986 is not integrated; 982 remains the study baseline, master 452 unchanged, instep diagonal untouched. N1 partial, N2/N3 not accepted, N4 not measured, no score change.
+
+![Study 986](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/imagenes/PIE_A_REVERSION_PIEL_F1_ESTUDIO.png)
+
+[Whole foot/red](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/imagenes/PIE_A_REVERSION_PIEL_F1_PIE.jpg) · [A/F1 detail](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/imagenes/PIE_A_REVERSION_PIEL_F1_A.jpg) · [Readings](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/datos/medida_986.csv) · [Script](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/scripts/recuperar_piel_a_f1.py)
+
+**Next:** do not repeat the pixel rollback. Before painting, separate the lower end of A, the F1 skin and the footbed opening into three observable shapes.
+
 **15 Dec., 08:00 Madrid session · Integrated leather, seating and cane reconstruction 871–874 · 4 comparisons since study 869 was sent on direct request.** 874 repaints leather, support and sole together; B and D test seated ends rather than another line over the edge. The change reads at whole-foot scale, but leather still has soft blotches and the seats do not merge naturally with the footbed. Unintegrated study; 690 remains the overall control; master untouched.
 
 ![Study 874 of leather with the sole](../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/reconstruccion-integrada/imagenes/PIE_RECONSTRUCCION_INTEGRADA_ESTUDIO.png)

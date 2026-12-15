@@ -5,7 +5,7 @@
 Una casilla se marca solo con 4/4, un estado verificado y evidencia. Un ensayo, una selección provisional, un 3/4 o una nota ausente no cierran una comprobación.
 Esta lista se genera desde el [tablero](TABLERO_DE_PROGRESO.md#última-evolución-del-dibujo), no se edita por separado.
 
-**Última revisión:** 15 dic., 19:30 Madrid · Perfil exterior localizado de D 985 · 32 cotejos desde la lámina 953.
+**Última revisión:** 15 dic., 20:30 Madrid · Piel de F1 junto a A 986 · 33 cotejos desde la lámina 953.
 
 ## Cuenco
 

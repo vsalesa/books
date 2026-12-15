@@ -33,7 +33,15 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 15 dic., 19:30 Madrid · Perfil exterior localizado de D 985 · 32 cotejos desde la lámina 953.
+**Último cotejo para el SVG:** 15 dic., 20:30 Madrid · Piel de F1 junto a A 986 · 33 cotejos desde la lámina 953.
+
+### Piel de F1 junto a A 986
+
+**(corrección) A/F1:** revertí solo el arrastre de píxeles de la 981 en la piel junto al dedo. Se atenúa la banda borrosa, pero queda una junta triangular y la unión no gana naturalidad a tamaño de pie entero.
+
+**Estado:** 282 píxeles de 982 cambian, todos heredados de 981 en la máscara. No es un ajuste de ancho: no hay dos bordes homólogos. 986 no se incorpora; 982 base de estudio, 452 máster intacto, diagonal sin tocar. N1 parcial, N2/N3 no aceptados, N4 sin medir, nota igual.
+
+[Pie entero/rojo](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/imagenes/PIE_A_REVERSION_PIEL_F1_PIE.jpg) · [Detalle A/F1](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/imagenes/PIE_A_REVERSION_PIEL_F1_A.jpg) · [Lecturas](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/datos/medida_986.csv) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/scripts/recuperar_piel_a_f1.py)
 
 ### Perfil exterior localizado de D 985
 

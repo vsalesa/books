@@ -1,5 +1,7 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**15 dic., 20:30 Madrid · Piel de F1 junto a A 986 · 33 cotejos desde la lámina 953.** **Estado:** 282 píxeles de 982 cambian, todos heredados de 981 en la máscara. No es un ajuste de ancho: no hay dos bordes homólogos. 986 no se incorpora; 982 base de estudio, 452 máster intacto, diagonal sin tocar. N1 parcial, N2/N3 no aceptados, N4 sin medir, nota igual. **Siguiente:** no repetir la restauración de píxeles. Antes de pintar, separar el remate inferior de A, la piel de F1 y el hueco de plantilla como tres formas observables.
+
 **15 dic., 20:00 Madrid · Continuidad de D.** Sin render nuevo: el corte de la 985 interrumpe dos lecturas donde 982 mantiene el borde. Se confirma un tramo inferior de referencia (y 304–316), no los empalmes completos. No repetir D con ese perfil: falta localizar la unión superior con otra señal. 982 base, 452 intacto.
 
 **15 dic., 19:30 Madrid · Perfil exterior localizado de D 985 · 32 cotejos desde la lámina 953.** **Estado:** 197 píxeles cambian respecto a 982; el ancla D4, C y la diagonal quedan intactas. No se mide anchura donde falta el borde interior. 985 es estudio descartado, sin nueva nota; 982 base de estudio y 452 máster intacto. N1 parcial en D; N2/N3 no aceptados, N4 sin medir. **Siguiente:** no repetir el ensanche local ni variar la rampa. Localizar los dos empalmes visibles con tobillo y apoyo para un contorno continuo antes de tocar D otra vez. Mantener el tramo diagonal sin tocar hasta aclararlo.

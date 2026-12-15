@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**15 Dec., 20:30 Madrid · F1 skin next to A 986 · 33 comparisons since study 953.** **Status:** 282 pixels change from 982, all inherited from 981 within the mask. This is not a width adjustment: there are no two homologous edges. 986 is not integrated; 982 remains the study baseline, master 452 unchanged, instep diagonal untouched. N1 partial, N2/N3 not accepted, N4 not measured, no score change. **Next:** do not repeat the pixel rollback. Before painting, separate the lower end of A, the F1 skin and the footbed opening into three observable shapes.
+
 **15 Dec., 20:00 Madrid · D outline continuity.** No new render: the 985 patch interrupts two readings where 982 retains its edge. A lower reference segment (y 304–316) is confirmed, not the actual joins. Do not retry D from this profile: locate the upper join using a different cue. 982 remains the baseline, 452 unchanged.
 
 **15 Dec., 19:30 Madrid · Local outer outline of D 985 · 32 comparisons since study 953.** **Status:** 197 pixels change from 982; anchor D4, C and the instep diagonal are unchanged. Width is not measured where the inner edge is missing. 985 is a rejected study with no new score; 982 remains the study baseline, 452 the unchanged master. N1 partial for D; N2/N3 not accepted, N4 not measured. **Next:** do not repeat the local expansion or vary its taper. Locate the visible joins with the ankle and support as anchors for a continuous outline before touching D again. Keep the unresolved diagonal untouched.
