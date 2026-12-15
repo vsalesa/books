@@ -1282,6 +1282,30 @@ Desde la raíz de dibujo con Pillow, NumPy y SciPy:
 python common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/scripts/estudio_entrada_cosido.py common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_ESTUDIO.png ORIGINAL.png common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes
 ```
 
+## Remate de A, contacto F1 y canto vecino 969–973
+
+**P-01 / P-04.** Las dos formas se probaron por separado y combinadas. Los cambios se cotejaron en limpio y al 50 % en recorte y pie entero.
+
+**Incorporado al estudio 973:**
+
+1. A junto a F1: 968 → 973. Bajé y estreché el remate inferior de cuero hacia la plantilla. Es el cambio más visible en el pie entero; todavía se aprecia un quiebro junto al dedo.
+2. Borde interno de plantilla y caña, al otro lado de A: 968 → 973. Desplacé la separación dentro de la suela sin desplazar la silueta exterior. Se distingue mejor la cara superior al ampliar; en el pie entero la transición aún es blanda.
+3. Contacto F1/A: 972 → 973. Añadí una sombra corta exclusivamente en la cuña visible, no sobre toda la plantilla. La cuña pierde el claro excesivo en recorte; no equivale a arreglar el apoyo.
+
+**Variantes de diagnóstico no adoptadas:** 969, remate cuadrado; 970, el canto cae demasiado hacia la tela; 971, combina ambos defectos; 972, controla los contornos pero deja la cuña junto a F1 demasiado clara. No se cuentan como cambios distintos de la 973.
+
+**N1/N2/N3 parciales; N4 sin medir.** P-01 y P-04 siguen abiertos. Muestras Y′ 5×5, 968 → original → 973: cuña (1048,385) 169,5 → 77,1 → 114,6; cara de A (1073,386) 151,9 → 88,8 → 136,3; plano vecino (1136,378) 122,1 → 176,3 → 143,3. No son medidas de contorno ni acreditan la unión. El tramo oculto por A no se ha medido.
+
+**Control:** 2.250 píxeles cambian (1.506 con ΔRGB máx. ≥6), sin cambios fuera de las máscaras verificadas. Rúbrica v2: F1b (1,10), P4a (0,60), P5a (0,40), P5c (0,40), pesos nominales; no se calcularon pesos efectivos ni se cambió la nota.
+
+**Pendiente/no intervenido:** continuidad del canto detrás de A y oclusión F1/A; no se añadió costura ni grano, no cambian B/C/D ni el máster 452. 973 es un estudio, no base aprobada. Siguiente: establecer el punto donde el claro de la plantilla se corta de verdad bajo A y cotejarlo con la continuidad del canto, sin repasar la textura.
+
+[A/F1 y rojo vs 968](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/encaje-a-y-canto/imagenes/PIE_ENCAJE_A_Y_CANTO_A_F1.jpg) · [Canto y rojo vs 968](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/encaje-a-y-canto/imagenes/PIE_ENCAJE_A_Y_CANTO_CANTO.jpg) · [Pie entero y variantes](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/encaje-a-y-canto/imagenes/PIE_ENCAJE_A_Y_CANTO_PIE.jpg) · [Estudio 973](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/encaje-a-y-canto/imagenes/PIE_ENCAJE_A_Y_CANTO_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/encaje-a-y-canto/scripts/estudio_encaje_y_canto.py)
+
+```sh
+python common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/encaje-a-y-canto/scripts/estudio_encaje_y_canto.py common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes/PIE_F1_F2_PLANOS_SEPARADOS_ESTUDIO.png /path/original.png /path/output
+```
+
 ## Dedos y plantilla en planos separados 964–968
 
 **P-04.** 968 recupera el valor de la plantilla bajo las dos yemas y separa el hueco sin repetir la deformación del soporte. Persiste el escalón bajo A y el pie entero aún no se asienta como el original. Estudio sin integrar, sin textura nueva ni cambio de nota; máster 452 intacto.

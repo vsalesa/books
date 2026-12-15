@@ -1282,6 +1282,30 @@ From the drawing root with Pillow, NumPy, and SciPy:
 python common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/scripts/estudio_entrada_cosido.py common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_ESTUDIO.png ORIGINAL.png common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes
 ```
 
+## Strap A end, F1 contact and adjacent rim 969–973
+
+**P-01 / P-04.** The two shapes were tested separately and combined. Changes were compared clean and at 50% overlay in close-up and full foot.
+
+**Included in study 973:**
+
+1. A next to F1: 968 → 973. Lowered and tapered the leather end toward the footbed. This is the most visible change in the full foot; a step remains by the toe.
+2. Interior break between footbed and cane, on the other side of A: 968 → 973. Moved the internal break without shifting the outer silhouette. The top plane separates more clearly close up; the transition is still soft in the full foot.
+3. F1/A contact: 972 → 973. Added a short shadow only in the exposed wedge, not across the whole footbed. The wedge is less overlit close up; this does not establish correct contact.
+
+**Diagnostic variants not adopted:** 969, square strap end; 970, rim drops too far toward the cloth; 971 combines those flaws; 972 controls the outlines but leaves the wedge by F1 too pale. These are not distinct advances in 973.
+
+**N1/N2/N3 partial; N4 not measured.** P-01 and P-04 remain open. 5×5 median Y′, 968 → original → 973: wedge (1048,385) 169.5 → 77.1 → 114.6; strap face (1073,386) 151.9 → 88.8 → 136.3; adjacent plane (1136,378) 122.1 → 176.3 → 143.3. These are not contour measurements and do not validate fit. The segment hidden by A was not measured.
+
+**Control:** 2,250 pixels change (1,506 with max ΔRGB ≥6), with no changes outside verified masks. Rubric v2: F1b (1.10), P4a (0.60), P5a (0.40), P5c (0.40), nominal weights; no effective weights calculated or score changed.
+
+**Pending/not changed:** rim continuity behind A and F1/A occlusion; no stitching or grain added; B/C/D and master 452 unchanged. 973 is a study, not an accepted baseline. Next: find where the footbed highlight really ends below A and check it against the rim continuity, without working on texture.
+
+[A/F1 and red vs 968](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/encaje-a-y-canto/imagenes/PIE_ENCAJE_A_Y_CANTO_A_F1.jpg) · [Rim and red vs 968](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/encaje-a-y-canto/imagenes/PIE_ENCAJE_A_Y_CANTO_CANTO.jpg) · [Full foot and variants](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/encaje-a-y-canto/imagenes/PIE_ENCAJE_A_Y_CANTO_PIE.jpg) · [Study 973](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/encaje-a-y-canto/imagenes/PIE_ENCAJE_A_Y_CANTO_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/encaje-a-y-canto/scripts/estudio_encaje_y_canto.py)
+
+```sh
+python common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/encaje-a-y-canto/scripts/estudio_encaje_y_canto.py common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes/PIE_F1_F2_PLANOS_SEPARADOS_ESTUDIO.png /path/original.png /path/output
+```
+
 ## Separate toe and footbed planes 964–968
 
 **P-04.** 968 recovers footbed values beneath both pads and separates the gap without warping the support again. The step under A remains and the whole foot still does not sit like the reference. Unintegrated study, no new texture or score change; master 452 unchanged.

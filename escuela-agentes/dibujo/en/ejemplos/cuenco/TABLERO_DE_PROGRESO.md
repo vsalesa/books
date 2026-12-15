@@ -31,7 +31,21 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 15 Dec., 15:30 Madrid · Separate toe and footbed planes 964–968 · 15 comparisons since study 953.
+**Latest comparison for the SVG:** 15 Dec., 16:00 Madrid · Strap A end, F1 contact and adjacent rim 969–973 · 20 comparisons since study 953.
+
+### Strap A end, F1 contact and adjacent rim 969–973
+
+**Included in study 973:**
+
+1. A next to F1: 968 → 973. Lowered and tapered the leather end toward the footbed. This is the most visible change in the full foot; a step remains by the toe.
+2. Interior break between footbed and cane, on the other side of A: 968 → 973. Moved the internal break without shifting the outer silhouette. The top plane separates more clearly close up; the transition is still soft in the full foot.
+3. F1/A contact: 972 → 973. Added a short shadow only in the exposed wedge, not across the whole footbed. The wedge is less overlit close up; this does not establish correct contact.
+
+**Diagnostic variants not adopted:** 969, square strap end; 970, rim drops too far toward the cloth; 971 combines those flaws; 972 controls the outlines but leaves the wedge by F1 too pale. These are not distinct advances in 973.
+
+**Pending/not changed:** rim continuity behind A and F1/A occlusion; no stitching or grain added; B/C/D and master 452 unchanged. 973 is a study, not an accepted baseline. Next: find where the footbed highlight really ends below A and check it against the rim continuity, without working on texture.
+
+[A/F1 and red vs 968](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/encaje-a-y-canto/imagenes/PIE_ENCAJE_A_Y_CANTO_A_F1.jpg) · [Rim and red vs 968](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/encaje-a-y-canto/imagenes/PIE_ENCAJE_A_Y_CANTO_CANTO.jpg) · [Full foot and variants](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/encaje-a-y-canto/imagenes/PIE_ENCAJE_A_Y_CANTO_PIE.jpg) · [Study 973](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/encaje-a-y-canto/imagenes/PIE_ENCAJE_A_Y_CANTO_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/encaje-a-y-canto/scripts/estudio_encaje_y_canto.py)
 
 ### Separate toe and footbed planes 964–968
 

@@ -31,7 +31,21 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 15 dic., 15:30 Madrid · Dedos y plantilla en planos separados 964–968 · 15 cotejos desde la lámina 953.
+**Último cotejo para el SVG:** 15 dic., 16:00 Madrid · Remate de A, contacto F1 y canto vecino 969–973 · 20 cotejos desde la lámina 953.
+
+### Remate de A, contacto F1 y canto vecino 969–973
+
+**Incorporado al estudio 973:**
+
+1. A junto a F1: 968 → 973. Bajé y estreché el remate inferior de cuero hacia la plantilla. Es el cambio más visible en el pie entero; todavía se aprecia un quiebro junto al dedo.
+2. Borde interno de plantilla y caña, al otro lado de A: 968 → 973. Desplacé la separación dentro de la suela sin desplazar la silueta exterior. Se distingue mejor la cara superior al ampliar; en el pie entero la transición aún es blanda.
+3. Contacto F1/A: 972 → 973. Añadí una sombra corta exclusivamente en la cuña visible, no sobre toda la plantilla. La cuña pierde el claro excesivo en recorte; no equivale a arreglar el apoyo.
+
+**Variantes de diagnóstico no adoptadas:** 969, remate cuadrado; 970, el canto cae demasiado hacia la tela; 971, combina ambos defectos; 972, controla los contornos pero deja la cuña junto a F1 demasiado clara. No se cuentan como cambios distintos de la 973.
+
+**Pendiente/no intervenido:** continuidad del canto detrás de A y oclusión F1/A; no se añadió costura ni grano, no cambian B/C/D ni el máster 452. 973 es un estudio, no base aprobada. Siguiente: establecer el punto donde el claro de la plantilla se corta de verdad bajo A y cotejarlo con la continuidad del canto, sin repasar la textura.
+
+[A/F1 y rojo vs 968](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/encaje-a-y-canto/imagenes/PIE_ENCAJE_A_Y_CANTO_A_F1.jpg) · [Canto y rojo vs 968](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/encaje-a-y-canto/imagenes/PIE_ENCAJE_A_Y_CANTO_CANTO.jpg) · [Pie entero y variantes](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/encaje-a-y-canto/imagenes/PIE_ENCAJE_A_Y_CANTO_PIE.jpg) · [Estudio 973](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/encaje-a-y-canto/imagenes/PIE_ENCAJE_A_Y_CANTO_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/encaje-a-y-canto/scripts/estudio_encaje_y_canto.py)
 
 ### Dedos y plantilla en planos separados 964–968
 
