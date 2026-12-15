@@ -1,5 +1,7 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**15 dic., tanda 03:00 Madrid:** [Pasos de la junta del talón 820–824](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#pasos-de-la-junta-del-talón-820824). 823 corta la línea del talón en dos puntos, pero los cortes suaves aíslan los segmentos oscuros y todavía parecen un ribete. El asiento de D tampoco gana el recorrido de la referencia. 690 sigue de control; máster intacto.
+
 **15 dic., tanda 02:30 Madrid:** [Plantilla canto y giro del talón 815–819](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#plantilla-canto-y-giro-del-talón-815819). 818 aclara la plantilla y separa tres masas del talón, pero el filo oscuro sigue continuo y el cuero de D pierde carácter al reducirse. Se archiva como estudio; 690, control general; máster intacto.
 
 **15 dic., tanda 02:00 Madrid:** [Dos arcos de apoyo F1 y F2 811–814](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#dos-arcos-de-apoyo-f1-y-f2-811814). 813 separa los dos arcos y el plano de plantilla, pero el dibujo aún conserva el perfil anterior. Es un mapa de construcción, no una pintura corregida. 690 sigue de control y el máster está intacto.

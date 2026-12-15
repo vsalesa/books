@@ -1,5 +1,7 @@
 # Sandal · Checklist for all straps
 
+**15 Dec., 03:00 Madrid session:** [Heel seam transitions 820–824](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#heel-seam-transitions-820824). 823 breaks the heel line in two spots, but the soft gaps isolate the dark segments, which still look like trim. The seat of D still does not match the path in the reference. 690 remains the control; the master is intact.
+
 **15 Dec., 02:30 Madrid session:** [Heel footbed sidewall and turn 815–819](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#heel-footbed-sidewall-and-turn-815819). 818 lightens the footbed and separates three heel masses, but the dark edge still runs continuously and the leather on D loses character at reduced size. Archived as a study; 690 remains the overall control and the master is intact.
 
 **14 Dec., 23:00 Madrid session:** [Light cross-sections on D and heel 781–786](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#light-cross-sections-on-d-and-heel-781786). The heel cuts find peaks on both sides of the join: there is no single ridge to remove in one pass. 785 breaks some sections, but the whole foot still shows a trim-like band. D still differs in profile, not just shading. 785 is a study; 690 remains the overall control; the master is intact.

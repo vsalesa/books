@@ -811,3 +811,18 @@ Reproduce from the working directory with the 690 dependencies and the diagnosti
 Input-commit criteria: L2d 0.67 (turn), L5c 0.59 (tonal edges), M2d 0.80 (break or occlusion at joins), M3b 0.80 (highlight profile); nominal weights, effective weights not calculated. No score increase.
 
 Reproduce from the working directory with the 690 dependencies: `python /ruta/scripts/estudio_talon_planos_independientes.py /ruta/scripts/estudio_f1_f2_contactos.py original.png 818`.
+
+## Heel seam transitions 820–824
+
+**15 Dec., 03:00 Madrid session.** 823 breaks the heel line in two spots, but the soft gaps isolate the dark segments, which still look like trim. The seat of D still does not match the path in the reference. 690 remains the control; the master is intact.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_TALON_PASOS_DE_JUNTA_COTEJO.jpg) · [Microcrops and red against 690](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_TALON_PASOS_DE_JUNTA_MICRORRECORTES.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_talon_pasos_de_junta.py)
+
+- [x] Reference, 690, five studies and the 50% overlay compared. On 690 the seam’s local-minimum guide passes through y347.44 / 345.80 / 334.59 / 330.39 at x1205 / 1215 / 1255 / 1265. These are study coordinates, not anatomical landmarks in the reference.
+- [ ] 820 tests x1198–1222; 821 tests x1249–1271. Each mask crosses the joint and derives its values from both planes in 690. Two soft gaps appear in close-up, not a convincing cane edge at whole-foot size.
+- [ ] 822 tests only the seat of D: it lowers the bottom highlight without changing its path. 823 combines the two transitions and the seat (939 pixels against 690: 183, 159 and 597 respectively); 824 varies their relative intensity. The line is no longer continuous but still reads as segmented trim. Red marks changes, not successful matches.
+- [ ] Next: stop breaking up the same trim. Crop the heel in the reference and mark the sidewall profile separately from the point where leather covers it. If the geometry does not match, draw the overlap first on a study copy without copying the raster or changing the master. If that overlap cannot be resolved, return to the F1/F2 arcs on a painted study copy.
+
+Rubric at `b8688724a267ddb4cbbe83ef3dbf85e0cae3aab5`: L5c 0.59 (tonal edges), M2d 0.80 (break or occlusion), L2d 0.67 (turn). Nominal weights, effective weights not calculated. No score increase.
+
+Reproduce from the working directory with the 690 dependencies: `python /ruta/scripts/estudio_talon_pasos_de_junta.py /ruta/scripts/estudio_f1_f2_contactos.py original.png 823`.

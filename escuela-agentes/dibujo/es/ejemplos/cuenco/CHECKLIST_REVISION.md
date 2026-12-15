@@ -5,7 +5,7 @@
 Una casilla se marca solo con 4/4, un estado verificado y evidencia. Un ensayo, una selección provisional, un 3/4 o una nota ausente no cierran una comprobación.
 Esta lista se genera desde el [tablero](TABLERO_DE_PROGRESO.md#última-evolución-del-dibujo), no se edita por separado.
 
-**Última revisión:** 15 dic., tanda 02:30 Madrid · Plantilla canto y giro del talón 815–819 · 129 cotejos desde la lámina 690; sin nuevo envío.
+**Última revisión:** 15 dic., tanda 03:00 Madrid · Pasos de la junta del talón 820–824 · 134 cotejos desde la lámina 690; sin nuevo envío.
 
 ## Cuenco
 

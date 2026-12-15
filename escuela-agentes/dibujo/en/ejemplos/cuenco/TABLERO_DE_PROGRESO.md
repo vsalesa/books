@@ -31,7 +31,9 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 15 Dec., 02:30 Madrid session · Heel footbed sidewall and turn 815–819 · 129 comparisons since image 690; no new image sent.
+**Latest comparison for the SVG:** 15 Dec., 03:00 Madrid session · Heel seam transitions 820–824 · 134 comparisons since image 690; no new image sent.
+
+**15 Dec., 03:00 Madrid session:** [Heel seam transitions 820–824](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#heel-seam-transitions-820824). 823 breaks the heel line in two spots, but the soft gaps isolate the dark segments, which still look like trim. The seat of D still does not match the path in the reference. 690 remains the control; the master is intact.
 
 **15 Dec., 02:30 Madrid session:** [Heel footbed sidewall and turn 815–819](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#heel-footbed-sidewall-and-turn-815819). 818 lightens the footbed and separates three heel masses, but the dark edge still runs continuously and the leather on D loses character at reduced size. Archived as a study; 690 remains the overall control and the master is intact.
 

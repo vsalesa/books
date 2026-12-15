@@ -811,3 +811,18 @@ Regeneración desde el directorio de trabajo, con las dependencias de 690 y el o
 Criterios del commit de entrada: L2d 0,67 (giro), L5c 0,59 (bordes tonales), M2d 0,80 (ruptura u oclusión en uniones), M3b 0,80 (perfil del reflejo); pesos nominales, efectivos no calculados. Sin subida de nota.
 
 Regeneración desde el directorio de trabajo, con dependencias de 690: `python /ruta/scripts/estudio_talon_planos_independientes.py /ruta/scripts/estudio_f1_f2_contactos.py original.png 818`.
+
+## Pasos de la junta del talón 820–824
+
+**15 dic., tanda 03:00 Madrid.** 823 corta la línea del talón en dos puntos, pero los cortes suaves aíslan los segmentos oscuros y todavía parecen un ribete. El asiento de D tampoco gana el recorrido de la referencia. 690 sigue de control; máster intacto.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_TALON_PASOS_DE_JUNTA_COTEJO.jpg) · [Microrrecortes y rojo frente a 690](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_TALON_PASOS_DE_JUNTA_MICRORRECORTES.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_talon_pasos_de_junta.py)
+
+- [x] Cotejo de original, 690, cinco estudios y superposición al 50 %. En 690 la guía de mínimos de la junta pasa por y347,44 / 345,80 / 334,59 / 330,39 en x1205 / 1215 / 1255 / 1265. Son coordenadas del estudio, no anclas anatómicas del original.
+- [ ] 820 prueba x1198–1222; 821 prueba x1249–1271. Cada máscara cruza la junta y toma sus valores de ambos planos de 690. Aparecen dos huecos blandos en el recorte, no un borde de caña convincente a tamaño del pie.
+- [ ] 822 prueba solo el asiento de D: baja el reflejo inferior sin cambiar su trayectoria. 823 combina los dos cruces y el asiento (939 px desde 690: 183, 159 y 597 respectivamente); 824 cambia su intensidad relativa. La línea pierde continuidad, pero aún se lee como ribete segmentado. El rojo identifica cambios, no aciertos.
+- [ ] Siguiente: no seguir interrumpiendo el mismo ribete. Recortar el talón de la referencia y definir por separado el perfil del canto y el punto en que el cuero lo tapa. Si las geometrías no coinciden, dibujar primero el solape en estudio, sin copiar el raster ni el máster. Alternativa: retomar los arcos F1/F2 en una copia pintada si no se puede resolver el solape.
+
+Rúbrica en `b8688724a267ddb4cbbe83ef3dbf85e0cae3aab5`: L5c 0,59 (bordes tonales), M2d 0,80 (ruptura u oclusión), L2d 0,67 (giro). Pesos nominales, efectivos no calculados. Sin subida de nota.
+
+Regeneración desde el directorio de trabajo, con dependencias de 690: `python /ruta/scripts/estudio_talon_pasos_de_junta.py /ruta/scripts/estudio_f1_f2_contactos.py original.png 823`.
