@@ -110,6 +110,8 @@ Al cambiar de foco, actualizar solo las comprobaciones intervenidas y mantener l
 - [ ] **Contacto con piel y amarre** · **Pendiente de comprobación final**. No extender un hueco claro bajo la banda; conservar el solape del lazo.
 - [ ] **Lectura conjunta** · **Pendiente**. El retorno retenido no acredita material, luz ni integración final.
 
+**Perfil continuo de la correa C 948–953:** Se corrigieron los dos bordes de C hacia el nudo usando la superposición pedida. En 953 desaparece el escalón central más visible; la entrada al nudo aún está demasiado clara y el cosido se lee poco. P-05 sigue abierto; no sube la nota. [Cotejo y método](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#perfil-continuo-de-la-correa-c-948953).
+
 ## D · lateral del talón
 
 [Observaciones por pieza](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md). No se han dado por válidas las inferencias sobre zonas tapadas.

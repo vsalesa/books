@@ -110,6 +110,8 @@ When shifting focus, update only the checks addressed and leave the others with 
 - [ ] **Contact with skin and tie** · **Pending final check**. Do not extend a bright gap under the strap; keep the loop's overlap.
 - [ ] **Overall readability** · **Pending**. Retaining the return does not verify material, light or final integration.
 
+**Continuous profile of strap C 948–953:** Both edges of C were corrected toward the knot using the requested overlay. In 953 the most visible central step is gone; the entry to the knot is still too pale and sewing is barely legible. P-05 remains open, with no score increase. [Evidence and method](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#continuous-profile-of-strap-c-948953).
+
 ## D · heel side
 
 [Observations by piece](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md). Inferences about hidden areas have not been accepted as valid.

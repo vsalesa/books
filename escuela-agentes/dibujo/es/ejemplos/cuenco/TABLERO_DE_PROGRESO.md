@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 15 dic., tanda 14:00 Madrid · Apoyo y giro de F1 y F2 942–947 · 41 cotejos desde la lámina 906.
+**Último cotejo para el SVG:** 15 dic., revisión directa · Perfil continuo de la correa C 948–953 · 0 cotejos desde la lámina 953.
+
+### Perfil continuo de la correa C 948–953
+
+Se corrigieron los dos bordes de C hacia el nudo usando la superposición pedida. En 953 desaparece el escalón central más visible; la entrada al nudo aún está demasiado clara y el cosido se lee poco. P-05 sigue abierto; no sube la nota. 953 queda en estudio; base inmediata 947, 906 fue el comparativo que eligió Víctor, 690 control general y 452 intacta. 953 mostrada en chat por petición directa, tras 47 cotejos desde 906.
+
+[Cotejo 50 %](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_COTEJO.jpg) · [Recortes y rojo vs 947](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_MICRORRECORTES.png) · [Normales fijas](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_NORMALES.png) · [Serie recorte](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_SERIE.jpg) · [Serie pie](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_SERIE_PIE.jpg) · [Estudio 953](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/scripts/estudio_perfil_continuo_c.py) · [Ficha](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#perfil-continuo-de-la-correa-c-948953).
 
 ### Apoyo y giro de F1 y F2 942–947
 

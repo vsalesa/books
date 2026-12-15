@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 15 Dec., 14:00 Madrid session · Contact and turn of F1 and F2 942–947 · 41 comparisons since study 906.
+**Latest comparison for the SVG:** 15 Dec., direct review · Continuous profile of strap C 948–953 · 0 comparisons since study 953.
+
+### Continuous profile of strap C 948–953
+
+Both edges of C were corrected toward the knot using the requested overlay. In 953 the most visible central step is gone; the entry to the knot is still too pale and sewing is barely legible. P-05 remains open, with no score increase. 953 remains a study; immediate base 947, 906 was Víctor’s chosen comparison, 690 remains the overall control, and 452 is unchanged. 953 was shown in chat at the user’s request, after 47 comparisons since 906.
+
+[50% overlay](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_COTEJO.jpg) · [Crops and red vs 947](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_MICRORRECORTES.png) · [Fixed normals](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_NORMALES.png) · [Crop series](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_SERIE.jpg) · [Full-foot series](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_SERIE_PIE.jpg) · [Study 953](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/scripts/estudio_perfil_continuo_c.py) · [Log](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#continuous-profile-of-strap-c-948953).
 
 ### Contact and turn of F1 and F2 942–947
 

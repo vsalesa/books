@@ -1243,3 +1243,21 @@ From the drawing root with the separate original and Pillow, NumPy, and SciPy:
 ```sh
 python common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-apoyos-f1-f2/scripts/estudio_apoyos_f1_f2.py common/ejemplos/cuenco/pruebas/pie/suela/labio-y-atados/imagenes/PIE_LABIO_Y_ATADOS_ESTUDIO.png ORIGINAL.png common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-apoyos-f1-f2/imagenes
 ```
+
+## Continuous profile of strap C 948–953
+
+**P-05.** 953 remains a study; immediate base 947, 906 was Víctor’s chosen comparison, 690 remains the overall control, and 452 is unchanged. 953 was shown in chat at the user’s request, after 47 comparisons since 906.
+
+- **Prior observation.** Víctor confirmed the 50% original-on-906 plate. 947 still has an upper-edge step in the middle and a sudden widening at the knot. In the reference both edges change direction more continuously and disappear below the knot. Width is read perpendicular to the reference axis, not vertically.
+- [x] **Checked, not approved:** six exports 948–953 compared, with seven fixed normals on clean images. At x1194, approximate visible (upper, lower) edges in px: reference (−14,+12), 947 (−16,+6), 953 (−11,+12); at x1166 about (−13,+11), (−14,+6), (−11,+11). Visual tolerance 2–3 px; apparent width remains short and is not the paint mask width. One edge near the knot cannot reliably be separated from folded leather; no hidden width is inferred. 3,642 px changed, 2,645 with max ΔRGB ≥6. Knot and rest of foot protected. Reference used only for diagnostics.
+- [ ] **N1 · Feature partial.** The most visible step is gone; the leather runs more continuously, but its entry is too pale. Y′ 947 → reference → 953: midface x1194 123.4 → 135.6 → 134.1; entry x1222 116.1 → 121.1 → 132.4. F1b (1.10), F2b (0.80), L2d (0.67).
+- [ ] **N2 · Junction fails.** The knot junction resembles a pale rounded turn; stitches are not legible. M2d (0.80), L2g (0.45), L5c (0.59); nominal not effective weights. [ ] **N3 · Whole foot partial.** Profile change reads at full-foot scale; the junction does not. [ ] **N4 · Scene not measured.**
+- **Next:** reconstruct the entry plane at the knot and its short shadow; hold both edges and distinguish leather highlights from stitch points. Do not widen the entire run. Keep P-01, P-02, and P-04 open.
+
+[50% overlay](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_COTEJO.jpg) · [Crops and red vs 947](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_MICRORRECORTES.png) · [Fixed normals](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_NORMALES.png) · [Crop series](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_SERIE.jpg) · [Full-foot series](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_SERIE_PIE.jpg) · [Study 953](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/scripts/estudio_perfil_continuo_c.py)
+
+From the drawing root with the separate original and Pillow, NumPy, and SciPy:
+
+```sh
+python common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/scripts/estudio_perfil_continuo_c.py common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-apoyos-f1-f2/imagenes/PIE_F1_F2_DOS_APOYOS_ESTUDIO.png ORIGINAL.png common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes
+```

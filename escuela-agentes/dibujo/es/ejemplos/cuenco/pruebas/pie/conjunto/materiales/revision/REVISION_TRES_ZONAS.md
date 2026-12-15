@@ -1243,3 +1243,21 @@ Desde la raíz de dibujo, con el original aparte y Pillow, NumPy y SciPy:
 ```sh
 python common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-apoyos-f1-f2/scripts/estudio_apoyos_f1_f2.py common/ejemplos/cuenco/pruebas/pie/suela/labio-y-atados/imagenes/PIE_LABIO_Y_ATADOS_ESTUDIO.png ORIGINAL.png common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-apoyos-f1-f2/imagenes
 ```
+
+## Perfil continuo de la correa C 948–953
+
+**P-05.** 953 queda en estudio; base inmediata 947, 906 fue el comparativo que eligió Víctor, 690 control general y 452 intacta. 953 mostrada en chat por petición directa, tras 47 cotejos desde 906.
+
+- **Observación previa.** Víctor confirmó la lámina del original sobre 906 al 50 %. En 947 todavía se ven un escalón arriba en el tramo medio y un ensanchamiento brusco al entrar al nudo. En el original ambos bordes cambian de dirección de manera más continua y la zona desaparece bajo el nudo. El ancho se mide perpendicular al eje del original, no en vertical.
+- [x] **Comprobado, no aprobado:** seis exportaciones 948–953 cotejadas, tira con siete normales fijas sobre imágenes limpias. En x1194, bordes visibles aproximados (superior, inferior) en px: original (−14,+12), 947 (−16,+6), 953 (−11,+12); en x1166 aproximadamente (−13,+11), (−14,+6), (−11,+11). Tolerancia visual 2–3 px; subsiste un déficit de anchura aparente, no confundir con el tamaño de la máscara. Cerca del nudo un borde no es separable con confianza del cuero plegado; no inferir ancho oculto. 3.642 px distintos, 2.645 con ΔRGB máx. ≥6. Nudo y resto del pie protegidos. La referencia solo entra en los diagnósticos.
+- [ ] **N1 · Rasgo parcial.** Desaparece el salto más evidente; el cuero gana continuidad, pero llega claro. Y′ 947 → original → 953: cara media x1194 123,4 → 135,6 → 134,1; entrada x1222 116,1 → 121,1 → 132,4. F1b (1,10), F2b (0,80), L2d (0,67).
+- [ ] **N2 · Unión no pasa.** El encuentro con el nudo parece una vuelta redondeada y clara; las puntadas no se leen. M2d (0,80), L2g (0,45), L5c (0,59); pesos nominales, sin imputar efectivos. [ ] **N3 · Pie parcial.** El perfil corregido se distingue al tamaño del pie, no la unión resuelta. [ ] **N4 · Escena no medida.**
+- **Siguiente:** reconstruir el plano de entrada al nudo y su sombra corta; mantener los dos bordes y separar el brillo del cuero de los puntos de costura. No ensanchar todo el tramo. Conservar abiertos P-01, P-02 y P-04.
+
+[Cotejo 50 %](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_COTEJO.jpg) · [Recortes y rojo vs 947](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_MICRORRECORTES.png) · [Normales fijas](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_NORMALES.png) · [Serie recorte](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_SERIE.jpg) · [Serie pie](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_SERIE_PIE.jpg) · [Estudio 953](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/scripts/estudio_perfil_continuo_c.py)
+
+Desde la raíz de dibujo, con el original aparte y Pillow, NumPy y SciPy:
+
+```sh
+python common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/scripts/estudio_perfil_continuo_c.py common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-apoyos-f1-f2/imagenes/PIE_F1_F2_DOS_APOYOS_ESTUDIO.png ORIGINAL.png common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes
+```
