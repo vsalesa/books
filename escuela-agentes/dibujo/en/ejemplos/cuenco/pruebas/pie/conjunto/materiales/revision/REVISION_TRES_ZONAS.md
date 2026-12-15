@@ -1282,6 +1282,35 @@ From the drawing root with Pillow, NumPy, and SciPy:
 python common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/scripts/estudio_entrada_cosido.py common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_ESTUDIO.png ORIGINAL.png common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes
 ```
 
+## Ten fit changes in one run 978
+
+**Status:** 978 is a 10-change study from one run, with 2,411 pixels changed from 973. No verified overall gain, no integration or score increase; master 452 unchanged. N1/N2/N3 partial, N4 not measured. The four close-up sheets were reviewed in parallel, all derived from the same 978.
+
+1. A/B exit: the step remains.
+2. B upper arc: more continuous close up.
+3. B end: the spur is lower but still visible.
+4. C knot entry: not narrower.
+5. C knot: too much of the turn was removed.
+6. Hanging loop: closes but reads flat.
+7. D inner edge: the kink remains.
+8. Skin inside D: a pale stripe appeared.
+9. Fourth toe: barely visibly rounder.
+10. Toe end of sole: curvature is closer, but there is a dark edge.
+
+**Earlier controls, not carried forward:** 974, flat patch in A/F1; 975, F3 outline did not improve in the full foot; 976, heel rim lost definition; 977, internal front-rim change reads as a band. These predate the clarification and are not the current method.
+
+**Rubric v2:** F1b (1.10), F1c (1.10), F1d (1.10), P4a (0.60), P5a (0.40); nominal, not effective weights. A better crop does not close a contact issue in the whole.
+
+**Method set by Víctor:** one output for all justified changes, aiming at 10 and preferably 20 or more if compatible. Review all zones in parallel on the same output, then the whole. A failed change does not stop the batch: log it and address it in the next batch with a distinct change, without repeating variants.
+
+**Next:** rebuild the knot opening as separate planes, not another cut strip; recover the D skin-to-leather boundary without a pale band. Batch these fixes with new localized shape changes before executing again.
+
+[Whole foot/red](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DIEZ_ENCAJES_PIE.jpg) · [B](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DIEZ_ENCAJES_B.jpg) · [C](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DIEZ_ENCAJES_C.jpg) · [D](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DIEZ_ENCAJES_D.jpg) · [Toe end and F4](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DIEZ_ENCAJES_PUNTA.jpg) · [Study 978](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DIEZ_ENCAJES_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/scripts/lote_diez_encajes.py) · [Controls 974–975](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_CUNA_A_PERFIL_F3_PIE.jpg) · [Controls 976–977](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_TALON_Y_PUNTA_PIE.jpg)
+
+```sh
+python common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/scripts/lote_diez_encajes.py common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/encaje-a-y-canto/imagenes/PIE_ENCAJE_A_Y_CANTO_ESTUDIO.png /path/original.png /path/output
+```
+
 ## Strap A end, F1 contact and adjacent rim 969–973
 
 **P-01 / P-04.** The two shapes were tested separately and combined. Changes were compared clean and at 50% overlay in close-up and full foot.

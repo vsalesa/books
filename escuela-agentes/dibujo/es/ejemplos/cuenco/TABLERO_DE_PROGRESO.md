@@ -31,7 +31,26 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 15 dic., 16:00 Madrid · Remate de A, contacto F1 y canto vecino 969–973 · 20 cotejos desde la lámina 953.
+**Último cotejo para el SVG:** 15 dic., 16:30 Madrid · Diez encajes en una ejecución 978 · 25 cotejos desde la lámina 953.
+
+### Diez encajes en una ejecución 978
+
+**Estado:** 978 es un estudio de 10 cambios hechos en una única ejecución, con 2.411 píxeles cambiados frente a 973. No hay mejora global verificada, no se integra ni sube nota; máster 452 intacto. N1/N2/N3 parciales, N4 sin medir.
+
+1. Salida A/B: el escalón sigue.
+2. Arco de B: más continuo en recorte.
+3. Remate de B: el pico bajó, pero aún se ve.
+4. Entrada de C: no quedó más estrecha.
+5. Nudo de C: se cortó demasiado la vuelta.
+6. Lazo colgante: cierra, pero queda plano.
+7. Borde interior de D: el quiebro sigue.
+8. Piel dentro de D: apareció una franja clara.
+9. Cuarto dedo: ganó algo de redondez, apenas visible.
+10. Punta de la suela: la curva se acerca, pero queda un filo oscuro.
+
+**Controles anteriores, no incorporados:** 974, mancha plana en A/F1; 975, el perfil F3 no mejora en el pie entero; 976, canto del talón pierde definición; 977, la corrección interior de la punta se lee como banda. Son pruebas previas a la aclaración, no el método vigente.
+
+[Pie entero/rojo](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DIEZ_ENCAJES_PIE.jpg) · [B](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DIEZ_ENCAJES_B.jpg) · [C](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DIEZ_ENCAJES_C.jpg) · [D](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DIEZ_ENCAJES_D.jpg) · [Punta y F4](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DIEZ_ENCAJES_PUNTA.jpg) · [Estudio 978](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DIEZ_ENCAJES_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/scripts/lote_diez_encajes.py) · [Controles 974–975](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_CUNA_A_PERFIL_F3_PIE.jpg) · [Controles 976–977](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_TALON_Y_PUNTA_PIE.jpg)
 
 ### Remate de A, contacto F1 y canto vecino 969–973
 

@@ -31,7 +31,26 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 15 Dec., 16:00 Madrid · Strap A end, F1 contact and adjacent rim 969–973 · 20 comparisons since study 953.
+**Latest comparison for the SVG:** 15 Dec., 16:30 Madrid · Ten fit changes in one run 978 · 25 comparisons since study 953.
+
+### Ten fit changes in one run 978
+
+**Status:** 978 is a 10-change study from one run, with 2,411 pixels changed from 973. No verified overall gain, no integration or score increase; master 452 unchanged. N1/N2/N3 partial, N4 not measured.
+
+1. A/B exit: the step remains.
+2. B upper arc: more continuous close up.
+3. B end: the spur is lower but still visible.
+4. C knot entry: not narrower.
+5. C knot: too much of the turn was removed.
+6. Hanging loop: closes but reads flat.
+7. D inner edge: the kink remains.
+8. Skin inside D: a pale stripe appeared.
+9. Fourth toe: barely visibly rounder.
+10. Toe end of sole: curvature is closer, but there is a dark edge.
+
+**Earlier controls, not carried forward:** 974, flat patch in A/F1; 975, F3 outline did not improve in the full foot; 976, heel rim lost definition; 977, internal front-rim change reads as a band. These predate the clarification and are not the current method.
+
+[Whole foot/red](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DIEZ_ENCAJES_PIE.jpg) · [B](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DIEZ_ENCAJES_B.jpg) · [C](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DIEZ_ENCAJES_C.jpg) · [D](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DIEZ_ENCAJES_D.jpg) · [Toe end and F4](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DIEZ_ENCAJES_PUNTA.jpg) · [Study 978](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DIEZ_ENCAJES_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/scripts/lote_diez_encajes.py) · [Controls 974–975](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_CUNA_A_PERFIL_F3_PIE.jpg) · [Controls 976–977](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_TALON_Y_PUNTA_PIE.jpg)
 
 ### Strap A end, F1 contact and adjacent rim 969–973
 

@@ -1282,6 +1282,35 @@ Desde la raíz de dibujo con Pillow, NumPy y SciPy:
 python common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/scripts/estudio_entrada_cosido.py common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_ESTUDIO.png ORIGINAL.png common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes
 ```
 
+## Diez encajes en una ejecución 978
+
+**Estado:** 978 es un estudio de 10 cambios hechos en una única ejecución, con 2.411 píxeles cambiados frente a 973. No hay mejora global verificada, no se integra ni sube nota; máster 452 intacto. N1/N2/N3 parciales, N4 sin medir. Las cuatro láminas de detalle se cotejaron en paralelo, todas derivadas de la misma 978.
+
+1. Salida A/B: el escalón sigue.
+2. Arco de B: más continuo en recorte.
+3. Remate de B: el pico bajó, pero aún se ve.
+4. Entrada de C: no quedó más estrecha.
+5. Nudo de C: se cortó demasiado la vuelta.
+6. Lazo colgante: cierra, pero queda plano.
+7. Borde interior de D: el quiebro sigue.
+8. Piel dentro de D: apareció una franja clara.
+9. Cuarto dedo: ganó algo de redondez, apenas visible.
+10. Punta de la suela: la curva se acerca, pero queda un filo oscuro.
+
+**Controles anteriores, no incorporados:** 974, mancha plana en A/F1; 975, el perfil F3 no mejora en el pie entero; 976, canto del talón pierde definición; 977, la corrección interior de la punta se lee como banda. Son pruebas previas a la aclaración, no el método vigente.
+
+**Rúbrica v2:** F1b (1,10), F1c (1,10), F1d (1,10), P4a (0,60), P5a (0,40); pesos nominales, no efectivos. Un recorte mejor no cierra un apoyo en el conjunto.
+
+**Método fijado por Víctor:** una sola salida para todos los cambios justificados; 10 como objetivo y preferiblemente 20 o más si son compatibles. Cotejar todas las zonas en paralelo sobre la misma salida y después el conjunto. Un fallo no detiene la tanda: se registra y se aborda en el siguiente lote con un cambio distinto, sin repetir variantes.
+
+**Siguiente:** reconstruir el hueco del nudo por planos, no cortar otra franja; recuperar el límite piel–cuero de D sin una banda clara. Agrupar estos arreglos con nuevos cambios de forma localizados antes de volver a ejecutar.
+
+[Pie entero/rojo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DIEZ_ENCAJES_PIE.jpg) · [B](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DIEZ_ENCAJES_B.jpg) · [C](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DIEZ_ENCAJES_C.jpg) · [D](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DIEZ_ENCAJES_D.jpg) · [Punta y F4](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DIEZ_ENCAJES_PUNTA.jpg) · [Estudio 978](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DIEZ_ENCAJES_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/scripts/lote_diez_encajes.py) · [Controles 974–975](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_CUNA_A_PERFIL_F3_PIE.jpg) · [Controles 976–977](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_TALON_Y_PUNTA_PIE.jpg)
+
+```sh
+python common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/scripts/lote_diez_encajes.py common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/encaje-a-y-canto/imagenes/PIE_ENCAJE_A_Y_CANTO_ESTUDIO.png /path/original.png /path/output
+```
+
 ## Remate de A, contacto F1 y canto vecino 969–973
 
 **P-01 / P-04.** Las dos formas se probaron por separado y combinadas. Los cambios se cotejaron en limpio y al 50 % en recorte y pie entero.
