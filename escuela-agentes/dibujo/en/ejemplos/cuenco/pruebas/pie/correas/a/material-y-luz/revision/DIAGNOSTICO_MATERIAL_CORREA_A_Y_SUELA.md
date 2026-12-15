@@ -1,5 +1,7 @@
 # Diagnosis and test method · strap A leather and sandal base
 
+**15 Dec., 10:00 Madrid session · Homologous faces and heel support at D 897–901 · 17 comparisons since study 884.** 901 removes much of the old dark tail from the skin and separates three heel faces. D’s turn reads more clearly, but it does not yet seat naturally in the footbed, and the adjacent ground still reads too light. Unintegrated study; 889 remains the tonal control, 690 the overall control, and the master untouched. [Review notes](../../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#homologous-faces-and-heel-support-at-d-897901).
+
 **13 December 2026 · study control 452.** Retain the part of A that already covers the instep. This does not approve the texture, the contact with the base or the sole. Do not edit C or the master composite. The following sheet is a diagnosis, not a painted variant.
 
 

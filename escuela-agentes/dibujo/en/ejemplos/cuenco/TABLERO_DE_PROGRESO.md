@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 15 Dec., 09:30 Madrid session · F5 and F4 negative spaces and receiving plane 891–896 · 12 comparisons since study 884.
+**Latest comparison for the SVG:** 15 Dec., 10:00 Madrid session · Homologous faces and heel support at D 897–901 · 17 comparisons since study 884.
+
+### Homologous faces and heel support at D 897–901
+
+901 removes much of the old dark tail from the skin and separates three heel faces. D’s turn reads more clearly, but it does not yet seat naturally in the footbed, and the adjacent ground still reads too light. Unintegrated study; 889 remains the tonal control, 690 the overall control, and the master untouched.
+
+[Comparison](../../../common/ejemplos/cuenco/pruebas/pie/correas/d/tres-caras-receptor/imagenes/PIE_TALON_CARAS_HOMOLOGAS_COTEJO.jpg) · [Micro-crops and red vs. 889](../../../common/ejemplos/cuenco/pruebas/pie/correas/d/tres-caras-receptor/imagenes/PIE_TALON_CARAS_HOMOLOGAS_MICRORRECORTES.png) · [Sample map](../../../common/ejemplos/cuenco/pruebas/pie/correas/d/tres-caras-receptor/imagenes/PIE_TALON_CARAS_HOMOLOGAS_SECCIONES.png) · [Study 901](../../../common/ejemplos/cuenco/pruebas/pie/correas/d/tres-caras-receptor/imagenes/PIE_TALON_CARAS_HOMOLOGAS_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/d/tres-caras-receptor/scripts/estudio_talon_caras_homologas.py) · [Review notes](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#homologous-faces-and-heel-support-at-d-897901)
 
 ### F5 and F4 negative spaces and receiving plane 891–896
 

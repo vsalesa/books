@@ -1,5 +1,7 @@
 # Diagnóstico y método de prueba · cuero de la correa A y base de la sandalia
 
+**15 dic., tanda 10:00 Madrid · Caras homólogas y apoyo del talón de D 897–901 · 17 cotejos desde la lámina 884.** 901 retira gran parte de la cola oscura que invadía la piel y separa tres caras del talón. La vuelta de D se lee mejor, pero aún no entra en la plantilla con naturalidad y el tramo de terreno junto al talón sigue demasiado claro. Estudio sin integrar; 889 se conserva como control tonal, 690 como control general y el máster intacto. [Ficha](../../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#caras-homólogas-y-apoyo-del-talón-de-d-897901).
+
 **13 de diciembre de 2026 · control de estudio 452.** Se conserva la parte de A que ya cubre el empeine. Esto no aprueba la textura, el contacto con la base ni la suela. No se toca C ni el montaje maestro. La hoja siguiente es un diagnóstico, no una variante pintada.
 
 

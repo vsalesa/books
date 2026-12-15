@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 15 dic., tanda 09:30 Madrid · Contraformas y plano receptor de F5 y F4 891–896 · 12 cotejos desde la lámina 884.
+**Último cotejo para el SVG:** 15 dic., tanda 10:00 Madrid · Caras homólogas y apoyo del talón de D 897–901 · 17 cotejos desde la lámina 884.
+
+### Caras homólogas y apoyo del talón de D 897–901
+
+901 retira gran parte de la cola oscura que invadía la piel y separa tres caras del talón. La vuelta de D se lee mejor, pero aún no entra en la plantilla con naturalidad y el tramo de terreno junto al talón sigue demasiado claro. Estudio sin integrar; 889 se conserva como control tonal, 690 como control general y el máster intacto.
+
+[Cotejo](../../../common/ejemplos/cuenco/pruebas/pie/correas/d/tres-caras-receptor/imagenes/PIE_TALON_CARAS_HOMOLOGAS_COTEJO.jpg) · [Microrrecortes y rojo frente a 889](../../../common/ejemplos/cuenco/pruebas/pie/correas/d/tres-caras-receptor/imagenes/PIE_TALON_CARAS_HOMOLOGAS_MICRORRECORTES.png) · [Mapa de muestras](../../../common/ejemplos/cuenco/pruebas/pie/correas/d/tres-caras-receptor/imagenes/PIE_TALON_CARAS_HOMOLOGAS_SECCIONES.png) · [Estudio 901](../../../common/ejemplos/cuenco/pruebas/pie/correas/d/tres-caras-receptor/imagenes/PIE_TALON_CARAS_HOMOLOGAS_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/d/tres-caras-receptor/scripts/estudio_talon_caras_homologas.py) · [Ficha](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#caras-homólogas-y-apoyo-del-talón-de-d-897901)
 
 ### Contraformas y plano receptor de F5 y F4 891–896
 

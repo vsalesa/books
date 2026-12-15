@@ -1061,3 +1061,27 @@ Rubric v2: F1d/e 1.10 each (notches/silhouette), F2b 0.80 (width), L2d 0.67 (tur
 891–894 test substrate and paint fill; 895 moves the nail onto its observed plane; 896 preserves more dorsal detail and rechecks the fit. FTS5 pinned to the starting revision; the five-toe sheet and rubric were reread. Rubric v2: F1d/e 1.10 (arcs/silhouette), F2b 0.80 (local width), P5a 0.40 (contact), L2d 0.67 (turn), L3e 0.55 (penumbra), L5c 0.59 (edges). These are nominal weights; no rating increase. **Change mechanism:** full fill and local cleanup both failed. Do not add a further shadow to F5. Rotate to P-03 and study D, footbed and sidewall with three sections by face and a separate color reading; keep P-04 open.
 
     python estudio_contraformas_f5_f4.py <control-889.png> <estudio-890.png> <original.png> <output>
+
+## Homologous faces and heel support at D 897–901
+
+901 removes much of the old dark tail from the skin and separates three heel faces. D’s turn reads more clearly, but it does not yet seat naturally in the footbed, and the adjacent ground still reads too light. Unintegrated study; 889 remains the tonal control, 690 the overall control, and the master untouched.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/tres-caras-receptor/imagenes/PIE_TALON_CARAS_HOMOLOGAS_COTEJO.jpg) · [Micro-crops and red vs. 889](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/tres-caras-receptor/imagenes/PIE_TALON_CARAS_HOMOLOGAS_MICRORRECORTES.png) · [Sample map](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/tres-caras-receptor/imagenes/PIE_TALON_CARAS_HOMOLOGAS_SECCIONES.png) · [Study 901](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/tres-caras-receptor/imagenes/PIE_TALON_CARAS_HOMOLOGAS_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/tres-caras-receptor/scripts/estudio_talon_caras_homologas.py)
+
+**P-03, observation first.** In the wider crop, the old dark extends into skin in front of D; it is not another leather face. I compared three visible D sections: upper, turn and end. The right edge of 889 is narrower than the registered reference, so no reference silhouette or pixels were imported. The upper face is not washed out; the turn partly is. Isolated clean skin, the old mark, footbed, sidewall and ground. 901 protects A/B/C, toes, silhouette and ground outside the bounded edit.
+
+| Face | Median Y 889 → original → 901 | R−B, same order | Local verdict |
+|---|---:|---:|---|
+| D upper | 157.5 → 162.8 → 156.3 | 15 / 14 / 14 | Do not darken under a global rule. |
+| D turn | 175.3 → 127.4 → 169.3 | 14 / 12 / 14 | Some of the old sample box now falls on a different face; diagnostic difference, not a pigment target. |
+| D lower | 154.5 → 135.1 → 138.3 | 15 / 13 / 14 | Closer in the sample, not the whole leather face. |
+| Clean skin | 189.6 → 213.3 → 189.6 | 11 / 12 / 11 | Untouched control. |
+| Old mark on skin | 145.5 → 193.6 → 198.3 | 14 / 13 / 14 | Spurious dark removed; do not broaden the new light. |
+| Footbed | 166.5 → 168.2 → 155.6 | 15 / 15 / 14 | Slightly too dark and cool; recalibrate lighting and edge. |
+| Cane sidewall | 160.5 → 137.1 → 152.3 | 15 / 12 / 14 | Partial; texture needs thickness and bindings. |
+| Ground | 231.4 → 201.6 → 231.4 | 7 / 11 / 7 | Not repainted. Recheck the cast shadow when contact is solved. |
+
+**Multilevel test.** 897–900 vary face width, shadow and receiver; 901 removes the remaining dark tail and shifts the value transition onto the side face. Feature partial: dark tail disappears in crop but stitching does not read clearly. Junction fails: a soft dark transition sits beside the footbed. Whole foot partial: skin is separated but the leather still looks applied; scene not measured. 3,161 pixels change vs. 889, including 987 on D’s face and 798 in the receiver by masks. Rubric v2: F2b .80, L2d .67, L5c .59, P5a .40, M2d/M3b .80; nominal, effective weights not calculated, no score changes. FTS5 pinned at start and sources opened; QMD not used. **Next:** do not darken the entire heel. Open P-05 to check both faces of C and the knot’s cast shadow, preserving the return; D remains open and needs a rebuilt receiving plane rather than more uniform value.
+
+
+    python estudio_talon_caras_homologas.py <control-889.png> <original.png> <output>

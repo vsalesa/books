@@ -1061,3 +1061,27 @@ Rúbrica v2: F1d/e 1,10 cada uno (entrantes/silueta), F2b 0,80 (ancho), L2d 0,67
 891–894 prueban receptor y relleno, 895 desplaza la placa hacia su plano observado, 896 conserva más detalle dorsal y reevalúa el encaje. FTS5 fijado a la entrada y relectura de la ficha de cinco dedos y de la rúbrica. Rúbrica v2: F1d/e 1,10 (arcos/silueta), F2b 0,80 (ancho local), P5a 0,40 (contacto), L2d 0,67 (giro), L3e 0,55 (penumbra), L5c 0,59 (bordes). Son pesos nominales; no subir notas. **Cambio de mecanismo:** ya fallaron el relleno completo y la limpieza local. No sumar otra sombra a F5. Rotar a P-03 y estudiar D/plantilla/canto con tres cortes por cara y lectura cromática separada; conservar P-04 abierto.
 
     python estudio_contraformas_f5_f4.py <control-889.png> <estudio-890.png> <original.png> <output>
+
+## Caras homólogas y apoyo del talón de D 897–901
+
+901 retira gran parte de la cola oscura que invadía la piel y separa tres caras del talón. La vuelta de D se lee mejor, pero aún no entra en la plantilla con naturalidad y el tramo de terreno junto al talón sigue demasiado claro. Estudio sin integrar; 889 se conserva como control tonal, 690 como control general y el máster intacto.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/tres-caras-receptor/imagenes/PIE_TALON_CARAS_HOMOLOGAS_COTEJO.jpg) · [Microrrecortes y rojo frente a 889](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/tres-caras-receptor/imagenes/PIE_TALON_CARAS_HOMOLOGAS_MICRORRECORTES.png) · [Mapa de muestras](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/tres-caras-receptor/imagenes/PIE_TALON_CARAS_HOMOLOGAS_SECCIONES.png) · [Estudio 901](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/tres-caras-receptor/imagenes/PIE_TALON_CARAS_HOMOLOGAS_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/tres-caras-receptor/scripts/estudio_talon_caras_homologas.py)
+
+**P-03, observación previa.** En recorte amplio, el oscuro viejo se mete en la piel por delante de D; no es una cara de cuero más. Comparé tres secciones por cara visible de D: alta, giro y remate. El marco de 889 es más estrecho en el lado derecho que el original registrado, de modo que no se heredó la silueta de éste ni se trasladaron píxeles. La cara alta no está lavada; el lavado se ve en parte del giro. Separé piel limpia, rastro a corregir, plantilla, canto y terreno. En 901 se preservaron A/B/C, dedos, silueta y terreno fuera del conjunto protegido.
+
+| Cara | Mediana Y 889 → original → 901 | R−B, mismo orden | Veredicto local |
+|---|---:|---:|---|
+| D alta | 157,5 → 162,8 → 156,3 | 15 / 14 / 14 | No oscurecer por regla global. |
+| D giro | 175,3 → 127,4 → 169,3 | 14 / 12 / 14 | Tras reconstruir, parte de la caja antigua ya cae sobre otra cara; diferencia diagnóstica, no objetivo de pigmento. |
+| D baja | 154,5 → 135,1 → 138,3 | 15 / 13 / 14 | Más cerca en la muestra, sin acreditar todo el cuero. |
+| Piel limpia | 189,6 → 213,3 → 189,6 | 11 / 12 / 11 | Se deja sin toque como control. |
+| Rastro sobre piel | 145,5 → 193,6 → 198,3 | 14 / 13 / 14 | Se corrige el oscuro espurio; la nueva luz no debe extenderse más. |
+| Receptor | 166,5 → 168,2 → 155,6 | 15 / 15 / 14 | Se enfría y oscurece un poco de más; pendiente recalibrar luz y borde. |
+| Canto de caña | 160,5 → 137,1 → 152,3 | 15 / 12 / 14 | Parcial; falta textura con espesor y atados. |
+| Terreno | 231,4 → 201,6 → 231,4 | 7 / 11 / 7 | Sin repintar. Revisar la sombra cuando se resuelva el apoyo. |
+
+**Prueba multinivel.** 897–900 prueban ancho de cara, sombra y receptor; 901 retira el tramo residual y retrasa el cambio de valor hacia la cara lateral. Rasgo parcial: la cola oscura desaparece en el recorte, pero las puntadas no se leen suficientemente. Unión no pasa: junto a la plantilla aparece una transición blanda y oscura. Pie parcial: se separa la piel, pero al alejarse aún se ve una cinta pegada; escena no medida. Cambian 3.161 px vs 889, 987 en la cara de D y 798 en receptor según máscaras. Rúbrica v2: F2b 0,80, L2d 0,67, L5c 0,59, P5a 0,40, M2d/M3b 0,80; nominales, efectivos no calculados, notas sin cambios. FTS5 fijado al inicio y fuentes abiertas; no se usó QMD. **Siguiente:** no oscurecer todo el talón. Abrir P-05 para comprobar las dos caras de la banda C y la sombra real del nudo sobre la piel, conservando el retorno; D sigue pendiente y requiere reconstrucción del plano de apoyo, no más valor uniforme.
+
+
+    python estudio_talon_caras_homologas.py <control-889.png> <original.png> <output>
