@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 15 dic., tanda 12:00 Madrid · Perfil visible y apoyo de la correa B 918–923 · 17 cotejos desde la lámina 906.
+**Último cotejo para el SVG:** 15 dic., tanda 12:30 Madrid · Giro y asiento de la correa B 924–929 · 23 cotejos desde la lámina 906.
+
+### Giro y asiento de la correa B 924–929
+
+La 929 separa la vuelta del cuero y la sombra que cae en la plantilla, conservando el arco alto de 923. La cuña recupera oscuridad; siguen el ribete claro sobre la suela y la impresión de remate pegado. No se cierra P-02 ni se cambia la nota. 929 es estudio, no integración. 923 queda como control de perfil B, 690 como control general y 452 sigue intacta.
+
+[Cotejo 50 %](../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento-y-remate/imagenes/PIE_B_ASIENTO_Y_REMATE_COTEJO.jpg) · [Recortes y rojo vs 923](../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento-y-remate/imagenes/PIE_B_ASIENTO_Y_REMATE_MICRORRECORTES.png) · [Normales fijas](../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento-y-remate/imagenes/PIE_B_ASIENTO_Y_REMATE_NORMALES.png) · [Serie recorte](../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento-y-remate/imagenes/PIE_B_ASIENTO_Y_REMATE_SERIE.jpg) · [Serie pie](../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento-y-remate/imagenes/PIE_B_ASIENTO_Y_REMATE_SERIE_PIE.jpg) · [Estudio 929](../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento-y-remate/imagenes/PIE_B_ASIENTO_Y_REMATE_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento-y-remate/scripts/estudio_asiento_b.py) · [Ficha / Log](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#giro-y-asiento-de-la-correa-b-924929).
 
 ### Perfil visible y apoyo de la correa B 918–923
 

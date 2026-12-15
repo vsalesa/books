@@ -90,6 +90,8 @@ Al cambiar de foco, actualizar solo las comprobaciones intervenidas y mantener l
 - [ ] **Cruce bajo A y asiento cercano** · **Pendiente: ensayado en el cruce**. Las pruebas 503–505 no resolvieron el claro del cruce. [Cotejo](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#salida-de-b-bajo-a-503505). Confirmar dónde desaparece B detrás de A y dónde se apoya, sin añadir otra pieza. [Plano contiguo al asiento de B 557–559](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#plano-contiguo-al-asiento-de-b-557559). Cambiar la cara y el plano contiguo por separado no resuelve el asiento. El cruce queda pendiente por separado.
 - [ ] **Lectura conjunta** · **Pendiente**. Revisar que B conserve su propia trayectoria y se pierda de forma natural bajo A.
 
+**Giro y asiento de la correa B 924–929:** La 929 separa la vuelta del cuero y la sombra que cae en la plantilla, conservando el arco alto de 923. La cuña recupera oscuridad; siguen el ribete claro sobre la suela y la impresión de remate pegado. No se cierra P-02 ni se cambia la nota. [Cotejo y método](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#giro-y-asiento-de-la-correa-b-924929).
+
 ## C · tobillo
 
 **15 dic., tanda 11:30 Madrid:** 917 retira parte del escalón junto al nudo y añade una cuña de sombra debajo de la banda. Mejora el encaje en el recorte, pero el giro todavía parece un tubo liso y la vuelta exterior no se separa bien de D en el pie entero. Estudio 917 sin integrar; 911 como control de perfil, 906 como control de amarre, 690 control general; máster intacto. [Cotejo y casillas P-05](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#encaje-de-la-banda-c-en-el-nudo-912917).

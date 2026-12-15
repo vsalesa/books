@@ -5,7 +5,7 @@
 Una casilla se marca solo con 4/4, un estado verificado y evidencia. Un ensayo, una selección provisional, un 3/4 o una nota ausente no cierran una comprobación.
 Esta lista se genera desde el [tablero](TABLERO_DE_PROGRESO.md#última-evolución-del-dibujo), no se edita por separado.
 
-**Última revisión:** 15 dic., tanda 12:00 Madrid · Perfil visible y apoyo de la correa B 918–923 · 17 cotejos desde la lámina 906.
+**Última revisión:** 15 dic., tanda 12:30 Madrid · Giro y asiento de la correa B 924–929 · 23 cotejos desde la lámina 906.
 
 ## Cuenco
 

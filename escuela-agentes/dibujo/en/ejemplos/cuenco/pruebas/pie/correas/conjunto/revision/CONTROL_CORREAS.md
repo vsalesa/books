@@ -90,6 +90,8 @@ When shifting focus, update only the checks addressed and leave the others with 
 - [ ] **Crossing beneath A and near-side seat** · **Pending: crossing tested**. Trials 503–505 did not resolve the bright gap at the crossing. [Comparison](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#b-emerging-from-under-a-503505). Confirm where B disappears behind A and where it makes contact without adding a separate piece. [Adjacent plane at the seat of B 557–559](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#adjacent-plane-at-the-seat-of-b-557559). Separate trials on the face and adjacent surface did not resolve the seat. The crossing remains pending separately.
 - [ ] **Overall readability** · **Pending**. Check that B retains its own path and disappears naturally beneath A.
 
+**Turn and seat of strap B 924–929:** 929 separates the leather turn from the shadow on the footbed, preserving the upper arch of 923. The wedge regains darkness, but the pale sole rim and the pasted-on appearance of the end remain. P-02 stays open and the score is unchanged. [Evidence and method](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#turn-and-seat-of-strap-b-924929).
+
 ## C · ankle
 
 **15 Dec., 11:30 Madrid session:** 917 removes part of the step by the knot and adds a shadow wedge beneath the band. It seats better in the crop, but the knot still looks tubular and the outer turn does not separate clearly from D in the whole foot. 917 stays unintegrated; retain 911 as profile control, 906 as knot control, 690 as general control; master untouched. [Comparison and P-05 checks](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#seating-strap-c-into-the-knot-912917).
