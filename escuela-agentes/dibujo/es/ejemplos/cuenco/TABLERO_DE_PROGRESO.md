@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 15 dic., tanda 10:00 Madrid · Caras homólogas y apoyo del talón de D 897–901 · 17 cotejos desde la lámina 884.
+**Último cotejo para el SVG:** 15 dic., tanda 10:30 Madrid · Cruce del amarre y contacto con el tobillo 902–906 · 22 cotejos desde la lámina 884.
+
+### Cruce del amarre y contacto con el tobillo 902–906
+
+906 reemplaza los contornos vacíos por un nudo con vuelta y un cabo más largo de dos caras. Se ve en el pie entero, pero el brillo del nudo aún es continuo, queda un resto del lazo viejo y el cuero de la banda sigue regular. 906 queda de estudio sin integrar; 901 de estudio de talón; 889, control tonal; 690, control general; máster intacto.
+
+[Cotejo y superposición al 50 %](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/amarre-y-contacto/imagenes/PIE_AMARRE_C_COTEJO.jpg) · [Microrrecortes y rojo vs 901](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/amarre-y-contacto/imagenes/PIE_AMARRE_C_MICRORRECORTES.png) · [Serie inspeccionada](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/amarre-y-contacto/imagenes/PIE_AMARRE_C_SERIE.jpg) · [Estudio 906](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/amarre-y-contacto/imagenes/PIE_AMARRE_C_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/amarre-y-contacto/scripts/estudio_amarre_c.py) · [Ficha](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#cruce-del-amarre-y-contacto-con-el-tobillo-902906)
 
 ### Caras homólogas y apoyo del talón de D 897–901
 

@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 15 Dec., 10:00 Madrid session · Homologous faces and heel support at D 897–901 · 17 comparisons since study 884.
+**Latest comparison for the SVG:** 15 Dec., 10:30 Madrid session · Fastening overlap and ankle contact 902–906 · 22 comparisons since study 884.
+
+### Fastening overlap and ankle contact 902–906
+
+906 replaces hollow outlines with a turned knot and a longer tail with two visible faces. The change reads in the whole foot, but the knot highlight remains even, traces of the old loop survive, and the band leather is still regular. 906 remains an unintegrated study; 901 is the heel study; 889, tonal control; 690, general control; master untouched.
+
+[Comparison and 50% overlay](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/amarre-y-contacto/imagenes/PIE_AMARRE_C_COTEJO.jpg) · [Crops and red vs 901](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/amarre-y-contacto/imagenes/PIE_AMARRE_C_MICRORRECORTES.png) · [Inspected series](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/amarre-y-contacto/imagenes/PIE_AMARRE_C_SERIE.jpg) · [Study 906](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/amarre-y-contacto/imagenes/PIE_AMARRE_C_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/amarre-y-contacto/scripts/estudio_amarre_c.py) · [Review](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#fastening-overlap-and-ankle-contact-902906)
 
 ### Homologous faces and heel support at D 897–901
 

@@ -90,6 +90,8 @@ When shifting focus, update only the checks addressed and leave the others with 
 
 ## C · ankle
 
+**15 Dec., 10:30 Madrid session:** 906 replaces hollow outlines with a turned knot and a longer tail with two visible faces. The change reads in the whole foot, but the knot highlight remains even, traces of the old loop survive, and the band leather is still regular. 906 remains an unintegrated study; 901 is the heel study; 889, tonal control; 690, general control; master untouched. [Comparison and P-05 checks](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#fastening-overlap-and-ankle-contact-902906).
+
 [Study candidate 365, not integrated](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/imagenes/PIE_CORREA_C_RAIZ_SELECCION.jpg).
 
 - [ ] **Body and side return** · **Pending final sign-off; 365 retained as a study**. Trial 365 restores the ankle return. Do not reopen that shape over a finishing problem.

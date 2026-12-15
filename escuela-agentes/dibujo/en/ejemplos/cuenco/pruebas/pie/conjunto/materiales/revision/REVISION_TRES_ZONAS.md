@@ -1085,3 +1085,21 @@ Rubric v2: F1d/e 1.10 each (notches/silhouette), F2b 0.80 (width), L2d 0.67 (tur
 
 
     python estudio_talon_caras_homologas.py <control-889.png> <original.png> <output>
+
+
+### Fastening overlap and ankle contact 902–906
+
+**Before painting.** C wraps the ankle and disappears under the knot. The front turn covers the root of the tail and the back turn re-emerges to its right. The visible tail runs from roughly (1236,229) to (1235,317) in the case coordinates; two longitudinal values and a short shadow separate it from skin. The back of the knot is hidden. In 901 two hollow U shapes stood in for volume and the long one ended near y=285.
+
+**P-05.** 906 replaces hollow outlines with a turned knot and a longer tail with two visible faces. The change reads in the whole foot, but the knot highlight remains even, traces of the old loop survive, and the band leather is still regular. 906 remains an unintegrated study; 901 is the heel study; 889, tonal control; 690, general control; master untouched.
+
+- [ ] **N1, feature · partial (L2d 0.67; L2g 0.45; M3b 0.80).** 902–905 still read as a tube; 906 separates two faces. Medians in registered local windows, 901 → reference → 906 (8-bit Y′): knot 84.8 → 134.6 → 133.1; tail 187.9 → 142.2 → 138.8 (901 sampled skin because the tail was missing); band 78.6 → 108.1 → 97.6. These are not grades.
+- [ ] **N2, junction · fails (P3a 0.50; P5a 0.40; M2d 0.80; L3e 0.55).** The front turn reads in front of the tail, but part of the old outline remains by the right turn. The shadow still does not lock the band → knot → skin transition into place.
+- [ ] **N3, whole foot · partial.** The tie now has weight at native size. 4,279 pixels differ (3,495 with maximum RGB difference ≥ 6); the count does not measure quality. The sole and lower D support were protected; wear and stitching on C and integration with D remain open.
+- [ ] **N4, scene · unmeasured.** Nothing was integrated into the composition or changed in the master. No grade increase. Nominal rubric v2 weights; effective weights not calculated.
+
+Next: inspect the A/B crossing and its support. Keep C open: check where the light changes direction from band to turn without tracing the perimeter.
+
+[Comparison and 50% overlay](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/amarre-y-contacto/imagenes/PIE_AMARRE_C_COTEJO.jpg) · [Crops and red vs 901](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/amarre-y-contacto/imagenes/PIE_AMARRE_C_MICRORRECORTES.png) · [Inspected series](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/amarre-y-contacto/imagenes/PIE_AMARRE_C_SERIE.jpg) · [Study 906](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/amarre-y-contacto/imagenes/PIE_AMARRE_C_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/amarre-y-contacto/scripts/estudio_amarre_c.py)
+
+**Replay from the series root:** python scripts/estudio_amarre_c.py /path/base901.png /path/original.png imagenes. The reference is registered for comparison and sampling, never used as paint pixels.

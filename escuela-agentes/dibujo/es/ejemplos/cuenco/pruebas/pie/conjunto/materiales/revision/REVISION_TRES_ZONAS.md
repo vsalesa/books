@@ -1085,3 +1085,21 @@ Rúbrica v2: F1d/e 1,10 cada uno (entrantes/silueta), F2b 0,80 (ancho), L2d 0,67
 
 
     python estudio_talon_caras_homologas.py <control-889.png> <original.png> <output>
+
+
+### Cruce del amarre y contacto con el tobillo 902–906
+
+**Observación previa.** C abraza el tobillo y se pierde bajo el amarre. La vuelta anterior tapa la raíz del cabo y la posterior reaparece a la derecha. El cabo largo se ve desde aproximadamente (1236,229) hasta (1235,317) en las coordenadas del caso; dos valores longitudinales y una sombra corta lo separan de la piel. Detrás del nudo no se ve. La 901 tenía dos U sin masa y la larga terminaba cerca de y=285.
+
+**P-05.** 906 reemplaza los contornos vacíos por un nudo con vuelta y un cabo más largo de dos caras. Se ve en el pie entero, pero el brillo del nudo aún es continuo, queda un resto del lazo viejo y el cuero de la banda sigue regular. 906 queda de estudio sin integrar; 901 de estudio de talón; 889, control tonal; 690, control general; máster intacto.
+
+- [ ] **N1, rasgo · parcial (L2d 0,67; L2g 0,45; M3b 0,80).** 902–905 aún parecen un tubo; 906 separa caras. Medianas por ventana local alineada, 901 → original → 906 (Y′ a 8 bits): nudo 84,8 → 134,6 → 133,1; cabo 187,9 → 142,2 → 138,8 (901 muestreaba piel por falta de cabo); banda 78,6 → 108,1 → 97,6. No equivalen a notas.
+- [ ] **N2, unión · no pasa (P3a 0,50; P5a 0,40; M2d 0,80; L3e 0,55).** Se ve la vuelta por delante del cabo, pero queda una marca del contorno viejo junto a la vuelta derecha. La sombra aún no explica de forma limpia la transición banda → nudo → piel.
+- [ ] **N3, pie · parcial.** La lazada gana peso a tamaño nativo. 4.279 píxeles cambian (3.495 con diferencia RGB máxima ≥ 6); el recuento no mide calidad. Suela y apoyo inferior de D protegidos; quedan abiertos desgaste y cosido de C y su integración con D.
+- [ ] **N4, escena · no medida.** No se reintegró en la composición ni se tocó el máster. Sin cambio de nota. Pesos nominales de la rúbrica v2; pesos efectivos no calculados.
+
+Siguiente: cotejar el encuentro A/B y su apoyo. C queda abierto: comprobar dónde el brillo cambia de dirección al pasar de la banda a la vuelta, sin repasar el contorno.
+
+[Cotejo y superposición al 50 %](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/amarre-y-contacto/imagenes/PIE_AMARRE_C_COTEJO.jpg) · [Microrrecortes y rojo vs 901](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/amarre-y-contacto/imagenes/PIE_AMARRE_C_MICRORRECORTES.png) · [Serie inspeccionada](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/amarre-y-contacto/imagenes/PIE_AMARRE_C_SERIE.jpg) · [Estudio 906](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/amarre-y-contacto/imagenes/PIE_AMARRE_C_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/amarre-y-contacto/scripts/estudio_amarre_c.py)
+
+**Reproducción desde la raíz de la serie:** python scripts/estudio_amarre_c.py /ruta/base901.png /ruta/original.png imagenes. El original se registra para cotejar y muestrear, no se usa como píxel de pintura.
