@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 15 dic., tanda 13:00 Madrid · Canto de caña y apoyo de la plantilla 930–935 · 29 cotejos desde la lámina 906.
+**Último cotejo para el SVG:** 15 dic., tanda 13:30 Madrid · Labio de la plantilla y atados 936–941 · 35 cotejos desde la lámina 906.
+
+### Labio de la plantilla y atados 936–941
+
+La 941 recupera parte del claro de la plantilla y lleva atados cortos sobre el giro hacia la caña. En el original las lazadas se abren y ocluyen el canto; aquí aún parecen puntadas puestas encima y el pie sigue sin asentarse. P-01 y P-02 abiertos; no cambia la nota. 941 queda en estudio; base inmediata 935, 929 control de asiento B, 923 control de perfil B y 690 control general. 452 intacta.
+
+[Cotejo 50 %](../../../common/ejemplos/cuenco/pruebas/pie/suela/labio-y-atados/imagenes/PIE_LABIO_Y_ATADOS_COTEJO.jpg) · [Recortes y rojo vs 935](../../../common/ejemplos/cuenco/pruebas/pie/suela/labio-y-atados/imagenes/PIE_LABIO_Y_ATADOS_MICRORRECORTES.png) · [Serie recorte](../../../common/ejemplos/cuenco/pruebas/pie/suela/labio-y-atados/imagenes/PIE_LABIO_Y_ATADOS_SERIE.jpg) · [Serie pie](../../../common/ejemplos/cuenco/pruebas/pie/suela/labio-y-atados/imagenes/PIE_LABIO_Y_ATADOS_SERIE_PIE.jpg) · [Estudio 941](../../../common/ejemplos/cuenco/pruebas/pie/suela/labio-y-atados/imagenes/PIE_LABIO_Y_ATADOS_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/suela/labio-y-atados/scripts/estudio_labio_atados.py) · [Ficha](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#labio-de-la-plantilla-y-atados-936941).
 
 ### Canto de caña y apoyo de la plantilla 930–935
 

@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 15 Dec., 13:00 Madrid session · Cane sidewall and footbed support 930–935 · 29 comparisons since study 906.
+**Latest comparison for the SVG:** 15 Dec., 13:30 Madrid session · Footbed lip and ties 936–941 · 35 comparisons since study 906.
+
+### Footbed lip and ties 936–941
+
+941 recovers some of the footbed highlight and carries short ties across the turn into the cane. In the reference, the loops open and occlude the sidewall; here they still look overlaid and the foot still does not sit on the bed convincingly. P-01 and P-02 remain open; the score is unchanged. 941 remains a study; immediate base 935, B contact control 929, B profile control 923, and overall control 690. 452 unchanged.
+
+[50% overlay](../../../common/ejemplos/cuenco/pruebas/pie/suela/labio-y-atados/imagenes/PIE_LABIO_Y_ATADOS_COTEJO.jpg) · [Crops and red vs 935](../../../common/ejemplos/cuenco/pruebas/pie/suela/labio-y-atados/imagenes/PIE_LABIO_Y_ATADOS_MICRORRECORTES.png) · [Crop series](../../../common/ejemplos/cuenco/pruebas/pie/suela/labio-y-atados/imagenes/PIE_LABIO_Y_ATADOS_SERIE.jpg) · [Full-foot series](../../../common/ejemplos/cuenco/pruebas/pie/suela/labio-y-atados/imagenes/PIE_LABIO_Y_ATADOS_SERIE_PIE.jpg) · [Study 941](../../../common/ejemplos/cuenco/pruebas/pie/suela/labio-y-atados/imagenes/PIE_LABIO_Y_ATADOS_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/suela/labio-y-atados/scripts/estudio_labio_atados.py) · [Log](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#footbed-lip-and-ties-936941).
 
 ### Cane sidewall and footbed support 930–935
 

@@ -5,7 +5,7 @@
 Una casilla se marca solo con 4/4, un estado verificado y evidencia. Un ensayo, una selección provisional, un 3/4 o una nota ausente no cierran una comprobación.
 Esta lista se genera desde el [tablero](TABLERO_DE_PROGRESO.md#última-evolución-del-dibujo), no se edita por separado.
 
-**Última revisión:** 15 dic., tanda 13:00 Madrid · Canto de caña y apoyo de la plantilla 930–935 · 29 cotejos desde la lámina 906.
+**Última revisión:** 15 dic., tanda 13:30 Madrid · Labio de la plantilla y atados 936–941 · 35 cotejos desde la lámina 906.
 
 ## Cuenco
 

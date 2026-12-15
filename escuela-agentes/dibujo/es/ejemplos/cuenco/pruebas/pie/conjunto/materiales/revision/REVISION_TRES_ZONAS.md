@@ -1205,3 +1205,22 @@ Desde la raíz de dibujo, con el original aparte y Pillow, NumPy y SciPy:
 ```sh
 python common/ejemplos/cuenco/pruebas/pie/suela/cana-y-plantilla/scripts/estudio_cana_plantilla.py common/ejemplos/cuenco/pruebas/pie/correas/b/asiento-y-remate/imagenes/PIE_B_ASIENTO_Y_REMATE_ESTUDIO.png ORIGINAL.png common/ejemplos/cuenco/pruebas/pie/suela/cana-y-plantilla/imagenes
 ```
+
+## Labio de la plantilla y atados 936–941
+
+**P-01.** 941 queda en estudio; base inmediata 935, 929 control de asiento B, 923 control de perfil B y 690 control general. 452 intacta.
+
+- **Observación previa.** En el recorte original, la plataforma clara gira hacia el costado oscuro en un labio irregular y las lazadas claras tienen hueco y sombra. Bajo A, el contacto llega más abajo que en 935. En la copia no se pueden comparar punto a punto zonas cuyo plano ha cambiado entre las dos imágenes: un píxel de suela puede caer en cuero del original.
+- [x] **Comprobado, no aprobado:** seis exportaciones 936–941 cotejadas en detalle y pie; comparación 50 % de 941. Pincelada solo sobre el pie de la plantilla y banda alta del canto, piel y trayectoria de A protegidas. 3.693 píxeles cambian, 2.494 con ΔRGB máx. ≥6. La referencia entra solo en las láminas de diagnóstico.
+- [ ] **N1 · Rasgo parcial.** Labio delantero (985,403) Y′ 153,1 → 191,4 → 168,1; zona centro (1064,399) 144,4 → 175,6 → 160,2 (935 → original → 941), clara recuperación local tras 935. Medidas en muestras registradas de la zona; no prueban espesor. (1066,388) y (1080,391) no se consideran equivalentes por oclusión de A en la referencia; no sirven para justificar un cambio de tono. 938 y 939 arquean el hilo pero apenas interrumpen la cara del canto. L2d 0,67, L2g 0,45, L5c 0,59.
+- [ ] **N2 · Unión no pasa.** La separación claro/oscuro deja ver el giro; las lazadas aún no parecen entrar por oclusión y la unión de A con el apoyo tiene demasiado hueco. M2d 0,80, L3e 0,55, P5a 0,40; pesos nominales, no efectivos.
+- [ ] **N3 · Pie parcial.** Caña y labio son visibles, pero no resuelven la falta de apoyo de los dedos. Cuña de B protegida: (1179,352) sin cambio. [ ] **N4 · Escena no medida.**
+- **Siguiente:** rotar a F1/F2 (P-04). Separar sombra propia, contacto corto y sombra proyectada en la plantilla, y registrar uña, pliegue y cara lateral sin ensanchar el dedo. Antes de tocar el cuero o el labio, comprobar en la superposición qué contornos o contactos originales tienen un vecino distinto en la copia. Mantener P-01/P-02 abiertos.
+
+[Cotejo 50 %](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/labio-y-atados/imagenes/PIE_LABIO_Y_ATADOS_COTEJO.jpg) · [Recortes y rojo vs 935](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/labio-y-atados/imagenes/PIE_LABIO_Y_ATADOS_MICRORRECORTES.png) · [Serie recorte](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/labio-y-atados/imagenes/PIE_LABIO_Y_ATADOS_SERIE.jpg) · [Serie pie](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/labio-y-atados/imagenes/PIE_LABIO_Y_ATADOS_SERIE_PIE.jpg) · [Estudio 941](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/labio-y-atados/imagenes/PIE_LABIO_Y_ATADOS_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/labio-y-atados/scripts/estudio_labio_atados.py)
+
+Desde la raíz de dibujo, con el original aparte y Pillow, NumPy y SciPy:
+
+```sh
+python common/ejemplos/cuenco/pruebas/pie/suela/labio-y-atados/scripts/estudio_labio_atados.py common/ejemplos/cuenco/pruebas/pie/suela/cana-y-plantilla/imagenes/PIE_CANA_Y_PLANTILLA_ESTUDIO.png ORIGINAL.png common/ejemplos/cuenco/pruebas/pie/suela/labio-y-atados/imagenes
+```

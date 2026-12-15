@@ -1205,3 +1205,22 @@ From the drawing root with the separate original and Pillow, NumPy, and SciPy:
 ```sh
 python common/ejemplos/cuenco/pruebas/pie/suela/cana-y-plantilla/scripts/estudio_cana_plantilla.py common/ejemplos/cuenco/pruebas/pie/correas/b/asiento-y-remate/imagenes/PIE_B_ASIENTO_Y_REMATE_ESTUDIO.png ORIGINAL.png common/ejemplos/cuenco/pruebas/pie/suela/cana-y-plantilla/imagenes
 ```
+
+## Footbed lip and ties 936–941
+
+**P-01.** 941 remains a study; immediate base 935, B contact control 929, B profile control 923, and overall control 690. 452 unchanged.
+
+- **Prior observation.** In the reference crop, the pale footbed turns into a dark sidewall at an uneven lip; the pale loops have openings and shadows. Under A, the contact extends lower than in 935. Pointwise comparisons cannot be used where the two images show different planes: a sole pixel can fall on leather in the reference.
+- [x] **Checked, not approved:** six exports 936–941 compared in crop and whole foot; 50% comparison of 941. Paint confined to the edge of the footbed and upper sidewall, protecting skin and the route of A. 3,693 pixels changed, 2,494 with max ΔRGB ≥6. Reference pixels are only used in diagnostic panels.
+- [ ] **N1 · Feature partial.** Front lip (985,403) Y′ 153.1 → 191.4 → 168.1; middle (1064,399) 144.4 → 175.6 → 160.2 (935 → reference → 941), a local recovery from 935. Registered regional samples, not proof of thickness. (1066,388) and (1080,391) are not treated as equivalent because A occludes part of the reference; these samples cannot justify a tone change. 938 and 939 arch the tie but barely interrupt the sidewall face. L2d 0.67, L2g 0.45, L5c 0.59.
+- [ ] **N2 · Junction fails.** The light-dark division makes the turn clearer; ties still do not enter through plausible occlusion and A has too much clearance at the seat. M2d 0.80, L3e 0.55, P5a 0.40; nominal, not effective, weights.
+- [ ] **N3 · Whole foot partial.** Cane and lip are visible but do not fix unsupported toes. B’s wedge is protected: (1179,352) unchanged. [ ] **N4 · Scene not measured.**
+- **Next:** rotate to F1/F2 (P-04). Separate self-shadow, short contact shadow and projected shadow on the footbed, recording the nail, fold and side plane without widening the toe. Before touching leather or the lip, use the overlay to check which original contours or contacts have a different neighbour in the study. Keep P-01/P-02 open.
+
+[50% overlay](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/labio-y-atados/imagenes/PIE_LABIO_Y_ATADOS_COTEJO.jpg) · [Crops and red vs 935](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/labio-y-atados/imagenes/PIE_LABIO_Y_ATADOS_MICRORRECORTES.png) · [Crop series](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/labio-y-atados/imagenes/PIE_LABIO_Y_ATADOS_SERIE.jpg) · [Full-foot series](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/labio-y-atados/imagenes/PIE_LABIO_Y_ATADOS_SERIE_PIE.jpg) · [Study 941](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/labio-y-atados/imagenes/PIE_LABIO_Y_ATADOS_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/labio-y-atados/scripts/estudio_labio_atados.py)
+
+From the drawing root with the separate original and Pillow, NumPy, and SciPy:
+
+```sh
+python common/ejemplos/cuenco/pruebas/pie/suela/labio-y-atados/scripts/estudio_labio_atados.py common/ejemplos/cuenco/pruebas/pie/suela/cana-y-plantilla/imagenes/PIE_CANA_Y_PLANTILLA_ESTUDIO.png ORIGINAL.png common/ejemplos/cuenco/pruebas/pie/suela/labio-y-atados/imagenes
+```
