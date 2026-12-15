@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 15 Dec., 10:30 Madrid session · Fastening overlap and ankle contact 902–906 · 22 comparisons since study 884.
+**Latest comparison for the SVG:** 15 Dec., 11:00 Madrid session · Profile and width of strap C 907–911 · 5 comparisons since study 906.
+
+### Profile and width of strap C 907–911
+
+911 lowers and narrows the visible ankle band while preserving the knot, return and heel. The middle section is closer to the reference, but the knot entry is still too wide and the leather lacks the original changes in value and natural stitching. The mid-face ended too dark in one section and remains too light in others. Unintegrated study, no grade change; retain 906 as tie control, 690 as general control, and leave the master untouched.
+
+[Comparison and 50% overlay](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-y-anchura/imagenes/PIE_PERFIL_CORREA_C_COTEJO.jpg) · [Crops and red vs 906](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-y-anchura/imagenes/PIE_PERFIL_CORREA_C_MICRORRECORTES.png) · [Seven sections](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-y-anchura/imagenes/PIE_PERFIL_CORREA_C_SECCIONES.png) · [Inspected series](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-y-anchura/imagenes/PIE_PERFIL_CORREA_C_SERIE.jpg) · [Study 911](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-y-anchura/imagenes/PIE_PERFIL_CORREA_C_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-y-anchura/scripts/estudio_perfil_c.py) · [Review](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#profile-and-width-of-strap-c-907911)
 
 ### Fastening overlap and ankle contact 902–906
 

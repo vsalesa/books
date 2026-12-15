@@ -90,6 +90,8 @@ Al cambiar de foco, actualizar solo las comprobaciones intervenidas y mantener l
 
 ## C · tobillo
 
+**15 dic., tanda 11:00 Madrid:** 911 baja y estrecha la banda visible del tobillo preservando nudo, retorno y talón. Se acerca al original en el tramo central, pero sigue demasiado ancha en la entrada al nudo y el cuero aún no tiene su cambio de tono ni su costura natural. El tono medio se pasó de oscuro en una sección y sigue claro en otras. Estudio sin integrar ni subir nota; 906 conserva el amarre de control; 690, control general; máster intacto. [Cotejo y casillas P-05](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#perfil-y-anchura-de-la-correa-c-907911).
+
 **15 dic., tanda 10:30 Madrid:** 906 reemplaza los contornos vacíos por un nudo con vuelta y un cabo más largo de dos caras. Se ve en el pie entero, pero el brillo del nudo aún es continuo, queda un resto del lazo viejo y el cuero de la banda sigue regular. 906 queda de estudio sin integrar; 901 de estudio de talón; 889, control tonal; 690, control general; máster intacto. [Cotejo y casillas P-05](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#cruce-del-amarre-y-contacto-con-el-tobillo-902906).
 
 [Candidata de estudio 365, no integración](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/imagenes/PIE_CORREA_C_RAIZ_SELECCION.jpg).

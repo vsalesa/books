@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 15 dic., tanda 10:30 Madrid · Cruce del amarre y contacto con el tobillo 902–906 · 22 cotejos desde la lámina 884.
+**Último cotejo para el SVG:** 15 dic., tanda 11:00 Madrid · Perfil y anchura de la correa C 907–911 · 5 cotejos desde la lámina 906.
+
+### Perfil y anchura de la correa C 907–911
+
+911 baja y estrecha la banda visible del tobillo preservando nudo, retorno y talón. Se acerca al original en el tramo central, pero sigue demasiado ancha en la entrada al nudo y el cuero aún no tiene su cambio de tono ni su costura natural. El tono medio se pasó de oscuro en una sección y sigue claro en otras. Estudio sin integrar ni subir nota; 906 conserva el amarre de control; 690, control general; máster intacto.
+
+[Cotejo y superposición 50 %](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-y-anchura/imagenes/PIE_PERFIL_CORREA_C_COTEJO.jpg) · [Recortes y rojo frente a 906](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-y-anchura/imagenes/PIE_PERFIL_CORREA_C_MICRORRECORTES.png) · [Siete secciones](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-y-anchura/imagenes/PIE_PERFIL_CORREA_C_SECCIONES.png) · [Serie inspeccionada](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-y-anchura/imagenes/PIE_PERFIL_CORREA_C_SERIE.jpg) · [Estudio 911](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-y-anchura/imagenes/PIE_PERFIL_CORREA_C_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-y-anchura/scripts/estudio_perfil_c.py) · [Ficha](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#perfil-y-anchura-de-la-correa-c-907911)
 
 ### Cruce del amarre y contacto con el tobillo 902–906
 

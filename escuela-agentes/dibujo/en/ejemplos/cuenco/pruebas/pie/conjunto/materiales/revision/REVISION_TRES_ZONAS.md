@@ -1103,3 +1103,21 @@ Next: inspect the A/B crossing and its support. Keep C open: check where the lig
 [Comparison and 50% overlay](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/amarre-y-contacto/imagenes/PIE_AMARRE_C_COTEJO.jpg) · [Crops and red vs 901](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/amarre-y-contacto/imagenes/PIE_AMARRE_C_MICRORRECORTES.png) · [Inspected series](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/amarre-y-contacto/imagenes/PIE_AMARRE_C_SERIE.jpg) · [Study 906](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/amarre-y-contacto/imagenes/PIE_AMARRE_C_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/amarre-y-contacto/scripts/estudio_amarre_c.py)
 
 **Replay from the series root:** python scripts/estudio_amarre_c.py /path/base901.png /path/original.png imagenes. The reference is registered for comparison and sampling, never used as paint pixels.
+
+
+### Profile and width of strap C 907–911
+
+**Before painting.** Both edges and the centerline were measured on seven normals to the visible reference centerline (x1152,1166,1180,1194,1208,1222,1228). The upper left edge is cropped and the right edge occluded by the knot; neither was extrapolated. The bright stroke in 906 is not the edge: the boundary is leather → skin. In the reference, the band sits lower and both edges curve continuously.
+
+**P-05.** 911 lowers and narrows the visible ankle band while preserving the knot, return and heel. The middle section is closer to the reference, but the knot entry is still too wide and the leather lacks the original changes in value and natural stitching. The mid-face ended too dark in one section and remains too light in others. Unintegrated study, no grade change; retain 906 as tie control, 690 as general control, and leave the master untouched.
+
+- [ ] **N1, profile · partial (F1a/F1b 1.10 each; F2b 0.80).** Drawn widths 906 → reference → 911 in px: 27.9→23.3→22.0; 28.8→22.3→22.3; 28.8→21.0→19.9; 27.8→22.4→21.6; 28.2→21.6→20.7; 29.3→24.0→24.2; 30.3→23.2→28.1. Mean absolute centerline offset falls from 11.5 to 1.1 px in those visual traces; this is not automated segmentation or a grade.
+- [ ] **N2, junction and material · fails (L2d 0.67; L3e 0.55; M2d 0.80; P3a 0.50).** At x1228 there is about 4.9 px of excess width and a skin step at the upper edge. Homologous mid-face Y′ (906→ref→911): x1166 162.5→124.7→157.4; x1194 150.2→146.3→123.1; x1222 134.1→111.1→130.2. Redistribute value rather than darkening or lifting the entire band.
+- [ ] **N3, whole foot · partial.** Profile changes read at native size; 4,875 pixels differ (4,139 with max RGB Δ ≥6). These counts are not a score. Skin still feels flat and leather texture lacks direction.
+- [ ] **N4, scene · unmeasured.** No integration or master changes. Nominal rubric v2 weights; effective weights not calculated.
+
+Next: inspect only the knot entry in a wider crop, separate the end of the band from the start of the skin, and rebuild the contact shadow before returning to A/B. Protect the six closer sections and the existing knot.
+
+[Comparison and 50% overlay](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-y-anchura/imagenes/PIE_PERFIL_CORREA_C_COTEJO.jpg) · [Crops and red vs 906](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-y-anchura/imagenes/PIE_PERFIL_CORREA_C_MICRORRECORTES.png) · [Seven sections](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-y-anchura/imagenes/PIE_PERFIL_CORREA_C_SECCIONES.png) · [Inspected series](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-y-anchura/imagenes/PIE_PERFIL_CORREA_C_SERIE.jpg) · [Study 911](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-y-anchura/imagenes/PIE_PERFIL_CORREA_C_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-y-anchura/scripts/estudio_perfil_c.py)
+
+Replay from the series folder: python scripts/estudio_perfil_c.py /path/base906.png /path/original.png imagenes. The reference is used for measurements and comparison, not for painting.

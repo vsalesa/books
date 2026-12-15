@@ -1103,3 +1103,21 @@ Siguiente: cotejar el encuentro A/B y su apoyo. C queda abierto: comprobar dónd
 [Cotejo y superposición al 50 %](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/amarre-y-contacto/imagenes/PIE_AMARRE_C_COTEJO.jpg) · [Microrrecortes y rojo vs 901](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/amarre-y-contacto/imagenes/PIE_AMARRE_C_MICRORRECORTES.png) · [Serie inspeccionada](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/amarre-y-contacto/imagenes/PIE_AMARRE_C_SERIE.jpg) · [Estudio 906](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/amarre-y-contacto/imagenes/PIE_AMARRE_C_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/amarre-y-contacto/scripts/estudio_amarre_c.py)
 
 **Reproducción desde la raíz de la serie:** python scripts/estudio_amarre_c.py /ruta/base901.png /ruta/original.png imagenes. El original se registra para cotejar y muestrear, no se usa como píxel de pintura.
+
+
+### Perfil y anchura de la correa C 907–911
+
+**Observación previa.** Se midieron dos bordes y eje en siete rectas perpendiculares al eje visible del original (x1152,1166,1180,1194,1208,1222,1228). En el extremo izquierdo el borde alto queda recortado y a la derecha lo ocluye el nudo; no se extrapoló. La marca clara de la 906 no es el canto: se midió el cambio cuero → piel. El original baja más y los dos bordes curvan con continuidad.
+
+**P-05.** 911 baja y estrecha la banda visible del tobillo preservando nudo, retorno y talón. Se acerca al original en el tramo central, pero sigue demasiado ancha en la entrada al nudo y el cuero aún no tiene su cambio de tono ni su costura natural. El tono medio se pasó de oscuro en una sección y sigue claro en otras. Estudio sin integrar ni subir nota; 906 conserva el amarre de control; 690, control general; máster intacto.
+
+- [ ] **N1, perfil · parcial (F1a/F1b 1,10 cada una; F2b 0,80).** Anchuras dibujadas 906 → original → 911 en px: 27,9→23,3→22,0; 28,8→22,3→22,3; 28,8→21,0→19,9; 27,8→22,4→21,6; 28,2→21,6→20,7; 29,3→24,0→24,2; 30,3→23,2→28,1. El desplazamiento medio absoluto de eje baja de 11,5 a 1,1 px en esas trazas estimadas por observación, no es una segmentación automática ni una nota.
+- [ ] **N2, unión y material · no pasa (L2d 0,67; L3e 0,55; M2d 0,80; P3a 0,50).** En x1228 sobra ≈4,9 px, y hay un escalón de piel en el borde alto. Medias caras homólogas Y′ (906→ref→911): x1166 162,5→124,7→157,4; x1194 150,2→146,3→123,1; x1222 134,1→111,1→130,2. Repartir el tono, no bajar o subir la banda entera.
+- [ ] **N3, pie · parcial.** Los cambios de contorno son visibles al tamaño nativo; 4.875 px distintos (4.139 con ΔRGB máx. ≥6). No son una puntuación. Persisten piel demasiado plana y textura de cuero poco direccional.
+- [ ] **N4, escena · no medida.** No se reintegra ni se toca el máster. Pesos nominales de rúbrica v2; efectivos no calculados.
+
+Siguiente: revisar solo la boca del nudo desde un recorte ancho, separar dónde acaba la banda de dónde empieza la piel y construir la sombra de encaje antes de volver a A/B. No tocar las seis secciones que ya se acercan ni el nudo existente.
+
+[Cotejo y superposición 50 %](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-y-anchura/imagenes/PIE_PERFIL_CORREA_C_COTEJO.jpg) · [Recortes y rojo frente a 906](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-y-anchura/imagenes/PIE_PERFIL_CORREA_C_MICRORRECORTES.png) · [Siete secciones](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-y-anchura/imagenes/PIE_PERFIL_CORREA_C_SECCIONES.png) · [Serie inspeccionada](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-y-anchura/imagenes/PIE_PERFIL_CORREA_C_SERIE.jpg) · [Estudio 911](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-y-anchura/imagenes/PIE_PERFIL_CORREA_C_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-y-anchura/scripts/estudio_perfil_c.py)
+
+Reproduce desde la carpeta de la serie: python scripts/estudio_perfil_c.py /ruta/base906.png /ruta/original.png imagenes. El original es para medir y cotejar, no se usa en la pintura.
