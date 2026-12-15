@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**15 Dec., 17:00 batch started early · Twelve fit changes in one run 979 · 26 comparisons since study 953.** **Status:** 12 changes composed in one run and reviewed in parallel by zone on 979, with no variants. 3,096 pixels changed from 978. Two local defects were corrected, with no verified overall gain. 979 is unintegrated, no score increase; 452 unchanged. N1/N2/N3 partial; N4 not measured. **Next:** reconstruct the F4/F5 negative space from visible geometry and check what part of the heel shadow actually touches the rim before painting it. Batch these with other zones in one output; do not just retune the same effect.
+
 **15 Dec., 16:30 Madrid · Ten fit changes in one run 978 · 25 comparisons since study 953.** **Status:** 978 is a 10-change study from one run, with 2,411 pixels changed from 973. No verified overall gain, no integration or score increase; master 452 unchanged. N1/N2/N3 partial, N4 not measured. **Next:** rebuild the knot opening as separate planes, not another cut strip; recover the D skin-to-leather boundary without a pale band. Batch these fixes with new localized shape changes before executing again.
 
 **Method set by Víctor:** one output for all justified changes, aiming at 10 and preferably 20 or more if compatible. Review all zones in parallel on the same output, then the whole. A failed change does not stop the batch: log it and address it in the next batch with a distinct change, without repeating variants.

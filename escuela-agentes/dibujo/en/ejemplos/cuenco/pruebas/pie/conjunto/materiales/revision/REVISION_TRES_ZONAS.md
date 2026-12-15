@@ -1282,6 +1282,35 @@ From the drawing root with Pillow, NumPy, and SciPy:
 python common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/scripts/estudio_entrada_cosido.py common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_ESTUDIO.png ORIGINAL.png common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes
 ```
 
+## Twelve fit changes in one run 979
+
+Plan: rebuild the knot turn and D boundary without a pale stripe, plus ten distinct edge, occlusion and contact changes. Clean and 50% overlay comparisons, in close-up and full foot.
+
+**Status:** 12 changes composed in one run and reviewed in parallel by zone on 979, with no variants. 3,096 pixels changed from 978. Two local defects were corrected, with no verified overall gain. 979 is unintegrated, no score increase; 452 unchanged. N1/N2/N3 partial; N4 not measured.
+
+1. (correction) C knot: restored the cut return; it still reads as round.
+2. (correction) D strap: removed the pale stripe; fit is still unconvincing.
+3. Lower B edge: clearer in close-up.
+4. Shadow under B: more localized but does not yet ground the strap.
+5. Short C end: bevel barely visible.
+6. Opening behind C: separates somewhat better from the leather close up.
+7. Rear C contour: too slight to judge in the full foot.
+8. Heel rim: still blends into the footbed.
+9. Fifth toe: slightly rounder tip.
+10. Gap between fourth and fifth toes: too dark.
+11. Skin below A: step still present along the opening.
+12. Heel shadow: detached from the sole.
+
+**Rubric v2:** F1b (1.10), F1c (1.10), P4a (0.60), P5a (0.40), P5e (0.40); nominal weights, no effective weights or double penalty. Contacts remain open.
+
+**Next:** reconstruct the F4/F5 negative space from visible geometry and check what part of the heel shadow actually touches the rim before painting it. Batch these with other zones in one output; do not just retune the same effect.
+
+[Whole foot/red](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DOCE_ENCAJES_PIE.jpg) · [Instep](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DOCE_ENCAJES_EMPEINE.jpg) · [Cord](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DOCE_ENCAJES_CORDON.jpg) · [Heel](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DOCE_ENCAJES_TALON.jpg) · [Toe end](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DOCE_ENCAJES_PUNTA.jpg) · [Study 979](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DOCE_ENCAJES_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/scripts/lote_encaje_979.py)
+
+```sh
+python common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/scripts/lote_encaje_979.py common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DIEZ_ENCAJES_ESTUDIO.png common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/encaje-a-y-canto/imagenes/PIE_ENCAJE_A_Y_CANTO_ESTUDIO.png /path/original.png /path/output
+```
+
 ## Ten fit changes in one run 978
 
 **Status:** 978 is a 10-change study from one run, with 2,411 pixels changed from 973. No verified overall gain, no integration or score increase; master 452 unchanged. N1/N2/N3 partial, N4 not measured. The four close-up sheets were reviewed in parallel, all derived from the same 978.

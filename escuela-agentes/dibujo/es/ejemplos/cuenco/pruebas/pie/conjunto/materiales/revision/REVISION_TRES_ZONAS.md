@@ -1282,6 +1282,35 @@ Desde la raíz de dibujo con Pillow, NumPy y SciPy:
 python common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/scripts/estudio_entrada_cosido.py common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_ESTUDIO.png ORIGINAL.png common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes
 ```
 
+## Doce encajes en una ejecución 979
+
+Plan previo: reconstruir la vuelta del nudo y el límite de D sin una franja clara; añadir diez cambios distintos en bordes, oclusiones y apoyos. Cotejos limpios y al 50 % en recorte y pie entero.
+
+**Estado:** 12 cambios compuestos en una ejecución y revisados por zonas en paralelo sobre la 979, sin variantes. 3.096 píxeles cambian respecto a 978. Se corrigieron dos defectos locales, sin mejora global verificada. 979 sin integrar ni subir nota; 452 intacta. N1/N2/N3 parciales; N4 sin medir.
+
+1. (corrección) Nudo C: recuperé la vuelta cortada; aún queda redonda.
+2. (corrección) Correa D: quité la franja clara; sigue sin encajar al pie.
+3. Borde inferior de B: se distingue mejor en recorte.
+4. Sombra bajo B: más localizada, pero todavía no asienta la correa.
+5. Cabo corto de C: bisel apenas visible.
+6. Hueco detrás de C: se separa algo mejor del cuero en recorte.
+7. Contorno trasero de C: el recorte es demasiado leve para juzgarlo en el pie entero.
+8. Canto del talón: sigue confundiéndose con la plantilla.
+9. Quinto dedo: la punta se redondeó ligeramente.
+10. Hueco entre cuarto y quinto dedos: quedó demasiado oscuro.
+11. Piel bajo A: sigue el escalón de la abertura.
+12. Sombra del talón: salió separada de la suela.
+
+**Rúbrica v2:** F1b (1,10), F1c (1,10), P4a (0,60), P5a (0,40), P5e (0,40); pesos nominales, sin pesos efectivos ni penalización doble. Los apoyos siguen abiertos.
+
+**Siguiente:** reconstruir el hueco F4/F5 a partir de la geometría visible y comprobar qué parte de la sombra del talón toca realmente el canto antes de pintarla. Agrupar con otras zonas en una sola salida, sin ajustar la intensidad del mismo retoque.
+
+[Pie entero/rojo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DOCE_ENCAJES_PIE.jpg) · [Empeine](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DOCE_ENCAJES_EMPEINE.jpg) · [Cordón](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DOCE_ENCAJES_CORDON.jpg) · [Talón](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DOCE_ENCAJES_TALON.jpg) · [Punta](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DOCE_ENCAJES_PUNTA.jpg) · [Estudio 979](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DOCE_ENCAJES_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/scripts/lote_encaje_979.py)
+
+```sh
+python common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/scripts/lote_encaje_979.py common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DIEZ_ENCAJES_ESTUDIO.png common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/encaje-a-y-canto/imagenes/PIE_ENCAJE_A_Y_CANTO_ESTUDIO.png /path/original.png /path/output
+```
+
 ## Diez encajes en una ejecución 978
 
 **Estado:** 978 es un estudio de 10 cambios hechos en una única ejecución, con 2.411 píxeles cambiados frente a 973. No hay mejora global verificada, no se integra ni sube nota; máster 452 intacto. N1/N2/N3 parciales, N4 sin medir. Las cuatro láminas de detalle se cotejaron en paralelo, todas derivadas de la misma 978.

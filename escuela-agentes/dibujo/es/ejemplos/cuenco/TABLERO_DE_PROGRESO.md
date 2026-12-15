@@ -31,7 +31,26 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 15 dic., 16:30 Madrid · Diez encajes en una ejecución 978 · 25 cotejos desde la lámina 953.
+**Último cotejo para el SVG:** 15 dic., tanda de las 17:00 adelantada · Doce encajes en una ejecución 979 · 26 cotejos desde la lámina 953.
+
+### Doce encajes en una ejecución 979
+
+**Estado:** 12 cambios compuestos en una ejecución y revisados por zonas en paralelo sobre la 979, sin variantes. 3.096 píxeles cambian respecto a 978. Se corrigieron dos defectos locales, sin mejora global verificada. 979 sin integrar ni subir nota; 452 intacta. N1/N2/N3 parciales; N4 sin medir.
+
+1. (corrección) Nudo C: recuperé la vuelta cortada; aún queda redonda.
+2. (corrección) Correa D: quité la franja clara; sigue sin encajar al pie.
+3. Borde inferior de B: se distingue mejor en recorte.
+4. Sombra bajo B: más localizada, pero todavía no asienta la correa.
+5. Cabo corto de C: bisel apenas visible.
+6. Hueco detrás de C: se separa algo mejor del cuero en recorte.
+7. Contorno trasero de C: el recorte es demasiado leve para juzgarlo en el pie entero.
+8. Canto del talón: sigue confundiéndose con la plantilla.
+9. Quinto dedo: la punta se redondeó ligeramente.
+10. Hueco entre cuarto y quinto dedos: quedó demasiado oscuro.
+11. Piel bajo A: sigue el escalón de la abertura.
+12. Sombra del talón: salió separada de la suela.
+
+[Pie entero/rojo](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DOCE_ENCAJES_PIE.jpg) · [Empeine](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DOCE_ENCAJES_EMPEINE.jpg) · [Cordón](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DOCE_ENCAJES_CORDON.jpg) · [Talón](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DOCE_ENCAJES_TALON.jpg) · [Punta](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DOCE_ENCAJES_PUNTA.jpg) · [Estudio 979](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DOCE_ENCAJES_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/scripts/lote_encaje_979.py)
 
 ### Diez encajes en una ejecución 978
 
