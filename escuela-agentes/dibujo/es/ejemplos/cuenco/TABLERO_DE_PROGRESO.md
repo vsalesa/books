@@ -31,7 +31,9 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 15 dic., tanda 02:00 Madrid · Dos arcos de apoyo F1 y F2 811–814 · 124 cotejos desde la lámina 690; sin nuevo envío.
+**Último cotejo para el SVG:** 15 dic., tanda 02:30 Madrid · Plantilla canto y giro del talón 815–819 · 129 cotejos desde la lámina 690; sin nuevo envío.
+
+**15 dic., tanda 02:30 Madrid:** [Plantilla canto y giro del talón 815–819](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#plantilla-canto-y-giro-del-talón-815819). 818 aclara la plantilla y separa tres masas del talón, pero el filo oscuro sigue continuo y el cuero de D pierde carácter al reducirse. Se archiva como estudio; 690, control general; máster intacto.
 
 **15 dic., tanda 02:00 Madrid:** [Dos arcos de apoyo F1 y F2 811–814](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#dos-arcos-de-apoyo-f1-y-f2-811814). 813 separa los dos arcos y el plano de plantilla, pero el dibujo aún conserva el perfil anterior. Es un mapa de construcción, no una pintura corregida. 690 sigue de control y el máster está intacto.
 

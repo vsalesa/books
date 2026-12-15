@@ -796,3 +796,18 @@ Reproduce from the working directory with the diagnostic reference and the 690 d
 Rubric at `0713e77905174a368df8f50596116b04bcaf7da5`: F1a, F1b, F1d and F1e (1.10 nominal each). P5a (0.40) remains open: joining curves on a map does not prove contact. Effective weights not calculated; no score increase.
 
 Reproduce from the working directory with the 690 dependencies and the diagnostic reference: `python /ruta/scripts/estudio_arcos_f1_f2.py /ruta/materiales/scripts original.png`.
+
+## Heel footbed sidewall and turn 815–819
+
+**15 Dec., 02:30 Madrid session.** 818 lightens the footbed and separates three heel masses, but the dark edge still runs continuously and the leather on D loses character at reduced size. Archived as a study; 690 remains the overall control and the master is intact.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_TALON_PLANOS_INDEPENDIENTES_COTEJO.jpg) · [Microcrops and red against 690](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_TALON_PLANOS_INDEPENDIENTES_MICRORRECORTES.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_talon_planos_independientes.py)
+
+- [x] Heel checked directly and at 50%: plane transitions break in the reference; on 690 the dark trim crosses the area almost continuously. D also follows a different route toward the seat.
+- [ ] 815 paints a broader footbed face; 816 alters the sidewall faces separately; 817 tests the turn of D. The stitching was not redrawn.
+- [ ] 818 combines the three layers (4,774 pixels against 690), 819 reduces the footbed gain. Local medians for 818 above mask weight 0.50: 180.4 footbed, 182.9 sidewall and 158.9 D. The value difference is intact, but at whole-foot size the line remains continuous and D looks smoother. Not integrated.
+- [ ] Next: red shows a narrow untouched line between the footbed and sidewall masks. Mark where that edge disappears in the reference; try a shared mask covering those specific sections rather than darkening the entire base. Do not repair D’s route with texture if the mismatch is geometric.
+
+Input-commit criteria: L2d 0.67 (turn), L5c 0.59 (tonal edges), M2d 0.80 (break or occlusion at joins), M3b 0.80 (highlight profile); nominal weights, effective weights not calculated. No score increase.
+
+Reproduce from the working directory with the 690 dependencies: `python /ruta/scripts/estudio_talon_planos_independientes.py /ruta/scripts/estudio_f1_f2_contactos.py original.png 818`.

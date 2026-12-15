@@ -796,3 +796,18 @@ Regeneración desde el directorio de trabajo, con el original de diagnóstico y 
 Rúbrica en `0713e77905174a368df8f50596116b04bcaf7da5`: F1a, F1b, F1d y F1e (1,10 nominal cada una). P5a (0,40) sigue pendiente: que dos curvas se encuentren en un mapa no demuestra apoyo. Pesos efectivos no calculados, sin subida de nota.
 
 Regeneración desde el directorio de trabajo, con las dependencias de 690 y el original de diagnóstico: `python /ruta/scripts/estudio_arcos_f1_f2.py /ruta/materiales/scripts original.png`.
+
+## Plantilla canto y giro del talón 815–819
+
+**15 dic., tanda 02:30 Madrid.** 818 aclara la plantilla y separa tres masas del talón, pero el filo oscuro sigue continuo y el cuero de D pierde carácter al reducirse. Se archiva como estudio; 690, control general; máster intacto.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_TALON_PLANOS_INDEPENDIENTES_COTEJO.jpg) · [Microrrecortes y rojo frente a 690](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_TALON_PLANOS_INDEPENDIENTES_MICRORRECORTES.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_talon_planos_independientes.py)
+
+- [x] Cotejado el talón de frente y al 50 %: en la referencia los cambios entre planos se interrumpen; en 690 el ribete oscuro cruza el área de forma casi continua. En D diverge también el recorrido hacia el asiento.
+- [ ] 815 pinta una cara de plantilla más amplia; 816 cambia por separado las caras del canto; 817 ensaya el giro de D. La costura no se redibujó.
+- [ ] 818 combina las tres capas (4.774 px desde 690), 819 modera la plataforma. Medianas locales de 818 sobre máscaras >0,50: 180,4 plantilla, 182,9 canto y 158,9 D. Se mantiene la diferencia de valor, pero en el pie entero persiste la línea continua y D queda más liso. Sin integración.
+- [ ] Siguiente: el rojo deja una línea estrecha sin cubrir entre las máscaras de plantilla y canto. Marcar los puntos donde ese filo desaparece en el original; probar una máscara de unión que atraviese esos trechos concretos, no oscurecer toda la base. No corregir con textura el trayecto de D si el desajuste es geométrico.
+
+Criterios del commit de entrada: L2d 0,67 (giro), L5c 0,59 (bordes tonales), M2d 0,80 (ruptura u oclusión en uniones), M3b 0,80 (perfil del reflejo); pesos nominales, efectivos no calculados. Sin subida de nota.
+
+Regeneración desde el directorio de trabajo, con dependencias de 690: `python /ruta/scripts/estudio_talon_planos_independientes.py /ruta/scripts/estudio_f1_f2_contactos.py original.png 818`.

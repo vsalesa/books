@@ -1,5 +1,7 @@
 # Sandalia · Control de todas las correas
 
+**15 dic., tanda 02:30 Madrid:** [Plantilla canto y giro del talón 815–819](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#plantilla-canto-y-giro-del-talón-815819). 818 aclara la plantilla y separa tres masas del talón, pero el filo oscuro sigue continuo y el cuero de D pierde carácter al reducirse. Se archiva como estudio; 690, control general; máster intacto.
+
 **14 dic., tanda 23:00 Madrid:** [Cortes de luz en D y en el talón 781–786](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#cortes-de-luz-en-d-y-en-el-talón-781786). Los cortes del talón encuentran máximos a ambos lados de la junta: no hay una sola cresta que se pueda quitar de una pasada. La 785 quiebra algunos tramos, pero el pie entero aún muestra un ribete. En D persiste una diferencia de perfil, no solo de sombra. 785 queda en estudio; 690, control general; máster intacto.
 
 **14 dic., tanda 22:30 Madrid:** [Giro de la correa D y asiento en el talón 775–780](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#giro-de-la-correa-d-y-asiento-en-el-talón-775780). 779 rompe parte del brillo de D y coloca una sombra corta bajo el apoyo. El cambio se lee ampliado, pero a tamaño de pie D todavía parece una curva lisa, sin el canto de cuero del original. 779 queda en estudio, 690 sigue de control general y el máster no se tocó.

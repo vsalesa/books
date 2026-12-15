@@ -31,7 +31,9 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 15 Dec., 02:00 Madrid session · Two contact arcs for F1 and F2 811–814 · 124 comparisons since image 690; no new image sent.
+**Latest comparison for the SVG:** 15 Dec., 02:30 Madrid session · Heel footbed sidewall and turn 815–819 · 129 comparisons since image 690; no new image sent.
+
+**15 Dec., 02:30 Madrid session:** [Heel footbed sidewall and turn 815–819](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#heel-footbed-sidewall-and-turn-815819). 818 lightens the footbed and separates three heel masses, but the dark edge still runs continuously and the leather on D loses character at reduced size. Archived as a study; 690 remains the overall control and the master is intact.
 
 **15 Dec., 02:00 Madrid session:** [Two contact arcs for F1 and F2 811–814](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#two-contact-arcs-for-f1-and-f2-811814). 813 separates the two arcs from the footbed plane, but the drawing still keeps its previous profile. This is a construction map, not a corrected painting. 690 remains the control and the master is intact.
 

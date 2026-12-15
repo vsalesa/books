@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**15 Dec., 02:30 Madrid session:** [Heel footbed sidewall and turn 815–819](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#heel-footbed-sidewall-and-turn-815819). 818 lightens the footbed and separates three heel masses, but the dark edge still runs continuously and the leather on D loses character at reduced size. Archived as a study; 690 remains the overall control and the master is intact.
+
 **15 Dec., 02:00 Madrid session:** [Two contact arcs for F1 and F2 811–814](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#two-contact-arcs-for-f1-and-f2-811814). 813 separates the two arcs from the footbed plane, but the drawing still keeps its previous profile. This is a construction map, not a corrected painting. 690 remains the control and the master is intact.
 
 **15 Dec., 01:00 Madrid session:** [F1 to F3 profile landmarks 805–810](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#f1-to-f3-profile-landmarks-805810). 809 brings the big toe’s lower edge closer to the original, but stretches it instead of rebuilding its arc. At whole-foot size the toe still lacks contact. 809 remains a study and 690 the overall control; the master is intact.

@@ -1,5 +1,7 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**15 dic., tanda 02:30 Madrid:** [Plantilla canto y giro del talón 815–819](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#plantilla-canto-y-giro-del-talón-815819). 818 aclara la plantilla y separa tres masas del talón, pero el filo oscuro sigue continuo y el cuero de D pierde carácter al reducirse. Se archiva como estudio; 690, control general; máster intacto.
+
 **15 dic., tanda 02:00 Madrid:** [Dos arcos de apoyo F1 y F2 811–814](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#dos-arcos-de-apoyo-f1-y-f2-811814). 813 separa los dos arcos y el plano de plantilla, pero el dibujo aún conserva el perfil anterior. Es un mapa de construcción, no una pintura corregida. 690 sigue de control y el máster está intacto.
 
 **15 dic., tanda 01:00 Madrid:** [Anclas del perfil de F1 a F3 805–810](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#anclas-del-perfil-de-f1-a-f3-805810). 809 acerca el borde inferior del dedo gordo al original, pero lo estira en vez de reconstruir su arco. En el pie entero aún falta el apoyo. 809 queda en estudio; 690, control general; máster intacto.
