@@ -55,3 +55,5 @@ Study 874 supplies the first evidence for this log, not an approval. The criteri
 | P-05 · C + ankle + tie | Not repainted; C band protected. | L1–L4: not measured for this objective; masks confirmed protection. | [ ] Open · compare overlaps, tie thickness and cast shadow on skin. |
 
 [Original, control and 874 in the comparison](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/reconstruccion-integrada/imagenes/PIE_RECONSTRUCCION_INTEGRADA_COTEJO.jpg). P-01's local value pass does not close the material objective. 690 stays as control and the master remains untouched.
+
+**P-02 · 880:** 880 extends and widens B from the crossing under A to the footbed. Its end gains a contact shadow in the crop, but the whole foot still shows an overly wide emergence from A and a soft transition into the footbed. Study not integrated; 690 is the overall control; master untouched. [Review notes](../../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#strap-b-from-crossing-to-seat-875880).

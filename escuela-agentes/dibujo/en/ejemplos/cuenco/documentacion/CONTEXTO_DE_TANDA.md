@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**15 Dec., live review from 08:23 Madrid · Strap B from crossing to seat 875–880 · 6 comparisons since study 874.** 880 extends and widens B from the crossing under A to the footbed. Its end gains a contact shadow in the crop, but the whole foot still shows an overly wide emergence from A and a soft transition into the footbed. Study not integrated; 690 is the overall control; master untouched. [Review notes](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#strap-b-from-crossing-to-seat-875880).
+
 15 Dec., 08:00 Madrid session · Integrated leather, seating and cane reconstruction 871–874 · 4 comparisons since study 869 was sent on direct request.
 
 The integrated protocol was applied: isolated and wider reference against 690. Junction anchors and the protected strap/skin areas were checked first. Next, do not increase noise or repeat the same gradient: rebuild B contact with the footbed across its entire end and use a wider view to check whether it still appears pasted on. Do not score on edited area.

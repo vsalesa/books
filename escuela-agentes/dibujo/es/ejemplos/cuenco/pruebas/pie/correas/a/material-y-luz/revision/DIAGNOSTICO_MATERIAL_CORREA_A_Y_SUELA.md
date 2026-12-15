@@ -55,3 +55,5 @@ La 874 es la primera evidencia para este registro, no una aprobación. Los crite
 | P-05 · C + tobillo + amarre | Sin repintar; banda C protegida. | N1–N4: no medidos para ese objetivo; protección confirmada por máscaras. | [ ] Pendiente · cotejar solapes, grosor del lazo y sombra sobre la piel. |
 
 [Original, control y 874 en el cotejo](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/reconstruccion-integrada/imagenes/PIE_RECONSTRUCCION_INTEGRADA_COTEJO.jpg). El contraste local de P-01 no cierra el objetivo de material. La 690 sigue de control y el máster no se modifica.
+
+**P-02 · 880:** 880 prolonga y ensancha B desde el cruce bajo A hasta la plantilla. El extremo gana un oscuro de asiento en recorte, pero el pie entero aún muestra una tira demasiado ancha en la salida de A y una transición blanda en la plantilla. Estudio sin integrar; 690, control general; máster intacto. [Ficha](../../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#correa-b-desde-el-cruce-al-asiento-875880).

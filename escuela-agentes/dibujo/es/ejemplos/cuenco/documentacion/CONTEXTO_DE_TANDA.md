@@ -1,5 +1,7 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**15 dic., revisión en directo desde las 08:23 Madrid · Correa B desde el cruce al asiento 875–880 · 6 cotejos desde la lámina 874.** 880 prolonga y ensancha B desde el cruce bajo A hasta la plantilla. El extremo gana un oscuro de asiento en recorte, pero el pie entero aún muestra una tira demasiado ancha en la salida de A y una transición blanda en la plantilla. Estudio sin integrar; 690, control general; máster intacto. [Ficha](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#correa-b-desde-el-cruce-al-asiento-875880).
+
 15 dic., tanda 08:00 Madrid · Reconstrucción integral de cuero, asiento y caña 871–874 · 4 cotejos desde la lámina 869 enviada por petición directa.
 
 Se aplicó el protocolo integral: referencia aislada y con vecindad, frente a la 690. Primero se verificaron los anclajes de la junta y las zonas de piel/correa conservadas. Para la próxima revisión, no aumentar ruido ni repetir el mismo gradiente: rehacer el contacto de B con el plano de plantilla bajo todo su extremo, y controlar con una vista mayor si sigue pareciendo un parche. No puntuar por superficie pintada.

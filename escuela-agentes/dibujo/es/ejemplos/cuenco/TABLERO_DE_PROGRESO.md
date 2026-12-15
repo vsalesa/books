@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 15 dic., tanda 08:00 Madrid · Reconstrucción integral de cuero, asiento y caña 871–874 · 4 cotejos desde la lámina 869 enviada por petición directa.
+**Último cotejo para el SVG:** 15 dic., revisión en directo desde las 08:23 Madrid · Correa B desde el cruce al asiento 875–880 · 6 cotejos desde la lámina 874.
+
+### Correa B desde el cruce al asiento 875–880
+
+880 prolonga y ensancha B desde el cruce bajo A hasta la plantilla. El extremo gana un oscuro de asiento en recorte, pero el pie entero aún muestra una tira demasiado ancha en la salida de A y una transición blanda en la plantilla. Estudio sin integrar; 690, control general; máster intacto.
+
+[Cotejo](../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento-continuo/imagenes/PIE_B_CRUCE_Y_ASIENTO_COTEJO.jpg) · [Microrrecortes y rojo frente a 874](../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento-continuo/imagenes/PIE_B_CRUCE_Y_ASIENTO_MICRORRECORTES.png) · [Estudio 880 limpio](../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento-continuo/imagenes/PIE_B_CRUCE_Y_ASIENTO_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento-continuo/scripts/estudio_b_de_cruce_a_asiento.py) · [Ficha](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#correa-b-desde-el-cruce-al-asiento-875880)
 
 ### Reconstrucción integral de cuero, asiento y caña 871–874
 

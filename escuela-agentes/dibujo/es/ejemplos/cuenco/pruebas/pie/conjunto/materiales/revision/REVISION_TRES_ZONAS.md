@@ -980,3 +980,22 @@ Rúbrica v2: L2d 0,67 (giro), L5c 0,59 (bordes), P5a 0,40 (contacto), M1b 0,80 (
 **Reproducción:** fija entradas a `919f01047948d3b22a965bdd3afbfd7f8ca88857`, prepara el grupo pie-correas y usa el original 30e1717b. Desde un directorio externo:
 
     python estudio_apoyos_cuero_cana.py <estudio_f1_f2_contactos.py> <conjunto/materiales/scripts> <original.png> <directorio-de-salida>
+
+## Correa B desde el cruce al asiento 875–880
+
+880 prolonga y ensancha B desde el cruce bajo A hasta la plantilla. El extremo gana un oscuro de asiento en recorte, pero el pie entero aún muestra una tira demasiado ancha en la salida de A y una transición blanda en la plantilla. Estudio sin integrar; 690, control general; máster intacto.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento-continuo/imagenes/PIE_B_CRUCE_Y_ASIENTO_COTEJO.jpg) · [Microrrecortes y rojo frente a 874](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento-continuo/imagenes/PIE_B_CRUCE_Y_ASIENTO_MICRORRECORTES.png) · [Estudio 880 limpio](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento-continuo/imagenes/PIE_B_CRUCE_Y_ASIENTO_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento-continuo/scripts/estudio_b_de_cruce_a_asiento.py)
+
+**P-02 · Plan:** la pieza debe salir de debajo de A con espesor y asentarse sobre la plantilla sin halo. Antes de pintar cotejé la zona y sus vecinos; x1140 tiene aristas aproximadas en y281 y y319 y la vuelta cerca de x1180 ocupa y308 a y346 en la referencia registrada. Son anclas de dibujo, no un objetivo de anchura uniforme. La parte de B que queda detrás de A no es verificable. A, C, D y silueta protegidos por máscara.
+
+| Nivel | Control 874 → objetivo → 880 | Estado y corrección |
+|---|---|---|
+| 1 · Rasgo | 874 termina en punta fina; se quiere una vuelta con cara, filo y cosido. 880 añade la cara, variación local y sombra de giro. 5.348 píxeles cambian; 4.294 en el plano nuevo y 785 en la máscara de plataforma, con solapes entre recuentos. Mediana Y de B 162,48, no una nota. | Parcial: aún faltan entradas claras del hilo y fuentes de luz más definidas en el canto. |
+| 2 · Unión | El extremo de 874 se lee añadido. En 875–878 aparece un corte abrupto en la salida bajo A; 879 y 880 moderan ese corte y trabajan el borde del remate, pero el extremo aún se funde de forma blanda. | Desviación: comparar dos cortes de apoyo compartidos entre B y la plataforma y reconstruirlos juntos. |
+| 3 · Pie | El cambio se ve más que en 874, pero B gana demasiada presencia debajo de A y no transmite el peso del original. | No pasa: reducir la entrada y marcar el giro que termina en la plantilla, no aumentar ruido. |
+| 4 · Escena | No medida esta versión. | Pendiente; no marcar ni cerrar. |
+
+Rúbrica v2: F2b 0,80 (ancho por secciones); L2d 0,67 (giro); L5c 0,59 (bordes); P5a 0,40 (contacto); M2d y M3b 0,80 cada uno (continuidad y brillo). No recalcular pesos efectivos ni subir notas. Próxima comprobación: desde x1100 hasta el punto de contacto, centrar el volumen hacia el plano de B, con A y plantilla como vecinos; volver a mirar el pie, después la composición. FTS5 fijado al commit inicial y cotejo visual.
+
+    python estudio_b_de_cruce_a_asiento.py <estudio_f1_f2_contactos.py> <conjunto/materiales/scripts> <original.png> <estudio-874.png> <output>

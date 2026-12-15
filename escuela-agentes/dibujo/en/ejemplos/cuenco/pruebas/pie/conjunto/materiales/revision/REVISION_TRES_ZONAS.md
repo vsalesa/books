@@ -980,3 +980,22 @@ Rubric v2: L2d 0.67 (turn), L5c 0.59 (edges), P5a 0.40 (contact), M1b 0.80 (scal
 **Replay:** pin inputs to `919f01047948d3b22a965bdd3afbfd7f8ca88857`, prepare the pie-correas group and use the original from 30e1717b. From an external working directory:
 
     python estudio_apoyos_cuero_cana.py <estudio_f1_f2_contactos.py> <conjunto/materiales/scripts> <original.png> <directorio-de-salida>
+
+## Strap B from crossing to seat 875–880
+
+880 extends and widens B from the crossing under A to the footbed. Its end gains a contact shadow in the crop, but the whole foot still shows an overly wide emergence from A and a soft transition into the footbed. Study not integrated; 690 is the overall control; master untouched.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento-continuo/imagenes/PIE_B_CRUCE_Y_ASIENTO_COTEJO.jpg) · [Micro-crops and red vs. 874](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento-continuo/imagenes/PIE_B_CRUCE_Y_ASIENTO_MICRORRECORTES.png) · [Clean study 880](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento-continuo/imagenes/PIE_B_CRUCE_Y_ASIENTO_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento-continuo/scripts/estudio_b_de_cruce_a_asiento.py)
+
+**P-02 · Plan:** the piece must emerge from underneath A with thickness and sit on the footbed without a halo. Before painting, I compared the area and its neighbors. At x1140 the registered reference's edges are roughly y281 and y319, and the turn near x1180 spans y308–346. These are drawing anchors, not a constant-width target. The portion of B behind A cannot be verified. A, C, D and the overall silhouette are mask-protected.
+
+| Level | Control 874 → target → 880 | Status and correction |
+|---|---|---|
+| 1 · Feature | 874 ends in a thin tip; target is a turn with face, edge and stitching. 880 adds a face, local variation and turning shadow. 5,348 pixels changed, 4,294 in the new plane and 785 in the platform mask, with overlap between counts. B's median Y is 162.48, not a score. | Partial: clearer stitch anchors and more defined edge highlights are still missing. |
+| 2 · Join | The end of 874 looks added. 875–878 show an abrupt emergence under A; 879 and 880 soften it and work the finishing edge, but the end still blends too softly. | Deviation: compare two registered sections shared by B and the footbed and reconstruct them together. |
+| 3 · Whole foot | The change reads more clearly than 874, but B is too prominent under A and does not convey the reference's weight. | Fails: slim the emergence and model the turn into the footbed; do not increase noise. |
+| 4 · Scene | Not measured for this version. | Open; do not check off or close. |
+
+Rubric v2: F2b 0.80 (section widths); L2d 0.67 (turn); L5c 0.59 (edges); P5a 0.40 (contact); M2d and M3b 0.80 each (continuity and sheen). Do not recalculate effective weights or raise scores. Next check: from x1100 to the contact point, center the volume on B's plane and keep A and the footbed in view; recheck the foot, then the scene. FTS5 pinned to the starting commit and visual comparison completed.
+
+    python estudio_b_de_cruce_a_asiento.py <estudio_f1_f2_contactos.py> <conjunto/materiales/scripts> <original.png> <estudio-874.png> <output>

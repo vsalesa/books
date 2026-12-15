@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 15 Dec., 08:00 Madrid session · Integrated leather, seating and cane reconstruction 871–874 · 4 comparisons since study 869 was sent on direct request.
+**Latest comparison for the SVG:** 15 Dec., live review from 08:23 Madrid · Strap B from crossing to seat 875–880 · 6 comparisons since study 874.
+
+### Strap B from crossing to seat 875–880
+
+880 extends and widens B from the crossing under A to the footbed. Its end gains a contact shadow in the crop, but the whole foot still shows an overly wide emergence from A and a soft transition into the footbed. Study not integrated; 690 is the overall control; master untouched.
+
+[Comparison](../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento-continuo/imagenes/PIE_B_CRUCE_Y_ASIENTO_COTEJO.jpg) · [Micro-crops and red vs. 874](../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento-continuo/imagenes/PIE_B_CRUCE_Y_ASIENTO_MICRORRECORTES.png) · [Clean study 880](../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento-continuo/imagenes/PIE_B_CRUCE_Y_ASIENTO_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/b/asiento-continuo/scripts/estudio_b_de_cruce_a_asiento.py) · [Review notes](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#strap-b-from-crossing-to-seat-875880)
 
 ### Integrated leather, seating and cane reconstruction 871–874
 
