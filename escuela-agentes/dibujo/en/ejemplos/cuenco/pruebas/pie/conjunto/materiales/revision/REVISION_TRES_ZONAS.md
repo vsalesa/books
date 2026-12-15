@@ -1282,6 +1282,25 @@ From the drawing root with Pillow, NumPy, and SciPy:
 python common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/scripts/estudio_entrada_cosido.py common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_ESTUDIO.png ORIGINAL.png common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes
 ```
 
+## Separate toe and footbed planes 964–968
+
+**P-04.** 968 recovers footbed values beneath both pads and separates the gap without warping the support again. The step under A remains and the whole foot still does not sit like the reference. Unintegrated study, no new texture or score change; master 452 unchanged.
+
+- **Before:** exact replay of 963 from 958. With shadow disabled, the same warp leaves footbed values of 156.6 (F1) and 163.7 (F2), below the reference values of 169.6 and 166.4. With shadow enabled, they fall to 143.6 and 152.4. Reducing one shadow cannot fix the issue; 964 locks the receiving plane outside the newly exposed or covered slivers.
+- [x] **Checked, not approved:** 964–968 inspected in close-up and full foot. 964 changes geometry; 965 removes the bright skin rim; 966 separates the gap and two contacts; 967 extends the turn but makes the gap too dark (104.8); 968 retains the more restrained alternative. 1,255 pixels differ from 958 and 2,504 from 963; 940 have max ΔRGB ≥6 against 963. Strap A and the surrounding area are protected; no reference pixels enter the study.
+- [ ] **N1 · Partial silhouette.** The F2 profile holds in the overlay, but the F1 turn below A remains open. Fit was judged visually; no new visible outline was measured. F1b (1.10) and F1d (1.10), nominal rubric v2 weights; effective weights not calculated.
+- [ ] **N2 · Partial contact.** 5×5 median Y′, 958 → original → 963 → 968: under F1 179.4 → 169.6 → 143.6 → 173.4; under F2 173.1 → 166.4 → 152.4 → 168.3; gap 149.4 → 111.6 → 132.3 → 108.6. The junction with A still has a step: samples are not a substitute for fit. P4a (0.60), P5a (0.40) and L3d (0.60), nominal v2 weights; no effective weights or double penalty.
+- [ ] **N3 · Partial whole foot.** The pale rim is weaker, but the toes still sit on top of the footbed by A. P-04 remains open.
+- [ ] **N4 · Scene not measured.** No full composition was generated.
+
+Next: keep 968 as a tonal control, compare the section where A occludes F1, and rebuild the plane at that junction without darkening the whole footbed again. Do not measure the hidden part as an outline.
+
+[50% overlay](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes/PIE_F1_F2_PLANOS_SEPARADOS_SUPERPOSICION.jpg) · [Full foot](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes/PIE_F1_F2_PLANOS_SEPARADOS_COTEJO.jpg) · [Red vs 963](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes/PIE_F1_F2_PLANOS_SEPARADOS_MICRORRECORTES.png) · [Close-up series](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes/PIE_F1_F2_PLANOS_SEPARADOS_SERIE_SUPERPOSICION.jpg) · [Full-foot series](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes/PIE_F1_F2_PLANOS_SEPARADOS_SERIE_COTEJO.jpg) · [Study 968](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes/PIE_F1_F2_PLANOS_SEPARADOS_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/scripts/estudio_planos_separados.py)
+
+```sh
+python common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/scripts/estudio_planos_separados.py common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes/PIE_C_ENTRADA_COSIDO_ESTUDIO.png common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes/PIE_F1_F2_SILUETA_ASIENTO_ESTUDIO.png /path/original.png /path/output
+```
+
 ## F1 and F2 silhouette and contact 959–963
 
 **P-04.** In 963, the F2 pad is less flat and the gap between the toes moves toward the reference. A step by the strap and a pale rim on an excessively dark footbed remain. No new texture or score change; master 452 unchanged.

@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**15 Dec., 15:30 Madrid · Separate toe and footbed planes 964–968 · 15 comparisons since study 953.** 968 recovers footbed values beneath both pads and separates the gap without warping the support again. The step under A remains and the whole foot still does not sit like the reference. Unintegrated study, no new texture or score change; master 452 unchanged. Next: keep 968 as a tonal control, compare the section where A occludes F1, and rebuild the plane at that junction without darkening the whole footbed again. Do not measure the hidden part as an outline.
+
 **15 Dec., 15:00 Madrid · F1 and F2 silhouette and contact 959–963 · 10 comparisons since study 953.** In 963, the F2 pad is less flat and the gap between the toes moves toward the reference. A step by the strap and a pale rim on an excessively dark footbed remain. No new texture or score change; master 452 unchanged. Next: reconstruct pad contact and the F1 turn below A with two flat value masses. Do not add grain or redraw nails until fit holds at both scales.
 
 **15 Dec., 14:30 Madrid · Strap C knot entry and stitches 954–958 · 5 comparisons since study 953.** 958 restores the shadow under the fold without shifting the 953 profile; the knot still reads as round, and the stitching is lost at full-foot scale. Local study, not integrated; 452 is unchanged and so is the score. Next: F1/F2 contact and halo, leaving the master untouched.

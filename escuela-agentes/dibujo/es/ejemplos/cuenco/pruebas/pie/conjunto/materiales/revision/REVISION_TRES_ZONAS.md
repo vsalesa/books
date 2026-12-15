@@ -1282,6 +1282,25 @@ Desde la raíz de dibujo con Pillow, NumPy y SciPy:
 python common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/scripts/estudio_entrada_cosido.py common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_ESTUDIO.png ORIGINAL.png common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes
 ```
 
+## Dedos y plantilla en planos separados 964–968
+
+**P-04.** 968 recupera el valor de la plantilla bajo las dos yemas y separa el hueco sin repetir la deformación del soporte. Persiste el escalón bajo A y el pie entero aún no se asienta como el original. Estudio sin integrar, sin textura nueva ni cambio de nota; máster 452 intacto.
+
+- **Antes:** repetición exacta de 963 a partir de 958. Sin sombra, la misma deformación deja la plantilla en 156,6 (F1) y 163,7 (F2), por debajo del original 169,6 y 166,4. Con sombra cae a 143,6 y 152,4. El fallo no se arregla bajando una sola sombra; 964 deja el plano receptor fijo fuera de las franjas expuestas o cubiertas.
+- [x] **Comprobado, no aprobado:** inspección de 964–968 en recorte y pie entero. 964 geometría; 965 retira el filo de la piel; 966 separa el hueco y dos apoyos; 967 amplía el giro pero oscurece de más el hueco (104,8); 968 conserva la alternativa más contenida. 1.255 píxeles cambian frente a 958, 2.504 frente a 963; 940 tienen ΔRGB máx. ≥6 frente a 963. Correa A y ámbito exterior protegidos; sin píxeles del original en el estudio.
+- [ ] **N1 · Silueta parcial.** El perfil de F2 se mantiene en el cotejo, sin cerrar la vuelta de F1 bajo A. El encaje de los bordes se juzgó por inspección; no se midió una nueva traza visible. F1b (1,10) y F1d (1,10), pesos nominales de la rúbrica v2; pesos efectivos no calculados.
+- [ ] **N2 · Apoyo parcial.** Medianas Y′ 5×5, 958 → original → 963 → 968: bajo F1 179,4 → 169,6 → 143,6 → 173,4; bajo F2 173,1 → 166,4 → 152,4 → 168,3; hueco 149,4 → 111,6 → 132,3 → 108,6. La unión con A conserva un quiebro: las muestras no sustituyen el encaje. P4a (0,60), P5a (0,40) y L3d (0,60), nominales v2; sin pesos efectivos ni doble penalización.
+- [ ] **N3 · Pie parcial.** Se reduce el halo claro, pero los dedos aún quedan montados sobre la plantilla junto a A. No se cierra P-04.
+- [ ] **N4 · Escena no medida.** No se generó una composición completa.
+
+Siguiente: conservar 968 como control tonal, cotejar el tramo donde A tapa F1 y reconstruir el plano en esa junta sin volver a oscurecer toda la plantilla. La parte oculta no se mide como contorno.
+
+[Superposición al 50 %](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes/PIE_F1_F2_PLANOS_SEPARADOS_SUPERPOSICION.jpg) · [Pie completo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes/PIE_F1_F2_PLANOS_SEPARADOS_COTEJO.jpg) · [Rojo frente a 963](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes/PIE_F1_F2_PLANOS_SEPARADOS_MICRORRECORTES.png) · [Serie recorte](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes/PIE_F1_F2_PLANOS_SEPARADOS_SERIE_SUPERPOSICION.jpg) · [Serie pie](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes/PIE_F1_F2_PLANOS_SEPARADOS_SERIE_COTEJO.jpg) · [Estudio 968](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes/PIE_F1_F2_PLANOS_SEPARADOS_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/scripts/estudio_planos_separados.py)
+
+```sh
+python common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/scripts/estudio_planos_separados.py common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes/PIE_C_ENTRADA_COSIDO_ESTUDIO.png common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes/PIE_F1_F2_SILUETA_ASIENTO_ESTUDIO.png /ruta/original.png /ruta/salida
+```
+
 ## Silueta y asiento de F1 y F2 959–963
 
 **P-04.** Con 963, la yema de F2 queda menos plana y el hueco entre dedos se desplaza hacia el original. Persisten un escalón junto a la correa y un ribete claro sobre una plantilla demasiado oscura. Sin textura nueva ni cambio de nota; máster 452 intacto.

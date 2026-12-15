@@ -1,5 +1,7 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**15 dic., 15:30 Madrid · Dedos y plantilla en planos separados 964–968 · 15 cotejos desde la lámina 953.** 968 recupera el valor de la plantilla bajo las dos yemas y separa el hueco sin repetir la deformación del soporte. Persiste el escalón bajo A y el pie entero aún no se asienta como el original. Estudio sin integrar, sin textura nueva ni cambio de nota; máster 452 intacto. Siguiente: conservar 968 como control tonal, cotejar el tramo donde A tapa F1 y reconstruir el plano en esa junta sin volver a oscurecer toda la plantilla. La parte oculta no se mide como contorno.
+
 **15 dic., 15:00 Madrid · Silueta y asiento de F1 y F2 959–963 · 10 cotejos desde la lámina 953.** Con 963, la yema de F2 queda menos plana y el hueco entre dedos se desplaza hacia el original. Persisten un escalón junto a la correa y un ribete claro sobre una plantilla demasiado oscura. Sin textura nueva ni cambio de nota; máster 452 intacto. Siguiente: reconstruir el contacto de las yemas y el retorno de F1 bajo A, con dos masas planas. No añadir grano ni redibujar uñas hasta que encaje en ambas escalas.
 
 **15 dic., 14:30 Madrid · Entrada al nudo y cosido de C 954–958 · 5 cotejos desde la lámina 953.** 958 recupera la sombra bajo el pliegue sin mover el perfil de 953; el nudo sigue redondo y la puntada no se lee en el pie entero. Estudio local sin integrar; 452 intacta y nota sin cambios. Siguiente: F1/F2, apoyo y halo, sin tocar el máster.

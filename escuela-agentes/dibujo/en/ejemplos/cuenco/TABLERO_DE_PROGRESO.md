@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 15 Dec., 15:00 Madrid · F1 and F2 silhouette and contact 959–963 · 10 comparisons since study 953.
+**Latest comparison for the SVG:** 15 Dec., 15:30 Madrid · Separate toe and footbed planes 964–968 · 15 comparisons since study 953.
+
+### Separate toe and footbed planes 964–968
+
+968 recovers footbed values beneath both pads and separates the gap without warping the support again. The step under A remains and the whole foot still does not sit like the reference. Unintegrated study, no new texture or score change; master 452 unchanged.
+
+[50% overlay](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes/PIE_F1_F2_PLANOS_SEPARADOS_SUPERPOSICION.jpg) · [Full foot](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes/PIE_F1_F2_PLANOS_SEPARADOS_COTEJO.jpg) · [Red vs 963](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes/PIE_F1_F2_PLANOS_SEPARADOS_MICRORRECORTES.png) · [Close-up series](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes/PIE_F1_F2_PLANOS_SEPARADOS_SERIE_SUPERPOSICION.jpg) · [Full-foot series](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes/PIE_F1_F2_PLANOS_SEPARADOS_SERIE_COTEJO.jpg) · [Study 968](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes/PIE_F1_F2_PLANOS_SEPARADOS_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/scripts/estudio_planos_separados.py)
 
 ### F1 and F2 silhouette and contact 959–963
 
