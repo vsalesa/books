@@ -78,6 +78,8 @@ When shifting focus, update only the checks addressed and leave the others with 
 
 ## B · instep
 
+**15 Dec., 12:00 Madrid session:** 923 adjusts the emergence under A and takes the face of B to the footbed. Its upper curve moves closer to the reference in five normals read from the clean export. A little light gap survives at the crossing and the end still reads as a stuck-on rectangle in the whole foot; stitching is not legible. 923 stays unintegrated, no grade change; retain 917 for C/D and 690 as general control; master untouched. [Comparison and P-02 checks](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#visible-profile-and-support-of-strap-b-918923).
+
 [Observations by piece](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md). Inferences about hidden areas have not been accepted as valid.
 
 - [ ] **Body and width by section** · **Pending: out of focus**. Review the arc and tip without imposing A's width or an abrupt ending.

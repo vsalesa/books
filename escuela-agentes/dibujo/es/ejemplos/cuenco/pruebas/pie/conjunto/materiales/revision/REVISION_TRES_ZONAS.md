@@ -1139,3 +1139,31 @@ Siguiente: rotar al cruce A/B. Recuperar C solo con otro planteamiento del giro 
 [Cotejo y superposición 50 %](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/encaje-nudo/imagenes/PIE_ENCAJE_CORREA_C_COTEJO.jpg) · [Recortes y rojo frente a 911](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/encaje-nudo/imagenes/PIE_ENCAJE_CORREA_C_MICRORRECORTES.png) · [Serie inspeccionada](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/encaje-nudo/imagenes/PIE_ENCAJE_CORREA_C_SERIE.jpg) · [Estudio 917](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/encaje-nudo/imagenes/PIE_ENCAJE_CORREA_C_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/encaje-nudo/scripts/estudio_encaje_nudo_c.py)
 
 Reproduce desde la carpeta de la serie: python scripts/estudio_encaje_nudo_c.py /ruta/base911.png /ruta/original.png imagenes. El original es para medir y cotejar, no se usa en la pintura.
+
+
+### Perfil visible y apoyo de la correa B 918–923
+
+**Observación previa.** Bajo A no se ve el nacimiento de B. El tramo alto que sí aparece gira suavemente desde el cruce; abajo hay una cara en sombra que gira hacia la plantilla, con una cuña corta oscura separada del brillo de la suela. La 917 mostraba una arista clara al salir de A y un extremo cortado antes del apoyo de referencia. Se rehicieron perfil visible, oclusión, valores de cuero gastado y sombreado del receptor en una copia, sin rellenar detrás de A.
+
+**Control independiente de exportación.** Las cinco normales se fijaron sobre el eje visual del original antes de pintar: (1117,293), (1134,300), (1151,306), (1168,317), (1185,327). Posiciones aproximadas en px a lo largo de cada normal a partir de la imagen limpia y su tira, con tolerancia visual de ±2–3 px. El primer valor es canto alto, el segundo canto bajo: no son las guías de pintura. «?» = valor dudoso (canto y sombra se confunden). No calcular promedio de anchos con filas sin segundo borde.
+
+| Estación | Original | 917 limpio | 923 limpio |
+| --- | --- | --- | --- |
+| S1 | −19 / +18 | −9 / +19 | −20 / +19 |
+| S2 | −22 / +17 | −15 / +17 | −21 / +19 |
+| S3 | −23 / ? | −17 / +18 | −20 / +19 |
+| S4 | −25 / ? | −16 / +17 | −23 / +19 |
+| S5 | −25 / ? | ≈−15 / ? | ≈−22 / ? |
+
+**P-02.** 923 corrige el inicio bajo A y lleva la cara de B hasta la plantilla. La curva alta se acerca al original en cinco normales tomadas sobre la exportación limpia. La salida aún tiene un claro residual y el apoyo parece un rectángulo pegado en el pie entero; la costura no se lee. Estudio 923 sin integrar ni subir nota; 917 conserva C/D; 690, control general; máster intacto.
+
+- [ ] **N1, perfil/material · parcial (F2b 0,80; L2d 0,67; L5c 0,59).** Se acerca el canto alto, pero no se certifica el ancho hacia el apoyo. Y′ de ventanas alineadas en 917→original→923: alta 179,6→163,8→159,4; cara 151,5→145,5→141,4; vuelta 97,5→124,3→114,4. Una ventana con material desplazado no se interpreta como luminancia media del mismo cuero.
+- [ ] **N2, unión · no pasa (P3a 0,50; P5a 0,40; M2d 0,80; L3e 0,55).** Cuña en receptor 167,5→83,4→124,5; aún clara y queda reborde claro fuera de la cara. En el cruce persiste una rendija clara junto a A.
+- [ ] **N3, pie · parcial.** Cambio visible de trayectoria y masa, pero el remate parece aplicado. 6.658 px distintos (5.799 con ΔRGB máx. ≥6), no mide calidad; C/D y el recorrido de A protegidos.
+- [ ] **N4, escena · no medida.** Pie recortado no equivale a escena; no hay integración ni cambio de nota o máster. Rúbrica v2, pesos nominales; efectivos no calculados.
+
+Siguiente: cotejar el remate de B, su borde casi borrado al girar y la cuña oscura contigua. Medir aparte del brillo de plantilla; el problema no se resuelve añadiendo otro ribete ni ensanchando toda la cara. Preservar el tramo superior y el recorrido de A.
+
+[Cotejo y superposición 50 %](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/perfil-y-apoyo/imagenes/PIE_B_PERFIL_Y_APOYO_COTEJO.jpg) · [Recortes y rojo frente a 917](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/perfil-y-apoyo/imagenes/PIE_B_PERFIL_Y_APOYO_MICRORRECORTES.png) · [Tiras de normales](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/perfil-y-apoyo/imagenes/PIE_B_PERFIL_Y_APOYO_NORMALES.png) · [Ubicación de estaciones](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/perfil-y-apoyo/imagenes/PIE_B_PERFIL_Y_APOYO_ESTACIONES.jpg) · [Serie inspeccionada](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/perfil-y-apoyo/imagenes/PIE_B_PERFIL_Y_APOYO_SERIE.jpg) · [Estudio 923](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/perfil-y-apoyo/imagenes/PIE_B_PERFIL_Y_APOYO_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/perfil-y-apoyo/scripts/estudio_b_perfil_y_apoyo.py)
+
+Reproduce desde la carpeta de la serie: python scripts/estudio_b_perfil_y_apoyo.py /ruta/base917.png /ruta/original.png imagenes. El original es para medir y cotejar, no se usa en la pintura.

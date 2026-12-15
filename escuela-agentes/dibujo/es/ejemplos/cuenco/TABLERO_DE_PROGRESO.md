@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 15 dic., tanda 11:30 Madrid · Encaje de la banda C en el nudo 912–917 · 11 cotejos desde la lámina 906.
+**Último cotejo para el SVG:** 15 dic., tanda 12:00 Madrid · Perfil visible y apoyo de la correa B 918–923 · 17 cotejos desde la lámina 906.
+
+### Perfil visible y apoyo de la correa B 918–923
+
+923 corrige el inicio bajo A y lleva la cara de B hasta la plantilla. La curva alta se acerca al original en cinco normales tomadas sobre la exportación limpia. La salida aún tiene un claro residual y el apoyo parece un rectángulo pegado en el pie entero; la costura no se lee. Estudio 923 sin integrar ni subir nota; 917 conserva C/D; 690, control general; máster intacto.
+
+[Cotejo y superposición 50 %](../../../common/ejemplos/cuenco/pruebas/pie/correas/b/perfil-y-apoyo/imagenes/PIE_B_PERFIL_Y_APOYO_COTEJO.jpg) · [Recortes y rojo frente a 917](../../../common/ejemplos/cuenco/pruebas/pie/correas/b/perfil-y-apoyo/imagenes/PIE_B_PERFIL_Y_APOYO_MICRORRECORTES.png) · [Tiras de normales](../../../common/ejemplos/cuenco/pruebas/pie/correas/b/perfil-y-apoyo/imagenes/PIE_B_PERFIL_Y_APOYO_NORMALES.png) · [Ubicación de estaciones](../../../common/ejemplos/cuenco/pruebas/pie/correas/b/perfil-y-apoyo/imagenes/PIE_B_PERFIL_Y_APOYO_ESTACIONES.jpg) · [Serie inspeccionada](../../../common/ejemplos/cuenco/pruebas/pie/correas/b/perfil-y-apoyo/imagenes/PIE_B_PERFIL_Y_APOYO_SERIE.jpg) · [Estudio 923](../../../common/ejemplos/cuenco/pruebas/pie/correas/b/perfil-y-apoyo/imagenes/PIE_B_PERFIL_Y_APOYO_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/b/perfil-y-apoyo/scripts/estudio_b_perfil_y_apoyo.py) · [Ficha](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#perfil-visible-y-apoyo-de-la-correa-b-918923)
 
 ### Encaje de la banda C en el nudo 912–917
 

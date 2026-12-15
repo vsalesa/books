@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 15 Dec., 11:30 Madrid session · Seating strap C into the knot 912–917 · 11 comparisons since study 906.
+**Latest comparison for the SVG:** 15 Dec., 12:00 Madrid session · Visible profile and support of strap B 918–923 · 17 comparisons since study 906.
+
+### Visible profile and support of strap B 918–923
+
+923 adjusts the emergence under A and takes the face of B to the footbed. Its upper curve moves closer to the reference in five normals read from the clean export. A little light gap survives at the crossing and the end still reads as a stuck-on rectangle in the whole foot; stitching is not legible. 923 stays unintegrated, no grade change; retain 917 for C/D and 690 as general control; master untouched.
+
+[Comparison and 50% overlay](../../../common/ejemplos/cuenco/pruebas/pie/correas/b/perfil-y-apoyo/imagenes/PIE_B_PERFIL_Y_APOYO_COTEJO.jpg) · [Crops and red vs 917](../../../common/ejemplos/cuenco/pruebas/pie/correas/b/perfil-y-apoyo/imagenes/PIE_B_PERFIL_Y_APOYO_MICRORRECORTES.png) · [Strips along normals](../../../common/ejemplos/cuenco/pruebas/pie/correas/b/perfil-y-apoyo/imagenes/PIE_B_PERFIL_Y_APOYO_NORMALES.png) · [Station positions](../../../common/ejemplos/cuenco/pruebas/pie/correas/b/perfil-y-apoyo/imagenes/PIE_B_PERFIL_Y_APOYO_ESTACIONES.jpg) · [Inspected series](../../../common/ejemplos/cuenco/pruebas/pie/correas/b/perfil-y-apoyo/imagenes/PIE_B_PERFIL_Y_APOYO_SERIE.jpg) · [Study 923](../../../common/ejemplos/cuenco/pruebas/pie/correas/b/perfil-y-apoyo/imagenes/PIE_B_PERFIL_Y_APOYO_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/b/perfil-y-apoyo/scripts/estudio_b_perfil_y_apoyo.py) · [Review](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#visible-profile-and-support-of-strap-b-918923)
 
 ### Seating strap C into the knot 912–917
 

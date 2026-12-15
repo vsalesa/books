@@ -78,6 +78,8 @@ Al cambiar de foco, actualizar solo las comprobaciones intervenidas y mantener l
 
 ## B · empeine
 
+**15 dic., tanda 12:00 Madrid:** 923 corrige el inicio bajo A y lleva la cara de B hasta la plantilla. La curva alta se acerca al original en cinco normales tomadas sobre la exportación limpia. La salida aún tiene un claro residual y el apoyo parece un rectángulo pegado en el pie entero; la costura no se lee. Estudio 923 sin integrar ni subir nota; 917 conserva C/D; 690, control general; máster intacto. [Cotejo y casillas P-02](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#perfil-visible-y-apoyo-de-la-correa-b-918923).
+
 [Observaciones por pieza](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md). No se han dado por válidas las inferencias sobre zonas tapadas.
 
 - [ ] **Cuerpo y anchura por tramos** · **Pendiente: fuera del foco**. Revisar el arco y la punta sin imponer el ancho de A ni una terminación brusca.

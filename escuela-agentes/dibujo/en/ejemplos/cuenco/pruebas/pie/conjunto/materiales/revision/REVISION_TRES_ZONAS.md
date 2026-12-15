@@ -1139,3 +1139,31 @@ Next: rotate to the A/B crossing. Revisit C only with a different approach to th
 [Comparison and 50% overlay](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/encaje-nudo/imagenes/PIE_ENCAJE_CORREA_C_COTEJO.jpg) · [Crops and red vs 911](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/encaje-nudo/imagenes/PIE_ENCAJE_CORREA_C_MICRORRECORTES.png) · [Inspected series](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/encaje-nudo/imagenes/PIE_ENCAJE_CORREA_C_SERIE.jpg) · [Study 917](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/encaje-nudo/imagenes/PIE_ENCAJE_CORREA_C_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/encaje-nudo/scripts/estudio_encaje_nudo_c.py)
 
 Replay from the series folder: python scripts/estudio_encaje_nudo_c.py /path/base911.png /path/original.png imagenes. The reference is used for measurements and comparison, not for painting.
+
+
+### Visible profile and support of strap B 918–923
+
+**Before painting.** The origin of B is hidden under A. The visible upper edge turns gently after the crossing; below is a shaded face turning towards the footbed, with a short dark wedge separate from the sole highlight. 917 had a light edge coming out from A and an end cut off before the reference seat. Rebuilt the visible profile, occlusion, worn leather values and receiver shadow in a copy without painting behind A.
+
+**Independent export check.** The five normals were fixed along the visible reference centerline before painting: (1117,293), (1134,300), (1151,306), (1168,317), (1185,327). Approximate positions in px along each normal, read from the clean exports and their strip profiles, with a visual tolerance of ±2–3 px. First value is high edge, second lower edge, not the painting guides. “?” = edge uncertain because leather and shadow merge. Do not average widths using incomplete rows.
+
+| Station | Reference | 917 clean | 923 clean |
+| --- | --- | --- | --- |
+| S1 | −19 / +18 | −9 / +19 | −20 / +19 |
+| S2 | −22 / +17 | −15 / +17 | −21 / +19 |
+| S3 | −23 / ? | −17 / +18 | −20 / +19 |
+| S4 | −25 / ? | −16 / +17 | −23 / +19 |
+| S5 | −25 / ? | ≈−15 / ? | ≈−22 / ? |
+
+**P-02.** 923 adjusts the emergence under A and takes the face of B to the footbed. Its upper curve moves closer to the reference in five normals read from the clean export. A little light gap survives at the crossing and the end still reads as a stuck-on rectangle in the whole foot; stitching is not legible. 923 stays unintegrated, no grade change; retain 917 for C/D and 690 as general control; master untouched.
+
+- [ ] **N1, profile/material · partial (F2b 0.80; L2d 0.67; L5c 0.59).** The upper edge is closer, but width towards the seat is not validated. Registered Y′ windows 917→reference→923: upper 179.6→163.8→159.4; face 151.5→145.5→141.4; turn 97.5→124.3→114.4. A window where material shifted is not an average of equivalent leather.
+- [ ] **N2, junction · fails (P3a 0.50; P5a 0.40; M2d 0.80; L3e 0.55).** Wedge on receiver 167.5→83.4→124.5; still light, with a light rim remaining beyond the face. A light slit remains at the crossing by A.
+- [ ] **N3, foot · partial.** Visible change in course and mass, but the end still appears pasted on. 6,658 differing pixels (5,799 with max RGB Δ ≥6) do not measure quality; C/D and A's path were protected.
+- [ ] **N4, scene · unmeasured.** The whole-foot crop is not the scene; no integration, grade, or master changes. Rubric v2 nominal weights; effective weights not calculated.
+
+Next: compare the end of B, its almost lost edge as it turns, and the adjoining dark wedge. Measure separately from the footbed highlight; another rim or a wider face will not solve the problem. Preserve the upper profile and the path of A.
+
+[Comparison and 50% overlay](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/perfil-y-apoyo/imagenes/PIE_B_PERFIL_Y_APOYO_COTEJO.jpg) · [Crops and red vs 917](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/perfil-y-apoyo/imagenes/PIE_B_PERFIL_Y_APOYO_MICRORRECORTES.png) · [Strips along normals](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/perfil-y-apoyo/imagenes/PIE_B_PERFIL_Y_APOYO_NORMALES.png) · [Station positions](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/perfil-y-apoyo/imagenes/PIE_B_PERFIL_Y_APOYO_ESTACIONES.jpg) · [Inspected series](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/perfil-y-apoyo/imagenes/PIE_B_PERFIL_Y_APOYO_SERIE.jpg) · [Study 923](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/perfil-y-apoyo/imagenes/PIE_B_PERFIL_Y_APOYO_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/b/perfil-y-apoyo/scripts/estudio_b_perfil_y_apoyo.py)
+
+Replay from the series folder: python scripts/estudio_b_perfil_y_apoyo.py /path/base917.png /path/original.png imagenes. The reference is used for measurements and comparison, not for painting.
