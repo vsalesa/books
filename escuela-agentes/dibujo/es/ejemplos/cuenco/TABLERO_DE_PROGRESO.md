@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 15 dic., tanda 12:30 Madrid · Giro y asiento de la correa B 924–929 · 23 cotejos desde la lámina 906.
+**Último cotejo para el SVG:** 15 dic., tanda 13:00 Madrid · Canto de caña y apoyo de la plantilla 930–935 · 29 cotejos desde la lámina 906.
+
+### Canto de caña y apoyo de la plantilla 930–935
+
+Entre la punta y el asiento B, 935 sustituye parte del ribete liso por caña en haces y atados cortos. Se lee tejido en el pie entero, pero el labio claro del original no tiene el mismo volumen y bajo A domina una banda uniforme. P-01 y P-02 siguen abiertos; sin cambio de nota. 935 es un estudio, no está integrado. Controles: 929 para el asiento B, 923 para el perfil B y 690 general. 452 intacta.
+
+[Cotejo 50 %](../../../common/ejemplos/cuenco/pruebas/pie/suela/cana-y-plantilla/imagenes/PIE_CANA_Y_PLANTILLA_COTEJO.jpg) · [Recortes y rojo vs 929](../../../common/ejemplos/cuenco/pruebas/pie/suela/cana-y-plantilla/imagenes/PIE_CANA_Y_PLANTILLA_MICRORRECORTES.png) · [Serie recorte](../../../common/ejemplos/cuenco/pruebas/pie/suela/cana-y-plantilla/imagenes/PIE_CANA_Y_PLANTILLA_SERIE.jpg) · [Serie pie](../../../common/ejemplos/cuenco/pruebas/pie/suela/cana-y-plantilla/imagenes/PIE_CANA_Y_PLANTILLA_SERIE_PIE.jpg) · [Estudio 935](../../../common/ejemplos/cuenco/pruebas/pie/suela/cana-y-plantilla/imagenes/PIE_CANA_Y_PLANTILLA_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/suela/cana-y-plantilla/scripts/estudio_cana_plantilla.py) · [Ficha](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#canto-de-caña-y-apoyo-de-la-plantilla-930935).
 
 ### Giro y asiento de la correa B 924–929
 

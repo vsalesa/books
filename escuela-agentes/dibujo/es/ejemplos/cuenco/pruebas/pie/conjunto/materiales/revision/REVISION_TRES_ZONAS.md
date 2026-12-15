@@ -1186,3 +1186,22 @@ Desde la raíz de dibujo, con el original aparte y Pillow, NumPy y SciPy:
 ```sh
 python common/ejemplos/cuenco/pruebas/pie/correas/b/asiento-y-remate/scripts/estudio_asiento_b.py common/ejemplos/cuenco/pruebas/pie/correas/b/perfil-y-apoyo/imagenes/PIE_B_PERFIL_Y_APOYO_ESTUDIO.png ORIGINAL.png common/ejemplos/cuenco/pruebas/pie/correas/b/asiento-y-remate/imagenes
 ```
+
+## Canto de caña y apoyo de la plantilla 930–935
+
+**P-01.** 935 es un estudio, no está integrado. Controles: 929 para el asiento B, 923 para el perfil B y 690 general. 452 intacta.
+
+- **Observación previa.** En el original los claros puntuales del labio y los atados cruzan hacia el canto oscuro; este tiene capas de haces, separaciones y huecos. En 929 una franja clara continua separa la plantilla lisa del canto. El recorte abarca punta tardía, bajo A y bajo B; no alcanza todo el talón. Las curvas del script delimitan pintura; no son mediciones del perfil original.
+- [x] **Comprobado, no aprobado:** seis exportaciones 930–935 a escala de recorte y pie. 935 combina tres orientaciones/capas de fibra, sombras de haces y atados sobre el giro; respeta piel, recorridos de correas, silueta y cuña receptora. 5.805 píxeles cambian, 4.927 con ΔRGB máx. ≥6. La superposición es diagnóstica, no aporta píxeles al estudio.
+- [ ] **N1 · Rasgo parcial.** Hay haces distinguibles en vez de puro ribete; los atados siguen pequeños y no cruzan el labio con el relieve del original. Y′ 929 → original → 935: parte delantera 133,5 → 106,2 → 126,4; centro 165,5 → 175,6 → 144,4 (regresión); bajo B 146,1 → 115,0 → 119,4; cuña 79,8 → 83,4 → 79,8. Coordenadas publicadas en el script. Comparables como muestras registradas, no prueba de igualdad de plano. L2d 0,67, L2g 0,45, L5c 0,59, sin imputar peso efectivo.
+- [ ] **N2 · Unión no pasa.** El centro pierde demasiado claro de cara superior; el nuevo canto se lee como pieza colocada y el calado de los atados no conecta el claro de arriba con su sombra debajo. P-02 bajo B no se cierra; M2d 0,80, L3e 0,55.
+- [ ] **N3 · Pie parcial.** La textura se ve a escala del pie; punta y talón aún no continúan con este tramo. [ ] **N4 · Escena no medida.**
+- **Siguiente:** reconstruir el giro y contacto bajo A con el lado de los dedos y el canto en el mismo recorte; recuperar el claro central de cara superior sin reponer el ribete continuo. Tratar los atados con entradas, salidas y sombras al cruzar el labio. Proteger las formas aprobadas y no sumar más trama a todo el canto. Si no resuelve el encuentro, mantener P-01 abierto y pasar al apoyo F1/F2.
+
+[Cotejo 50 %](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/cana-y-plantilla/imagenes/PIE_CANA_Y_PLANTILLA_COTEJO.jpg) · [Recortes y rojo vs 929](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/cana-y-plantilla/imagenes/PIE_CANA_Y_PLANTILLA_MICRORRECORTES.png) · [Serie recorte](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/cana-y-plantilla/imagenes/PIE_CANA_Y_PLANTILLA_SERIE.jpg) · [Serie pie](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/cana-y-plantilla/imagenes/PIE_CANA_Y_PLANTILLA_SERIE_PIE.jpg) · [Estudio 935](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/cana-y-plantilla/imagenes/PIE_CANA_Y_PLANTILLA_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/cana-y-plantilla/scripts/estudio_cana_plantilla.py)
+
+Desde la raíz de dibujo, con el original aparte y Pillow, NumPy y SciPy:
+
+```sh
+python common/ejemplos/cuenco/pruebas/pie/suela/cana-y-plantilla/scripts/estudio_cana_plantilla.py common/ejemplos/cuenco/pruebas/pie/correas/b/asiento-y-remate/imagenes/PIE_B_ASIENTO_Y_REMATE_ESTUDIO.png ORIGINAL.png common/ejemplos/cuenco/pruebas/pie/suela/cana-y-plantilla/imagenes
+```

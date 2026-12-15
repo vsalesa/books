@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 15 Dec., 12:30 Madrid session · Turn and seat of strap B 924–929 · 23 comparisons since study 906.
+**Latest comparison for the SVG:** 15 Dec., 13:00 Madrid session · Cane sidewall and footbed support 930–935 · 29 comparisons since study 906.
+
+### Cane sidewall and footbed support 930–935
+
+Between the toe and the B seat, 935 replaces part of the smooth piping with cane bundles and short ties. The weave is visible in the whole foot, but the original’s lit lip does not have the same volume and a uniform band dominates under A. P-01 and P-02 remain open; the score is unchanged. 935 is a study, not integrated. Controls: 929 for B seating, 923 for the B profile, and 690 overall. 452 is unchanged.
+
+[50% overlay](../../../common/ejemplos/cuenco/pruebas/pie/suela/cana-y-plantilla/imagenes/PIE_CANA_Y_PLANTILLA_COTEJO.jpg) · [Crops and red vs 929](../../../common/ejemplos/cuenco/pruebas/pie/suela/cana-y-plantilla/imagenes/PIE_CANA_Y_PLANTILLA_MICRORRECORTES.png) · [Crop series](../../../common/ejemplos/cuenco/pruebas/pie/suela/cana-y-plantilla/imagenes/PIE_CANA_Y_PLANTILLA_SERIE.jpg) · [Full-foot series](../../../common/ejemplos/cuenco/pruebas/pie/suela/cana-y-plantilla/imagenes/PIE_CANA_Y_PLANTILLA_SERIE_PIE.jpg) · [Study 935](../../../common/ejemplos/cuenco/pruebas/pie/suela/cana-y-plantilla/imagenes/PIE_CANA_Y_PLANTILLA_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/suela/cana-y-plantilla/scripts/estudio_cana_plantilla.py) · [Log](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#cane-sidewall-and-footbed-support-930935).
 
 ### Turn and seat of strap B 924–929
 

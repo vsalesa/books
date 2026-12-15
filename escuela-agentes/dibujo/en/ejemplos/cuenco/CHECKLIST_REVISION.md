@@ -5,7 +5,7 @@
 Tick a box only when it scores 4/4, has verified status and has evidence. A trial, provisional selection, 3/4 or missing score does not close a check.
 This list is generated from the [progress board](TABLERO_DE_PROGRESO.md#latest-development-of-the-drawing); do not edit it separately.
 
-**Latest review:** 15 Dec., 12:30 Madrid session · Turn and seat of strap B 924–929 · 23 comparisons since study 906.
+**Latest review:** 15 Dec., 13:00 Madrid session · Cane sidewall and footbed support 930–935 · 29 comparisons since study 906.
 
 ## Bowl
 

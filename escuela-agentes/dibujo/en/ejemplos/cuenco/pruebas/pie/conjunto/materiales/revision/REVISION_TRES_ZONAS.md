@@ -1186,3 +1186,22 @@ From the drawing root with the separate original and Pillow, NumPy, and SciPy:
 ```sh
 python common/ejemplos/cuenco/pruebas/pie/correas/b/asiento-y-remate/scripts/estudio_asiento_b.py common/ejemplos/cuenco/pruebas/pie/correas/b/perfil-y-apoyo/imagenes/PIE_B_PERFIL_Y_APOYO_ESTUDIO.png ORIGINAL.png common/ejemplos/cuenco/pruebas/pie/correas/b/asiento-y-remate/imagenes
 ```
+
+## Cane sidewall and footbed support 930–935
+
+**P-01.** 935 is a study, not integrated. Controls: 929 for B seating, 923 for the B profile, and 690 overall. 452 is unchanged.
+
+- **Prior observation.** In the reference, broken highlights and ties cross the lip into the dark sidewall, which has layered bundles, gaps and recesses. In 929 a continuous bright stripe divides the smooth footbed and sidewall. The crop covers the latter toe section, under A and under B; it does not reach the entire heel. Script curves define paint bounds, not measurements of the original profile.
+- [x] **Checked, not approved:** six exports 930–935 at crop and full-foot scales. 935 combines three fibre directions/layers, bundle shadows and short ties over the turn; skin, strap routes, silhouette, and contact wedge are preserved. 5,805 pixels changed, 4,927 with max ΔRGB ≥6. The overlay is diagnostic, not a source of pixels for the study.
+- [ ] **N1 · Feature partial.** Bundles are distinguishable instead of pure piping; ties are still small and do not cross the lip with the reference’s relief. Y′ 929 → reference → 935: front 133.5 → 106.2 → 126.4; middle 165.5 → 175.6 → 144.4 (regression); below B 146.1 → 115.0 → 119.4; wedge 79.8 → 83.4 → 79.8. Coordinates in the script. These are registered samples, not proof of like-for-like plane equality. L2d 0.67, L2g 0.45, L5c 0.59, no effective weight assigned.
+- [ ] **N2 · Junction fails.** The middle loses too much of the bright upper face; the new sidewall looks attached as a separate piece, and the ties do not connect the upper light to their shadow below. P-02 under B remains open; M2d 0.80, L3e 0.55.
+- [ ] **N3 · Whole foot partial.** Weave is visible at full-foot scale; toe and heel do not yet continue seamlessly from this segment. [ ] **N4 · Scene not measured.**
+- **Next:** reconstruct the turn and contact under A with toe side and sidewall in the same crop; restore the bright central upper face without reinstating the uniform stripe. Give ties visible entrances, exits and shadows as they cross the lip. Protect accepted shapes and do not add more generic texture along the entire sidewall. If the junction remains unresolved, keep P-01 open and move to F1/F2 support.
+
+[50% overlay](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/cana-y-plantilla/imagenes/PIE_CANA_Y_PLANTILLA_COTEJO.jpg) · [Crops and red vs 929](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/cana-y-plantilla/imagenes/PIE_CANA_Y_PLANTILLA_MICRORRECORTES.png) · [Crop series](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/cana-y-plantilla/imagenes/PIE_CANA_Y_PLANTILLA_SERIE.jpg) · [Full-foot series](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/cana-y-plantilla/imagenes/PIE_CANA_Y_PLANTILLA_SERIE_PIE.jpg) · [Study 935](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/cana-y-plantilla/imagenes/PIE_CANA_Y_PLANTILLA_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/cana-y-plantilla/scripts/estudio_cana_plantilla.py)
+
+From the drawing root with the separate original and Pillow, NumPy, and SciPy:
+
+```sh
+python common/ejemplos/cuenco/pruebas/pie/suela/cana-y-plantilla/scripts/estudio_cana_plantilla.py common/ejemplos/cuenco/pruebas/pie/correas/b/asiento-y-remate/imagenes/PIE_B_ASIENTO_Y_REMATE_ESTUDIO.png ORIGINAL.png common/ejemplos/cuenco/pruebas/pie/suela/cana-y-plantilla/imagenes
+```
