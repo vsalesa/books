@@ -766,3 +766,18 @@ python estudio_f1_f2_contactos.py /ruta/a/conjunto/materiales/scripts original.p
 Rúbrica vigente en `1c0efe6380917857dc59ad1d864de15cda7e2bc2`: P5a 0,40 (contacto), L3e 0,55 (penumbra), L3g 0,40 (continuidad), L2d 0,67 (giro). Pesos nominales, efectivos no calculados; la continuidad no vuelve a penalizar la misma falta de contacto. Sin subida de nota.
 
 Regeneración desde el directorio de trabajo, con el original de diagnóstico y las dependencias de 690: `python /ruta/scripts/estudio_apoyo_f1_transicion_f2_f3.py /ruta/materiales/scripts original.png 803`.
+
+## Anclas del perfil de F1 a F3 805–810
+
+**15 dic., tanda 01:00 Madrid.** 809 acerca el borde inferior del dedo gordo al original, pero lo estira en vez de reconstruir su arco. En el pie entero aún falta el apoyo. 809 queda en estudio; 690, control general; máster intacto.
+
+[Comparación](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F1_F3_PERFIL_DISTAL_COTEJO.jpg) · [Anclas, recorte limpio y rojo frente a 690](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F1_F3_PERFIL_DISTAL_ANCLAS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/scripts/estudio_perfil_distal_f1_f3.py)
+
+- [x] Ocho marcas visibles comparadas en la lámina registrada: dos en F3, cuatro en F2 y dos en F1. Coordenadas anotadas a mano, no una segmentación exacta. Respecto a 690, las marcas 7–8 de F1 quedan ≈3–4 px a la izquierda y 4 px más abajo; las marcas 4–5 de F2, 1–2 px más arriba. No convergen con un desplazamiento único.
+- [ ] 805 empuja solo la altura de F1 y 806 añade desplazamiento lateral; las dos desplazan también el valor claro ya existente. 807 acorta el extremo de F2 y conserva las uniones laterales; 808 ajusta también el escalón con F3, pero el pie entero sigue mostrando una transición blanda.
+- [ ] 809 combina las tres zonas (2.277 px desde 690); 810 exagera el ajuste vertical (2.364 px) y estira más el borde de F1. No se importaron píxeles de la referencia ni se añadieron sombras o grano; no se modificaron las cinchas. El rojo registra áreas alteradas, no aciertos.
+- [ ] Siguiente: no seguir deformando el raster. Probar siluetas limpias e independientes de F1/F2 en una copia, con el plano de plantilla separado y sin volver a sombrear hasta verificar ambos arcos. Si esa reconstrucción queda bloqueada, retomar plataforma y canto de caña y giro del cuero en B/D.
+
+Rúbrica del commit de entrada `91fde2b360f96b23668d4e9ed361c21c0b8b1010`: F1a, F1b y F1d (1,10 nominal cada una). P5a (0,40) queda pendiente como dependencia de apoyo, no vuelve a penalizar la misma desviación. Pesos efectivos no calculados; sin subida de nota.
+
+Regeneración desde el directorio de trabajo, con el original de diagnóstico y las dependencias de 690: `python /ruta/scripts/estudio_perfil_distal_f1_f3.py /ruta/materiales/scripts original.png 809`.

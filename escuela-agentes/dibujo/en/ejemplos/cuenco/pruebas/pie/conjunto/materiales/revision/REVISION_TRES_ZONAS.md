@@ -766,3 +766,18 @@ python estudio_f1_f2_contactos.py /path/to/conjunto/materiales/scripts original.
 Current rubric at `1c0efe6380917857dc59ad1d864de15cda7e2bc2`: P5a 0.40 (contact), L3e 0.55 (penumbra), L3g 0.40 (continuity), L2d 0.67 (turn). Nominal weights; effective weights not calculated. Continuity does not penalize the same contact defect twice. No score increase.
 
 Reproduce from the working directory with the diagnostic reference and the 690 dependencies: `python /ruta/scripts/estudio_apoyo_f1_transicion_f2_f3.py /ruta/materiales/scripts original.png 803`.
+
+## F1 to F3 profile landmarks 805–810
+
+**15 Dec., 01:00 Madrid session.** 809 brings the big toe’s lower edge closer to the original, but stretches it instead of rebuilding its arc. At whole-foot size the toe still lacks contact. 809 remains a study and 690 the overall control; the master is intact.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F1_F3_PERFIL_DISTAL_COTEJO.jpg) · [Landmarks, clean crop and red against 690](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F1_F3_PERFIL_DISTAL_ANCLAS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/scripts/estudio_perfil_distal_f1_f3.py)
+
+- [x] Eight visible landmarks compared in the registered panel: two on F3, four on F2 and two on F1. Points were marked by hand, not taken from an exact segmentation. Against 690, F1 marks 7–8 are about 3–4 px left and 4 px down; F2 marks 4–5 are 1–2 px up. A single offset cannot align them all.
+- [ ] 805 tests F1 height only and 806 adds lateral motion; both also move the existing light value. 807 shortens F2’s tip while retaining the side joins; 808 also adjusts the step with F3, but the transition still looks soft at whole-foot size.
+- [ ] 809 combines all three areas (2,277 pixels against 690); 810 exaggerates the vertical adjustment (2,364 pixels) and stretches F1’s edge further. No reference pixels were imported, no shadows or grain were added and the straps were not modified. Red records changes, not successful matches.
+- [ ] Next: stop warping the raster. Try clean independent silhouettes for F1/F2 on a study copy, with the footbed on a separate plane and no new shading until both arcs are verified. If that rebuild is blocked, return to footbed and cane sidewall, and the turn of the leather on B/D.
+
+Rubric at input commit `91fde2b360f96b23668d4e9ed361c21c0b8b1010`: F1a, F1b and F1d (1.10 nominal each). P5a (0.40) remains open as a contact dependency; it does not penalize the same offset twice. Effective weights not calculated; no score increase.
+
+Reproduce from the working directory with the diagnostic reference and the 690 dependencies: `python /ruta/scripts/estudio_perfil_distal_f1_f3.py /ruta/materiales/scripts original.png 809`.

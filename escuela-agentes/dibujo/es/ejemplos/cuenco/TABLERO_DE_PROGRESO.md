@@ -31,7 +31,9 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 15 dic., tanda 00:30 Madrid · Apoyo de F1 y planos de F2 y F3 799–804 · 114 cotejos desde la lámina 690; sin nuevo envío.
+**Último cotejo para el SVG:** 15 dic., tanda 01:00 Madrid · Anclas del perfil de F1 a F3 805–810 · 120 cotejos desde la lámina 690; sin nuevo envío.
+
+**15 dic., tanda 01:00 Madrid:** [Anclas del perfil de F1 a F3 805–810](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#anclas-del-perfil-de-f1-a-f3-805810). 809 acerca el borde inferior del dedo gordo al original, pero lo estira en vez de reconstruir su arco. En el pie entero aún falta el apoyo. 809 queda en estudio; 690, control general; máster intacto.
 
 **15 dic., tanda 00:30 Madrid:** [Apoyo de F1 y planos de F2 y F3 799–804](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#apoyo-de-f1-y-planos-de-f2-y-f3-799804). 803 comprueba la sombra sobre la plantilla y la transición entre dedos por separado. La sombra aún se separa de la punta en parte del recorrido y F2 no gana el perfil del original. 803 queda en estudio; 690, control general; máster intacto.
 

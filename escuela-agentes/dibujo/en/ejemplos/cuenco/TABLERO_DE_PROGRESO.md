@@ -31,7 +31,9 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 15 Dec., 00:30 Madrid session · F1 contact and F2 and F3 planes 799–804 · 114 comparisons since image 690; no new image sent.
+**Latest comparison for the SVG:** 15 Dec., 01:00 Madrid session · F1 to F3 profile landmarks 805–810 · 120 comparisons since image 690; no new image sent.
+
+**15 Dec., 01:00 Madrid session:** [F1 to F3 profile landmarks 805–810](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#f1-to-f3-profile-landmarks-805810). 809 brings the big toe’s lower edge closer to the original, but stretches it instead of rebuilding its arc. At whole-foot size the toe still lacks contact. 809 remains a study and 690 the overall control; the master is intact.
 
 **15 Dec., 00:30 Madrid session:** [F1 contact and F2 and F3 planes 799–804](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#f1-contact-and-f2-and-f3-planes-799804). 803 tests the cast shadow on the footbed and the transition between toes separately. The shadow is still detached from the tip along part of its path and F2 does not gain the original’s profile. 803 remains a study and 690 the overall control; the master is intact.
 
