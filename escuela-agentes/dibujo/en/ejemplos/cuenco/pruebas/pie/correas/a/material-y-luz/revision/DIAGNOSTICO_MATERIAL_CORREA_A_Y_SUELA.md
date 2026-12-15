@@ -41,3 +41,17 @@ Study 869 softened two segments of the platform-to-edge junction. The new light 
 - [ ] **Regression check.** Compare the original, 690 and the new candidate without marks at foot scale, and at 100% in toe, center and heel. The sole must not read as trim; bundles must turn or disappear at the join; leather must read as a sewn part rather than a plastic band. Record preserved areas, open issues and which hypothesis should change if it fails. Do not raise scores based on pixel counts or number of variants.
 
 The transferable rule lives in the main loop; the example and its evidence stay here. This review does not yet demonstrate integrated visual improvement.
+
+## Plan and per-action quality log
+
+Study 874 supplies the first evidence for this log, not an approval. The criteria below are testable; no numerical tolerance is attributed to the trial unless it was set beforehand. L1 = feature, L2 = junction, L3 = whole element, L4 = final scene output.
+
+| ID · planned action | Work on 874 | Measurement against target | Status · next action |
+|---|---|---|---|
+| P-01 · A + footbed + edge: thickness without trim, and sewn leather | Leather, turning plane, footbed and bundles repainted together. | L1: median Y for footbed 178.27 and sidewall 161.56 vs. A at 159.48; local value hierarchy passes. L2–L3: interrupted lights, but cane does not wrap the lip and stitches do not read. L4: not assessed in the final scene. | [ ] Testing · rebuild continuity and bindings. |
+| P-02 · A/B + instep: seated end without a halo | A broader end and a shadow on the receiving plane were tested. | L1: end visible against control; L2: looks pasted at the junction; L3: seat does not read on the whole foot; L4: not assessed. Shadow width not measured. | [ ] Testing · rebuild the plane from B's origin and recheck both sides. |
+| P-03 · D + heel + ground: natural support | D's turn and local contact tested; ground not repainted. | L1: turn visible; L2–L3: end does not integrate into the footbed; L4: open, shadow not checked in the final scene. | [ ] Testing · include receiving plane, shadow and edge. |
+| P-04 · Toes as a group | Not repainted. | L1–L4: not measured in this trial. | [ ] Open · test shape, nails, folds and contact. |
+| P-05 · C + ankle + tie | Not repainted; C band protected. | L1–L4: not measured for this objective; masks confirmed protection. | [ ] Open · compare overlaps, tie thickness and cast shadow on skin. |
+
+[Original, control and 874 in the comparison](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/reconstruccion-integrada/imagenes/PIE_RECONSTRUCCION_INTEGRADA_COTEJO.jpg). P-01's local value pass does not close the material objective. 690 stays as control and the master remains untouched.

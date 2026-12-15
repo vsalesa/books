@@ -27,6 +27,33 @@ Before editing, create a review-specific list with one checkbox per testable par
 
 - [ ] **[Subpart]** · [Criterion] · **Pending** · [Evidence] · [Next action].
 
+## Per-change closure record
+
+Each review checkbox points to its [multilevel quality test for each change](BUCLE_REVISION_VISUAL.md#multilevel-quality-test-for-each-change). Reuse the region's existing log; do not create a file per action. Several actions may share evidence if each identifies the exact panel or region to inspect.
+
+```text
+[ ] ID · action · region and neighbors · revision A → B · source/crop
+    Rubric criterion and weight · protected cues · dependent checks
+    1 Feature: condition/tolerance · B evidence · result · status
+    2 Junction: condition/tolerance · B evidence · result · status
+    3 Element: condition/tolerance · B evidence · result · status
+    4 Output: condition/tolerance · B evidence · result · status
+    Deviation → likely cause → correction → levels and neighbors to reopen
+    New comparison · decision: verified / open / blocked / rejected
+```
+
+**Example of a rejected closure:** at 100%, a fold has a ridge and trough (1 passes), but its shadow stops abruptly at the edge of the crop (2 fails). The fabric still looks stuck to its support at object size (3 fails), although it does not dominate the main subject (4 passes provisionally). Keep A, widen the view to the support, and fix contact and continuity of color and weave together. Rerun levels 1–4 on the same corrected B. Passing two out of four checks does not earn an approval tick.
+
+### Execution and quality log against the plan
+
+Each plan action has a stable ID. For every candidate, log one row per action, including actions still open or protected. Do not change the target after seeing a weak result; if scope changes, record the plan revision and reason without erasing prior results. Link the row to all four levels in its record, with baseline observation or number, target and actual result measured on the same scale. If not measured yet, record “not measured” and the missing test. Do not invent a percentage to fill a field.
+
+| Plan ID and revision | Intended change and success criterion | What actually changed | Evidence and measure: baseline → target → actual (by level) | Status | Open issue and next action |
+|---|---|---|---|---|---|
+| [ID] · [A → B] | [Predefined goal and tolerance] | [Actual changes or none] | [Levels 1–4: source, scale, value or judgment and deviation] | [Open / testing / verified / rejected] | [Remaining work, which checks to rerun and in what order] |
+
+Close the iteration with a **done / open / next check** summary, without treating “trial executed” as “goal reached.” Return to the plan ID to see what is still open. When the director asks for progress in chat, show this summary with the relevant evidence, not just the dashboard.
+
 ## Carry unresolved items forward
 
 Keep two lists: a **whole-scene master register** with stable IDs, and the **focus of this review**, a subset. Before starting, compare the current register with the preceding one. Every unresolved region stays **[ ]**, including those outside the focus; carry forward prior evidence, reason and next action. Do not rescore unobserved areas. Change a status only when the region was edited, a dependency invalidated its evidence, or an independent check produced new evidence. “Outside this pass's focus” does not become “not applicable”; the latter needs explicit scope and a documented reason. Before closing, check that no pending ID disappeared and that approval of a part is not being treated as approval of the whole object.

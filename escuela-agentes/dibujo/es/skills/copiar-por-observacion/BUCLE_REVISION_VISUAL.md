@@ -18,6 +18,22 @@ La revisión empieza por lo que la imagen debe comunicar, no por el primer defec
 
 **Prueba de control:** un pliegue parece una raya y la trama se corta. Falla si solo se oscurece la raya o se añade trama uniforme. Pasa cuando en un único candidato se leen cresta, valle y caída, el color y los medios tonos siguen esa misma forma, la trama gira y se pierde donde toca, y el paño sigue asentado en el conjunto. Si el primer recorte no muestra dónde nace el pliegue o sobre qué apoya, abre el encuadre antes de corregir.
 
+## Prueba de calidad multinivel por cambio
+
+**Unidad de control: una acción con ID estable y una prueba por nivel, no una carpeta de imágenes ni una puntuación global.** Si una reconstrucción contiene varios cambios (forma, luz, color, textura), cada uno conserva su ID. Se pueden evaluar sobre el mismo candidato, pero no se heredan veredictos de otras acciones. En versión de trabajo, deja [la ficha de cierre](CONTROL_COBERTURA.md#ficha-de-cierre-por-cambio) en el registro existente.
+
+| Nivel | Qué verifica | Ejemplo de desviación → corrección |
+|---|---|---|
+| 1 · Rasgo en recorte nativo | Observación concreta, anclas, proporción, dirección, borde, gradiente o trama esperados. Coteja A (última válida), B (candidata) y fuente; no uses ampliación para inventar detalle. | Una fibra crece hacia el lado equivocado → repinta su recorrido y su sombra; vuelve a 1. |
+| 2 · Unión y vecinos | Quién tapa a quién, continuidad, contacto, sombra y temperatura a ambos lados. Amplía el encuadre hasta incluir origen y destino, y coteja las notas de las dos zonas. | El borde local es fiel pero aparece un halo con el vecino → reabre ambas fichas y corrige la unión, no solo el borde. |
+| 3 · Elemento completo | La forma, el peso y el material se leen sin guías y con una sola luz; no se pierde ninguna señal válida al reducir. | El recorte muestra textura pero el objeto parece plástico → cambia las masas, el giro o la distribución del acabado; no aumentes el grano automáticamente. |
+| 4 · Composición y salida | A tamaño de destino (y en miniatura cuando importe la lectura global) comprueba jerarquía, iluminación coherente, apoyo y zonas preservadas. | El objeto gana contraste pero deja de pertenecer a la escena → corrige sus relaciones de valor y color con el entorno y vuelve a cotejar las zonas afectadas. |
+
+1. **Define las cuatro condiciones antes de pintar.** Para cada nivel escribe qué debe verse, con qué referencia anclada y qué desviación invalida el resultado. Cuando pueda medirse sin falsa precisión, fija unidad, tolerancia y método de medida antes de ver B (p. ej., tolerancia de registro en píxeles de la exportación, anchura relativa de un contacto o diferencia de valor local). Para un criterio perceptivo, fija un contraste explícito: «la sombra toca el apoyo, no se ve como raya separada». Anota ID de rúbrica y peso disponible, qué se preserva y qué verificaciones dependen de la acción; una puntuación alta no compensa un fallo crítico.
+2. **Ejecuta y registra evidencia por nivel.** Identifica versión, escala/encuadre, fuente, resultado observado y estado: `pasa`, `desviación`, `bloqueado` o `no aplica` (solo con motivo previo, nunca por falta de tiempo). La superposición comprueba registro y contorno, no sustituye evaluar color, luz o textura sin mezclar. El mapa rojo mide alcance, no calidad.
+3. **Corrige desde el primer nivel que falla.** Aísla la causa, anota la acción correctiva y rehaz junto con ella las señales de esa zona que dependan del cambio. Una desviación de nivel superior puede invalidar una lectura local: ajusta la anotación, reabre su ficha y la del vecino, no maquilles el conjunto para salvar un recorte. Repite el nivel fallido y todos los niveles y zonas afectados, también los aprobados antes. Si dos candidatos repiten el mismo fallo, cambia de mecanismo o reúne la evidencia que falta; conserva A.
+4. **Cierra solo con evidencias de la misma versión.** Marca `[x]` únicamente cuando los cuatro niveles aplicables pasan en B, están accesibles sus evidencias y no hay regresión en las partes preservadas. No cierres el elemento ni la escena si queda una acción aplicable abierta. Si existe un validador de cobertura, su resultado valida campos, no imágenes ni aprobación artística.
+
 ## Controles de construcción, dentro de la misma reconstrucción
 
 Estos controles ordenan las capas dentro del mismo candidato, no son entregas ni rondas de trabajo independientes. Revisar cada elemento y luego la composición a tamaño final: un buen recorte no compensa un fallo en el conjunto.

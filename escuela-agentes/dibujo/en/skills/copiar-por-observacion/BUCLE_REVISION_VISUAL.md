@@ -20,6 +20,22 @@ Review starts with what the image must communicate, not with the first defect so
 
 **Control test:** a fold reads as a stripe and its weave stops abruptly. Merely darkening the stripe or adding uniform weave fails. One candidate must show ridge, trough and fall; color and halftones must follow the same form; the weave must turn and fade appropriately; and the cloth must still sit on its support in the whole image. If the first crop does not show the fold's origin or support, widen the frame before correcting it.
 
+## Multilevel quality test for each change
+
+**Unit of review: one action with a stable ID and a test at every level, not a folder of imagery or a global score.** If a reconstruction contains several changes (form, light, color, texture), each keeps its own ID. They may share one candidate but do not inherit each other's verdicts. For a live project, add the [closure record](CONTROL_COBERTURA.md#per-change-closure-record) to the existing log.
+
+| Level | What it checks | Example deviation → correction |
+|---|---|---|
+| 1 · Feature in a native crop | Concrete observation, anchors, proportion, direction, edge, gradient or expected weave. Compare A (last valid), B (candidate) and source; never invent detail by zooming in. | A fiber heads the wrong way → repaint its path and shadow and retest level 1. |
+| 2 · Junction and neighbors | Which part occludes which, continuity, contact, shadow and temperature on both sides. Widen the view to the start and end and reconcile both regions' notes. | An accurate local edge leaves a halo along its neighbor → reopen both records and fix the join, not just the edge. |
+| 3 · Whole element | Form, weight and material read without guides under coherent light; do not lose an already valid cue on reduction. | Texture reads in the crop but the object looks like plastic → change value masses, turning planes or finish distribution rather than automatically adding grain. |
+| 4 · Composition and output | At delivery size (and in thumbnail when global readability matters), test visual hierarchy, coherent light, support and protected areas. | The object gains contrast but no longer belongs in the scene → correct its value and color relationships with the setting and retest affected areas. |
+
+1. **Specify the four pass conditions before painting.** At each level state what must be visible, the anchored reference and the deviation that invalidates the result. Where it can be measured without false precision, fix the unit, tolerance and method before viewing B (e.g. registration tolerance in export pixels, relative width of a contact area or a local value difference). For a perceptual cue, state the contrast explicitly: “the shadow touches its support and does not read as a detached stroke.” Record rubric ID, available weight, preserved traits and dependent checks. A high score cannot compensate for a critical failure.
+2. **Run and record evidence at every level.** Record revision, scale/framing, source, observed result and status: `pass`, `deviation`, `blocked` or `not applicable` (only with an upfront reason, never for lack of time). An overlay checks registration and contour; it cannot replace inspecting unblended color, light or texture. A red difference map measures extent, not quality.
+3. **Correct from the first level that fails.** Diagnose the cause, record the correction and rebuild all dependent cues in that area together. A higher-level deviation can invalidate a local reading: revise the note and reopen its record and its neighbor's rather than concealing a bad join. Rerun the failed level and all affected levels and regions, including previously verified ones. If two candidates repeat a failure, change the mechanism or get missing evidence; keep A.
+4. **Close only on evidence from the same version.** Tick `[x]` only when all four applicable levels pass for B, their evidence can be opened, and protected parts do not regress. Do not close an element or scene while an applicable action remains open. A coverage validator verifies fields, not images or artistic approval.
+
 ## Construction checks within the same reconstruction
 
 These checks order the layers in one candidate; they are not separate deliveries or work rounds. Check each element and then the applied composition at final size. A good crop cannot compensate for a defect in the whole image.

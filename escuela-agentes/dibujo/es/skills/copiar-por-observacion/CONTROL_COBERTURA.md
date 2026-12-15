@@ -27,6 +27,33 @@ Antes de editar, genera una lista específica con una casilla por parte, relaci�
 
 - [ ] **[Subparte]** · [Criterio] · **Pendiente** · [Evidencia] · [Siguiente acción].
 
+## Ficha de cierre por cambio
+
+Cada casilla de la revisión apunta a su [prueba de calidad multinivel por cambio](BUCLE_REVISION_VISUAL.md#prueba-de-calidad-multinivel-por-cambio). Reutiliza el registro de la zona; no crees otro fichero por acción. La evidencia puede compartirse entre varias acciones si cada una indica qué panel o región inspeccionar.
+
+```text
+[ ] ID · acción · región y vecindad · versión A → B · fuente/recorte
+    Criterio y peso · qué se preserva · comprobaciones dependientes
+    1 Rasgo: condición/tolerancia · evidencia B · resultado · estado
+    2 Unión: condición/tolerancia · evidencia B · resultado · estado
+    3 Elemento: condición/tolerancia · evidencia B · resultado · estado
+    4 Salida: condición/tolerancia · evidencia B · resultado · estado
+    Desviación → causa probable → corrección → niveles y vecinos a reabrir
+    Nuevo cotejo · decisión: verificado / pendiente / bloqueado / descartado
+```
+
+**Ejemplo de cierre rechazado:** un pliegue tiene cresta y valle al 100 % (1 pasa), pero su sombra termina de golpe al cruzar el recorte (2 falla). El paño aún parece pegado al soporte a tamaño del objeto (3 falla), aunque no tape el motivo principal (4 pasa provisionalmente). Conserva A, abre la vista hasta el soporte, corrige el contacto y la continuidad del color y la trama. Vuelve a verificar 1–4 sobre el mismo B corregido. Un 2/4 de comprobaciones no habilita una casilla de aprobación.
+
+### Bitácora de ejecución y medición frente al plan
+
+Cada acción del plan tiene un ID estable. Cada candidato registra una fila por acción, incluso si queda pendiente o se decide preservar. No cambies la meta a posteriori para aprobar un resultado débil; si cambia el alcance, registra la revisión del plan y el motivo, sin borrar el resultado previo. Enlaza la fila a los cuatro niveles de su ficha, con observación o valor inicial, meta y resultado medido en la misma escala. Si aún no se midió, indica «no medido» y qué prueba falta. No inventes un porcentaje para rellenar el campo.
+
+| ID del plan y versión | Qué se planteó y criterio de éxito | Qué se hizo realmente | Evidencia y medida: antes → meta → resultado (por nivel) | Estado | Pendiente y próxima acción |
+|---|---|---|---|---|---|
+| [ID] · [A → B] | [Objetivo y tolerancia previos] | [Cambios reales o ninguno] | [1–4: fuente, escala, valor o juicio y desviación] | [Abierta / en prueba / verificada / descartada] | [Qué falta, qué repetir y en qué orden] |
+
+Cierra la iteración con el resumen **hecho / pendiente / siguiente comprobación**, sin confundir «ensayo realizado» con «objetivo alcanzado». Vuelve siempre al ID del plan para saber qué queda. Si el director pide el avance aquí, muestra este resumen con la evidencia pertinente y no solo el tablero.
+
 ## Arrastre de pendientes
 
 Distingue dos listas: **registro maestro de toda la escena**, con IDs estables, y **foco de esta revisión**, un subconjunto. Antes de empezar, compara el registro actual con el anterior. Toda zona pendiente sigue **[ ]**, incluso fuera del foco; conserva evidencia anterior, motivo y siguiente acción. No vuelvas a puntuar lo que no se observó. Solo cambia el estado de una zona intervenida, de una dependencia invalidada por el cambio o de una comprobación independiente con nueva evidencia. Un “fuera de foco” no se convierte en “no aplicable”; este último solo se admite por alcance explícito y con motivo documentado. Antes de cerrar, comprueba que no desapareció ningún ID pendiente y que una parte aprobada no se tomó por aprobación del objeto entero.

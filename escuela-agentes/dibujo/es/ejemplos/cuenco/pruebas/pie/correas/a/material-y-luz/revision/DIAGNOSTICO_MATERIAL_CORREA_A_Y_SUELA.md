@@ -41,3 +41,17 @@ La 869 atenuó dos tramos de la junta entre la plataforma y el canto. En recorte
 - [ ] **Prueba antirregresión.** Comparar original, 690 y nuevo sin marcas a escala de pie, y al 100 % en punta, centro y talón. La suela no debe parecer un ribete; los haces deben doblar o perderse en la junta; el cuero debe leerse como pieza cosida, no como una banda plástica. Registrar qué zonas se preservan, qué queda pendiente y qué hipótesis cambiar si no pasa. No subir notas por píxeles cambiados ni por número de variantes.
 
 La regla transferible vive en el bucle principal; el ejemplo y su evidencia permanecen aquí. Esta revisión aún no acredita una mejora visual integrada.
+
+## Plan y bitácora de calidad por acción
+
+La 874 es la primera evidencia para este registro, no una aprobación. Los criterios de abajo son verificables; no se atribuyen a la prueba tolerancias numéricas que no se fijaron antes. N1 = rasgo, N2 = unión, N3 = pieza completa, N4 = salida en la escena.
+
+| ID · acción del plan | Hecho en 874 | Medición frente al objetivo | Estado · próxima acción |
+|---|---|---|---|
+| P-01 · A + plantilla + canto: espesor sin ribete y cuero cosido | Se repintaron juntos cuero, giro, plantilla y haces. | N1: mediana Y de plantilla 178,27 y canto 161,56 frente a A 159,48; cumple la jerarquía local. N2–N3: luces discontinuas, pero la caña no abraza el labio y la costura no se lee. N4: no evaluado en la escena final. | [ ] En prueba · rehacer continuidad y atados. |
+| P-02 · A/B + empeine: extremo asentado sin halo | Se probó un remate más ancho y sombra sobre el plano receptor. | N1: extremo visible frente al control; N2: parece añadido en la unión; N3: no se lee el apoyo en el pie entero; N4: no evaluado. No se midió anchura de sombra. | [ ] En prueba · reconstruir el plano desde el nacimiento de B y volver a revisar ambos lados. |
+| P-03 · D + talón + suelo: apoyo natural | Se ensayó la vuelta de D y un contacto local; no se repintó el suelo. | N1: se distingue la vuelta; N2–N3: el remate no se integra con la plantilla; N4: pendiente, no se comprobó la sombra en la escena final. | [ ] En prueba · incluir el receptor, la sombra y el canto. |
+| P-04 · Dedos como grupo | Sin repintar. | N1–N4: no medidos en esta prueba. | [ ] Pendiente · comprobar forma, uñas, pliegues y contacto. |
+| P-05 · C + tobillo + amarre | Sin repintar; banda C protegida. | N1–N4: no medidos para ese objetivo; protección confirmada por máscaras. | [ ] Pendiente · cotejar solapes, grosor del lazo y sombra sobre la piel. |
+
+[Original, control y 874 en el cotejo](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/reconstruccion-integrada/imagenes/PIE_RECONSTRUCCION_INTEGRADA_COTEJO.jpg). El contraste local de P-01 no cierra el objetivo de material. La 690 sigue de control y el máster no se modifica.
