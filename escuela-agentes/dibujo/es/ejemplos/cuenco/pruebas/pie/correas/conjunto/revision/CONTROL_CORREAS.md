@@ -1,5 +1,7 @@
 # Sandalia · Control de todas las correas
 
+**15 dic., tanda 06:30 Madrid:** [Sepia localizado en el talón de D 856–860](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#sepia-localizado-en-el-talón-de-d-856860). 859 elimina el parche frío de la prueba anterior al limitar el repintado al rastro. El borde de cuero todavía parece una curva pegada encima de la plantilla, no un apoyo en el pie entero. Estudio sin integrar; 690, control general; máster intacto.
+
 **15 dic., tanda 06:00 Madrid:** [Reconstrucción del solape de D 851–855](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#reconstrucción-del-solape-de-d-851855). 854 corta la cola oscura que invadía la piel y prueba un nuevo asiento para D sobre la plantilla. El perfil nuevo no queda definido: la piel se enfría y aparece un parche que se ve en el pie entero. Estudio sin integrar; 690, control general; máster intacto.
 
 **15 dic., tanda 05:30 Madrid:** [Claros perdidos en A y apoyo de B 845–850](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#claros-perdidos-en-a-y-apoyo-de-b-845850). 849 corta el claro largo del empeine en tres tramos y oscurece el arranque de B bajo A. El recorte gana cambios de dirección, pero en el pie entero A sigue pulida y B conserva un apoyo demasiado regular. Estudio sin integrar; 690, control general; máster intacto.

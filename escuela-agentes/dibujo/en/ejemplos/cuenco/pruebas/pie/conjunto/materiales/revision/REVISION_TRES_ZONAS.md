@@ -913,3 +913,17 @@ Reproduce from the working directory with the 690 and 843 dependencies: `python 
 Rubric at `772c4bd820b3e5b1f523d8383f727565203f7ff4`: F1a 1.10 (landmarks), F2b 0.80 (apparent width), M2d 0.80 (overlap), P5a 0.40 (contact). Nominal weights, effective weights not calculated and no score increase. Do not penalise the same contact defect twice.
 
 Reproduce from the working directory with the 690 dependencies: `python /ruta/scripts/estudio_reconstruccion_solape_d.py /ruta/scripts/estudio_f1_f2_contactos.py /ruta/conjunto/materiales/scripts original.png`.
+
+## Local sepia at the heel of D 856–860
+
+**15 Dec., 06:30 Madrid session.** 859 avoids the cool patch of the previous trial by confining the repaint to the trace. The leather edge still looks like a curve laid over the footbed rather than a convincing contact at whole-foot size. Study only; 690 remains the overall control and the master is intact.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/solape-y-asiento/imagenes/PIE_TALON_D_SEPIA_COTEJO.jpg) · [Microcrops and red against 690](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/solape-y-asiento/imagenes/PIE_TALON_D_SEPIA_MICRORRECORTES.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/solape-y-asiento/scripts/estudio_solape_d_sepia.py)
+
+- [x] Compared the reference, 690, the 854 crop and five trials 856–860 at whole-foot size, 1:1 and enlarged. 50% overlay on 859. The new skin estimates luminance from two strips in 690 and uses a median RGB-minus-luminance chromatic offset of (+7.52, −1.48, −7.48), with no separate channel extrapolation or reference pixels.
+- [ ] 856 repaints the trace only; 857 adds D’s edge and 858 tests the receiving shadow without the edge. 859 combines them (1,041 pixels against 690: 667 inside the former D mask and 374 outside); 860 reduces intensity. The adjacent sepia is preserved, but the new curve still does not sit naturally at reduced size. The sole and A/B/C were not repainted.
+- [ ] Next: leave the heel aside after two overlap reconstructions. Review whether the cane rows in the toe and middle read as planes turning and meeting; start with edges and contact shadows before adding fiber. Keep the sole lighter than the leather.
+
+Rubric at `a5b06b8abb74cef40e3a8aef0b01cd3e685bca47`: C2a 0.40 (relative temperature), C5e 0.20 (sepia), L5c 0.59 (tonal edges), M2d 0.80 (overlap), P5a 0.40 (contact). Nominal weights, effective weights not calculated and no score increase. Do not penalise the same contact defect twice.
+
+Reproduce from the working directory with the 690 dependencies: `python /ruta/scripts/estudio_solape_d_sepia.py /ruta/scripts/estudio_f1_f2_contactos.py /ruta/conjunto/materiales/scripts original.png`.

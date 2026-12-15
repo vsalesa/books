@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 15 dic., tanda 06:00 Madrid · Reconstrucción del solape de D 851–855 · 165 cotejos desde la lámina 690; sin nuevo envío.
+**Último cotejo para el SVG:** 15 dic., tanda 06:30 Madrid · Sepia localizado en el talón de D 856–860 · 170 cotejos desde la lámina 690; sin nuevo envío.
+
+### Sepia localizado en el talón de D 856–860
+
+859 elimina el parche frío de la prueba anterior al limitar el repintado al rastro. El borde de cuero todavía parece una curva pegada encima de la plantilla, no un apoyo en el pie entero. Estudio sin integrar; 690, control general; máster intacto.
+
+[Cotejo](../../../common/ejemplos/cuenco/pruebas/pie/correas/d/solape-y-asiento/imagenes/PIE_TALON_D_SEPIA_COTEJO.jpg) · [Microrrecortes y rojo frente a 690](../../../common/ejemplos/cuenco/pruebas/pie/correas/d/solape-y-asiento/imagenes/PIE_TALON_D_SEPIA_MICRORRECORTES.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/d/solape-y-asiento/scripts/estudio_solape_d_sepia.py) · [Ficha de revisión](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#sepia-localizado-en-el-talón-de-d-856860)
 
 ### Reconstrucción del solape de D 851–855
 

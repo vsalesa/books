@@ -913,3 +913,17 @@ Regeneración desde el directorio de trabajo, con las dependencias de 690 y 843:
 Rúbrica en `772c4bd820b3e5b1f523d8383f727565203f7ff4`: F1a 1,10 (anclas), F2b 0,80 (ancho aparente), M2d 0,80 (solape), P5a 0,40 (contacto). Pesos nominales, efectivos no calculados, sin subida de nota. Un fallo de contacto no se penaliza dos veces.
 
 Regeneración desde el directorio de trabajo, con las dependencias de 690: `python /ruta/scripts/estudio_reconstruccion_solape_d.py /ruta/scripts/estudio_f1_f2_contactos.py /ruta/conjunto/materiales/scripts original.png`.
+
+## Sepia localizado en el talón de D 856–860
+
+**15 dic., tanda 06:30 Madrid.** 859 elimina el parche frío de la prueba anterior al limitar el repintado al rastro. El borde de cuero todavía parece una curva pegada encima de la plantilla, no un apoyo en el pie entero. Estudio sin integrar; 690, control general; máster intacto.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/solape-y-asiento/imagenes/PIE_TALON_D_SEPIA_COTEJO.jpg) · [Microrrecortes y rojo frente a 690](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/solape-y-asiento/imagenes/PIE_TALON_D_SEPIA_MICRORRECORTES.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/solape-y-asiento/scripts/estudio_solape_d_sepia.py)
+
+- [x] Cotejados original, 690, el recorte de 854 y cinco pruebas de 856–860 al tamaño del pie, 1:1 y ampliadas. Superposición de 859 al 50 %. La piel de las pruebas nuevas parte de dos muestras de luminosidad en 690, con cromaticidad RGB menos luminosidad de (+7,52; −1,48; −7,48), sin extrapolar canales por separado ni copiar el original.
+- [ ] 856 solo repinta el rastro; 857 añade la arista de D y 858 prueba la sombra receptora sin la arista. 859 combina (1.041 px frente a 690: 667 dentro de la máscara antigua de D y 374 fuera); 860 baja intensidad. Se conserva el sepia adyacente, pero la curva nueva no se apoya al reducirla. No se repintó la suela ni A/B/C.
+- [ ] Siguiente: aparcar el talón tras dos reconstrucciones del solape. Revisar en la punta y el centro si las hileras de caña se leen como planos que giran y se montan unos sobre otros, empezando por sus bordes y sombras de contacto antes de diseñar fibra. Conservar la suela más clara que el cuero.
+
+Rúbrica en `a5b06b8abb74cef40e3a8aef0b01cd3e685bca47`: C2a 0,40 (temperatura relativa), C5e 0,20 (sepia), L5c 0,59 (bordes tonales), M2d 0,80 (solape), P5a 0,40 (contacto). Pesos nominales, efectivos no calculados, sin subida de nota. Un fallo de contacto no se penaliza dos veces.
+
+Regeneración desde el directorio de trabajo, con las dependencias de 690: `python /ruta/scripts/estudio_solape_d_sepia.py /ruta/scripts/estudio_f1_f2_contactos.py /ruta/conjunto/materiales/scripts original.png`.
