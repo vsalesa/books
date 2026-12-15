@@ -43,3 +43,15 @@ Superpuse el original registrado encima de la 986 al 50 %. Las columnas limpias 
 - [ ] (corrección) **D5** Limpiar el borrón gris junto al Aquiles, entre el cordón que cuelga y el borde interior alto de D. Conservar la sombra corta del cuero y no mover el borde.
 
 En A/F1, el contacto no da dos bordes homólogos. En B, la lectura del borde inferior cercano puede incluir sombra de contacto. En D, el contorno central no basta para decidir dónde enlaza arriba. Comprobar estas tres zonas antes de pintar; agrupar las correcciones compatibles en una sola salida y revisar el mismo resultado por zonas y a tamaño de pie entero.
+
+## Lecturas de uniones · 22:00 Madrid
+
+[Lámina de sondas](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/imagenes/SONDAS_UNIONES_987.jpg) · [CSV](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/datos/sondas_uniones_987.csv) · [Script reproducible](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/scripts/sondas_uniones_987.py). 25 cortes, perfil medio de tres líneas a dos escalas (σ 1 y 1,5 px), sobre original registrado y 987 limpios; la superposición se usa solo para comprobar la localización. El CSV conserva hasta tres picos por perfil y signo. Son transiciones de tono, no medidas de ancho, ni anclas automáticamente aprobadas.
+
+- **B1 (P3c · 0,50):** dos subidas de luz compiten al salir de A; no se puede seguir el mismo canto en ambas imágenes. Buscar la unión en T de A, B y piel.
+- **B3 (F1b · 1,10):** el aumento de luz en 987 es continuo; en el original se mezcla con sombra y relieve del canto. No trasladar la curva usando ese máximo.
+- **B4 (P5a · 0,40):** entre x=1183 y 1189 el pico claro exterior casi coincide; otro pico más arriba sigue dentro del apoyo. No usar la franja clara de la suela como extremo de B.
+- **D1 (P3c · 0,50):** el pico junto al fondo no identifica por sí solo dónde se separa el cabo. No hay un punto de unión homologado.
+- **D3 (F1b · 1,10):** la transición oscura interior está a ±1 px en y=295/298 y unos 5 px hacia dentro en y=304 de 987, a las dos escalas. Conservar el tramo central como control y confirmar visualmente qué parte del desplazamiento es del cuero y qué parte es sombra antes de corregir el giro.
+
+Pesos nominales de la [rúbrica](../../../../../../../skills/copiar-por-observacion/RUBRICA_CORRESPONDENCIA_VISUAL.md); diagnóstico asistido, sin puntuación efectiva asignada ni cambios en el dibujo. Las 18 casillas siguen abiertas.

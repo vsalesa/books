@@ -43,3 +43,15 @@ I overlaid the registered original on study 986 at 50%. The clean columns help d
 - [ ] (correction) **D5** Remove the gray smear by the Achilles tendon, between the hanging lace and the upper inner edge of D. Preserve the leather’s short contact shadow without moving the edge.
 
 At A/F1 the contact does not yield two homologous edges. The near lower edge of B may include contact shadow. D’s central contour does not establish where it joins above. Check these three areas before painting; batch compatible corrections in one output and review the same result by zone and at whole-foot scale.
+
+## Junction readings · 22:00 Madrid
+
+[Scan plate](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/imagenes/SONDAS_UNIONES_987.jpg) · [CSV](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/datos/sondas_uniones_987.csv) · [Reproducible script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/scripts/sondas_uniones_987.py). 25 scans, each averaged over three lines and read at two scales (σ 1 and 1.5 px), on the clean registered original and 987; the overlay only checks location. The CSV keeps up to three peaks with signs per profile. They are tonal transitions, not width measurements or automatically accepted anchors.
+
+- **B1 (P3c · 0.50):** two rises in brightness compete where B emerges from A; the same edge cannot be consistently tracked in both images. Look for the T-junction of A, B and skin.
+- **B3 (F1b · 1.10):** the rise in brightness is continuous in 987; in the original it is mixed with edge relief and shadow. Do not shift the curve using that maximum.
+- **B4 (P5a · 0.40):** between x=1183 and 1189 the outer bright peak nearly agrees; another peak higher up remains inside the contact area. Do not use the pale rim of the sole as B’s endpoint.
+- **D1 (P3c · 0.50):** the peak along the background does not itself locate where the loose end separates. There is no matched junction point.
+- **D3 (F1b · 1.10):** the inner dark transition agrees within ±1 px at y=295/298 and is about 5 px farther inward in 987 at y=304, at both scales. Keep the central segment as a control and visually confirm which part of the displacement is leather and which is shadow before correcting the turn.
+
+Nominal weights from the [rubric](../../../../../../../skills/copiar-por-observacion/RUBRICA_CORRESPONDENCIA_VISUAL.md); assisted diagnosis, no effective scores assigned and no drawing changes. All 18 boxes remain open.
