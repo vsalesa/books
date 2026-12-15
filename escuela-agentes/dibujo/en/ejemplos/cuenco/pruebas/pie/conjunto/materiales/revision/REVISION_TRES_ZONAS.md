@@ -869,3 +869,18 @@ Reproduce from the working directory with the 690 and 813 dependencies: `python 
 Rubric at `594d0edbb8bf37a9b066ba63d7e572681a671133`: P5a/b/c/d 0.40 each (anchor, initial width, minimum and lateral falloff); L3e 0.55 and L3g 0.40 (penumbra and continuity). Nominal weights, effective weights not calculated; do not penalise the same joint again under light and support. No score increase.
 
 Reproduce from the working directory with the 832 dependencies: `python /ruta/scripts/estudio_huecos_apoyo_f1_f3.py /ruta/conjunto/materiales/scripts original.png`.
+
+## A channels and B seat 839–844
+
+**15 Dec., 05:00 Madrid session.** 843 deepens the underside of A’s arch and separates B’s dark seat. The light edge over the instep still looks like a long stripe, and B does not read as stitched leather in the whole foot. Study only; 690 remains the overall control and the master is intact.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/cantos-y-asiento/imagenes/PIE_CANALES_AB_COTEJO.jpg) · [Microcrops and red against 690](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/cantos-y-asiento/imagenes/PIE_CANALES_AB_MICRORRECORTES.png) · [Study 843](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/cantos-y-asiento/imagenes/PIE_CANALES_AB_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/cantos-y-asiento/scripts/estudio_canales_ab.py)
+
+- [x] Compared the reference, 690, the prior 755 panel, all six studies and the 50% overlay. In the reference, the dark face under the arch touches skin and disappears beneath A; the copy separates the turn from B’s seat with a lighter gap. No attempt was made to fix that overlap difference by painting over skin.
+- [ ] 839 tests the turn under A’s arch; 840, both instep edges; 841, A’s face; 842, the seat under B. 843 combines the four layers (8,707 pixels against 690, 6,810 in A and 1,897 in B); 844 reduces the edges. 843’s dark arch reads, but the long light on A still looks like trim and B’s seat does not follow the path in the reference.
+- [x] No changes outside the A/B masks. 843 medians: A 160.20, B 163.20; the unchanged 690 footbed and sidewall (171.2 and 181.8) are both lighter.
+- [ ] Next: compare where A’s edge stops showing across the instep. Try a truly broken highlight that disappears and returns at a different width and direction, not another gradient in the same position. Stitching on each edge and B’s overlap remain open. Leave C, D and the sole untouched in that test.
+
+Rubric at `8823db6e59217e39291aa9fd451503cb211aa5fb`: L2d 0.67 (turn), L5c 0.59 (tonal edges), M2d 0.80 (overlap), M3b 0.80 (highlight width). Nominal weights; effective weights not calculated and scores unchanged. FTS5 pinned to the starting commit; the evidence budget omitted the other straps’ record, which was read directly.
+
+Reproduce from the working directory with the 690 dependencies: `python /ruta/scripts/estudio_canales_ab.py /ruta/scripts/estudio_f1_f2_contactos.py /ruta/conjunto/materiales/scripts original.png`.

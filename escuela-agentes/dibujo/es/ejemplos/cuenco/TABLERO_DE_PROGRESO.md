@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 15 dic., tanda 04:30 Madrid · Huecos de apoyo de F1 a F3 834–838 · 148 cotejos desde la lámina 690; sin nuevo envío.
+**Último cotejo para el SVG:** 15 dic., tanda 05:00 Madrid · Canales de A y asiento de B 839–844 · 154 cotejos desde la lámina 690; sin nuevo envío.
+
+### Canales de A y asiento de B 839–844
+
+843 da profundidad al arco interior de A y separa el asiento oscuro de B. El borde claro del empeine todavía parece una raya larga y B no se lee como cuero cosido en el pie entero. Estudio sin integrar; 690, control general; máster intacto.
+
+[Cotejo](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/cantos-y-asiento/imagenes/PIE_CANALES_AB_COTEJO.jpg) · [Microrrecortes y rojo frente a 690](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/cantos-y-asiento/imagenes/PIE_CANALES_AB_MICRORRECORTES.png) · [Estudio 843](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/cantos-y-asiento/imagenes/PIE_CANALES_AB_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/cantos-y-asiento/scripts/estudio_canales_ab.py) · [Ficha de revisión](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#canales-de-a-y-asiento-de-b-839844)
 
 ### Huecos de apoyo de F1 a F3 834–838
 

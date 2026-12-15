@@ -1,5 +1,7 @@
 # Sandal · Checklist for all straps
 
+**15 Dec., 05:00 Madrid session:** [A channels and B seat 839–844](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#a-channels-and-b-seat-839844). 843 deepens the underside of A’s arch and separates B’s dark seat. The light edge over the instep still looks like a long stripe, and B does not read as stitched leather in the whole foot. Study only; 690 remains the overall control and the master is intact.
+
 **15 Dec., 03:30 Madrid session:** [Heel overlap and thickness 825–828](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#heel-overlap-and-thickness-825828). Six cross-sections show that the reference sidewall is wider and D reaches its seat on a different path. 827 adjusts the painted seat without changing its geometry, but does not resolve the overlap. Study only; 690 remains the overall control and the master is intact.
 
 **15 Dec., 03:00 Madrid session:** [Heel seam transitions 820–824](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#heel-seam-transitions-820824). 823 breaks the heel line in two spots, but the soft gaps isolate the dark segments, which still look like trim. The seat of D still does not match the path in the reference. 690 remains the control; the master is intact.

@@ -1,5 +1,7 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**15 dic., tanda 05:00 Madrid:** [Canales de A y asiento de B 839–844](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#canales-de-a-y-asiento-de-b-839844). 843 da profundidad al arco interior de A y separa el asiento oscuro de B. El borde claro del empeine todavía parece una raya larga y B no se lee como cuero cosido en el pie entero. Estudio sin integrar; 690, control general; máster intacto.
+
 **15 dic., tanda 04:30 Madrid:** [Huecos de apoyo de F1 a F3 834–838](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#huecos-de-apoyo-de-f1-a-f3-834838). 837 conecta las sombras entre los dedos con la plantilla en dos huecos, sin oscurecer toda la base. Se leen mejor los dos apoyos al ampliar, pero no queda resuelto el volumen en el pie entero. Estudio sin integrar; 690, control general; máster intacto.
 
 **15 dic., tanda 04:00 Madrid:** [Arcos pintados de F1 y F2 829–833](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#arcos-pintados-de-f1-y-f2-829833). 832 vuelve a pintar piel y plantilla por separado, sin deformar 690, y acerca el perfil distal de F1 en ampliación. La unión central sigue demasiado clara y el cambio no basta en el pie entero. Estudio sin integrar; 690, control general; máster intacto.

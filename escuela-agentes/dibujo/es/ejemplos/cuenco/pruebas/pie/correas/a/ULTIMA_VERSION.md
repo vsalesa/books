@@ -1,10 +1,10 @@
 # Correa A · Última versión de estudio
 
-**14 dic., tanda 20:30 Madrid.** La 755 interrumpe el brillo de A con una zona mate ancha y una cuña oscura baja; en B ensaya una sombra corta bajo el solape. En el pie entero aún se leen como cintas lisas, no como cuero cosido. 755 queda de estudio; 690, control general. Suela, C/D, calificaciones y máster intactos. Siguiente: cotejar el borde de retorno de B y dónde se pierde su cara detrás de A; la oclusión dibujada puede dejar marca sin explicar el volumen. Si no mejora, rotar a la separación de plataforma y caña en el talón.
+**15 dic., tanda 05:00 Madrid.** 843 da profundidad al arco interior de A y separa el asiento oscuro de B. El borde claro del empeine todavía parece una raya larga y B no se lee como cuero cosido en el pie entero. Estudio sin integrar; 690, control general; máster intacto.
 
-![Masas asimétricas y sombra de giro en A y B 751–756](../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_MASAS_AB_COTEJO.jpg)
+![Canales de A y asiento de B 839–844](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/cantos-y-asiento/imagenes/PIE_CANALES_AB_ESTUDIO.png)
 
-[Cotejo](../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_MASAS_AB_COTEJO.jpg) · [Microrrecortes](../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_MASAS_AB_MICRORRECORTES.png) · [Rojo frente a 749](../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_SANDALIA_MASAS_AB_CAMBIOS.png) · [Script](../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_sandalia_masas_ab.py) · [Revisión con estados](../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#masas-asimétricas-y-sombra-de-giro-en-a-y-b-751756).
+[Cotejo](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/cantos-y-asiento/imagenes/PIE_CANALES_AB_COTEJO.jpg) · [Microrrecortes y rojo frente a 690](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/cantos-y-asiento/imagenes/PIE_CANALES_AB_MICRORRECORTES.png) · [Estudio 843](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/cantos-y-asiento/imagenes/PIE_CANALES_AB_ESTUDIO.png) · [Script](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/cantos-y-asiento/scripts/estudio_canales_ab.py) · [Ficha de revisión](../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#canales-de-a-y-asiento-de-b-839844).
 
 **Base que conservo: 452**. Es la base de trabajo, no el acabado. La cobertura del empeine sigue fija. **1 de 7 comprobaciones verificadas**; no se ha modificado el máster.
 

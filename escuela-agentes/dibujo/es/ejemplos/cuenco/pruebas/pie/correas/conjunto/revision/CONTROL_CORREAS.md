@@ -1,5 +1,7 @@
 # Sandalia · Control de todas las correas
 
+**15 dic., tanda 05:00 Madrid:** [Canales de A y asiento de B 839–844](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#canales-de-a-y-asiento-de-b-839844). 843 da profundidad al arco interior de A y separa el asiento oscuro de B. El borde claro del empeine todavía parece una raya larga y B no se lee como cuero cosido en el pie entero. Estudio sin integrar; 690, control general; máster intacto.
+
 **15 dic., tanda 03:30 Madrid:** [Solape y espesor del talón 825–828](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#solape-y-espesor-del-talón-825828). Los seis cortes muestran que el canto del original es más ancho y que D entra en el apoyo por otro recorrido. 827 ajusta el asiento pintado sin cambiar su geometría, pero no resuelve el solape. Estudio solamente; 690, control general; máster intacto.
 
 **15 dic., tanda 03:00 Madrid:** [Pasos de la junta del talón 820–824](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#pasos-de-la-junta-del-talón-820824). 823 corta la línea del talón en dos puntos, pero los cortes suaves aíslan los segmentos oscuros y todavía parecen un ribete. El asiento de D tampoco gana el recorrido de la referencia. 690 sigue de control; máster intacto.

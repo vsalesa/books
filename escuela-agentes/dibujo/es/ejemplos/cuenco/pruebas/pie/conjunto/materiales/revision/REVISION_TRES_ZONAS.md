@@ -869,3 +869,18 @@ Regeneración desde el directorio de trabajo, con las dependencias de 690 y 813:
 Rúbrica en `594d0edbb8bf37a9b066ba63d7e572681a671133`: P5a/b/c/d 0,40 cada uno (anclaje, ancho inicial, mínimo y pérdida lateral); L3e 0,55 y L3g 0,40 (penumbra y continuidad). Pesos nominales, efectivos no calculados; no volver a penalizar la misma unión en luz y apoyo. Sin subida de nota.
 
 Regeneración desde el directorio de trabajo, con las dependencias de 832: `python /ruta/scripts/estudio_huecos_apoyo_f1_f3.py /ruta/conjunto/materiales/scripts original.png`.
+
+## Canales de A y asiento de B 839–844
+
+**15 dic., tanda 05:00 Madrid.** 843 da profundidad al arco interior de A y separa el asiento oscuro de B. El borde claro del empeine todavía parece una raya larga y B no se lee como cuero cosido en el pie entero. Estudio sin integrar; 690, control general; máster intacto.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/cantos-y-asiento/imagenes/PIE_CANALES_AB_COTEJO.jpg) · [Microrrecortes y rojo frente a 690](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/cantos-y-asiento/imagenes/PIE_CANALES_AB_MICRORRECORTES.png) · [Estudio 843](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/cantos-y-asiento/imagenes/PIE_CANALES_AB_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/cantos-y-asiento/scripts/estudio_canales_ab.py)
+
+- [x] Cotejados original, 690, la lámina previa de 755, las seis pruebas y la superposición al 50 %. En el original el oscuro del arco se apoya contra la piel y se pierde bajo A; la copia separa el giro del asiento de B mediante un hueco más claro. No se corrigió esa diferencia de solape con pintura sobre la piel.
+- [ ] 839 prueba el giro bajo el arco de A; 840, los dos cantos del empeine; 841, la cara de A; 842, el apoyo bajo B. 843 reúne las cuatro capas (8.707 px frente a 690, 6.810 en A, 1.897 en B); 844 reduce los bordes. El arco oscuro de 843 se lee, pero el largo claro de A sigue pareciendo un ribete, y el apoyo de B no sigue la misma trayectoria que en la referencia.
+- [x] No hay cambios fuera de las máscaras de A/B. Medianas de 843: A 160,20, B 163,20; se conservan plataforma y canto de 690 (171,2 y 181,8), ambos más claros.
+- [ ] Siguiente: cotejar el tramo donde el canto de A deja de ser visible al cruzar el empeine. Ensayar un claro realmente discontinuo, con desaparición y reaparición de ancho y eje distintos, no otro gradiente en el mismo sitio. El cosido de cada borde y el solape de B siguen abiertos. No cambiar C, D ni suela en esa prueba.
+
+Rúbrica en `8823db6e59217e39291aa9fd451503cb211aa5fb`: L2d 0,67 (giro), L5c 0,59 (bordes tonales), M2d 0,80 (solape), M3b 0,80 (ancho del claro). Son pesos nominales; no se calcularon efectivos ni se cambian notas. FTS5 anclado al commit inicial; el paquete dejó fuera el control de otras piezas por presupuesto y se leyó su ficha directamente.
+
+Regeneración desde el directorio de trabajo, con las dependencias de 690: `python /ruta/scripts/estudio_canales_ab.py /ruta/scripts/estudio_f1_f2_contactos.py /ruta/conjunto/materiales/scripts original.png`.

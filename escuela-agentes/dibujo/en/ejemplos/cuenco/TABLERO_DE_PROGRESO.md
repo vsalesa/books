@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 15 Dec., 04:30 Madrid session · Contact wedges from F1 to F3 834–838 · 148 comparisons since image 690; no new image sent.
+**Latest comparison for the SVG:** 15 Dec., 05:00 Madrid session · A channels and B seat 839–844 · 154 comparisons since image 690; no new image sent.
+
+### A channels and B seat 839–844
+
+843 deepens the underside of A’s arch and separates B’s dark seat. The light edge over the instep still looks like a long stripe, and B does not read as stitched leather in the whole foot. Study only; 690 remains the overall control and the master is intact.
+
+[Comparison](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/cantos-y-asiento/imagenes/PIE_CANALES_AB_COTEJO.jpg) · [Microcrops and red against 690](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/cantos-y-asiento/imagenes/PIE_CANALES_AB_MICRORRECORTES.png) · [Study 843](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/cantos-y-asiento/imagenes/PIE_CANALES_AB_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/cantos-y-asiento/scripts/estudio_canales_ab.py) · [Review record](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#a-channels-and-b-seat-839844)
 
 ### Contact wedges from F1 to F3 834–838
 

@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**15 Dec., 05:00 Madrid session:** [A channels and B seat 839–844](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#a-channels-and-b-seat-839844). 843 deepens the underside of A’s arch and separates B’s dark seat. The light edge over the instep still looks like a long stripe, and B does not read as stitched leather in the whole foot. Study only; 690 remains the overall control and the master is intact.
+
 **15 Dec., 04:30 Madrid session:** [Contact wedges from F1 to F3 834–838](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#contact-wedges-from-f1-to-f3-834838). 837 connects the shadows between the toes to the footbed at two gaps without darkening the whole base. Both contacts read better in close-up, but volume is still unresolved at whole-foot size. Study only; 690 remains the overall control and the master is intact.
 
 **15 Dec., 04:00 Madrid session:** [Painted arcs for F1 and F2 829–833](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#painted-arcs-for-f1-and-f2-829833). 832 repaints skin and footbed separately without warping 690 and brings the F1 distal profile closer in close-up. The central joint is still too light and the change does not hold up at whole-foot size. Study only; 690 remains the overall control and the master is intact.
