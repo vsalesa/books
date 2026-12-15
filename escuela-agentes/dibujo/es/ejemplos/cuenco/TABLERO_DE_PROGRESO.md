@@ -33,7 +33,16 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 15 dic., 20:30 Madrid · Piel de F1 junto a A 986 · 33 cotejos desde la lámina 953.
+**Último cotejo para el SVG:** 15 dic., 21:30 Madrid · Curva alta de B y borrón del Aquiles 987 · 34 cotejos desde la lámina 953.
+
+### Curva alta de B y borrón del Aquiles 987
+
+- (corrección) **B2:** se suaviza el quiebro local del borde superior sin tocar el borde opuesto ni la diagonal; el arco completo aún no está resuelto.
+- (corrección) **D5:** se elimina la raya oscura más separada de D; queda un resto difuso junto al cuero. La sombra de contacto no se repinta.
+
+**Estado:** 272 píxeles cambian respecto a 982 en una sola salida, 144 en B2 y 128 en D5. Ambos avances son parciales; no hay integración ni nueva nota. 982 base, 452 máster intacto, diagonal sin tocar. N1/N2 parciales, N3 no aceptado, N4 sin medir.
+
+[Pie entero/rojo](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/imagenes/PIE_CURVAS_B2_D5_PIE.jpg) · [B2](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/imagenes/PIE_CURVAS_B2_D5_B2.jpg) · [D5](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/imagenes/PIE_CURVAS_B2_D5_D5.jpg) · [Lecturas](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/datos/medida_987.csv) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/scripts/lote_curvas_987.py)
 
 ### Piel de F1 junto a A 986
 

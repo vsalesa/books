@@ -1,6 +1,6 @@
 # Comparativa actual del dibujo
 
-**Estudio 986 · rojo frente a 982.** Menos arrastre en la piel junto a A; la junta inferior sigue sin resolverse. No adoptado, 982 sigue de base y el máster no se ha modificado.
+**Estudio 987 · rojo frente a 982.** Dos cambios parciales: curva superior de B (B2) y borrón junto al Aquiles (D5). La base sigue siendo 982 y el máster no se ha modificado.
 
 ## Qué correa es cada una
 
@@ -14,9 +14,9 @@
 
 **Mapa de cambios pendientes:** [A1–D5, uno por uno](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/imagenes/MAPA_CORRECCIONES_CURVATURA_986.jpg). El borrón junto al Aquiles es **D5**, en rosa.
 
-[![Comparativa actual del dibujo](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/imagenes/PIE_A_REVERSION_PIEL_F1_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/imagenes/PIE_A_REVERSION_PIEL_F1_PIE.jpg)
+[![Comparativa actual del dibujo](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/imagenes/PIE_CURVAS_B2_D5_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/imagenes/PIE_CURVAS_B2_D5_PIE.jpg)
 
-**Detalles:** [Pie entero/rojo](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/imagenes/PIE_A_REVERSION_PIEL_F1_PIE.jpg) · [Detalle A/F1](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/imagenes/PIE_A_REVERSION_PIEL_F1_A.jpg) · [Lecturas](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/datos/medida_986.csv) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/scripts/recuperar_piel_a_f1.py)
+**Detalles:** [Pie entero/rojo](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/imagenes/PIE_CURVAS_B2_D5_PIE.jpg) · [B2](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/imagenes/PIE_CURVAS_B2_D5_B2.jpg) · [D5](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/imagenes/PIE_CURVAS_B2_D5_D5.jpg) · [Lecturas](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/datos/medida_987.csv) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/scripts/lote_curvas_987.py)
 
 [Cómo se han medido los bordes](pruebas/pie/correas/conjunto/anchos-registrados/revision/MEDICION_COMPROBABLE.md) · [Historial](TABLERO_DE_PROGRESO.md)
 

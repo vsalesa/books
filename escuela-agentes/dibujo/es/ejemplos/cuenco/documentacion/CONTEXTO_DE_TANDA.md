@@ -1,5 +1,7 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**15 dic., 21:30 Madrid · Curva alta de B y borrón del Aquiles 987 · 34 cotejos desde la lámina 953.** **Estado:** 272 píxeles cambian respecto a 982 en una sola salida, 144 en B2 y 128 en D5. Ambos avances son parciales; no hay integración ni nueva nota. 982 base, 452 máster intacto, diagonal sin tocar. N1/N2 parciales, N3 no aceptado, N4 sin medir. **Siguiente:** no repetir el ajuste local de B2 ni limpiar D5 con otro aclarado. Buscar las entradas y apoyos medibles de B1/B4 y anclar D1/D3 al cuero visible antes de separar el resto de D5.
+
 **15 dic., 21:12 Madrid · D5 y mapa numerado.** Víctor señaló un borrón cerca del Aquiles en D. En 986 queda entre el cabo que cuelga y el borde interior superior de D; el original delimita ahí una sombra corta pegada al cuero, no una mancha difusa en la piel. D5 se añade como corrección independiente de D3. Mapa A1–D5 y lista de 18 pendientes en la comparativa fija. No se repintó.
 
 **15 dic., 21:00 Madrid · Curvatura antes de trama e hilos.** Víctor pidió superponer el original y una lista larga: comparación al 50 % por correa y pie entero, 17 correcciones pendientes. Primero forma, luego puntadas cruzadas, hilos y textura. No acortar la diagonal ni cambiar el ancho por defecto. 986 sigue de estudio; no hay pintura nueva.

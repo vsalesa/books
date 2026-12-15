@@ -1,6 +1,6 @@
 # Current drawing comparison
 
-**Study 986 · red vs 982.** Less smearing on the skin next to A; the lower join is unresolved. Not adopted, 982 remains the baseline and the master is unchanged.
+**Study 987 · red vs 982.** Two partial changes: B’s upper curve (B2) and the smear by the Achilles tendon (D5). 982 remains the baseline and the master is unchanged.
 
 ## Which strap is which
 
@@ -14,9 +14,9 @@
 
 **Map of pending corrections:** [A1–D5, one by one](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/imagenes/MAPA_CORRECCIONES_CURVATURA_986.jpg). The smear by the Achilles tendon is **D5**, in pink.
 
-[![Current drawing comparison](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/imagenes/PIE_A_REVERSION_PIEL_F1_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/imagenes/PIE_A_REVERSION_PIEL_F1_PIE.jpg)
+[![Current drawing comparison](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/imagenes/PIE_CURVAS_B2_D5_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/imagenes/PIE_CURVAS_B2_D5_PIE.jpg)
 
-**Details:** [Whole foot/red](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/imagenes/PIE_A_REVERSION_PIEL_F1_PIE.jpg) · [A/F1 detail](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/imagenes/PIE_A_REVERSION_PIEL_F1_A.jpg) · [Readings](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/datos/medida_986.csv) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/scripts/recuperar_piel_a_f1.py)
+**Details:** [Whole foot/red](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/imagenes/PIE_CURVAS_B2_D5_PIE.jpg) · [B2](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/imagenes/PIE_CURVAS_B2_D5_B2.jpg) · [D5](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/imagenes/PIE_CURVAS_B2_D5_D5.jpg) · [Readings](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/datos/medida_987.csv) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/scripts/lote_curvas_987.py)
 
 [How the edges were measured](pruebas/pie/correas/conjunto/anchos-registrados/revision/MEDICION_COMPROBABLE.md) · [History](TABLERO_DE_PROGRESO.md)
 

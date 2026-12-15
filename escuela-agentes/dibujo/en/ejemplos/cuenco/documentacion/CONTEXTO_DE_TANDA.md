@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**15 Dec., 21:30 Madrid · B upper curve and Achilles smear 987 · 34 comparisons since study 953.** **Status:** 272 pixels change from 982 in one output, 144 in B2 and 128 in D5. Both are partial gains; no integration or new score. 982 remains the baseline, master 452 unchanged, diagonal untouched. N1/N2 partial, N3 not accepted, N4 not measured. **Next:** do not repeat the local B2 adjustment or brighten D5 again. Look for measurable joins and support for B1/B4 and anchor D1/D3 to visible leather before separating the remainder of D5.
+
 **15 Dec., 21:12 Madrid · D5 and numbered map.** Víctor pointed out a smear by the Achilles tendon in D. In 986 it sits between the hanging lace and D’s upper inner edge; in the original a short shadow stays against the leather instead of spreading as a blurry patch over the skin. D5 is independent of D3. Map A1–D5 and 18 pending corrections in the fixed comparison. No repainting.
 
 **15 Dec., 21:00 Madrid · Curvature before texture and threads.** Víctor asked for the original overlaid and a long list: 50% comparison for each strap and the whole foot, with 17 pending corrections. Shape first, then crossed stitches, threads and texture. Do not shorten the diagonal or change width by default. 986 remains a study; no new painting.

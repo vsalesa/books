@@ -33,7 +33,16 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 15 Dec., 20:30 Madrid · F1 skin next to A 986 · 33 comparisons since study 953.
+**Latest comparison for the SVG:** 15 Dec., 21:30 Madrid · B upper curve and Achilles smear 987 · 34 comparisons since study 953.
+
+### B upper curve and Achilles smear 987
+
+- (correction) **B2:** the local kink on the upper edge is softened without touching the opposite edge or diagonal; the whole arc is not resolved.
+- (correction) **D5:** the darkest detached streak is removed; a diffuse trace remains next to the leather. The contact shadow is not repainted.
+
+**Status:** 272 pixels change from 982 in one output, 144 in B2 and 128 in D5. Both are partial gains; no integration or new score. 982 remains the baseline, master 452 unchanged, diagonal untouched. N1/N2 partial, N3 not accepted, N4 not measured.
+
+[Whole foot/red](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/imagenes/PIE_CURVAS_B2_D5_PIE.jpg) · [B2](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/imagenes/PIE_CURVAS_B2_D5_B2.jpg) · [D5](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/imagenes/PIE_CURVAS_B2_D5_D5.jpg) · [Readings](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/datos/medida_987.csv) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/scripts/lote_curvas_987.py)
 
 ### F1 skin next to A 986
 

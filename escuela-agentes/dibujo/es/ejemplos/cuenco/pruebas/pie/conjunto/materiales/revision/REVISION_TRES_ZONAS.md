@@ -1562,3 +1562,20 @@ La máscara se limita a una franja vertical de 34 píxeles del plano receptor; s
 ```sh
 python common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/scripts/recuperar_piel_a_f1.py common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_CATORCE_ENCAJES_ESTUDIO.png common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_ESTUDIO.png common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_SEPARADOS_ESTUDIO.png /path/original.png /path/output
 ```
+
+## Curva alta de B y borrón del Aquiles 987
+
+- (corrección) **B2:** se suaviza el quiebro local del borde superior sin tocar el borde opuesto ni la diagonal; el arco completo aún no está resuelto.
+- (corrección) **D5:** se elimina la raya oscura más separada de D; queda un resto difuso junto al cuero. La sombra de contacto no se repinta.
+
+**Estado:** 272 píxeles cambian respecto a 982 en una sola salida, 144 en B2 y 128 en D5. Ambos avances son parciales; no hay integración ni nueva nota. 982 base, 452 máster intacto, diagonal sin tocar. N1/N2 parciales, N3 no aceptado, N4 sin medir.
+
+B2: 11 cortes homologados. En la estación 32, error de borde superior 2,47 → 0,13 px; en los extremos 22 y 42 no cambia. Sin medir ancho donde falta una pareja. D5: en x1263, y273/276/279, Y′ 108/122/110 → 187/191/190; original 213/204/218. Los controles de piel vecina x1254 y contacto x1270 a y276 quedan intactos. Se reconstruye la piel desde piel adyacente del estudio, no con píxeles del original. F1b (1,10) y F2b (0,80), pesos nominales v2 para perfil y proporción; sin peso efectivo ni nota nueva, sin penalizar el gris dos veces.
+
+**Siguiente:** no repetir el ajuste local de B2 ni limpiar D5 con otro aclarado. Buscar las entradas y apoyos medibles de B1/B4 y anclar D1/D3 al cuero visible antes de separar el resto de D5.
+
+[Pie entero/rojo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/imagenes/PIE_CURVAS_B2_D5_PIE.jpg) · [B2](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/imagenes/PIE_CURVAS_B2_D5_B2.jpg) · [D5](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/imagenes/PIE_CURVAS_B2_D5_D5.jpg) · [Lecturas](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/datos/medida_987.csv) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/scripts/lote_curvas_987.py)
+
+```sh
+python common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/scripts/lote_curvas_987.py common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_SEPARADOS_ESTUDIO.png /path/original.png common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/datos/bordes_982.csv /path/output
+```

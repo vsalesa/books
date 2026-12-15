@@ -1,5 +1,9 @@
 # Perfiles de las correas · 18 correcciones pendientes
 
+**Seguimiento 987:** B2 y D5 probadas y parciales; las 18 casillas siguen pendientes hasta validar el contorno completo, 16 todavía no ensayadas en esta tanda. Los números del mapa de 986 se mantienen.
+
+[Pie entero/rojo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/imagenes/PIE_CURVAS_B2_D5_PIE.jpg) · [B2](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/imagenes/PIE_CURVAS_B2_D5_B2.jpg) · [D5](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/imagenes/PIE_CURVAS_B2_D5_D5.jpg) · [Lecturas](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/datos/medida_987.csv) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/scripts/lote_curvas_987.py)
+
 Superpuse el original registrado encima de la 986 al 50 %. Las columnas limpias ayudan a distinguir el contorno verdadero del doble borde de la superposición. La base para pintar sigue siendo la 982; en A hay un estudio local en 986. No hay un dibujo nuevo.
 
 [Pie entero y recortes A, B, C y D](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/imagenes/COTEJO_CURVATURA_986.jpg) · [Mapa de las correas](../../../../../COMPARATIVA_ACTUAL.md)

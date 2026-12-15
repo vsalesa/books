@@ -1,5 +1,9 @@
 # Strap outlines · 18 pending corrections
 
+**Study 987 log:** B2 and D5 tested and partial; all 18 remain open until the complete contours are validated, 16 not tried in this batch. The 986 map IDs are unchanged.
+
+[Whole foot/red](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/imagenes/PIE_CURVAS_B2_D5_PIE.jpg) · [B2](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/imagenes/PIE_CURVAS_B2_D5_B2.jpg) · [D5](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/imagenes/PIE_CURVAS_B2_D5_D5.jpg) · [Readings](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/datos/medida_987.csv) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/scripts/lote_curvas_987.py)
+
 I overlaid the registered original on study 986 at 50%. The clean columns help distinguish actual outlines from ghosting. 982 remains the painting baseline; 986 includes a local A study. No new drawing was made.
 
 [Whole foot and A/B/C/D detail](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/imagenes/COTEJO_CURVATURA_986.jpg) · [Strap map](../../../../../COMPARATIVA_ACTUAL.md)
