@@ -999,3 +999,22 @@ Rúbrica v2: L2d 0,67 (giro), L5c 0,59 (bordes), P5a 0,40 (contacto), M1b 0,80 (
 Rúbrica v2: F2b 0,80 (ancho por secciones); L2d 0,67 (giro); L5c 0,59 (bordes); P5a 0,40 (contacto); M2d y M3b 0,80 cada uno (continuidad y brillo). No recalcular pesos efectivos ni subir notas. Próxima comprobación: desde x1100 hasta el punto de contacto, centrar el volumen hacia el plano de B, con A y plantilla como vecinos; volver a mirar el pie, después la composición. FTS5 fijado al commit inicial y cotejo visual.
 
     python estudio_b_de_cruce_a_asiento.py <estudio_f1_f2_contactos.py> <conjunto/materiales/scripts> <original.png> <estudio-874.png> <output>
+
+## Secciones enlazadas del cruce y apoyos B y D 881–884
+
+884 estrecha la salida de B en el cruce de A y ensaya un apoyo más corto en el talón de D. La costura de B se distingue algo mejor en recorte, pero aún se ve un salto en la salida y el extremo de D sigue pareciendo un ribete. Estudio sin integrar; 690, control general; máster intacto.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/secciones-b-d/imagenes/PIE_SECCIONES_B_D_COTEJO.jpg) · [Microrrecortes y rojo frente a 880](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/secciones-b-d/imagenes/PIE_SECCIONES_B_D_MICRORRECORTES.png) · [Mapa previo de secciones](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/secciones-b-d/imagenes/PIE_SECCIONES_B_D_SECCIONES.png) · [Estudio 884 limpio](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/secciones-b-d/imagenes/PIE_SECCIONES_B_D_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/secciones-b-d/scripts/estudio_secciones_receptor_b_d.py)
+
+**Observación previa.** La vista amplia del cruce permite seguir la cara antes del apoyo; el empalme no es una cinta de ancho uniforme. Para B, marqué pares de bordes cerca de x1092 (y277/309), x1148 (286/322), x1172 (301/341) y x1187 (310/347), no una deformación de la foto. En D, el remate debe girar sobre la cara alta de la suela y la sombra debe caer en ese plano: marqué el tramo de x1245 a x1285 en vista con talón. La cara tapada por A y la parte oculta del remate de D no se infieren. Reabrí los dos lados de cada unión; A, C y la silueta siguen protegidos.
+
+| Acción | Antes → objetivo → resultado de 884 | Estado y próxima prueba |
+|---|---|---|
+| P-02 · Rasgo | 880 tenía un resalto al salir de A; se pide cara más estrecha, con giro y puntadas ancladas. En 884 se reduce parte del resalto y se notan algunas puntadas en ampliación. | Parcial: aún no se distingue de forma estable el canto del cuero frente al hilo. |
+| P-02 · Unión / pie | Se rehízo el plano desde el cruce hasta la plantilla. Persiste un corte visible entre A y B y el contacto queda difuso al ver el pie entero. | No pasa. La marca nueva acompaña la geometría del control más de lo que recompone la oclusión. |
+| P-03 · Rasgo / unión / pie | 880 dejaba D pegada al talón. 882–884 acortan el contacto y pintan un receptor con sombra corta y puntadas. En detalle se separan dos caras, pero el filo inferior se lee como una tira clara a tamaño de pie. | Parcial en rasgo, no pasa unión/pie. No reforzar la tira; recuperar relieve de plano y espesor de las fibras. |
+| P-02/P-03 · Escena | No medida esta versión. | Pendiente. |
+
+881 es control local de B; 882–884 ensayan ambos receptores, con la misma silueta. En 884 cambian 5.891 píxeles frente a 880 (5.167 en zona B, 724 en zona D; 103 de los anteriores caen en máscara de canto). Mediana Y de plantilla 178,20: comprobación de valores, no puntuación. Rúbrica v2: F2b 0,80, L2d 0,67, L5c 0,59, P5a 0,40, M2d/M3b 0,80 cada uno (nominal; no recalcular efectivo). FTS5 fijado a la entrada y cotejo visual a dos escalas y 50 %; sin QMD. Ninguna nota sube. Como B aún arrastra el mismo defecto, no hacer otra tanda de luces en B: continuar el bloque P-04 con los perfiles, apoyo y luz de dos dedos del borde, y conservar P-02/P-03 pendientes.
+
+    python estudio_secciones_receptor_b_d.py <estudio_b_de_cruce_a_asiento.py> <estudio_f1_f2_contactos.py> <conjunto/materiales/scripts> <original.png> <estudio-874.png> <estudio-880.png> <output>

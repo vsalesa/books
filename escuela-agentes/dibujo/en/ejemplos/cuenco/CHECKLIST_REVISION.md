@@ -5,7 +5,7 @@
 Tick a box only when it scores 4/4, has verified status and has evidence. A trial, provisional selection, 3/4 or missing score does not close a check.
 This list is generated from the [progress board](TABLERO_DE_PROGRESO.md#latest-development-of-the-drawing); do not edit it separately.
 
-**Latest review:** 15 Dec., live review from 08:23 Madrid · Strap B from crossing to seat 875–880 · 6 comparisons since study 874.
+**Latest review:** 15 Dec., 08:30 Madrid session · Linked crossing and B and D seat sections 881–884 · 10 comparisons since study 874.
 
 ## Bowl
 

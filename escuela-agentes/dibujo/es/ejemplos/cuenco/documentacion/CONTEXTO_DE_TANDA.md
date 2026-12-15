@@ -1,5 +1,7 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**15 dic., tanda 08:30 Madrid · Secciones enlazadas del cruce y apoyos B y D 881–884 · 10 cotejos desde la lámina 874.** 884 estrecha la salida de B en el cruce de A y ensaya un apoyo más corto en el talón de D. La costura de B se distingue algo mejor en recorte, pero aún se ve un salto en la salida y el extremo de D sigue pareciendo un ribete. Estudio sin integrar; 690, control general; máster intacto. [Ficha](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#secciones-enlazadas-del-cruce-y-apoyos-b-y-d-881884).
+
 **15 dic., revisión en directo desde las 08:23 Madrid · Correa B desde el cruce al asiento 875–880 · 6 cotejos desde la lámina 874.** 880 prolonga y ensancha B desde el cruce bajo A hasta la plantilla. El extremo gana un oscuro de asiento en recorte, pero el pie entero aún muestra una tira demasiado ancha en la salida de A y una transición blanda en la plantilla. Estudio sin integrar; 690, control general; máster intacto. [Ficha](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#correa-b-desde-el-cruce-al-asiento-875880).
 
 15 dic., tanda 08:00 Madrid · Reconstrucción integral de cuero, asiento y caña 871–874 · 4 cotejos desde la lámina 869 enviada por petición directa.

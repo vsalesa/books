@@ -999,3 +999,22 @@ Rubric v2: L2d 0.67 (turn), L5c 0.59 (edges), P5a 0.40 (contact), M1b 0.80 (scal
 Rubric v2: F2b 0.80 (section widths); L2d 0.67 (turn); L5c 0.59 (edges); P5a 0.40 (contact); M2d and M3b 0.80 each (continuity and sheen). Do not recalculate effective weights or raise scores. Next check: from x1100 to the contact point, center the volume on B's plane and keep A and the footbed in view; recheck the foot, then the scene. FTS5 pinned to the starting commit and visual comparison completed.
 
     python estudio_b_de_cruce_a_asiento.py <estudio_f1_f2_contactos.py> <conjunto/materiales/scripts> <original.png> <estudio-874.png> <output>
+
+## Linked crossing and B and D seat sections 881–884
+
+884 narrows B as it emerges from under A and tests a shorter seat at D’s heel. B stitching is slightly clearer in a crop, but the emergence still steps abruptly and D’s end still looks like trim. Unintegrated study; 690 remains the overall control; master untouched.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/secciones-b-d/imagenes/PIE_SECCIONES_B_D_COTEJO.jpg) · [Micro-crops and red vs. 880](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/secciones-b-d/imagenes/PIE_SECCIONES_B_D_MICRORRECORTES.png) · [Observation sections](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/secciones-b-d/imagenes/PIE_SECCIONES_B_D_SECCIONES.png) · [Clean study 884](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/secciones-b-d/imagenes/PIE_SECCIONES_B_D_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/secciones-b-d/scripts/estudio_secciones_receptor_b_d.py)
+
+**Prior observation.** The wide crossing view reveals the face before its seat; it is not a strap of constant width. I marked edge pairs near x1092 (y277/309), x1148 (286/322), x1172 (301/341) and x1187 (310/347) for B; the image was not warped. On D, the end should turn over the upper sole face and cast onto that receiving face: I marked x1245 to x1285 in a view including the heel. The face hidden by A and the hidden part of D's terminal are not inferred. Both sides of each join were reopened; A, C and silhouette remain protected.
+
+| Action | Before → target → result in 884 | Status and next test |
+|---|---|---|
+| P-02 · Feature | 880 had a bump as B emerged. A narrower face with a turn and anchored stitches was the goal. 884 reduces some of the bump and reveals some stitches enlarged. | Partial: the leather edge still does not consistently read separately from thread. |
+| P-02 · Join / whole foot | The plane was rebuilt from crossing to footbed, but a visible break remains between A and B, and the seat is diffuse at whole-foot size. | Does not pass. The new mark follows the control geometry more than it rebuilds occlusion. |
+| P-03 · Feature / join / whole foot | 880 made D look pasted to the heel. 882–884 shorten contact and paint a receiving plane, short shadow and stitches. Two faces separate in crop, but the lower edge reads as light trim at foot scale. | Feature partial, join/foot fail. Do not strengthen the strip; recover plane relief and fiber thickness. |
+| P-02/P-03 · Scene | Not measured in this version. | Open. |
+
+881 is a local B control; 882–884 test both receiving surfaces with silhouette unchanged. In 884, 5,891 pixels differ from 880 (5,167 in B's area, 724 in D's area; 103 of those are inside the sidewall mask). Median footbed Y 178.20 is a value check, not a score. Rubric v2: F2b 0.80, L2d 0.67, L5c 0.59, P5a 0.40, M2d/M3b 0.80 each (nominal; effective weights not recalculated). FTS5 pinned to the starting revision; visually checked at two scales and with a 50% overlay; no QMD. No score increases. Since B still has the same defect, do not run another pass of lighting B: move to P-04 for the contours, support and lighting of two outer toes, while P-02/P-03 remain open.
+
+    python estudio_secciones_receptor_b_d.py <estudio_b_de_cruce_a_asiento.py> <estudio_f1_f2_contactos.py> <conjunto/materiales/scripts> <original.png> <estudio-874.png> <estudio-880.png> <output>

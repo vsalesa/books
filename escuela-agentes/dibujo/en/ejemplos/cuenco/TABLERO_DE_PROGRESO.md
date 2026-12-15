@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 15 Dec., live review from 08:23 Madrid · Strap B from crossing to seat 875–880 · 6 comparisons since study 874.
+**Latest comparison for the SVG:** 15 Dec., 08:30 Madrid session · Linked crossing and B and D seat sections 881–884 · 10 comparisons since study 874.
+
+### Linked crossing and B and D seat sections 881–884
+
+884 narrows B as it emerges from under A and tests a shorter seat at D’s heel. B stitching is slightly clearer in a crop, but the emergence still steps abruptly and D’s end still looks like trim. Unintegrated study; 690 remains the overall control; master untouched.
+
+[Comparison](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/secciones-b-d/imagenes/PIE_SECCIONES_B_D_COTEJO.jpg) · [Micro-crops and red vs. 880](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/secciones-b-d/imagenes/PIE_SECCIONES_B_D_MICRORRECORTES.png) · [Observation sections](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/secciones-b-d/imagenes/PIE_SECCIONES_B_D_SECCIONES.png) · [Clean study 884](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/secciones-b-d/imagenes/PIE_SECCIONES_B_D_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/secciones-b-d/scripts/estudio_secciones_receptor_b_d.py) · [Review notes](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#linked-crossing-and-b-and-d-seat-sections-881884)
 
 ### Strap B from crossing to seat 875–880
 
