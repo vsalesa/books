@@ -9,3 +9,19 @@ Inspiración técnica: [Grompone von Gioi y Randall, detector subpíxel Canny/De
 - La prueba sintética usa 18 bordes de posición conocida, con error máximo de 0,031 px; los controles plano y oculto se abstienen. Esto valida el estimador en ese escenario, **no** garantiza esa precisión en la pintura. Los decimales del CSV son diagnóstico, no precisión garantizada. El resultado mide, no calca ni corrige la imagen. Se conserva la 981 sin aprobar, con el máster intacto.
 
 [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/scripts/medir_bordes.py) · [Lecturas por tramo](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/datos/medidas_981.csv) · [Proporciones entre anclas](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/datos/medidas_981_proporciones.csv) · [Distancia cuerda/D](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/datos/medidas_981_relaciones.csv)
+
+## Bordes visibles por separado
+
+El filtro se aplica por lado a las imágenes limpias con las mismas normales, sin añadir nuevas coordenadas a ojo. Se exige detección en tres secciones consecutivas (a 2 px) en original y 982, y variación lateral máxima de 3 px en cada imagen. La lámina muestra las detecciones en cian (lado negativo de la normal) y amarillo (positivo); los puntos no son por sí solos bordes homólogos. El margen local de la tabla es la suma de los márgenes de los dos detectores, no una cota del error de registro.
+
+- **A:** una detección estable por lado, en estaciones distintas (32 y 34 px). La marca izquierda de 982 cae en una transición de la piel; no sirve para calcular la anchura.
+- **B:** en cinco pares del tramo próximo (12–20 px), el déficit medido cae de 4,22 a 0,62 px. Se concentra en el borde positivo y la lectura puede incluir la sombra de contacto; no justifica volver a ensanchar todo el tramo.
+- **D:** el contorno exterior se puede seguir de 24 a 36 px del eje; en 982 queda entre 4,12 y 6,17 px hacia dentro frente al original registrado. Falta un borde interior fiable en ese tramo: es una diferencia de perfil, no una medida de anchura.
+- **C y diagonal:** no intervenidas. No hay render nuevo, número de estudio ni cambios en el máster o en las notas.
+
+[Lámina](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/BORDES_UNILATERALES_982.jpg) · [Datos](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/datos/bordes_982.csv)
+
+```sh
+python common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/scripts/revisar_bordes_unilaterales.py /path/original.png common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_SEPARADOS_ESTUDIO.png bordes_982.csv
+python common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/scripts/map_bordes.py /path/original.png common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_SEPARADOS_ESTUDIO.png bordes_982.csv BORDES_UNILATERALES_982.jpg
+```

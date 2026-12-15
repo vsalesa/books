@@ -9,3 +9,5 @@
 [Cómo se han medido los bordes](pruebas/pie/correas/conjunto/anchos-registrados/revision/MEDICION_COMPROBABLE.md) · [Historial](TABLERO_DE_PROGRESO.md)
 
 **Diagonal del empeine:** [ver las tres líneas de cotejo](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/DIAGONAL_EMPEINE_982.jpg) · [lecturas](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/datos/medida_diagonal_982.csv). No se obtuvieron dos extremos homólogos; no se ha cambiado el dibujo.
+
+[Bordes visibles por separado](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/BORDES_UNILATERALES_982.jpg) · [Lecturas unilaterales](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/datos/bordes_982.csv)

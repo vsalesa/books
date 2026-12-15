@@ -1,5 +1,7 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**15 dic., 19:00 Madrid · Medición unilateral.** Sin render nuevo: sigue la 984 en la comparativa fija y la 982 como base. A no tiene dos bordes homólogos, B se estrecha en la zona próxima y casi recupera la medida al acercarse a 20 px, D tiene un contorno exterior medible entre 24 y 36 px del eje. Siguiente: preparar el perfil exterior de D como corrección independiente; no inferir el canto interior ni mover C o la diagonal.
+
 **15 dic., 18:30 Madrid · Plano receptor de C 984 · 31 cotejos desde la lámina 953.** **Estado:** 25 píxeles cambian respecto a 983; sin ensanche ni nuevo desplazamiento. 984 no se incorpora ni sube nota. 982 sigue como base; máster 452 y diagonal del empeine intactos. N1 parcial en C; N2/N3 no aceptados, N4 sin medir. **Siguiente:** no repetir retoques de C. Revisar la continuidad del perfil en otros tramos visibles con medidas estables, sin mover el área pendiente de la diagonal.
 
 **15 dic., 18:00 Madrid · Posición de C sin ensanchar 983 · 30 cotejos desde la lámina 953.** **Estado:** 983 es una prueba de 336 píxeles cambiados, no integrada; no sube nota. No se toca el empeine ni se recorta una diagonal sin referencia homóloga; 982 permanece como base de estudio y 452 como máster intacto. N1 parcial en C; N2/N3 no aceptados, N4 sin medir. **Siguiente:** reconstruir el plano receptor que queda expuesto al mover ambos bordes, en lugar de repetir el mismo desplazamiento o tocar el ancho. Mantener el tramo diagonal congelado hasta saber cuál se señala.

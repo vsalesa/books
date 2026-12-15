@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**15 Dec., 19:00 Madrid · One-sided edge readings.** No new render: the fixed comparison still shows 984 and 982 is the baseline. A lacks two homologous edges, B is narrower in the near section and nearly matches at 20 px, and D has a measurable outer outline between 24 and 36 px along the axis. Next: prepare D’s outer outline as an independent correction; do not infer the inner edge or move C or the diagonal.
+
 **15 Dec., 18:30 Madrid · Skin behind strap C 984 · 31 comparisons since study 953.** **Status:** 25 pixels change from 983; no widening or new displacement. 984 is not integrated and there is no grade change. 982 remains the baseline; master 452 and the instep diagonal are unchanged. N1 partial for C; N2/N3 not accepted, N4 not measured. **Next:** do not repeat C edits. Check profile continuity at other visible, stable stations without moving the unresolved diagonal area.
 
 **15 Dec., 18:00 Madrid · C position without widening 983 · 30 comparisons since study 953.** **Status:** 983 is a 336-pixel test, unintegrated, no grade change. The instep and unresolved diagonal are untouched; 982 remains the study baseline, 452 the unchanged master. Partial N1 for C; N2/N3 not accepted, N4 not measured. **Next:** reconstruct the receiving plane exposed by a two-edge shift instead of repeating the same displacement or changing width. Keep the diagonal frozen until the intended segment is identified.
