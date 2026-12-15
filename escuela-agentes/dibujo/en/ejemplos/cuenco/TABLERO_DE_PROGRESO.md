@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 15 Dec., 09:00 Madrid session · Outer toes and material-specific values 885–890 · 6 comparisons since study 884.
+**Latest comparison for the SVG:** 15 Dec., 09:30 Madrid session · F5 and F4 negative spaces and receiving plane 891–896 · 12 comparisons since study 884.
+
+### F5 and F4 negative spaces and receiving plane 891–896
+
+896 tests two independent edges and a short shadow on the footbed. The outer nail reads as a lighter plane in the crop, but F5 still appears haloed and the whole foot does not seat more naturally. Unintegrated; 889 remains a tonal study control, 690 the overall control, and the master untouched.
+
+[Comparison](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/contraforma-y-apoyo/imagenes/PIE_CONTRAFORMAS_F5_F4_COTEJO.jpg) · [Micro-crops and red vs. 889](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/contraforma-y-apoyo/imagenes/PIE_CONTRAFORMAS_F5_F4_MICRORRECORTES.png) · [Negative-space sketch](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/contraforma-y-apoyo/imagenes/PIE_CONTRAFORMAS_F5_F4_BOCETO.png) · [Study 896](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/contraforma-y-apoyo/imagenes/PIE_CONTRAFORMAS_F5_F4_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/contraforma-y-apoyo/scripts/estudio_contraformas_f5_f4.py) · [Review notes](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#f5-and-f4-negative-spaces-and-receiving-plane-891896)
 
 ### Outer toes and material-specific values 885–890
 

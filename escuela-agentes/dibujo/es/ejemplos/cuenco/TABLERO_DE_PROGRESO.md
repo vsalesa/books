@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 15 dic., tanda 09:00 Madrid · Dedos exteriores y valores por material 885–890 · 6 cotejos desde la lámina 884.
+**Último cotejo para el SVG:** 15 dic., tanda 09:30 Madrid · Contraformas y plano receptor de F5 y F4 891–896 · 12 cotejos desde la lámina 884.
+
+### Contraformas y plano receptor de F5 y F4 891–896
+
+896 ensaya dos bordes independientes y una sombra corta sobre la plantilla. El recorte gana un plano más claro en la uña exterior, pero F5 todavía parece rodeado por un halo y el pie entero no muestra un apoyo más natural. Sin integrar; 889 se conserva como control tonal de estudio, 690 como control general y el máster intacto.
+
+[Cotejo](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/contraforma-y-apoyo/imagenes/PIE_CONTRAFORMAS_F5_F4_COTEJO.jpg) · [Microrrecortes y rojo frente a 889](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/contraforma-y-apoyo/imagenes/PIE_CONTRAFORMAS_F5_F4_MICRORRECORTES.png) · [Boceto de contraformas](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/contraforma-y-apoyo/imagenes/PIE_CONTRAFORMAS_F5_F4_BOCETO.png) · [Estudio 896](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/contraforma-y-apoyo/imagenes/PIE_CONTRAFORMAS_F5_F4_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/contraforma-y-apoyo/scripts/estudio_contraformas_f5_f4.py) · [Ficha](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#contraformas-y-plano-receptor-de-f5-y-f4-891896)
 
 ### Dedos exteriores y valores por material 885–890
 

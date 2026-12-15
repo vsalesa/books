@@ -1042,3 +1042,22 @@ Rúbrica v2: F2b 0,80 (ancho por secciones); L2d 0,67 (giro); L5c 0,59 (bordes);
 Rúbrica v2: F1d/e 1,10 cada uno (entrantes/silueta), F2b 0,80 (ancho), L2d 0,67 (giro), L3e 0,55 (penumbra), P5a 0,40 (contacto), M2d 0,80 (unión). Pesos nominales: no recalcular efectivos ni duplicar castigos. Control FTS5 fijado y cotejo de fuentes visuales.
 
     python estudio_dedos_exteriores_y_valor.py <estudio-884.png> <original.png> <output>
+
+## Contraformas y plano receptor de F5 y F4 891–896
+
+896 ensaya dos bordes independientes y una sombra corta sobre la plantilla. El recorte gana un plano más claro en la uña exterior, pero F5 todavía parece rodeado por un halo y el pie entero no muestra un apoyo más natural. Sin integrar; 889 se conserva como control tonal de estudio, 690 como control general y el máster intacto.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/contraforma-y-apoyo/imagenes/PIE_CONTRAFORMAS_F5_F4_COTEJO.jpg) · [Microrrecortes y rojo frente a 889](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/contraforma-y-apoyo/imagenes/PIE_CONTRAFORMAS_F5_F4_MICRORRECORTES.png) · [Boceto de contraformas](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/contraforma-y-apoyo/imagenes/PIE_CONTRAFORMAS_F5_F4_BOCETO.png) · [Estudio 896](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/contraforma-y-apoyo/imagenes/PIE_CONTRAFORMAS_F5_F4_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/contraforma-y-apoyo/scripts/estudio_contraformas_f5_f4.py)
+
+**P-04, observación y método.** Se anclaron dos puntas en el recorte nativo: el F5 asoma alto por detrás y termina cerca de (901,365); F4 se adelanta y termina cerca de (927,379) en el croquis registrado. No son puntos anatómicos ni anclas de una deformación. Se amplió el recorte para incluir el plano alto de la plantilla y su borde: el contacto no es una diagonal continua bajo todos los dedos. Anclas de uñas reevaluadas tras el primer cotejo: la placa de F5 estaba dibujada arriba y hacia fuera; en 895–896 se bajó hacia el giro visible. Se protegieron F3 y el borde exterior. Cuero, suela y ajustes por material de 889 no cambian.
+
+| Nivel | Control 889 → objetivo → 896 | Estado |
+|---|---|---|
+| Rasgo | El reborde antiguo borra el pequeño giro de F5. El boceto separa la contraforma y 896 coloca uñas propias y una sombra más corta para cada dedo. El corte de la uña de F4 se lee más blando que en el original. | Parcial. |
+| Unión | Se repinta el receptor donde quedaba el reborde antiguo; 480 píxeles cambian en el apoyo definido. El oscuro queda localizado, pero persiste un claro estrecho en el flanco del pequeño. | No pasa; falta casar su borde con el plano de plantilla. |
+| Pie | 3.277 píxeles cambian frente a 889; al alejarse no mejora lo suficiente la lectura del peso. | No pasa. El alcance no es calidad. |
+| Escena | No medida para este estudio. | Pendiente. |
+
+891–894 prueban receptor y relleno, 895 desplaza la placa hacia su plano observado, 896 conserva más detalle dorsal y reevalúa el encaje. FTS5 fijado a la entrada y relectura de la ficha de cinco dedos y de la rúbrica. Rúbrica v2: F1d/e 1,10 (arcos/silueta), F2b 0,80 (ancho local), P5a 0,40 (contacto), L2d 0,67 (giro), L3e 0,55 (penumbra), L5c 0,59 (bordes). Son pesos nominales; no subir notas. **Cambio de mecanismo:** ya fallaron el relleno completo y la limpieza local. No sumar otra sombra a F5. Rotar a P-03 y estudiar D/plantilla/canto con tres cortes por cara y lectura cromática separada; conservar P-04 abierto.
+
+    python estudio_contraformas_f5_f4.py <control-889.png> <estudio-890.png> <original.png> <output>

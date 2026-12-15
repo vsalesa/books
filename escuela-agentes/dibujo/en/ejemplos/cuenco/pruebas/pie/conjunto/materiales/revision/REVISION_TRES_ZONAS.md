@@ -1042,3 +1042,22 @@ Rubric v2: F2b 0.80 (section widths); L2d 0.67 (turn); L5c 0.59 (edges); P5a 0.4
 Rubric v2: F1d/e 1.10 each (notches/silhouette), F2b 0.80 (width), L2d 0.67 (turn), L3e 0.55 (penumbra), P5a 0.40 (contact), M2d 0.80 (join). Nominal weights: do not recalculate effective weights or double-count. Pinned FTS5 and direct visual source checks.
 
     python estudio_dedos_exteriores_y_valor.py <estudio-884.png> <original.png> <output>
+
+## F5 and F4 negative spaces and receiving plane 891–896
+
+896 tests two independent edges and a short shadow on the footbed. The outer nail reads as a lighter plane in the crop, but F5 still appears haloed and the whole foot does not seat more naturally. Unintegrated; 889 remains a tonal study control, 690 the overall control, and the master untouched.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/contraforma-y-apoyo/imagenes/PIE_CONTRAFORMAS_F5_F4_COTEJO.jpg) · [Micro-crops and red vs. 889](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/contraforma-y-apoyo/imagenes/PIE_CONTRAFORMAS_F5_F4_MICRORRECORTES.png) · [Negative-space sketch](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/contraforma-y-apoyo/imagenes/PIE_CONTRAFORMAS_F5_F4_BOCETO.png) · [Study 896](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/contraforma-y-apoyo/imagenes/PIE_CONTRAFORMAS_F5_F4_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/contraforma-y-apoyo/scripts/estudio_contraformas_f5_f4.py)
+
+**P-04, observation and method.** Two tips were anchored in the native crop: F5 emerges higher behind the adjacent toe and ends near (901,365); F4 reaches forward and ends near (927,379) in the registered sketch. These are not anatomical measurements or warp anchors. The crop was widened to include the upper footbed and lip: contact is not one continuous diagonal under every toe. Nail anchors were reassessed after the first comparison: F5 had been marked too high and outward; 895–896 lower the plate into the observed turn. F3 and the outer rim are protected. Leather, sole and the value adjustments in 889 are unchanged.
+
+| Level | Control 889 → goal → 896 | Status |
+|---|---|---|
+| Feature | The old rim obscures F5's small turn. The sketch separates negative space and 896 draws individual nail plates and short shade for each toe. F4’s nail cut is softer than the reference. | Partial. |
+| Join | The receiving surface is repainted where the old rim sat; 480 pixels change in the defined contact area. The dark is localized but a narrow light still surrounds the smaller toe. | Fails; match its edge to the footbed plane. |
+| Whole foot | 3,277 pixels change vs. 889; weight does not read clearly enough upon reducing. | Fails. Extent is not quality. |
+| Scene | Not measured for this study. | Pending. |
+
+891–894 test substrate and paint fill; 895 moves the nail onto its observed plane; 896 preserves more dorsal detail and rechecks the fit. FTS5 pinned to the starting revision; the five-toe sheet and rubric were reread. Rubric v2: F1d/e 1.10 (arcs/silhouette), F2b 0.80 (local width), P5a 0.40 (contact), L2d 0.67 (turn), L3e 0.55 (penumbra), L5c 0.59 (edges). These are nominal weights; no rating increase. **Change mechanism:** full fill and local cleanup both failed. Do not add a further shadow to F5. Rotate to P-03 and study D, footbed and sidewall with three sections by face and a separate color reading; keep P-04 open.
+
+    python estudio_contraformas_f5_f4.py <control-889.png> <estudio-890.png> <original.png> <output>
