@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 15 Dec., 14:30 Madrid · Strap C knot entry and stitches 954–958 · 5 comparisons since study 953.
+**Latest comparison for the SVG:** 15 Dec., 15:00 Madrid · F1 and F2 silhouette and contact 959–963 · 10 comparisons since study 953.
+
+### F1 and F2 silhouette and contact 959–963
+
+In 963, the F2 pad is less flat and the gap between the toes moves toward the reference. A step by the strap and a pale rim on an excessively dark footbed remain. No new texture or score change; master 452 unchanged.
+
+[Before/after overlays at 50%](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes/PIE_F1_F2_SILUETA_ASIENTO_SUPERPOSICION.jpg) · [Whole foot](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes/PIE_F1_F2_SILUETA_ASIENTO_COTEJO.jpg) · [Red vs 958](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes/PIE_F1_F2_SILUETA_ASIENTO_MICRORRECORTES.png) · [Crop series](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes/PIE_F1_F2_SILUETA_ASIENTO_SERIE.jpg) · [Full-foot series](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes/PIE_F1_F2_SILUETA_ASIENTO_SERIE_PIE.jpg) · [Study 963](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes/PIE_F1_F2_SILUETA_ASIENTO_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/scripts/estudio_silueta_asiento.py)
 
 ### Strap C knot entry and stitches 954–958
 

@@ -1281,3 +1281,24 @@ From the drawing root with Pillow, NumPy, and SciPy:
 ```sh
 python common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/scripts/estudio_entrada_cosido.py common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_ESTUDIO.png ORIGINAL.png common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes
 ```
+
+## F1 and F2 silhouette and contact 959–963
+
+**P-04.** In 963, the F2 pad is less flat and the gap between the toes moves toward the reference. A step by the strap and a pale rim on an excessively dark footbed remain. No new texture or score change; master 452 unchanged.
+
+- **Before painting:** F1 is the broad toe next to A; F2 lies on its left. Original and 958 registered at matching scale and overlaid at 50%. In 958, the F2 front is flatter, the F1/F2 separation appears displaced toward F2, and the start of A leaves a pale step. The occluded end of F1 is not a measurable edge.
+- [x] **Checked, not approved:** 959–963 were compared individually in the crop and at full-foot scale. 959 barely moves the fronts; 960–962 overstate changes in the drop or contact; 963 retains the shape as a study. A local displacement of the existing raster plus a flat contact mass, with no grain, new highlight, or reference pixels. 2,546 pixels changed, 1,041 with max ΔRGB ≥6; unchanged outside the test area.
+- [ ] **N1 · Silhouette partial.** Approximate readings on the clean export, tolerance 2–3 px: F2 front at x987, reference y≈393/394, 958 y≈389/391, 963 y≈392/394. The F1 tip did not need the same drop. F1b (1.10), F1d (1.10), nominal weights.
+- [ ] **N2 · Contact fails.** A step persists under the strap, the intertoe gap is still soft, and the pale rim remains. 5×5 Y′ medians (958 → reference → 963): gap 149.4 → 111.6 → 132.3; footbed below F1 179.4 → 169.6 → 143.6; below F2 173.1 → 166.4 → 152.4. The value correction overshoots, so it is not evidence of improved contact. L3e (0.55), L3g (0.40), P5a (0.40), nominal.
+- [ ] **N3 · Whole foot partial.** Pads gained separation, but the foot still feels poorly planted at the full crop size. A and woven edge are preserved.
+- [ ] **N4 · Scene not measured.** No full composition was generated.
+
+Next: reconstruct pad contact and the F1 turn below A with two flat value masses. Do not add grain or redraw nails until fit holds at both scales.
+
+[Before/after overlays at 50%](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes/PIE_F1_F2_SILUETA_ASIENTO_SUPERPOSICION.jpg) · [Whole foot](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes/PIE_F1_F2_SILUETA_ASIENTO_COTEJO.jpg) · [Red vs 958](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes/PIE_F1_F2_SILUETA_ASIENTO_MICRORRECORTES.png) · [Crop series](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes/PIE_F1_F2_SILUETA_ASIENTO_SERIE.jpg) · [Full-foot series](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes/PIE_F1_F2_SILUETA_ASIENTO_SERIE_PIE.jpg) · [Study 963](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes/PIE_F1_F2_SILUETA_ASIENTO_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/scripts/estudio_silueta_asiento.py)
+
+From the drawing root with Pillow, NumPy, and SciPy:
+
+```sh
+python common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/scripts/estudio_silueta_asiento.py common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes/PIE_C_ENTRADA_COSIDO_ESTUDIO.png ORIGINAL.png common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes
+```

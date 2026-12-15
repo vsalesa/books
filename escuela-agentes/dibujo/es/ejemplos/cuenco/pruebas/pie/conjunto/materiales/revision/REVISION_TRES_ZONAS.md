@@ -1281,3 +1281,24 @@ Desde la raíz de dibujo con Pillow, NumPy y SciPy:
 ```sh
 python common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/scripts/estudio_entrada_cosido.py common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_ESTUDIO.png ORIGINAL.png common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes
 ```
+
+## Silueta y asiento de F1 y F2 959–963
+
+**P-04.** Con 963, la yema de F2 queda menos plana y el hueco entre dedos se desplaza hacia el original. Persisten un escalón junto a la correa y un ribete claro sobre una plantilla demasiado oscura. Sin textura nueva ni cambio de nota; máster 452 intacto.
+
+- **Antes de intervenir:** F1 es el dedo ancho junto a A; F2 está a su izquierda. Original y 958 registrados al 50 % a la misma escala. En 958, el frente de F2 está más plano, la separación F1/F2 se desplaza visualmente hacia F2 y el arranque de A deja un escalón claro. El final oculto de F1 no es un borde medible.
+- [x] **Comprobado, no aprobado:** 959–963 cotejadas individualmente en recorte y pie entero. 959 apenas mueve los frentes; 960–962 exageran algún cambio de caída o asiento; 963 conserva la forma como estudio. Un desplazamiento local del raster existente y una masa plana de apoyo, sin grano, sin brillo nuevo y sin píxeles de la referencia. 2.546 píxeles distintos, 1.041 con ΔRGB máx. ≥6; fuera del área de prueba sin cambios.
+- [ ] **N1 · Silueta parcial.** Lecturas aproximadas en la imagen limpia, tolerancia 2–3 px: frente de F2 en x987, original y≈393/394, 958 y≈389/391, 963 y≈392/394. La punta de F1 no necesitaba el mismo descenso. F1b (1,10), F1d (1,10), pesos nominales.
+- [ ] **N2 · Apoyo no pasa.** La parte bajo la correa conserva un escalón, el hueco entre dedos aún es blando y el borde claro persiste. Medianas 5×5 de Y′ (958 → original → 963): hueco 149,4 → 111,6 → 132,3; plantilla bajo F1 179,4 → 169,6 → 143,6; bajo F2 173,1 → 166,4 → 152,4. El descenso de valor se pasó: no es evidencia de mejor apoyo. L3e (0,55), L3g (0,40), P5a (0,40), nominales.
+- [ ] **N3 · Pie parcial.** Las yemas ganan separación, pero el pie aún parece poco apoyado al tamaño final del recorte. A y el canto trenzado se conservan.
+- [ ] **N4 · Escena no medida.** No se generó una composición completa.
+
+Siguiente: reconstruir el contacto de las yemas y el retorno de F1 bajo A, con dos masas planas. No añadir grano ni redibujar uñas hasta que encaje en ambas escalas.
+
+[Superposición al 50 % antes/después](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes/PIE_F1_F2_SILUETA_ASIENTO_SUPERPOSICION.jpg) · [Pie completo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes/PIE_F1_F2_SILUETA_ASIENTO_COTEJO.jpg) · [Rojo frente a 958](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes/PIE_F1_F2_SILUETA_ASIENTO_MICRORRECORTES.png) · [Serie recorte](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes/PIE_F1_F2_SILUETA_ASIENTO_SERIE.jpg) · [Serie pie](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes/PIE_F1_F2_SILUETA_ASIENTO_SERIE_PIE.jpg) · [Estudio 963](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes/PIE_F1_F2_SILUETA_ASIENTO_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/scripts/estudio_silueta_asiento.py)
+
+Desde la raíz de dibujo con Pillow, NumPy y SciPy:
+
+```sh
+python common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/scripts/estudio_silueta_asiento.py common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes/PIE_C_ENTRADA_COSIDO_ESTUDIO.png ORIGINAL.png common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes
+```

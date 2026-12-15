@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**15 Dec., 15:00 Madrid · F1 and F2 silhouette and contact 959–963 · 10 comparisons since study 953.** In 963, the F2 pad is less flat and the gap between the toes moves toward the reference. A step by the strap and a pale rim on an excessively dark footbed remain. No new texture or score change; master 452 unchanged. Next: reconstruct pad contact and the F1 turn below A with two flat value masses. Do not add grain or redraw nails until fit holds at both scales.
+
 **15 Dec., 14:30 Madrid · Strap C knot entry and stitches 954–958 · 5 comparisons since study 953.** 958 restores the shadow under the fold without shifting the 953 profile; the knot still reads as round, and the stitching is lost at full-foot scale. Local study, not integrated; 452 is unchanged and so is the score. Next: F1/F2 contact and halo, leaving the master untouched.
 
 **15 Dec., direct review · Continuous profile of strap C 948–953 · 0 comparisons since study 953.** Both edges of C were corrected toward the knot using the requested overlay. In 953 the most visible central step is gone; the entry to the knot is still too pale and sewing is barely legible. P-05 remains open, with no score increase. 953 remains a study; immediate base 947, 906 was Víctor’s chosen comparison, 690 remains the overall control, and 452 is unchanged. 953 was shown in chat at the user’s request, after 47 comparisons since 906. [Log and next step](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#continuous-profile-of-strap-c-948953).

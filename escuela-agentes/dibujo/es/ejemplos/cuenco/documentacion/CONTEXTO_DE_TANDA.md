@@ -1,5 +1,7 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**15 dic., 15:00 Madrid · Silueta y asiento de F1 y F2 959–963 · 10 cotejos desde la lámina 953.** Con 963, la yema de F2 queda menos plana y el hueco entre dedos se desplaza hacia el original. Persisten un escalón junto a la correa y un ribete claro sobre una plantilla demasiado oscura. Sin textura nueva ni cambio de nota; máster 452 intacto. Siguiente: reconstruir el contacto de las yemas y el retorno de F1 bajo A, con dos masas planas. No añadir grano ni redibujar uñas hasta que encaje en ambas escalas.
+
 **15 dic., 14:30 Madrid · Entrada al nudo y cosido de C 954–958 · 5 cotejos desde la lámina 953.** 958 recupera la sombra bajo el pliegue sin mover el perfil de 953; el nudo sigue redondo y la puntada no se lee en el pie entero. Estudio local sin integrar; 452 intacta y nota sin cambios. Siguiente: F1/F2, apoyo y halo, sin tocar el máster.
 
 **15 dic., revisión directa · Perfil continuo de la correa C 948–953 · 0 cotejos desde la lámina 953.** Se corrigieron los dos bordes de C hacia el nudo usando la superposición pedida. En 953 desaparece el escalón central más visible; la entrada al nudo aún está demasiado clara y el cosido se lee poco. P-05 sigue abierto; no sube la nota. 953 queda en estudio; base inmediata 947, 906 fue el comparativo que eligió Víctor, 690 control general y 452 intacta. 953 mostrada en chat por petición directa, tras 47 cotejos desde 906. [Ficha y próximo paso](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#perfil-continuo-de-la-correa-c-948953).
