@@ -855,3 +855,17 @@ Regeneración desde el directorio de trabajo, con dependencias de 690: `python /
 Rúbrica en `e7761cfbdbae2105b9030d2077fb732edb86787c`: F1a/b/d/e 1,10 por criterio (anclas, curva, puntas y entrantes, borde); P5a 0,40 (contacto); L3e 0,55 y L3g 0,40 (penumbra y continuidad). Pesos nominales, efectivos no calculados. Evitar doble penalización del mismo hueco. Sin subida de nota.
 
 Regeneración desde el directorio de trabajo, con las dependencias de 690 y 813: `python /ruta/scripts/estudio_aplicar_arcos_f1_f2.py /ruta/conjunto/materiales/scripts original.png`.
+
+## Huecos de apoyo de F1 a F3 834–838
+
+**15 dic., tanda 04:30 Madrid.** 837 conecta las sombras entre los dedos con la plantilla en dos huecos, sin oscurecer toda la base. Se leen mejor los dos apoyos al ampliar, pero no queda resuelto el volumen en el pie entero. Estudio sin integrar; 690, control general; máster intacto.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F1_F3_HUECOS_DE_APOYO_COTEJO.jpg) · [Microrrecortes y rojo frente a 832](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F1_F3_HUECOS_DE_APOYO_MICRORRECORTES.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/scripts/estudio_huecos_apoyo_f1_f3.py)
+
+- [x] Cotejadas cinco variantes distintas frente a original, 690 y 832, en pie entero, recorte 1:1 y ampliación. Superposición al 50 % sobre 837. Los claros del original no se trasladaron a la copia.
+- [ ] 834 pinta solo el hueco F1/F2; 835, F2/F3. 836 une ambos pares de máscaras. 837 añade dos retornos bajo F2 y F1 (cambian 819 px frente a 832: 338 a la izquierda de x985 y 481 a partir de x985). 838 conserva las sombras receptoras sin oscurecer las paredes entre dedos. Las bases se separan mejor en recorte con ambas capas, pero continúa el contraste insuficiente entre los planos de piel en el pie entero.
+- [ ] Pendiente: volumen de piel, grafito y sombras de la sandalia. No repetir otro refuerzo de estos huecos. Rotar a un mapa de los dos cantos cosidos de A y su plano frontal, manteniendo su forma; comprobar en conjunto antes de volver a texturizar.
+
+Rúbrica en `594d0edbb8bf37a9b066ba63d7e572681a671133`: P5a/b/c/d 0,40 cada uno (anclaje, ancho inicial, mínimo y pérdida lateral); L3e 0,55 y L3g 0,40 (penumbra y continuidad). Pesos nominales, efectivos no calculados; no volver a penalizar la misma unión en luz y apoyo. Sin subida de nota.
+
+Regeneración desde el directorio de trabajo, con las dependencias de 832: `python /ruta/scripts/estudio_huecos_apoyo_f1_f3.py /ruta/conjunto/materiales/scripts original.png`.

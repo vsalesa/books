@@ -855,3 +855,17 @@ Reproduce from the working directory with the 690 dependencies: `python /ruta/sc
 Rubric at `e7761cfbdbae2105b9030d2077fb732edb86787c`: F1a/b/d/e 1.10 each (landmarks, curve, tips and recesses, edge); P5a 0.40 (contact); L3e 0.55 and L3g 0.40 (penumbra and continuity). Nominal weights, effective weights not calculated. Do not penalise the same gap twice. No score increase.
 
 Reproduce from the working directory with the 690 and 813 dependencies: `python /ruta/scripts/estudio_aplicar_arcos_f1_f2.py /ruta/conjunto/materiales/scripts original.png`.
+
+## Contact wedges from F1 to F3 834–838
+
+**15 Dec., 04:30 Madrid session.** 837 connects the shadows between the toes to the footbed at two gaps without darkening the whole base. Both contacts read better in close-up, but volume is still unresolved at whole-foot size. Study only; 690 remains the overall control and the master is intact.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F1_F3_HUECOS_DE_APOYO_COTEJO.jpg) · [Microcrops and red against 832](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F1_F3_HUECOS_DE_APOYO_MICRORRECORTES.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/scripts/estudio_huecos_apoyo_f1_f3.py)
+
+- [x] Five distinct trials compared with the reference, 690 and 832 at whole-foot size, in a 1:1 crop and enlarged. 50% overlay on 837. Reference highlights were not transferred to the study.
+- [ ] 834 paints the F1/F2 gap only; 835 paints F2/F3. 836 combines both pairs of masks. 837 adds two short turns under F2 and F1 (819 pixels changed against 832: 338 left of x985 and 481 from x985 onwards). 838 keeps the receiving shadows without darkening the walls between toes. The boundaries separate better in close-up with both layers, but the skin planes still lack contrast at whole-foot size.
+- [ ] Pending: skin volume, graphite and sandal shadows. Do not strengthen these wedges again. Rotate to mapping both stitched edges and the broad face of A without changing its shape; check the whole foot before adding texture again.
+
+Rubric at `594d0edbb8bf37a9b066ba63d7e572681a671133`: P5a/b/c/d 0.40 each (anchor, initial width, minimum and lateral falloff); L3e 0.55 and L3g 0.40 (penumbra and continuity). Nominal weights, effective weights not calculated; do not penalise the same joint again under light and support. No score increase.
+
+Reproduce from the working directory with the 832 dependencies: `python /ruta/scripts/estudio_huecos_apoyo_f1_f3.py /ruta/conjunto/materiales/scripts original.png`.

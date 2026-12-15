@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 15 dic., tanda 04:00 Madrid · Arcos pintados de F1 y F2 829–833 · 143 cotejos desde la lámina 690; sin nuevo envío.
+**Último cotejo para el SVG:** 15 dic., tanda 04:30 Madrid · Huecos de apoyo de F1 a F3 834–838 · 148 cotejos desde la lámina 690; sin nuevo envío.
+
+### Huecos de apoyo de F1 a F3 834–838
+
+837 conecta las sombras entre los dedos con la plantilla en dos huecos, sin oscurecer toda la base. Se leen mejor los dos apoyos al ampliar, pero no queda resuelto el volumen en el pie entero. Estudio sin integrar; 690, control general; máster intacto.
+
+[Cotejo](../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F1_F3_HUECOS_DE_APOYO_COTEJO.jpg) · [Microrrecortes y rojo frente a 832](../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F1_F3_HUECOS_DE_APOYO_MICRORRECORTES.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/scripts/estudio_huecos_apoyo_f1_f3.py) · [Ficha de revisión](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#huecos-de-apoyo-de-f1-a-f3-834838)
 
 ### Arcos pintados de F1 y F2 829–833
 

@@ -1,5 +1,7 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**15 dic., tanda 04:30 Madrid:** [Huecos de apoyo de F1 a F3 834–838](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#huecos-de-apoyo-de-f1-a-f3-834838). 837 conecta las sombras entre los dedos con la plantilla en dos huecos, sin oscurecer toda la base. Se leen mejor los dos apoyos al ampliar, pero no queda resuelto el volumen en el pie entero. Estudio sin integrar; 690, control general; máster intacto.
+
 **15 dic., tanda 04:00 Madrid:** [Arcos pintados de F1 y F2 829–833](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#arcos-pintados-de-f1-y-f2-829833). 832 vuelve a pintar piel y plantilla por separado, sin deformar 690, y acerca el perfil distal de F1 en ampliación. La unión central sigue demasiado clara y el cambio no basta en el pie entero. Estudio sin integrar; 690, control general; máster intacto.
 
 **15 dic., tanda 03:30 Madrid:** [Solape y espesor del talón 825–828](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#solape-y-espesor-del-talón-825828). Los seis cortes muestran que el canto del original es más ancho y que D entra en el apoyo por otro recorrido. 827 ajusta el asiento pintado sin cambiar su geometría, pero no resuelve el solape. Estudio solamente; 690, control general; máster intacto.
