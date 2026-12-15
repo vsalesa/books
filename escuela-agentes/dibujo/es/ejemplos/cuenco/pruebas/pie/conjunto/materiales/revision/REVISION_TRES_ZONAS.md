@@ -1261,3 +1261,23 @@ Desde la raíz de dibujo, con el original aparte y Pillow, NumPy y SciPy:
 ```sh
 python common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/scripts/estudio_perfil_continuo_c.py common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-apoyos-f1-f2/imagenes/PIE_F1_F2_DOS_APOYOS_ESTUDIO.png ORIGINAL.png common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes
 ```
+
+## Entrada al nudo y cosido de C 954–958
+
+**P-05.** 958 recupera la sombra bajo el pliegue sin mover el perfil de 953; el nudo sigue redondo y la puntada no se lee en el pie entero. Estudio local sin integrar; 452 intacta y nota sin cambios.
+
+- **Antes de pintar.** Separar la cara oblicua del cuero, el oscuro bajo la vuelta, el brillo quebrado de la cuerda y el contacto corto. En el original no hay una línea clara uniforme: las fibras visibles salen de pequeñas entradas más oscuras y la cuerda corta el perfil. El borde tapado no se puede medir.
+- [x] **Prueba ejecutada, no aprobada:** 954 prioriza el plano, 955 el asiento, 956 el desgaste y cosido, 957 equilibra los tres y 958 añade dos planos a la vuelta visible del nudo. Se inspeccionaron las cinco exportaciones en recorte y pie entero; la 958 queda como evidencia. 1.072 píxeles cambian (671 con ΔRGB máx. ≥6). Fuera del recuadro local hay igualdad exacta. La referencia solo entra en los cotejos.
+- [ ] **N1 · Rasgo parcial.** Y′ mediana de muestras 5×5, 953 → original → 958: frente 132,4 → 116,0 → 120,3; bajo el pliegue 125,4 → 86,5 → 84,1; cara del giro 149,0 → 138,1 → 143,0; apoyo 151,0 → 133,9 → 132,1. Son muestras de registro, no una medición de anchura ni prueba de oclusión. L2d (0,67), L3e (0,55).
+- [ ] **N2 · Unión no pasa.** El oscuro se lee como entrada, pero la vuelta aún parece tubular y los puntos no parecen hilos anclados. M2d (0,80), L2g (0,45), L5c (0,59); pesos nominales, efectivos no imputados. Las cinco normales alejadas mantienen el perfil aparente y las dos de entrada conservan incertidumbre en el borde oculto.
+- [ ] **N3 · Pie parcial.** Se aprecia el oscuro localizado, no un nudo o un cosido resueltos.
+- [ ] **N4 · Escena no medida.** No se generó una composición temporal completa.
+- **Siguiente:** dejar P-05 y su unión abiertos y rotar a F1/F2. Rehacer apoyo, frente iluminado y sombra propia juntos, sin convertir el halo en un ribete. Mantener P-01, P-02 y P-03 pendientes.
+
+[Cotejo 50 %](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes/PIE_C_ENTRADA_COSIDO_COTEJO.jpg) · [Microrrecortes y rojo vs 953](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes/PIE_C_ENTRADA_COSIDO_MICRORRECORTES.png) · [Normales fijas](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes/PIE_C_ENTRADA_COSIDO_NORMALES.png) · [Serie recorte](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes/PIE_C_ENTRADA_COSIDO_SERIE.jpg) · [Serie pie](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes/PIE_C_ENTRADA_COSIDO_SERIE_PIE.jpg) · [Estudio 958](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes/PIE_C_ENTRADA_COSIDO_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/scripts/estudio_entrada_cosido.py)
+
+Desde la raíz de dibujo con Pillow, NumPy y SciPy:
+
+```sh
+python common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/scripts/estudio_entrada_cosido.py common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_ESTUDIO.png ORIGINAL.png common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes
+```

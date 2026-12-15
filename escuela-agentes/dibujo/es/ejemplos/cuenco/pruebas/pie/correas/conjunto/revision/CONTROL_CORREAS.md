@@ -110,6 +110,8 @@ Al cambiar de foco, actualizar solo las comprobaciones intervenidas y mantener l
 - [ ] **Contacto con piel y amarre** · **Pendiente de comprobación final**. No extender un hueco claro bajo la banda; conservar el solape del lazo.
 - [ ] **Lectura conjunta** · **Pendiente**. El retorno retenido no acredita material, luz ni integración final.
 
+**Entrada al nudo y cosido de C 954–958:** 958 recupera la sombra bajo el pliegue sin mover el perfil de 953; el nudo sigue redondo y la puntada no se lee en el pie entero. Estudio local sin integrar; 452 intacta y nota sin cambios. [Evidencia](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#entrada-al-nudo-y-cosido-de-c-954958).
+
 **Perfil continuo de la correa C 948–953:** Se corrigieron los dos bordes de C hacia el nudo usando la superposición pedida. En 953 desaparece el escalón central más visible; la entrada al nudo aún está demasiado clara y el cosido se lee poco. P-05 sigue abierto; no sube la nota. [Cotejo y método](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#perfil-continuo-de-la-correa-c-948953).
 
 ## D · lateral del talón

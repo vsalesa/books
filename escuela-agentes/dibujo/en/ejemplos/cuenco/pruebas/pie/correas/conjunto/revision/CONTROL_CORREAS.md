@@ -110,6 +110,8 @@ When shifting focus, update only the checks addressed and leave the others with 
 - [ ] **Contact with skin and tie** · **Pending final check**. Do not extend a bright gap under the strap; keep the loop's overlap.
 - [ ] **Overall readability** · **Pending**. Retaining the return does not verify material, light or final integration.
 
+**Strap C knot entry and stitches 954–958:** 958 restores the shadow under the fold without shifting the 953 profile; the knot still reads as round, and the stitching is lost at full-foot scale. Local study, not integrated; 452 is unchanged and so is the score. [Evidence](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#strap-c-knot-entry-and-stitches-954958).
+
 **Continuous profile of strap C 948–953:** Both edges of C were corrected toward the knot using the requested overlay. In 953 the most visible central step is gone; the entry to the knot is still too pale and sewing is barely legible. P-05 remains open, with no score increase. [Evidence and method](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#continuous-profile-of-strap-c-948953).
 
 ## D · heel side

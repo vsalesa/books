@@ -1261,3 +1261,23 @@ From the drawing root with the separate original and Pillow, NumPy, and SciPy:
 ```sh
 python common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/scripts/estudio_perfil_continuo_c.py common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-apoyos-f1-f2/imagenes/PIE_F1_F2_DOS_APOYOS_ESTUDIO.png ORIGINAL.png common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes
 ```
+
+## Strap C knot entry and stitches 954–958
+
+**P-05.** 958 restores the shadow under the fold without shifting the 953 profile; the knot still reads as round, and the stitching is lost at full-foot scale. Local study, not integrated; 452 is unchanged and so is the score.
+
+- **Before painting.** Separate the oblique leather face, the dark area under the turn, the broken cord highlight, and short contact shadow. The reference has no uniform bright line: the exposed fibers emerge from small dark entry points, and the cord interrupts the profile. The occluded edge is not measurable.
+- [x] **Test run, not approved:** 954 emphasizes the plane, 955 contact, 956 wear and stitches, 957 balances all three, and 958 adds two planes to the knot's visible turn. All five exports were inspected in the crop and at full-foot scale; 958 is retained as evidence. 1,072 pixels changed (671 with max ΔRGB ≥6). Exact equality outside the local area. The reference was only used in comparisons.
+- [ ] **N1 · Feature partial.** Median Y′ across 5×5 samples, 953 → reference → 958: front 132.4 → 116.0 → 120.3; under the fold 125.4 → 86.5 → 84.1; turn face 149.0 → 138.1 → 143.0; contact 151.0 → 133.9 → 132.1. These are registered samples, not width measurements or proof of occlusion. L2d (0.67), L3e (0.55).
+- [ ] **N2 · Junction fails.** The dark patch reads as an entry, but the turn is still tubular and marks do not look like anchored threads. M2d (0.80), L2g (0.45), L5c (0.59); nominal weights, effective weights not assigned. The five farther normals preserve the apparent profile, and the hidden edge on both entry normals remains uncertain.
+- [ ] **N3 · Whole foot partial.** Localized darkening is visible, but the knot and stitches do not read as resolved.
+- [ ] **N4 · Scene not measured.** No full temporary composition was made.
+- **Next:** leave P-05 and its junction open and rotate to F1/F2. Rebuild contact, lit front, and self-shadow together without turning the halo into a rim. Keep P-01, P-02, and P-03 open.
+
+[50% overlay](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes/PIE_C_ENTRADA_COSIDO_COTEJO.jpg) · [Crops and red vs 953](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes/PIE_C_ENTRADA_COSIDO_MICRORRECORTES.png) · [Fixed normals](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes/PIE_C_ENTRADA_COSIDO_NORMALES.png) · [Crop series](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes/PIE_C_ENTRADA_COSIDO_SERIE.jpg) · [Full-foot series](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes/PIE_C_ENTRADA_COSIDO_SERIE_PIE.jpg) · [Study 958](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes/PIE_C_ENTRADA_COSIDO_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/scripts/estudio_entrada_cosido.py)
+
+From the drawing root with Pillow, NumPy, and SciPy:
+
+```sh
+python common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/scripts/estudio_entrada_cosido.py common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_ESTUDIO.png ORIGINAL.png common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes
+```

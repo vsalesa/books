@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 15 dic., revisión directa · Perfil continuo de la correa C 948–953 · 0 cotejos desde la lámina 953.
+**Último cotejo para el SVG:** 15 dic., 14:30 Madrid · Entrada al nudo y cosido de C 954–958 · 5 cotejos desde la lámina 953.
+
+### Entrada al nudo y cosido de C 954–958
+
+958 recupera la sombra bajo el pliegue sin mover el perfil de 953; el nudo sigue redondo y la puntada no se lee en el pie entero. Estudio local sin integrar; 452 intacta y nota sin cambios.
+
+[Cotejo 50 %](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes/PIE_C_ENTRADA_COSIDO_COTEJO.jpg) · [Microrrecortes y rojo vs 953](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes/PIE_C_ENTRADA_COSIDO_MICRORRECORTES.png) · [Normales fijas](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes/PIE_C_ENTRADA_COSIDO_NORMALES.png) · [Serie recorte](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes/PIE_C_ENTRADA_COSIDO_SERIE.jpg) · [Serie pie](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes/PIE_C_ENTRADA_COSIDO_SERIE_PIE.jpg) · [Estudio 958](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes/PIE_C_ENTRADA_COSIDO_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/scripts/estudio_entrada_cosido.py)
 
 ### Perfil continuo de la correa C 948–953
 
