@@ -1,5 +1,7 @@
 # Sandalia · Control de todas las correas
 
+**15 dic., tanda 03:30 Madrid:** [Solape y espesor del talón 825–828](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#solape-y-espesor-del-talón-825828). Los seis cortes muestran que el canto del original es más ancho y que D entra en el apoyo por otro recorrido. 827 ajusta el asiento pintado sin cambiar su geometría, pero no resuelve el solape. Estudio solamente; 690, control general; máster intacto.
+
 **15 dic., tanda 03:00 Madrid:** [Pasos de la junta del talón 820–824](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#pasos-de-la-junta-del-talón-820824). 823 corta la línea del talón en dos puntos, pero los cortes suaves aíslan los segmentos oscuros y todavía parecen un ribete. El asiento de D tampoco gana el recorrido de la referencia. 690 sigue de control; máster intacto.
 
 **15 dic., tanda 02:30 Madrid:** [Plantilla canto y giro del talón 815–819](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#plantilla-canto-y-giro-del-talón-815819). 818 aclara la plantilla y separa tres masas del talón, pero el filo oscuro sigue continuo y el cuero de D pierde carácter al reducirse. Se archiva como estudio; 690, control general; máster intacto.

@@ -826,3 +826,18 @@ Regeneración desde el directorio de trabajo, con dependencias de 690: `python /
 Rúbrica en `b8688724a267ddb4cbbe83ef3dbf85e0cae3aab5`: L5c 0,59 (bordes tonales), M2d 0,80 (ruptura u oclusión), L2d 0,67 (giro). Pesos nominales, efectivos no calculados. Sin subida de nota.
 
 Regeneración desde el directorio de trabajo, con dependencias de 690: `python /ruta/scripts/estudio_talon_pasos_de_junta.py /ruta/scripts/estudio_f1_f2_contactos.py original.png 823`.
+
+## Solape y espesor del talón 825–828
+
+**15 dic., tanda 03:30 Madrid.** Los seis cortes muestran que el canto del original es más ancho y que D entra en el apoyo por otro recorrido. 827 ajusta el asiento pintado sin cambiar su geometría, pero no resuelve el solape. Estudio solamente; 690, control general; máster intacto.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_TALON_SOLAPE_Y_ESPESOR_COTEJO.jpg) · [Perfiles y rojo frente a 690](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_TALON_SOLAPE_Y_ESPESOR_PERFILES.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_talon_solape_y_espesor.py)
+
+- [x] Seis cortes verticales a x1195, 1210, 1225, 1240, 1255 y 1270. Anchos visuales aproximados en el recorte registrado: original 13/15/15/14/16/15 px; 690 12/11/12/13/13/12 px. Son marcas de lo que se ve, no espesores físicos ni mediciones automáticas.
+- [ ] La marca dorada de D desemboca aprox. en (1257,324) en original y (1234,320) en 690. La diferencia no es solo de tono. Parte del trayecto observado cae fuera de la máscara actual de D; un arreglo tonal no alcanza el borde adyacente de la piel.
+- [ ] 825 prueba perder el borde interno sin rehacerlo; 826 ensaya giro y un apoyo claro corto; 827 combina ambos y cambia 1.074 px frente a 690 (766 en D, 308 en plantilla); 828 ensancha el asiento. En el pie entero aún se ve el tramo oscuro antiguo. No integra ninguna. No hubo pintura fuera de las máscaras previstas ni cambio en A/B/C.
+- [ ] Siguiente: aparcar este solape sin más correcciones de tono. Retomar F1/F2 en copia pintada a partir del encuentro 813 con plano receptor independiente, y verificar piel/plantilla antes de sombrear. Cuando se vuelva al talón, resolver la forma en un estudio de contorno antes de añadir fibra al canto.
+
+Rúbrica en `079fb876ddc61a68a213fc15a304df62f237e301`: F1a 1,10 (anclas), F2b 0,80 (ancho por tramo), M2d 0,80 (oclusión), P5a 0,40 (contacto como dependencia, no doble penalización). Pesos nominales, efectivos no calculados. Sin subida de nota.
+
+Regeneración desde el directorio de trabajo, con dependencias de 690: `python /ruta/scripts/estudio_talon_solape_y_espesor.py /ruta/scripts/estudio_f1_f2_contactos.py original.png 827`.

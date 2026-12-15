@@ -826,3 +826,18 @@ Reproduce from the working directory with the 690 dependencies: `python /ruta/sc
 Rubric at `b8688724a267ddb4cbbe83ef3dbf85e0cae3aab5`: L5c 0.59 (tonal edges), M2d 0.80 (break or occlusion), L2d 0.67 (turn). Nominal weights, effective weights not calculated. No score increase.
 
 Reproduce from the working directory with the 690 dependencies: `python /ruta/scripts/estudio_talon_pasos_de_junta.py /ruta/scripts/estudio_f1_f2_contactos.py original.png 823`.
+
+## Heel overlap and thickness 825–828
+
+**15 Dec., 03:30 Madrid session.** Six cross-sections show that the reference sidewall is wider and D reaches its seat on a different path. 827 adjusts the painted seat without changing its geometry, but does not resolve the overlap. Study only; 690 remains the overall control and the master is intact.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_TALON_SOLAPE_Y_ESPESOR_COTEJO.jpg) · [Profiles and red against 690](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/imagenes/PIE_TALON_SOLAPE_Y_ESPESOR_PERFILES.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/scripts/estudio_talon_solape_y_espesor.py)
+
+- [x] Six vertical cuts at x1195, 1210, 1225, 1240, 1255 and 1270. Approximate visible widths on the registered crop: reference 13/15/15/14/16/15 px; 690 12/11/12/13/13/12 px. These mark visible edges, not physical thickness or automatic measurements.
+- [ ] The gold mark for D ends near (1257,324) in the reference and (1234,320) on 690. The difference is not just tonal. Part of the observed path falls outside D’s current mask; a value correction will not reach the adjoining skin edge.
+- [ ] 825 tests losing the inner edge without rebuilding it; 826 tests the turn and a short light seat; 827 combines both and changes 1,074 pixels against 690 (766 on D, 308 on the footbed); 828 broadens the seat. The original dark stripe persists at whole-foot size. None were integrated. No painting outside the intended masks and no change to A/B/C.
+- [ ] Next: leave this overlap aside instead of modifying more values. Return to F1/F2 on a painted study copy using the 813 join, with an independent receiving plane; check skin against the footbed before shading. On returning to the heel, resolve its shape in a contour study before adding fiber to the sidewall.
+
+Rubric at `079fb876ddc61a68a213fc15a304df62f237e301`: F1a 1.10 (landmarks), F2b 0.80 (width by section), M2d 0.80 (occlusion), P5a 0.40 (contact as a dependency, no double penalty). Nominal weights, effective weights not calculated. No score increase.
+
+Reproduce from the working directory with the 690 dependencies: `python /ruta/scripts/estudio_talon_solape_y_espesor.py /ruta/scripts/estudio_f1_f2_contactos.py original.png 827`.

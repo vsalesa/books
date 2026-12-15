@@ -5,7 +5,7 @@
 Tick a box only when it scores 4/4, has verified status and has evidence. A trial, provisional selection, 3/4 or missing score does not close a check.
 This list is generated from the [progress board](TABLERO_DE_PROGRESO.md#latest-development-of-the-drawing); do not edit it separately.
 
-**Latest review:** 15 Dec., 03:00 Madrid session · Heel seam transitions 820–824 · 134 comparisons since image 690; no new image sent.
+**Latest review:** 15 Dec., 03:30 Madrid session · Heel overlap and thickness 825–828 · 138 comparisons since image 690; no new image sent.
 
 ## Bowl
 
