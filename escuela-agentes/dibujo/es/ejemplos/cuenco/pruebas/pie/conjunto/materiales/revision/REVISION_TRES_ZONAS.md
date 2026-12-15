@@ -781,3 +781,18 @@ Regeneración desde el directorio de trabajo, con el original de diagnóstico y 
 Rúbrica del commit de entrada `91fde2b360f96b23668d4e9ed361c21c0b8b1010`: F1a, F1b y F1d (1,10 nominal cada una). P5a (0,40) queda pendiente como dependencia de apoyo, no vuelve a penalizar la misma desviación. Pesos efectivos no calculados; sin subida de nota.
 
 Regeneración desde el directorio de trabajo, con el original de diagnóstico y las dependencias de 690: `python /ruta/scripts/estudio_perfil_distal_f1_f3.py /ruta/materiales/scripts original.png 809`.
+
+## Dos arcos de apoyo F1 y F2 811–814
+
+**15 dic., tanda 02:00 Madrid.** 813 separa los dos arcos y el plano de plantilla, pero el dibujo aún conserva el perfil anterior. Es un mapa de construcción, no una pintura corregida. 690 sigue de control y el máster está intacto.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F1_F2_ARCOS_COTEJO.jpg) · [Planos independientes](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F1_F2_ARCOS_PLANOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/scripts/estudio_arcos_f1_f2.py)
+
+- [x] Cuatro mapas cotejados con el original, 690 y la superposición al 50 %. Las curvas delimitan solo el tramo visible; el corte superior recto es el límite del mapa, no parte del dedo.
+- [ ] 811 sustituye el arco de F1 y deja el de F2; 812 hace lo contrario. En ambos, los puntos del entrante no coinciden (x1003 y x1005). No trasladar un solo arco como si la unión estuviera resuelta.
+- [ ] 813 reúne ambos en (1003,387) y separa el plano receptor con una máscara de otro color. 814 baja el encuentro un píxel y aplana más F2. La 813 conserva mejor la curvatura desigual; ninguna es todavía una corrección visible en el pie limpio. No se repintó ni se deformó el raster, ni se incorporaron píxeles de la referencia.
+- [ ] Siguiente: aparcar los dedos y volver al talón: separar plataforma, canto de caña y giro de B/D. Al retomar dedos, probar el encuentro de 813 en una copia pintada, no como línea sobre los valores viejos.
+
+Rúbrica en `0713e77905174a368df8f50596116b04bcaf7da5`: F1a, F1b, F1d y F1e (1,10 nominal cada una). P5a (0,40) sigue pendiente: que dos curvas se encuentren en un mapa no demuestra apoyo. Pesos efectivos no calculados, sin subida de nota.
+
+Regeneración desde el directorio de trabajo, con las dependencias de 690 y el original de diagnóstico: `python /ruta/scripts/estudio_arcos_f1_f2.py /ruta/materiales/scripts original.png`.

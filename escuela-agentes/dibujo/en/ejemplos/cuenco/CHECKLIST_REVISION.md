@@ -5,7 +5,7 @@
 Tick a box only when it scores 4/4, has verified status and has evidence. A trial, provisional selection, 3/4 or missing score does not close a check.
 This list is generated from the [progress board](TABLERO_DE_PROGRESO.md#latest-development-of-the-drawing); do not edit it separately.
 
-**Latest review:** 15 Dec., 01:00 Madrid session · F1 to F3 profile landmarks 805–810 · 120 comparisons since image 690; no new image sent.
+**Latest review:** 15 Dec., 02:00 Madrid session · Two contact arcs for F1 and F2 811–814 · 124 comparisons since image 690; no new image sent.
 
 ## Bowl
 

@@ -31,7 +31,9 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 15 Dec., 01:00 Madrid session · F1 to F3 profile landmarks 805–810 · 120 comparisons since image 690; no new image sent.
+**Latest comparison for the SVG:** 15 Dec., 02:00 Madrid session · Two contact arcs for F1 and F2 811–814 · 124 comparisons since image 690; no new image sent.
+
+**15 Dec., 02:00 Madrid session:** [Two contact arcs for F1 and F2 811–814](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#two-contact-arcs-for-f1-and-f2-811814). 813 separates the two arcs from the footbed plane, but the drawing still keeps its previous profile. This is a construction map, not a corrected painting. 690 remains the control and the master is intact.
 
 **15 Dec., 01:00 Madrid session:** [F1 to F3 profile landmarks 805–810](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#f1-to-f3-profile-landmarks-805810). 809 brings the big toe’s lower edge closer to the original, but stretches it instead of rebuilding its arc. At whole-foot size the toe still lacks contact. 809 remains a study and 690 the overall control; the master is intact.
 

@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**15 Dec., 02:00 Madrid session:** [Two contact arcs for F1 and F2 811–814](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#two-contact-arcs-for-f1-and-f2-811814). 813 separates the two arcs from the footbed plane, but the drawing still keeps its previous profile. This is a construction map, not a corrected painting. 690 remains the control and the master is intact.
+
 **15 Dec., 01:00 Madrid session:** [F1 to F3 profile landmarks 805–810](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#f1-to-f3-profile-landmarks-805810). 809 brings the big toe’s lower edge closer to the original, but stretches it instead of rebuilding its arc. At whole-foot size the toe still lacks contact. 809 remains a study and 690 the overall control; the master is intact.
 
 **15 Dec., 00:30 Madrid session:** [F1 contact and F2 and F3 planes 799–804](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#f1-contact-and-f2-and-f3-planes-799804). 803 tests the cast shadow on the footbed and the transition between toes separately. The shadow is still detached from the tip along part of its path and F2 does not gain the original’s profile. 803 remains a study and 690 the overall control; the master is intact.

@@ -781,3 +781,18 @@ Reproduce from the working directory with the diagnostic reference and the 690 d
 Rubric at input commit `91fde2b360f96b23668d4e9ed361c21c0b8b1010`: F1a, F1b and F1d (1.10 nominal each). P5a (0.40) remains open as a contact dependency; it does not penalize the same offset twice. Effective weights not calculated; no score increase.
 
 Reproduce from the working directory with the diagnostic reference and the 690 dependencies: `python /ruta/scripts/estudio_perfil_distal_f1_f3.py /ruta/materiales/scripts original.png 809`.
+
+## Two contact arcs for F1 and F2 811–814
+
+**15 Dec., 02:00 Madrid session.** 813 separates the two arcs from the footbed plane, but the drawing still keeps its previous profile. This is a construction map, not a corrected painting. 690 remains the control and the master is intact.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F1_F2_ARCOS_COTEJO.jpg) · [Independent planes](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F1_F2_ARCOS_PLANOS.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/scripts/estudio_arcos_f1_f2.py)
+
+- [x] Four maps checked against the original, 690 and the 50% overlay. Curves mark the visible section only; the straight top cut is the limit of the map, not part of the toe.
+- [ ] 811 substitutes the F1 arc but keeps F2; 812 does the reverse. In both, the entry points do not coincide (x1003 and x1005). Do not carry over one arc as if the join were solved.
+- [ ] 813 brings both together at (1003,387) and separates the receiving plane with another mask color. 814 lowers the join one pixel and flattens F2 further. 813 better retains the unequal curvature; neither is yet a visible correction on the clean whole foot. The raster was not repainted or distorted, and no reference pixels were incorporated.
+- [ ] Next: set the toes aside and return to the heel: separate the footbed, cane sidewall, and the turn of B/D. When resuming the toes, test 813’s join on a painted study copy, not a line over the old values.
+
+Rubric at `0713e77905174a368df8f50596116b04bcaf7da5`: F1a, F1b, F1d and F1e (1.10 nominal each). P5a (0.40) remains open: joining curves on a map does not prove contact. Effective weights not calculated; no score increase.
+
+Reproduce from the working directory with the 690 dependencies and the diagnostic reference: `python /ruta/scripts/estudio_arcos_f1_f2.py /ruta/materiales/scripts original.png`.
