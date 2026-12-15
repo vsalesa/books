@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 15 dic., tanda 11:00 Madrid · Perfil y anchura de la correa C 907–911 · 5 cotejos desde la lámina 906.
+**Último cotejo para el SVG:** 15 dic., tanda 11:30 Madrid · Encaje de la banda C en el nudo 912–917 · 11 cotejos desde la lámina 906.
+
+### Encaje de la banda C en el nudo 912–917
+
+917 retira parte del escalón junto al nudo y añade una cuña de sombra debajo de la banda. Mejora el encaje en el recorte, pero el giro todavía parece un tubo liso y la vuelta exterior no se separa bien de D en el pie entero. Estudio 917 sin integrar; 911 como control de perfil, 906 como control de amarre, 690 control general; máster intacto.
+
+[Cotejo y superposición 50 %](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/encaje-nudo/imagenes/PIE_ENCAJE_CORREA_C_COTEJO.jpg) · [Recortes y rojo frente a 911](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/encaje-nudo/imagenes/PIE_ENCAJE_CORREA_C_MICRORRECORTES.png) · [Serie inspeccionada](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/encaje-nudo/imagenes/PIE_ENCAJE_CORREA_C_SERIE.jpg) · [Estudio 917](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/encaje-nudo/imagenes/PIE_ENCAJE_CORREA_C_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/encaje-nudo/scripts/estudio_encaje_nudo_c.py) · [Ficha](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#encaje-de-la-banda-c-en-el-nudo-912917)
 
 ### Perfil y anchura de la correa C 907–911
 

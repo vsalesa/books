@@ -1121,3 +1121,21 @@ Siguiente: revisar solo la boca del nudo desde un recorte ancho, separar dónde 
 [Cotejo y superposición 50 %](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-y-anchura/imagenes/PIE_PERFIL_CORREA_C_COTEJO.jpg) · [Recortes y rojo frente a 906](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-y-anchura/imagenes/PIE_PERFIL_CORREA_C_MICRORRECORTES.png) · [Siete secciones](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-y-anchura/imagenes/PIE_PERFIL_CORREA_C_SECCIONES.png) · [Serie inspeccionada](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-y-anchura/imagenes/PIE_PERFIL_CORREA_C_SERIE.jpg) · [Estudio 911](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-y-anchura/imagenes/PIE_PERFIL_CORREA_C_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-y-anchura/scripts/estudio_perfil_c.py)
 
 Reproduce desde la carpeta de la serie: python scripts/estudio_perfil_c.py /ruta/base906.png /ruta/original.png imagenes. El original es para medir y cotejar, no se usa en la pintura.
+
+
+### Encaje de la banda C en el nudo 912–917
+
+**Observación previa.** En el tramo x1220–1233, la vista amplia revela tres señales: termina el cuero, hay una sombra apretada donde entra bajo la vuelta y se abre una cuña corta sobre la piel. No son un contorno único. El extremo queda tapado por el frente del nudo. La 911 tenía un diente alto, cuero abombado en la unión y piel casi lisa debajo. Se reconstruyó solo el tramo visible y se protegió el cabo; no se inventó un retorno.
+
+**P-05.** 917 retira parte del escalón junto al nudo y añade una cuña de sombra debajo de la banda. Mejora el encaje en el recorte, pero el giro todavía parece un tubo liso y la vuelta exterior no se separa bien de D en el pie entero. Estudio 917 sin integrar; 911 como control de perfil, 906 como control de amarre, 690 control general; máster intacto.
+
+- [ ] **N1, perfil y valor · parcial (F1b 1,10; F2b 0,80; L2d 0,67).** El canto alto converge mejor en recorte. Tres normales en x1226/1228/1230 dan de objetivo ≈22 px; son trazas de diseño, no anchos verificados en la pintura final ni comparables directamente con los de 911 de la tanda anterior (cambió la traza). Y′ local de cara central 911→original→917: 125,4→144,2→136,1.
+- [ ] **N2, contacto · parcial y no pasa (P3a 0,50; P5a 0,40; M2d 0,80; L3e 0,55).** Y′ en la entrada oscura 123,4→98,0→99,1, pero en la piel bajo la unión 193,0→86,5→122,0 y en el escalón alto 189,2→171,8→203,3. La sombra está más anclada, la piel alta aún queda demasiado clara. Núcleo de la vuelta y cabo congelados.
+- [ ] **N3, pie · parcial.** Cambio en recorte más claro que en conjunto. 2.038 px distintos (1.057 con ΔRGB máx. ≥6); no son una medida de calidad. La vuelta exterior aún se pega visualmente a D.
+- [ ] **N4, escena · no medida.** No se reintegra ni se toca el máster. Sin cambio de nota; rúbrica v2, pesos nominales, efectivos no calculados.
+
+Siguiente: rotar al cruce A/B. Recuperar C solo con otro planteamiento del giro (dos caras de la vuelta, costura y relación con D), no insistir en oscurecer la misma cuña.
+
+[Cotejo y superposición 50 %](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/encaje-nudo/imagenes/PIE_ENCAJE_CORREA_C_COTEJO.jpg) · [Recortes y rojo frente a 911](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/encaje-nudo/imagenes/PIE_ENCAJE_CORREA_C_MICRORRECORTES.png) · [Serie inspeccionada](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/encaje-nudo/imagenes/PIE_ENCAJE_CORREA_C_SERIE.jpg) · [Estudio 917](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/encaje-nudo/imagenes/PIE_ENCAJE_CORREA_C_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/encaje-nudo/scripts/estudio_encaje_nudo_c.py)
+
+Reproduce desde la carpeta de la serie: python scripts/estudio_encaje_nudo_c.py /ruta/base911.png /ruta/original.png imagenes. El original es para medir y cotejar, no se usa en la pintura.

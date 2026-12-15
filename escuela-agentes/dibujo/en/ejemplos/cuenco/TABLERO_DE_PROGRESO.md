@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 15 Dec., 11:00 Madrid session · Profile and width of strap C 907–911 · 5 comparisons since study 906.
+**Latest comparison for the SVG:** 15 Dec., 11:30 Madrid session · Seating strap C into the knot 912–917 · 11 comparisons since study 906.
+
+### Seating strap C into the knot 912–917
+
+917 removes part of the step by the knot and adds a shadow wedge beneath the band. It seats better in the crop, but the knot still looks tubular and the outer turn does not separate clearly from D in the whole foot. 917 stays unintegrated; retain 911 as profile control, 906 as knot control, 690 as general control; master untouched.
+
+[Comparison and 50% overlay](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/encaje-nudo/imagenes/PIE_ENCAJE_CORREA_C_COTEJO.jpg) · [Crops and red vs 911](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/encaje-nudo/imagenes/PIE_ENCAJE_CORREA_C_MICRORRECORTES.png) · [Inspected series](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/encaje-nudo/imagenes/PIE_ENCAJE_CORREA_C_SERIE.jpg) · [Study 917](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/encaje-nudo/imagenes/PIE_ENCAJE_CORREA_C_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/encaje-nudo/scripts/estudio_encaje_nudo_c.py) · [Review](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#seating-strap-c-into-the-knot-912917)
 
 ### Profile and width of strap C 907–911
 

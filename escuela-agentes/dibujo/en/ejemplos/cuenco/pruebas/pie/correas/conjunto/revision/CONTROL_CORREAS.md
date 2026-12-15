@@ -90,6 +90,8 @@ When shifting focus, update only the checks addressed and leave the others with 
 
 ## C · ankle
 
+**15 Dec., 11:30 Madrid session:** 917 removes part of the step by the knot and adds a shadow wedge beneath the band. It seats better in the crop, but the knot still looks tubular and the outer turn does not separate clearly from D in the whole foot. 917 stays unintegrated; retain 911 as profile control, 906 as knot control, 690 as general control; master untouched. [Comparison and P-05 checks](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#seating-strap-c-into-the-knot-912917).
+
 **15 Dec., 11:00 Madrid session:** 911 lowers and narrows the visible ankle band while preserving the knot, return and heel. The middle section is closer to the reference, but the knot entry is still too wide and the leather lacks the original changes in value and natural stitching. The mid-face ended too dark in one section and remains too light in others. Unintegrated study, no grade change; retain 906 as tie control, 690 as general control, and leave the master untouched. [Comparison and P-05 checks](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#profile-and-width-of-strap-c-907911).
 
 **15 Dec., 10:30 Madrid session:** 906 replaces hollow outlines with a turned knot and a longer tail with two visible faces. The change reads in the whole foot, but the knot highlight remains even, traces of the old loop survive, and the band leather is still regular. 906 remains an unintegrated study; 901 is the heel study; 889, tonal control; 690, general control; master untouched. [Comparison and P-05 checks](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#fastening-overlap-and-ankle-contact-902906).

@@ -1121,3 +1121,21 @@ Next: inspect only the knot entry in a wider crop, separate the end of the band 
 [Comparison and 50% overlay](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-y-anchura/imagenes/PIE_PERFIL_CORREA_C_COTEJO.jpg) · [Crops and red vs 906](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-y-anchura/imagenes/PIE_PERFIL_CORREA_C_MICRORRECORTES.png) · [Seven sections](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-y-anchura/imagenes/PIE_PERFIL_CORREA_C_SECCIONES.png) · [Inspected series](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-y-anchura/imagenes/PIE_PERFIL_CORREA_C_SERIE.jpg) · [Study 911](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-y-anchura/imagenes/PIE_PERFIL_CORREA_C_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-y-anchura/scripts/estudio_perfil_c.py)
 
 Replay from the series folder: python scripts/estudio_perfil_c.py /path/base906.png /path/original.png imagenes. The reference is used for measurements and comparison, not for painting.
+
+
+### Seating strap C into the knot 912–917
+
+**Before painting.** The wide view of x1220–1233 reveals three signals: the leather end, a tight shadow where it goes under the turn, and a short widening wedge over skin. They are not one outline. The front of the knot covers the end. 911 had a high tooth, a swollen leather junction and nearly uniform skin underneath. Only the visible section was rebuilt; the tail was protected and no hidden return was invented.
+
+**P-05.** 917 removes part of the step by the knot and adds a shadow wedge beneath the band. It seats better in the crop, but the knot still looks tubular and the outer turn does not separate clearly from D in the whole foot. 917 stays unintegrated; retain 911 as profile control, 906 as knot control, 690 as general control; master untouched.
+
+- [ ] **N1, profile and value · partial (F1b 1.10; F2b 0.80; L2d 0.67).** The upper edge flows into the knot better in the crop. Three normals at x1226/1228/1230 suggest a target of ≈22 px; these are design traces, not verified widths in the finished paint or comparable directly to 911 figures in the earlier session (the trace changed). Local Y′ for mid-face, 911→reference→917: 125.4→144.2→136.1.
+- [ ] **N2, contact · partial and fails (P3a 0.50; P5a 0.40; M2d 0.80; L3e 0.55).** Y′ at the dark entrance 123.4→98.0→99.1, but on skin underneath 193.0→86.5→122.0 and above the step 189.2→171.8→203.3. The cast shadow has a clearer root, but the upper skin remains too light. Turn core and tail held unchanged.
+- [ ] **N3, whole foot · partial.** The change is clearer in the crop than in the foot. 2,038 pixels differ (1,057 with max RGB Δ ≥6); this is not a quality measure. Outer turn still visually merges with D.
+- [ ] **N4, scene · unmeasured.** No integration or master changes. No grade change; rubric v2 nominal weights, effective weights not calculated.
+
+Next: rotate to the A/B crossing. Revisit C only with a different approach to the turn (two faces, stitching and relation to D), not by darkening the same wedge again.
+
+[Comparison and 50% overlay](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/encaje-nudo/imagenes/PIE_ENCAJE_CORREA_C_COTEJO.jpg) · [Crops and red vs 911](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/encaje-nudo/imagenes/PIE_ENCAJE_CORREA_C_MICRORRECORTES.png) · [Inspected series](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/encaje-nudo/imagenes/PIE_ENCAJE_CORREA_C_SERIE.jpg) · [Study 917](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/encaje-nudo/imagenes/PIE_ENCAJE_CORREA_C_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/encaje-nudo/scripts/estudio_encaje_nudo_c.py)
+
+Replay from the series folder: python scripts/estudio_encaje_nudo_c.py /path/base911.png /path/original.png imagenes. The reference is used for measurements and comparison, not for painting.
