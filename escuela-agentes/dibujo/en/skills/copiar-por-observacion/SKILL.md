@@ -17,6 +17,8 @@ For a **new composition**, use [Object self-description](subskills/observacion/A
 
 This is progressive scaffolding, not model training. The starting package is **a brief for a new scene, authorized visual references, and a pinned revision of this skill**. No previous chat or worked example is needed. Distinguish an observation study from a new illustration. Never trace, import or transfer reference pixels into the artwork. Only recreate a composition when explicitly commissioned as a study. Do not replace approved art.
 
+**Divide for coverage; rebuild in context.** Use [integrated reconstruction by area](BUCLE_REVISION_VISUAL.md#integrated-reconstruction-by-area): observe from the whole to the detail and widen the view whenever a relationship requires it. Each candidate addresses failing shape, color, lights, shadows, gradients and texture together; layers are checks, not separate rounds.
+
 ## Two working modes
 
 - **Observation study:** reproduce the framing or elements if that is the brief, without transferring pixels. Use the study to isolate and improve technique.
@@ -36,9 +38,9 @@ A practice discovers and tests a rule. On a new commission, load the rules relev
 
 **Required loop: observe → note → correct → observe again.** Revisit the reference and current work at the same scale; note the most consequential visible discrepancy, likely cause, and acceptance test; change one testable variable; compare again in the crop and full scene. If it does not improve the test, introduces a regression, or only appears in an exaggerated diagnostic, revert and observe again. Record whether the attempt was adopted, kept only as an experiment, or remains open. Repeat until the area meets its stated criterion; more iterations do not mean a pass.
 
-**Build from less to more, iterating within each level.** After closing observation, lock the silhouette, placement, relative scale, tilt and support. A good silhouette is faithful and natural, not necessarily symmetrical. If it fails as a filled shape, do not compensate with grain. Model light, halftone, form shadow and contact next; on cloth, the ridge-to-valley value transition communicates relief before weave. Change one cause at a time. Only after it passes, add material, grain and selective highlights. If an edge moves, revalidate every dependent shadow, value transition and texture.
+**Build from less to more, iterating within each level.** After closing observation, lock the silhouette, placement, relative scale, tilt and support. A good silhouette is faithful and natural, not necessarily symmetrical. If it fails as a filled shape, do not compensate with grain. Model light, halftone, form shadow and contact next; on cloth, the ridge-to-valley value transition communicates relief before weave. Isolate causes for diagnosis; address all failing cues in the same candidate. Only after it passes, add material, grain and selective highlights. If an edge moves, revalidate every dependent shadow, value transition and texture.
 
-**Use the [drawing review loop](BUCLE_REVISION_VISUAL.md#english-summary)** to order the variables per zone, test one cause at a time, and check regressions.
+**Use the [drawing review loop](BUCLE_REVISION_VISUAL.md#english-summary)** to order the variables per zone, test diagnostic controls and the integrated candidate, and check regressions.
 
 For close replication or combining sources, apply [verifiable micro-detail and complementary references](BUCLE_REVISION_VISUAL.md#verifiable-micro-detail-and-complementary-references).
 
@@ -60,7 +62,7 @@ Start with the [Observation subskill](subskills/observacion/SKILL.md) for propor
 
 Start with the intact reference to establish light, gesture and focus. Then make **inspection crops at native resolution**, one per question, leaving enough surrounding context to see the join, neighboring plane or cast shadow. Record source, crop bounds, purpose, what you see, likely cause, drawing action and acceptance test. Do not use any crop as a tracing guide, texture or image layer; do not distribute crops from sources you cannot share. If the resolution does not show a detail, mark it unknown rather than inventing it.
 
-**Use simple geometry to construct, not to finish.** Random edge wobble is not organic detail. Record `what I see → probable cause → what I will draw → how I will test it`. Redraw a single cause on an editable layer. Bend, taper and lose edges where tension, form, growth, occlusion or gesture explains them. Change one cause at a time, then inspect both the crop and the full output.
+**Use simple geometry to construct, not to finish.** Random edge wobble is not organic detail. Record `what I see → probable cause → what I will draw → how I will test it`. Keep causes on editable layers and assess their combined result. Bend, taper and lose edges where tension, form, growth, occlusion or gesture explains them. Inspect the combined edit in both the crop and the full output.
 
 | Subject | Surface-only shortcut | Useful detail and check |
 |---|---|---|
@@ -141,12 +143,12 @@ Use **structure → form and shadows → joins → microdetail**. A focal elemen
 - Assign dominant, supporting and focal-accent colors. Start with about 3–5 useful families plus paper/neutrals; do not make that a quota. Distinguish persistent identity/material colors from changes caused by lighting.
 - Compare value and color thumbnails: if a required edge disappears in gray, change local value or edge treatment; then check hue, temperature and saturation separately in color.
 - For each important material save swatches: local color, light, midtone, shadow, bounce and deepest contact where visible. Set the actual light/ambient temperature first; do not assume warm light always implies cool shadows. Compare how skin, wood, pottery, leather and cloth differ in value, hue, edge and finish.
-- Change one dimension at a time: value for lost separation, saturation for distracting areas, hue/temperature for inconsistent lighting. Use subtle shifts and reflected hues at turns; do not coat the image with a uniform tint. Inspect bleed, halos, posterization, highlight roll-off and grain at 100%; at output size they should support volume.
+- To diagnose color, isolate dimensions: value for lost separation, saturation for distracting areas, hue/temperature for inconsistent lighting. Use subtle shifts and reflected hues at turns; do not coat the image with a uniform tint. Inspect bleed, halos, posterization, highlight roll-off and grain at 100%; at output size they should support volume.
 - Reopen the final file. Embed sRGB for screen where supported; for print, convert only a copy using the specified profile and keep the master. If print reproduction is untested, say so. Test transparent outputs against light and dark backgrounds.
 
 ## Diagnose and validate
 
-Write 2–4 scene-specific risks and an observable pass condition before polishing. Work down the causal order: composition → geometry → light/contact/occlusion → material/color → microdetail. Preserve the baseline; toggle the adjustment and compare with both source and previous attempt. Change one cause per iteration. If it gets worse elsewhere, revert or freeze other layers and retest. Check the region closely **and** the whole scene. A layer pass does not approve the element, composition or transfer.
+Write 2–4 scene-specific risks and an observable pass condition before polishing. Work down the causal order: composition → geometry → light/contact/occlusion → material/color → microdetail. Preserve the baseline; toggle the adjustment and compare with both source and previous attempt. Address all failing cues per area in one candidate. If it gets worse elsewhere, revert or freeze other layers and retest. Check the region closely **and** the whole scene. A layer pass does not approve the element, composition or transfer.
 
 | Failure | First change | Pass test |
 |---|---|---|

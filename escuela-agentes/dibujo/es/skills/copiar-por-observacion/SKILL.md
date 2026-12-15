@@ -17,6 +17,8 @@ Para una **composición nueva**, activa la [autodescripción de objetos](subskil
 
 La referencia permite leer decisiones visuales, no trasladar píxeles. La salida son **reglas comprobables y un plan de ejecución**, no una descripción genérica del estilo. Es apuntalamiento progresivo: se guarda lo que ayuda y se retira al probar una tarea nueva. No se entrenan los pesos del modelo.
 
+**Divide para no omitir; reconstruye en conjunto.** Aplica la [reconstrucción integral por zona](BUCLE_REVISION_VISUAL.md#reconstrucción-integral-por-zona): observa del conjunto al detalle y vuelve a abrir el encuadre si una relación lo exige. En cada candidato corrige juntas las señales de forma, color, luces, sombras, gradientes y textura que fallen; las capas son controles, no rondas separadas.
+
 ## Dos modos de trabajo
 
 - **Estudio de observación:** recrea encuadre o elementos si ese es el encargo, sin trasladar píxeles. Sirve para aprender y corregir técnica.
@@ -34,7 +36,7 @@ Empieza por la [subskill de Observación](subskills/observacion/SKILL.md) si vas
 
 **No te quedes en la superficie.** Abre el original completo, sitúa la dirección de luz, el gesto y el foco y luego haz recortes **de observación**, a resolución nativa. Toma un recorte por pregunta: ¿dónde se dobla el cuero?, ¿cómo gira un pómulo?, ¿dónde se esconde un rizo?, ¿qué parte de la expresión se lee en una comisura? Incluye alrededor suficiente para ver el anclaje, el plano vecino o la sombra. Conserva un mapa de recortes (fuente, coordenadas y propósito); no uses el recorte como fondo, textura o calco. No publiques recortes de una fuente no autorizada para compartir.
 
-**Forma de base sí; geometría perfecta como acabado, no.** Una curva no se vuelve orgánica al añadir ruido al borde. En el recorte identifica **qué causa** el cambio: tensión, giro, apoyo, superposición, dirección de crecimiento o gesto. Registra `lo que veo → causa probable → qué voy a dibujar → cómo lo voy a comprobar`. Si el original no resuelve el detalle, márcalo como incierto; no inventes por haber ampliado. Redibuja una causa a la vez en una capa editable. Compara el recorte a 100 % y el conjunto a tamaño de salida; conservar solo los detalles que mejoran la lectura.
+**Forma de base sí; geometría perfecta como acabado, no.** Una curva no se vuelve orgánica al añadir ruido al borde. En el recorte identifica **qué causa** el cambio: tensión, giro, apoyo, superposición, dirección de crecimiento o gesto. Registra `lo que veo → causa probable → qué voy a dibujar → cómo lo voy a comprobar`. Si el original no resuelve el detalle, márcalo como incierto; no inventes por haber ampliado. Separa las causas en capas editables y valídalas juntas en el candidato. Compara el recorte a 100 % y el conjunto a tamaño de salida; conservar solo los detalles que mejoran la lectura.
 
 | Motivo | Insuficiente: copiar superficie o forma ideal | Detalle útil y control |
 |---|---|---|
@@ -88,7 +90,7 @@ Si una fuente no resuelve una pregunta del análisis, abrir [búsqueda y síntes
 
 En una práctica se descubre y prueba una regla. En un encargo nuevo se cargan desde el inicio solo las reglas que apliquen al medio, material y escena, con su alcance y evidencia. Si no han pasado una segunda escena, úsalas como hipótesis, no como garantías. Después de pintar vuelve al mismo mapa de observación: mejora demostrada, pendiente o no que aplicar.
 
-**Ciclo obligatorio: observar → apuntar → corregir → volver a observar.** En cada vuelta, mirar de nuevo el original y la versión vigente a la misma escala; apuntar la diferencia más importante, su causa probable y un criterio visible; corregir solo una variable comprobable; volver a comparar en el recorte y en el conjunto. Si no mejora el criterio, crea regresión o solo se ve en un mapa amplificado, revertir y volver a observar. Registrar la decisión como «adoptar», «ensayo no incorporado» o «pendiente». Repetir hasta que la zona pase su criterio documentado; no declarar empate por número de iteraciones, ni encadenar capas finas sobre una base que aún falla.
+**Ciclo obligatorio: observar → apuntar → corregir → volver a observar.** En cada vuelta, mirar de nuevo el original y la versión vigente a la misma escala; apuntar la diferencia más importante, su causa probable y un criterio visible; corregir juntas las variables fallidas de la zona; volver a comparar en el recorte y en el conjunto. Si no mejora el criterio, crea regresión o solo se ve en un mapa amplificado, revertir y volver a observar. Registrar la decisión como «adoptar», «ensayo no incorporado» o «pendiente». Repetir hasta que la zona pase su criterio documentado; no declarar empate por número de iteraciones, ni encadenar capas finas sobre una base que aún falla.
 
 **De menos a más, iterando dentro de cada nivel.** Tras cerrar el análisis, fija la silueta y su colocación, escala, inclinación y apoyos. Una silueta «perfecta» aquí significa fiel, bien colocada y natural, no una curva simétrica. Si falla al verla rellena, no la maquilles con grano. Después modela luz, media tinta, sombra propia y contacto; en los pliegues, el contraste entre cresta y valle describe el relieve antes de la trama. Itera una causa cada vez. Solo al pasar añade material, grano y claros o brillos selectivos. Al mover un contorno, invalida y vuelve a comprobar luces, sombras y textura dependientes.
 
@@ -106,7 +108,7 @@ Para reproducir detalles finos o combinar fuentes, aplica [microdetalle verifica
 2. **Observar a dos tamaños.** En miniatura, identificar tamaños relativos, huecos, punto de vista, luz, apoyos y qué objeto tapa a cuál. En detalle, distinguir trazo por material: dirección, presión aparente, densidad y borde. Separar siempre **lo que se ve** de **cómo se cree que se hizo**. «Grafito» por sí solo no es una técnica.
 3. **Guardar reglas.** Cada regla lleva identificador, observación y ubicación, acción, comprobación, alcance y estado: hipótesis, probada en ese ejercicio o transferida. Una medida visual es aproximada. No presentar cambios de grosor por código como presión física. No convertir proporciones de una vista en normas universales.
 
-4. **Preparar el plan.** Definir el marco común: dimensiones, unidad ancla (p. ej., ancho del objeto dominante), posiciones, luz, suelo y orden de capas. Trazar las dependencias, la salida de cada paso y qué autoriza a avanzar. Una variable o una pieza por pasada. Reservar la escala común incluso al dibujar a gran aumento.
+4. **Preparar el plan.** Definir el marco común: dimensiones, unidad ancla (p. ej., ancho del objeto dominante), posiciones, luz, suelo y orden de capas. Trazar las dependencias, la salida de cada paso y qué autoriza a avanzar. Un candidato completo por zona; ensayos aislados solo como controles. Reservar la escala común incluso al dibujar a gran aumento.
 
 ## Núcleo de la escuela: iterar por capas
 
@@ -114,7 +116,7 @@ Aplica [Capa, elemento y composición](BUCLE_REVISION_VISUAL.md#tres-escalas-de-
 
 ## Acabado: llegar al mínimo detalle sin perder la forma
 
-No aprobar una pieza porque se reconozca. Revisar **estructura → volumen y sombras → uniones → microdetalle**. Corregir una capa a la vez. Ante un fallo de silueta, inclinación o perspectiva, volver a la estructura; añadir textura o subir el contraste no lo resuelve.
+No aprobar una pieza porque se reconozca. Revisar **estructura → volumen y sombras → uniones → microdetalle**. Conservar capas separadas, pero corregir juntas todas las señales fallidas. Ante un fallo de silueta, inclinación o perspectiva, volver a la estructura; añadir textura o subir el contraste no lo resuelve.
 
 **Nivel de detalle exigido.** En una pieza importante no basta con que se reconozca de lejos. Construir primero la forma y el gesto; después resolver, uno a uno, las articulaciones, solapes, bordes perdidos y detalles que explican el volumen. Comprobarlos al 100 % y volver a tamaño de salida para ver si el conjunto sigue natural. Si parecen piezas pegadas, corregir su nacimiento y sus planos antes de añadir más rayas. Este listón vale también para otras anatomías, uniones y materiales; elegir las señales propias de cada motivo.
 
