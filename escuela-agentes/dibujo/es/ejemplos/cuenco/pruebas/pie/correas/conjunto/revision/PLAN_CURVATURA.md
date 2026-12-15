@@ -1,5 +1,9 @@
 # Perfiles de las correas · 18 correcciones pendientes
 
+**Seguimiento 990:** Se revisaron los 18 puntos antes de dibujar. Siete correcciones ensayadas juntas (2.006 píxeles frente a 989), sin cambios de longitud ni textura. 990 es estudio, no base aprobada. 982 y máster 452 intactos; siguen abiertas las 18 casillas.
+
+[Repaso completo A1–D5 y resultados](../encajes-visibles/revision/REVISION_990.md)
+
 **Seguimiento 989:** 989 es una prueba: 18 puntos recorridos antes de dibujar, nueve correcciones nuevas y una reversión en una salida (4.345 píxeles frente a 988). Conserva D3 y D5; la 982 y el máster 452 no cambian. Las 18 casillas siguen pendientes.
 
 [Repaso completo A1–D5 y resultados](../barrido-abcd/revision/REVISION_989.md)

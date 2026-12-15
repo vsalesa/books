@@ -33,7 +33,17 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 15 dic., 23:00 Madrid · Perfiles de A a D 989 · 36 cotejos desde la lámina 953.
+**Último cotejo para el SVG:** 15 dic., 23:30 Madrid · Encuentros visibles en A–D 990 · 37 cotejos desde la lámina 953.
+
+### Encuentros visibles en A–D 990
+
+Se revisaron los 18 puntos antes de dibujar. Siete correcciones ensayadas juntas (2.006 píxeles frente a 989), sin cambios de longitud ni textura. 990 es estudio, no base aprobada. 982 y máster 452 intactos; siguen abiertas las 18 casillas.
+
+[Registro numerado de los 18 puntos](pruebas/pie/correas/conjunto/encajes-visibles/revision/REVISION_990.md) · [Pie entero/rojo](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/ENCAJES_990_PIE.jpg) · [A](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/ENCAJES_990_A.jpg) · [B](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/ENCAJES_990_B.jpg) · [C](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/ENCAJES_990_C.jpg) · [D](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/ENCAJES_990_D.jpg) · [Lecturas](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/datos/medidas_990.csv) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/scripts/lote_encajes_990.py)
+
+D5 se atenúa, no desaparece; C4 se descarta.
+
+No repetir el oscurecimiento de D4/B1 ni el vaciado del retorno C4; D5 necesita una separación de planos visible a tamaño final, no otro aclarado local. Mantener el repaso A1–D5 antes de la siguiente ejecución.
 
 ### Perfiles de A a D 989
 

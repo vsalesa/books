@@ -1,6 +1,6 @@
 # Current drawing comparison
 
-**Study 989 · red vs 988.** 989 is a study: all 18 points reviewed before painting, nine new corrections and one rollback in a single output (4,345 pixels vs 988). D3 and D5 preserved; 982 and master 452 unchanged. All 18 boxes still open.
+**Study 990 · red vs 989.** All 18 markers checked before painting. Seven corrections tested together (2,006 pixels vs 989), with no length or texture changes. 990 is a study, not an accepted baseline. 982 and master 452 unchanged; all 18 boxes still open.
 
 ## Which strap is which
 
@@ -16,7 +16,9 @@
 
 **Junction diagnostic:** [B1, B3, B4, D1 and D3 on 987](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/imagenes/SONDAS_UNIONES_987.jpg). Cyan lines are scan guides, not new edges. No repainting.
 
-[![989](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/barrido-abcd/imagenes/CORREAS_989_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/barrido-abcd/imagenes/CORREAS_989_PIE.jpg)
+[![990](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/ENCAJES_990_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/ENCAJES_990_PIE.jpg)
+
+[Numbered record of all 18 points](pruebas/pie/correas/conjunto/encajes-visibles/revision/REVISION_990.md) · [Whole foot/red](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/ENCAJES_990_PIE.jpg) · [A](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/ENCAJES_990_A.jpg) · [B](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/ENCAJES_990_B.jpg) · [C](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/ENCAJES_990_C.jpg) · [D](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/ENCAJES_990_D.jpg) · [Readings](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/datos/medidas_990.csv) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/scripts/lote_encajes_990.py)
 
 [Numbered record of all 18 points](pruebas/pie/correas/conjunto/barrido-abcd/revision/REVISION_989.md) · [Whole foot/red](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/barrido-abcd/imagenes/CORREAS_989_PIE.jpg) · [A](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/barrido-abcd/imagenes/CORREAS_989_A.jpg) · [B](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/barrido-abcd/imagenes/CORREAS_989_B.jpg) · [C](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/barrido-abcd/imagenes/CORREAS_989_C.jpg) · [D](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/barrido-abcd/imagenes/CORREAS_989_D.jpg) · [Readings](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/barrido-abcd/datos/medidas_989.csv) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/barrido-abcd/scripts/lote_curvas_989.py)
 

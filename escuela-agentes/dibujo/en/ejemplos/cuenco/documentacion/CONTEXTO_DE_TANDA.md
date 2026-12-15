@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**15 Dec., 23:30 Madrid · Visible junctions in A–D 990 · 37 comparisons since study 953.** All 18 markers checked before painting. Seven corrections tested together (2,006 pixels vs 989), with no length or texture changes. 990 is a study, not an accepted baseline. 982 and master 452 unchanged; all 18 boxes still open. Do not repeat darkening at D4/B1 or cutting into C4; D5 needs planes that separate visibly at final scale, not a local brightening pass. Keep the A1–D5 preflight before the next render.
+
 **15 Dec., 23:00 Madrid · A to D profiles 989 · 36 comparisons since study 953.** 989 is a study: all 18 points reviewed before painting, nine new corrections and one rollback in a single output (4,345 pixels vs 988). D3 and D5 preserved; 982 and master 452 unchanged. All 18 boxes still open. Do not repeat local warps at A3, B4 or C4. Separate the skin, leather and footbed planes and check continuity at visible junctions. Keep the full preflight for the next run.
 
 **15 Dec., 22:30 Madrid · B entry and inner D curve 988 · 35 comparisons since study 953.** 988 is a study, 987 was its immediate baseline, and 982 remains the painting base. One output, 663 pixels changed: 28 at B1 and 635 at D3. D5 and master 452 unchanged. All 18 boxes remain open; scores unchanged. Do not repeat lightening for B1. Locate the visible three-plane junction first. Keep D3 in 988 as a curve trial, not a seat solution; review D4 and B4 with leather, footbed, and rim separate. No length changes, thread or weave.

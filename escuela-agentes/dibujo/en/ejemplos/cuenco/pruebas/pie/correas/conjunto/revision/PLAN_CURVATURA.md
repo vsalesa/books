@@ -1,5 +1,9 @@
 # Strap outlines · 18 pending corrections
 
+**990 follow-up:** All 18 markers checked before painting. Seven corrections tested together (2,006 pixels vs 989), with no length or texture changes. 990 is a study, not an accepted baseline. 982 and master 452 unchanged; all 18 boxes still open.
+
+[Full A1–D5 preflight and results](../encajes-visibles/revision/REVISION_990.md)
+
 **989 follow-up:** 989 is a study: all 18 points reviewed before painting, nine new corrections and one rollback in a single output (4,345 pixels vs 988). D3 and D5 preserved; 982 and master 452 unchanged. All 18 boxes still open.
 
 [Full A1–D5 preflight and results](../barrido-abcd/revision/REVISION_989.md)
