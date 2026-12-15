@@ -957,3 +957,26 @@ Reproduce from the working directory with the 690 dependencies: `python /ruta/sc
 Rubric at `5dc2ccfb6203353f07743f636c671f4479d53179`: L5c 0.59 (edges), L2d 0.67 (turn), M2d 0.80 (overlap), M2b 0.80 (direction). Nominal weights, effective weights not calculated and no score increase.
 
 Reproduce from the working directory with the 690 dependencies: `python /ruta/scripts/estudio_junta_cana_punta_centro.py /ruta/scripts/estudio_f1_f2_contactos.py /ruta/conjunto/materiales/scripts original.png`.
+
+## Integrated leather, seating and cane reconstruction 871–874
+
+874 repaints leather, support and sole together; B and D test seated ends rather than another line over the edge. The change reads at whole-foot scale, but leather still has soft blotches and the seats do not merge naturally with the footbed. Unintegrated study; 690 remains the overall control; master untouched.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/reconstruccion-integrada/imagenes/PIE_RECONSTRUCCION_INTEGRADA_COTEJO.jpg) · [Micro-crops and red vs. 690](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/reconstruccion-integrada/imagenes/PIE_RECONSTRUCCION_INTEGRADA_MICRORRECORTES.png) · [Clean study 874](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/reconstruccion-integrada/imagenes/PIE_RECONSTRUCCION_INTEGRADA_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/reconstruccion-integrada/scripts/estudio_apoyos_cuero_cana.py)
+
+### Observation record before repainting
+- **Toe and middle:** compared the whole sole before zooming in. On the registered reference, x935/x1060/x1100 place the lip at about y402/398/389; the control gives y403/395/382. These are not anatomical measurements. The upper light is wider than a stitch, and the thread turns at intervals. The sidewall does not carry that light across its full breadth. Preserve overall silhouette and toe skin; review the border shadow and the sole-to-leather value hierarchy.
+- **A/B and heel:** A occludes B; a rim must not reappear inside the crossing. Followed B toward x1190 and D to the heel: descending leather needs a receiving plane, not another strip. Hidden detail cannot be verified. Preserve A's path, C's return and the tie. Only skin beside B/D contact receives trial adjustments. The wider crop shows whether a local shadow belongs to skin, footbed or ground.
+
+### Result and checks
+- [x] **871 and 872:** integrated sections versus continuous treatment. Both change the value reading but smooth fibers too much and leave the leather flat. This is an execution failure, not evidence that the whole sole should be dark again.
+- [x] **873 and 874:** 873 changes graphite cues and seat shadows; 874 reconstructs two ends and confines their shadows to a receiving plane. In 874, 22,993 pixels change vs. 690, including 3,415 sidewall and 5,979 footbed pixels by the control masks. Median screen-RGB Y values: 161.56/178.27 and 159.48/159.48/157.38 for A/B/D. They show extent and hierarchy, not a score. Checked layer separation, whole foot and overlay. The reconstruction does not pass.
+- [ ] **Cane and stitches:** at whole-foot scale there are scattered lights rather than bundles that coherently wrap the lip. Do not reinstate a grid. Repaint marks guided by the bundle cross sections and remove lights with no visible origin.
+- [ ] **Leather and support:** A still looks blotchy rather than like leather in crop. B's end looks added on and D is not naturally seated. Correct width, turning plane, shadow and texture continuity in one new version; B passes only if the patch is no longer apparent next to the heel.
+- [ ] **Final validation:** keep 690 as control and 452 unchanged, with no new score. Toes, C band, knot and skin outside local shadows were not repainted.
+
+Rubric v2: L2d 0.67 (turn), L5c 0.59 (edges), P5a 0.40 (contact), M1b 0.80 (scales), M2c/M2d 0.80 each (foreshortening and joins), M3b 0.80 (sheen). Nominal weights, no effective weights calculated and no duplicate penalty. The integrated diagnosis in chat informed the trial; it was not blind.
+
+**Replay:** pin inputs to `919f01047948d3b22a965bdd3afbfd7f8ca88857`, prepare the pie-correas group and use the original from 30e1717b. From an external working directory:
+
+    python estudio_apoyos_cuero_cana.py <estudio_f1_f2_contactos.py> <conjunto/materiales/scripts> <original.png> <directorio-de-salida>

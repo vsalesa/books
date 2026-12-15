@@ -1,5 +1,7 @@
 # Sandalia · Control de todas las correas
 
+**15 dic., tanda 08:00 Madrid · Reconstrucción integral de cuero, asiento y caña 871–874 · 4 cotejos desde la lámina 869 enviada por petición directa.** 874 repinta cuero, apoyo y suela juntos; B y D ensayan extremos que se apoyan, no otra línea sobre el canto. El cambio sí se ve en el pie entero, pero el cuero conserva manchas blandas y los asientos aún no se funden con la plantilla. Estudio sin integrar; 690, control general; máster intacto. [Ficha de revisión](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#reconstrucción-integral-de-cuero-asiento-y-caña-871874).
+
 **15 dic., tanda 06:30 Madrid:** [Sepia localizado en el talón de D 856–860](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#sepia-localizado-en-el-talón-de-d-856860). 859 elimina el parche frío de la prueba anterior al limitar el repintado al rastro. El borde de cuero todavía parece una curva pegada encima de la plantilla, no un apoyo en el pie entero. Estudio sin integrar; 690, control general; máster intacto.
 
 **15 dic., tanda 06:00 Madrid:** [Reconstrucción del solape de D 851–855](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#reconstrucción-del-solape-de-d-851855). 854 corta la cola oscura que invadía la piel y prueba un nuevo asiento para D sobre la plantilla. El perfil nuevo no queda definido: la piel se enfría y aparece un parche que se ve en el pie entero. Estudio sin integrar; 690, control general; máster intacto.

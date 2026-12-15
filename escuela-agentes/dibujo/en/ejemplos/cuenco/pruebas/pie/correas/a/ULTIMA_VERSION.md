@@ -1,5 +1,11 @@
 # Strap A · Latest study version
 
+**15 Dec., 08:00 Madrid session · Integrated leather, seating and cane reconstruction 871–874 · 4 comparisons since study 869 was sent on direct request.** 874 repaints leather, support and sole together; B and D test seated ends rather than another line over the edge. The change reads at whole-foot scale, but leather still has soft blotches and the seats do not merge naturally with the footbed. Unintegrated study; 690 remains the overall control; master untouched.
+
+![Study 874 of leather with the sole](../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/reconstruccion-integrada/imagenes/PIE_RECONSTRUCCION_INTEGRADA_ESTUDIO.png)
+
+[Comparison](../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/reconstruccion-integrada/imagenes/PIE_RECONSTRUCCION_INTEGRADA_COTEJO.jpg) · [Micro-crops and red vs. 690](../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/reconstruccion-integrada/imagenes/PIE_RECONSTRUCCION_INTEGRADA_MICRORRECORTES.png) · [Clean study 874](../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/reconstruccion-integrada/imagenes/PIE_RECONSTRUCCION_INTEGRADA_ESTUDIO.png) · [Script](../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/reconstruccion-integrada/scripts/estudio_apoyos_cuero_cana.py)
+
 **15 Dec., 05:30 Madrid session.** 849 interrupts the long instep highlight in three sections and darkens the start of B under A. The crop shows more changes of direction, but A still looks polished at whole-foot size and B keeps an overly regular seat. Study only; 690 remains the overall control and the master is intact.
 
 ![Lost highlights in A and support for B 845–850](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/cantos-y-asiento/imagenes/PIE_CLAROS_PERDIDOS_AB_ESTUDIO.png)

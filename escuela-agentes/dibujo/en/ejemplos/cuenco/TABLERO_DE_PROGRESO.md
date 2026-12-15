@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 15 Dec., 07:30 Madrid session · Cane junction at toe and middle 866–870 · 180 comparisons since image 690; no new image sent.
+**Latest comparison for the SVG:** 15 Dec., 08:00 Madrid session · Integrated leather, seating and cane reconstruction 871–874 · 4 comparisons since study 869 was sent on direct request.
+
+### Integrated leather, seating and cane reconstruction 871–874
+
+874 repaints leather, support and sole together; B and D test seated ends rather than another line over the edge. The change reads at whole-foot scale, but leather still has soft blotches and the seats do not merge naturally with the footbed. Unintegrated study; 690 remains the overall control; master untouched.
+
+[Comparison](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/reconstruccion-integrada/imagenes/PIE_RECONSTRUCCION_INTEGRADA_COTEJO.jpg) · [Micro-crops and red vs. 690](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/reconstruccion-integrada/imagenes/PIE_RECONSTRUCCION_INTEGRADA_MICRORRECORTES.png) · [Clean study 874](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/reconstruccion-integrada/imagenes/PIE_RECONSTRUCCION_INTEGRADA_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/reconstruccion-integrada/scripts/estudio_apoyos_cuero_cana.py) · [Review notes](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#integrated-leather-seating-and-cane-reconstruction-871874)
 
 ### Cane junction at toe and middle 866–870
 

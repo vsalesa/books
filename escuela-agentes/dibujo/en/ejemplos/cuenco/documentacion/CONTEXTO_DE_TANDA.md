@@ -1,5 +1,9 @@
 # Bowl · What goes into the session context
 
+15 Dec., 08:00 Madrid session · Integrated leather, seating and cane reconstruction 871–874 · 4 comparisons since study 869 was sent on direct request.
+
+The integrated protocol was applied: isolated and wider reference against 690. Junction anchors and the protected strap/skin areas were checked first. Next, do not increase noise or repeat the same gradient: rebuild B contact with the footbed across its entire end and use a wider view to check whether it still appears pasted on. Do not score on edited area.
+
 **15 Dec., 07:30 Madrid session:** [Cane junction at toe and middle 866–870](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#cane-junction-at-toe-and-middle-866870). 869 allows painting across the footbed-to-sidewall junction. The old dark line is softened in two stretches, but the new crests still look like additions and do not resolve the cane at whole-foot size. Study only; 690 remains the overall control and the master is intact.
 
 **15 Dec., 07:00 Madrid session:** [Turning cane bundles from toe to middle 861–865](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#turning-cane-bundles-from-toe-to-middle-861865). 864 varies the width and direction of the cane bundles at the toe and middle. The change is visible in the crop, but the whole foot still shows a regular strip. Study only; 690 remains the overall control and the master is intact.

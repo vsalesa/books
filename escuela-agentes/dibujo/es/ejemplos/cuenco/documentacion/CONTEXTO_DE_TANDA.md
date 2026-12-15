@@ -1,5 +1,9 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+15 dic., tanda 08:00 Madrid · Reconstrucción integral de cuero, asiento y caña 871–874 · 4 cotejos desde la lámina 869 enviada por petición directa.
+
+Se aplicó el protocolo integral: referencia aislada y con vecindad, frente a la 690. Primero se verificaron los anclajes de la junta y las zonas de piel/correa conservadas. Para la próxima revisión, no aumentar ruido ni repetir el mismo gradiente: rehacer el contacto de B con el plano de plantilla bajo todo su extremo, y controlar con una vista mayor si sigue pareciendo un parche. No puntuar por superficie pintada.
+
 **15 dic., tanda 07:30 Madrid:** [Junta de caña en punta y centro 866–870](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#junta-de-caña-en-punta-y-centro-866870). 869 admite pintura en la junta entre la plataforma y el canto. Los antiguos oscuros se atenúan en dos tramos, pero las nuevas crestas aún parecen segmentos añadidos y no resuelven la caña en el conjunto. Estudio sin integrar; 690, control general; máster intacto.
 
 **15 dic., tanda 07:00 Madrid:** [Caña en giro de punta a centro 861–865](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#caña-en-giro-de-punta-a-centro-861865). 864 varía el ancho y la orientación de los haces en punta y centro. El cambio se aprecia en recorte, pero el pie entero aún muestra una tira regular. Estudio sin integrar; 690, control general; máster intacto.

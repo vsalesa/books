@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 15 dic., tanda 07:30 Madrid · Junta de caña en punta y centro 866–870 · 180 cotejos desde la lámina 690; sin nuevo envío.
+**Último cotejo para el SVG:** 15 dic., tanda 08:00 Madrid · Reconstrucción integral de cuero, asiento y caña 871–874 · 4 cotejos desde la lámina 869 enviada por petición directa.
+
+### Reconstrucción integral de cuero, asiento y caña 871–874
+
+874 repinta cuero, apoyo y suela juntos; B y D ensayan extremos que se apoyan, no otra línea sobre el canto. El cambio sí se ve en el pie entero, pero el cuero conserva manchas blandas y los asientos aún no se funden con la plantilla. Estudio sin integrar; 690, control general; máster intacto.
+
+[Cotejo](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/reconstruccion-integrada/imagenes/PIE_RECONSTRUCCION_INTEGRADA_COTEJO.jpg) · [Microrrecortes y rojo frente a 690](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/reconstruccion-integrada/imagenes/PIE_RECONSTRUCCION_INTEGRADA_MICRORRECORTES.png) · [Estudio 874 limpio](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/reconstruccion-integrada/imagenes/PIE_RECONSTRUCCION_INTEGRADA_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/reconstruccion-integrada/scripts/estudio_apoyos_cuero_cana.py) · [Ficha de revisión](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#reconstrucción-integral-de-cuero-asiento-y-caña-871874)
 
 ### Junta de caña en punta y centro 866–870
 

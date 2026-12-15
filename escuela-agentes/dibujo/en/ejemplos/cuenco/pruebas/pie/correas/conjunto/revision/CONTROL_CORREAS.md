@@ -1,5 +1,7 @@
 # Sandal · Checklist for all straps
 
+**15 Dec., 08:00 Madrid session · Integrated leather, seating and cane reconstruction 871–874 · 4 comparisons since study 869 was sent on direct request.** 874 repaints leather, support and sole together; B and D test seated ends rather than another line over the edge. The change reads at whole-foot scale, but leather still has soft blotches and the seats do not merge naturally with the footbed. Unintegrated study; 690 remains the overall control; master untouched. [Review notes](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#integrated-leather-seating-and-cane-reconstruction-871874).
+
 **15 Dec., 06:30 Madrid session:** [Local sepia at the heel of D 856–860](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#local-sepia-at-the-heel-of-d-856860). 859 avoids the cool patch of the previous trial by confining the repaint to the trace. The leather edge still looks like a curve laid over the footbed rather than a convincing contact at whole-foot size. Study only; 690 remains the overall control and the master is intact.
 
 **15 Dec., 06:00 Madrid session:** [Rebuilding the overlap of D 851–855](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#rebuilding-the-overlap-of-d-851855). 854 removes the dark tail extending into the skin and tests a new seat for D over the footbed. The new profile is not defined: the skin cools and a patch is visible at whole-foot size. Study only; 690 remains the overall control and the master is intact.

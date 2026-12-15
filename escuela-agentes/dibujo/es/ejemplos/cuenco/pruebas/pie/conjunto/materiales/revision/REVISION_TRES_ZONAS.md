@@ -957,3 +957,26 @@ Regeneración desde el directorio de trabajo, con las dependencias de 690: `pyth
 Rúbrica en `5dc2ccfb6203353f07743f636c671f4479d53179`: L5c 0,59 (bordes), L2d 0,67 (giro), M2d 0,80 (solape), M2b 0,80 (orientación). Pesos nominales, efectivos no calculados, sin subida de nota.
 
 Regeneración desde el directorio de trabajo, con las dependencias de 690: `python /ruta/scripts/estudio_junta_cana_punta_centro.py /ruta/scripts/estudio_f1_f2_contactos.py /ruta/conjunto/materiales/scripts original.png`.
+
+## Reconstrucción integral de cuero, asiento y caña 871–874
+
+874 repinta cuero, apoyo y suela juntos; B y D ensayan extremos que se apoyan, no otra línea sobre el canto. El cambio sí se ve en el pie entero, pero el cuero conserva manchas blandas y los asientos aún no se funden con la plantilla. Estudio sin integrar; 690, control general; máster intacto.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/reconstruccion-integrada/imagenes/PIE_RECONSTRUCCION_INTEGRADA_COTEJO.jpg) · [Microrrecortes y rojo frente a 690](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/reconstruccion-integrada/imagenes/PIE_RECONSTRUCCION_INTEGRADA_MICRORRECORTES.png) · [Estudio 874 limpio](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/reconstruccion-integrada/imagenes/PIE_RECONSTRUCCION_INTEGRADA_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/reconstruccion-integrada/scripts/estudio_apoyos_cuero_cana.py)
+
+### Ficha de observación anterior al repintado
+- **Punta y centro:** cotejé la suela de punta a talón antes de acercarme. En la referencia registrada, x935/x1060/x1100 sitúan el labio aproximadamente en y402/398/389; el control da y403/395/382. No son mediciones anatómicas. El claro superior es más ancho que un hilo y el hilo gira a intervalos. La pared lateral no hereda ese claro en toda su anchura. Preservar el perfil global y la piel de los dedos; revisar la sombra bajo el borde y la relación clara de la suela frente al cuero.
+- **A/B y talón:** A tapa B; un canto no debe reaparecer dentro del cruce. Seguí B hasta el tramo cercano a x1190 y D hasta el talón: el descenso del cuero exige un plano receptor, no otra franja. El detalle de la zona tapada no es verificable. Conservar la ruta de A, la vuelta de C y el lazo. Solo se ensayan ajustes de piel al lado del contacto de B/D. La ampliación del recorte permite ver si la sombra local pertenece a la piel, a la plantilla o al terreno.
+
+### Resultado y comprobaciones
+- [x] **871 y 872:** integración por tramos frente a tratamiento continuo. Ambas cambian la lectura del color pero suavizan demasiado la fibra y dejan el cuero plano. Es un fallo de ejecución, no evidencia de que haya que devolver toda la oscuridad.
+- [x] **873 y 874:** 873 cambia las señales de grafito y las sombras de asiento; 874 reconstruye dos remates y limita sus sombras al plano receptor. En 874 cambian 22.993 píxeles frente a 690, 3.415 en el canto y 5.979 en la plataforma según máscaras de control; medianas Y en RGB de pantalla: 161,56/178,27 y 159,48/159,48/157,38 para A/B/D. Son alcance y jerarquía, no una nota. Se revisó la separación entre capas, el conjunto y la superposición. La reconstrucción todavía no pasa.
+- [ ] **Caña y costura:** en el conjunto destacan luces dispersas, no haces que abracen el labio de forma coherente. No reponer otra retícula. Rehacer trazos guiados por la sección de los haces y reducir los claros que no tienen raíz visible.
+- [ ] **Cuero y apoyo:** la cara de A sigue moteada sin suficiente carácter de cuero en recorte. En B el remate parece una punta puesta encima, y D no cierra el apoyo de forma natural. Corregir anchura, giro, sombra y continuidad de textura en la misma versión nueva; para aceptar B debe desaparecer el parche cuando se vea junto al talón.
+- [ ] **Validación final:** conservar 690 como control, 452 sin modificar, sin nota nueva. Dedos, banda C, nudo y piel fuera de las sombras locales no se repintaron.
+
+Rúbrica v2: L2d 0,67 (giro), L5c 0,59 (bordes), P5a 0,40 (contacto), M1b 0,80 (escalas), M2c/M2d 0,80 cada uno (escorzo y uniones), M3b 0,80 (brillo). Pesos nominales, efectivos no calculados, sin doble penalización. El diagnóstico integral en chat informó este ensayo, no cuenta como prueba ciega.
+
+**Reproducción:** fija entradas a `919f01047948d3b22a965bdd3afbfd7f8ca88857`, prepara el grupo pie-correas y usa el original 30e1717b. Desde un directorio externo:
+
+    python estudio_apoyos_cuero_cana.py <estudio_f1_f2_contactos.py> <conjunto/materiales/scripts> <original.png> <directorio-de-salida>
