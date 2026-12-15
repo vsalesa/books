@@ -1,5 +1,14 @@
 # Strap outlines · 18 pending corrections
 
+**988 follow-up:** 988 is a study, 987 was its immediate baseline, and 982 remains the painting base. One output, 663 pixels changed: 28 at B1 and 635 at D3. D5 and master 452 unchanged. All 18 boxes remain open; scores unchanged.
+
+[Whole foot/red](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/perfiles-b1-d3/imagenes/PIE_PERFILES_988_PIE.jpg) · [B1](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/perfiles-b1-d3/imagenes/PIE_PERFILES_988_B1.jpg) · [D3](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/perfiles-b1-d3/imagenes/PIE_PERFILES_988_D3.jpg) · [Readings](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/perfiles-b1-d3/datos/medida_988.csv) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/perfiles-b1-d3/scripts/lote_perfiles_988.py)
+
+- [ ] (corrección) **B1 · Rejected.** Part of the detached mark beneath B is gone, but the step remains and the shadow that should join B to A is too light.
+- [ ] (corrección) **D3 · Partial.** The inner heel turn is smoother. At y=304 the dark transition error drops from 5 to 1 px; 3 px remain at y=322 and the seat still needs defining. The outer edge was unchanged.
+
+Do not repeat lightening for B1. Locate the visible three-plane junction first. Keep D3 in 988 as a curve trial, not a seat solution; review D4 and B4 with leather, footbed, and rim separate. No length changes, thread or weave.
+
 **Study 987 log:** B2 and D5 tested and partial; all 18 remain open until the complete contours are validated, 16 not tried in this batch. The 986 map IDs are unchanged.
 
 [Whole foot/red](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/imagenes/PIE_CURVAS_B2_D5_PIE.jpg) · [B2](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/imagenes/PIE_CURVAS_B2_D5_B2.jpg) · [D5](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/imagenes/PIE_CURVAS_B2_D5_D5.jpg) · [Readings](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/datos/medida_987.csv) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/scripts/lote_curvas_987.py)
@@ -55,3 +64,6 @@ At A/F1 the contact does not yield two homologous edges. The near lower edge of 
 - **D3 (F1b · 1.10):** the inner dark transition agrees within ±1 px at y=295/298 and is about 5 px farther inward in 987 at y=304, at both scales. Keep the central segment as a control and visually confirm which part of the displacement is leather and which is shadow before correcting the turn.
 
 Nominal weights from the [rubric](../../../../../../../skills/copiar-por-observacion/RUBRICA_CORRESPONDENCIA_VISUAL.md); assisted diagnosis, no effective scores assigned and no drawing changes. All 18 boxes remain open.
+
+
+B1: P3c (0.50 nominal). D3: F1b (1.10 nominal). Assisted diagnosis; no new effective score. CSV reports the strongest dark gradient, not width or the limits of the shadow. Reproduce with the script, the uncropped original and the 987 PNG.

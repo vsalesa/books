@@ -33,7 +33,18 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 15 Dec., 21:30 Madrid · B upper curve and Achilles smear 987 · 34 comparisons since study 953.
+**Latest comparison for the SVG:** 15 Dec., 22:30 Madrid · B entry and inner D curve 988 · 35 comparisons since study 953.
+
+### B entry and inner D curve 988
+
+988 is a study, 987 was its immediate baseline, and 982 remains the painting base. One output, 663 pixels changed: 28 at B1 and 635 at D3. D5 and master 452 unchanged. All 18 boxes remain open; scores unchanged.
+
+- [ ] (corrección) **B1 · Rejected.** Part of the detached mark beneath B is gone, but the step remains and the shadow that should join B to A is too light.
+- [ ] (corrección) **D3 · Partial.** The inner heel turn is smoother. At y=304 the dark transition error drops from 5 to 1 px; 3 px remain at y=322 and the seat still needs defining. The outer edge was unchanged.
+
+Do not repeat lightening for B1. Locate the visible three-plane junction first. Keep D3 in 988 as a curve trial, not a seat solution; review D4 and B4 with leather, footbed, and rim separate. No length changes, thread or weave.
+
+[Whole foot/red](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/perfiles-b1-d3/imagenes/PIE_PERFILES_988_PIE.jpg) · [B1](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/perfiles-b1-d3/imagenes/PIE_PERFILES_988_B1.jpg) · [D3](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/perfiles-b1-d3/imagenes/PIE_PERFILES_988_D3.jpg) · [Readings](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/perfiles-b1-d3/datos/medida_988.csv) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/perfiles-b1-d3/scripts/lote_perfiles_988.py)
 
 ### B upper curve and Achilles smear 987
 

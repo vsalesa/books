@@ -1,5 +1,14 @@
 # Perfiles de las correas · 18 correcciones pendientes
 
+**Seguimiento 988:** 988 es un estudio, 987 fue su base inmediata y 982 sigue como base de pintura. Una salida, 663 píxeles cambiados: 28 B1 y 635 D3. D5 y máster 452 intactos. Las 18 casillas siguen abiertas, no cambia la nota.
+
+[Pie entero/rojo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/perfiles-b1-d3/imagenes/PIE_PERFILES_988_PIE.jpg) · [B1](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/perfiles-b1-d3/imagenes/PIE_PERFILES_988_B1.jpg) · [D3](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/perfiles-b1-d3/imagenes/PIE_PERFILES_988_D3.jpg) · [Lecturas](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/perfiles-b1-d3/datos/medida_988.csv) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/perfiles-b1-d3/scripts/lote_perfiles_988.py)
+
+- [ ] (corrección) **B1 · Descartada.** Quité parte del trazo suelto bajo B, pero queda el escalón y se aclara demasiado la sombra que debería unir B con A.
+- [ ] (corrección) **D3 · Parcial.** El giro interior del talón es más continuo. En y=304, el desvío de la transición oscura baja de 5 a 1 px; aún quedan 3 px en y=322 y falta definir el apoyo. No cambió el canto exterior.
+
+No repetir B1 por aclarado. Buscar primero la unión visible de tres planos. Conservar D3 en 988 como prueba de curva, no del apoyo; revisar D4 y B4 distinguiendo cuero, plantilla y canto, sin tocar largo, hilo ni trama.
+
 **Seguimiento 987:** B2 y D5 probadas y parciales; las 18 casillas siguen pendientes hasta validar el contorno completo, 16 todavía no ensayadas en esta tanda. Los números del mapa de 986 se mantienen.
 
 [Pie entero/rojo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/imagenes/PIE_CURVAS_B2_D5_PIE.jpg) · [B2](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/imagenes/PIE_CURVAS_B2_D5_B2.jpg) · [D5](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/imagenes/PIE_CURVAS_B2_D5_D5.jpg) · [Lecturas](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/datos/medida_987.csv) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/scripts/lote_curvas_987.py)
@@ -55,3 +64,6 @@ En A/F1, el contacto no da dos bordes homólogos. En B, la lectura del borde inf
 - **D3 (F1b · 1,10):** la transición oscura interior está a ±1 px en y=295/298 y unos 5 px hacia dentro en y=304 de 987, a las dos escalas. Conservar el tramo central como control y confirmar visualmente qué parte del desplazamiento es del cuero y qué parte es sombra antes de corregir el giro.
 
 Pesos nominales de la [rúbrica](../../../../../../../skills/copiar-por-observacion/RUBRICA_CORRESPONDENCIA_VISUAL.md); diagnóstico asistido, sin puntuación efectiva asignada ni cambios en el dibujo. Las 18 casillas siguen abiertas.
+
+
+B1: P3c (0,50 nominal). D3: F1b (1,10 nominal). Diagnóstico asistido; sin nueva calificación efectiva. El CSV mide el máximo gradiente oscuro, no el ancho ni los límites de la sombra. Reproducir con el script, el original sin recortar y el PNG de la 987.

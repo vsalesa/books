@@ -33,7 +33,18 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 15 dic., 21:30 Madrid · Curva alta de B y borrón del Aquiles 987 · 34 cotejos desde la lámina 953.
+**Último cotejo para el SVG:** 15 dic., 22:30 Madrid · Entrada de B y curva interior de D 988 · 35 cotejos desde la lámina 953.
+
+### Entrada de B y curva interior de D 988
+
+988 es un estudio, 987 fue su base inmediata y 982 sigue como base de pintura. Una salida, 663 píxeles cambiados: 28 B1 y 635 D3. D5 y máster 452 intactos. Las 18 casillas siguen abiertas, no cambia la nota.
+
+- [ ] (corrección) **B1 · Descartada.** Quité parte del trazo suelto bajo B, pero queda el escalón y se aclara demasiado la sombra que debería unir B con A.
+- [ ] (corrección) **D3 · Parcial.** El giro interior del talón es más continuo. En y=304, el desvío de la transición oscura baja de 5 a 1 px; aún quedan 3 px en y=322 y falta definir el apoyo. No cambió el canto exterior.
+
+No repetir B1 por aclarado. Buscar primero la unión visible de tres planos. Conservar D3 en 988 como prueba de curva, no del apoyo; revisar D4 y B4 distinguiendo cuero, plantilla y canto, sin tocar largo, hilo ni trama.
+
+[Pie entero/rojo](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/perfiles-b1-d3/imagenes/PIE_PERFILES_988_PIE.jpg) · [B1](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/perfiles-b1-d3/imagenes/PIE_PERFILES_988_B1.jpg) · [D3](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/perfiles-b1-d3/imagenes/PIE_PERFILES_988_D3.jpg) · [Lecturas](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/perfiles-b1-d3/datos/medida_988.csv) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/perfiles-b1-d3/scripts/lote_perfiles_988.py)
 
 ### Curva alta de B y borrón del Aquiles 987
 
