@@ -33,7 +33,15 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 15 Dec., 23:30 Madrid · Visible junctions in A–D 990 · 37 comparisons since study 953.
+**Latest comparison for the SVG:** Dec 16, 00:30 Madrid · Material masks at five junctions 991 · 38 comparisons since plate 953.
+
+### Material masks at five junctions 991
+
+All 18 markers reviewed before painting. Five corrections together with material masks (2,392 pixels vs 990); B1 and C4 partial, A3/B4/D4 rejected. 991 is a study; D5, baseline 982 and master 452 unchanged. All 18 markers remain open.
+
+[Numbered record of all 18 points](pruebas/pie/correas/conjunto/encajes-visibles/revision/REVISION_991.md) · [Whole foot/red](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/PLANOS_991_PIE.jpg) · [A](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/PLANOS_991_A.jpg) · [B](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/PLANOS_991_B.jpg) · [C](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/PLANOS_991_C.jpg) · [D](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/PLANOS_991_D.jpg) · [Readings](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/datos/medidas_991.csv) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/scripts/lote_planos_991.py)
+
+Keep B1/C4 only as studies; do not add another stroke. For B4/D4 find independent samples of actual footbed before painting; 991’s wedge selected shadow or rim. A3 needs reconstruction of the plane next to the toe, not another dark line. Review A1–D5 before the next render.
 
 ### Visible junctions in A–D 990
 

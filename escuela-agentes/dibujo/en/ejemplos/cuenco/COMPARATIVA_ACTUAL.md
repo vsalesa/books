@@ -1,6 +1,6 @@
 # Current drawing comparison
 
-**Study 990 · red vs 989.** All 18 markers checked before painting. Seven corrections tested together (2,006 pixels vs 989), with no length or texture changes. 990 is a study, not an accepted baseline. 982 and master 452 unchanged; all 18 boxes still open.
+**Study 991 · red vs 990.** All 18 markers reviewed before painting. Five corrections together with material masks (2,392 pixels vs 990); B1 and C4 partial, A3/B4/D4 rejected. 991 is a study; D5, baseline 982 and master 452 unchanged. All 18 markers remain open.
 
 ## Which strap is which
 
@@ -18,7 +18,9 @@
 
 [Seven-junction diagnosis, no repaint](pruebas/pie/correas/conjunto/encajes-visibles/revision/ORDEN_PLANOS_990.md)
 
-[![990](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/ENCAJES_990_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/ENCAJES_990_PIE.jpg)
+[![991](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/PLANOS_991_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/PLANOS_991_PIE.jpg)
+
+[Numbered record of all 18 points](pruebas/pie/correas/conjunto/encajes-visibles/revision/REVISION_991.md) · [Whole foot/red](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/PLANOS_991_PIE.jpg) · [A](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/PLANOS_991_A.jpg) · [B](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/PLANOS_991_B.jpg) · [C](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/PLANOS_991_C.jpg) · [D](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/PLANOS_991_D.jpg) · [Readings](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/datos/medidas_991.csv) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/scripts/lote_planos_991.py)
 
 [Numbered record of all 18 points](pruebas/pie/correas/conjunto/encajes-visibles/revision/REVISION_990.md) · [Whole foot/red](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/ENCAJES_990_PIE.jpg) · [A](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/ENCAJES_990_A.jpg) · [B](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/ENCAJES_990_B.jpg) · [C](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/ENCAJES_990_C.jpg) · [D](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/ENCAJES_990_D.jpg) · [Readings](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/datos/medidas_990.csv) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/scripts/lote_encajes_990.py)
 

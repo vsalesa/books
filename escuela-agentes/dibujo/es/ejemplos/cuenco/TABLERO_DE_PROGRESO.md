@@ -33,7 +33,15 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 15 dic., 23:30 Madrid · Encuentros visibles en A–D 990 · 37 cotejos desde la lámina 953.
+**Último cotejo para el SVG:** 16 dic., 00:30 Madrid · Máscaras de material en cinco encuentros 991 · 38 cotejos desde la lámina 953.
+
+### Máscaras de material en cinco encuentros 991
+
+Revisados los 18 puntos antes de intervenir. Cinco correcciones juntas con máscaras de material (2.392 píxeles frente a 990); B1 y C4 parciales, A3/B4/D4 descartadas. 991 es estudio; D5, la base 982 y el máster 452 siguen intactos. Las 18 casillas quedan abiertas.
+
+[Registro numerado de los 18 puntos](pruebas/pie/correas/conjunto/encajes-visibles/revision/REVISION_991.md) · [Pie entero/rojo](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/PLANOS_991_PIE.jpg) · [A](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/PLANOS_991_A.jpg) · [B](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/PLANOS_991_B.jpg) · [C](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/PLANOS_991_C.jpg) · [D](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/PLANOS_991_D.jpg) · [Lecturas](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/datos/medidas_991.csv) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/scripts/lote_planos_991.py)
+
+Conservar B1/C4 solo como estudios y no sumar un nuevo trazo. Para B4/D4, buscar muestras independientes de plantilla real antes de pintar; en 991 la cuña seleccionó sombra o canto. A3 necesita reconstruir el plano contiguo al dedo, no insistir con una raya. Revisar A1–D5 antes de la siguiente ejecución.
 
 ### Encuentros visibles en A–D 990
 

@@ -1,5 +1,9 @@
 # Perfiles de las correas · 18 correcciones pendientes
 
+**Seguimiento 991:** Revisados los 18 puntos antes de intervenir. Cinco correcciones juntas con máscaras de material (2.392 píxeles frente a 990); B1 y C4 parciales, A3/B4/D4 descartadas. 991 es estudio; D5, la base 982 y el máster 452 siguen intactos. Las 18 casillas quedan abiertas.
+
+[Repaso completo A1–D5 y resultados](../encajes-visibles/revision/REVISION_991.md)
+
 [Diagnóstico de siete uniones, sin repintar](../encajes-visibles/revision/ORDEN_PLANOS_990.md)
 
 **Seguimiento 990:** Se revisaron los 18 puntos antes de dibujar. Siete correcciones ensayadas juntas (2.006 píxeles frente a 989), sin cambios de longitud ni textura. 990 es estudio, no base aprobada. 982 y máster 452 intactos; siguen abiertas las 18 casillas.
