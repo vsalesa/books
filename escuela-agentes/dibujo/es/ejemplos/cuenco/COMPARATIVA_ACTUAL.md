@@ -10,6 +10,8 @@
 
 **Foco actual: curvatura.** Ya no se busca acortar tramos. La leyenda identifica las piezas; los puntos no son medidas ni propuestas para cambiar el dibujo.
 
+**Original encima al 50 %:** [Pie entero y recortes A, B, C y D](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/imagenes/COTEJO_CURVATURA_986.jpg) · [Perfiles de las correas · 17 correcciones pendientes](pruebas/pie/correas/conjunto/revision/PLAN_CURVATURA.md)
+
 [![Comparativa actual del dibujo](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/imagenes/PIE_A_REVERSION_PIEL_F1_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/imagenes/PIE_A_REVERSION_PIEL_F1_PIE.jpg)
 
 **Detalles:** [Pie entero/rojo](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/imagenes/PIE_A_REVERSION_PIEL_F1_PIE.jpg) · [Detalle A/F1](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/imagenes/PIE_A_REVERSION_PIEL_F1_A.jpg) · [Lecturas](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/datos/medida_986.csv) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/scripts/recuperar_piel_a_f1.py)
