@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**15 Dec., 21:12 Madrid · D5 and numbered map.** Víctor pointed out a smear by the Achilles tendon in D. In 986 it sits between the hanging lace and D’s upper inner edge; in the original a short shadow stays against the leather instead of spreading as a blurry patch over the skin. D5 is independent of D3. Map A1–D5 and 18 pending corrections in the fixed comparison. No repainting.
+
 **15 Dec., 21:00 Madrid · Curvature before texture and threads.** Víctor asked for the original overlaid and a long list: 50% comparison for each strap and the whole foot, with 17 pending corrections. Shape first, then crossed stitches, threads and texture. Do not shorten the diagonal or change width by default. 986 remains a study; no new painting.
 
 **15 Dec., 20:59 Madrid · Víctor’s correction.** He no longer sees overlong spans along the instep diagonal; curvature still needs refinement. Stop looking for shortening. Compare curve continuity between homologous anchors, without changing length or width by default. The A/B/C/D map sits in [the fixed comparison](../COMPARATIVA_ACTUAL.md); it identifies parts, not target positions. No new drawing; 986 remains a study and 982 the baseline.

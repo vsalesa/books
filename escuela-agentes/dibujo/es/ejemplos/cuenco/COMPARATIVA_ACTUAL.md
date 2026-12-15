@@ -10,7 +10,9 @@
 
 **Foco actual: curvatura.** Ya no se busca acortar tramos. La leyenda identifica las piezas; los puntos no son medidas ni propuestas para cambiar el dibujo.
 
-**Original encima al 50 %:** [Pie entero y recortes A, B, C y D](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/imagenes/COTEJO_CURVATURA_986.jpg) · [Perfiles de las correas · 17 correcciones pendientes](pruebas/pie/correas/conjunto/revision/PLAN_CURVATURA.md)
+**Original encima al 50 %:** [Pie entero y recortes A, B, C y D](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/imagenes/COTEJO_CURVATURA_986.jpg) · [Perfiles de las correas · 18 correcciones pendientes](pruebas/pie/correas/conjunto/revision/PLAN_CURVATURA.md)
+
+**Mapa de cambios pendientes:** [A1–D5, uno por uno](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/imagenes/MAPA_CORRECCIONES_CURVATURA_986.jpg). El borrón junto al Aquiles es **D5**, en rosa.
 
 [![Comparativa actual del dibujo](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/imagenes/PIE_A_REVERSION_PIEL_F1_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/imagenes/PIE_A_REVERSION_PIEL_F1_PIE.jpg)
 

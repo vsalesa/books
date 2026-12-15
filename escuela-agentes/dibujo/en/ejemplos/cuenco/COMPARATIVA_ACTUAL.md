@@ -10,7 +10,9 @@
 
 **Current focus: curvature.** No longer looking to shorten the straps. The labels identify the parts; the points are not measurements or proposed edits.
 
-**Original over the study at 50%:** [Whole foot and A/B/C/D detail](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/imagenes/COTEJO_CURVATURA_986.jpg) · [Strap outlines · 17 pending corrections](pruebas/pie/correas/conjunto/revision/PLAN_CURVATURA.md)
+**Original over the study at 50%:** [Whole foot and A/B/C/D detail](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/imagenes/COTEJO_CURVATURA_986.jpg) · [Strap outlines · 18 pending corrections](pruebas/pie/correas/conjunto/revision/PLAN_CURVATURA.md)
+
+**Map of pending corrections:** [A1–D5, one by one](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/imagenes/MAPA_CORRECCIONES_CURVATURA_986.jpg). The smear by the Achilles tendon is **D5**, in pink.
 
 [![Current drawing comparison](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/imagenes/PIE_A_REVERSION_PIEL_F1_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/imagenes/PIE_A_REVERSION_PIEL_F1_PIE.jpg)
 

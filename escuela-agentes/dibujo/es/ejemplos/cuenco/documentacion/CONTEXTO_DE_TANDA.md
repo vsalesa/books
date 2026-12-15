@@ -1,5 +1,7 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**15 dic., 21:12 Madrid · D5 y mapa numerado.** Víctor señaló un borrón cerca del Aquiles en D. En 986 queda entre el cabo que cuelga y el borde interior superior de D; el original delimita ahí una sombra corta pegada al cuero, no una mancha difusa en la piel. D5 se añade como corrección independiente de D3. Mapa A1–D5 y lista de 18 pendientes en la comparativa fija. No se repintó.
+
 **15 dic., 21:00 Madrid · Curvatura antes de trama e hilos.** Víctor pidió superponer el original y una lista larga: comparación al 50 % por correa y pie entero, 17 correcciones pendientes. Primero forma, luego puntadas cruzadas, hilos y textura. No acortar la diagonal ni cambiar el ancho por defecto. 986 sigue de estudio; no hay pintura nueva.
 
 **15 dic., 20:59 Madrid · Corrección de Víctor.** Ya no ve tramos largos en la diagonal del empeine; queda por afinar la curvatura. Deja de buscar acortamientos. Coteja la continuidad de las curvas entre anclas homólogas, sin modificar largo o ancho por defecto. El mapa A/B/C/D queda en [la comparativa fija](../COMPARATIVA_ACTUAL.md); marca las piezas, no posiciones objetivo. Sin nuevo dibujo; 986 sigue de estudio y 982 de base.
