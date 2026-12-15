@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 15 Dec., 03:30 Madrid session · Heel overlap and thickness 825–828 · 138 comparisons since image 690; no new image sent.
+**Latest comparison for the SVG:** 15 Dec., 04:00 Madrid session · Painted arcs for F1 and F2 829–833 · 143 comparisons since image 690; no new image sent.
+
+### Painted arcs for F1 and F2 829–833
+
+832 repaints skin and footbed separately without warping 690 and brings the F1 distal profile closer in close-up. The central joint is still too light and the change does not hold up at whole-foot size. Study only; 690 remains the overall control and the master is intact.
+
+[Comparison](../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F1_F2_ARCOS_PINTADOS_COTEJO.jpg) · [Microcrops and red against 690](../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F1_F2_ARCOS_PINTADOS_MICRORRECORTES.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/scripts/estudio_aplicar_arcos_f1_f2.py) · [Review record](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#painted-arcs-for-f1-and-f2-829833)
 
 **15 Dec., 03:30 Madrid session:** [Heel overlap and thickness 825–828](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#heel-overlap-and-thickness-825828). Six cross-sections show that the reference sidewall is wider and D reaches its seat on a different path. 827 adjusts the painted seat without changing its geometry, but does not resolve the overlap. Study only; 690 remains the overall control and the master is intact.
 

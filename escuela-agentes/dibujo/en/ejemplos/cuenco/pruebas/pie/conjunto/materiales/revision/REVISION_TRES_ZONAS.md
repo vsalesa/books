@@ -841,3 +841,17 @@ Reproduce from the working directory with the 690 dependencies: `python /ruta/sc
 Rubric at `079fb876ddc61a68a213fc15a304df62f237e301`: F1a 1.10 (landmarks), F2b 0.80 (width by section), M2d 0.80 (occlusion), P5a 0.40 (contact as a dependency, no double penalty). Nominal weights, effective weights not calculated. No score increase.
 
 Reproduce from the working directory with the 690 dependencies: `python /ruta/scripts/estudio_talon_solape_y_espesor.py /ruta/scripts/estudio_f1_f2_contactos.py original.png 827`.
+
+## Painted arcs for F1 and F2 829–833
+
+**15 Dec., 04:00 Madrid session.** 832 repaints skin and footbed separately without warping 690 and brings the F1 distal profile closer in close-up. The central joint is still too light and the change does not hold up at whole-foot size. Study only; 690 remains the overall control and the master is intact.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F1_F2_ARCOS_PINTADOS_COTEJO.jpg) · [Microcrops and red against 690](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F1_F2_ARCOS_PINTADOS_MICRORRECORTES.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/scripts/estudio_aplicar_arcos_f1_f2.py)
+
+- [x] Five distinct studies compared with the reference and 690 in a 1:1 crop, enlargement and whole-foot view. 50% overlay for 832; no reference pixels used in the repaint.
+- [ ] 829 paints F1; 830 paints F2. Neither arc resolves the central join on its own. 831 combines both with little shadow. 832 strengthens the contact (925 pixels against 690, 580 from x1003 onwards and 345 to the left). 833 keeps the 690 silhouette with the same shadow as 832; its edge is more visible but the big toe still sits too high.
+- [ ] Darkening two arcs does not produce the reference’s dark wedge between the toes where they meet the footbed. Draw it from their mutual occlusion, lose one edge and check that it does not become another line under the foot. Do not spread the dark across the skin or change nails, straps or heel.
+
+Rubric at `e7761cfbdbae2105b9030d2077fb732edb86787c`: F1a/b/d/e 1.10 each (landmarks, curve, tips and recesses, edge); P5a 0.40 (contact); L3e 0.55 and L3g 0.40 (penumbra and continuity). Nominal weights, effective weights not calculated. Do not penalise the same gap twice. No score increase.
+
+Reproduce from the working directory with the 690 and 813 dependencies: `python /ruta/scripts/estudio_aplicar_arcos_f1_f2.py /ruta/conjunto/materiales/scripts original.png`.

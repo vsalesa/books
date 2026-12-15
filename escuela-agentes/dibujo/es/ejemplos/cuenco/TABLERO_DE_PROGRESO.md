@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 15 dic., tanda 03:30 Madrid · Solape y espesor del talón 825–828 · 138 cotejos desde la lámina 690; sin nuevo envío.
+**Último cotejo para el SVG:** 15 dic., tanda 04:00 Madrid · Arcos pintados de F1 y F2 829–833 · 143 cotejos desde la lámina 690; sin nuevo envío.
+
+### Arcos pintados de F1 y F2 829–833
+
+832 vuelve a pintar piel y plantilla por separado, sin deformar 690, y acerca el perfil distal de F1 en ampliación. La unión central sigue demasiado clara y el cambio no basta en el pie entero. Estudio sin integrar; 690, control general; máster intacto.
+
+[Cotejo](../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F1_F2_ARCOS_PINTADOS_COTEJO.jpg) · [Microrrecortes y rojo frente a 690](../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F1_F2_ARCOS_PINTADOS_MICRORRECORTES.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/scripts/estudio_aplicar_arcos_f1_f2.py) · [Ficha de revisión](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#arcos-pintados-de-f1-y-f2-829833)
 
 **15 dic., tanda 03:30 Madrid:** [Solape y espesor del talón 825–828](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#solape-y-espesor-del-talón-825828). Los seis cortes muestran que el canto del original es más ancho y que D entra en el apoyo por otro recorrido. 827 ajusta el asiento pintado sin cambiar su geometría, pero no resuelve el solape. Estudio solamente; 690, control general; máster intacto.
 

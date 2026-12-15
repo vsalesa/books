@@ -841,3 +841,17 @@ Regeneración desde el directorio de trabajo, con dependencias de 690: `python /
 Rúbrica en `079fb876ddc61a68a213fc15a304df62f237e301`: F1a 1,10 (anclas), F2b 0,80 (ancho por tramo), M2d 0,80 (oclusión), P5a 0,40 (contacto como dependencia, no doble penalización). Pesos nominales, efectivos no calculados. Sin subida de nota.
 
 Regeneración desde el directorio de trabajo, con dependencias de 690: `python /ruta/scripts/estudio_talon_solape_y_espesor.py /ruta/scripts/estudio_f1_f2_contactos.py original.png 827`.
+
+## Arcos pintados de F1 y F2 829–833
+
+**15 dic., tanda 04:00 Madrid.** 832 vuelve a pintar piel y plantilla por separado, sin deformar 690, y acerca el perfil distal de F1 en ampliación. La unión central sigue demasiado clara y el cambio no basta en el pie entero. Estudio sin integrar; 690, control general; máster intacto.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F1_F2_ARCOS_PINTADOS_COTEJO.jpg) · [Microrrecortes y rojo frente a 690](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/imagenes/PIE_F1_F2_ARCOS_PINTADOS_MICRORRECORTES.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/uniones-entre-dedos/scripts/estudio_aplicar_arcos_f1_f2.py)
+
+- [x] Cotejados cinco estudios distintos con el original, 690, recorte 1:1, ampliación y pie entero. Superposición del 50 % para 832; ninguna toma píxeles del original para pintar.
+- [ ] 829 pinta F1; 830 pinta F2. La unión al centro no se resuelve con un arco aislado. 831 junta los dos con poca sombra. 832 refuerza el apoyo (925 píxeles frente a 690, 580 a partir de x1003 y 345 a la izquierda). 833 conserva la silueta de 690 con la misma sombra que 832; marca el borde, pero deja al gordo demasiado alto.
+- [ ] El triángulo oscuro entre los dedos que conecta con la plantilla en la referencia no sale de oscurecer dos arcos. Trazarlo desde la oclusión entre ambos, con un borde perdido, y comprobar que la sombra no se convierte en otra raya debajo del pie. No ensanchar el oscuro a toda la piel ni tocar uñas, correas y talón.
+
+Rúbrica en `e7761cfbdbae2105b9030d2077fb732edb86787c`: F1a/b/d/e 1,10 por criterio (anclas, curva, puntas y entrantes, borde); P5a 0,40 (contacto); L3e 0,55 y L3g 0,40 (penumbra y continuidad). Pesos nominales, efectivos no calculados. Evitar doble penalización del mismo hueco. Sin subida de nota.
+
+Regeneración desde el directorio de trabajo, con las dependencias de 690 y 813: `python /ruta/scripts/estudio_aplicar_arcos_f1_f2.py /ruta/conjunto/materiales/scripts original.png`.
