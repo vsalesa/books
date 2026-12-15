@@ -884,3 +884,18 @@ Reproduce from the working directory with the 832 dependencies: `python /ruta/sc
 Rubric at `8823db6e59217e39291aa9fd451503cb211aa5fb`: L2d 0.67 (turn), L5c 0.59 (tonal edges), M2d 0.80 (overlap), M3b 0.80 (highlight width). Nominal weights; effective weights not calculated and scores unchanged. FTS5 pinned to the starting commit; the evidence budget omitted the other straps’ record, which was read directly.
 
 Reproduce from the working directory with the 690 dependencies: `python /ruta/scripts/estudio_canales_ab.py /ruta/scripts/estudio_f1_f2_contactos.py /ruta/conjunto/materiales/scripts original.png`.
+
+## Lost highlights in A and support for B 845–850
+
+**15 Dec., 05:30 Madrid session.** 849 interrupts the long instep highlight in three sections and darkens the start of B under A. The crop shows more changes of direction, but A still looks polished at whole-foot size and B keeps an overly regular seat. Study only; 690 remains the overall control and the master is intact.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/cantos-y-asiento/imagenes/PIE_CLAROS_PERDIDOS_AB_COTEJO.jpg) · [Microcrops and red against 843](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/cantos-y-asiento/imagenes/PIE_CLAROS_PERDIDOS_AB_MICRORRECORTES.png) · [Study 849](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/cantos-y-asiento/imagenes/PIE_CLAROS_PERDIDOS_AB_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/cantos-y-asiento/scripts/estudio_claros_perdidos_ab.py)
+
+- [x] Compared the reference, 690, 843, six variants and a 50% overlay on 849. The reference has highlights of different widths that disappear into the face; B contacts A under an edge that is displaced in the study. Skin was not repainted to simulate that contact.
+- [ ] 845 dampens three highlight segments using values from 690; 846 adds short planes with differing directions; 847 tests four masses on B; 848 combines both A changes; 849 combines all three layers (3,466 pixels against 843: 2,221 A and 1,245 B); 850 reduces their strength. The whole foot still shows two smooth straps, although the continuous stripe is less apparent.
+- [x] Preserved the dark beneath the arch, the A/B shapes and everything outside their masks. 849 medians: A 161.35, B 163.20; the footbed and sidewall remain lighter. No new stitches.
+- [ ] Next: set aside the A/B bands and return to heel geometry. Use the six sidewall cross-sections and the D path from studies 825–828, changing D’s visible overlap on a copy before painting more value or fiber. Keep A/B stitching, edges and support on the list.
+
+Rubric at `87d0070f82523d29cd1c9c9dfd28230d05a19bee`: L5c 0.59 (lost edges), M3b 0.80 (highlight width), L2d 0.67 (turn), M2d 0.80 (overlap). Nominal weights, effective weights not calculated and no score increase. The other straps’ context omitted by the retrieval budget was checked in their record.
+
+Reproduce from the working directory with the 690 and 843 dependencies: `python /ruta/scripts/estudio_claros_perdidos_ab.py /ruta/scripts/estudio_f1_f2_contactos.py /ruta/conjunto/materiales/scripts original.png /ruta/imagenes/PIE_CANALES_AB_ESTUDIO.png`.

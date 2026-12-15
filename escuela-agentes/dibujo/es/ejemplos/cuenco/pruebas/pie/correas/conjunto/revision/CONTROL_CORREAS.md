@@ -1,5 +1,7 @@
 # Sandalia · Control de todas las correas
 
+**15 dic., tanda 05:30 Madrid:** [Claros perdidos en A y apoyo de B 845–850](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#claros-perdidos-en-a-y-apoyo-de-b-845850). 849 corta el claro largo del empeine en tres tramos y oscurece el arranque de B bajo A. El recorte gana cambios de dirección, pero en el pie entero A sigue pulida y B conserva un apoyo demasiado regular. Estudio sin integrar; 690, control general; máster intacto.
+
 **15 dic., tanda 05:00 Madrid:** [Canales de A y asiento de B 839–844](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#canales-de-a-y-asiento-de-b-839844). 843 da profundidad al arco interior de A y separa el asiento oscuro de B. El borde claro del empeine todavía parece una raya larga y B no se lee como cuero cosido en el pie entero. Estudio sin integrar; 690, control general; máster intacto.
 
 **15 dic., tanda 03:30 Madrid:** [Solape y espesor del talón 825–828](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#solape-y-espesor-del-talón-825828). Los seis cortes muestran que el canto del original es más ancho y que D entra en el apoyo por otro recorrido. 827 ajusta el asiento pintado sin cambiar su geometría, pero no resuelve el solape. Estudio solamente; 690, control general; máster intacto.

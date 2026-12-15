@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 15 dic., tanda 05:00 Madrid · Canales de A y asiento de B 839–844 · 154 cotejos desde la lámina 690; sin nuevo envío.
+**Último cotejo para el SVG:** 15 dic., tanda 05:30 Madrid · Claros perdidos en A y apoyo de B 845–850 · 160 cotejos desde la lámina 690; sin nuevo envío.
+
+### Claros perdidos en A y apoyo de B 845–850
+
+849 corta el claro largo del empeine en tres tramos y oscurece el arranque de B bajo A. El recorte gana cambios de dirección, pero en el pie entero A sigue pulida y B conserva un apoyo demasiado regular. Estudio sin integrar; 690, control general; máster intacto.
+
+[Cotejo](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/cantos-y-asiento/imagenes/PIE_CLAROS_PERDIDOS_AB_COTEJO.jpg) · [Microrrecortes y rojo frente a 843](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/cantos-y-asiento/imagenes/PIE_CLAROS_PERDIDOS_AB_MICRORRECORTES.png) · [Estudio 849](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/cantos-y-asiento/imagenes/PIE_CLAROS_PERDIDOS_AB_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/cantos-y-asiento/scripts/estudio_claros_perdidos_ab.py) · [Ficha de revisión](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#claros-perdidos-en-a-y-apoyo-de-b-845850)
 
 ### Canales de A y asiento de B 839–844
 

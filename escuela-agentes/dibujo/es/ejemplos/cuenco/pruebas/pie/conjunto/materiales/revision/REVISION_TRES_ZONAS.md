@@ -884,3 +884,18 @@ Regeneración desde el directorio de trabajo, con las dependencias de 832: `pyth
 Rúbrica en `8823db6e59217e39291aa9fd451503cb211aa5fb`: L2d 0,67 (giro), L5c 0,59 (bordes tonales), M2d 0,80 (solape), M3b 0,80 (ancho del claro). Son pesos nominales; no se calcularon efectivos ni se cambian notas. FTS5 anclado al commit inicial; el paquete dejó fuera el control de otras piezas por presupuesto y se leyó su ficha directamente.
 
 Regeneración desde el directorio de trabajo, con las dependencias de 690: `python /ruta/scripts/estudio_canales_ab.py /ruta/scripts/estudio_f1_f2_contactos.py /ruta/conjunto/materiales/scripts original.png`.
+
+## Claros perdidos en A y apoyo de B 845–850
+
+**15 dic., tanda 05:30 Madrid.** 849 corta el claro largo del empeine en tres tramos y oscurece el arranque de B bajo A. El recorte gana cambios de dirección, pero en el pie entero A sigue pulida y B conserva un apoyo demasiado regular. Estudio sin integrar; 690, control general; máster intacto.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/cantos-y-asiento/imagenes/PIE_CLAROS_PERDIDOS_AB_COTEJO.jpg) · [Microrrecortes y rojo frente a 843](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/cantos-y-asiento/imagenes/PIE_CLAROS_PERDIDOS_AB_MICRORRECORTES.png) · [Estudio 849](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/cantos-y-asiento/imagenes/PIE_CLAROS_PERDIDOS_AB_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/cantos-y-asiento/scripts/estudio_claros_perdidos_ab.py)
+
+- [x] Cotejados original, 690, 843, seis variantes y superposición de 849 al 50 %. La referencia tiene claros de distinto ancho que se confunden con la cara; el contacto de B con A queda bajo un borde desplazado respecto a la copia. No se repintó la piel para simular ese contacto.
+- [ ] 845 atenúa tres segmentos del claro con tonos de 690; 846 añade planos cortos con direcciones distintas; 847 ensaya cuatro masas en B; 848 reúne los dos cambios de A; 849 combina las tres capas (3.466 px frente a 843: 2.221 A y 1.245 B); 850 reduce su fuerza. El conjunto aún da dos cintas lisas, aunque se percibe algo menos la línea continua.
+- [x] Se conserva el oscuro bajo el arco, las formas de A y B y todo lo externo a sus máscaras. Medianas 849: A 161,35, B 163,20; plataforma y canto quedan más claros. Sin puntadas nuevas.
+- [ ] Siguiente: aparcar las franjas de A/B y volver a la forma del talón. Usar los seis cortes del canto y el trayecto de D del estudio 825–828, variar el solape visible de D en una copia antes de volver a pintar tono o fibra. Mantener registrados cosido, canto y asiento de A/B.
+
+Rúbrica en `87d0070f82523d29cd1c9c9dfd28230d05a19bee`: L5c 0,59 (bordes perdidos), M3b 0,80 (ancho del claro), L2d 0,67 (giro), M2d 0,80 (solape). Pesos nominales, efectivos no calculados, sin subida de nota. El contexto de otras correas omitido por el presupuesto de recuperación se cotejó en su ficha.
+
+Regeneración desde el directorio de trabajo, con las dependencias de 690 y 843: `python /ruta/scripts/estudio_claros_perdidos_ab.py /ruta/scripts/estudio_f1_f2_contactos.py /ruta/conjunto/materiales/scripts original.png /ruta/imagenes/PIE_CANALES_AB_ESTUDIO.png`.
