@@ -1490,3 +1490,22 @@ Desde la raíz de dibujo con Pillow, NumPy y SciPy:
 ```sh
 python common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/scripts/estudio_silueta_asiento.py common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes/PIE_C_ENTRADA_COSIDO_ESTUDIO.png ORIGINAL.png common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes
 ```
+
+## Plano receptor de C 984
+
+**(corrección) C:** reconstrucción de la piel que había quedado expuesta en 983. La cresta clara exterior casi desaparece en las tres normales centrales; queda un resto en el extremo y persiste la ondulación en el pie entero.
+
+**Estado:** 25 píxeles cambian respecto a 983; sin ensanche ni nuevo desplazamiento. 984 no se incorpora ni sube nota. 982 sigue como base; máster 452 y diagonal del empeine intactos. N1 parcial en C; N2/N3 no aceptados, N4 sin medir.
+
+Cinco normales apoyan la máscara del plano receptor, ajustado con píxeles limpios de la 982. El original solo se usa para cotejar. En 42/44/46 px del eje, el máximo gradiente claro exterior (−15 a −9,75 px) baja de 7,21/6,09/9,25 a 0/0,09/0 niveles de luminancia por px; no es una medida general de calidad. Ancho central 23,60 → 23,65 px (original 23,49). F1b (1,10) y F2b (0,80), pesos nominales v2; sin pesos efectivos ni nueva nota.
+
+- [x] Verificado: zona exterior editada, píxeles de cuero en la máscara conservados.
+- [ ] Pendiente: contorno sin ondulación en pie entero.
+
+**Siguiente:** no repetir retoques de C. Revisar la continuidad del perfil en otros tramos visibles con medidas estables, sin mover el área pendiente de la diagonal.
+
+[Pie entero/rojo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/receptor-expuesto/imagenes/PIE_C_RECEPTOR_RECONSTRUIDO_PIE.jpg) · [Recorte C](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/receptor-expuesto/imagenes/PIE_C_RECEPTOR_RECONSTRUIDO_C.jpg) · [Medidas](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/receptor-expuesto/datos/medida_984.csv) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/receptor-expuesto/scripts/reparar_receptor_c.py)
+
+```sh
+python common/ejemplos/cuenco/pruebas/pie/correas/c/receptor-expuesto/scripts/reparar_receptor_c.py common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_SEPARADOS_ESTUDIO.png common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_C_CENTRO_SIN_ENSANCHE_ESTUDIO.png /path/original.png common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/datos/barrido_982.csv /path/output
+```

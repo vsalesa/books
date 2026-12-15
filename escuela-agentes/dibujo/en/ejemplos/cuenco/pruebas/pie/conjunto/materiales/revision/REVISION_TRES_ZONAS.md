@@ -1490,3 +1490,22 @@ From the drawing root with Pillow, NumPy, and SciPy:
 ```sh
 python common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/scripts/estudio_silueta_asiento.py common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes/PIE_C_ENTRADA_COSIDO_ESTUDIO.png ORIGINAL.png common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/silueta-y-asiento/imagenes
 ```
+
+## Skin behind strap C 984
+
+**(correction) C:** reconstructed the skin exposed in 983. The extra bright ridge nearly disappears on the three center normals; a trace at the end and the ripple in the whole foot remain.
+
+**Status:** 25 pixels change from 983; no widening or new displacement. 984 is not integrated and there is no grade change. 982 remains the baseline; master 452 and the instep diagonal are unchanged. N1 partial for C; N2/N3 not accepted, N4 not measured.
+
+Five normals support the receiving-plane mask, fitted from clean 982 pixels. The original is used only for review. At 42/44/46 px along the axis, the maximum outer bright gradient (−15 to −9.75 px) drops from 7.21/6.09/9.25 to 0/0.09/0 luminance steps per px; this is not an overall quality metric. Center width 23.60 → 23.65 px (original 23.49). F1b (1.10) and F2b (0.80), nominal v2 weights; no effective weights or new score.
+
+- [x] Verified: outer region edited, leather pixels in the mask retained.
+- [ ] Pending: ripple-free outline at whole-foot scale.
+
+**Next:** do not repeat C edits. Check profile continuity at other visible, stable stations without moving the unresolved diagonal area.
+
+[Whole foot/red](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/receptor-expuesto/imagenes/PIE_C_RECEPTOR_RECONSTRUIDO_PIE.jpg) · [C detail](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/receptor-expuesto/imagenes/PIE_C_RECEPTOR_RECONSTRUIDO_C.jpg) · [Measurements](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/receptor-expuesto/datos/medida_984.csv) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/receptor-expuesto/scripts/reparar_receptor_c.py)
+
+```sh
+python common/ejemplos/cuenco/pruebas/pie/correas/c/receptor-expuesto/scripts/reparar_receptor_c.py common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_SEPARADOS_ESTUDIO.png common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_C_CENTRO_SIN_ENSANCHE_ESTUDIO.png /path/original.png common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/datos/barrido_982.csv /path/output
+```

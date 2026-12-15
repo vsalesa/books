@@ -1,10 +1,10 @@
 # Current drawing comparison
 
-**Study 983 · base 982.** C position test, not adopted. Red shows changes, not approval. The master has not changed.
+**Study 984 · red vs 983.** Less double edging at the middle of C, not adopted: the ripple remains. 982 remains the baseline; the master is unchanged.
 
-[![Current drawing comparison](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_C_CENTRO_SIN_ENSANCHE_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_C_CENTRO_SIN_ENSANCHE_PIE.jpg)
+[![Current drawing comparison](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/receptor-expuesto/imagenes/PIE_C_RECEPTOR_RECONSTRUIDO_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/receptor-expuesto/imagenes/PIE_C_RECEPTOR_RECONSTRUIDO_PIE.jpg)
 
-**Details:** [Strap C](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_C_CENTRO_SIN_ENSANCHE_C.jpg) · [Measurements](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/datos/medida_983.csv) · [Sweep](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/datos/barrido_982.csv)
+**Details:** [Strap C](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/receptor-expuesto/imagenes/PIE_C_RECEPTOR_RECONSTRUIDO_C.jpg) · [Measurements](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/receptor-expuesto/datos/medida_984.csv) · [Sweep](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/datos/barrido_982.csv)
 
 [How the edges were measured](pruebas/pie/correas/conjunto/anchos-registrados/revision/MEDICION_COMPROBABLE.md) · [History](TABLERO_DE_PROGRESO.md)
 

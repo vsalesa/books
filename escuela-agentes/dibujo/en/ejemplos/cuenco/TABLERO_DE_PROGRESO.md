@@ -33,7 +33,15 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 15 Dec., 18:00 Madrid · C position without widening 983 · 30 comparisons since study 953.
+**Latest comparison for the SVG:** 15 Dec., 18:30 Madrid · Skin behind strap C 984 · 31 comparisons since study 953.
+
+### Skin behind strap C 984
+
+**(correction) C:** reconstructed the skin exposed in 983. The extra bright ridge nearly disappears on the three center normals; a trace at the end and the ripple in the whole foot remain.
+
+**Status:** 25 pixels change from 983; no widening or new displacement. 984 is not integrated and there is no grade change. 982 remains the baseline; master 452 and the instep diagonal are unchanged. N1 partial for C; N2/N3 not accepted, N4 not measured.
+
+[Whole foot/red](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/receptor-expuesto/imagenes/PIE_C_RECEPTOR_RECONSTRUIDO_PIE.jpg) · [C detail](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/receptor-expuesto/imagenes/PIE_C_RECEPTOR_RECONSTRUIDO_C.jpg) · [Measurements](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/receptor-expuesto/datos/medida_984.csv) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/receptor-expuesto/scripts/reparar_receptor_c.py)
 
 ### C position without widening 983
 

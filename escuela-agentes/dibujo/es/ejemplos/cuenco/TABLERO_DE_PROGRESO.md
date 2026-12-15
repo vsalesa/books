@@ -33,7 +33,15 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 15 dic., 18:00 Madrid · Posición de C sin ensanchar 983 · 30 cotejos desde la lámina 953.
+**Último cotejo para el SVG:** 15 dic., 18:30 Madrid · Plano receptor de C 984 · 31 cotejos desde la lámina 953.
+
+### Plano receptor de C 984
+
+**(corrección) C:** reconstrucción de la piel que había quedado expuesta en 983. La cresta clara exterior casi desaparece en las tres normales centrales; queda un resto en el extremo y persiste la ondulación en el pie entero.
+
+**Estado:** 25 píxeles cambian respecto a 983; sin ensanche ni nuevo desplazamiento. 984 no se incorpora ni sube nota. 982 sigue como base; máster 452 y diagonal del empeine intactos. N1 parcial en C; N2/N3 no aceptados, N4 sin medir.
+
+[Pie entero/rojo](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/receptor-expuesto/imagenes/PIE_C_RECEPTOR_RECONSTRUIDO_PIE.jpg) · [Recorte C](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/receptor-expuesto/imagenes/PIE_C_RECEPTOR_RECONSTRUIDO_C.jpg) · [Medidas](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/receptor-expuesto/datos/medida_984.csv) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/c/receptor-expuesto/scripts/reparar_receptor_c.py)
 
 ### Posición de C sin ensanchar 983
 
