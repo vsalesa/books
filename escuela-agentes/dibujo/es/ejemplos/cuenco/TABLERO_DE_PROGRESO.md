@@ -33,7 +33,15 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 15 dic., 18:30 Madrid · Plano receptor de C 984 · 31 cotejos desde la lámina 953.
+**Último cotejo para el SVG:** 15 dic., 19:30 Madrid · Perfil exterior localizado de D 985 · 32 cotejos desde la lámina 953.
+
+### Perfil exterior localizado de D 985
+
+**(corrección) D, perfil exterior:** acerca el borde en el centro del tramo medible, pero añade un bulto con escalón visible en el pie entero. Se descarta el recorte local como solución.
+
+**Estado:** 197 píxeles cambian respecto a 982; el ancla D4, C y la diagonal quedan intactas. No se mide anchura donde falta el borde interior. 985 es estudio descartado, sin nueva nota; 982 base de estudio y 452 máster intacto. N1 parcial en D; N2/N3 no aceptados, N4 sin medir.
+
+[Pie entero/rojo](../../../common/ejemplos/cuenco/pruebas/pie/correas/d/perfil-exterior/imagenes/PIE_D_PERFIL_EXTERIOR_PIE.jpg) · [Recorte D](../../../common/ejemplos/cuenco/pruebas/pie/correas/d/perfil-exterior/imagenes/PIE_D_PERFIL_EXTERIOR_D.jpg) · [Medidas](../../../common/ejemplos/cuenco/pruebas/pie/correas/d/perfil-exterior/datos/medida_985.csv) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/d/perfil-exterior/scripts/estudio_perfil_exterior_d.py)
 
 ### Plano receptor de C 984
 

@@ -33,7 +33,15 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 15 Dec., 18:30 Madrid · Skin behind strap C 984 · 31 comparisons since study 953.
+**Latest comparison for the SVG:** 15 Dec., 19:30 Madrid · Local outer outline of D 985 · 32 comparisons since study 953.
+
+### Local outer outline of D 985
+
+**(correction) D, outer outline:** moves the measurable midsection closer to the reference, but creates a bulge with a visible step at whole-foot scale. Reject the local patch as a solution.
+
+**Status:** 197 pixels change from 982; anchor D4, C and the instep diagonal are unchanged. Width is not measured where the inner edge is missing. 985 is a rejected study with no new score; 982 remains the study baseline, 452 the unchanged master. N1 partial for D; N2/N3 not accepted, N4 not measured.
+
+[Whole foot/red](../../../common/ejemplos/cuenco/pruebas/pie/correas/d/perfil-exterior/imagenes/PIE_D_PERFIL_EXTERIOR_PIE.jpg) · [D detail](../../../common/ejemplos/cuenco/pruebas/pie/correas/d/perfil-exterior/imagenes/PIE_D_PERFIL_EXTERIOR_D.jpg) · [Measurements](../../../common/ejemplos/cuenco/pruebas/pie/correas/d/perfil-exterior/datos/medida_985.csv) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/d/perfil-exterior/scripts/estudio_perfil_exterior_d.py)
 
 ### Skin behind strap C 984
 

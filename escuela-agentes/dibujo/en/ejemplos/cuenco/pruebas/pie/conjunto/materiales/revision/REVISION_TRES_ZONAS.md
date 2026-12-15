@@ -1509,3 +1509,22 @@ Five normals support the receiving-plane mask, fitted from clean 982 pixels. The
 ```sh
 python common/ejemplos/cuenco/pruebas/pie/correas/c/receptor-expuesto/scripts/reparar_receptor_c.py common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_SEPARADOS_ESTUDIO.png common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_C_CENTRO_SIN_ENSANCHE_ESTUDIO.png /path/original.png common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/datos/barrido_982.csv /path/output
 ```
+
+## Local outer outline of D 985
+
+**(correction) D, outer outline:** moves the measurable midsection closer to the reference, but creates a bulge with a visible step at whole-foot scale. Reject the local patch as a solution.
+
+**Status:** 197 pixels change from 982; anchor D4, C and the instep diagonal are unchanged. Width is not measured where the inner edge is missing. 985 is a rejected study with no new score; 982 remains the study baseline, 452 the unchanged master. N1 partial for D; N2/N3 not accepted, N4 not measured.
+
+Ten stations on the outer rail; no inner edge is projected. The outer position is interpolated at the same height; a mask joins existing leather and background without copying reference pixels. At station 32, outer error: 5.41 → 0.41 px; station 24 still has 5.32 px error. The top join does not follow the heel curve. D4 retains both readings (−10.61 and +7.74 px). F1b (1.10) and F2b (0.80), nominal v2 weights; no effective weights or new score.
+
+- [x] Verified: D4 and areas outside the mask unchanged.
+- [ ] Pending: continuous outline and joins of D.
+
+**Next:** do not repeat the local expansion or vary its taper. Locate the visible joins with the ankle and support as anchors for a continuous outline before touching D again. Keep the unresolved diagonal untouched.
+
+[Whole foot/red](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/perfil-exterior/imagenes/PIE_D_PERFIL_EXTERIOR_PIE.jpg) · [D detail](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/perfil-exterior/imagenes/PIE_D_PERFIL_EXTERIOR_D.jpg) · [Measurements](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/perfil-exterior/datos/medida_985.csv) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/perfil-exterior/scripts/estudio_perfil_exterior_d.py)
+
+```sh
+python common/ejemplos/cuenco/pruebas/pie/correas/d/perfil-exterior/scripts/estudio_perfil_exterior_d.py common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_SEPARADOS_ESTUDIO.png /path/original.png common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/datos/bordes_982.csv /path/output
+```
