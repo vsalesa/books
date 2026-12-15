@@ -927,3 +927,18 @@ Reproduce from the working directory with the 690 dependencies: `python /ruta/sc
 Rubric at `a5b06b8abb74cef40e3a8aef0b01cd3e685bca47`: C2a 0.40 (relative temperature), C5e 0.20 (sepia), L5c 0.59 (tonal edges), M2d 0.80 (overlap), P5a 0.40 (contact). Nominal weights, effective weights not calculated and no score increase. Do not penalise the same contact defect twice.
 
 Reproduce from the working directory with the 690 dependencies: `python /ruta/scripts/estudio_solape_d_sepia.py /ruta/scripts/estudio_f1_f2_contactos.py /ruta/conjunto/materiales/scripts original.png`.
+
+## Turning cane bundles from toe to middle 861–865
+
+**15 Dec., 07:00 Madrid session.** 864 varies the width and direction of the cane bundles at the toe and middle. The change is visible in the crop, but the whole foot still shows a regular strip. Study only; 690 remains the overall control and the master is intact.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/cana-y-espesor/imagenes/PIE_SUELA_HACES_EN_GIRO_COTEJO.jpg) · [Microcrops and red against 690](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/cana-y-espesor/imagenes/PIE_SUELA_HACES_EN_GIRO_MICRORRECORTES.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/cana-y-espesor/scripts/estudio_haces_punta_centro.py)
+
+- [x] Compared the reference, 690 and five trials at whole-foot size and in crops, with a 50% overlay on 864. The reference shows short asymmetric highlights crossing the footbed-to-sidewall transition; in 690 the highlight and weave follow separate bands.
+- [ ] 861 tests bundles at the toe; 862, at the middle; 863 is the value control without new bundles. 864 combines both groups and reduces the repeating pattern underneath (3901 pixels against 690: 2396 before x1020 and 1505 from x1020 onwards); 865 increases relief. These are form studies, not finished weave.
+- [x] 864 medians: sidewall 181.2, footbed 171.2, both lighter than the straps. Only pixels within the cane and footbed masks change. No edits to skin or leather.
+- [ ] Next: measure where the reference lip’s highlights cross onto the sidewall and where the boundary breaks instead of adding more bundles inside the wall. If the junction is displaced, test its boundary on a copy first; do not change the outer silhouette or darken the whole base.
+
+Rubric at `02784b83b6782120cb95ef96ae4cf19b77b5a95f`: M1b 0.80 (structure and detail), M2b 0.80 (weave direction), M2d 0.80 (overlap), L5c 0.59 (edges). Nominal weights, effective weights not calculated and no score increase.
+
+Reproduce from the working directory with the 690 dependencies: `python /ruta/scripts/estudio_haces_punta_centro.py /ruta/scripts/estudio_f1_f2_contactos.py /ruta/conjunto/materiales/scripts original.png`.

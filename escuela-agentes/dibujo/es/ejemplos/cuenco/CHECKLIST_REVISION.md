@@ -5,7 +5,7 @@
 Una casilla se marca solo con 4/4, un estado verificado y evidencia. Un ensayo, una selección provisional, un 3/4 o una nota ausente no cierran una comprobación.
 Esta lista se genera desde el [tablero](TABLERO_DE_PROGRESO.md#última-evolución-del-dibujo), no se edita por separado.
 
-**Última revisión:** 15 dic., tanda 06:30 Madrid · Sepia localizado en el talón de D 856–860 · 170 cotejos desde la lámina 690; sin nuevo envío.
+**Última revisión:** 15 dic., tanda 07:00 Madrid · Caña en giro de punta a centro 861–865 · 175 cotejos desde la lámina 690; sin nuevo envío.
 
 ## Cuenco
 

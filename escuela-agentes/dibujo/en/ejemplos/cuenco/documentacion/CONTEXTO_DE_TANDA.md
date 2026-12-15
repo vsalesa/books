@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**15 Dec., 07:00 Madrid session:** [Turning cane bundles from toe to middle 861–865](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#turning-cane-bundles-from-toe-to-middle-861865). 864 varies the width and direction of the cane bundles at the toe and middle. The change is visible in the crop, but the whole foot still shows a regular strip. Study only; 690 remains the overall control and the master is intact.
+
 **15 Dec., 06:30 Madrid session:** [Local sepia at the heel of D 856–860](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#local-sepia-at-the-heel-of-d-856860). 859 avoids the cool patch of the previous trial by confining the repaint to the trace. The leather edge still looks like a curve laid over the footbed rather than a convincing contact at whole-foot size. Study only; 690 remains the overall control and the master is intact.
 
 **15 Dec., 06:00 Madrid session:** [Rebuilding the overlap of D 851–855](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#rebuilding-the-overlap-of-d-851855). 854 removes the dark tail extending into the skin and tests a new seat for D over the footbed. The new profile is not defined: the skin cools and a patch is visible at whole-foot size. Study only; 690 remains the overall control and the master is intact.

@@ -1,5 +1,7 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**15 dic., tanda 07:00 Madrid:** [Caña en giro de punta a centro 861–865](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#caña-en-giro-de-punta-a-centro-861865). 864 varía el ancho y la orientación de los haces en punta y centro. El cambio se aprecia en recorte, pero el pie entero aún muestra una tira regular. Estudio sin integrar; 690, control general; máster intacto.
+
 **15 dic., tanda 06:30 Madrid:** [Sepia localizado en el talón de D 856–860](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#sepia-localizado-en-el-talón-de-d-856860). 859 elimina el parche frío de la prueba anterior al limitar el repintado al rastro. El borde de cuero todavía parece una curva pegada encima de la plantilla, no un apoyo en el pie entero. Estudio sin integrar; 690, control general; máster intacto.
 
 **15 dic., tanda 06:00 Madrid:** [Reconstrucción del solape de D 851–855](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#reconstrucción-del-solape-de-d-851855). 854 corta la cola oscura que invadía la piel y prueba un nuevo asiento para D sobre la plantilla. El perfil nuevo no queda definido: la piel se enfría y aparece un parche que se ve en el pie entero. Estudio sin integrar; 690, control general; máster intacto.

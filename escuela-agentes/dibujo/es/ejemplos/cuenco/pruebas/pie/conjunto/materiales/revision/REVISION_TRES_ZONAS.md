@@ -927,3 +927,18 @@ Regeneración desde el directorio de trabajo, con las dependencias de 690: `pyth
 Rúbrica en `a5b06b8abb74cef40e3a8aef0b01cd3e685bca47`: C2a 0,40 (temperatura relativa), C5e 0,20 (sepia), L5c 0,59 (bordes tonales), M2d 0,80 (solape), P5a 0,40 (contacto). Pesos nominales, efectivos no calculados, sin subida de nota. Un fallo de contacto no se penaliza dos veces.
 
 Regeneración desde el directorio de trabajo, con las dependencias de 690: `python /ruta/scripts/estudio_solape_d_sepia.py /ruta/scripts/estudio_f1_f2_contactos.py /ruta/conjunto/materiales/scripts original.png`.
+
+## Caña en giro de punta a centro 861–865
+
+**15 dic., tanda 07:00 Madrid.** 864 varía el ancho y la orientación de los haces en punta y centro. El cambio se aprecia en recorte, pero el pie entero aún muestra una tira regular. Estudio sin integrar; 690, control general; máster intacto.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/cana-y-espesor/imagenes/PIE_SUELA_HACES_EN_GIRO_COTEJO.jpg) · [Microrrecortes y rojo frente a 690](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/cana-y-espesor/imagenes/PIE_SUELA_HACES_EN_GIRO_MICRORRECORTES.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/cana-y-espesor/scripts/estudio_haces_punta_centro.py)
+
+- [x] Cotejados original, 690 y cinco pruebas en pie entero y recorte, con superposición del 50 % para 864. En la referencia hay claros cortos asimétricos que cruzan el límite entre plataforma y canto; en 690 el claro y la trama corren por franjas.
+- [ ] 861 ensaya haces en la punta; 862, en el centro; 863 es control tonal sin haces nuevos. 864 combina ambos grupos y atenúa el patrón repetido bajo ellos (3901 px frente a 690: 2396 antes de x1020 y 1505 a partir de x1020); 865 sube el relieve. Son cambios de modelado, no un tejido terminado.
+- [x] Medianas 864: canto 181.2, plataforma 171.2, por encima de las cinchas. Los píxeles cambian solo en las máscaras de caña y plataforma. Sin intervención en piel ni cuero.
+- [ ] Siguiente: medir qué claros del labio original pasan al canto y dónde se interrumpe el borde, en vez de insistir con haces solo dentro del costado. Si la unión está mal colocada, ensayar primero el límite en copia, sin modificar la silueta global ni oscurecer toda la base.
+
+Rúbrica en `02784b83b6782120cb95ef96ae4cf19b77b5a95f`: M1b 0,80 (estructura y detalle), M2b 0,80 (giro de trama), M2d 0,80 (solapes), L5c 0,59 (bordes). Pesos nominales, efectivos no calculados, sin subida de nota.
+
+Regeneración desde el directorio de trabajo, con las dependencias de 690: `python /ruta/scripts/estudio_haces_punta_centro.py /ruta/scripts/estudio_f1_f2_contactos.py /ruta/conjunto/materiales/scripts original.png`.
