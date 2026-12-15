@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**15 Dec., 07:30 Madrid session:** [Cane junction at toe and middle 866–870](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#cane-junction-at-toe-and-middle-866870). 869 allows painting across the footbed-to-sidewall junction. The old dark line is softened in two stretches, but the new crests still look like additions and do not resolve the cane at whole-foot size. Study only; 690 remains the overall control and the master is intact.
+
 **15 Dec., 07:00 Madrid session:** [Turning cane bundles from toe to middle 861–865](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#turning-cane-bundles-from-toe-to-middle-861865). 864 varies the width and direction of the cane bundles at the toe and middle. The change is visible in the crop, but the whole foot still shows a regular strip. Study only; 690 remains the overall control and the master is intact.
 
 **15 Dec., 06:30 Madrid session:** [Local sepia at the heel of D 856–860](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#local-sepia-at-the-heel-of-d-856860). 859 avoids the cool patch of the previous trial by confining the repaint to the trace. The leather edge still looks like a curve laid over the footbed rather than a convincing contact at whole-foot size. Study only; 690 remains the overall control and the master is intact.

@@ -942,3 +942,18 @@ Regeneración desde el directorio de trabajo, con las dependencias de 690: `pyth
 Rúbrica en `02784b83b6782120cb95ef96ae4cf19b77b5a95f`: M1b 0,80 (estructura y detalle), M2b 0,80 (giro de trama), M2d 0,80 (solapes), L5c 0,59 (bordes). Pesos nominales, efectivos no calculados, sin subida de nota.
 
 Regeneración desde el directorio de trabajo, con las dependencias de 690: `python /ruta/scripts/estudio_haces_punta_centro.py /ruta/scripts/estudio_f1_f2_contactos.py /ruta/conjunto/materiales/scripts original.png`.
+
+## Junta de caña en punta y centro 866–870
+
+**15 dic., tanda 07:30 Madrid.** 869 admite pintura en la junta entre la plataforma y el canto. Los antiguos oscuros se atenúan en dos tramos, pero las nuevas crestas aún parecen segmentos añadidos y no resuelven la caña en el conjunto. Estudio sin integrar; 690, control general; máster intacto.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/cana-y-espesor/imagenes/PIE_SUELA_JUNTA_PUNTA_CENTRO_COTEJO.jpg) · [Microrrecortes y rojo frente a 690](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/cana-y-espesor/imagenes/PIE_SUELA_JUNTA_PUNTA_CENTRO_MICRORRECORTES.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/cana-y-espesor/scripts/estudio_junta_cana_punta_centro.py)
+
+- [x] Cotejados el original, 690, el rojo de 864, cinco variantes y la superposición de 869 al 50 %. Se revisaron 14 cortes verticales registrados. Ejemplos: en x932 la cresta visual del original está cerca de y401, frente al límite de referencia de la máscara en y403,2; en x1061, cerca de y399 frente a y394,9; en x1100, cerca de y387 frente a y381,5. Son marcas de cresta y máscara, no medidas de espesor ni un traslado literal de píxeles.
+- [ ] 866 ensaya punta; 867, centro; 868 elimina parte del trazo anterior sin añadir crestas. 869 combina los dos tramos (1744 px frente a 690: 879 punta, 865 centro, incluidos 200 px entre las dos máscaras anteriores); 870 da más amplitud. El corte ahora llega a la junta, pero la caña aún no envuelve el borde de forma convincente. La protección de antiguas máscaras no era el único problema.
+- [x] Medianas 869: canto 180.06, plataforma 171.91, ambos más claros que las cinchas. Sin cambios en piel, cuero ni perfil externo.
+- [ ] Siguiente: aparcar este borde en vez de añadir otro grupo de claros. Pasar al extremo de uno de los dedos no ensayados en 829–838. Separar boceto, sombra de giro y grano de lápiz duro; validar la forma y el conjunto antes de aplicar la textura.
+
+Rúbrica en `5dc2ccfb6203353f07743f636c671f4479d53179`: L5c 0,59 (bordes), L2d 0,67 (giro), M2d 0,80 (solape), M2b 0,80 (orientación). Pesos nominales, efectivos no calculados, sin subida de nota.
+
+Regeneración desde el directorio de trabajo, con las dependencias de 690: `python /ruta/scripts/estudio_junta_cana_punta_centro.py /ruta/scripts/estudio_f1_f2_contactos.py /ruta/conjunto/materiales/scripts original.png`.

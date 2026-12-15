@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 15 Dec., 07:00 Madrid session · Turning cane bundles from toe to middle 861–865 · 175 comparisons since image 690; no new image sent.
+**Latest comparison for the SVG:** 15 Dec., 07:30 Madrid session · Cane junction at toe and middle 866–870 · 180 comparisons since image 690; no new image sent.
+
+### Cane junction at toe and middle 866–870
+
+869 allows painting across the footbed-to-sidewall junction. The old dark line is softened in two stretches, but the new crests still look like additions and do not resolve the cane at whole-foot size. Study only; 690 remains the overall control and the master is intact.
+
+[Comparison](../../../common/ejemplos/cuenco/pruebas/pie/suela/cana-y-espesor/imagenes/PIE_SUELA_JUNTA_PUNTA_CENTRO_COTEJO.jpg) · [Microcrops and red against 690](../../../common/ejemplos/cuenco/pruebas/pie/suela/cana-y-espesor/imagenes/PIE_SUELA_JUNTA_PUNTA_CENTRO_MICRORRECORTES.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/suela/cana-y-espesor/scripts/estudio_junta_cana_punta_centro.py) · [Review record](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#cane-junction-at-toe-and-middle-866870)
 
 ### Turning cane bundles from toe to middle 861–865
 

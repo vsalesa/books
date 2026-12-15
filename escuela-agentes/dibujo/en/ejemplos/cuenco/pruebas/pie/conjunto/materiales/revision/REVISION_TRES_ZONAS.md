@@ -942,3 +942,18 @@ Reproduce from the working directory with the 690 dependencies: `python /ruta/sc
 Rubric at `02784b83b6782120cb95ef96ae4cf19b77b5a95f`: M1b 0.80 (structure and detail), M2b 0.80 (weave direction), M2d 0.80 (overlap), L5c 0.59 (edges). Nominal weights, effective weights not calculated and no score increase.
 
 Reproduce from the working directory with the 690 dependencies: `python /ruta/scripts/estudio_haces_punta_centro.py /ruta/scripts/estudio_f1_f2_contactos.py /ruta/conjunto/materiales/scripts original.png`.
+
+## Cane junction at toe and middle 866–870
+
+**15 Dec., 07:30 Madrid session.** 869 allows painting across the footbed-to-sidewall junction. The old dark line is softened in two stretches, but the new crests still look like additions and do not resolve the cane at whole-foot size. Study only; 690 remains the overall control and the master is intact.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/cana-y-espesor/imagenes/PIE_SUELA_JUNTA_PUNTA_CENTRO_COTEJO.jpg) · [Microcrops and red against 690](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/cana-y-espesor/imagenes/PIE_SUELA_JUNTA_PUNTA_CENTRO_MICRORRECORTES.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/suela/cana-y-espesor/scripts/estudio_junta_cana_punta_centro.py)
+
+- [x] Compared the reference, 690, the red mask from 864, five trials and the 50% overlay on 869. Reviewed 14 registered vertical sections. Examples: at x932 the reference crest is near y401 versus the mask boundary at y403.2; at x1061 it is near y399 versus y394.9; at x1100 it is near y387 versus y381.5. These are crest and mask marks, not thickness measurements or a direct pixel transfer.
+- [ ] 866 tests the toe; 867, the middle; 868 removes some of the old trace without adding crests. 869 combines both stretches (1744 pixels against 690: 879 toe, 865 middle, including 200 pixels between the former masks); 870 increases the effect. The edit now reaches the junction, but the cane still does not bend around the edge convincingly. The former mask protection was not the only issue.
+- [x] 869 medians: sidewall 180.06, footbed 171.91, both lighter than the straps. No changes to skin, leather or external profile.
+- [ ] Next: leave this edge aside instead of adding another round of highlights. Move to a toe tip not tested in 829–838. Separate sketch, turning shadow and hard-pencil grain; validate form and the whole view before adding texture.
+
+Rubric at `5dc2ccfb6203353f07743f636c671f4479d53179`: L5c 0.59 (edges), L2d 0.67 (turn), M2d 0.80 (overlap), M2b 0.80 (direction). Nominal weights, effective weights not calculated and no score increase.
+
+Reproduce from the working directory with the 690 dependencies: `python /ruta/scripts/estudio_junta_cana_punta_centro.py /ruta/scripts/estudio_f1_f2_contactos.py /ruta/conjunto/materiales/scripts original.png`.

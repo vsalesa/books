@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 15 dic., tanda 07:00 Madrid · Caña en giro de punta a centro 861–865 · 175 cotejos desde la lámina 690; sin nuevo envío.
+**Último cotejo para el SVG:** 15 dic., tanda 07:30 Madrid · Junta de caña en punta y centro 866–870 · 180 cotejos desde la lámina 690; sin nuevo envío.
+
+### Junta de caña en punta y centro 866–870
+
+869 admite pintura en la junta entre la plataforma y el canto. Los antiguos oscuros se atenúan en dos tramos, pero las nuevas crestas aún parecen segmentos añadidos y no resuelven la caña en el conjunto. Estudio sin integrar; 690, control general; máster intacto.
+
+[Cotejo](../../../common/ejemplos/cuenco/pruebas/pie/suela/cana-y-espesor/imagenes/PIE_SUELA_JUNTA_PUNTA_CENTRO_COTEJO.jpg) · [Microrrecortes y rojo frente a 690](../../../common/ejemplos/cuenco/pruebas/pie/suela/cana-y-espesor/imagenes/PIE_SUELA_JUNTA_PUNTA_CENTRO_MICRORRECORTES.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/suela/cana-y-espesor/scripts/estudio_junta_cana_punta_centro.py) · [Ficha de revisión](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#junta-de-caña-en-punta-y-centro-866870)
 
 ### Caña en giro de punta a centro 861–865
 
