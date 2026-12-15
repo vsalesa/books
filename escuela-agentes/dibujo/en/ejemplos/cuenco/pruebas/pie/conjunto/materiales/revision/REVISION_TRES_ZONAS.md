@@ -1528,3 +1528,18 @@ Ten stations on the outer rail; no inner edge is projected. The outer position i
 ```sh
 python common/ejemplos/cuenco/pruebas/pie/correas/d/perfil-exterior/scripts/estudio_perfil_exterior_d.py common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_SEPARADOS_ESTUDIO.png /path/original.png common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/datos/bordes_982.csv /path/output
 ```
+
+## D outline continuity after 985
+
+At 44 fixed heights 2 px apart, each clean image was measured without projecting hidden edges. Slope is calculated only with three neighboring readings; a detected point can belong to another material. No new drawing was generated.
+
+- **Upper cut on 985:** at y=274 and 276, 982 retains an outer transition while the study no longer passes detection. The middle measurement does get closer around y=278–284, but it does not compensate for the break.
+- **Upper join:** the reference has no reliable edge at y=262–276; its lone mark at y=260 is on leather, not the silhouette. There is no upper anchor to justify joining the curve with another taper.
+- **Visible lower segment:** y=304–316 gives seven comparable readings. The outlines almost coincide at y=310 (0.01 px; below the local floor), then differ by 2.38 px at y=316. Farther down the reference jumps to the sole rim at y=324 and beyond, not to another reading of D.
+- **Decision:** retain control 982. The lower segment is a continuity check, not proof of where the leather meets the support. Strap C and the instep diagonal were untouched; no new rubric score or change to the master.
+
+[Heel outline continuity](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/perfil-exterior/imagenes/CONTINUIDAD_PERFIL_D.jpg) · [Readings](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/perfil-exterior/datos/continuidad_d.csv)
+
+```sh
+python common/ejemplos/cuenco/pruebas/pie/correas/d/perfil-exterior/scripts/diagnosticar_continuidad_d.py /path/original.png common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_SEPARADOS_ESTUDIO.png common/ejemplos/cuenco/pruebas/pie/correas/d/perfil-exterior/imagenes/PIE_D_PERFIL_EXTERIOR_ESTUDIO.png /path/output
+```

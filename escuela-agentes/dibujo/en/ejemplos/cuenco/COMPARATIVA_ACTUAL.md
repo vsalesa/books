@@ -11,3 +11,5 @@
 **Instep diagonal:** [three scan guides](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/DIAGONAL_EMPEINE_982.jpg) · [readings](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/datos/medida_diagonal_982.csv). No homologous pair of endpoints resolved; that diagonal was not changed.
 
 [Visible edges checked separately](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/BORDES_UNILATERALES_982.jpg) · [One-sided readings](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/datos/bordes_982.csv)
+
+[Heel outline continuity](../../../common/ejemplos/cuenco/pruebas/pie/correas/d/perfil-exterior/imagenes/CONTINUIDAD_PERFIL_D.jpg) · [Readings](../../../common/ejemplos/cuenco/pruebas/pie/correas/d/perfil-exterior/datos/continuidad_d.csv)

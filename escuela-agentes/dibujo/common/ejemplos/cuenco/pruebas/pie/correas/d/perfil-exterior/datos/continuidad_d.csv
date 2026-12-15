@@ -1,0 +1,133 @@
+y,image,outer_x,local_floor_px,dx_per_dy_4px,detection
+244,original,,,,weak or competing transition
+244,982,1274.99,0.65,,candidate
+244,985,1274.99,0.65,,candidate
+246,original,,,,weak or competing transition
+246,982,1275.34,0.9,0.333,candidate
+246,985,1275.34,0.9,0.333,candidate
+248,original,,,,weak or competing transition
+248,982,1276.32,0.65,0.277,candidate
+248,985,1276.32,0.65,0.277,candidate
+250,original,,,,weak or competing transition
+250,982,1276.45,0.79,0.396,candidate
+250,985,1276.45,0.79,0.396,candidate
+252,original,,,,weak or competing transition
+252,982,1277.9,1.67,0.834,candidate
+252,985,1277.9,1.67,0.834,candidate
+254,original,,,,weak or competing transition
+254,982,1279.79,1.33,0.665,candidate
+254,985,1279.79,1.33,0.665,candidate
+256,original,,,,weak or competing transition
+256,982,1280.56,1.19,0.597,candidate
+256,985,1280.56,1.19,0.597,candidate
+258,original,,,,weak or competing transition
+258,982,1282.17,1.13,0.565,candidate
+258,985,1282.17,1.13,0.565,candidate
+260,original,1273.18,0.94,,candidate
+260,982,1282.82,1.12,0.562,candidate
+260,985,1282.82,1.12,0.562,candidate
+262,original,,,,weak or competing transition
+262,982,1284.42,0.89,0.443,candidate
+262,985,1284.42,0.89,0.443,candidate
+264,original,,,,weak or competing transition
+264,982,1284.59,0.65,0.206,candidate
+264,985,1284.59,0.65,0.206,candidate
+266,original,,,,weak or competing transition
+266,982,1285.25,0.65,0.32,candidate
+266,985,1285.25,0.65,0.32,candidate
+268,original,,,,weak or competing transition
+268,982,1285.87,0.65,0.25,candidate
+268,985,1285.87,0.65,0.25,candidate
+270,original,,,,weak or competing transition
+270,982,1286.25,0.65,0.097,candidate
+270,985,1286.25,0.65,0.097,candidate
+272,original,,,,weak or competing transition
+272,982,1286.26,0.65,0.249,candidate
+272,985,1286.26,0.65,,candidate
+274,original,,,,weak or competing transition
+274,982,1287.24,0.65,0.305,candidate
+274,985,,,,inconsistent across neighbor lines
+276,original,,,,weak or competing transition
+276,982,1287.48,0.82,0.312,candidate
+276,985,,,,inconsistent across neighbor lines
+278,original,1294.3,0.65,,candidate
+278,982,1288.49,0.65,0.318,candidate
+278,985,1293.48,1.71,,candidate
+280,original,1294.37,0.65,0.189,candidate
+280,982,1288.75,0.65,0.191,candidate
+280,985,1294.09,0.65,0.243,candidate
+282,original,1295.06,0.65,0.173,candidate
+282,982,1289.25,0.65,0.152,candidate
+282,985,1294.46,0.65,0.161,candidate
+284,original,1295.06,0.65,,candidate
+284,982,1289.36,1.03,0.506,candidate
+284,985,1294.73,0.65,0.17,candidate
+286,original,,,,weak or competing transition
+286,982,1291.28,1.24,0.594,candidate
+286,985,1295.14,0.65,0.108,candidate
+288,original,,,,weak or competing transition
+288,982,1291.74,0.65,0.271,candidate
+288,985,1295.16,0.65,-0.124,candidate
+290,original,1294.83,0.65,,candidate
+290,982,1292.36,0.7,0.348,candidate
+290,985,1294.64,1.02,-0.4,candidate
+292,original,1294.7,0.65,,candidate
+292,982,1293.13,0.65,0.3,candidate
+292,985,1293.56,0.71,-0.269,candidate
+294,original,,,,weak or competing transition
+294,982,1293.56,0.65,0.152,candidate
+294,985,1293.56,0.65,0.044,candidate
+296,original,,,,weak or competing transition
+296,982,1293.74,0.65,0.053,candidate
+296,985,1293.74,0.65,0.053,candidate
+298,original,,,,weak or competing transition
+298,982,1293.78,0.65,-0.02,candidate
+298,985,1293.78,0.65,-0.02,candidate
+300,original,,,,weak or competing transition
+300,982,1293.66,0.65,-0.045,candidate
+300,985,1293.66,0.65,-0.045,candidate
+302,original,,,,weak or competing transition
+302,982,1293.6,0.65,-0.195,candidate
+302,985,1293.6,0.65,-0.195,candidate
+304,original,1292.19,0.65,,candidate
+304,982,1292.88,0.65,-0.285,candidate
+304,985,1292.88,0.65,-0.285,candidate
+306,original,1291.95,0.79,-0.309,candidate
+306,982,1292.46,0.89,-0.447,candidate
+306,985,1292.46,0.89,-0.447,candidate
+308,original,1290.95,0.88,-0.441,candidate
+308,982,1291.09,1.13,-0.566,candidate
+308,985,1291.09,1.13,-0.566,candidate
+310,original,1290.18,1.1,-0.551,candidate
+310,982,1290.19,0.75,-0.355,candidate
+310,985,1290.19,0.75,-0.355,candidate
+312,original,1288.75,1.08,-0.54,candidate
+312,982,1289.68,0.65,-0.173,candidate
+312,985,1289.68,0.65,-0.173,candidate
+314,original,1288.02,1.28,-0.426,candidate
+314,982,1289.5,0.65,-0.065,candidate
+314,985,1289.5,0.65,-0.065,candidate
+316,original,1287.04,0.92,,candidate
+316,982,1289.42,0.65,0.031,candidate
+316,985,1289.42,0.65,0.031,candidate
+318,original,,,,weak or competing transition
+318,982,1289.62,0.65,-0.041,candidate
+318,985,1289.62,0.65,-0.041,candidate
+320,original,,,,weak or competing transition
+320,982,1289.25,0.65,-0.106,candidate
+320,985,1289.25,0.65,-0.106,candidate
+322,original,,,,weak or competing transition
+322,982,1289.2,0.65,-0.14,candidate
+322,985,1289.2,0.65,-0.14,candidate
+324,original,1297.62,0.65,,candidate
+324,982,1288.69,0.65,,candidate
+324,985,1288.69,0.65,,candidate
+326,original,1297.4,0.65,-0.069,candidate
+326,982,,,,inconsistent across neighbor lines
+326,985,,,,inconsistent across neighbor lines
+328,original,1297.35,0.65,0.013,candidate
+328,982,,,,inconsistent across neighbor lines
+328,985,,,,inconsistent across neighbor lines
+330,original,1297.45,0.65,,candidate
+330,982,,,,inconsistent across neighbor lines
+330,985,,,,inconsistent across neighbor lines

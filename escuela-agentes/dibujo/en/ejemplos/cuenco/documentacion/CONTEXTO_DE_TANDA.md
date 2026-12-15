@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**15 Dec., 20:00 Madrid · D outline continuity.** No new render: the 985 patch interrupts two readings where 982 retains its edge. A lower reference segment (y 304–316) is confirmed, not the actual joins. Do not retry D from this profile: locate the upper join using a different cue. 982 remains the baseline, 452 unchanged.
+
 **15 Dec., 19:30 Madrid · Local outer outline of D 985 · 32 comparisons since study 953.** **Status:** 197 pixels change from 982; anchor D4, C and the instep diagonal are unchanged. Width is not measured where the inner edge is missing. 985 is a rejected study with no new score; 982 remains the study baseline, 452 the unchanged master. N1 partial for D; N2/N3 not accepted, N4 not measured. **Next:** do not repeat the local expansion or vary its taper. Locate the visible joins with the ankle and support as anchors for a continuous outline before touching D again. Keep the unresolved diagonal untouched.
 
 **15 Dec., 19:00 Madrid · One-sided edge readings.** No new render: the fixed comparison still shows 984 and 982 is the baseline. A lacks two homologous edges, B is narrower in the near section and nearly matches at 20 px, and D has a measurable outer outline between 24 and 36 px along the axis. Next: prepare D’s outer outline as an independent correction; do not infer the inner edge or move C or the diagonal.

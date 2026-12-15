@@ -1,5 +1,7 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**15 dic., 20:00 Madrid · Continuidad de D.** Sin render nuevo: el corte de la 985 interrumpe dos lecturas donde 982 mantiene el borde. Se confirma un tramo inferior de referencia (y 304–316), no los empalmes completos. No repetir D con ese perfil: falta localizar la unión superior con otra señal. 982 base, 452 intacto.
+
 **15 dic., 19:30 Madrid · Perfil exterior localizado de D 985 · 32 cotejos desde la lámina 953.** **Estado:** 197 píxeles cambian respecto a 982; el ancla D4, C y la diagonal quedan intactas. No se mide anchura donde falta el borde interior. 985 es estudio descartado, sin nueva nota; 982 base de estudio y 452 máster intacto. N1 parcial en D; N2/N3 no aceptados, N4 sin medir. **Siguiente:** no repetir el ensanche local ni variar la rampa. Localizar los dos empalmes visibles con tobillo y apoyo para un contorno continuo antes de tocar D otra vez. Mantener el tramo diagonal sin tocar hasta aclararlo.
 
 **15 dic., 19:00 Madrid · Medición unilateral.** Sin render nuevo: sigue la 984 en la comparativa fija y la 982 como base. A no tiene dos bordes homólogos, B se estrecha en la zona próxima y casi recupera la medida al acercarse a 20 px, D tiene un contorno exterior medible entre 24 y 36 px del eje. Siguiente: preparar el perfil exterior de D como corrección independiente; no inferir el canto interior ni mover C o la diagonal.

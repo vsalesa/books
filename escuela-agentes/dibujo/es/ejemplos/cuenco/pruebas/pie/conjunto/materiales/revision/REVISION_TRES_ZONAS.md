@@ -1528,3 +1528,18 @@ Diez estaciones del carril exterior; no se proyecta un borde interior. Se interp
 ```sh
 python common/ejemplos/cuenco/pruebas/pie/correas/d/perfil-exterior/scripts/estudio_perfil_exterior_d.py common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_SEPARADOS_ESTUDIO.png /path/original.png common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/datos/bordes_982.csv /path/output
 ```
+
+## Continuidad de D tras 985
+
+En 44 alturas fijas a 2 px, se midió cada imagen limpia sin proyectar lo oculto. La pendiente se calcula solo cuando hay tres lecturas vecinas; el punto detectado puede pertenecer a otro material. No se generó otro dibujo.
+
+- **Corte superior de la 985:** a y=274 y 276, la 982 conserva una transición exterior y la prueba deja de pasar el detector. En y≈278–284 la medida central sí se acerca, pero no compensa la discontinuidad.
+- **Empalme superior:** y=262–276 no da borde fiable en el original; la marca aislada a y=260 recae sobre cuero, no en la silueta. No hay un ancla superior que justifique pegar la curva con otra rampa.
+- **Tramo inferior visible:** y=304–316 da siete lecturas comparables. Las siluetas casi coinciden en y=310 (0,01 px; por debajo del margen local) y divergen 2,38 px en y=316. Más abajo, el original salta al canto de la suela a partir de y=324, no a otra lectura de D.
+- **Decisión:** conservar el control 982. El tramo inferior sirve de control de continuidad, no prueba dónde termina el cuero sobre el apoyo. Correa C y diagonal del empeine no intervenidas; sin nuevos puntos de rúbrica ni cambios en el máster.
+
+[Continuidad del talón](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/perfil-exterior/imagenes/CONTINUIDAD_PERFIL_D.jpg) · [Lecturas](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/perfil-exterior/datos/continuidad_d.csv)
+
+```sh
+python common/ejemplos/cuenco/pruebas/pie/correas/d/perfil-exterior/scripts/diagnosticar_continuidad_d.py /path/original.png common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_SEPARADOS_ESTUDIO.png common/ejemplos/cuenco/pruebas/pie/correas/d/perfil-exterior/imagenes/PIE_D_PERFIL_EXTERIOR_ESTUDIO.png /path/output
+```
