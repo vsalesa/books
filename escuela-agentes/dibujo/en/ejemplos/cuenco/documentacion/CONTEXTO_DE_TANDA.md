@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**15 Dec., 20:59 Madrid · Víctor’s correction.** He no longer sees overlong spans along the instep diagonal; curvature still needs refinement. Stop looking for shortening. Compare curve continuity between homologous anchors, without changing length or width by default. The A/B/C/D map sits in [the fixed comparison](../COMPARATIVA_ACTUAL.md); it identifies parts, not target positions. No new drawing; 986 remains a study and 982 the baseline.
+
 **15 Dec., 20:30 Madrid · F1 skin next to A 986 · 33 comparisons since study 953.** **Status:** 282 pixels change from 982, all inherited from 981 within the mask. This is not a width adjustment: there are no two homologous edges. 986 is not integrated; 982 remains the study baseline, master 452 unchanged, instep diagonal untouched. N1 partial, N2/N3 not accepted, N4 not measured, no score change. **Next:** do not repeat the pixel rollback. Before painting, separate the lower end of A, the F1 skin and the footbed opening into three observable shapes.
 
 **15 Dec., 20:00 Madrid · D outline continuity.** No new render: the 985 patch interrupts two readings where 982 retains its edge. A lower reference segment (y 304–316) is confirmed, not the actual joins. Do not retry D from this profile: locate the upper join using a different cue. 982 remains the baseline, 452 unchanged.

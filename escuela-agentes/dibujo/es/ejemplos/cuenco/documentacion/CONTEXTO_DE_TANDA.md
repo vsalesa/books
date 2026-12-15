@@ -1,5 +1,7 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**15 dic., 20:59 Madrid · Corrección de Víctor.** Ya no ve tramos largos en la diagonal del empeine; queda por afinar la curvatura. Deja de buscar acortamientos. Coteja la continuidad de las curvas entre anclas homólogas, sin modificar largo o ancho por defecto. El mapa A/B/C/D queda en [la comparativa fija](../COMPARATIVA_ACTUAL.md); marca las piezas, no posiciones objetivo. Sin nuevo dibujo; 986 sigue de estudio y 982 de base.
+
 **15 dic., 20:30 Madrid · Piel de F1 junto a A 986 · 33 cotejos desde la lámina 953.** **Estado:** 282 píxeles de 982 cambian, todos heredados de 981 en la máscara. No es un ajuste de ancho: no hay dos bordes homólogos. 986 no se incorpora; 982 base de estudio, 452 máster intacto, diagonal sin tocar. N1 parcial, N2/N3 no aceptados, N4 sin medir, nota igual. **Siguiente:** no repetir la restauración de píxeles. Antes de pintar, separar el remate inferior de A, la piel de F1 y el hueco de plantilla como tres formas observables.
 
 **15 dic., 20:00 Madrid · Continuidad de D.** Sin render nuevo: el corte de la 985 interrumpe dos lecturas donde 982 mantiene el borde. Se confirma un tramo inferior de referencia (y 304–316), no los empalmes completos. No repetir D con ese perfil: falta localizar la unión superior con otra señal. 982 base, 452 intacto.
