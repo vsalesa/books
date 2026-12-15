@@ -33,7 +33,15 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 15 dic., 17:30 Madrid · Anchura de B y posición de D 982 · 29 cotejos desde la lámina 953.
+**Último cotejo para el SVG:** 15 dic., 18:00 Madrid · Posición de C sin ensanchar 983 · 30 cotejos desde la lámina 953.
+
+### Posición de C sin ensanchar 983
+
+**(corrección) C, tramo central:** el centro medido pasa de +0,2 a +3,1 px en la misma normal, frente a +3,1 en referencia; el ancho se conserva (23,5 → 23,6 px; referencia 23,5). La exportación gana un doble borde claro y una ondulación en el extremo de la corrección. La coincidencia numérica local no justifica conservar el cambio como mejora visual.
+
+**Estado:** 983 es una prueba de 336 píxeles cambiados, no integrada; no sube nota. No se toca el empeine ni se recorta una diagonal sin referencia homóloga; 982 permanece como base de estudio y 452 como máster intacto. N1 parcial en C; N2/N3 no aceptados, N4 sin medir.
+
+[Pie entero/rojo](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_C_CENTRO_SIN_ENSANCHE_PIE.jpg) · [Correa C](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_C_CENTRO_SIN_ENSANCHE_C.jpg) · [Medidas](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/datos/medida_983.csv) · [Barrido](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/datos/barrido_982.csv) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/scripts/lote_anchos_983.py) · [Detector de tramos](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/scripts/buscar_tramos_medibles.py)
 
 ### Anchura de B y posición de D 982
 

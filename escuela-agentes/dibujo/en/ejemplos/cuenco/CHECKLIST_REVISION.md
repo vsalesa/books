@@ -5,7 +5,7 @@
 Tick a box only when it scores 4/4, has verified status and has evidence. A trial, provisional selection, 3/4 or missing score does not close a check.
 This list is generated from the [progress board](TABLERO_DE_PROGRESO.md#latest-development-of-the-drawing); do not edit it separately.
 
-**Latest review:** 15 Dec., 17:30 Madrid · B width and D position 982 · 29 comparisons since study 953.
+**Latest review:** 15 Dec., 18:00 Madrid · C position without widening 983 · 30 comparisons since study 953.
 
 ## Bowl
 

@@ -1,10 +1,10 @@
 # Comparativa actual del dibujo
 
-**Estudio 982 · base 981.** El rojo marca lo que cambió respecto a la base, no lo que se aprobó. El máster no se ha modificado.
+**Estudio 983 · base 982.** Prueba de la posición de C, no adoptada. El rojo marca los cambios, no una aprobación. El máster no se ha modificado.
 
-[![Comparativa actual del dibujo](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_SEPARADOS_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_SEPARADOS_PIE.jpg)
+[![Comparativa actual del dibujo](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_C_CENTRO_SIN_ENSANCHE_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_C_CENTRO_SIN_ENSANCHE_PIE.jpg)
 
-**Detalles:** [Correa B](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_SEPARADOS_B.jpg) · [Correa D](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_SEPARADOS_D.jpg) · [Medidas](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/datos/medidas_982.csv)
+**Detalles:** [Correa C](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_C_CENTRO_SIN_ENSANCHE_C.jpg) · [Medidas](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/datos/medida_983.csv) · [Barrido](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/datos/barrido_982.csv)
 
 [Cómo se han medido los bordes](pruebas/pie/correas/conjunto/anchos-registrados/revision/MEDICION_COMPROBABLE.md) · [Historial](TABLERO_DE_PROGRESO.md)
 

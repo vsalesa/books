@@ -1282,6 +1282,24 @@ Desde la raíz de dibujo con Pillow, NumPy y SciPy:
 python common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/scripts/estudio_entrada_cosido.py common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_ESTUDIO.png ORIGINAL.png common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes
 ```
 
+## Posición de C sin ensanchar 983
+
+Barrido de 114 secciones limpias con las mismas normales interpoladas en ambos dibujos: 11 centros conservan los dos bordes a ambos lados en tres secciones consecutivas (B: 5, C: 3, D: 3; A: 0). En B/D se protegieron las medidas ya logradas y la zona de la diagonal pendiente de aclaración. Las tres secciones de C son vecinas, no tres evidencias independientes del conjunto.
+
+**(corrección) C, tramo central:** el centro medido pasa de +0,2 a +3,1 px en la misma normal, frente a +3,1 en referencia; el ancho se conserva (23,5 → 23,6 px; referencia 23,5). La exportación gana un doble borde claro y una ondulación en el extremo de la corrección. La coincidencia numérica local no justifica conservar el cambio como mejora visual.
+
+**Estado:** 983 es una prueba de 336 píxeles cambiados, no integrada; no sube nota. No se toca el empeine ni se recorta una diagonal sin referencia homóloga; 982 permanece como base de estudio y 452 como máster intacto. N1 parcial en C; N2/N3 no aceptados, N4 sin medir.
+
+F1b (1,10) y F2b (0,80), pesos nominales de la rúbrica v2; sin pesos efectivos, sin calificación nueva.
+
+**Siguiente:** reconstruir el plano receptor que queda expuesto al mover ambos bordes, en lugar de repetir el mismo desplazamiento o tocar el ancho. Mantener el tramo diagonal congelado hasta saber cuál se señala.
+
+[Pie entero/rojo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_C_CENTRO_SIN_ENSANCHE_PIE.jpg) · [Correa C](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_C_CENTRO_SIN_ENSANCHE_C.jpg) · [Medidas](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/datos/medida_983.csv) · [Barrido](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/datos/barrido_982.csv) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/scripts/lote_anchos_983.py) · [Detector de tramos](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/scripts/buscar_tramos_medibles.py)
+
+```sh
+python common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/scripts/lote_anchos_983.py common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_SEPARADOS_ESTUDIO.png /path/original.png /path/output
+```
+
 ## Anchura de B y posición de D 982
 
 **Estado:** ambas correcciones en una sola salida, 607 píxeles cambian. La mejora está verificada en las estaciones medidas, no en toda la correa ni en el pie entero. Estudio 982, sin integración ni cambio de nota; máster 452 intacto. N1 parcial, N2/N3 no cierran el fallo, N4 sin medir.

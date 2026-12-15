@@ -1,0 +1,115 @@
+strap,axis_distance_px,x,y,nx,ny,ref_left,ref_right,study_left,study_right,ref_width,study_width,reason_ref,reason_study,stable_three
+A,0.0,1072.0,316.0,1.0,-0.25,,,,,,,left: weak or competing transition; right: weak or competing transition,left: candidate; right: weak or competing transition,0
+A,2.0,1072.992,317.736,1.0,-0.248,,,,,,,left: weak or competing transition; right: weak or competing transition,left: candidate; right: weak or competing transition,0
+A,4.0,1073.985,319.473,1.0,-0.245,,,-18.27,23.89,,42.16,left: candidate; right: weak or competing transition,pair,0
+A,6.0,1074.977,321.209,1.0,-0.243,,,-18.69,23.8,,42.5,left: weak or competing transition; right: weak or competing transition,pair,0
+A,8.0,1075.969,322.946,1.0,-0.24,,,-17.92,23.95,,41.87,left: weak or competing transition; right: weak or competing transition,pair,0
+A,10.0,1076.961,324.682,1.0,-0.238,,,-18.47,24.04,,42.51,left: candidate; right: inconsistent across neighbor lines,pair,0
+A,12.0,1077.954,326.419,1.0,-0.235,,,-18.85,24.03,,42.89,left: candidate; right: weak or competing transition,pair,0
+A,14.0,1078.946,328.155,1.0,-0.233,,,-19.37,24.02,,43.39,left: weak or competing transition; right: weak or competing transition,pair,0
+A,16.0,1079.938,329.892,1.0,-0.23,,,-19.5,23.95,,43.45,left: weak or competing transition; right: weak or competing transition,pair,0
+A,18.0,1080.786,331.703,1.0,-0.22,,,-20.94,24.02,,44.96,left: weak or competing transition; right: weak or competing transition,pair,0
+A,20.0,1081.624,333.519,1.0,-0.208,,,,,,,left: weak or competing transition; right: weak or competing transition,left: weak or competing transition; right: candidate,0
+A,22.0,1082.462,335.335,1.0,-0.197,,,,,,,left: weak or competing transition; right: candidate,left: weak or competing transition; right: candidate,0
+A,24.0,1083.3,337.151,1.0,-0.186,,,-28.89,23.86,,52.75,left: weak or competing transition; right: candidate,pair,0
+A,26.0,1084.138,338.967,1.0,-0.175,,,-29.55,23.67,,53.22,left: weak or competing transition; right: weak or competing transition,pair,0
+A,28.0,1084.977,340.782,1.0,-0.164,,,-30.61,23.53,,54.14,left: weak or competing transition; right: weak or competing transition,pair,0
+A,30.0,1085.815,342.598,1.0,-0.152,,,-31.8,23.51,,55.31,left: candidate; right: inconsistent across neighbor lines,pair,0
+A,32.0,1086.428,344.498,1.0,-0.134,-21.96,33.29,-32.44,23.81,55.25,56.26,pair,pair,0
+A,34.0,1086.977,346.421,1.0,-0.113,-22.37,32.78,-32.91,24.12,55.15,57.03,pair,pair,0
+A,36.0,1087.527,348.344,1.0,-0.093,,,-33.37,24.22,,57.59,left: weak or competing transition; right: candidate,pair,0
+A,38.0,1088.076,350.267,1.0,-0.072,,,-33.93,24.31,,58.24,left: candidate; right: inconsistent across neighbor lines,pair,0
+A,40.0,1088.626,352.19,1.0,-0.052,,,-34.28,24.03,,58.31,left: weak or competing transition; right: candidate,pair,0
+A,42.0,1089.175,354.113,1.0,-0.031,,,-34.73,23.58,,58.31,left: weak or competing transition; right: weak or competing transition,pair,0
+A,44.0,1089.725,356.036,1.0,-0.01,,,,,,,left: weak or competing transition; right: weak or competing transition,left: weak or competing transition; right: candidate,0
+B,0.0,1117.0,293.0,-0.35,1.0,-20.38,19.71,,,40.09,,pair,left: candidate; right: weak or competing transition,0
+B,2.0,1118.849,293.761,-0.355,1.0,-20.51,20.12,,,40.63,,pair,left: candidate; right: weak or competing transition,0
+B,4.0,1120.699,294.523,-0.361,1.0,,,-20.1,14.79,,34.89,left: candidate; right: weak or competing transition,pair,0
+B,6.0,1122.548,295.284,-0.366,1.0,,,-20.91,14.77,,35.67,left: candidate; right: weak or competing transition,pair,0
+B,8.0,1124.397,296.046,-0.372,1.0,,,-21.14,14.9,,36.04,left: candidate; right: weak or competing transition,pair,0
+B,10.0,1126.247,296.807,-0.377,1.0,-21.47,20.0,-21.63,15.35,41.47,36.99,pair,pair,0
+B,12.0,1128.096,297.569,-0.383,1.0,-21.75,20.32,-22.12,15.72,42.07,37.85,pair,pair,1
+B,14.0,1129.945,298.33,-0.388,1.0,-21.91,20.05,-22.64,16.15,41.96,38.79,pair,pair,1
+B,16.0,1131.795,299.092,-0.394,1.0,-21.98,19.6,-23.15,16.74,41.58,39.89,pair,pair,1
+B,18.0,1133.644,299.853,-0.399,1.0,-22.1,19.4,-23.35,17.03,41.5,40.38,pair,pair,1
+B,20.0,1135.523,300.538,-0.405,1.0,-22.2,19.01,-23.22,17.37,41.21,40.59,pair,pair,1
+B,22.0,1137.409,301.203,-0.412,1.0,-22.23,18.06,-22.61,17.94,40.29,40.55,pair,pair,0
+B,24.0,1139.295,301.869,-0.419,1.0,,,-21.91,18.12,,40.03,left: candidate; right: weak or competing transition,pair,0
+B,26.0,1141.181,302.534,-0.425,1.0,-22.3,18.28,-21.23,18.14,40.58,39.38,pair,pair,0
+B,28.0,1143.067,303.2,-0.432,1.0,,,-20.56,17.66,,38.22,left: candidate; right: weak or competing transition,pair,0
+B,30.0,1144.953,303.866,-0.439,1.0,,,-20.07,17.12,,37.19,left: candidate; right: weak or competing transition,pair,0
+B,32.0,1146.839,304.531,-0.445,1.0,,,-19.75,17.2,,36.95,left: candidate; right: weak or competing transition,pair,0
+B,34.0,1148.725,305.197,-0.452,1.0,,,-19.57,17.18,,36.76,left: candidate; right: weak or competing transition,pair,0
+B,36.0,1150.611,305.863,-0.459,1.0,,,-19.99,17.54,,37.53,left: candidate; right: weak or competing transition,pair,0
+B,38.0,1152.333,306.862,-0.473,1.0,,,-20.86,17.79,,38.65,left: candidate; right: weak or competing transition,pair,0
+B,40.0,1154.012,307.949,-0.488,1.0,,,-21.96,17.59,,39.55,left: candidate; right: weak or competing transition,pair,0
+B,42.0,1155.691,309.035,-0.504,1.0,,,-22.75,17.4,,40.15,left: candidate; right: weak or competing transition,pair,0
+B,44.0,1157.37,310.122,-0.52,1.0,,,-23.4,17.38,,40.78,left: candidate; right: weak or competing transition,pair,0
+B,46.0,1159.049,311.208,-0.536,1.0,,,-23.86,17.26,,41.12,left: inconsistent across neighbor lines; right: weak or competing transition,pair,0
+B,48.0,1160.728,312.295,-0.552,1.0,,,-24.46,17.31,,41.78,left: inconsistent across neighbor lines; right: weak or competing transition,pair,0
+B,50.0,1162.408,313.381,-0.567,1.0,,,-25.13,17.7,,42.83,left: weak or competing transition; right: weak or competing transition,pair,0
+B,52.0,1164.087,314.468,-0.583,1.0,,,-25.31,18.29,,43.6,left: candidate; right: weak or competing transition,pair,0
+B,54.0,1165.766,315.554,-0.599,1.0,-22.23,20.24,-25.19,18.7,42.47,43.89,pair,pair,0
+B,56.0,1167.445,316.641,-0.615,1.0,-24.62,20.68,-25.16,19.17,45.3,44.33,pair,pair,0
+C,0.0,1142.0,191.0,-0.45,1.0,,,-11.53,9.14,,20.67,left: weak or competing transition; right: candidate,pair,0
+C,2.0,1143.846,191.769,-0.448,1.0,,,-11.17,9.63,,20.79,left: weak or competing transition; right: candidate,pair,0
+C,4.0,1145.692,192.538,-0.447,1.0,,,-10.93,10.07,,21.0,left: weak or competing transition; right: candidate,pair,0
+C,6.0,1147.538,193.308,-0.445,1.0,,,-10.65,10.35,,21.01,left: weak or competing transition; right: candidate,pair,0
+C,8.0,1149.385,194.077,-0.444,1.0,-10.22,15.55,-10.41,12.38,25.77,22.79,pair,pair,0
+C,10.0,1151.231,194.846,-0.442,1.0,-10.29,15.61,-9.74,12.7,25.9,22.44,pair,pair,0
+C,12.0,1153.077,195.615,-0.441,1.0,,,-9.21,13.19,,22.4,left: candidate; right: weak or competing transition,pair,0
+C,14.0,1154.923,196.385,-0.439,1.0,-10.21,16.15,-8.74,13.49,26.36,22.23,pair,pair,0
+C,16.0,1156.769,197.154,-0.438,1.0,-10.33,16.19,-8.7,13.78,26.51,22.48,pair,pair,0
+C,18.0,1158.615,197.923,-0.436,1.0,,,-8.88,13.83,,22.71,left: candidate; right: weak or competing transition,pair,0
+C,20.0,1160.462,198.692,-0.435,1.0,,,-9.1,13.77,,22.88,left: candidate; right: weak or competing transition,pair,0
+C,22.0,1162.308,199.462,-0.433,1.0,,,-9.56,13.66,,23.23,left: weak or competing transition; right: weak or competing transition,pair,0
+C,24.0,1164.154,200.231,-0.432,1.0,,,-9.78,13.41,,23.19,left: weak or competing transition; right: weak or competing transition,pair,0
+C,26.0,1166.0,201.0,-0.43,1.0,,,-9.99,12.73,,22.73,left: weak or competing transition; right: weak or competing transition,pair,0
+C,28.0,1167.862,201.731,-0.425,1.0,,,-10.09,12.77,,22.86,left: candidate; right: weak or competing transition,pair,0
+C,30.0,1169.723,202.463,-0.419,1.0,-9.87,14.82,-10.62,12.24,24.69,22.85,pair,pair,0
+C,32.0,1171.585,203.194,-0.414,1.0,,,-10.57,12.03,,22.61,left: candidate; right: weak or competing transition,pair,0
+C,34.0,1173.446,203.925,-0.409,1.0,,,-10.61,12.0,,22.62,left: candidate; right: weak or competing transition,pair,0
+C,36.0,1175.308,204.657,-0.403,1.0,,,-10.62,12.09,,22.71,left: candidate; right: inconsistent across neighbor lines,pair,0
+C,38.0,1177.169,205.388,-0.398,1.0,,,-10.94,12.1,,23.04,left: inconsistent across neighbor lines; right: candidate,pair,0
+C,40.0,1179.031,206.119,-0.393,1.0,-8.07,15.22,-11.13,12.09,23.29,23.22,pair,pair,0
+C,42.0,1180.892,206.85,-0.387,1.0,-8.06,14.83,-11.27,12.08,22.9,23.35,pair,pair,1
+C,44.0,1182.754,207.582,-0.382,1.0,-8.61,14.88,-11.6,11.94,23.49,23.54,pair,pair,1
+C,46.0,1184.615,208.313,-0.377,1.0,-8.9,15.78,-11.77,11.81,24.68,23.58,pair,pair,1
+C,48.0,1186.477,209.044,-0.371,1.0,-9.22,15.77,-12.03,11.73,25.0,23.76,pair,pair,0
+C,50.0,1188.338,209.776,-0.366,1.0,,,-12.17,11.71,,23.88,left: candidate; right: weak or competing transition,pair,0
+C,52.0,1190.2,210.507,-0.361,1.0,,,-12.22,12.06,,24.28,left: candidate; right: weak or competing transition,pair,0
+C,54.0,1192.061,211.238,-0.356,1.0,,,-12.0,12.38,,24.38,left: inconsistent across neighbor lines; right: weak or competing transition,pair,0
+C,56.0,1193.923,211.97,-0.35,1.0,,,-11.83,12.61,,24.44,left: weak or competing transition; right: weak or competing transition,pair,0
+C,58.0,1195.828,212.577,-0.342,1.0,,,-11.53,13.04,,24.57,left: weak or competing transition; right: weak or competing transition,pair,0
+C,60.0,1197.735,213.179,-0.334,1.0,,,-11.46,13.45,,24.91,left: candidate; right: weak or competing transition,pair,0
+C,62.0,1199.642,213.782,-0.326,1.0,,,-11.41,13.61,,25.02,left: candidate; right: weak or competing transition,pair,0
+C,64.0,1201.549,214.384,-0.318,1.0,,,-11.44,13.55,,25.0,left: candidate; right: weak or competing transition,pair,0
+C,66.0,1203.456,214.986,-0.31,1.0,-8.42,17.59,-11.46,13.44,26.01,24.9,pair,pair,0
+C,68.0,1205.364,215.589,-0.302,1.0,-8.15,17.48,-11.41,12.93,25.63,24.34,pair,pair,0
+C,70.0,1207.271,216.191,-0.294,1.0,,,-11.22,12.43,,23.65,left: candidate; right: weak or competing transition,pair,0
+C,72.0,1209.178,216.793,-0.286,1.0,,,,,,,left: candidate; right: weak or competing transition,left: candidate; right: weak or competing transition,0
+C,74.0,1211.085,217.395,-0.278,1.0,,,,,,,left: candidate; right: weak or competing transition,left: candidate; right: weak or competing transition,0
+C,76.0,1212.992,217.998,-0.27,1.0,,,,,,,left: candidate; right: weak or competing transition,left: candidate; right: weak or competing transition,0
+D,0.0,1273.0,254.0,1.0,-0.4,,,,,,,left: weak or competing transition; right: weak or competing transition,left: weak or competing transition; right: candidate,0
+D,2.0,1273.802,255.832,1.0,-0.394,,,,,,,left: weak or competing transition; right: weak or competing transition,left: weak or competing transition; right: candidate,0
+D,4.0,1274.603,257.665,1.0,-0.389,,,,,,,left: weak or competing transition; right: candidate,left: weak or competing transition; right: candidate,0
+D,6.0,1275.405,259.497,1.0,-0.383,,,-18.37,6.73,,25.1,left: weak or competing transition; right: inconsistent across neighbor lines,pair,0
+D,8.0,1276.207,261.329,1.0,-0.377,,,-18.34,6.74,,25.09,left: weak or competing transition; right: inconsistent across neighbor lines,pair,0
+D,10.0,1277.008,263.162,1.0,-0.371,-11.19,11.44,-18.0,7.12,22.63,25.12,pair,pair,0
+D,12.0,1277.81,264.994,1.0,-0.366,,,-17.87,7.01,,24.88,left: weak or competing transition; right: candidate,pair,0
+D,14.0,1278.611,266.826,1.0,-0.36,-9.82,11.54,-17.98,6.74,21.35,24.73,pair,pair,0
+D,16.0,1279.413,268.659,1.0,-0.354,-11.78,11.85,-18.37,6.49,23.63,24.86,pair,pair,0
+D,18.0,1280.12,270.522,1.0,-0.345,,,-18.63,6.3,,24.93,left: candidate; right: weak or competing transition,pair,0
+D,20.0,1280.57,272.471,1.0,-0.325,,,,,,,left: candidate; right: weak or competing transition,left: weak or competing transition; right: candidate,0
+D,22.0,1281.02,274.42,1.0,-0.306,-11.54,12.54,,,24.07,,pair,left: weak or competing transition; right: candidate,0
+D,24.0,1281.47,276.368,1.0,-0.286,,,,,,,left: weak or competing transition; right: candidate,left: weak or competing transition; right: candidate,0
+D,26.0,1281.919,278.317,1.0,-0.267,,,,,,,left: weak or competing transition; right: candidate,left: weak or competing transition; right: candidate,0
+D,28.0,1282.369,280.266,1.0,-0.247,,,-12.59,6.52,,19.11,left: weak or competing transition; right: candidate,pair,0
+D,30.0,1282.819,282.215,1.0,-0.228,,,-12.46,6.29,,18.76,left: weak or competing transition; right: candidate,pair,0
+D,32.0,1283.269,284.164,1.0,-0.2,,,-12.0,6.38,,18.39,left: inconsistent across neighbor lines; right: candidate,pair,0
+D,34.0,1283.718,286.112,1.0,-0.167,,,-11.56,6.83,,18.39,left: weak or competing transition; right: candidate,pair,0
+D,36.0,1284.168,288.061,1.0,-0.134,-6.93,11.45,-11.23,7.33,18.38,18.56,pair,pair,0
+D,38.0,1284.618,290.01,1.0,-0.101,-8.01,10.94,-10.84,7.58,18.95,18.42,pair,pair,1
+D,40.0,1285.067,291.959,1.0,-0.068,-9.31,9.59,-10.5,7.81,18.9,18.31,pair,pair,1
+D,42.0,1285.517,293.907,1.0,-0.035,-10.39,9.06,-10.27,7.99,19.45,18.26,pair,pair,1
+D,44.0,1285.967,295.856,1.0,-0.002,-10.96,8.27,-10.57,7.78,19.23,18.35,pair,pair,0

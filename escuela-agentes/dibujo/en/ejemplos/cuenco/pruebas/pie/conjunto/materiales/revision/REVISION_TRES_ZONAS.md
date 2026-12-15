@@ -1282,6 +1282,24 @@ From the drawing root with Pillow, NumPy, and SciPy:
 python common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/scripts/estudio_entrada_cosido.py common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_ESTUDIO.png ORIGINAL.png common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes
 ```
 
+## C position without widening 983
+
+Sweep of 114 clean sections on the same interpolated normals: 11 centers retain both edges in both images on three consecutive sections (B: 5, C: 3, D: 3, A: 0). B/D gains and the unconfirmed diagonal were protected. The three C sections are neighbors, not independent evidence for the entire strap.
+
+**(correction) C, middle section:** measured center moves from +0.2 to +3.1 px along the same normal, versus +3.1 reference; width holds (23.5 → 23.6 px; reference 23.5). The rendered result introduces a double pale edge and a ripple at the end of the correction. Numeric local agreement does not justify retaining this as a visual gain.
+
+**Status:** 983 is a 336-pixel test, unintegrated, no grade change. The instep and unresolved diagonal are untouched; 982 remains the study baseline, 452 the unchanged master. Partial N1 for C; N2/N3 not accepted, N4 not measured.
+
+F1b (1.10) and F2b (0.80), nominal rubric v2 weights; no effective weights or new grade.
+
+**Next:** reconstruct the receiving plane exposed by a two-edge shift instead of repeating the same displacement or changing width. Keep the diagonal frozen until the intended segment is identified.
+
+[Whole foot/red](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_C_CENTRO_SIN_ENSANCHE_PIE.jpg) · [Strap C](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_C_CENTRO_SIN_ENSANCHE_C.jpg) · [Measurements](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/datos/medida_983.csv) · [Sweep](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/datos/barrido_982.csv) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/scripts/lote_anchos_983.py) · [Station detector](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/scripts/buscar_tramos_medibles.py)
+
+```sh
+python common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/scripts/lote_anchos_983.py common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_SEPARADOS_ESTUDIO.png /path/original.png /path/output
+```
+
 ## B width and D position 982
 
 **Status:** both corrections on one output, 607 pixels change. The improvement is verified at the measured stations, not along the whole straps or in the full foot. Study 982, unintegrated, no grade change; master 452 unchanged. N1 partial, N2/N3 do not close the issue, N4 not measured.

@@ -33,7 +33,15 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 15 Dec., 17:30 Madrid · B width and D position 982 · 29 comparisons since study 953.
+**Latest comparison for the SVG:** 15 Dec., 18:00 Madrid · C position without widening 983 · 30 comparisons since study 953.
+
+### C position without widening 983
+
+**(correction) C, middle section:** measured center moves from +0.2 to +3.1 px along the same normal, versus +3.1 reference; width holds (23.5 → 23.6 px; reference 23.5). The rendered result introduces a double pale edge and a ripple at the end of the correction. Numeric local agreement does not justify retaining this as a visual gain.
+
+**Status:** 983 is a 336-pixel test, unintegrated, no grade change. The instep and unresolved diagonal are untouched; 982 remains the study baseline, 452 the unchanged master. Partial N1 for C; N2/N3 not accepted, N4 not measured.
+
+[Whole foot/red](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_C_CENTRO_SIN_ENSANCHE_PIE.jpg) · [Strap C](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_C_CENTRO_SIN_ENSANCHE_C.jpg) · [Measurements](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/datos/medida_983.csv) · [Sweep](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/datos/barrido_982.csv) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/scripts/lote_anchos_983.py) · [Station detector](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/scripts/buscar_tramos_medibles.py)
 
 ### B width and D position 982
 
