@@ -1,5 +1,7 @@
 # Progress board · bowl study
 
+**[Current comparison with changes in red](COMPARATIVA_ACTUAL.md)**
+
 [![Current scores](../../../common/ejemplos/cuenco/ESTADO_PROGRESO_CUENCO.svg)](../../../common/ejemplos/cuenco/ESTADO_PROGRESO_CUENCO.svg)
 
 [4/4 target, method, tests and evidence by area](documentacion/PLAN_DESPIECE_MINUCIOSO_CUENCO.md#quality-target-44-for-each-applicable-detail).
@@ -31,7 +33,28 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 15 Dec., 17:00 batch started early · Twelve fit changes in one run 979 · 26 comparisons since study 953.
+**Latest comparison for the SVG:** 15 Dec., direct review · Fourteen fit changes in one run 980 · 27 comparisons since study 953.
+
+### Fourteen fit changes in one run 980
+
+**Status:** 14 changes from 979 in one run, reviewed in parallel on a single output. 3,644 pixels change. No verified overall gain; 980 is a study, not integrated and no score increase. N1/N2/N3 partial, N4 not measured, master 452 unchanged.
+
+1. (correction) F4/F5 gap: patch contrast is lower but the gap is still soft.
+2. (correction) Heel: shadow still detaches; do not retain.
+3. Fifth toe outer side: added volume bulges too far.
+4. F2/F3 gap: the line still dominates over actual separation.
+5. F1 side plane: slightly better turn close up.
+6. A opening: another step shows; unresolved.
+7. B distal fold: more localized face in close-up.
+8. B end: more legible but not convincingly seated.
+9. C knot face: more local volume, still too smooth.
+10. Short C end: trim barely visible.
+11. Outer D edge: change barely visible.
+12. Footbed in front of D: the separation still looks like a line.
+13. Front cane face: darker but still too uniform.
+14. Footbed edge before A: more localized highlight, no clear overall gain.
+
+[Whole foot/red](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_CATORCE_ENCAJES_PIE.jpg) · [Instep](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_CATORCE_ENCAJES_EMPEINE.jpg) · [Cord](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_CATORCE_ENCAJES_CORDON.jpg) · [Heel](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_CATORCE_ENCAJES_TALON.jpg) · [Toe end](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_CATORCE_ENCAJES_PUNTA.jpg) · [Study 980](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_CATORCE_ENCAJES_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/scripts/lote_encaje_980.py)
 
 ### Twelve fit changes in one run 979
 

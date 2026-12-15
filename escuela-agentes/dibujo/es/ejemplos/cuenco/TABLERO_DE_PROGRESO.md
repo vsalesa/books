@@ -1,5 +1,7 @@
 # Tablero de progreso · estudio del cuenco
 
+**[Comparativa actual con los cambios en rojo](COMPARATIVA_ACTUAL.md)**
+
 [![Estado actual de las puntuaciones](../../../common/ejemplos/cuenco/ESTADO_PROGRESO_CUENCO.svg)](../../../common/ejemplos/cuenco/ESTADO_PROGRESO_CUENCO.svg)
 
 [Meta 4/4, método, pruebas y evidencias por zona](documentacion/PLAN_DESPIECE_MINUCIOSO_CUENCO.md#objetivo-de-calidad-44-por-detalle-aplicable).
@@ -31,7 +33,28 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 15 dic., tanda de las 17:00 adelantada · Doce encajes en una ejecución 979 · 26 cotejos desde la lámina 953.
+**Último cotejo para el SVG:** 15 dic., revisión en directo · Catorce encajes en una ejecución 980 · 27 cotejos desde la lámina 953.
+
+### Catorce encajes en una ejecución 980
+
+**Estado:** 14 cambios en una ejecución, desde 979, revisados en paralelo sobre la misma salida. 3.644 píxeles cambian. Sin mejora global verificada; 980 es estudio, no se integra ni sube nota. N1/N2/N3 parciales, N4 sin medir, máster 452 intacto.
+
+1. (corrección) Hueco F4/F5: baja el contraste de la mancha, pero el hueco sigue blando.
+2. (corrección) Talón: la sombra vuelve a quedar separada; no conservar.
+3. Lateral del quinto dedo: el añadido abomba demasiado el borde.
+4. Hueco F2/F3: sigue pesando más la raya que la separación real.
+5. Cara lateral de F1: gana algo de giro al ampliar.
+6. Abertura de A: se vuelve a ver otro escalón; no resuelta.
+7. Pliegue distal de B: cara más localizada en recorte.
+8. Remate de B: resulta más legible, no queda bien asentado.
+9. Cara del nudo C: más volumen local, aún demasiado lisa.
+10. Cabo de C: el recorte apenas se distingue.
+11. Borde exterior de D: cambio apenas visible.
+12. Plantilla delante de D: la separación vuelve a parecer una raya.
+13. Cara frontal de caña: se oscurece el plano, pero sigue demasiado uniforme.
+14. Borde de plantilla antes de A: claro más localizado, sin mejora clara del conjunto.
+
+[Pie entero/rojo](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_CATORCE_ENCAJES_PIE.jpg) · [Empeine](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_CATORCE_ENCAJES_EMPEINE.jpg) · [Cordón](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_CATORCE_ENCAJES_CORDON.jpg) · [Talón](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_CATORCE_ENCAJES_TALON.jpg) · [Punta](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_CATORCE_ENCAJES_PUNTA.jpg) · [Estudio 980](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_CATORCE_ENCAJES_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/scripts/lote_encaje_980.py)
 
 ### Doce encajes en una ejecución 979
 

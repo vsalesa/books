@@ -1282,6 +1282,37 @@ Desde la raíz de dibujo con Pillow, NumPy y SciPy:
 python common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/scripts/estudio_entrada_cosido.py common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_ESTUDIO.png ORIGINAL.png common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes
 ```
 
+## Catorce encajes en una ejecución 980
+
+Plan: corregir hueco F4/F5 y sombra del talón; agrupar otros doce cambios de forma, oclusión o apoyo. Comparación limpia y al 50 % en recortes y pie entero.
+
+**Estado:** 14 cambios en una ejecución, desde 979, revisados en paralelo sobre la misma salida. 3.644 píxeles cambian. Sin mejora global verificada; 980 es estudio, no se integra ni sube nota. N1/N2/N3 parciales, N4 sin medir, máster 452 intacto.
+
+1. (corrección) Hueco F4/F5: baja el contraste de la mancha, pero el hueco sigue blando.
+2. (corrección) Talón: la sombra vuelve a quedar separada; no conservar.
+3. Lateral del quinto dedo: el añadido abomba demasiado el borde.
+4. Hueco F2/F3: sigue pesando más la raya que la separación real.
+5. Cara lateral de F1: gana algo de giro al ampliar.
+6. Abertura de A: se vuelve a ver otro escalón; no resuelta.
+7. Pliegue distal de B: cara más localizada en recorte.
+8. Remate de B: resulta más legible, no queda bien asentado.
+9. Cara del nudo C: más volumen local, aún demasiado lisa.
+10. Cabo de C: el recorte apenas se distingue.
+11. Borde exterior de D: cambio apenas visible.
+12. Plantilla delante de D: la separación vuelve a parecer una raya.
+13. Cara frontal de caña: se oscurece el plano, pero sigue demasiado uniforme.
+14. Borde de plantilla antes de A: claro más localizado, sin mejora clara del conjunto.
+
+**Rúbrica v2:** F1b (1,10), F1c (1,10), F1d (1,10), P4a (0,60), P5a (0,40), P5e (0,40); pesos nominales, sin pesos efectivos ni penalización doble.
+
+**Siguiente:** descartar el halo exterior del talón, replantear el apoyo a partir de la silueta visible y los puntos de contacto, no desde otra curva de sombra. No conservar el abombamiento del quinto dedo. Agrupar con otras zonas en una sola salida.
+
+[Pie entero/rojo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_CATORCE_ENCAJES_PIE.jpg) · [Empeine](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_CATORCE_ENCAJES_EMPEINE.jpg) · [Cordón](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_CATORCE_ENCAJES_CORDON.jpg) · [Talón](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_CATORCE_ENCAJES_TALON.jpg) · [Punta](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_CATORCE_ENCAJES_PUNTA.jpg) · [Estudio 980](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_CATORCE_ENCAJES_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/scripts/lote_encaje_980.py)
+
+```sh
+python common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/scripts/lote_encaje_980.py common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DOCE_ENCAJES_ESTUDIO.png common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_DIEZ_ENCAJES_ESTUDIO.png /path/original.png /path/output
+```
+
 ## Doce encajes en una ejecución 979
 
 Plan previo: reconstruir la vuelta del nudo y el límite de D sin una franja clara; añadir diez cambios distintos en bordes, oclusiones y apoyos. Cotejos limpios y al 50 % en recorte y pie entero.
