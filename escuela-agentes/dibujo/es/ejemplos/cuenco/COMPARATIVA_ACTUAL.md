@@ -1,9 +1,11 @@
 # Comparativa actual del dibujo
 
-**Estudio 980 · base 979.** El rojo marca lo que cambió respecto a la base, no lo que se aprobó. El máster no se ha modificado.
+**Estudio 981 · base 980.** El rojo marca lo que cambió respecto a la base, no lo que se aprobó. El máster no se ha modificado.
 
-[![Comparativa actual del dibujo](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_CATORCE_ENCAJES_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_CATORCE_ENCAJES_PIE.jpg)
+[![Comparativa actual del dibujo](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_PIE.jpg)
 
-**Detalles:** [Empeine](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_CATORCE_ENCAJES_EMPEINE.jpg) · [Cordón](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_CATORCE_ENCAJES_CORDON.jpg) · [Talón](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_CATORCE_ENCAJES_TALON.jpg) · [Punta](../../../common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_CATORCE_ENCAJES_PUNTA.jpg)
+**Detalles:** [Correa A](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_A.jpg) · [Correa B](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_B.jpg) · [Correa C](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_C.jpg) · [Correa D](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_D.jpg)
 
- [Historial y registro de cambios](TABLERO_DE_PROGRESO.md)
+**Medición por tramo:** [Normales A](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_A_NORMALES.jpg) · [Normales B](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_B_NORMALES.jpg) · [Normales C](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_C_NORMALES.jpg) · [Normales D](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_D_NORMALES.jpg)
+
+[Historial y registro de cambios](TABLERO_DE_PROGRESO.md)

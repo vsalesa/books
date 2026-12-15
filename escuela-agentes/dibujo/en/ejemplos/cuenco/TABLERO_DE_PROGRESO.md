@@ -33,7 +33,18 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 15 Dec., direct review · Fourteen fit changes in one run 980 · 27 comparisons since study 953.
+**Latest comparison for the SVG:** 15 Dec., direct review · Widths of all four straps 981 · 28 comparisons since study 953.
+
+### Widths of all four straps 981
+
+**Status:** four profiles and their segments checked on the same 981 output. Five normals per strap were frozen; the clean export is evidence, not the warp guide. No new texture or stitching. Unintegrated study, no verified overall gain, master 452 unchanged. 16,226 pixels change. N1/N2/N3 partial; N4 not measured.
+
+1. A: midsection width and position come closer, but adjacent skin distorts; do not retain the raster displacement.
+2. B: station 2 already had comparable width; the edit adds waves elsewhere along the edge. Do not retain as a width correction.
+3. C: the center widens and is closer, but the upper edge gains a kink before the knot.
+4. D: the midsection gains width along the outside edge. The lower end still does not sit correctly.
+
+[Whole foot/red](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_PIE.jpg) · [Strap A](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_A.jpg) · [Strap B](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_B.jpg) · [Strap C](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_C.jpg) · [Strap D](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_D.jpg) · [Normals A](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_A_NORMALES.jpg) · [Normals B](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_B_NORMALES.jpg) · [Normals C](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_C_NORMALES.jpg) · [Normals D](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_D_NORMALES.jpg) · [Study 981](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/scripts/lote_anchos_981.py)
 
 ### Fourteen fit changes in one run 980
 

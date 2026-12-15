@@ -1282,6 +1282,27 @@ Desde la raíz de dibujo con Pillow, NumPy y SciPy:
 python common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/scripts/estudio_entrada_cosido.py common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_ESTUDIO.png ORIGINAL.png common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes
 ```
 
+## Anchura de las cuatro correas 981
+
+Plan: atender solo a anchura y posición de los bordes visibles en A/B/C/D; no imponer un ensanchamiento uniforme, ni estimar el material oculto. Superposición al 50 % y tiras comparables por normal.
+
+**Estado:** cuatro perfiles y sus tramos cotejados en la misma salida 981. Se congelaron cinco normales por correa; la foto limpia manda, no la guía de deformación. Sin textura ni costura nuevas. Estudio sin integrar; ninguna mejora global verificada, máster 452 intacto. 16.226 píxeles cambian. N1/N2/N3 parciales; N4 sin medir.
+
+1. A: el tramo medio se acerca en ancho y posición; la piel contigua se deforma, por lo que no se conserva el desplazamiento del raster.
+2. B: en la estación 2 ya tenía un ancho comparable; el retoque añade ondulaciones en otros puntos del canto. No conservar como corrección de anchura.
+3. C: el tramo central se ensancha; el ancho se acerca, pero el borde superior gana un quiebro antes del nudo.
+4. D: el tramo medio gana ancho en el borde exterior. La boca inferior sigue mal asentada.
+
+**Lecturas aproximadas en imagen limpia, original → 980 → 981; tolerancia ±2–3 px por borde:** A3, bordes −19/+34 → −32/+18 → −29/+25: ancho parecido a la referencia, centro aún desplazado. B2, −21/+17 → −20/+17 → −21/+16: sin diferencia resoluble. C3, −12/+14 → −8/+14 → −11/+17: ancho más cercano, centro a la derecha del original. D3, −8/+13 → −9/+4 → −9/+7: avance de alcance exterior, todavía falta ancho. A4/A5 lado de apoyo, B4/B5 borde bajo y entrada de C se dejan inciertos por fusión u oclusión. F1b (1,10) y F2b (0,80), pesos nominales de la rúbrica v2; sin nota nueva.
+
+**Siguiente:** reconstruir los bordes de cuero y la piel receptora por separado, sin deformar la zona vecina; conservar en B los tramos cuyo ancho ya encaja y atender solo un borde medible. Usar las mismas normales para comprobar regresiones.
+
+[Pie entero/rojo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_PIE.jpg) · [Correa A](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_A.jpg) · [Correa B](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_B.jpg) · [Correa C](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_C.jpg) · [Correa D](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_D.jpg) · [Normales A](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_A_NORMALES.jpg) · [Normales B](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_B_NORMALES.jpg) · [Normales C](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_C_NORMALES.jpg) · [Normales D](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_D_NORMALES.jpg) · [Estudio 981](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/scripts/lote_anchos_981.py)
+
+```sh
+python common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/scripts/lote_anchos_981.py common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_CATORCE_ENCAJES_ESTUDIO.png /path/original.png /path/output
+```
+
 ## Catorce encajes en una ejecución 980
 
 Plan: corregir hueco F4/F5 y sombra del talón; agrupar otros doce cambios de forma, oclusión o apoyo. Comparación limpia y al 50 % en recortes y pie entero.

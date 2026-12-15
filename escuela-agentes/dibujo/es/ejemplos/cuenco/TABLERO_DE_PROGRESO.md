@@ -33,7 +33,18 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 15 dic., revisión en directo · Catorce encajes en una ejecución 980 · 27 cotejos desde la lámina 953.
+**Último cotejo para el SVG:** 15 dic., revisión en directo · Anchura de las cuatro correas 981 · 28 cotejos desde la lámina 953.
+
+### Anchura de las cuatro correas 981
+
+**Estado:** cuatro perfiles y sus tramos cotejados en la misma salida 981. Se congelaron cinco normales por correa; la foto limpia manda, no la guía de deformación. Sin textura ni costura nuevas. Estudio sin integrar; ninguna mejora global verificada, máster 452 intacto. 16.226 píxeles cambian. N1/N2/N3 parciales; N4 sin medir.
+
+1. A: el tramo medio se acerca en ancho y posición; la piel contigua se deforma, por lo que no se conserva el desplazamiento del raster.
+2. B: en la estación 2 ya tenía un ancho comparable; el retoque añade ondulaciones en otros puntos del canto. No conservar como corrección de anchura.
+3. C: el tramo central se ensancha; el ancho se acerca, pero el borde superior gana un quiebro antes del nudo.
+4. D: el tramo medio gana ancho en el borde exterior. La boca inferior sigue mal asentada.
+
+[Pie entero/rojo](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_PIE.jpg) · [Correa A](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_A.jpg) · [Correa B](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_B.jpg) · [Correa C](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_C.jpg) · [Correa D](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_D.jpg) · [Normales A](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_A_NORMALES.jpg) · [Normales B](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_B_NORMALES.jpg) · [Normales C](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_C_NORMALES.jpg) · [Normales D](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_D_NORMALES.jpg) · [Estudio 981](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/scripts/lote_anchos_981.py)
 
 ### Catorce encajes en una ejecución 980
 

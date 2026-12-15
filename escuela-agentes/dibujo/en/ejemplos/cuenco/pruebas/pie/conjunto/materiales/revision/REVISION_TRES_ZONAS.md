@@ -1282,6 +1282,27 @@ From the drawing root with Pillow, NumPy, and SciPy:
 python common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/scripts/estudio_entrada_cosido.py common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_ESTUDIO.png ORIGINAL.png common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes
 ```
 
+## Widths of all four straps 981
+
+Plan: address only width and position of visible A/B/C/D edges; no uniform widening or estimation of occluded material. 50% overlay and comparable normal strips.
+
+**Status:** four profiles and their segments checked on the same 981 output. Five normals per strap were frozen; the clean export is evidence, not the warp guide. No new texture or stitching. Unintegrated study, no verified overall gain, master 452 unchanged. 16,226 pixels change. N1/N2/N3 partial; N4 not measured.
+
+1. A: midsection width and position come closer, but adjacent skin distorts; do not retain the raster displacement.
+2. B: station 2 already had comparable width; the edit adds waves elsewhere along the edge. Do not retain as a width correction.
+3. C: the center widens and is closer, but the upper edge gains a kink before the knot.
+4. D: the midsection gains width along the outside edge. The lower end still does not sit correctly.
+
+**Approximate readings on clean output, original → 980 → 981; ±2–3 px per edge:** A3, edges −19/+34 → −32/+18 → −29/+25: width near reference, center still offset. B2, −21/+17 → −20/+17 → −21/+16: no resolvable change. C3, −12/+14 → −8/+14 → −11/+17: width closer, center still to the right of reference. D3, −8/+13 → −9/+4 → −9/+7: outer extent approaches, still too narrow. A4/A5 contact-side, lower B4/B5 and C entry left uncertain due to blending or occlusion. F1b (1.10) and F2b (0.80), nominal rubric v2 weights; no new score.
+
+**Next:** rebuild the leather edges separately from the receiving skin, without distorting neighbors. Keep B segments whose width is already close and address only a measurable edge. Reuse the same normals to check regressions.
+
+[Whole foot/red](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_PIE.jpg) · [Strap A](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_A.jpg) · [Strap B](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_B.jpg) · [Strap C](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_C.jpg) · [Strap D](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_D.jpg) · [Normals A](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_A_NORMALES.jpg) · [Normals B](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_B_NORMALES.jpg) · [Normals C](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_C_NORMALES.jpg) · [Normals D](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_D_NORMALES.jpg) · [Study 981](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/scripts/lote_anchos_981.py)
+
+```sh
+python common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/scripts/lote_anchos_981.py common/ejemplos/cuenco/pruebas/pie/conjunto/materiales/lote-diez-encajes/imagenes/PIE_LOTE_CATORCE_ENCAJES_ESTUDIO.png /path/original.png /path/output
+```
+
 ## Fourteen fit changes in one run 980
 
 Plan: address F4/F5 gap and heel shadow alongside twelve other shape, occlusion or support changes. Clean and 50% overlay comparisons, in crops and whole foot.
