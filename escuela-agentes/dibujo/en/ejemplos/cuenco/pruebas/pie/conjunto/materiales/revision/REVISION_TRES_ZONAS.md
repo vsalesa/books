@@ -1224,3 +1224,22 @@ From the drawing root with the separate original and Pillow, NumPy, and SciPy:
 ```sh
 python common/ejemplos/cuenco/pruebas/pie/suela/labio-y-atados/scripts/estudio_labio_atados.py common/ejemplos/cuenco/pruebas/pie/suela/cana-y-plantilla/imagenes/PIE_CANA_Y_PLANTILLA_ESTUDIO.png ORIGINAL.png common/ejemplos/cuenco/pruebas/pie/suela/labio-y-atados/imagenes
 ```
+
+## Contact and turn of F1 and F2 942–947
+
+**P-04.** 947 remains a study; immediate base 941, overall control 690, 452 unchanged.
+
+- **Prior observation.** F1 is the visible toe beside A; F2 is just left of it. The reference has a staggered lower edge, a narrow gap and a broken nail rim; shadow is broader near the gap and disappears under the toe. In 941, two thin divider lines drop abruptly to a fairly straight base. Observed landmarks: central gap about x1006/y389 in the reference; the study line falls near x1006/y387. At x1024 frontal contact is about y392 (reference), y384–386 (941), and y392 (947); image readings with 2–3 px visual tolerance. Misalignment between planes means contact samples cannot be taken as skin reflectance measurements.
+- [x] **Checked, not approved:** six exports 942–947 observed in crop and whole foot, with a 50% comparison for 947. 3,419 pixels changed, 2,667 with max ΔRGB ≥6. A, other straps and sole lip preserved. Reference pixels are only used in diagnostic panels.
+- [ ] **N1 · Feature partial.** 942–946 have dirty grain and little form; 947 reduces the noise and restores a lighter plane, nail rim, and folds, but the nails look too similar and F1’s pad remains round. Sample row Y′ 941 → reference → 947: F1 front 168.1 → 181.5 → 167.4; F1 contact region 178.7 → 139.0 → 151.4; F2 region 177.5 → 143.1 → 148.9. These are points on the registered junction, not pigment measurements. F1b (1.10), L2d (0.67), L2g (0.45).
+- [ ] **N2 · Junction fails.** The gap shadow reads, but a continuous bright lower edge prevents both shadows from looking like contact. Reopen the receiving footbed too. P5a 0.40; L3e 0.55; L5c 0.59, nominal weights; effective weights not calculated.
+- [ ] **N3 · Whole foot partial.** Lower local contour and visible nails, but the foot does not carry weight convincingly. [ ] **N4 · Scene not measured.**
+- **Next:** reconstruct F1/F2’s edge with the receiving surface, not by adding another stripe. Establish whether the highlight belongs to skin or footbed; connect shadow to load points and preserve a soft side shadow. If the halo persists, rotate to C and tackle width and profile together. P-01, P-02, P-04 open.
+
+[50% overlay](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-apoyos-f1-f2/imagenes/PIE_F1_F2_DOS_APOYOS_COTEJO.jpg) · [Crops and red vs 941](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-apoyos-f1-f2/imagenes/PIE_F1_F2_DOS_APOYOS_MICRORRECORTES.png) · [Crop series](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-apoyos-f1-f2/imagenes/PIE_F1_F2_DOS_APOYOS_SERIE.jpg) · [Full-foot series](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-apoyos-f1-f2/imagenes/PIE_F1_F2_DOS_APOYOS_SERIE_PIE.jpg) · [Study 947](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-apoyos-f1-f2/imagenes/PIE_F1_F2_DOS_APOYOS_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-apoyos-f1-f2/scripts/estudio_apoyos_f1_f2.py)
+
+From the drawing root with the separate original and Pillow, NumPy, and SciPy:
+
+```sh
+python common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-apoyos-f1-f2/scripts/estudio_apoyos_f1_f2.py common/ejemplos/cuenco/pruebas/pie/suela/labio-y-atados/imagenes/PIE_LABIO_Y_ATADOS_ESTUDIO.png ORIGINAL.png common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-apoyos-f1-f2/imagenes
+```

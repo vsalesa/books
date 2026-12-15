@@ -1224,3 +1224,22 @@ Desde la raíz de dibujo, con el original aparte y Pillow, NumPy y SciPy:
 ```sh
 python common/ejemplos/cuenco/pruebas/pie/suela/labio-y-atados/scripts/estudio_labio_atados.py common/ejemplos/cuenco/pruebas/pie/suela/cana-y-plantilla/imagenes/PIE_CANA_Y_PLANTILLA_ESTUDIO.png ORIGINAL.png common/ejemplos/cuenco/pruebas/pie/suela/labio-y-atados/imagenes
 ```
+
+## Apoyo y giro de F1 y F2 942–947
+
+**P-04.** 947 queda en estudio; base inmediata 941, 690 control general, 452 intacta.
+
+- **Observación previa.** F1 es el dedo visible junto a A; F2 está a su izquierda. En el original, borde inferior escalonado, hueco estrecho entre dedos y reborde de uña interrumpido; sombra más ancha cerca del hueco y perdida bajo el dedo. En 941, dos líneas finas de separación caen abruptamente a una base casi recta. Anclas observadas: unión central aproximadamente x1006/y389 en original; donde la raya del estudio cae cerca del apoyo, x1006/y387. Contacto frontal en x1024 está aproximadamente en y392 (original), y384–386 (941), y392 (947); lecturas de imagen, tolerancia visual 2–3 px. El desplazamiento entre caras impide tratar una muestra de contacto como reflectancia de piel.
+- [x] **Comprobado, no aprobado:** seis exportaciones 942–947 vistas en detalle y pie y 947 al 50 %. 3.419 píxeles cambian, 2.667 con ΔRGB máx. ≥6. A, resto de correas y labio de la suela preservados. La referencia solo entra en las láminas diagnósticas.
+- [ ] **N1 · Rasgo parcial.** 942–946 dejan grano sucio con poco volumen; 947 reduce el ruido y recupera una cara ligera, borde de uña y pliegues, pero las dos uñas se parecen demasiado y el pulpejo de F1 queda redondo. Fila de muestras Y′ 941 → original → 947: frente F1 168,1 → 181,5 → 167,4; región de contacto F1 178,7 → 139,0 → 151,4; región F2 177,5 → 143,1 → 148,9. Son puntos sobre la unión registrada, no medidas de pigmento. F1b (1,10), L2d (0,67), L2g (0,45).
+- [ ] **N2 · Unión no pasa.** El oscuro entre dedos se distingue; una franja clara continua en la arista inferior evita que ambas sombras parezcan un apoyo. Reabrir el vecino en plantilla. P5a 0,40; L3e 0,55; L5c 0,59, pesos nominales; no se calculan pesos efectivos.
+- [ ] **N3 · Pie parcial.** Contorno local más bajo y uñas visibles, pero no se percibe bien la carga del pie. [ ] **N4 · Escena no medida.**
+- **Siguiente:** reconstruir el filo en F1/F2 junto con la cara receptora, sin añadir otra franja. Detectar si el claro vive en piel o plantilla y ligar la sombra a puntos de carga; preservar una sombra lateral respirable. Si se repite el halo, rotar a C y abordar anchura y perfil de forma conjunta. P-01, P-02 y P-04 abiertos.
+
+[Cotejo 50 %](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-apoyos-f1-f2/imagenes/PIE_F1_F2_DOS_APOYOS_COTEJO.jpg) · [Recortes y rojo vs 941](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-apoyos-f1-f2/imagenes/PIE_F1_F2_DOS_APOYOS_MICRORRECORTES.png) · [Serie recorte](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-apoyos-f1-f2/imagenes/PIE_F1_F2_DOS_APOYOS_SERIE.jpg) · [Serie pie](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-apoyos-f1-f2/imagenes/PIE_F1_F2_DOS_APOYOS_SERIE_PIE.jpg) · [Estudio 947](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-apoyos-f1-f2/imagenes/PIE_F1_F2_DOS_APOYOS_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-apoyos-f1-f2/scripts/estudio_apoyos_f1_f2.py)
+
+Desde la raíz de dibujo, con el original aparte y Pillow, NumPy y SciPy:
+
+```sh
+python common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-apoyos-f1-f2/scripts/estudio_apoyos_f1_f2.py common/ejemplos/cuenco/pruebas/pie/suela/labio-y-atados/imagenes/PIE_LABIO_Y_ATADOS_ESTUDIO.png ORIGINAL.png common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-apoyos-f1-f2/imagenes
+```

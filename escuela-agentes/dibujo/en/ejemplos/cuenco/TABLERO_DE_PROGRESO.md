@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 15 Dec., 13:30 Madrid session · Footbed lip and ties 936–941 · 35 comparisons since study 906.
+**Latest comparison for the SVG:** 15 Dec., 14:00 Madrid session · Contact and turn of F1 and F2 942–947 · 41 comparisons since study 906.
+
+### Contact and turn of F1 and F2 942–947
+
+947 restores nails and separates the two contact points beside A; the skin is no longer mottled as in 942–946, but a bright edge remains under the toes and contact does not read as in the reference. P-04 remains open. Score unchanged. 947 remains a study; immediate base 941, overall control 690, 452 unchanged.
+
+[50% overlay](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-apoyos-f1-f2/imagenes/PIE_F1_F2_DOS_APOYOS_COTEJO.jpg) · [Crops and red vs 941](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-apoyos-f1-f2/imagenes/PIE_F1_F2_DOS_APOYOS_MICRORRECORTES.png) · [Crop series](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-apoyos-f1-f2/imagenes/PIE_F1_F2_DOS_APOYOS_SERIE.jpg) · [Full-foot series](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-apoyos-f1-f2/imagenes/PIE_F1_F2_DOS_APOYOS_SERIE_PIE.jpg) · [Study 947](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-apoyos-f1-f2/imagenes/PIE_F1_F2_DOS_APOYOS_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-apoyos-f1-f2/scripts/estudio_apoyos_f1_f2.py) · [Log](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#contact-and-turn-of-f1-and-f2-942947).
 
 ### Footbed lip and ties 936–941
 

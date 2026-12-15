@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 15 dic., tanda 13:30 Madrid · Labio de la plantilla y atados 936–941 · 35 cotejos desde la lámina 906.
+**Último cotejo para el SVG:** 15 dic., tanda 14:00 Madrid · Apoyo y giro de F1 y F2 942–947 · 41 cotejos desde la lámina 906.
+
+### Apoyo y giro de F1 y F2 942–947
+
+La 947 devuelve uñas y separa los dos apoyos junto a A; la piel ya no queda moteada como en 942–946, pero persiste un filo claro bajo los dedos y el apoyo no se lee como en el original. P-04 sigue abierto. No cambia la nota. 947 queda en estudio; base inmediata 941, 690 control general, 452 intacta.
+
+[Cotejo 50 %](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-apoyos-f1-f2/imagenes/PIE_F1_F2_DOS_APOYOS_COTEJO.jpg) · [Recortes y rojo vs 941](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-apoyos-f1-f2/imagenes/PIE_F1_F2_DOS_APOYOS_MICRORRECORTES.png) · [Serie recorte](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-apoyos-f1-f2/imagenes/PIE_F1_F2_DOS_APOYOS_SERIE.jpg) · [Serie pie](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-apoyos-f1-f2/imagenes/PIE_F1_F2_DOS_APOYOS_SERIE_PIE.jpg) · [Estudio 947](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-apoyos-f1-f2/imagenes/PIE_F1_F2_DOS_APOYOS_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-apoyos-f1-f2/scripts/estudio_apoyos_f1_f2.py) · [Ficha](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#apoyo-y-giro-de-f1-y-f2-942947).
 
 ### Labio de la plantilla y atados 936–941
 
