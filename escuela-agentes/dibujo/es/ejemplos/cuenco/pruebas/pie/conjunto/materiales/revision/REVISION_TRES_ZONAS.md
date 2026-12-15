@@ -899,3 +899,17 @@ Regeneración desde el directorio de trabajo, con las dependencias de 690: `pyth
 Rúbrica en `87d0070f82523d29cd1c9c9dfd28230d05a19bee`: L5c 0,59 (bordes perdidos), M3b 0,80 (ancho del claro), L2d 0,67 (giro), M2d 0,80 (solape). Pesos nominales, efectivos no calculados, sin subida de nota. El contexto de otras correas omitido por el presupuesto de recuperación se cotejó en su ficha.
 
 Regeneración desde el directorio de trabajo, con las dependencias de 690 y 843: `python /ruta/scripts/estudio_claros_perdidos_ab.py /ruta/scripts/estudio_f1_f2_contactos.py /ruta/conjunto/materiales/scripts original.png /ruta/imagenes/PIE_CANALES_AB_ESTUDIO.png`.
+
+## Reconstrucción del solape de D 851–855
+
+**15 dic., tanda 06:00 Madrid.** 854 corta la cola oscura que invadía la piel y prueba un nuevo asiento para D sobre la plantilla. El perfil nuevo no queda definido: la piel se enfría y aparece un parche que se ve en el pie entero. Estudio sin integrar; 690, control general; máster intacto.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/solape-y-asiento/imagenes/PIE_TALON_RECONSTRUCCION_D_COTEJO.jpg) · [Microrrecortes y rojo frente a 690](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/solape-y-asiento/imagenes/PIE_TALON_RECONSTRUCCION_D_MICRORRECORTES.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/solape-y-asiento/scripts/estudio_reconstruccion_solape_d.py)
+
+- [x] Cotejados el original, 690 y cinco pruebas al tamaño del pie, en recorte 1:1, ampliación y superposición de 854 al 50 %. El original muestra un borde que continúa hacia la plantilla en lugar de acabar en la cola oscura de 690. Los puntos de 825–828 son guías visuales, no una máscara que pueda copiarse.
+- [ ] 851 recupera parte de la piel sobre la huella anterior; 852 añade el nuevo borde de D; 853 ensaya el plano receptor sin el nuevo borde. 854 combina y añade el giro (2516 px frente a 690: 1429 dentro de la máscara antigua de D y 1087 en los planos vecinos delimitados). 855 reduce la amplitud. No se repintó la referencia, ni se cambió el contorno exterior o A/B/C.
+- [ ] La extrapolación por canales crea un tinte frío en la piel y tapa el giro. Sustituirla por luminosidad de una rampa sepia muestreada en la piel de 690, con cromaticidad acotada al vecindario. Acortar la máscara de piel al rastro eliminado y probar la arista de D y la sombra receptora con bordes distintos; no oscurecer toda la base.
+
+Rúbrica en `772c4bd820b3e5b1f523d8383f727565203f7ff4`: F1a 1,10 (anclas), F2b 0,80 (ancho aparente), M2d 0,80 (solape), P5a 0,40 (contacto). Pesos nominales, efectivos no calculados, sin subida de nota. Un fallo de contacto no se penaliza dos veces.
+
+Regeneración desde el directorio de trabajo, con las dependencias de 690: `python /ruta/scripts/estudio_reconstruccion_solape_d.py /ruta/scripts/estudio_f1_f2_contactos.py /ruta/conjunto/materiales/scripts original.png`.

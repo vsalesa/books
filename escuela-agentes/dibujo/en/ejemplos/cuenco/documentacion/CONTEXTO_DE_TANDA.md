@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**15 Dec., 06:00 Madrid session:** [Rebuilding the overlap of D 851–855](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#rebuilding-the-overlap-of-d-851855). 854 removes the dark tail extending into the skin and tests a new seat for D over the footbed. The new profile is not defined: the skin cools and a patch is visible at whole-foot size. Study only; 690 remains the overall control and the master is intact.
+
 **15 Dec., 05:30 Madrid session:** [Lost highlights in A and support for B 845–850](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#lost-highlights-in-a-and-support-for-b-845850). 849 interrupts the long instep highlight in three sections and darkens the start of B under A. The crop shows more changes of direction, but A still looks polished at whole-foot size and B keeps an overly regular seat. Study only; 690 remains the overall control and the master is intact.
 
 **15 Dec., 05:00 Madrid session:** [A channels and B seat 839–844](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#a-channels-and-b-seat-839844). 843 deepens the underside of A’s arch and separates B’s dark seat. The light edge over the instep still looks like a long stripe, and B does not read as stitched leather in the whole foot. Study only; 690 remains the overall control and the master is intact.

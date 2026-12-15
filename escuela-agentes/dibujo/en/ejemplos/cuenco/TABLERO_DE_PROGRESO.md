@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 15 Dec., 05:30 Madrid session · Lost highlights in A and support for B 845–850 · 160 comparisons since image 690; no new image sent.
+**Latest comparison for the SVG:** 15 Dec., 06:00 Madrid session · Rebuilding the overlap of D 851–855 · 165 comparisons since image 690; no new image sent.
+
+### Rebuilding the overlap of D 851–855
+
+854 removes the dark tail extending into the skin and tests a new seat for D over the footbed. The new profile is not defined: the skin cools and a patch is visible at whole-foot size. Study only; 690 remains the overall control and the master is intact.
+
+[Comparison](../../../common/ejemplos/cuenco/pruebas/pie/correas/d/solape-y-asiento/imagenes/PIE_TALON_RECONSTRUCCION_D_COTEJO.jpg) · [Microcrops and red against 690](../../../common/ejemplos/cuenco/pruebas/pie/correas/d/solape-y-asiento/imagenes/PIE_TALON_RECONSTRUCCION_D_MICRORRECORTES.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/d/solape-y-asiento/scripts/estudio_reconstruccion_solape_d.py) · [Review record](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#rebuilding-the-overlap-of-d-851855)
 
 ### Lost highlights in A and support for B 845–850
 

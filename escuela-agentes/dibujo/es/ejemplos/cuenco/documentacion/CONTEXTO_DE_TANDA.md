@@ -1,5 +1,7 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**15 dic., tanda 06:00 Madrid:** [Reconstrucción del solape de D 851–855](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#reconstrucción-del-solape-de-d-851855). 854 corta la cola oscura que invadía la piel y prueba un nuevo asiento para D sobre la plantilla. El perfil nuevo no queda definido: la piel se enfría y aparece un parche que se ve en el pie entero. Estudio sin integrar; 690, control general; máster intacto.
+
 **15 dic., tanda 05:30 Madrid:** [Claros perdidos en A y apoyo de B 845–850](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#claros-perdidos-en-a-y-apoyo-de-b-845850). 849 corta el claro largo del empeine en tres tramos y oscurece el arranque de B bajo A. El recorte gana cambios de dirección, pero en el pie entero A sigue pulida y B conserva un apoyo demasiado regular. Estudio sin integrar; 690, control general; máster intacto.
 
 **15 dic., tanda 05:00 Madrid:** [Canales de A y asiento de B 839–844](../pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#canales-de-a-y-asiento-de-b-839844). 843 da profundidad al arco interior de A y separa el asiento oscuro de B. El borde claro del empeine todavía parece una raya larga y B no se lee como cuero cosido en el pie entero. Estudio sin integrar; 690, control general; máster intacto.

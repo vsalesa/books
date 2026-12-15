@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 15 dic., tanda 05:30 Madrid · Claros perdidos en A y apoyo de B 845–850 · 160 cotejos desde la lámina 690; sin nuevo envío.
+**Último cotejo para el SVG:** 15 dic., tanda 06:00 Madrid · Reconstrucción del solape de D 851–855 · 165 cotejos desde la lámina 690; sin nuevo envío.
+
+### Reconstrucción del solape de D 851–855
+
+854 corta la cola oscura que invadía la piel y prueba un nuevo asiento para D sobre la plantilla. El perfil nuevo no queda definido: la piel se enfría y aparece un parche que se ve en el pie entero. Estudio sin integrar; 690, control general; máster intacto.
+
+[Cotejo](../../../common/ejemplos/cuenco/pruebas/pie/correas/d/solape-y-asiento/imagenes/PIE_TALON_RECONSTRUCCION_D_COTEJO.jpg) · [Microrrecortes y rojo frente a 690](../../../common/ejemplos/cuenco/pruebas/pie/correas/d/solape-y-asiento/imagenes/PIE_TALON_RECONSTRUCCION_D_MICRORRECORTES.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/d/solape-y-asiento/scripts/estudio_reconstruccion_solape_d.py) · [Ficha de revisión](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#reconstrucción-del-solape-de-d-851855)
 
 ### Claros perdidos en A y apoyo de B 845–850
 

@@ -899,3 +899,17 @@ Reproduce from the working directory with the 690 dependencies: `python /ruta/sc
 Rubric at `87d0070f82523d29cd1c9c9dfd28230d05a19bee`: L5c 0.59 (lost edges), M3b 0.80 (highlight width), L2d 0.67 (turn), M2d 0.80 (overlap). Nominal weights, effective weights not calculated and no score increase. The other straps’ context omitted by the retrieval budget was checked in their record.
 
 Reproduce from the working directory with the 690 and 843 dependencies: `python /ruta/scripts/estudio_claros_perdidos_ab.py /ruta/scripts/estudio_f1_f2_contactos.py /ruta/conjunto/materiales/scripts original.png /ruta/imagenes/PIE_CANALES_AB_ESTUDIO.png`.
+
+## Rebuilding the overlap of D 851–855
+
+**15 Dec., 06:00 Madrid session.** 854 removes the dark tail extending into the skin and tests a new seat for D over the footbed. The new profile is not defined: the skin cools and a patch is visible at whole-foot size. Study only; 690 remains the overall control and the master is intact.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/solape-y-asiento/imagenes/PIE_TALON_RECONSTRUCCION_D_COTEJO.jpg) · [Microcrops and red against 690](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/solape-y-asiento/imagenes/PIE_TALON_RECONSTRUCCION_D_MICRORRECORTES.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/solape-y-asiento/scripts/estudio_reconstruccion_solape_d.py)
+
+- [x] Compared the reference, 690 and five trials at whole-foot size, in a 1:1 crop, enlarged and with a 50% overlay on 854. In the reference, the visible edge continues into the footbed rather than ending in 690’s dark tail. The marks from 825–828 are visual guides, not a mask to copy.
+- [ ] 851 recovers some skin over the old shadow; 852 adds the new D edge; 853 tests the receiving surface without that edge. 854 combines both and adds the turn (2516 pixels against 690: 1429 within the old D mask and 1087 within the marked neighbouring planes). 855 reduces the amplitude. No reference pixels were painted in, and the outer silhouette and A/B/C were preserved.
+- [ ] Extrapolating each channel introduces a cool cast in the skin and flattens the turn. Replace it with a luminance ramp and sepia chromaticity bounded by 690’s neighbouring skin. Shrink the skin mask to the removed trace and test D’s edge and its receiving shadow with distinct edges; do not darken the whole base.
+
+Rubric at `772c4bd820b3e5b1f523d8383f727565203f7ff4`: F1a 1.10 (landmarks), F2b 0.80 (apparent width), M2d 0.80 (overlap), P5a 0.40 (contact). Nominal weights, effective weights not calculated and no score increase. Do not penalise the same contact defect twice.
+
+Reproduce from the working directory with the 690 dependencies: `python /ruta/scripts/estudio_reconstruccion_solape_d.py /ruta/scripts/estudio_f1_f2_contactos.py /ruta/conjunto/materiales/scripts original.png`.
