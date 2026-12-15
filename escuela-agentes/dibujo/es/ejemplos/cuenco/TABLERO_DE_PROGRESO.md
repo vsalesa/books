@@ -33,7 +33,16 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 15 dic., revisión en directo · Anchura de las cuatro correas 981 · 28 cotejos desde la lámina 953.
+**Último cotejo para el SVG:** 15 dic., 17:30 Madrid · Anchura de B y posición de D 982 · 29 cotejos desde la lámina 953.
+
+### Anchura de B y posición de D 982
+
+**Estado:** ambas correcciones en una sola salida, 607 píxeles cambian. La mejora está verificada en las estaciones medidas, no en toda la correa ni en el pie entero. Estudio 982, sin integración ni cambio de nota; máster 452 intacto. N1 parcial, N2/N3 no cierran el fallo, N4 sin medir.
+
+1. (corrección) B2: el ancho pasa de 36,1 a 40,5 px; 41,6 en la referencia registrada. El centro medido no se mueve. Se atenúa el déficit de anchura, pero la unión con A conserva su reborde.
+2. (corrección) D4: el centro pasa de −4,3 a −1,4 px en su normal; −1,2 en la referencia registrada. Se mantiene la anchura: 18,2 → 18,3 px. El borde interior aún lee una línea oscura y no se cierra el apoyo.
+
+[Pie entero/rojo](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_SEPARADOS_PIE.jpg) · [Correa B](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_SEPARADOS_B.jpg) · [Correa D](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_SEPARADOS_D.jpg) · [Estudio 982](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_SEPARADOS_ESTUDIO.png) · [Medidas](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/datos/medidas_982.csv) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/scripts/lote_anchos_982.py)
 
 ### Anchura de las cuatro correas 981
 

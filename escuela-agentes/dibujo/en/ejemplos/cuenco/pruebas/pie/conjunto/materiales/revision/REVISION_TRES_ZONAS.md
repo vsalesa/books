@@ -1282,6 +1282,23 @@ From the drawing root with Pillow, NumPy, and SciPy:
 python common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/scripts/estudio_entrada_cosido.py common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_ESTUDIO.png ORIGINAL.png common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes
 ```
 
+## B width and D position 982
+
+**Status:** both corrections on one output, 607 pixels change. The improvement is verified at the measured stations, not along the whole straps or in the full foot. Study 982, unintegrated, no grade change; master 452 unchanged. N1 partial, N2/N3 do not close the issue, N4 not measured.
+
+1. (correction) B2: width moves from 36.1 to 40.5 px; 41.6 in the registered reference. The measured center holds. The width deficit is reduced, but the join with A retains its rim.
+2. (correction) D4: center moves from −4.3 to −1.4 px along the normal, versus −1.2 in the registered reference. Width is preserved: 18.2 → 18.3 px. The inner edge still reads as a dark line, so contact remains open.
+
+**Plan and control:** proportional B2 width target (B2–D4 centers) ≈40.6 px at the 981 scale; expand both edges without moving the axis. Reposition D4 within the existing registration without widening it, then rebuild only the newly exposed receiving plane separately. Red shows changes; all measurements use clean exports, same detector and normals. D3 measured edges are unchanged from 981, but there is no reliable reference width there. B1/B3–B5 and D1/D2/D5 remain unresolved. F1b (1.10) and F2b (0.80), nominal rubric v2 weights; effective weights not calculated.
+
+**Next:** do not widen B2 more or shift D4 based on the local result. Find a second measurable edge checkpoint on each strap to assess continuity, without reading shadows as boundaries.
+
+[Whole foot/red](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_SEPARADOS_PIE.jpg) · [Strap B](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_SEPARADOS_B.jpg) · [Strap D](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_SEPARADOS_D.jpg) · [Study 982](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_SEPARADOS_ESTUDIO.png) · [Measurements](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/datos/medidas_982.csv) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/scripts/lote_anchos_982.py)
+
+```sh
+python common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/scripts/lote_anchos_982.py common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_ESTUDIO.png /path/original.png /path/output
+```
+
 ## Widths of all four straps 981
 
 Plan: address only width and position of visible A/B/C/D edges; no uniform widening or estimation of occluded material. 50% overlay and comparable normal strips.

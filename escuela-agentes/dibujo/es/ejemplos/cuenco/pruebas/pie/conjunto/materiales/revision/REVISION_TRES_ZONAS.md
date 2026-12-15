@@ -1282,6 +1282,23 @@ Desde la raíz de dibujo con Pillow, NumPy y SciPy:
 python common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/scripts/estudio_entrada_cosido.py common/ejemplos/cuenco/pruebas/pie/correas/c/perfil-continuo/imagenes/PIE_C_PERFIL_CONTINUO_ESTUDIO.png ORIGINAL.png common/ejemplos/cuenco/pruebas/pie/correas/c/entrada-y-cosido/imagenes
 ```
 
+## Anchura de B y posición de D 982
+
+**Estado:** ambas correcciones en una sola salida, 607 píxeles cambian. La mejora está verificada en las estaciones medidas, no en toda la correa ni en el pie entero. Estudio 982, sin integración ni cambio de nota; máster 452 intacto. N1 parcial, N2/N3 no cierran el fallo, N4 sin medir.
+
+1. (corrección) B2: el ancho pasa de 36,1 a 40,5 px; 41,6 en la referencia registrada. El centro medido no se mueve. Se atenúa el déficit de anchura, pero la unión con A conserva su reborde.
+2. (corrección) D4: el centro pasa de −4,3 a −1,4 px en su normal; −1,2 en la referencia registrada. Se mantiene la anchura: 18,2 → 18,3 px. El borde interior aún lee una línea oscura y no se cierra el apoyo.
+
+**Plan y control:** anchura proporcional objetivo de B2 (centros B2–D4) ≈40,6 px al tamaño de la 981; se amplía cada borde sin trasladar el eje. D4 se coloca respecto al registro existente, sin ensancharla, y se reconstruye por separado solo el plano descubierto. El rojo identifica cambios; la medición se hizo en limpio, con el mismo detector y normales. D3 mantiene los mismos bordes medidos de 981; no hay un ancho válido del original allí. No se resuelven B1/B3–B5, D1/D2/D5. F1b (1,10) y F2b (0,80), pesos nominales de la rúbrica v2; no se calculan pesos efectivos.
+
+**Siguiente:** no volver a ensanchar B2 ni mover D4 por el valor local conseguido. Buscar una segunda referencia de borde medible en cada correa para resolver continuidad, sin interpretar sombra como límite.
+
+[Pie entero/rojo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_SEPARADOS_PIE.jpg) · [Correa B](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_SEPARADOS_B.jpg) · [Correa D](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_SEPARADOS_D.jpg) · [Estudio 982](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_SEPARADOS_ESTUDIO.png) · [Medidas](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/datos/medidas_982.csv) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/scripts/lote_anchos_982.py)
+
+```sh
+python common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/scripts/lote_anchos_982.py common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_CORREAS_ESTUDIO.png /path/original.png /path/output
+```
+
 ## Anchura de las cuatro correas 981
 
 Plan: atender solo a anchura y posición de los bordes visibles en A/B/C/D; no imponer un ensanchamiento uniforme, ni estimar el material oculto. Superposición al 50 % y tiras comparables por normal.

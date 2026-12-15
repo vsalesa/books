@@ -33,7 +33,16 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 15 Dec., direct review · Widths of all four straps 981 · 28 comparisons since study 953.
+**Latest comparison for the SVG:** 15 Dec., 17:30 Madrid · B width and D position 982 · 29 comparisons since study 953.
+
+### B width and D position 982
+
+**Status:** both corrections on one output, 607 pixels change. The improvement is verified at the measured stations, not along the whole straps or in the full foot. Study 982, unintegrated, no grade change; master 452 unchanged. N1 partial, N2/N3 do not close the issue, N4 not measured.
+
+1. (correction) B2: width moves from 36.1 to 40.5 px; 41.6 in the registered reference. The measured center holds. The width deficit is reduced, but the join with A retains its rim.
+2. (correction) D4: center moves from −4.3 to −1.4 px along the normal, versus −1.2 in the registered reference. Width is preserved: 18.2 → 18.3 px. The inner edge still reads as a dark line, so contact remains open.
+
+[Whole foot/red](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_SEPARADOS_PIE.jpg) · [Strap B](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_SEPARADOS_B.jpg) · [Strap D](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_SEPARADOS_D.jpg) · [Study 982](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/imagenes/PIE_ANCHOS_SEPARADOS_ESTUDIO.png) · [Measurements](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/datos/medidas_982.csv) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/anchos-registrados/scripts/lote_anchos_982.py)
 
 ### Widths of all four straps 981
 
