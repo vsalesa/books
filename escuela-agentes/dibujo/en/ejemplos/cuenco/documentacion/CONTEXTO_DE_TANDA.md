@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**Dec 16, 00:00 Madrid · Plane order at seven junctions on 989/990.** All 18 markers were reviewed without repainting. D5 improves the jump between two skin samples but remains blurred; at A3 the change reverses the shadow order. At B4 the single-pixel gain does not hold for the footbed median. Next: rebuild junctions from independent material masks; do not repeat value-only edits. 990 stays visible, 982 is the base, master unchanged, 37 comparisons since plate 953.
+
 **15 Dec., 23:30 Madrid · Visible junctions in A–D 990 · 37 comparisons since study 953.** All 18 markers checked before painting. Seven corrections tested together (2,006 pixels vs 989), with no length or texture changes. 990 is a study, not an accepted baseline. 982 and master 452 unchanged; all 18 boxes still open. Do not repeat darkening at D4/B1 or cutting into C4; D5 needs planes that separate visibly at final scale, not a local brightening pass. Keep the A1–D5 preflight before the next render.
 
 **15 Dec., 23:00 Madrid · A to D profiles 989 · 36 comparisons since study 953.** 989 is a study: all 18 points reviewed before painting, nine new corrections and one rollback in a single output (4,345 pixels vs 988). D3 and D5 preserved; 982 and master 452 unchanged. All 18 boxes still open. Do not repeat local warps at A3, B4 or C4. Separate the skin, leather and footbed planes and check continuity at visible junctions. Keep the full preflight for the next run.

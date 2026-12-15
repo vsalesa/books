@@ -16,6 +16,8 @@
 
 **Junction diagnostic:** [B1, B3, B4, D1 and D3 on 987](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/imagenes/SONDAS_UNIONES_987.jpg). Cyan lines are scan guides, not new edges. No repainting.
 
+[Seven-junction diagnosis, no repaint](pruebas/pie/correas/conjunto/encajes-visibles/revision/ORDEN_PLANOS_990.md)
+
 [![990](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/ENCAJES_990_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/ENCAJES_990_PIE.jpg)
 
 [Numbered record of all 18 points](pruebas/pie/correas/conjunto/encajes-visibles/revision/REVISION_990.md) · [Whole foot/red](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/ENCAJES_990_PIE.jpg) · [A](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/ENCAJES_990_A.jpg) · [B](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/ENCAJES_990_B.jpg) · [C](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/ENCAJES_990_C.jpg) · [D](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/ENCAJES_990_D.jpg) · [Readings](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/datos/medidas_990.csv) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/scripts/lote_encajes_990.py)

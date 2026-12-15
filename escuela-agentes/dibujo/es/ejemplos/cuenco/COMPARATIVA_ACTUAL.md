@@ -16,6 +16,8 @@
 
 **Diagnóstico de uniones:** [B1, B3, B4, D1 y D3 sobre la 987](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/curvas-b2-d5/imagenes/SONDAS_UNIONES_987.jpg). Las líneas turquesas son sondas, no bordes nuevos. Sin repintado.
 
+[Diagnóstico de siete uniones, sin repintar](pruebas/pie/correas/conjunto/encajes-visibles/revision/ORDEN_PLANOS_990.md)
+
 [![990](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/ENCAJES_990_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/ENCAJES_990_PIE.jpg)
 
 [Registro numerado de los 18 puntos](pruebas/pie/correas/conjunto/encajes-visibles/revision/REVISION_990.md) · [Pie entero/rojo](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/ENCAJES_990_PIE.jpg) · [A](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/ENCAJES_990_A.jpg) · [B](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/ENCAJES_990_B.jpg) · [C](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/ENCAJES_990_C.jpg) · [D](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/ENCAJES_990_D.jpg) · [Lecturas](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/datos/medidas_990.csv) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/scripts/lote_encajes_990.py)

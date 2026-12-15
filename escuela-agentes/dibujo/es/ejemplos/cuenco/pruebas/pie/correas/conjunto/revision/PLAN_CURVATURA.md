@@ -1,5 +1,7 @@
 # Perfiles de las correas · 18 correcciones pendientes
 
+[Diagnóstico de siete uniones, sin repintar](../encajes-visibles/revision/ORDEN_PLANOS_990.md)
+
 **Seguimiento 990:** Se revisaron los 18 puntos antes de dibujar. Siete correcciones ensayadas juntas (2.006 píxeles frente a 989), sin cambios de longitud ni textura. 990 es estudio, no base aprobada. 982 y máster 452 intactos; siguen abiertas las 18 casillas.
 
 [Repaso completo A1–D5 y resultados](../encajes-visibles/revision/REVISION_990.md)
