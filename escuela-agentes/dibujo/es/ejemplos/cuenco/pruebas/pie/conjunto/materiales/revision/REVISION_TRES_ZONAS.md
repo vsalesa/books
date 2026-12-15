@@ -1018,3 +1018,27 @@ Rúbrica v2: F2b 0,80 (ancho por secciones); L2d 0,67 (giro); L5c 0,59 (bordes);
 881 es control local de B; 882–884 ensayan ambos receptores, con la misma silueta. En 884 cambian 5.891 píxeles frente a 880 (5.167 en zona B, 724 en zona D; 103 de los anteriores caen en máscara de canto). Mediana Y de plantilla 178,20: comprobación de valores, no puntuación. Rúbrica v2: F2b 0,80, L2d 0,67, L5c 0,59, P5a 0,40, M2d/M3b 0,80 cada uno (nominal; no recalcular efectivo). FTS5 fijado a la entrada y cotejo visual a dos escalas y 50 %; sin QMD. Ninguna nota sube. Como B aún arrastra el mismo defecto, no hacer otra tanda de luces en B: continuar el bloque P-04 con los perfiles, apoyo y luz de dos dedos del borde, y conservar P-02/P-03 pendientes.
 
     python estudio_secciones_receptor_b_d.py <estudio_b_de_cruce_a_asiento.py> <estudio_f1_f2_contactos.py> <conjunto/materiales/scripts> <original.png> <estudio-874.png> <estudio-880.png> <output>
+
+## Dedos exteriores y valores por material 885–890
+
+889 baja medios tonos del cuero y de la cara de caña sin oscurecer toda la sandalia. 890 mantiene ese ajuste y conserva las uñas mientras trabaja el contacto de los dos dedos exteriores; aún no recupera su encaje natural. 889 queda como control tonal de estudio, no aprobación. 690 sigue de control general y el máster intacto.
+
+[Cotejo](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-dedos-y-valor/imagenes/PIE_DEDOS_EXTERIORES_Y_VALOR_COTEJO.jpg) · [Microrrecortes y rojo frente a 884](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-dedos-y-valor/imagenes/PIE_DEDOS_EXTERIORES_Y_VALOR_MICRORRECORTES.png) · [Control tonal 889](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-dedos-y-valor/imagenes/PIE_DEDOS_EXTERIORES_Y_VALOR_CONTROL_VALOR.png) · [Estudio 890](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-dedos-y-valor/imagenes/PIE_DEDOS_EXTERIORES_Y_VALOR_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-dedos-y-valor/scripts/estudio_dedos_exteriores_y_valor.py)
+
+**Observación anterior al repintado.** En posición de imagen, el dedo exterior asoma por detrás del vecino: cara frontal corta, uña parcial oblicua, y sombra en el apoyo, no alrededor de ambos. El segundo forma una cuña más adelantada y se separa por abajo del siguiente. Se cotejó el grupo, sus recortes nativos, la plantilla y la suela a tamaño de pie. Por el aviso de Víctor se tomaron muestras en partes homólogas, no un promedio del pie. La mediana es valor Y en RGB de pantalla; R−B informa de calidez relativa, no de pigmento físico. Las caras oscuras de D y caña no están registradas con precisión de un píxel; la gran diferencia señala observación adicional, no una orden de igualar sus valores.
+
+| Zona | Mediana 884 → original → 890 | R−B 884 / original / 890 | Veredicto |
+|---|---:|---:|---|
+| Cara de A | 177,3 → 156,5 → 158,3 | 15 / 14 / 15 | Más cerca por valor local; conservar trama. |
+| Cara de B | 167,3 → 157,3 → 156,3 | 15 / 15 / 15 | Más cerca; no resuelve cruce ni apoyo. |
+| Giro de D | 154,5 → 107,3 → 145,2 | 14 / 12 / 14 | Parcial; antes de bajar más, comprobar posición y cara receptora. |
+| Piel del tobillo | 212,8 → 203,1 → 212,8 | 9 / 13 / 9 | Sin tocar: separar giro de sombra de banda. |
+| Piel de dedos | 195,1 → 192,2 → 191,1 | 13 / 12 / 13 | Valor local más cerca, forma y apoyo aún fallan. |
+| Plantilla | 181,5 → 177,3 → 181,5 | 15 / 15 / 15 | Sin tocar; se protege el claro de la superficie alta. |
+| Cara de caña en punta | 152,3 → 95,8 → 136,5 | 15 / 10 / 15 | Medios más oscuros; los claros altos se conservan. Falta estructura. |
+
+**Log multinivel.** P-04: 885–888 reconstruyen los dos perfiles pero lavan las uñas y fusionan las formas; 889 aisla valor y 890 prueba contacto y grafito conservando los cortes. Rasgo parcial (las uñas se leen mejor que en 888), unión no pasa (F5 aún parece rodeado por un halo), pie no pasa, escena sin medir. P-01–P-03: control tonal 889, corregir valores no mueve el cruce ni arregla el apoyo del talón; no dar por validados. 890 cambia 13.432 píxeles vs 884 (2.864 región de dedos y 10.568 zonas tonales). Valores de muestra y píxeles no equivalen a nota. Siguiente: boceto de la contraforma exterior F5/F4 y de la piel que apoya antes de resolver el nuevo borde; usar 889 únicamente como comparación de valores, no sumar a 690 sin cotejo. Tobillo queda abierto.
+
+Rúbrica v2: F1d/e 1,10 cada uno (entrantes/silueta), F2b 0,80 (ancho), L2d 0,67 (giro), L3e 0,55 (penumbra), P5a 0,40 (contacto), M2d 0,80 (unión). Pesos nominales: no recalcular efectivos ni duplicar castigos. Control FTS5 fijado y cotejo de fuentes visuales.
+
+    python estudio_dedos_exteriores_y_valor.py <estudio-884.png> <original.png> <output>

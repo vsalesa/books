@@ -31,7 +31,13 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** 15 Dec., 08:30 Madrid session · Linked crossing and B and D seat sections 881–884 · 10 comparisons since study 874.
+**Latest comparison for the SVG:** 15 Dec., 09:00 Madrid session · Outer toes and material-specific values 885–890 · 6 comparisons since study 884.
+
+### Outer toes and material-specific values 885–890
+
+889 lowers midtones in leather and the cane face without darkening the entire sandal. 890 retains that value adjustment and preserves the nails while working on outer-toe contact; the toes still do not seat naturally. 889 is a tonal study control, not an approval. 690 is still the overall control and the master remains untouched.
+
+[Comparison](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-dedos-y-valor/imagenes/PIE_DEDOS_EXTERIORES_Y_VALOR_COTEJO.jpg) · [Micro-crops and red vs. 884](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-dedos-y-valor/imagenes/PIE_DEDOS_EXTERIORES_Y_VALOR_MICRORRECORTES.png) · [Tonal control 889](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-dedos-y-valor/imagenes/PIE_DEDOS_EXTERIORES_Y_VALOR_CONTROL_VALOR.png) · [Study 890](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-dedos-y-valor/imagenes/PIE_DEDOS_EXTERIORES_Y_VALOR_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-dedos-y-valor/scripts/estudio_dedos_exteriores_y_valor.py) · [Review notes](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#outer-toes-and-material-specific-values-885890)
 
 ### Linked crossing and B and D seat sections 881–884
 

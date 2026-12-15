@@ -5,7 +5,7 @@
 Una casilla se marca solo con 4/4, un estado verificado y evidencia. Un ensayo, una selección provisional, un 3/4 o una nota ausente no cierran una comprobación.
 Esta lista se genera desde el [tablero](TABLERO_DE_PROGRESO.md#última-evolución-del-dibujo), no se edita por separado.
 
-**Última revisión:** 15 dic., tanda 08:30 Madrid · Secciones enlazadas del cruce y apoyos B y D 881–884 · 10 cotejos desde la lámina 874.
+**Última revisión:** 15 dic., tanda 09:00 Madrid · Dedos exteriores y valores por material 885–890 · 6 cotejos desde la lámina 884.
 
 ## Cuenco
 

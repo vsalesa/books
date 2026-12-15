@@ -183,3 +183,5 @@ Rubric v2: P5a (0.40 nominal), actual contact anchor; L2f (0.51), bounce extent 
 Prepare the pie-correas group in an empty external directory, pinning `9e0c46c03df053d314b14a25151c4215292a1023`.
 
     python /path/to/estudio_f3_plano_receptor.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
+
+**15 Dec., 09:00 Madrid session · Outer toes and material-specific values 885–890 · 6 comparisons since study 884.** 889 lowers midtones in leather and the cane face without darkening the entire sandal. 890 retains that value adjustment and preserves the nails while working on outer-toe contact; the toes still do not seat naturally. 889 is a tonal study control, not an approval. 690 is still the overall control and the master remains untouched. [Review notes](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#outer-toes-and-material-specific-values-885890).

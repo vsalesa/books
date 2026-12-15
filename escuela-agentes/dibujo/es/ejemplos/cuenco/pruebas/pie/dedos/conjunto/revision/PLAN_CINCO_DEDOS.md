@@ -183,3 +183,5 @@ Rúbrica v2: P5a (0,40 nominal), anclaje real; L2f (0,51), amplitud y valor del 
 Preparar el grupo pie-correas en un directorio externo vacío, fijando `9e0c46c03df053d314b14a25151c4215292a1023`.
 
     python /path/to/estudio_f3_plano_receptor.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png
+
+**15 dic., tanda 09:00 Madrid · Dedos exteriores y valores por material 885–890 · 6 cotejos desde la lámina 884.** 889 baja medios tonos del cuero y de la cara de caña sin oscurecer toda la sandalia. 890 mantiene ese ajuste y conserva las uñas mientras trabaja el contacto de los dos dedos exteriores; aún no recupera su encaje natural. 889 queda como control tonal de estudio, no aprobación. 690 sigue de control general y el máster intacto. [Ficha](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#dedos-exteriores-y-valores-por-material-885890).

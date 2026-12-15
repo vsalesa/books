@@ -31,7 +31,13 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 15 dic., tanda 08:30 Madrid · Secciones enlazadas del cruce y apoyos B y D 881–884 · 10 cotejos desde la lámina 874.
+**Último cotejo para el SVG:** 15 dic., tanda 09:00 Madrid · Dedos exteriores y valores por material 885–890 · 6 cotejos desde la lámina 884.
+
+### Dedos exteriores y valores por material 885–890
+
+889 baja medios tonos del cuero y de la cara de caña sin oscurecer toda la sandalia. 890 mantiene ese ajuste y conserva las uñas mientras trabaja el contacto de los dos dedos exteriores; aún no recupera su encaje natural. 889 queda como control tonal de estudio, no aprobación. 690 sigue de control general y el máster intacto.
+
+[Cotejo](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-dedos-y-valor/imagenes/PIE_DEDOS_EXTERIORES_Y_VALOR_COTEJO.jpg) · [Microrrecortes y rojo frente a 884](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-dedos-y-valor/imagenes/PIE_DEDOS_EXTERIORES_Y_VALOR_MICRORRECORTES.png) · [Control tonal 889](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-dedos-y-valor/imagenes/PIE_DEDOS_EXTERIORES_Y_VALOR_CONTROL_VALOR.png) · [Estudio 890](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-dedos-y-valor/imagenes/PIE_DEDOS_EXTERIORES_Y_VALOR_ESTUDIO.png) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-dedos-y-valor/scripts/estudio_dedos_exteriores_y_valor.py) · [Ficha](pruebas/pie/conjunto/materiales/revision/REVISION_TRES_ZONAS.md#dedos-exteriores-y-valores-por-material-885890)
 
 ### Secciones enlazadas del cruce y apoyos B y D 881–884
 

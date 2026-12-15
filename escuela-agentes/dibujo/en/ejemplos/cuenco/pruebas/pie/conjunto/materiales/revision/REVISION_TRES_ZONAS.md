@@ -1018,3 +1018,27 @@ Rubric v2: F2b 0.80 (section widths); L2d 0.67 (turn); L5c 0.59 (edges); P5a 0.4
 881 is a local B control; 882–884 test both receiving surfaces with silhouette unchanged. In 884, 5,891 pixels differ from 880 (5,167 in B's area, 724 in D's area; 103 of those are inside the sidewall mask). Median footbed Y 178.20 is a value check, not a score. Rubric v2: F2b 0.80, L2d 0.67, L5c 0.59, P5a 0.40, M2d/M3b 0.80 each (nominal; effective weights not recalculated). FTS5 pinned to the starting revision; visually checked at two scales and with a 50% overlay; no QMD. No score increases. Since B still has the same defect, do not run another pass of lighting B: move to P-04 for the contours, support and lighting of two outer toes, while P-02/P-03 remain open.
 
     python estudio_secciones_receptor_b_d.py <estudio_b_de_cruce_a_asiento.py> <estudio_f1_f2_contactos.py> <conjunto/materiales/scripts> <original.png> <estudio-874.png> <estudio-880.png> <output>
+
+## Outer toes and material-specific values 885–890
+
+889 lowers midtones in leather and the cane face without darkening the entire sandal. 890 retains that value adjustment and preserves the nails while working on outer-toe contact; the toes still do not seat naturally. 889 is a tonal study control, not an approval. 690 is still the overall control and the master remains untouched.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-dedos-y-valor/imagenes/PIE_DEDOS_EXTERIORES_Y_VALOR_COTEJO.jpg) · [Micro-crops and red vs. 884](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-dedos-y-valor/imagenes/PIE_DEDOS_EXTERIORES_Y_VALOR_MICRORRECORTES.png) · [Tonal control 889](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-dedos-y-valor/imagenes/PIE_DEDOS_EXTERIORES_Y_VALOR_CONTROL_VALOR.png) · [Study 890](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-dedos-y-valor/imagenes/PIE_DEDOS_EXTERIORES_Y_VALOR_ESTUDIO.png) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/conjunto/dos-dedos-y-valor/scripts/estudio_dedos_exteriores_y_valor.py)
+
+**Observation before repainting.** In image coordinates, the outer toe emerges behind its neighbor: a short front face, a partial oblique nail and a contact shadow, not a border around both toes. The second toe forms a more forward wedge and separates from the next toe underneath. I inspected the group, native crops, footbed and sole at whole-foot scale. Following Víctor's feedback, sampled matching material patches rather than averaging the foot. The median is screen-RGB Y value; R−B is relative warmth, not physical pigment. The dark D and cane faces do not register to a pixel; their large differences indicate a need for more observation, not an order to match their values.
+
+| Area | Median 884 → original → 890 | R−B 884 / original / 890 | Verdict |
+|---|---:|---:|---|
+| A face | 177.3 → 156.5 → 158.3 | 15 / 14 / 15 | Closer in local value; preserve texture. |
+| B face | 167.3 → 157.3 → 156.3 | 15 / 15 / 15 | Closer; does not solve crossing or contact. |
+| D turn | 154.5 → 107.3 → 145.2 | 14 / 12 / 14 | Partial; check position and receiving face before lowering more. |
+| Ankle skin | 212.8 → 203.1 → 212.8 | 9 / 13 / 9 | Unchanged; distinguish turn from strap shadow. |
+| Toe skin | 195.1 → 192.2 → 191.1 | 13 / 12 / 13 | Local value closer; shape and contact still fail. |
+| Footbed | 181.5 → 177.3 → 181.5 | 15 / 15 / 15 | Unchanged to protect the upper plane's light. |
+| Cane face at toe | 152.3 → 95.8 → 136.5 | 15 / 10 / 15 | Darker midtones with highest lights retained. Structure is unresolved. |
+
+**Multilevel log.** P-04: 885–888 rebuild both profiles but wash out the nails and merge the forms; 889 isolates value and 890 tests contact and graphite while preserving the original study's cuts. Feature partial (nails are clearer than in 888), junction fails (a halo still surrounds F5), whole foot fails, scene not assessed. P-01–P-03: tonal control 889, correcting values does not move the crossing or fix heel seating; nothing is signed off. 890 changes 13,432 pixels vs 884 (2,864 in the toe area and 10,568 in tonal areas). Sample values and pixel counts are not ratings. Next: sketch the outer F5/F4 negative space and supporting skin before tackling the edge; use 889 only for tonal comparison, not as an unverified replacement for 690. Ankle remains open.
+
+Rubric v2: F1d/e 1.10 each (notches/silhouette), F2b 0.80 (width), L2d 0.67 (turn), L3e 0.55 (penumbra), P5a 0.40 (contact), M2d 0.80 (join). Nominal weights: do not recalculate effective weights or double-count. Pinned FTS5 and direct visual source checks.
+
+    python estudio_dedos_exteriores_y_valor.py <estudio-884.png> <original.png> <output>
