@@ -46,3 +46,16 @@ Tres medianas de 3 × 3 a cada x, con desplazamiento común de −1/0/+1 px y su
 A5/B1/C2/C3 preparadas para el próximo lote, ninguna ejecutada. Son propuestas diferentes de los parches de 1002; no se cuentan sus resultados parciales como nuevas correcciones.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/limites_receptor_1002.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/limites_receptor_1002.py)
+
+<a id="salida-b4"></a>
+
+## Salida de B4 contra la plantilla · 18:00 Madrid
+
+Recorte B4 de las tres imágenes limpias registradas. En cada vertical se compara la subida máxima y339–348 con el mínimo posterior hasta y350 y la recuperación hasta y355. Cuatro estaciones x1204/1207/1210/1213 × tres desplazamientos laterales (−1/0/+1 px) × tres escalas (σ 0,7/1,0/1,3). Son transiciones de valor relativas al plano visible de la plantilla, no dos bordes físicos de cuero ni una medida del largo.
+
+- El original mantiene pendiente positiva después de la subida principal en **36/36** sondeos (mínimo posterior +1,32 a +14,44). En 999 y 1002 hay una inversión en **36/36** (−17,60 a −2,44) y otra subida en y352–353. La subida inicial en x1210 llega en y343–344 en las copias frente a y346–347 en el original; no son puntos homólogos del cuero. El original y las dos copias no tienen la misma secuencia de planos. Por eso ajustar el máximo aislado o simular brillo de plantilla no resolvería la unión.
+- (corrección) **B4:** dar forma al contacto visible en x1204–1213, con una única transición hacia la plantilla en y343–350 en vez de un labio oscuro intermedio que separa ambas superficies. Tomar como control la plantilla por debajo de y351 y la entrada del remate antes de x1204. No mover el canto inferior, alargar o acortar B, ni completar lo que quede oculto. Validar que desaparece el valle añadido a las tres escalas sin un escalón nuevo en la diagonal, con superposición al 50 % y pie entero. P5a (0,40 nominal), sin peso efectivo confirmado ni cambio de nota.
+
+Esta hipótesis cambia el límite de contacto, no vuelve a pintar la franja receptora ensayada en 1000 ni mueve sus extremos como 1001. La zona sigue abierta. Van cinco cambios delimitados para una sola pasada futura: A5, B1, B4, C2 y C3. No se repinta hasta reunir un mínimo de diez.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/salida_b4_1002.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/salida_b4_1002.py)

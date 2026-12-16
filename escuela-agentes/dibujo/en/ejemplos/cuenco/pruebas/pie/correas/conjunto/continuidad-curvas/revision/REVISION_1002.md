@@ -46,3 +46,16 @@ Three 3 × 3 medians at each x with a common −1/0/+1 px shift and smoothing at
 A5/B1/C2/C3 prepared for the next batch; none executed. These proposals differ from the 1002 patches; their partial results are not counted as new corrections.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/limites_receptor_1002.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/limites_receptor_1002.py)
+
+<a id="salida-b4"></a>
+
+## B4 contact with the footbed · 18:00 Madrid
+
+B4 crop from the three clean registered images. In each vertical section, compare the steepest rise in y339–348 with the subsequent minimum through y350 and recovery through y355. Four stations x1204/1207/1210/1213 × three lateral shifts (−1/0/+1 px) × three scales (σ 0.7/1.0/1.3). These are value transitions relative to the visible footbed plane, not two physical leather edges or a measurement of length.
+
+- The reference remains positively sloped after the main rise in **36/36** probes (subsequent minimum +1.32 to +14.44). In 999 and 1002 there is a reversal in **36/36** (−17.60 to −2.44), followed by another rise at y352–353. The first rise at x1210 falls at y343–344 in the copies versus y346–347 in the reference; these are not homologous leather points. The reference and copies do not have the same sequence of planes. Aligning an isolated maximum or simulating a footbed highlight would therefore not resolve the junction.
+- (corrección) **B4:** reshape visible contact at x1204–1213, with one transition into the footbed at y343–350 rather than an intermediate dark lip dividing the surfaces. Use the footbed below y351 and the entrance to the terminal turn before x1204 as controls. Do not move the lower rim, lengthen or shorten B, or fill hidden portions. Check that the added valley disappears at all three scales without a new step in the diagonal, with a 50% overlay and a whole-foot check. P5a (0.40 nominal); effective weight unconfirmed, score unchanged.
+
+This hypothesis changes the contact boundary. It does not repaint the receiving band tried in 1000 or shift the endpoints as in 1001. The item remains open. Five changes are defined for one future pass: A5, B1, B4, C2 and C3. No repaint before reaching the required ten.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/salida_b4_1002.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/salida_b4_1002.py)
