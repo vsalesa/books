@@ -75,3 +75,41 @@ The clean crop and 50% overlay were compared. Horizontal probes at three scales 
 Eight distinct and compatible proposals: A2, A5, B1, B4, C2, C3, C4 and D3. No repaint below ten.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/vuelta_talon_1002.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/vuelta_talon_1002.py)
+
+<a id="retorno-a3-d4"></a>
+
+## A3 return and D4 seat · 19:30 Madrid
+
+Clean crop and 50% overlay. Probes at σ 0.7/1.0/1.4, with offsets of −1/0/+1 px. For A3, follow the trough and its two flanks horizontally; for D4, measure the rise into the receiving surface vertically without substituting the rim. The values do not measure physical width.
+
+- **A3:** at y346 the reference trough falls at x1067; in 1002 it falls at x1062. The flank that recovers light on the leather side lies at x1068–1069 in the reference and x1065 in 1002. At y334/338/342/350 the trough likewise moves toward the skin in the copy. 1002 strengthens a local highlight without putting the return in place. The crop does not justify moving the whole strap.
+- (corrección) **A3:** reconstruct a narrow return curve and its leather-side flank, using both faces as bounds rather than aiming for the trough alone. Work at y331–352 immediately around the turn (x1054–1072); preserve the toe, visible ends, and lower turn A4. Do not deform the skin or brighten the right face again with a patch. F1b (1.10 nominal), L5c (0.59 nominal).
+- **D4:** at x1259 and x1264 the rise into the receiving face falls respectively at y329–330 and y328–329 in the reference, with strengths of +10.80 to +16.04 and +13.84 to +17.20. 1002 yields +4.12 to +10.25 and +3.57 to +10.29. The rise is almost lost at x1254 (+0.22 to +3.43 versus +13.01 to +22.89); do not extrapolate at that station without another check.
+- (corrección) **D4:** construct the leather seat entry onto the footbed at x1258–1267, y324–335, using a curved boundary connected to the upper face rather than simply brightening the band. Preserve the lower rim, x≥1269 and the D3 inner fold. P5a (0.40 nominal). No new effective weights or score change.
+
+### Selection for the next execution: complete map (no repaint)
+
+Use the same numbered sheet: no ID changes and no added zones. 999 is the technical control consistent with the measurements; 992 is the retained study. The next output is only a study. Join geometry smoothly at its ends without copying reference pixels. Before accepting, check disjoint regions, untouched control pixels, 50% original overlays, crops by ID and the whole foot. No weave, threads or changes to the master.
+
+- [ ] **A1** · Excluded: skin fold and lower arc cannot be separated continuously.
+- [ ] (corrección) **A2** · Included: rebuild the crossing crest without measuring width.
+- [ ] (corrección) **A3** · Included: shape the narrow return between skin and leather.
+- [ ] **A4** · Excluded: the local groove already improved in tone; continuous support is still missing, so do not repeat it.
+- [ ] (corrección) **A5** · Included: close the tab against the footbed.
+- [ ] (corrección) **B1** · Included: rebuild the visible turn of B beneath A.
+- [ ] **B2** · Excluded: preserve measured width and central curve.
+- [ ] **B3** · Excluded: shadow and slope change are confounded beyond the short section.
+- [ ] (corrección) **B4** · Included: join the terminal turn to the footbed without changing length.
+- [ ] **C1** · Excluded: measured upper contour already agrees locally; do not repeat the tonal transition.
+- [ ] (corrección) **C2** · Included: reconstruct the exit profile over the skin.
+- [ ] (corrección) **C3** · Included: reconstruct the visible front of the knot.
+- [ ] (corrección) **C4** · Included: recover the bulge of the return without touching C3.
+- [ ] **D1** · Excluded: lace-tip branch is not homologous with the contour.
+- [ ] **D2** · Excluded: preserve the lower arc and do not invent the upper junction.
+- [ ] (corrección) **D3** · Included: recover the inner leather face along the trough.
+- [ ] (corrección) **D4** · Included: construct the heel seat without moving the rim.
+- [ ] **D5** · Excluded: retain partial evidence from 1002; no new alternative for the blur and shadow together.
+
+The ten are proposals, not changes already applied. If any fail preflight, do not execute a version with fewer than ten.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/retorno_asiento_1002.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/retorno_asiento_1002.py)

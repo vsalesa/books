@@ -75,3 +75,41 @@ Se compararon el recorte limpio y la superposición al 50 %. Sondas horizontales
 Ocho propuestas distintas y compatibles: A2, A5, B1, B4, C2, C3, C4 y D3. No se repinta con menos de diez.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/vuelta_talon_1002.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/vuelta_talon_1002.py)
+
+<a id="retorno-a3-d4"></a>
+
+## Retorno de A3 y asiento D4 · 19:30 Madrid
+
+Recorte limpio y superposición al 50 %. Sondas a σ 0,7/1,0/1,4, con desplazamientos −1/0/+1 px. En A3, seguir el valle y sus dos flancos en horizontal; en D4, medir la subida de la cara receptora en vertical, sin usar el canto como sustituto. Los valores no dan un ancho físico.
+
+- **A3:** en y346, el fondo del valle original cae en x1067; en 1002 cae en x1062. El flanco que recupera luz en el cuero cae en x1068–1069 en el original y x1065 en 1002. En y334/338/342/350 también se desplaza el valle hacia la piel en la copia. La 1002 refuerza el brillo local sin corregir la colocación del retorno. El recorte no justifica mover toda la correa.
+- (corrección) **A3:** reconstruir una curva estrecha de retorno y su flanco del lado de cuero, usando las dos caras como límites y no el valle como único objetivo. Trabajar en y331–352 y sólo junto al giro (x1054–1072); conservar el dedo, los extremos visibles y el giro inferior A4. No deformar la piel ni aclarar de nuevo la cara derecha con un parche. F1b (1,10 nominal), L5c (0,59 nominal).
+- **D4:** la subida del plano receptor en x1259 y x1264 ocupa respectivamente y329–330 y y328–329 en el original, y sube con +10,80 a +16,04 y +13,84 a +17,20. La 1002 da +4,12 a +10,25 y +3,57 a +10,29. En x1254 se pierde casi por completo (+0,22 a +3,43 frente a +13,01 a +22,89); no extrapolar esa estación sin nuevo examen.
+- (corrección) **D4:** construir la entrada del asiento del cuero hacia la plantilla en x1258–1267, y324–335, con un límite curvo conectado a la cara superior, no sólo aclarar la franja. Conservar el canto inferior, x≥1269 y el pliegue interior D3. P5a (0,40 nominal). Sin pesos efectivos nuevos ni cambio de nota.
+
+### Preselección de la siguiente ejecución: mapa completo (sin repintar)
+
+Usar la misma lámina numerada: no cambia ningún ID ni se añade ninguna zona. 999 es el control técnico coherente con las medidas; 992 es el estudio retenido. La nueva salida será sólo estudio. Las geometrías deben unir los extremos con continuidad, sin copiar píxeles de la referencia. Comprobar regiones no solapadas, píxeles de control intactos, originales superpuestos al 50 %, recortes por ID y pie entero antes de aceptar. Ni trama, ni hilos, ni máster.
+
+- [ ] **A1** · No entra: el pliegue de piel y arco inferior no se separan de forma continua.
+- [ ] (corrección) **A2** · Entra: reconstruir la cresta del cruce sin medir el ancho.
+- [ ] (corrección) **A3** · Entra: dar forma al retorno estrecho entre piel y cuero.
+- [ ] **A4** · No entra: el surco local ya mejoró de tono; sigue sin apoyo seguido y no se repite.
+- [ ] (corrección) **A5** · Entra: cerrar la pestaña contra la plantilla.
+- [ ] (corrección) **B1** · Entra: reconstruir el giro visible de B bajo A.
+- [ ] **B2** · No entra: conservar el ancho y la curva central medidos.
+- [ ] **B3** · No entra: la sombra y el cambio de pendiente se confunden fuera del tramo corto.
+- [ ] (corrección) **B4** · Entra: unir el remate con la plantilla sin cambiar el largo.
+- [ ] **C1** · No entra: el contorno alto medido ya coincide localmente; no repetir la transición tonal.
+- [ ] (corrección) **C2** · Entra: reconstruir el perfil de salida sobre la piel.
+- [ ] (corrección) **C3** · Entra: reconstruir el frente visible del nudo.
+- [ ] (corrección) **C4** · Entra: recuperar la panza de la vuelta, sin tocar C3.
+- [ ] **D1** · No entra: la rama del cabo no se homologa con el contorno.
+- [ ] **D2** · No entra: conservar el arco inferior y no inventar el empalme superior.
+- [ ] (corrección) **D3** · Entra: recuperar la cara interna del cuero junto al surco.
+- [ ] (corrección) **D4** · Entra: construir el asiento sin mover el canto.
+- [ ] **D5** · No entra: se conserva la evidencia parcial de 1002; sin alternativa nueva para el borrón y la sombra juntos.
+
+Las diez son propuestas, no cambios ya aplicados. Si alguna no supera los controles antes de dibujar, no ejecutar una versión por debajo de diez.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/retorno_asiento_1002.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/retorno_asiento_1002.py)

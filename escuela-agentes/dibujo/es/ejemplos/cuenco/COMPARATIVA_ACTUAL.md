@@ -1,5 +1,7 @@
 # Comparativa actual del dibujo
 
+**[Retorno de A3 y asiento D4 · 19:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1002.md#retorno-a3-d4).** Delimitadas A3 y D4 sin repetir los parches de tono. Diez correcciones compatibles tras recorrer los 18 puntos del mapa. Plan listo para una sola ejecución sobre copia, sin dibujo nuevo aún. 1002 descartada, 992 retenida, máster intacto; 49 cotejos.
+
 **[Vuelta de C4 y cara interior de D3 · 19:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1002.md#vuelta-c4-d3).** Preparadas dos correcciones distintas: C4 pierde la panza de la vuelta; D3 conserva el surco interior, pero su cara de cuero no recupera volumen. Ocho cambios preparados (A2, A5, B1, B4, C2, C3, C4, D3); mínimo diez. D1 sigue abierto. Sin dibujo nuevo. 1002 descartada, 992 retenida, máster intacto; 49 cotejos.
 
 **[Cresta visible de A2 · 18:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/UNIONES_OCULTAS_992.md#cresta-a2).** En el original domina la transición superior en 26 de 27 sondas; en 999 y 1002 domina la inferior en las 27. Preparada la reconstrucción de la cresta de A, sin medir ni cambiar el ancho por inferencia. Seis cambios preparados (A2, A5, B1, B4, C2, C3); mínimo diez. Sin dibujo nuevo. 1002 descartada, 992 retenida, máster intacto; 49 cotejos.
