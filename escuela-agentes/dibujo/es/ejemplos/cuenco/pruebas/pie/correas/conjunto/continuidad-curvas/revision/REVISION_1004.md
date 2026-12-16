@@ -62,3 +62,20 @@ Recortes limpios y original superpuesto al 50 %. Sondas verticales en torno a la
 A2, A3, B4 y C4 delimitadas para la próxima salida conjunta. No volver a contar los retoques de 1004. No se repinta con menos de diez. Sin cambio de notas ni de pesos efectivos.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/caras_a2_b4_1004.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/caras_a2_b4_1004.py)
+
+<a id="raices-a5-b1-c2"></a>
+
+## Arranques visibles de A5, B1 y C2 · 17 dic., 00:30 Madrid
+
+Recortes limpios y original superpuesto al 50 %. Sondas verticales con desplazamiento lateral −1/0/+1 px y escalas σ 0,7/1,0/1,4. Se distinguen caída inicial, cara que gira y plano receptor. Las posiciones son señales tonales, no medidas de ancho ni pruebas de bordes ocultos.
+
+- **A5:** en x1070 el original pasa a sombra en y385 en nueve de nueve lecturas, mientras que 1004 lo hace en y389–390. La diferencia entre raíz y sombra es +27,80 a +43,38 en la referencia frente a +10,27 a +14,95 en 1004. El problema no está sólo en lo cuadrado del pie de la pestaña; falta conectarla al cuero por arriba.
+- (corrección) **A5:** llevar la cara visible de A hacia la pestaña en x1067–1072/y381–391, uniendo la raíz y el centro existente sin añadir un límite al llegar a la plantilla. Dejar intactos el dedo, lo que queda por debajo de y395 y el canto. No repetir el recorte lateral probado en 1003/1004. F1b (1,10 nominal).
+- **B1:** en x1113/1117, donde no llegó la mayor parte del último parche, el original cae entre y306–308, con pendiente −28,43 a −8,14; 1004 cae en y308–309 con −9,18 a −4,66. La diferencia desde la cara superior a la sombra sigue en −0,01 a +13,50 en 1004, frente a +28,42 a +70,23 en el original. La mejora central no construye la entrada.
+- (corrección) **B1:** formar la entrada visible del cuero entre x1110–1122/y302–314 y unirla al tramo que ya gira en x1121. Conservar la silueta de A y la salida al plano de piel desde y315. No completar lo tapado ni repetir el sombreado de x1125. P3c (0,50 nominal).
+- **C2:** en x1202 la diferencia entre cara y sombra es +26,84 a +37,46 en el original; en 1004, −1,99 a +16,46. En x1210 se recupera parte de la caída, sin resolver el empalme proximal. En x1194/1198 las lecturas del original dan otro régimen; no aplicar un desplazamiento uniforme.
+- (corrección) **C2:** conectar el inicio del labio en x1198–1206/y222–233 con el plano de cuero que continúa a la derecha, sin volver a prolongarlo sobre la piel. Resolver como límite compartido, con x1194 como control exterior, x≥1207 y y≥237 intactos. L5c (0,59 nominal).
+
+A2, A3, A5, B1, B4, C2 y C4 delimitadas como siete cambios nuevos. Sin repintar ni cambiar peso o nota. No aplicar una salida por debajo de diez.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/raices_a5_b1_c2_1004.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/raices_a5_b1_c2_1004.py)

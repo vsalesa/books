@@ -1,5 +1,7 @@
 # Comparativa actual del dibujo
 
+**[Arranques visibles de A5, B1 y C2 · 17 dic., 00:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1004.md#raices-a5-b1-c2).** Tres correcciones nuevas: conectar la pestaña con A, recuperar la entrada de B y unir el labio de C con su tramo anterior. Siete de diez preparadas. Sin dibujo nuevo; 1004 descartada, 992 retenida, máster intacto.
+
 **[Anclas de la cresta A2 y del asiento B4 · 17 dic., 00:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1004.md#anclas-a2-b4).** A2: falta el arranque de la cresta. B4: el apoyo gana luz antes del remate y la pierde después. Cuatro correcciones preparadas de diez. Sin dibujo nuevo; 1004 descartada, 992 retenida, máster intacto.
 
 **[Separar las uniones falsas de A3 y C4 · 23:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1004.md#caras-conectadas-a3-c4).** La 1004 deja un reborde dentro de la transición de A3 y una junta horizontal dentro de la vuelta C4. Preparadas dos reconstrucciones de cara conectada. Sin dibujo nuevo; 1004 descartada, 992 retenida, máster intacto.

@@ -1,5 +1,7 @@
 # Current drawing comparison
 
+**[Visible roots of A5, B1, and C2 · Dec 17, 00:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1004.md#raices-a5-b1-c2).** Three new corrections: connect the tab to A, restore the entry of B and join the C lip to its preceding section. Seven of ten ready. No new drawing; 1004 rejected, 992 retained, master untouched.
+
 **[Anchors for the A2 crest and B4 seat · Dec 17, 00:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1004.md#anclas-a2-b4).** A2 is missing the start of the crest. B4 brightens before the end and darkens after it. Four of ten corrections prepared. No new drawing; 1004 rejected, 992 retained, master untouched.
 
 **[Separate false joins in A3 and C4 · 23:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1004.md#caras-conectadas-a3-c4).** 1004 leaves a lip within the A3 transition and a horizontal join inside the C4 return. Two connected-face reconstructions ready. No new drawing; 1004 rejected, 992 retained, master untouched.

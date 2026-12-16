@@ -62,3 +62,20 @@ Clean crops and 50% original overlay. Vertical probes around the transitions, wi
 A2, A3, B4 and C4 are defined for the next combined output. Do not recount 1004 retouches. No repaint below ten. No score or effective weight changes.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/caras_a2_b4_1004.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/caras_a2_b4_1004.py)
+
+<a id="raices-a5-b1-c2"></a>
+
+## Visible roots of A5, B1, and C2 · Dec 17, 00:30 Madrid
+
+Clean crops and 50% original overlay. Vertical probes with lateral offsets −1/0/+1 px and scales σ 0.7/1.0/1.4. The initial drop, turning face and receiving surface are separated. Positions are tonal signals, not measured widths or evidence of hidden edges.
+
+- **A5:** at x1070 the reference falls into shadow at y385 in all nine readings, while 1004 does so at y389–390. The root-to-shadow difference is +27.80 to +43.38 in the reference versus +10.27 to +14.95 in 1004. The issue is not only the square end; the tab is not connected to the leather above it.
+- (corrección) **A5:** connect the visible face of A to the tab at x1067–1072/y381–391, joining root and existing center without adding a boundary at the footbed. Preserve the toe, everything below y395 and the rim. Do not repeat the side cut attempted in 1003/1004. F1b (1.10 nominal).
+- **B1:** at x1113/1117, beyond most of the latest patch, the reference drops at y306–308 with slopes −28.43 to −8.14; 1004 drops at y308–309 with −9.18 to −4.66. The upper face to shadow difference remains −0.01 to +13.50 in 1004 versus +28.42 to +70.23 in the reference. The central improvement does not construct the entry.
+- (corrección) **B1:** build the visible leather entry at x1110–1122/y302–314 and join it to the section already turning at x1121. Hold the A silhouette and the exit to skin from y315 fixed. Do not fill the obscured part or repeat the shading at x1125. P3c (0.50 nominal).
+- **C2:** at x1202 the face-to-shadow difference is +26.84 to +37.46 in the reference; in 1004 it is −1.99 to +16.46. At x1210 part of the drop is recovered without resolving the proximal join. At x1194/1198 the reference has a different profile; do not apply a uniform shift.
+- (corrección) **C2:** connect the beginning of the lip at x1198–1206/y222–233 to the leather face continuing to the right, without extending it onto the skin again. Solve as a shared boundary with x1194 used as an outer control; preserve x≥1207 and y≥237. L5c (0.59 nominal).
+
+A2, A3, A5, B1, B4, C2 and C4 are seven new changes. No repaint or score or weight change. Do not draw an output below ten.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/raices_a5_b1_c2_1004.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/raices_a5_b1_c2_1004.py)
