@@ -1,5 +1,7 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**[Empalme al cordón C3 y cuello de A5 · 21:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1003.md#empalme-c3-a5).** C3 mejora arriba, pero la cara no empalma con el cordón; A5 separa el remate de la plantilla a costa de un borde vertical. Dos uniones nuevas preparadas, tres de diez contando A2. C4 sigue abierta. Sin dibujo nuevo; 1003 descartada, 992 retenida, máster intacto.
+
 **[Por qué se separan A2 y C4 en la 1003 · 20:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1003.md#costuras-a2-c4).** A2 conserva el borde antiguo y añade un claro entre él y la cresta nueva. C4 desplaza el escalón hacia abajo sin unir la vuelta al nudo. Una corrección nueva preparada; C4 sigue abierta. Sin dibujo nuevo. 1003 descartada, 992 retenida, máster intacto.
 
 **[Diez formas juntas 1003](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1003.md).** Una salida, diez correcciones y 1.840 píxeles desde 999, sin solapes. C3 recupera dos flancos en 10/13 cortes y A5 separa mejor la pestaña. A2 queda despegada, A3 dobla el canto y C4 deja un escalón. 1003 descartada, 992 retenida, máster intacto. 1 cotejo desde la 1002 mostrada a las 19:45 (50 desde la lámina 953).

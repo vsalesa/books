@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**[C3 lace join and A5 tab shoulder · 21:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1003.md#empalme-c3-a5).** C3 improves above but does not join the lace; A5 separates the tab from the footbed at the cost of a vertical edge. Two new junctions ready, three of ten including A2. C4 remains open. No new drawing; 1003 rejected, 992 retained, master untouched.
+
 **[Why A2 and C4 detach in 1003 · 20:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1003.md#costuras-a2-c4).** A2 retains the old edge and adds a bright gap between it and the new crest. C4 moves the step down without joining the return to the knot. One new correction ready; C4 remains open. No new drawing. 1003 rejected, 992 retained, master untouched.
 
 **[Ten shapes together 1003](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1003.md).** One output, ten corrections and 1,840 pixels from 999, with no overlap. C3 recovers both flanks in 10/13 sections and A5 separates the tab better. A2 detaches, A3 doubles the edge and C4 adds a step. 1003 rejected, 992 retained, master untouched. 1 comparison since 1002 was shown at 19:45 (50 since plate 953).

@@ -46,3 +46,18 @@ The clean crops and 1003 overlay were compared. Vertical probes in the reference
 One new proposal for the next pass; the ten from 1003 are not counted again. No change to scores or effective weights. Next, check where the C3 front ends and whether it coincides with the lower C4 step.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/costuras_1003.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/costuras_1003.py)
+
+<a id="empalme-c3-a5"></a>
+
+## C3 lace join and A5 tab shoulder · 21:00 Madrid
+
+Clean crop and 50% overlay. Horizontal probes with row offsets −1/0/+1 px and σ 0.7/1.0/1.4. The faces on either side of the C3 maximum or A5 minimum are analyzed separately. Gradient extrema are not interpreted as material width.
+
+- **C3:** at y238 the 1003 front agrees with the reference at x1233–1234. At y246–250 the reference moves to x1230–1231 in all 27 probes; both 999 and 1003 remain at x1233. At y242–244 the reference probe switches to another branch: do not infer the path from an isolated maximum. The study meets the upper target without constructing its exit.
+- (corrección) **C3:** keep the upper y228–240 study as evidence, not an accepted edit. Rebuild the visible join of the front into the lace at y238–249 as one section that turns into the existing strand, not a bright patch ending at y242. Protect x≥1241, the C4 return and the lace from y250. Require homologous flanks where available and a continuous exit in clean crops and the whole foot. P3c (0.50 nominal).
+- **A5:** at y392–394 the left flank of 1003 stays at x1065 in all 18 probes; the reference varies from x1061 to 1066. At y392 the left drop is −34.21 to −15.68 in 1003, versus −17.37 to −6.77 in the reference. On the right, the reference retains a clear transition at x1072 at y394. The 1003 tab looks square because of the added left edge, not because the center needs to be darkened again.
+- (corrección) **A5:** keep the right junction near x1072 as a reference and reconstruct only the left shoulder of the tab in x1061–1070/y389–396. Let it lose definition toward the footbed instead of trimming it at x1065. Do not touch the toe, the footbed from y397, or repaint the dark center. Verify both sides and contact at final scale. P5a (0.40 nominal).
+
+A2, A5 and C3 are three new, compatible hypotheses. No repaint below ten. No change to scores or effective weights; C4 still needs the return separated from the lace tip.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/salidas_c3_a5_1003.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/salidas_c3_a5_1003.py)

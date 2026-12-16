@@ -46,3 +46,18 @@ Se compararon los recortes limpios y la superposición de 1003. Las sondas verti
 Una propuesta nueva para la próxima pasada, no se vuelven a contar las diez de 1003. Sin cambio de nota o pesos efectivos. Siguiente: verificar dónde acaba el frente de C3 y si comparte o no el salto inferior de C4.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/costuras_1003.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/costuras_1003.py)
+
+<a id="empalme-c3-a5"></a>
+
+## Empalme al cordón C3 y cuello de A5 · 21:00 Madrid
+
+Recorte limpio y superposición al 50 %. Sondas horizontales con desplazamiento de altura −1/0/+1 px y σ 0,7/1,0/1,4. Las dos caras en torno al máximo de C3 o el mínimo de A5 se analizan por separado. Los extremos de gradiente no se leen como ancho del material.
+
+- **C3:** a y238 el frente de 1003 coincide con el original en x1233–1234. A y246–250 el original ya cae en x1230–1231 en las 27 lecturas; tanto 999 como 1003 se quedan en x1233. En y242–244 la sonda del original alterna con otra rama: no usar el máximo aislado para inferir la ruta. El resultado pasa el objetivo superior sin construir su salida.
+- (corrección) **C3:** conservar el estudio superior de y228–240 como evidencia, no como aprobado. Reconstruir en y238–249 el empalme visible del frente con el cordón, como una sola sección que gira y se mezcla con la hebra existente, no como un parche claro que termina en y242. Proteger x≥1241, el retorno C4 y el cordón desde y250. Exigir dos flancos cuando sean homologables y una salida continua en los recortes limpios y en el pie entero. P3c (0,50 nominal).
+- **A5:** en y392–394 el flanco izquierdo de 1003 se fija en x1065 en 18/18 lecturas; el original varía x1061–1066. En y392 la caída izquierda en 1003 es −34,21 a −15,68 frente a −17,37 a −6,77 en el original. En la derecha, el original aguanta una transición marcada en x1072 en y394. La pestaña de 1003 parece cuadrada por el borde izquierdo añadido, no porque haya que volver a oscurecer el centro.
+- (corrección) **A5:** conservar como referencia la junta derecha cerca de x1072 y reconstruir sólo el hombro izquierdo del remate, en x1061–1070/y389–396. Hacer que pierda definición al bajar hacia la plantilla en lugar de recortarlo por x1065. No tocar el dedo, la plantilla desde y397 ni volver a dibujar el centro oscuro. Verificar los dos lados de la pestaña y el apoyo a escala final. P5a (0,40 nominal).
+
+A2, A5 y C3 quedan preparadas como tres hipótesis nuevas y compatibles. No se repinta con menos de diez. No cambian notas ni pesos efectivos; C4 sigue pendiente de separar su vuelta del cabo.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/salidas_c3_a5_1003.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/salidas_c3_a5_1003.py)
