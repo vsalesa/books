@@ -39,3 +39,18 @@ Lectura de medianas de 3 × 3 píxeles en tres bandas por estación sobre el ori
 A5/B1/C3 preparadas. A1/B4/C4 no pasan el control de giros; A3/A4 sin apoyos seguidos; B2/C2 mantienen control; B3 sin tramo continuo suficiente; C1 sin ancla nueva; D1/D3 no se recuentan como avances nuevos; D2 sin empalme visible arriba; D4 confunde canto y apoyo; D5 sin resto separable de la sombra. No se repinta con tres.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/planos_cruce_999.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/planos_cruce_999.py)
+
+
+<a id="junta-receptor-b1-c2"></a>
+
+## Junta y cara receptora en B1/C2 · 17:00 Madrid
+
+Se cotejaron dos señales separadas en los recortes limpios y la superposición: la subida hacia el receptor y el mínimo local anterior. Las sondas usan medianas de cinco columnas y suavizados σ 0,8 / 1,15 / 1,5. El mínimo debe quedar entre 1 y 7 px por encima de la subida; si no aparece, se deja sin dato. No equivale a un grosor de cuero ni mide el ancho de la correa.
+
+- **B1:** en x=1121, las subidas difieren como máximo 1 px a las tres escalas y el mínimo queda en y312 en todos los casos. En x=1129 la subida es y318 en las tres imágenes, pero el mínimo está en y315 en el original y y311 en 999; en 1002 se acerca a y313–314 sin recuperar el contraste con el cuero. En x=1125, dicho contraste de σ=1,15 cae de 13,24 a 7,04 en la 1002 (original 55,20): oscurecer el parche no separó los planos. A x1133 no hay mínimo admisible en la 999.
+- (corrección) **B1:** recortar el alcance al tramo entre x1121 y 1129. Mantener como límites la entrada visible y la subida al receptor en ambos extremos. Rehacer la cara de giro del cuero y su junta como una superficie con pendiente propia, no como una raya: conservar piel y transición exterior, no empujar la rama ni pintar hacia el x1133 incierto. Evaluar ambos lados en cada estación, el encaje del extremo y el pie entero. P3c (0,50 nominal), cotejo asistido, sin peso efectivo ni nota nuevos.
+- **C2:** en x=1206/1209/1212 el mínimo del original avanza y231/233/234. En la 1002 queda casi horizontal en y229 a σ=1,15 y la subida pasa a y231/231/232 frente a y234/235/236 del original. La mejora de contraste hacia dentro no acompaña a la salida del cuero. No volver a oscurecer esa banda ni trasladar el máximo: hace falta identificar un segundo anclaje antes de redibujar el giro. F1b (1,10 nominal) y L5c (0,59 nominal), sin nueva nota.
+
+B1 y C3 preparadas para el próximo lote; ninguna ejecutada. C2 sigue abierto y no suma una propuesta. Mantener D5 como evidencia parcial de 1002, no volver a contar el mismo cambio.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/junta_y_receptor_1002.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/junta_y_receptor_1002.py)

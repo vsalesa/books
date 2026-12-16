@@ -39,3 +39,18 @@ Read the medians of three 3 × 3 bands per station in the registered reference, 
 A5/B1/C3 prepared. A1/B4/C4 fail the turn check; A3/A4 lack continuous anchors; keep B2/C2 as controls; B3 lacks a sufficiently continuous run; C1 has no new anchor; D1/D3 are not counted again; D2 lacks a visible upper join; D4 conflates rim and contact; no D5 residue separable from the shadow. No repaint with three.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/planos_cruce_999.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/planos_cruce_999.py)
+
+
+<a id="junta-receptor-b1-c2"></a>
+
+## Seam and receiving face at B1/C2 · 17:00 Madrid
+
+Two separate signals were examined in clean registered crops and overlay: the rise into the receiving plane and the local trough before it. Probes use five-column medians and smoothing σ 0.8 / 1.15 / 1.5. The trough must be 1 to 7 px above the rise; if it is absent, leave it unmeasured. This does not measure leather thickness or strap width.
+
+- **B1:** at x=1121 the rises differ by no more than 1 px at all three scales and the trough stays at y312. At x=1129 the rise is y318 in all three images, but the trough is y315 in the reference and y311 in 999; 1002 gets closer at y313–314 without recovering contrast against leather. At x=1125, that contrast at σ=1.15 falls from 13.24 to 7.04 in 1002 (reference 55.20): the darker patch did not separate the planes. At x1133 there is no admissible trough in 999.
+- (correction) **B1:** narrow the scope to x1121 through 1129. Pin both ends to the visible entry and rise into the receiving plane. Rebuild the leather turn and its seam as a face with its own slope, not a stripe: preserve skin and the outer transition, do not shift the branch or paint into the uncertain x1133. Inspect both sides at each station, the fit at the end and the whole foot. P3c (0.50 nominal), assisted comparison, no new effective weight or score.
+- **C2:** at x=1206/1209/1212 the reference trough advances through y231/233/234. In 1002 it stays almost level at y229 at σ=1.15, and the rise is at y231/231/232 versus y234/235/236 in the reference. Better inner contrast does not follow the leather exit. Do not darken the band again or shift the maximum: find a second anchor before redrawing the turn. Nominal F1b (1.10) and L5c (0.59), no new score.
+
+B1 and C3 prepared for the next batch; neither executed. C2 remains open and does not count as a proposal. Preserve D5 as partial 1002 evidence, not a repeated change.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/junta_y_receptor_1002.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/junta_y_receptor_1002.py)

@@ -1,5 +1,8 @@
 # Current drawing comparison
 
+**[Seam and receiving face at B1/C2 · 17:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/UNIONES_OCULTAS_992.md#junta-receptor-b1-c2).** No repaint. At B1, two anchors bound a shorter contact without repeating the dark patch. At C2 the new shadow shifted the signal inward; a second edge anchor is still missing. Two new proposals (B1 and C3); ten required. 1002 rejected, 992 retained, master untouched; 49 comparisons.
+
+
 **[Anchoring C3 as it enters the knot · 16:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/CARAS_POR_ORDEN_999.md#ancla-nudo-c3).** No repaint. The neighbouring knot provides a stable anchor; opposite transitions beside it are weak in the copy. Prepare a visible-shape correction instead of brightening again. One new proposal; ten required. 1002 rejected, 992 retained, master untouched; 49 comparisons.
 
 
