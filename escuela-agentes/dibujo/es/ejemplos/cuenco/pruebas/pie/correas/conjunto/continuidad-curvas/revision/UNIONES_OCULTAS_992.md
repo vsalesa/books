@@ -54,3 +54,16 @@ Se cotejaron dos señales separadas en los recortes limpios y la superposición:
 B1 y C3 preparadas para el próximo lote; ninguna ejecutada. C2 sigue abierto y no suma una propuesta. Mantener D5 como evidencia parcial de 1002, no volver a contar el mismo cambio.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/junta_y_receptor_1002.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/junta_y_receptor_1002.py)
+
+<a id="cresta-a2"></a>
+
+## Cresta visible de A2 · 18:30 Madrid
+
+Comprobación de la cuña clara descrita en la revisión de las 13:00. Se reconoció la cresta del cuero en el recorte limpio y con el original superpuesto al 50 %. Las dos ventanas de gradiente vertical se centran en las estaciones del diagnóstico anterior, con desplazamientos laterales −1/0/+1 px y tres escalas (σ 0,7/1,0/1,4). Los mínimos de gradiente detectan transiciones de valor: no se interpretan como dos bordes homólogos ni como un ancho.
+
+- En x1063/1068/1073 predomina la caída superior en **26/27** sondeos del original y **0/27** en 999 y 1002. En la copia la caída dominante aparece en y266–276 en esas estaciones, frente a y248–256 en la rama superior del original. En x1078 la posición superior del original varía nueve píxeles: no se elige un pico ni se mide el ancho ahí. En x1083, 999 y 1002 sí recuperan una transición superior más fuerte que la inferior; es control de retorno de la intervención, no aprobación del empalme.
+- (corrección) **A2:** reconstruir la cresta visible que separa cuero de la cuña clara, restringiendo la unión entre x1058 y x1083. Orientar el arco por las tres estaciones seguidas, sin calcar coordenadas de la referencia ni confundir el giro con una línea oscura. Conectar con el contorno existente en los extremos y conservar x≥1083, B y la piel por encima del arco. No mover ambos cantos ni reconstruir tramos tapados. Verificar continuidad con el original al 50 %, recorte limpio y pie entero. F1b (1,10 nominal); peso efectivo no confirmado, sin cambiar la nota.
+
+Es una reconstrucción de forma, no otra prueba de tono ni un desplazamiento de toda la correa. Seis propuestas reunidas (A2, A5, B1, B4, C2, C3); faltan cuatro como mínimo. No se repinta.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/arco_a2_1002.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/arco_a2_1002.py)

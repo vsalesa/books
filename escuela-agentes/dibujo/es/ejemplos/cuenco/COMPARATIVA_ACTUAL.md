@@ -1,5 +1,7 @@
 # Comparativa actual del dibujo
 
+**[Cresta visible de A2 · 18:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/UNIONES_OCULTAS_992.md#cresta-a2).** En el original domina la transición superior en 26 de 27 sondas; en 999 y 1002 domina la inferior en las 27. Preparada la reconstrucción de la cresta de A, sin medir ni cambiar el ancho por inferencia. Seis cambios preparados (A2, A5, B1, B4, C2, C3); mínimo diez. Sin dibujo nuevo. 1002 descartada, 992 retenida, máster intacto; 49 cotejos.
+
 **[Salida de B4 contra la plantilla · 18:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1002.md#salida-b4).** La referencia aclara sin interrupción entre el remate de B y la plantilla en las 36 sondas; 999 y 1002 intercalan una franja oscura. B4 se prepara como contacto continuo, no como parche de luz ni cambio de longitud. Cinco propuestas preparadas (A5, B1, B4, C2, C3); mínimo diez. No hay dibujo nuevo. 1002 descartada, 992 retenida, máster intacto; 49 cotejos.
 
 **[Límites de plantilla A5 y giro C2 · 17:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1002.md#limites-receptor-a5-c2).** Sin repintar. A5 aún no cierra contra la plantilla; C2 ya tiene una referencia de salida en la piel, separada del pico oscuro del cuero. Se preparan dos correcciones de contorno, no dos retoques de tono. Cuatro propuestas (A5, B1, C2, C3); mínimo diez. 1002 descartada, 992 retenida, máster intacto; 49 cotejos.

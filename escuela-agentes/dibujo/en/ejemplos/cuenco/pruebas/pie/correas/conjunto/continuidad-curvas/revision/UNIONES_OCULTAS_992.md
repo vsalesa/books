@@ -54,3 +54,16 @@ Two separate signals were examined in clean registered crops and overlay: the ri
 B1 and C3 prepared for the next batch; neither executed. C2 remains open and does not count as a proposal. Preserve D5 as partial 1002 evidence, not a repeated change.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/junta_y_receptor_1002.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/junta_y_receptor_1002.py)
+
+<a id="cresta-a2"></a>
+
+## Visible crest of A2 · 18:30 Madrid
+
+Check of the bright wedge described in the 13:00 review. The leather crest was identified in the clean crop and with the original overlaid at 50%. The two vertical-gradient windows are centered at the previous diagnostic stations, with lateral shifts of −1/0/+1 px and three scales (σ 0.7/1.0/1.4). Gradient minima identify value transitions; they are not treated as homologous leather edges or used to measure width.
+
+- At x1063/1068/1073 the upper drop dominates in **26/27** probes in the reference and in **0/27** in 999 and 1002. In the copy the dominant drop lies at y266–276 across those stations, versus y248–256 for the upper branch of the reference. At x1078 the upper position varies by nine pixels in the reference: do not pick a peak or measure width there. At x1083, 999 and 1002 recover an upper transition stronger than the lower one; this is a control for the return of the intervention, not acceptance of the junction.
+- (corrección) **A2:** reconstruct the visible crest between leather and the bright wedge, limiting the junction to x1058–1083. Use the three consecutive stations as guides for the arc without tracing exact reference coordinates or treating the turn as a dark line. Connect to the existing contour at both ends and preserve x≥1083, B and the skin above the arc. Do not move both edges or rebuild obscured sections. Verify continuity using the 50% original overlay, clean crop and whole-foot view. F1b (1.10 nominal); effective weight unconfirmed, score unchanged.
+
+This is a shape reconstruction, not another tone test or a shift of the entire strap. Six proposals bundled (A2, A5, B1, B4, C2, C3); at least four more needed. No repaint.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/arco_a2_1002.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/arco_a2_1002.py)
