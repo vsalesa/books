@@ -1,5 +1,8 @@
 # Comparativa actual del dibujo
 
+**[Anclaje de la entrada de C3 al nudo · 16:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/CARAS_POR_ORDEN_999.md#ancla-nudo-c3).** Sin repintar. El nudo vecino da una referencia estable; a su izquierda, el frente nace con dos transiciones de signo opuesto que en la copia quedan débiles. Se prepara el encaje de una silueta visible, no repetir el aclarado. Una propuesta nueva; mínimo diez. 1002 descartada, 992 retenida, máster intacto; 49 cotejos.
+
+
 **[Dos flancos conectados en C3 · 16:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/CARAS_POR_ORDEN_999.md#corredor-c3-1002).** Sin repintar. En las nueve combinaciones probadas, 1002 no prolonga la cara anterior respecto a 999: sólo se puede seguir el remate inferior en las más tolerantes. No repetir el aclarado. 1002 descartada, 992 retenida, máster intacto; 49 cotejos.
 
 

@@ -60,3 +60,17 @@ Se verifica la continuidad de la cara visible, no la coincidencia de picos suelt
 - **Decisión C3:** mantener el remate inferior como ancla, no repetir otro aclarado ni ajustar el detector para aceptar la 1002. Falta un anclaje geométrico superior independiente del retorno; buscarlo en la oclusión del nudo y sólo entonces proponer una cobertura con dos flancos. El dato no autoriza a dibujar lo oculto, ni se cuenta como una corrección lista para pintar. Las mejoras parciales de 1002 quedan como evidencia, no como intervenciones nuevas.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/corredor_c3_1002.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/corredor_c3_1002.py)
+
+
+<a id="ancla-nudo-c3"></a>
+
+## Anclaje de la entrada de C3 al nudo · 16:30 Madrid
+
+El recorte ampliado deja ver dos formas: el comienzo de la cara frontal a la izquierda y la vuelta que pasa detrás. Para no fijar posiciones absolutas se usa como referencia local la cresta del nudo vecino, en un corredor x=1240–1249. Se busca a tres escalas (σ 0,6 / 1,0 / 1,4) y, a distintas distancias laterales de esa cresta, se comparan dos medianas 3 × 3 separadas por seis filas. Son referencias tonales para orientar el dibujo, no un borde ni una anchura medida.
+
+- En y=222–224 la cresta queda en x=1246 en el original y x=1245–1246 en ambas copias. A σ=1,0, a 8–10 px hacia la izquierda el original aclara +45 a +82 al bajar, mientras que en la 999 sube +14 a +30 y en la 1002 +24 a +44. En el ancla vecina, el original cae entre −37 y −34; en ambas copias, entre −21 y −1. A las tres escalas se mantiene el signo positivo del frente, pero la caída en el ancla de las copias ya no se sostiene en todas las filas. Así se explica por qué iluminar el frente no recupera la separación de las dos formas.
+- (corrección) **C3:** nueva propuesta de encaje por cobertura: usar ese ancla del nudo como control sin moverla; a su izquierda delimitar el comienzo visible de la cara frontal, con un cierre superior propio, y enlazar los dos flancos con el remate inferior confirmado en y=239–240. Separar fondo y frente en máscaras; no volver a sumar claridad a la banda de 1002 ni pintar el retorno o la parte oculta. Confirmar que la cara tiene dos flancos conectados y que el límite vecino no se duplica. F1b (1,10 nominal) y orden P3c (0,50 nominal), sin nota ni peso efectivo nuevos.
+
+Sólo una propuesta nueva, no ejecutada. Buscar luego otros cambios de encaje como B1 y la entrada del giro C2, evitando repetir sus parches de tono. 1002 queda como evidencia, no se recontaron sus diez intervenciones.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/ancla_nudo_c3.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/ancla_nudo_c3.py)

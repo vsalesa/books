@@ -60,3 +60,17 @@ Check continuity of the visible face rather than matching isolated peaks. At row
 - **C3 decision:** preserve the lower end as an anchor, do not brighten the face again or tune the detector to pass 1002. An upper geometry anchor independent of the return is missing; look for it at the knot overlap before proposing two-sided coverage. These readings do not authorize drawing the hidden part and do not count as a correction ready to paint. Partial gains from 1002 remain evidence, not new interventions.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/corredor_c3_1002.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/corredor_c3_1002.py)
+
+
+<a id="ancla-nudo-c3"></a>
+
+## Anchoring C3 as it enters the knot · 16:30 Madrid
+
+The enlarged crop shows two shapes: the start of the front face on the left and the return running behind it. To avoid fixing absolute positions, anchor to the neighbouring knot's ridge within x=1240–1249. Find it at three scales (σ 0.6 / 1.0 / 1.4) and compare two 3 × 3 medians six rows apart at lateral offsets from that ridge. These are tonal landmarks for drawing, not measured edges or widths.
+
+- At y=222–224 the ridge is at x=1246 in the reference and x=1245–1246 in both copies. At σ=1.0, 8–10 px left of it the reference lightens by +45 to +82 going down; 999 rises by +14 to +30 and 1002 by +24 to +44. At the neighbouring anchor the reference falls by −37 to −34; in both copies it falls by −21 to −1. The positive front sign holds at all three scales, but the fall at the anchor no longer holds in every row of the copies. This explains why brightening the front did not restore the separation between the shapes.
+- (correction) **C3:** new proposal based on shape coverage: use the knot anchor as an unmoved control; delimit the visible start of the front face on its left with its own upper cap, then connect both flanks to the lower end confirmed at y=239–240. Use separate background and front masks; do not add more light to the 1002 strip or paint the return or the hidden part. Check for two connected flanks and no duplicated neighbouring boundary. Nominal F1b (1.10) and occlusion order P3c (0.50), no new score or effective weight.
+
+One new proposal only, not executed. Next look for other fit corrections such as B1 and the entry to the C2 turn, rather than repeating their tonal patches. 1002 remains evidence; its ten changes were not counted again.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/ancla_nudo_c3.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/ancla_nudo_c3.py)

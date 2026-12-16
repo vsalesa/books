@@ -1,5 +1,8 @@
 # Current drawing comparison
 
+**[Anchoring C3 as it enters the knot · 16:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/CARAS_POR_ORDEN_999.md#ancla-nudo-c3).** No repaint. The neighbouring knot provides a stable anchor; opposite transitions beside it are weak in the copy. Prepare a visible-shape correction instead of brightening again. One new proposal; ten required. 1002 rejected, 992 retained, master untouched; 49 comparisons.
+
+
 **[Two connected flanks at C3 · 16:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/CARAS_POR_ORDEN_999.md#corredor-c3-1002).** No repaint. On all nine settings, 1002 does not extend the front face beyond 999: only the lower end can be followed at the most tolerant settings. Do not retry brightening. 1002 rejected, 992 retained, master untouched; 49 comparisons.
 
 
