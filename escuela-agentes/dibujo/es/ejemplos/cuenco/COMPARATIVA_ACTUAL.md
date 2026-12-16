@@ -1,5 +1,8 @@
 # Comparativa actual del dibujo
 
+**[Límites de plantilla A5 y giro C2 · 17:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1002.md#limites-receptor-a5-c2).** Sin repintar. A5 aún no cierra contra la plantilla; C2 ya tiene una referencia de salida en la piel, separada del pico oscuro del cuero. Se preparan dos correcciones de contorno, no dos retoques de tono. Cuatro propuestas (A5, B1, C2, C3); mínimo diez. 1002 descartada, 992 retenida, máster intacto; 49 cotejos.
+
+
 **[Junta y cara receptora en B1/C2 · 17:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/UNIONES_OCULTAS_992.md#junta-receptor-b1-c2).** Sin repintar. En B1, dos anclas permiten acotar una junta más corta sin repetir el parche oscuro. En C2, la sombra nueva hizo saltar la lectura al interior; falta el segundo anclaje del canto. Dos propuestas nuevas (B1 y C3); mínimo diez. 1002 descartada, 992 retenida, máster intacto; 49 cotejos.
 
 

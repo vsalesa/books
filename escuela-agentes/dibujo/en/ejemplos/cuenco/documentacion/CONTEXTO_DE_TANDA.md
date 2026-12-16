@@ -1,5 +1,8 @@
 # Bowl · What goes into the session context
 
+**[A5 footbed and C2 turn boundaries · 17:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1002.md#limites-receptor-a5-c2).** No repaint. A5 still does not close into the footbed; C2 now has a landing landmark in the skin, distinct from the dark leather peak. Prepare two edge corrections, not two tonal patches. Four proposals (A5, B1, C2, C3); ten required. 1002 rejected, 992 retained, master untouched; 49 comparisons.
+
+
 **[Seam and receiving face at B1/C2 · 17:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/UNIONES_OCULTAS_992.md#junta-receptor-b1-c2).** No repaint. At B1, two anchors bound a shorter contact without repeating the dark patch. At C2 the new shadow shifted the signal inward; a second edge anchor is still missing. Two new proposals (B1 and C3); ten required. 1002 rejected, 992 retained, master untouched; 49 comparisons.
 
 

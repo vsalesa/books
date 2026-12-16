@@ -30,3 +30,19 @@ All 18 points were reviewed before execution; the plan records scope and inclusi
 The A5 footbed (y≥398 in its window), C3 return (x≥1241), vicinity of B3, and D5 trough/leather side (x≥1270) were preserved pixel for pixel in their check windows. C3 and D5 were measured with their diagnostic scripts; their historical output label is updated to 1002 in the CSVs. Other readings are 3 × 3 medians, not edge positions, global likeness or acceptance. Nominal rubric: F1b (1.10) for A1; L5c (0.59) for A3/A4/C1/C2/D5; P5a (0.40) for A5/D4; P3c (0.50) for B1/C3. No score updates.
 
 **Decision:** retain local evidence, not 1002 as a base, and do not integrate. The next approach must separate C3's front geometry from tonal control and avoid darkening turn bands with a single recipe. Do not recount these ten completed attempts.
+
+
+<a id="limites-receptor-a5-c2"></a>
+
+## A5 footbed and C2 turn boundaries · 17:30 Madrid
+
+Three 3 × 3 medians at each x with a common −1/0/+1 px shift and smoothing at three scales (σ 0.6/1.0/1.4). Compare clean crops and 50% overlay. Differences identify relative changes between visible faces; they do not establish an edge, width or material on their own.
+
+- **A5:** at x=1066/1068/1070/1072, the reference lightens from the tab toward the footbed in all 36 sections (y393 to y397, with tolerance). The range is −34 to +19 in 999 and −8 to +24 in 1002, versus +21 to +87 in the reference. At the nominal setting (σ=1.0), x1066/1068/1070 still have reversed order in 1002: −5.08/−2.37/−0.60. The form still fades before contact despite the tonal improvement.
+- (correction) **A5:** draw the visible boundary of the tab into the footbed at x1066–1072 as a shape closure with its own curve, without changing y≥397 in that window or dragging the toe to the left. Do not repaint the whole face again. The y392–394 band belongs to leather and the band below preserves the supporting face. Check value order, visible termination without a step and the protected footbed. P5a (0.40 nominal).
+- **C2:** on the skin beneath the strap, the y249−y244 difference is negative in all nine readings at x1213 and positive in all nine at x1216, in the reference, 999 and 1002. This is a receiving-plane anchor, not the physical leather endpoint. The shadow exit beyond x1219 is steeper in the copies; keep it as a control for now. The proximal edge rise anchor remains near x1203 (see B1/C2 diagnosis).
+- (correction) **C2:** test an exit profile between the proximal x1203 anchor and the receiving-plane change at x1213–1216, separate from the inner dark turn. Rebuild only the coverage transition into the skin; do not darken another strip or move the receiving plane or central width. Do not extend into C3. Require a continuous curve and unchanged skin controls before acceptance. F1b (1.10 nominal) and L5c (0.59 nominal), no new effective weights or score.
+
+A5/B1/C2/C3 prepared for the next batch; none executed. These proposals differ from the 1002 patches; their partial results are not counted as new corrections.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/limites_receptor_1002.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/limites_receptor_1002.py)

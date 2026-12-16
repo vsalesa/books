@@ -30,3 +30,19 @@ Se revisaron los 18 puntos antes de ejecutar; el plan registra alcance e inclusi
 Los controles de plantilla A5 (y≥398 en su ventana), el retorno C3 (x≥1241), las cercanías de B3 y el núcleo/lado de cuero D5 (x≥1270) se conservaron píxel a píxel en sus ventanas. C3 y D5 se midieron con los scripts de sus diagnósticos; su etiqueta de salida histórica se ha actualizado a 1002 en los CSV. Las demás cifras son medianas de 3 × 3, no posiciones de borde, similitud global ni aceptación. Rúbrica nominal: F1b (1,10) en A1; L5c (0,59) en A3/A4/C1/C2/D5; P5a (0,40) en A5/D4 y P3c (0,50) en B1/C3. No se cambian puntuaciones.
 
 **Decisión:** conservar evidencia local, no retener la 1002 como base ni integrar. El siguiente enfoque debe separar la geometría del frente C3 del control tonal, y evitar oscurecer con una misma receta las bandas del giro. Las diez intervenciones ya ensayadas no se vuelven a contar.
+
+
+<a id="limites-receptor-a5-c2"></a>
+
+## Límites de plantilla A5 y giro C2 · 17:30 Madrid
+
+Tres medianas de 3 × 3 a cada x, con desplazamiento común de −1/0/+1 px y suavizado en tres escalas (σ 0,6/1,0/1,4). Recortes limpios y superposición al 50 %. Las diferencias identifican cambios relativos en caras visibles; no determinan por sí mismas un borde, ancho ni material.
+
+- **A5:** en x=1066/1068/1070/1072 el original aclara desde la pestaña hacia la plantilla en las 36 secciones (y393 a y397, con tolerancia). La 999 tiene rango −34 a +19, y la 1002, −8 a +24, frente a +21 a +87 en el original. En la lectura nominal (σ=1,0), x1066/1068/1070 conservan el orden invertido en 1002: −5,08/−2,37/−0,60. La forma aún se disuelve antes del apoyo pese a la mejora de tono.
+- (corrección) **A5:** dibujar el límite visible de la pestaña hacia la plantilla entre x1066–1072 como cierre de forma con una curva propia, sin cambiar y≥397 en esa ventana ni arrastrar el dedo izquierdo. No volver a empastar toda la cara. La franja y392–394 queda del lado de cuero, la franja bajo ella conserva el receptor. Comprobar orden de valores, terminación visible sin escalón y plantilla protegida. P5a (0,40 nominal).
+- **C2:** en la piel por debajo de la correa, la diferencia y249−y244 es negativa en las nueve lecturas de x1213 y positiva en las nueve de x1216, en el original, 999 y 1002. Es un anclaje del plano receptor, no el final físico del cuero. A partir de x1219 la salida de sombra es más brusca en las copias; dejarla como control por ahora. El anclaje proximal de la subida de borde se conserva cerca de x1203 (véase diagnóstico de B1/C2).
+- (corrección) **C2:** probar un perfil de salida entre el ancla proximal x1203 y el cambio del plano receptor x1213–1216, separado del giro oscuro interno. Rehacer sólo la transición de cobertura al receptor, no oscurecer otra banda ni mover el receptor o el ancho central. No prolongar hacia C3. Antes de aceptar exigir continuidad de la curva y que mantenga los controles de piel. F1b (1,10 nominal) y L5c (0,59 nominal), sin nuevos pesos efectivos ni nota.
+
+A5/B1/C2/C3 preparadas para el próximo lote, ninguna ejecutada. Son propuestas diferentes de los parches de 1002; no se cuentan sus resultados parciales como nuevas correcciones.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/limites_receptor_1002.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/limites_receptor_1002.py)
