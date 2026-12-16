@@ -1,5 +1,7 @@
 # Strap outlines · 18 pending corrections
 
+[Continuity at four crossings · 04:30 Madrid](../continuidad-curvas/revision/UNIONES_OCULTAS_992.md)
+
 **996.** 18 markers reviewed; three corrections A4/C1/C2 together in one output, 1,065 pixels from 992, with no shortening, added weave, or changes to D5 or the knot. 996 is a separate study from 992 and does not include 995 edits. Local readings are closer, but no clear whole-foot improvement is visible. Do not adopt 996. 992 retained study, 982 base, master 452 untouched. 43 comparisons since plate 953.
 
 [Record of all 18 markers](../continuidad-curvas/revision/REVISION_996.md)

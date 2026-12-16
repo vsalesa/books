@@ -4,6 +4,8 @@
 
 [![996](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/RECEPTORES_996_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/RECEPTORES_996_PIE.jpg)
 
+[Continuidad en cuatro cruces · 04:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/UNIONES_OCULTAS_992.md)
+
 [Registro A1–D5](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_996.md) · [Trayectorias](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/TRAYECTORIAS_992.jpg)
 
 **Contorno exterior separado 995.** Revisados los 18 puntos. Una sola salida: se conservan exactamente A1/B2/B3 de la 994 (700 píxeles frente a 992, sin reejecutarlos) y se sustituye el C4 escalonado por una máscara nueva (298 píxeles frente a 992). No acorta ni añade trama. 995 candidata, no incorporada ni aprobada; 992 retenida, 982 base, máster 452, nudo y D5 intactos. 42 cotejos desde la lámina 953.

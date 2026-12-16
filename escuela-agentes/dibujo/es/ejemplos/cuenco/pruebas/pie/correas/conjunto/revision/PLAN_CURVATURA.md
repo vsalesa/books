@@ -1,5 +1,7 @@
 # Perfiles de las correas · 18 correcciones pendientes
 
+[Continuidad en cuatro cruces · 04:30 Madrid](../continuidad-curvas/revision/UNIONES_OCULTAS_992.md)
+
 **996.** 18 puntos revisados; tres correcciones A4/C1/C2 juntas en una sola salida, 1.065 píxeles desde 992, sin acortar, añadir trama ni tocar D5 o el nudo. La 996 es otra rama de estudio desde 992, no incluye cambios de 995. Las lecturas se acercan localmente, pero no se aprecia mejora clara en el pie entero. No adoptar 996. 992 estudio retenido, 982 base, máster 452 intacto. 43 cotejos desde la lámina 953.
 
 [Registro de los 18 puntos](../continuidad-curvas/revision/REVISION_996.md)
