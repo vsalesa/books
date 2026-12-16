@@ -24,3 +24,18 @@ Los 18 puntos se revisaron sin repintar. En cuatro recortes se comprobaron ramas
 - [ ] (corrección) **D3** · Sin prueba: 9/10 pares, casi todos a ≤2 px; falta distinguir el pliegue interior del cuero.
 - [ ] (corrección) **D4** · Sin prueba: plantilla y línea de contacto aún no se leen por separado.
 - [ ] (corrección) **D5** · Sin prueba: no se ha validado una máscara que conserve la sombra natural.
+
+
+<a id="planos-a2-b1"></a>
+
+## Planos del cruce A2/B1 · 13:00 Madrid
+
+Lectura de medianas de 3 × 3 píxeles en tres bandas por estación sobre el original registrado, la 999 y la 1001. La superposición al 50 % sirve sólo para emplazar el cruce; las lecturas son de imágenes limpias.
+
+- **A2:** entre x=1063 y 1078, las bandas media e inferior no superan 161 y 155 en el original; en la 999, la banda inferior queda en 217–232 y la media llega a 228. La zona clara cruza las posiciones de ambas bandas, por lo que un desplazamiento de un solo borde no delimita la forma. La lectura no identifica por sí sola el material de cada franja. Sin propuesta ejecutable en A2 aún (F1b, 1,10 nominal).
+- **B1:** en x=1113, 1117, 1121, 1125, 1129 y 1133, la mediana del centro se compara con las dos caras vecinas. Se pide contraste ≥20 a ambos lados para esta sonda diagnóstica, no como umbral de aceptación. Estaciones que pasan en la posición nominal: 4/6 original, 0/6 en 999 y 1001. Admitiendo desplazamiento de sección −2 a +5 px, se obtienen 6/6, 4/6 y 4/6. En x=1129 y 1133 el mejor contraste del lado más débil cae de 42 y 57 a 6 y 3. En las tres primeras estaciones de estudio el mejor centro aparece a +3/+4 px; en la cuarta salta a −1. No tomar ese salto como geometría.
+- (corrección) **B1:** reconstruir una banda conectada de contacto en el extremo visible que pierde la separación entre x=1125 y 1133, anclada en la salida existente. No volver a deformar el canto, no extender la sombra bajo A ni aclarar todo el plano receptor. Separar visualmente las dos caras y exigir continuidad entre estaciones sin recorrer cada fila con un corrimiento distinto. Proteger x≥1136 (B3) y la silueta de A. P3c (0,50 nominal), cotejo asistido, sin peso efectivo ni nota nuevos.
+
+A5/B1/C3 preparadas. A1/B4/C4 no pasan el control de giros; A3/A4 sin apoyos seguidos; B2/C2 mantienen control; B3 sin tramo continuo suficiente; C1 sin ancla nueva; D1/D3 no se recuentan como avances nuevos; D2 sin empalme visible arriba; D4 confunde canto y apoyo; D5 sin resto separable de la sombra. No se repinta con tres.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/planos_cruce_999.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/planos_cruce_999.py)

@@ -24,3 +24,18 @@ All 18 markers were reviewed without repainting. Four crops were used to check v
 - [ ] (corrección) **D3** · Not tested: 9/10 pairs, almost all ≤2 px apart; the inner skin fold still needs to be distinguished from leather.
 - [ ] (corrección) **D4** · Not tested: the footbed and contact line still do not read separately.
 - [ ] (corrección) **D5** · Not tested: no validated mask preserves the natural shadow.
+
+
+<a id="planos-a2-b1"></a>
+
+## A2/B1 crossing planes · 13:00 Madrid
+
+Read the medians of three 3 × 3 bands per station in the registered reference, 999 and 1001. The 50% overlay only locates the crossing; measurements are taken from the clean images.
+
+- **A2:** from x=1063 to 1078, the middle and lower bands do not exceed 161 and 155 in the reference; in 999 the lower band stays at 217–232 and the middle reaches 228. The bright zone crosses both sample bands, so shifting a single edge does not delimit the shape. These readings do not establish the material of each band. No actionable proposal for A2 yet (F1b, 1.10 nominal).
+- **B1:** at x=1113, 1117, 1121, 1125, 1129 and 1133, compare the centre median to both adjacent faces. Require contrast ≥20 on both sides for this diagnostic probe, not as an acceptance threshold. Passing stations at the nominal position: 4/6 in the reference, 0/6 in 999 and 1001. Allowing section shifts from −2 to +5 px gives 6/6, 4/6 and 4/6. At x=1129 and 1133, the best contrast on the weaker side drops from 42 and 57 to 6 and 3. The best centres in the first three study stations sit at +3/+4 px, then jump to −1 at the fourth. Do not treat this jump as geometry.
+- (correction) **B1:** rebuild one connected contact band at the visible exit where separation is lost between x=1125 and 1133, anchored to the existing exit. Do not warp the edge again, extend the shadow beneath A, or brighten the whole receiving plane. Separate both faces visually and require continuity between stations without shifting each row independently. Protect x≥1136 (B3) and A's silhouette. P3c (0.50 nominal), assisted comparison, no new effective weight or score.
+
+A5/B1/C3 prepared. A1/B4/C4 fail the turn check; A3/A4 lack continuous anchors; keep B2/C2 as controls; B3 lacks a sufficiently continuous run; C1 has no new anchor; D1/D3 are not counted again; D2 lacks a visible upper join; D4 conflates rim and contact; no D5 residue separable from the shadow. No repaint with three.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/planos_cruce_999.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/planos_cruce_999.py)

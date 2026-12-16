@@ -1,5 +1,8 @@
 # Comparativa actual del dibujo
 
+**[Planos del cruce A2/B1 · 13:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/UNIONES_OCULTAS_992.md#planos-a2-b1).** Sin repintar. En B1 la sección de contacto separa ambos planos en seis estaciones del original y sólo cuatro de 999 incluso buscando la sección cercana. B1 añade una corrección de contacto visible; A2 sigue pendiente de separar materiales. Tres propuestas preparadas (A5, B1, C3); mínimo diez. 1001 descartada, 992 retenida, máster intacto; 48 cotejos.
+
+
 **[Frente continuo de C3 · 12:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/CARAS_POR_ORDEN_999.md#frente-c3).** Sin repintar. En las mismas 13 filas, la cara anterior contrasta a ambos lados en 13 del original, una de 999 y ninguna de 1001; con tolerancia lateral de ±2 px, 1001 recupera cinco, pero no una cara continua. C3 se añade como reconstrucción de cara visible, separada del retorno. Dos propuestas preparadas (A5 y C3); mínimo diez. 1001 descartada, 992 retenida, máster intacto; 48 cotejos.
 
 

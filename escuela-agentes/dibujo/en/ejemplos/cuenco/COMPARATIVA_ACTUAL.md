@@ -1,5 +1,8 @@
 # Current drawing comparison
 
+**[A2/B1 crossing planes · 13:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/UNIONES_OCULTAS_992.md#planos-a2-b1).** No repaint. The B1 contact section separates both planes at six reference stations and only four in 999 even when nearby sections are considered. B1 adds a visible-contact correction; A2 still needs material separation. Three proposals prepared (A5, B1, C3); ten required. 1001 rejected, 992 retained, master untouched; 48 comparisons.
+
+
 **[Continuous C3 front face · 12:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/CARAS_POR_ORDEN_999.md#c3-front).** No repaint. On the same 13 rows, the front face contrasts with both sides on 13 in the reference, one in 999, and none in 1001. With ±2 px lateral tolerance, 1001 recovers five but still lacks a continuous face. Add C3 as a visible-face reconstruction separate from the return. Two prepared proposals (A5 and C3); ten required. 1001 rejected, 992 retained, master untouched; 48 comparisons.
 
 
