@@ -1,5 +1,8 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**[Control con giros reservados · 12:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/LIMITAR_GIROS_999.md).** Sin repintar. A1, B4 y C4 cumplen el límite angular al ajustar con todos los cortes, pero fallan en los giros donde se reservaron cortes. No basta mejorar el error de posición. No se añade ninguna corrección al lote por esta vía; A5 sigue preparada. 1001 descartada, 999 candidata previa, 992 retenida, 982 base, máster 452 intacto; 48 cotejos. Siguiente: cerrar esta familia de desplazamientos sobre picos. Construir perfiles de las caras visibles con apoyos y tangentes propios; conservar A5 y buscar propuestas independientes en cruce A2/B1 y nudo C3, sin completar tramos ocultos. Sólo dibujar al reunir diez cambios justificados y distintos.
+
+
 **[Orden de las caras A5 y C3 · 11:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/CARAS_POR_ORDEN_999.md).** Sin repintar. En A5, la 1001 recupera el orden claro/oscuro de la pestaña en tres carriles, pero sólo el central queda bien separado. En C3, el frente superior sigue más oscuro que el retorno; el trasplante no resuelve la vuelta. Se prepara A5 como cara continua; C3 queda condicionado a dos límites visibles. 1001 descartada, 999 candidata previa, 992 retenida, 982 base, máster 452 intacto; 48 cotejos. Siguiente: A5 es una propuesta para la próxima tanda, no un render. Usar la pauta de tres carriles para evaluar la cara reconstruida sin copiar píxeles del original. C3 requiere dos bordes claramente visibles del tramo frontal sin interpolar debajo del nudo. Mantener el requisito de al menos diez cambios distintos juntos.
 
 

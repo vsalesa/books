@@ -1,0 +1,4 @@
+id,state,valid_pairs,turns,base_mae_px,out_of_fold_mae_px,fit_max_extra_turn_deg,held_out_max_extra_turn_deg,max_delta_px
+A1,hold,28.0,19.0,3.4896,0.7454,8.0,22.1121,4.2163
+B4,hold,17.0,9.0,2.9212,1.1457,8.0,43.509,4.8028
+C4,hold,22.0,14.0,3.7545,2.281,8.0,33.9403,3.3661

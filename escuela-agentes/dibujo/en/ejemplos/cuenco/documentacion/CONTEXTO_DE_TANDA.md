@@ -1,5 +1,8 @@
 # Bowl · What goes into the session context
 
+**[Held-out turn check · 12:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/LIMITAR_GIROS_999.md).** No repaint. A1, B4 and C4 meet the turn limit when all sections are used to fit, but fail on turns touching held-out sections. Better position error is not enough. This approach adds no correction to the batch; A5 stays prepared. 1001 rejected, 999 previous candidate, 992 retained, 982 base, master 452 untouched; 48 comparisons. Next: stop this family of peak shifts. Build visible faces with boundaries and tangents of their own; keep A5 and look for independent proposals at the A2/B1 crossing and C3 knot, with no hidden segments filled in. Draw only once ten distinct, supported edits are ready.
+
+
 **[A5 and C3 face ordering · 11:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/CARAS_POR_ORDEN_999.md).** No repaint. At A5, 1001 restores the tab’s tonal order in three lanes, but only the middle separates cleanly. At C3 the upper front is still darker than the return; the transplant fails to restore the turn. Prepare A5 as a continuous face; C3 needs two visible boundaries. 1001 rejected, 999 previous candidate, 992 retained, 982 base, master 452 untouched; 48 comparisons. Next: A5 is a proposal for the next batch, not a render. Use the three-lane test to check the rebuilt face without copying reference pixels. C3 needs two clearly visible boundaries of the front run without interpolating under the knot. Keep the minimum of ten distinct edits together.
 
 

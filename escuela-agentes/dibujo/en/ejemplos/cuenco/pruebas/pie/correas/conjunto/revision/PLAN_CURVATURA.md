@@ -1,5 +1,8 @@
 # Strap outlines · 18 pending corrections
 
+**[Held-out turn check · 12:00 Madrid](../continuidad-curvas/revision/LIMITAR_GIROS_999.md).** No repaint. A1, B4 and C4 meet the turn limit when all sections are used to fit, but fail on turns touching held-out sections. Better position error is not enough. This approach adds no correction to the batch; A5 stays prepared. 1001 rejected, 999 previous candidate, 992 retained, 982 base, master 452 untouched; 48 comparisons.
+
+
 **[A5 and C3 face ordering · 11:30 Madrid](../continuidad-curvas/revision/CARAS_POR_ORDEN_999.md).** No repaint. At A5, 1001 restores the tab’s tonal order in three lanes, but only the middle separates cleanly. At C3 the upper front is still darker than the return; the transplant fails to restore the turn. Prepare A5 as a continuous face; C3 needs two visible boundaries. 1001 rejected, 999 previous candidate, 992 retained, 982 base, master 452 untouched; 48 comparisons.
 
 
