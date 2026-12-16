@@ -32,3 +32,18 @@ Nominal rubric: F1b (1.10) A2/A3/C4; L5c (0.59) C2/D5; P3c (0.50) B1/C3; P5a (0.
 **Decision: do not adopt 1004.** Measured joins improve locally, but the whole foot still shows added lines at A and a stiff C return. Preserve partial evidence; do not iterate with the same fields or repeat warping, rectangular patches, or D5 lightening. Next hypothesis: trace the complete visible face and its junctions as one connected shape first, checking that an old edge does not survive beneath it. 999 previous candidate, 992 retained study, 982 paint base and 452 master untouched.
 
 [Máscaras / Masks](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/zonas_1004.csv) · [Control C4](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/preflight_c4_1004.csv) · [Cotejo / Comparison](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/cotejo_1004.csv) · [Python estudio / Study](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/lote_empalmes_1004.py) · [Python cotejo / Metrics](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/cotejar_empalmes_1004.py)
+
+<a id="caras-conectadas-a3-c4"></a>
+
+## Separate false joins in A3 and C4 · 23:30 Madrid
+
+Clean crops and 50% original overlay. For A3, sum upward pixel steps within the skin-to-leather fall; for C4, measure the dominant vertical rise at each x inside the return, with an exterior edge control. Three offsets of ±1 px and scales σ 0.7/1.0/1.4. The measurements do not identify widths.
+
+- **A3:** at y346 and y350, the sum of rises between x1055 and x1061 in 1004 is +9.55 to +29.33; in the reference it is 0 to +6.46. The added rise falls at x1058 in all 18 sections from 1004. In 999 this span barely rises (0 to +0.22); the reconstruction introduced the double profile rather than inheriting it from the toe.
+- (corrección) **A3:** start from the untouched 999 skin in that flank. Design one skin-to-leather fall into the trough, joining the two surfaces before applying pigment, at x1055–1071/y342–354. Do not retouch the lip on top of 1004 or add a third band. Preserve the toe and the A4 return. Check that the sum of rises on the skin flank does not exceed the reference range and that only one trough remains. F1b (1.10 nominal).
+- **C4:** inside x1265/1268/1271, the three reference columns do not share a strong dominant rise at the same height across the 27 sections. 1003 and 1004 give 27/27 rises of ≥7 in the y217–220 band, narrowed to y218–219 in 1004. At x1274, however, the reference does brighten there in all nine probes: that is an exterior edge control and must not be erased. The persistent step is no longer just an exterior position problem.
+- (corrección) **C4:** reconstruct one inner return face between x1264–1272/y216–225, continuous on both sides of y219. Preserve x≤1261 (lace/knot) and x≥1274 (exterior exit); do not shift the whole contour again. Check removal of the internal seam separately from external profile continuity. F1b (1.10 nominal).
+
+Two new hypotheses to batch together; do not recount 1004 adjustments as corrections. No repaint or changes to scores or effective weights.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/caras_conectadas_1004.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/caras_conectadas_1004.py)

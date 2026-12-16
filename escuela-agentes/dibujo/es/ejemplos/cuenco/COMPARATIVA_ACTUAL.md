@@ -1,5 +1,7 @@
 # Comparativa actual del dibujo
 
+**[Separar las uniones falsas de A3 y C4 · 23:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1004.md#caras-conectadas-a3-c4).** La 1004 deja un reborde dentro de la transición de A3 y una junta horizontal dentro de la vuelta C4. Preparadas dos reconstrucciones de cara conectada. Sin dibujo nuevo; 1004 descartada, 992 retenida, máster intacto.
+
 **[Diez empalmes juntos 1004](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1004.md).** Diez correcciones en una salida: 1.239 píxeles desde el control 1003, sin solapes. Se reduce el claro de A2 y el borrón D5. Siguen el doble borde A3 y el quiebro C4. 1004 descartada, 992 retenida, máster intacto. 2 cotejos desde la 1002 mostrada a las 19:45 (51 desde la lámina 953).
 
 [![1004](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/EMPALMES_1004_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/EMPALMES_1004_PIE.jpg) · [Recortes](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/EMPALMES_1004_RECORTES.jpg)

@@ -32,3 +32,18 @@ Rúbrica nominal: F1b (1,10) A2/A3/C4; L5c (0,59) C2/D5; P3c (0,50) B1/C3; P5a (
 **Decisión: no adoptar 1004.** Los empalmes medidos mejoran por zonas, pero el pie entero aún muestra líneas añadidas en A y una vuelta rígida en C. Conservar evidencia parcial; no iterar con los mismos campos ni repetir warp, recorte rectangular o aclarado de D5. Siguiente hipótesis: trazar primero la cara visible completa y sus uniones como una sola forma conectada, comprobando que no conserve un borde antiguo debajo. 999 candidata anterior, 992 estudio retenido, 982 base de pintura y 452 máster intacto.
 
 [Máscaras / Masks](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/zonas_1004.csv) · [Control C4](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/preflight_c4_1004.csv) · [Cotejo / Comparison](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/cotejo_1004.csv) · [Python estudio / Study](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/lote_empalmes_1004.py) · [Python cotejo / Metrics](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/cotejar_empalmes_1004.py)
+
+<a id="caras-conectadas-a3-c4"></a>
+
+## Separar las uniones falsas de A3 y C4 · 23:30 Madrid
+
+Recortes limpios y original superpuesto al 50 %. En A3, suma de subidas por píxel dentro de la transición que debería bajar de piel a cuero; en C4, subida dominante en vertical a cada x del interior de la vuelta y control en el borde exterior. Tres desplazamientos de ±1 px y escalas σ 0,7/1,0/1,4. Las medidas no identifican anchuras.
+
+- **A3:** en y346 y y350, la suma de subidas entre x1055 y x1061 en 1004 es +9,55 a +29,33; en el original, 0 a +6,46. La subida adicional cae en x1058 en 18/18 cortes de 1004. En 999 ese tramo apenas sube (0 a +0,22); la versión reconstruida introdujo el perfil doble, no lo heredó del dedo.
+- (corrección) **A3:** partir de la piel intacta de 999 en ese flanco. Diseñar una transición de piel a cuero con una única caída hasta el surco, uniendo las dos superficies antes de colorearlas, en x1055–1071/y342–354. No retocar el reborde sobre 1004 ni pintar una tercera banda. Conservar el dedo y el retorno A4. Validar que la suma de subidas del flanco de piel no supere la banda original, además de conservar un único surco. F1b (1,10 nominal).
+- **C4:** en el interior x1265/1268/1271, ninguna de las tres columnas del original tiene una subida dominante fuerte en la misma altura en los 27 cortes. 1003 y 1004 dan 27/27 subidas de ≥7 en la franja y217–220, acotadas a y218–219 en 1004. En x1274, en cambio, el original sí aclara ahí en las nueve sondas: es control del borde exterior y no se debe borrar. El escalón persistente ya no es sólo la posición del borde exterior.
+- (corrección) **C4:** reconstruir una sola cara interior de la vuelta entre x1264–1272/y216–225, continua a ambos lados de y219. Proteger x≤1261 (cordón/nudo) y x≥1274 (salida exterior), y no volver a desplazar el contorno completo. Comparar por separado la pérdida de la junta interna y la continuidad del perfil externo. F1b (1,10 nominal).
+
+Dos hipótesis nuevas para agrupar; no sumar como correcciones los ajustes de 1004. Sin repintar ni cambiar notas o pesos efectivos.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/caras_conectadas_1004.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/caras_conectadas_1004.py)

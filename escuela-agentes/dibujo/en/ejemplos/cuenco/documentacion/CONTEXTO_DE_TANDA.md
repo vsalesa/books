@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**[Separate false joins in A3 and C4 · 23:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1004.md#caras-conectadas-a3-c4).** 1004 leaves a lip within the A3 transition and a horizontal join inside the C4 return. Two connected-face reconstructions ready. No new drawing; 1004 rejected, 992 retained, master untouched.
+
 **[Ten joins together 1004](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1004.md).** Ten corrections in one output: 1,239 pixels from control 1003, without overlap. The A2 gap and D5 blur are reduced. The A3 double edge and C4 kink remain. 1004 rejected, 992 retained, master untouched. 2 comparisons since 1002 was shown at 19:45 (51 since plate 953).
 
 **[One edge at A3, C2 lip, and C4 exit · 22:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1003.md#salidas-a3-c2-c4).** A3 doubles the edge, C2 loses the lip before the turn and C4 cuts the return above its visible exit. Three new corrections: ten prepared after checking the whole map. Not applied yet. 1003 rejected, 992 retained, master untouched.

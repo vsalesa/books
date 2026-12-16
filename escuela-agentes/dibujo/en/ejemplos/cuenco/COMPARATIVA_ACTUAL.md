@@ -1,5 +1,7 @@
 # Current drawing comparison
 
+**[Separate false joins in A3 and C4 · 23:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1004.md#caras-conectadas-a3-c4).** 1004 leaves a lip within the A3 transition and a horizontal join inside the C4 return. Two connected-face reconstructions ready. No new drawing; 1004 rejected, 992 retained, master untouched.
+
 **[Ten joins together 1004](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1004.md).** Ten corrections in one output: 1,239 pixels from control 1003, without overlap. The A2 gap and D5 blur are reduced. The A3 double edge and C4 kink remain. 1004 rejected, 992 retained, master untouched. 2 comparisons since 1002 was shown at 19:45 (51 since plate 953).
 
 [![1004](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/EMPALMES_1004_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/EMPALMES_1004_PIE.jpg) · [Crops](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/EMPALMES_1004_RECORTES.jpg)

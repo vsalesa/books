@@ -1,5 +1,7 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**[Separar las uniones falsas de A3 y C4 · 23:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1004.md#caras-conectadas-a3-c4).** La 1004 deja un reborde dentro de la transición de A3 y una junta horizontal dentro de la vuelta C4. Preparadas dos reconstrucciones de cara conectada. Sin dibujo nuevo; 1004 descartada, 992 retenida, máster intacto.
+
 **[Diez empalmes juntos 1004](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1004.md).** Diez correcciones en una salida: 1.239 píxeles desde el control 1003, sin solapes. Se reduce el claro de A2 y el borrón D5. Siguen el doble borde A3 y el quiebro C4. 1004 descartada, 992 retenida, máster intacto. 2 cotejos desde la 1002 mostrada a las 19:45 (51 desde la lámina 953).
 
 **[Un solo borde en A3, labio en C2 y salida de C4 · 22:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1003.md#salidas-a3-c2-c4).** A3 duplica el borde, C2 pierde el labio antes del giro y C4 corta la vuelta por arriba de su salida visible. Tres correcciones nuevas: diez preparadas tras recorrer el mapa entero. No ejecutadas aún. 1003 descartada, 992 retenida, máster intacto.
