@@ -33,7 +33,9 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 16 dic., 05:30 Madrid · Cara de A, encaje de B y piel del Aquiles 998 · 45 cotejos desde la lámina 953.
+**Último cotejo para el SVG:** 16 dic., 06:00 Madrid · Selección de ocho correcciones 999 · 46 cotejos desde la lámina 953.
+
+[Ocho correcciones parciales reunidas 999](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_999.md) · Revisados los 18 puntos. Se reúnen ocho correcciones parciales de cuatro estudios en una salida: 4.009 píxeles desde 992, 1.455 desde 998. No se repinta ni se reejecuta ninguna corrección. La 999 conserva el cruce A/B y D5 de la 998, suma los avances locales de A1, B2 y C1–C2/C4 sin recuperar el doble ribete ni el escalón. 999 candidata, no incorporada; 992 retenida, 982 base, máster 452 intacto. 46 cotejos desde la lámina 953.
 
 [Una sola cara de A, encaje de B y piel del Aquiles 998](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_998.md) · Repasados los 18 puntos. A4, B1 y D5 juntos en una sola salida: 2.554 píxeles desde 992, 60 en D5. Se elimina el doble ribete de la 997, B entra bajo A con más continuidad y se atenúa el borrón. El encaje y la sombra aún no coinciden con el original. 998 candidata, no incorporada; 992 retenida, 982 base, máster 452 intacto. 45 cotejos desde la lámina 953.
 

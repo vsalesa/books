@@ -1,5 +1,11 @@
 # Comparativa actual del dibujo
 
+**Ocho correcciones parciales reunidas 999.** Revisados los 18 puntos. Se reúnen ocho correcciones parciales de cuatro estudios en una salida: 4.009 píxeles desde 992, 1.455 desde 998. No se repinta ni se reejecuta ninguna corrección. La 999 conserva el cruce A/B y D5 de la 998, suma los avances locales de A1, B2 y C1–C2/C4 sin recuperar el doble ribete ni el escalón. 999 candidata, no incorporada; 992 retenida, 982 base, máster 452 intacto. 46 cotejos desde la lámina 953.
+
+[![999](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/SELECCION_999_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/SELECCION_999_PIE.jpg)
+
+[Registro A1–D5](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_999.md)
+
 **Una sola cara de A, encaje de B y piel del Aquiles 998.** Repasados los 18 puntos. A4, B1 y D5 juntos en una sola salida: 2.554 píxeles desde 992, 60 en D5. Se elimina el doble ribete de la 997, B entra bajo A con más continuidad y se atenúa el borrón. El encaje y la sombra aún no coinciden con el original. 998 candidata, no incorporada; 992 retenida, 982 base, máster 452 intacto. 45 cotejos desde la lámina 953.
 
 [![998](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/JUNTA_998_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/JUNTA_998_PIE.jpg)

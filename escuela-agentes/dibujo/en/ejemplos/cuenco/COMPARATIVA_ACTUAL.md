@@ -1,5 +1,11 @@
 # Current drawing comparison
 
+**Eight partial corrections assembled in 999.** All 18 markers reviewed. Eight partial corrections from four studies are assembled in one output: 4,009 pixels from 992, 1,455 from 998. No repainting or re-running of any correction. 999 retains the 998 A/B crossing and D5, adding local gains at A1, B2 and C1–C2/C4 without bringing back the double rim or step. 999 candidate, not adopted; 992 retained, 982 base, master 452 untouched. 46 comparisons since plate 953.
+
+[![999](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/SELECCION_999_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/SELECCION_999_PIE.jpg)
+
+[A1–D5 record](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_999.md)
+
 **Single A face, B overlap and Achilles skin 998.** All 18 markers reviewed. A4, B1 and D5 together in one output: 2,554 pixels from 992, including 60 at D5. The 997 double rim is gone, B enters beneath A more continuously and the smear is reduced. The overlap and shadow still do not match the original. 998 candidate, not adopted; 992 retained, 982 base, master 452 untouched. 45 comparisons since plate 953.
 
 [![998](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/JUNTA_998_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/JUNTA_998_PIE.jpg)

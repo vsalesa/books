@@ -1,5 +1,11 @@
 # Strap A · Latest study version
 
+**Dec 16, 06:00 Madrid · A1/A4 in 999.** The 994 A1 arch and the 998 A4 face are combined without repainting. Overall length and width are not reopened. A1 and A4 partial, A2/A3/A5 open, master 452 untouched.
+
+![A/B · 999](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/SELECCION_999_AB.jpg)
+
+[Eight partial corrections assembled in 999](../conjunto/continuidad-curvas/revision/REVISION_999.md)
+
 **Dec 16, 05:30 Madrid · (corrección) A4 in 998.** One face replaces the 997 double rim; offset remains at the top. A4 stays partial, 998 candidate, 992 retained, master 452 untouched.
 
 ![A4/B1 · 998](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/JUNTA_998_AB.jpg)

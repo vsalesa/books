@@ -1,5 +1,11 @@
 # Correa A · Última versión de estudio
 
+**16 dic., 06:00 Madrid · A1/A4 en 999.** Se combinan sin repintar el arco A1 de 994 y la cara A4 de 998. No se reabre el largo ni el ancho general. A1 y A4 parciales, A2/A3/A5 abiertas, máster 452 intacto.
+
+![A/B · 999](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/SELECCION_999_AB.jpg)
+
+[Ocho correcciones parciales reunidas 999](../conjunto/continuidad-curvas/revision/REVISION_999.md)
+
 **16 dic., 05:30 Madrid · (corrección) A4 en 998.** Una sola cara sustituye el doble ribete de la 997; aún queda desvío arriba. A4 queda parcial, 998 candidata, 992 retenida, máster 452 intacto.
 
 ![A4/B1 · 998](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/JUNTA_998_AB.jpg)
