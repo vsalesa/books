@@ -1,5 +1,10 @@
 # Strap A · Latest study version
 
+**[Ten face corrections together 1002](../conjunto/continuidad-curvas/revision/REVISION_1002.md).** Ten distinct changes in one output, 1,101 pixels from 999, no overlap. D5 reduces the shallow blur without moving its core; A5 separates the tab more clearly. C2 is too dark and C3 still lacks a continuous face. 1002 rejected; 999 previous candidate, 992 retained, 982 base, master 452 untouched. 49 comparisons.
+
+[![1002 A1 / A3 / A4 / A5](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CARAS_1002_RECORTES.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CARAS_1002_RECORTES.jpg)
+
+
 **[1001](../conjunto/continuidad-curvas/revision/REVISION_1001.md).** A1/A3/A4/A5 are tested as part of the ten-change batch. Local readings improve, but there is a new shoulder, a bulge at the turn and a soft tab. Do not adopt 1001; 999 remains the previous candidate and master 452 is untouched.
 
 

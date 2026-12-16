@@ -33,7 +33,9 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** Dec 16, 10:00 Madrid · Ten corrections together 1001 · 48 comparisons since plate 953.
+**Latest comparison for the SVG:** Dec 16, 15:30 Madrid · Ten face corrections together 1002 · 49 comparisons since plate 953.
+
+**[Ten face corrections together 1002](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1002.md).** Ten distinct changes in one output, 1,101 pixels from 999, no overlap. D5 reduces the shallow blur without moving its core; A5 separates the tab more clearly. C2 is too dark and C3 still lacks a continuous face. 1002 rejected; 999 previous candidate, 992 retained, 982 base, master 452 untouched. 49 comparisons.
 
 [Ten corrections together 1001](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1001.md) · Ten distinct changes in one output, 2,387 pixels from 999, no overlap. Of 26 comparable readings, 25 move closer and one stays put; the full foot shows kinks again at A1/A4, B4 and C4. Do not adopt 1001. 999 previous candidate, 992 retained, 982 base, master 452 untouched. 48 comparisons.
 

@@ -1,5 +1,8 @@
 # Perfiles de las correas · 18 correcciones pendientes
 
+**[Diez correcciones de cara juntas 1002](../continuidad-curvas/revision/REVISION_1002.md).** Diez cambios distintos en una sola salida, 1.101 píxeles desde 999, sin solapes. D5 reduce el difuminado superficial sin mover el núcleo; A5 separa mejor la pestaña. C2 oscurece demasiado y C3 no recupera la cara continua. 1002 descartada; 999 candidata anterior, 992 retenida, 982 base, máster 452 intacto. 49 cotejos.
+
+
 **[Frente continuo de C3 · 12:30 Madrid](../continuidad-curvas/revision/CARAS_POR_ORDEN_999.md#frente-c3).** Sin repintar. En las mismas 13 filas, la cara anterior contrasta a ambos lados en 13 del original, una de 999 y ninguna de 1001; con tolerancia lateral de ±2 px, 1001 recupera cinco, pero no una cara continua. C3 se añade como reconstrucción de cara visible, separada del retorno. Dos propuestas preparadas (A5 y C3); mínimo diez. 1001 descartada, 992 retenida, máster intacto; 48 cotejos.
 
 

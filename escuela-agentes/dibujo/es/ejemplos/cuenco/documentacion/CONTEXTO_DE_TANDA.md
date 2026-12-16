@@ -1,5 +1,8 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**[Diez correcciones de cara juntas 1002](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1002.md).** Diez cambios distintos en una sola salida, 1.101 píxeles desde 999, sin solapes. D5 reduce el difuminado superficial sin mover el núcleo; A5 separa mejor la pestaña. C2 oscurece demasiado y C3 no recupera la cara continua. 1002 descartada; 999 candidata anterior, 992 retenida, 982 base, máster 452 intacto. 49 cotejos.
+
+
 **[Caras interior y exterior de C1/C2 · 15:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_996.md#caras-c1-c2).** Sin repintar. C1 tiene una transición demasiado abrupta hacia el tobillo; en el descenso de C2 desaparece el giro oscuro del cuero. Dos correcciones independientes, sin desplazar los dos cantos ni estrechar la correa. Nueve propuestas preparadas (A3, A4, A5, B1, C1, C2, C3, D4, D5); mínimo diez. 1001 descartada y máster intacto; 48 cotejos.
 
 

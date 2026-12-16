@@ -1,5 +1,10 @@
 # Current drawing comparison
 
+**[Ten face corrections together 1002](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1002.md).** Ten distinct changes in one output, 1,101 pixels from 999, no overlap. D5 reduces the shallow blur without moving its core; A5 separates the tab more clearly. C2 is too dark and C3 still lacks a continuous face. 1002 rejected; 999 previous candidate, 992 retained, 982 base, master 452 untouched. 49 comparisons.
+
+[![1002](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CARAS_1002_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CARAS_1002_PIE.jpg) · [Crops](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CARAS_1002_RECORTES.jpg)
+
+
 **[Inner and outer faces at C1/C2 · 15:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_996.md#caras-c1-c2).** No repaint. C1 has an overly abrupt transition into the ankle; the dark leather turn is missing on the descending part of C2. Two independent corrections, without shifting both edges or narrowing the strap. Nine proposals prepared (A3, A4, A5, B1, C1, C2, C3, D4, D5); ten required. 1001 rejected, master untouched; 48 comparisons.
 
 
@@ -32,7 +37,7 @@
 
 **[Ten corrections together 1001](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1001.md).** Ten distinct changes in one output, 2,387 pixels from 999, no overlap. Of 26 comparable readings, 25 move closer and one stays put; the full foot shows kinks again at A1/A4, B4 and C4. Do not adopt 1001. 999 previous candidate, 992 retained, 982 base, master 452 untouched. 48 comparisons.
 
-[![1001](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PERFILES_1001_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PERFILES_1001_PIE.jpg) · [Crops](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PERFILES_1001_RECORTES.jpg)
+[1001](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1002.md)
 
 
 **[Separating visible branches · 09:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/RAMAS_VISIBLES_999.md).** All 18 markers reviewed; 66 probes in six zones, 29 pairs. Three bounded proposals added (A1, B4, C3): eight accumulated, none executed here. No new drawing below ten changes. 1000 rejected, 999 candidate, 992 retained, 982 base, master 452 untouched; 47 comparisons.

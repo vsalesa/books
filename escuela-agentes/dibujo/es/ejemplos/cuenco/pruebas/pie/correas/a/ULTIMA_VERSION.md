@@ -1,5 +1,10 @@
 # Correa A · Última versión de estudio
 
+**[Diez correcciones de cara juntas 1002](../conjunto/continuidad-curvas/revision/REVISION_1002.md).** Diez cambios distintos en una sola salida, 1.101 píxeles desde 999, sin solapes. D5 reduce el difuminado superficial sin mover el núcleo; A5 separa mejor la pestaña. C2 oscurece demasiado y C3 no recupera la cara continua. 1002 descartada; 999 candidata anterior, 992 retenida, 982 base, máster 452 intacto. 49 cotejos.
+
+[![1002 A1 / A3 / A4 / A5](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CARAS_1002_RECORTES.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CARAS_1002_RECORTES.jpg)
+
+
 **[1001](../conjunto/continuidad-curvas/revision/REVISION_1001.md).** A1/A3/A4/A5 se ensayan dentro del lote de diez cambios. Ganan lecturas locales, pero hay un hombro nuevo, una panza en el giro y una pestaña aún blanda. No adoptar 1001; 999 sigue como candidata anterior y máster 452 intacto.
 
 

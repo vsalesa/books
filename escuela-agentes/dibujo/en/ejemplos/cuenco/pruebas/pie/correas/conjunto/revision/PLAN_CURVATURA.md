@@ -1,5 +1,8 @@
 # Strap outlines · 18 pending corrections
 
+**[Ten face corrections together 1002](../continuidad-curvas/revision/REVISION_1002.md).** Ten distinct changes in one output, 1,101 pixels from 999, no overlap. D5 reduces the shallow blur without moving its core; A5 separates the tab more clearly. C2 is too dark and C3 still lacks a continuous face. 1002 rejected; 999 previous candidate, 992 retained, 982 base, master 452 untouched. 49 comparisons.
+
+
 **[Continuous C3 front face · 12:30 Madrid](../continuidad-curvas/revision/CARAS_POR_ORDEN_999.md#c3-front).** No repaint. On the same 13 rows, the front face contrasts with both sides on 13 in the reference, one in 999, and none in 1001. With ±2 px lateral tolerance, 1001 recovers five but still lacks a continuous face. Add C3 as a visible-face reconstruction separate from the return. Two prepared proposals (A5 and C3); ten required. 1001 rejected, 992 retained, master untouched; 48 comparisons.
 
 

@@ -1,5 +1,8 @@
 # Bowl · What goes into the session context
 
+**[Ten face corrections together 1002](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1002.md).** Ten distinct changes in one output, 1,101 pixels from 999, no overlap. D5 reduces the shallow blur without moving its core; A5 separates the tab more clearly. C2 is too dark and C3 still lacks a continuous face. 1002 rejected; 999 previous candidate, 992 retained, 982 base, master 452 untouched. 49 comparisons.
+
+
 **[Inner and outer faces at C1/C2 · 15:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_996.md#caras-c1-c2).** No repaint. C1 has an overly abrupt transition into the ankle; the dark leather turn is missing on the descending part of C2. Two independent corrections, without shifting both edges or narrowing the strap. Nine proposals prepared (A3, A4, A5, B1, C1, C2, C3, D4, D5); ten required. 1001 rejected, master untouched; 48 comparisons.
 
 

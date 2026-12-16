@@ -1,0 +1,19 @@
+id,included,reason,bound_x0,bound_y0,bound_x1_exclusive,bound_y1_exclusive,support_pixels
+A1,yes,"Short arc over toes: recover the broad dark leather wall above the existing lip, not a displacement.",919,297,952,340,256
+A2,no,The bands cross the unresolved bright wedge; materials not separated.,,,,,0
+A3,yes,Recover leather-side midtone next to the big toe without shifting its boundary.,1047,329,1076,356,157
+A4,yes,Integrate the excessive dark groove into leather; keep the receiving skin.,1107,352,1125,371,56
+A5,yes,Connect the leather tab from its body to just above the footbed.,1056,379,1078,400,159
+B1,yes,"Connect the visible contact band after A, protect the beginning and the B3 transition.",1120,304,1137,323,44
+B2,no,Retain the measured central arc and width as controls.,,,,,0
+B3,no,Short homologous run; avoid touching the B1 control.,,,,,0
+B4,no,"Unmatched terminal contact, and the shifted trim failed turn checks.",,,,,0
+C1,yes,Recover the ankle-side penumbra above C without shifting or widening the strap.,1140,175,1172,199,134
+C2,yes,"Rebuild the inner leather turn before the knot, protect both the skin and upper edge.",1197,217,1219,239,99
+C3,yes,"Rebuild the visible front face, reserve the rear return and the hidden part.",1225,223,1243,243,87
+C4,no,Turn constraints failed on held-out stations; retain visible return.,,,,,0
+D1,no,Keep partial comparison only; the separation from the hanging end is not anchored.,,,,,0
+D2,no,The lower arc is a control; no new homologous upper join.,,,,,0
+D3,no,Partial previous result only; skin fold and leather not separated.,,,,,0
+D4,yes,Continue the intermediate footbed face without adding a bright rim.,1254,324,1268,340,55
+D5,yes,Retract only the outer shallow shoulder of the Achilles shadow.,1257,262,1270,273,54

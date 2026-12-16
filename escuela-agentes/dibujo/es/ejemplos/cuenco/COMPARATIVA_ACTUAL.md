@@ -1,5 +1,10 @@
 # Comparativa actual del dibujo
 
+**[Diez correcciones de cara juntas 1002](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1002.md).** Diez cambios distintos en una sola salida, 1.101 píxeles desde 999, sin solapes. D5 reduce el difuminado superficial sin mover el núcleo; A5 separa mejor la pestaña. C2 oscurece demasiado y C3 no recupera la cara continua. 1002 descartada; 999 candidata anterior, 992 retenida, 982 base, máster 452 intacto. 49 cotejos.
+
+[![1002](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CARAS_1002_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CARAS_1002_PIE.jpg) · [Recortes](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CARAS_1002_RECORTES.jpg)
+
+
 **[Caras interior y exterior de C1/C2 · 15:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_996.md#caras-c1-c2).** Sin repintar. C1 tiene una transición demasiado abrupta hacia el tobillo; en el descenso de C2 desaparece el giro oscuro del cuero. Dos correcciones independientes, sin desplazar los dos cantos ni estrechar la correa. Nueve propuestas preparadas (A3, A4, A5, B1, C1, C2, C3, D4, D5); mínimo diez. 1001 descartada y máster intacto; 48 cotejos.
 
 
@@ -32,7 +37,7 @@
 
 **[Diez correcciones juntas 1001](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1001.md).** Diez cambios distintos en una sola salida, 2.387 píxeles desde 999, sin solapes. De 26 lecturas comparables, 25 se acercan y una queda igual; en el pie entero vuelven quiebros en A1/A4, B4 y C4. No adoptar 1001. 999 candidata anterior, 992 retenida, 982 base, máster 452 intacto. 48 cotejos.
 
-[![1001](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PERFILES_1001_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PERFILES_1001_PIE.jpg) · [Recortes](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PERFILES_1001_RECORTES.jpg)
+[1001](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1002.md)
 
 
 **[Separación de ramas visibles · 09:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/RAMAS_VISIBLES_999.md).** Revisados los 18 puntos; 66 sondas en seis zonas, 29 pares. Se añaden tres propuestas acotadas (A1, B4, C3): ocho acumuladas, aún no ejecutadas. Sin nuevo dibujo por debajo de diez cambios. 1000 descartada, 999 candidata, 992 retenida, 982 base, máster 452 intacto; 47 cotejos.
