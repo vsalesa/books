@@ -1,5 +1,8 @@
 # Bowl · What goes into the session context
 
+**[Fixed-endpoint joins · 11:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/EMPALMES_CLAVADOS_999.md).** No repaint. Six spans checked: three have gaps, and the other three improve in simulated position but worsen in angle. Matching the mask endpoints is not enough. None qualifies for the next batch on this recipe. 1001 rejected, 999 previous candidate, 992 retained, 982 base, master 452 untouched; 48 comparisons. Next: constrain turns throughout the fit, not just smooth the ends. Where the plane changes or a gap remains, reconstruct the visible face using its own anchors instead of pushing peaks, beginning with A5/C3. Assemble ten distinct edits before drawing; do not repeat this fit.
+
+
 **[Profile continuity check · 10:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/TANGENTES_1001.md).** No repaint. 185 sections yield 156 peak trios and 68 comparable turns. C4 adds up to 31.4° of turn error and B4 up to 15.2° despite better positions. 1001 remains rejected; 999 previous candidate, 992 retained, 982 base, master 452 untouched; 48 comparisons. Next: prepare transitions that match position and tangent to intact segments on both sides of C4 and B4. Do not push the center and leave the rectangular mask to handle the end. Do not smooth the original or close detection gaps; D1/D3 are partial controls. Keep the minimum of ten distinct changes before the next render.
 
 

@@ -1,5 +1,8 @@
 # Current drawing comparison
 
+**[Fixed-endpoint joins · 11:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/EMPALMES_CLAVADOS_999.md).** No repaint. Six spans checked: three have gaps, and the other three improve in simulated position but worsen in angle. Matching the mask endpoints is not enough. None qualifies for the next batch on this recipe. 1001 rejected, 999 previous candidate, 992 retained, 982 base, master 452 untouched; 48 comparisons.
+
+
 **[Profile continuity check · 10:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/TANGENTES_1001.md).** No repaint. 185 sections yield 156 peak trios and 68 comparable turns. C4 adds up to 31.4° of turn error and B4 up to 15.2° despite better positions. 1001 remains rejected; 999 previous candidate, 992 retained, 982 base, master 452 untouched; 48 comparisons.
 
 

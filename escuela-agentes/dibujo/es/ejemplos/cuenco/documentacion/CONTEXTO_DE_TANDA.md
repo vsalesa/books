@@ -1,5 +1,8 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**[Empalmes con extremos fijos · 11:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/EMPALMES_CLAVADOS_999.md).** Sin repintar. Seis tramos examinados: tres tienen huecos y los otros tres mejoran en posición simulada pero empeoran en ángulo. Igualar los extremos de la máscara no basta. Ninguno entra en la próxima tanda con esta receta. 1001 descartada, 999 candidata previa, 992 retenida, 982 base, máster 452 intacto; 48 cotejos. Siguiente: limitar también los giros interiores al ajustar, no suavizar sólo los extremos. Cuando cambie el plano o haya un hueco, reconstruir la cara visible con sus anclas propias en lugar de empujar picos, empezando por A5/C3. Reunir diez cambios distintos antes de dibujar; no repetir este ajuste.
+
+
 **[Control de continuidad del perfil · 10:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/TANGENTES_1001.md).** Sin repintar. En 185 cortes se obtienen 156 tríos de picos y 68 giros comparables. C4 añade hasta 31,4° de error de giro y B4 hasta 15,2° pese a mejorar posiciones. 1001 sigue descartada; 999 candidata previa, 992 retenida, 982 base, máster 452 intacto; 48 cotejos. Siguiente: preparar transiciones que empaten posición y tangente con el tramo intacto a ambos lados de C4 y B4. Evitar empujar el centro y dejar que la máscara rectangular resuelva el final. No suavizar el original ni cerrar huecos con el detector; D1/D3 son controles parciales. Mantener el mínimo de diez cambios distintos antes del próximo render.
 
 
