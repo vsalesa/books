@@ -1,5 +1,8 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**[Separación de ramas visibles · 09:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/RAMAS_VISIBLES_999.md).** Revisados los 18 puntos; 66 sondas en seis zonas, 29 pares. Se añaden tres propuestas acotadas (A1, B4, C3): ocho acumuladas, aún no ejecutadas. Sin nuevo dibujo por debajo de diez cambios. 1000 descartada, 999 candidata, 992 retenida, 982 base, máster 452 intacto; 47 cotejos. Siguiente: conservar las ocho propuestas y preparar las máscaras independientes antes del render. Priorizar el empalme A4 con el plano receptor y el extremo A5 de tres piezas para ampliar la tanda; si se pisan, conciliar geometría sin promocionarlas por separado. D4 no requiere un desplazamiento global; no repetir los ensayos de valor.
+
+
 **[Normales curvas en siete tramos · 09:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/CONTINUIDAD_NORMALES_999.md).** Revisados los 18 puntos, 124 cortes orientados en siete tramos. B3 añade una quinta propuesta local al plan; D4 parecía continuo pero sigue dos superficies distintas. No se repinta con cinco propuestas: mínimo diez cambios distintos juntos. 1000 descartada, 999 candidata, 992 retenida, 982 base, máster 452 intacto; 47 cotejos. Siguiente: conservar las cuatro ventanas anteriores más el tramo corto B3; validar máscaras antes de pintar. En C3, resolver el orden de las ramas con original limpio; en D4, separar la cara de plantilla de la silueta de la suela en vez de trasladar el canto. Mantener el requisito de al menos diez cambios no repetidos y compatibles.
 
 

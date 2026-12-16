@@ -1,5 +1,8 @@
 # Bowl · What goes into the session context
 
+**[Separating visible branches · 09:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/RAMAS_VISIBLES_999.md).** All 18 markers reviewed; 66 probes in six zones, 29 pairs. Three bounded proposals added (A1, B4, C3): eight accumulated, none executed here. No new drawing below ten changes. 1000 rejected, 999 candidate, 992 retained, 982 base, master 452 untouched; 47 comparisons. Next: retain the eight proposals and prepare separate masks before rendering. Prioritize the A4 junction with its receiver and the three-piece A5 tip to expand the batch; if they overlap, reconcile geometry without promoting them separately. D4 does not need a global shift; do not repeat value tests.
+
+
 **[Curved normals across seven sections · 09:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/CONTINUIDAD_NORMALES_999.md).** All 18 markers reviewed, with 124 oriented sections across seven spans. B3 adds a fifth local proposal; D4 looks continuous but follows different surfaces. No repaint with five proposals: the minimum is ten distinct changes together. 1000 rejected, 999 candidate, 992 retained, 982 base, master 452 untouched; 47 comparisons. Next: retain the four prior windows plus short B3; validate masks before painting. At C3 establish branch order on the clean original; at D4 separate the footbed face from the sole silhouette instead of moving the rim. Keep the minimum of ten distinct, compatible edits.
 
 

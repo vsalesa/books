@@ -1,5 +1,8 @@
 # Perfiles de las correas · 18 correcciones pendientes
 
+**[Separación de ramas visibles · 09:30 Madrid](../continuidad-curvas/revision/RAMAS_VISIBLES_999.md).** Revisados los 18 puntos; 66 sondas en seis zonas, 29 pares. Se añaden tres propuestas acotadas (A1, B4, C3): ocho acumuladas, aún no ejecutadas. Sin nuevo dibujo por debajo de diez cambios. 1000 descartada, 999 candidata, 992 retenida, 982 base, máster 452 intacto; 47 cotejos.
+
+
 **[Normales curvas en siete tramos · 09:00 Madrid](../continuidad-curvas/revision/CONTINUIDAD_NORMALES_999.md).** Revisados los 18 puntos, 124 cortes orientados en siete tramos. B3 añade una quinta propuesta local al plan; D4 parecía continuo pero sigue dos superficies distintas. No se repinta con cinco propuestas: mínimo diez cambios distintos juntos. 1000 descartada, 999 candidata, 992 retenida, 982 base, máster 452 intacto; 47 cotejos.
 
 

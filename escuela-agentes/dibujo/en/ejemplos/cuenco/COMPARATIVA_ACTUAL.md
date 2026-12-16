@@ -1,5 +1,8 @@
 # Current drawing comparison
 
+**[Separating visible branches · 09:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/RAMAS_VISIBLES_999.md).** All 18 markers reviewed; 66 probes in six zones, 29 pairs. Three bounded proposals added (A1, B4, C3): eight accumulated, none executed here. No new drawing below ten changes. 1000 rejected, 999 candidate, 992 retained, 982 base, master 452 untouched; 47 comparisons.
+
+
 **[Curved normals across seven sections · 09:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/CONTINUIDAD_NORMALES_999.md).** All 18 markers reviewed, with 124 oriented sections across seven spans. B3 adds a fifth local proposal; D4 looks continuous but follows different surfaces. No repaint with five proposals: the minimum is ten distinct changes together. 1000 rejected, 999 candidate, 992 retained, 982 base, master 452 untouched; 47 comparisons.
 
 
