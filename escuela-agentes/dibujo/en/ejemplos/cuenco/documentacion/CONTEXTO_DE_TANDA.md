@@ -1,5 +1,8 @@
 # Bowl · What goes into the session context
 
+**[A5 and C3 face ordering · 11:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/CARAS_POR_ORDEN_999.md).** No repaint. At A5, 1001 restores the tab’s tonal order in three lanes, but only the middle separates cleanly. At C3 the upper front is still darker than the return; the transplant fails to restore the turn. Prepare A5 as a continuous face; C3 needs two visible boundaries. 1001 rejected, 999 previous candidate, 992 retained, 982 base, master 452 untouched; 48 comparisons. Next: A5 is a proposal for the next batch, not a render. Use the three-lane test to check the rebuilt face without copying reference pixels. C3 needs two clearly visible boundaries of the front run without interpolating under the knot. Keep the minimum of ten distinct edits together.
+
+
 **[Fixed-endpoint joins · 11:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/EMPALMES_CLAVADOS_999.md).** No repaint. Six spans checked: three have gaps, and the other three improve in simulated position but worsen in angle. Matching the mask endpoints is not enough. None qualifies for the next batch on this recipe. 1001 rejected, 999 previous candidate, 992 retained, 982 base, master 452 untouched; 48 comparisons. Next: constrain turns throughout the fit, not just smooth the ends. Where the plane changes or a gap remains, reconstruct the visible face using its own anchors instead of pushing peaks, beginning with A5/C3. Assemble ten distinct edits before drawing; do not repeat this fit.
 
 

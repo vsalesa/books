@@ -1,5 +1,8 @@
 # Strap outlines · 18 pending corrections
 
+**[A5 and C3 face ordering · 11:30 Madrid](../continuidad-curvas/revision/CARAS_POR_ORDEN_999.md).** No repaint. At A5, 1001 restores the tab’s tonal order in three lanes, but only the middle separates cleanly. At C3 the upper front is still darker than the return; the transplant fails to restore the turn. Prepare A5 as a continuous face; C3 needs two visible boundaries. 1001 rejected, 999 previous candidate, 992 retained, 982 base, master 452 untouched; 48 comparisons.
+
+
 **[Fixed-endpoint joins · 11:00 Madrid](../continuidad-curvas/revision/EMPALMES_CLAVADOS_999.md).** No repaint. Six spans checked: three have gaps, and the other three improve in simulated position but worsen in angle. Matching the mask endpoints is not enough. None qualifies for the next batch on this recipe. 1001 rejected, 999 previous candidate, 992 retained, 982 base, master 452 untouched; 48 comparisons.
 
 

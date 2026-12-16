@@ -1,5 +1,8 @@
 # Perfiles de las correas · 18 correcciones pendientes
 
+**[Orden de las caras A5 y C3 · 11:30 Madrid](../continuidad-curvas/revision/CARAS_POR_ORDEN_999.md).** Sin repintar. En A5, la 1001 recupera el orden claro/oscuro de la pestaña en tres carriles, pero sólo el central queda bien separado. En C3, el frente superior sigue más oscuro que el retorno; el trasplante no resuelve la vuelta. Se prepara A5 como cara continua; C3 queda condicionado a dos límites visibles. 1001 descartada, 999 candidata previa, 992 retenida, 982 base, máster 452 intacto; 48 cotejos.
+
+
 **[Empalmes con extremos fijos · 11:00 Madrid](../continuidad-curvas/revision/EMPALMES_CLAVADOS_999.md).** Sin repintar. Seis tramos examinados: tres tienen huecos y los otros tres mejoran en posición simulada pero empeoran en ángulo. Igualar los extremos de la máscara no basta. Ninguno entra en la próxima tanda con esta receta. 1001 descartada, 999 candidata previa, 992 retenida, 982 base, máster 452 intacto; 48 cotejos.
 
 

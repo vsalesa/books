@@ -1,5 +1,8 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**[Orden de las caras A5 y C3 · 11:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/CARAS_POR_ORDEN_999.md).** Sin repintar. En A5, la 1001 recupera el orden claro/oscuro de la pestaña en tres carriles, pero sólo el central queda bien separado. En C3, el frente superior sigue más oscuro que el retorno; el trasplante no resuelve la vuelta. Se prepara A5 como cara continua; C3 queda condicionado a dos límites visibles. 1001 descartada, 999 candidata previa, 992 retenida, 982 base, máster 452 intacto; 48 cotejos. Siguiente: A5 es una propuesta para la próxima tanda, no un render. Usar la pauta de tres carriles para evaluar la cara reconstruida sin copiar píxeles del original. C3 requiere dos bordes claramente visibles del tramo frontal sin interpolar debajo del nudo. Mantener el requisito de al menos diez cambios distintos juntos.
+
+
 **[Empalmes con extremos fijos · 11:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/EMPALMES_CLAVADOS_999.md).** Sin repintar. Seis tramos examinados: tres tienen huecos y los otros tres mejoran en posición simulada pero empeoran en ángulo. Igualar los extremos de la máscara no basta. Ninguno entra en la próxima tanda con esta receta. 1001 descartada, 999 candidata previa, 992 retenida, 982 base, máster 452 intacto; 48 cotejos. Siguiente: limitar también los giros interiores al ajustar, no suavizar sólo los extremos. Cuando cambie el plano o haya un hueco, reconstruir la cara visible con sus anclas propias en lugar de empujar picos, empezando por A5/C3. Reunir diez cambios distintos antes de dibujar; no repetir este ajuste.
 
 
