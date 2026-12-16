@@ -1,5 +1,8 @@
 # Current drawing comparison
 
+**[A1–D5 profile screen · 07:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/ANCLAS_CURVATURA_999.md).** 252 sections, 123 same-sign peak pairs. A3 has a local displacement beside the toe; C4 changes sign along the turn. The middle B2/C2 runs are protected. No new drawing: rejected 1000 remains displayed; 999 candidate, 992 retained, 982 base, master 452 untouched. 47 comparisons.
+
+
 **Two separate receiver faces 1000.** All 18 markers reviewed. B4 and D4 were tested together as receiver faces with their own turns, not as lines. 732 pixels from 999, with no change to leather position, length or D5. Neither restores two stable transitions nor improves contact in the whole foot. Do not adopt 1000. 999 previous candidate, 992 retained, 982 base, master 452 untouched. 47 comparisons since plate 953.
 
 [![1000](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/APOYOS_1000_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/APOYOS_1000_PIE.jpg)

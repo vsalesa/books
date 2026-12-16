@@ -1,5 +1,8 @@
 # Perfiles de las correas · 18 correcciones pendientes
 
+**[Barrido de perfiles A1–D5 · 07:30 Madrid](../continuidad-curvas/revision/ANCLAS_CURVATURA_999.md).** 252 cortes, 123 parejas de picos del mismo signo. A3 concentra un desplazamiento local cerca del dedo; C4 cambia de signo siguiendo la vuelta. Los tramos centrales B2/C2 se protegen. Sin dibujo nuevo: sigue visible la 1000 descartada; 999 candidata, 992 retenida, 982 base, máster 452 intacto. 47 cotejos.
+
+
 **1000.** Repasados los 18 puntos. B4 y D4 se ensayaron juntos como caras receptoras con giro propio, no como rayas. 732 píxeles desde 999, sin mover el cuero, cambiar los largos ni tocar D5. Ninguno recupera dos transiciones estables ni mejora el apoyo en el pie entero. No adoptar 1000. 999 candidata anterior, 992 retenida, 982 base, máster 452 intacto. 47 cotejos desde la lámina 953.
 
 [Registro de los 18 puntos](../continuidad-curvas/revision/REVISION_1000.md)
