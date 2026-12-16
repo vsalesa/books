@@ -1,5 +1,8 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**[Normales curvas en siete tramos · 09:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/CONTINUIDAD_NORMALES_999.md).** Revisados los 18 puntos, 124 cortes orientados en siete tramos. B3 añade una quinta propuesta local al plan; D4 parecía continuo pero sigue dos superficies distintas. No se repinta con cinco propuestas: mínimo diez cambios distintos juntos. 1000 descartada, 999 candidata, 992 retenida, 982 base, máster 452 intacto; 47 cotejos. Siguiente: conservar las cuatro ventanas anteriores más el tramo corto B3; validar máscaras antes de pintar. En C3, resolver el orden de las ramas con original limpio; en D4, separar la cara de plantilla de la silueta de la suela en vez de trasladar el canto. Mantener el requisito de al menos diez cambios no repetidos y compatibles.
+
+
 **[Preparación de una sola tanda · 08:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/PREPARACION_LOTE_PERFILES.md).** Revisados los 18 puntos. A3, C4, D1 y D3 tienen ventanas separadas y apoyos tonales a ambos lados. Son cuatro propuestas delimitadas, no cuatro correcciones ejecutadas. El mínimo obligatorio son diez cambios distintos en una sola salida; no se genera otro dibujo. 1000 sigue descartada, 999 candidata, 992 retenida, 982 base, máster 452 intacto; 47 cotejos. Siguiente: conservar estas cuatro ventanas, comprobar sus máscaras y ampliar la tanda con límites visibles independientes. Prioridad: bifurcación de C3, puente de B3 (x1140–1158), y cruce de A5; no volver a tomar picos de B4/D4 como fronteras del cuero. Aplicar juntos sólo cuando haya al menos diez cambios no repetidos y compatibles.
 
 

@@ -1,5 +1,8 @@
 # Current drawing comparison
 
+**[Curved normals across seven sections · 09:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/CONTINUIDAD_NORMALES_999.md).** All 18 markers reviewed, with 124 oriented sections across seven spans. B3 adds a fifth local proposal; D4 looks continuous but follows different surfaces. No repaint with five proposals: the minimum is ten distinct changes together. 1000 rejected, 999 candidate, 992 retained, 982 base, master 452 untouched; 47 comparisons.
+
+
 **[Preparing one batch · 08:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/PREPARACION_LOTE_PERFILES.md).** All 18 markers reviewed. A3, C4, D1 and D3 have separate windows and tonal support on both sides. These are four bounded proposals, not four completed corrections. The required minimum is ten distinct changes in one output; no new drawing. 1000 remains rejected, 999 candidate, 992 retained, 982 base, master 452 untouched; 47 comparisons.
 
 

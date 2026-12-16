@@ -1,5 +1,8 @@
 # Perfiles de las correas · 18 correcciones pendientes
 
+**[Normales curvas en siete tramos · 09:00 Madrid](../continuidad-curvas/revision/CONTINUIDAD_NORMALES_999.md).** Revisados los 18 puntos, 124 cortes orientados en siete tramos. B3 añade una quinta propuesta local al plan; D4 parecía continuo pero sigue dos superficies distintas. No se repinta con cinco propuestas: mínimo diez cambios distintos juntos. 1000 descartada, 999 candidata, 992 retenida, 982 base, máster 452 intacto; 47 cotejos.
+
+
 **[Preparación de una sola tanda · 08:30 Madrid](../continuidad-curvas/revision/PREPARACION_LOTE_PERFILES.md).** Revisados los 18 puntos. A3, C4, D1 y D3 tienen ventanas separadas y apoyos tonales a ambos lados. Son cuatro propuestas delimitadas, no cuatro correcciones ejecutadas. El mínimo obligatorio son diez cambios distintos en una sola salida; no se genera otro dibujo. 1000 sigue descartada, 999 candidata, 992 retenida, 982 base, máster 452 intacto; 47 cotejos.
 
 

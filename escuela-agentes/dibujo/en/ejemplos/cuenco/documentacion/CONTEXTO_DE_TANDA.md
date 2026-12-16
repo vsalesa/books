@@ -1,5 +1,8 @@
 # Bowl · What goes into the session context
 
+**[Curved normals across seven sections · 09:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/CONTINUIDAD_NORMALES_999.md).** All 18 markers reviewed, with 124 oriented sections across seven spans. B3 adds a fifth local proposal; D4 looks continuous but follows different surfaces. No repaint with five proposals: the minimum is ten distinct changes together. 1000 rejected, 999 candidate, 992 retained, 982 base, master 452 untouched; 47 comparisons. Next: retain the four prior windows plus short B3; validate masks before painting. At C3 establish branch order on the clean original; at D4 separate the footbed face from the sole silhouette instead of moving the rim. Keep the minimum of ten distinct, compatible edits.
+
+
 **[Preparing one batch · 08:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/PREPARACION_LOTE_PERFILES.md).** All 18 markers reviewed. A3, C4, D1 and D3 have separate windows and tonal support on both sides. These are four bounded proposals, not four completed corrections. The required minimum is ten distinct changes in one output; no new drawing. 1000 remains rejected, 999 candidate, 992 retained, 982 base, master 452 untouched; 47 comparisons. Next: retain these four windows, check their masks, and expand the batch with independent visible boundaries. Priority: the C3 branch, B3 bridge (x1140–1158), and A5 junction; do not treat B4/D4 peaks as leather boundaries again. Apply together only once there are at least ten distinct, compatible changes.
 
 
