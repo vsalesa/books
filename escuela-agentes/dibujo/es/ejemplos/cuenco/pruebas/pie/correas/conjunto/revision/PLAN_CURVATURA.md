@@ -1,5 +1,7 @@
 # Perfiles de las correas · 18 correcciones pendientes
 
+[Masas sin sombreado en cinco encuentros](../encajes-visibles/revision/MASAS_VISIBLES_992.md)
+
 **Seguimiento 993:** Se revisaron los 18 puntos antes de intervenir. Una salida con tres correcciones de gradiente relativo A3/B4/D4 (737 píxeles frente a 992). Mejoran lecturas locales, pero no se aprecia un mejor encaje en el pie entero. No adoptar 993. Se conservan 992 como selección de estudios, 982 como base general y máster 452 intacto. D5 y los largos no se tocaron.
 
 [Repaso completo A1–D5 y resultados](../encajes-visibles/revision/REVISION_993.md)
