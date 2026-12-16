@@ -1,5 +1,9 @@
 # Correa A · Última versión de estudio
 
+**[Diez formas juntas 1003](../conjunto/continuidad-curvas/revision/REVISION_1003.md).** Una salida, diez correcciones y 1.840 píxeles desde 999, sin solapes. C3 recupera dos flancos en 10/13 cortes y A5 separa mejor la pestaña. A2 queda despegada, A3 dobla el canto y C4 deja un escalón. 1003 descartada, 992 retenida, máster intacto. 1 cotejo desde la 1002 mostrada a las 19:45 (50 desde la lámina 953).
+
+[![1003](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/FORMAS_1003_RECORTES.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/FORMAS_1003_RECORTES.jpg)
+
 **[Diez correcciones de cara juntas 1002](../conjunto/continuidad-curvas/revision/REVISION_1002.md).** Diez cambios distintos en una sola salida, 1.101 píxeles desde 999, sin solapes. D5 reduce el difuminado superficial sin mover el núcleo; A5 separa mejor la pestaña. C2 oscurece demasiado y C3 no recupera la cara continua. 1002 descartada; 999 candidata anterior, 992 retenida, 982 base, máster 452 intacto. 49 cotejos.
 
 [![1002 A1 / A3 / A4 / A5](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CARAS_1002_RECORTES.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CARAS_1002_RECORTES.jpg)

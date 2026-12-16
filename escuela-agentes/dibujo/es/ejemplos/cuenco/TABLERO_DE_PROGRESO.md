@@ -33,7 +33,9 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 16 dic., 15:30 Madrid · Diez correcciones de cara juntas 1002 · 49 cotejos desde la lámina 953.
+**Último cotejo para el SVG:** 16 dic., 20:00 Madrid · Diez formas juntas 1003 · 1 cotejo desde la 1002 mostrada a las 19:45 (50 desde la lámina 953).
+
+**[Diez formas juntas 1003](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1003.md).** Una salida, diez correcciones y 1.840 píxeles desde 999, sin solapes. C3 recupera dos flancos en 10/13 cortes y A5 separa mejor la pestaña. A2 queda despegada, A3 dobla el canto y C4 deja un escalón. 1003 descartada, 992 retenida, máster intacto. 1 cotejo desde la 1002 mostrada a las 19:45 (50 desde la lámina 953).
 
 **[Diez correcciones de cara juntas 1002](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1002.md).** Diez cambios distintos en una sola salida, 1.101 píxeles desde 999, sin solapes. D5 reduce el difuminado superficial sin mover el núcleo; A5 separa mejor la pestaña. C2 oscurece demasiado y C3 no recupera la cara continua. 1002 descartada; 999 candidata anterior, 992 retenida, 982 base, máster 452 intacto. 49 cotejos.
 

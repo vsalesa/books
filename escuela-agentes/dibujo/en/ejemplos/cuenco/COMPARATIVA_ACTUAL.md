@@ -1,5 +1,9 @@
 # Current drawing comparison
 
+**[Ten shapes together 1003](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1003.md).** One output, ten corrections and 1,840 pixels from 999, with no overlap. C3 recovers both flanks in 10/13 sections and A5 separates the tab better. A2 detaches, A3 doubles the edge and C4 adds a step. 1003 rejected, 992 retained, master untouched. 1 comparison since 1002 was shown at 19:45 (50 since plate 953).
+
+[![1003](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/FORMAS_1003_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/FORMAS_1003_PIE.jpg) · [Crops](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/FORMAS_1003_RECORTES.jpg)
+
 **[A3 return and D4 seat · 19:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1002.md#retorno-a3-d4).** A3 and D4 defined without repeating tonal patches. Ten compatible corrections after checking all 18 map points. Plan ready for one execution on a copy, with no new drawing yet. 1002 rejected, 992 retained, master untouched; 49 comparisons.
 
 **[C4 return and D3 inner face · 19:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1002.md#vuelta-c4-d3).** Two distinct corrections are ready: C4 loses the bulge of the return; D3 retains the inner trough but its leather face does not recover volume. Eight proposals ready (A2, A5, B1, B4, C2, C3, C4, D3); minimum ten. D1 remains open. No new drawing. 1002 rejected, 992 retained, master untouched; 49 comparisons.

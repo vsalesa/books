@@ -1,0 +1,11 @@
+id,metric,unit,original,999,1003
+A2,dominant upper transition x1063/68/73,probes /27,26,0,12
+A3,trough x at y346,px,1067.0,1062.0,1066.0
+A5,footbed minus tab at x1068,Y,54.04,-13.51,41.57
+B1,rise y at x1125 sigma 1.15,px,318.0,316.0,318.0
+B4,min gradient after brighter seat,probes >=0 /36,36,0,21
+C2,rise y at x1209 sigma 1.15,px,235.0,233.0,239.0
+C3,both faces >=20 in y228..240,rows / 13,13,1,10
+C4,exterior edge at y216,px,1277.0,1269.0,1277.0
+D3,inner leather-side rise at y304,Y/px,16.45,4.42,7.13
+D4,rise at x1264,Y/px,15.24,4.28,11.38

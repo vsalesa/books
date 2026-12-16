@@ -1,5 +1,9 @@
 # Comparativa actual del dibujo
 
+**[Diez formas juntas 1003](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1003.md).** Una salida, diez correcciones y 1.840 píxeles desde 999, sin solapes. C3 recupera dos flancos en 10/13 cortes y A5 separa mejor la pestaña. A2 queda despegada, A3 dobla el canto y C4 deja un escalón. 1003 descartada, 992 retenida, máster intacto. 1 cotejo desde la 1002 mostrada a las 19:45 (50 desde la lámina 953).
+
+[![1003](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/FORMAS_1003_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/FORMAS_1003_PIE.jpg) · [Recortes](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/FORMAS_1003_RECORTES.jpg)
+
 **[Retorno de A3 y asiento D4 · 19:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1002.md#retorno-a3-d4).** Delimitadas A3 y D4 sin repetir los parches de tono. Diez correcciones compatibles tras recorrer los 18 puntos del mapa. Plan listo para una sola ejecución sobre copia, sin dibujo nuevo aún. 1002 descartada, 992 retenida, máster intacto; 49 cotejos.
 
 **[Vuelta de C4 y cara interior de D3 · 19:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1002.md#vuelta-c4-d3).** Preparadas dos correcciones distintas: C4 pierde la panza de la vuelta; D3 conserva el surco interior, pero su cara de cuero no recupera volumen. Ocho cambios preparados (A2, A5, B1, B4, C2, C3, C4, D3); mínimo diez. D1 sigue abierto. Sin dibujo nuevo. 1002 descartada, 992 retenida, máster intacto; 49 cotejos.

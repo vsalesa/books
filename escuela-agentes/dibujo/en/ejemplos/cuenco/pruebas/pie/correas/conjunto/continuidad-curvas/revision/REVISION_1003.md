@@ -1,0 +1,34 @@
+# Ten shapes together 1003
+
+**Dec 16, 20:00 Madrid.** One output, ten corrections and 1,840 pixels from 999, with no overlap. C3 recovers both flanks in 10/13 sections and A5 separates the tab better. A2 detaches, A3 doubles the edge and C4 adds a step. 1003 rejected, 992 retained, master untouched. 1 comparison since 1002 was shown at 19:45 (50 since plate 953).
+
+[![1003](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/FORMAS_1003_PIE.jpg)](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/FORMAS_1003_PIE.jpg)
+
+[Recortes / Crops](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/FORMAS_1003_RECORTES.jpg) · [Mapa de decisiones previo / Prior decision map](REVISION_1002.md#retorno-a3-d4)
+
+The shapes use continuous sections, pigments from the study palette and a separate mask for each point. The run verifies that the ten masks do not overlap and that the rest of the image is identical to 999. The reference is used only for measurement and comparison. Red denotes changed pixels versus 999, not improvements.
+
+- [ ] **A1** · Excluded: do not split the skin fold from the lower arch without better evidence.
+- [ ] (corrección) **A2** · The upper crest dominates in 12/27 probes (base 0, reference 26); a detached arc appears. Failed.
+- [ ] (corrección) **A3** · Trough at x1066 at y346 (base 1062, reference 1067); the whole foot still shows two edges. Failed.
+- [ ] **A4** · Excluded: do not repeat the tone patch; the turn and seat remain unresolved.
+- [ ] (corrección) **A5** · Contrast from −13.51 to +41.57 (reference +54.04); the tab closes better but remains square. Partial.
+- [ ] (corrección) **B1** · Rise moves from y316 to 318 (reference 318); the turn reads as an isolated block. Failed.
+- [ ] **B2** · Excluded: protect previously measured width and central curvature.
+- [ ] **B3** · Excluded: do not extend the edge shadow over an ambiguous change in slope.
+- [ ] (corrección) **B4** · Post-seat reversal disappears in 21/36 probes (base 0, reference 36); a straight cut remains. Partial.
+- [ ] **C1** · Excluded: do not shift or resoften the upper boundary that already agrees.
+- [ ] (corrección) **C2** · Rise moves from y233 to 239 (reference 235): overshoot with a hard cut. Failed.
+- [ ] (corrección) **C3** · Both flanks in 10/13 sections (base 1, reference 13); the front still ends in a horizontal cut. Partial.
+- [ ] (corrección) **C4** · Edge x1269→1277 at y216 (reference 1277); the new return creates a visible step. Failed.
+- [ ] **D1** · Excluded: the lace tip is confounded with another contour branch.
+- [ ] **D2** · Excluded: preserve the lower arc control; no homologous upper join.
+- [ ] (corrección) **D3** · Inner flank rises from +4.42 to +7.13 (reference +16.45); continuous volume is not recovered. Partial.
+- [ ] (corrección) **D4** · Rise +4.28 to +11.38 (reference +15.24); clearer near the center, not across the whole contact. Partial.
+- [ ] **D5** · Excluded: preserve prior partial evidence; do not repeat lightening of the blur.
+
+Nominal rubric: F1b (1.10) A2/A3/C2/C4; L5c (0.59) A3/C2/D3; P3c (0.50) B1/C3; P5a (0.40) A5/B4/D4. Scores and weights unchanged.
+
+**Decision: do not adopt 1003.** Better measured points do not outweigh new kinks. Do not repeat the same synthetic profile clipped to a rectangle. The next hypothesis must join existing faces with masks that reach real junctions without leaving parallel outlines. Prioritize A2 crest continuity, the C3 flanks and the C4 boundary. None of these corrections is accepted. 999 previous candidate, 992 retained study, 982 paint base and 452 master untouched.
+
+[Máscaras / Masks](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/zonas_1003.csv) · [Cotejo / Comparison](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/cotejo_1003.csv) · [Python estudio / Study](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/lote_formas_1003.py) · [Python cotejo / Metrics](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/cotejar_formas_1003.py)
