@@ -1,5 +1,8 @@
 # Comparativa actual del dibujo
 
+**[Borde exterior de la sombra D5 · 13:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_998.md#hombro-d5).** Sin repintar. A seis alturas el difuminado superficial del Aquiles alcanza 11–13 px desde el núcleo en 999, frente a 7–8 en el original; no forma una segunda mancha separada en esas secciones. Se prepara D5 sin mover el núcleo de la sombra. Cuatro propuestas (A5, B1, C3 y D5); mínimo diez. 1001 descartada, 992 retenida, máster intacto; 48 cotejos.
+
+
 **[Planos del cruce A2/B1 · 13:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/UNIONES_OCULTAS_992.md#planos-a2-b1).** Sin repintar. En B1 la sección de contacto separa ambos planos en seis estaciones del original y sólo cuatro de 999 incluso buscando la sección cercana. B1 añade una corrección de contacto visible; A2 sigue pendiente de separar materiales. Tres propuestas preparadas (A5, B1, C3); mínimo diez. 1001 descartada, 992 retenida, máster intacto; 48 cotejos.
 
 

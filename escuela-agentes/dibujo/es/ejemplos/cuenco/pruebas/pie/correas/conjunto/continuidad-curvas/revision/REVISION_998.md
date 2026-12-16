@@ -26,3 +26,18 @@ B se recompone primero. A usa un mapa continuo y monótono de la cara visible, q
 - [ ] (corrección) **D5** · Parcial: en (1266,269) mediana 148→164, referencia 165; queda resto difuso a la izquierda sin tocar el borde de la correa.
 
 No repetir el desplazamiento de A4/B1 ni otro aclarado local de D5. Conservar 998 como comparativo y buscar evidencia de encaje para otros puntos del mapa; si se reúnen mejoras independientes, combinarlas sin reejecutarlas.
+
+
+<a id="hombro-d5"></a>
+
+## Borde exterior de la sombra D5 · 13:30 Madrid
+
+Se cotejaron recortes limpios y superposición al 50 %. Se toman medianas de tres filas y suavizado σ=0,8 px; por fila, el nivel de piel se aproxima por la mediana de x=1253–1259. Se mide el alcance hacia la piel desde el mínimo local cerca de D, con umbrales de 20 %, 50 % y 80 % de su propia profundidad. Se omiten filas cuyo mínimo da en el borde de búsqueda, no tiene recuperación hacia el cuero o no llega a 24 niveles de profundidad. No equivale al ancho de la correa ni a medir el límite físico de la sombra. L5c (0,59 nominal), evidencia asistida, sin actualizar peso efectivo ni nota.
+
+En y=265–270, el alcance conectado al 20 % es 7–8 px en el original y 11–13 en 999 y 1001. Ninguna de las seis filas tiene un segundo valle separado que supere ese umbral en la piel. Debajo no se generaliza la corrección: en y=272–278, el alcance en 999 ya es de unos 5 px, menor que los 7–8 px del original. Comparar desde el propio núcleo, no trasladar posiciones absolutas ni copiar el contraste del original (sus sombras son más profundas).
+
+(corrección) **D5:** retraer sólo el hombro superficial que invade la piel en y=265–270; reconstituir la pendiente de piel entre anclas vecinas y hacer que enlace de forma continua con la sombra pegada. Sin otro aclarado puntual: proteger el núcleo y sus píxeles de cuero, el cabo y el tramo inferior (control desde y=272). Usar el alcance relativo como verificación y revisar al tamaño del pie que no quede ni raya ni halo nuevo. La diferencia localizada no justifica corregir D1, D3 ni mover D.
+
+A5/B1/C3/D5 preparadas, sin ejecutar. A1/B4/C4 sin superar giros reservados; A2 no separa materiales; A3/A4 sin apoyos seguidos; B2/C2 protegidos en el tramo central; B3 sin tramo suficiente; C1 sin ancla nueva; D1/D3 no se recuentan como cambios nuevos; D2 sin empalme visible arriba y D4 sin separar canto y apoyo. Sólo cuatro de diez, sin render.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/hombro_sombra_d5.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/hombro_sombra_d5.py)

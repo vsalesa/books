@@ -1,5 +1,8 @@
 # Bowl · What goes into the session context
 
+**[Outer shoulder of the D5 shadow · 13:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_998.md#hombro-d5).** No repaint. At six heights the faint Achilles blur extends 11–13 px from the core in 999 versus 7–8 in the reference; these sections do not show a second detached mark. Prepare D5 without moving the shadow core. Four proposals (A5, B1, C3 and D5); ten required. 1001 rejected, 992 retained, master untouched; 48 comparisons.
+
+
 **[A2/B1 crossing planes · 13:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/UNIONES_OCULTAS_992.md#planos-a2-b1).** No repaint. The B1 contact section separates both planes at six reference stations and only four in 999 even when nearby sections are considered. B1 adds a visible-contact correction; A2 still needs material separation. Three proposals prepared (A5, B1, C3); ten required. 1001 rejected, 992 retained, master untouched; 48 comparisons.
 
 

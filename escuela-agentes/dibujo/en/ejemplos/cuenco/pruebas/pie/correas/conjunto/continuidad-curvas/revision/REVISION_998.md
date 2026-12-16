@@ -26,3 +26,18 @@ B is composited first. A uses a continuous monotone map of the visible face that
 - [ ] (corrección) **D5** · Partial: at (1266,269), median 148→164, reference 165; a diffuse trace remains on the left without altering the strap edge.
 
 Do not repeat the A4/B1 shift or another local lightening at D5. Keep 998 as comparison and look for junction evidence at other map points; combine independently established gains without rerunning them.
+
+
+<a id="hombro-d5"></a>
+
+## Outer shoulder of the D5 shadow · 13:30 Madrid
+
+Clean registered crops and the 50% overlay were compared. Use three-row medians and σ=0.8 px smoothing; approximate local skin tone in each row by the median of x=1253–1259. Measure the reach toward the skin from the local trough near D at 20%, 50%, and 80% of its own depth. Omit rows whose trough falls at the search boundary, lacks recovery toward the leather, or is shallower than 24 greyscale levels. This is neither strap width nor a measurement of the physical shadow boundary. L5c (0.59 nominal), assisted evidence, no effective weight or score update.
+
+At y=265–270, the connected 20% reach is 7–8 px in the reference and 11–13 in 999 and 1001. None of the six rows has a second detached trough on the skin that exceeds this threshold. Do not generalize the correction below: at y=272–278 the reach in 999 is already about 5 px, shorter than the reference's 7–8 px. Compare relative to each shadow core; do not copy the absolute position or reference contrast (its shadows are deeper).
+
+(correction) **D5:** retract only the faint shoulder spilling onto the skin at y=265–270; reconstruct the skin slope between adjacent anchors and join it continuously to the attached shadow. No repeat spot brightening: protect the core and its leather pixels, the loose end, and the lower segment (control from y=272). Use relative reach as a check and inspect at foot scale for any new stripe or halo. The local difference does not justify correcting D1 or D3, or moving D.
+
+A5/B1/C3/D5 prepared, not executed. A1/B4/C4 fail held-out turns; A2 lacks material separation; A3/A4 lack continuous anchors; protect the central runs of B2/C2; B3 lacks a long enough run; C1 lacks a new anchor; D1/D3 are not counted again; D2 lacks a visible upper join and D4 still conflates rim and contact. Only four of ten; no repaint.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/hombro_sombra_d5.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/hombro_sombra_d5.py)
