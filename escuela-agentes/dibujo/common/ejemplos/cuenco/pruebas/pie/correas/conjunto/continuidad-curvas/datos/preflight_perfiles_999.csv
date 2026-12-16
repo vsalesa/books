@@ -1,0 +1,19 @@
+id,status,planning_envelope,station_to_reference_minus_999_px,min_edge_polarity_L_orig_study,max_side_range_L_orig_study,criterion
+A1,hold,,,,,overlapping fold and material arc; no paired peak
+A2,hold,,,,,branch swaps across sign/position; pick visible curved arc first
+A3,bounded proposal,1044:325:1077:354,330:+6;336:+4;345:+4;351:+3,15/29,66/22,Anchors exist and envelopes do not intersect; inspect material coverage before paint.
+A4,hold,,,,,candidate branch at y350 interrupts the same visible face; separate receiver first
+A5,hold,,,,,"three materials meet, but the paired peaks give no verified junction"
+B1,hold,,,,,protect aligned lower run; material occlusion unresolved
+B2,hold,,,,,protect middle bend; no new width or position change supported
+B3,hold,,,,,only two distal stations; avoid extrapolating across missing interval
+B4,hold,,,,,no two verified boundaries of receiving plane; do not repeat value test
+C1,hold,,,,,"center stable, endpoints disagree; avoid propagating shift"
+C2,hold,,,,,protect 16 stations within one pixel
+C3,hold,,,,,knot branches not homologous; no continuation beneath loop
+C4,bounded proposal,1260:197:1286:219,201:-1;204:-1;207:+1;210:+3;213:+6;216:+7,88/106,67/27,Anchors exist and envelopes do not intersect; inspect material coverage before paint.
+D1,bounded proposal,1279:259:1299:271,260:+4;263:+4;266:+3;269:+3,68/79,54/16,Anchors exist and envelopes do not intersect; inspect material coverage before paint.
+D2,hold,,,,,protect lower outer curve; no new stable upper anchor
+D3,bounded proposal,1264:303:1283:320,306:+1;309:+2;312:+2;315:+2;318:+2,23/45,71/26,Anchors exist and envelopes do not intersect; inspect material coverage before paint.
+D4,hold,,,,,footbed versus rim still unresolved; no receiver-value retest
+D5,hold,,,,,one paired peak is not a smear mask; protect attached contact shadow

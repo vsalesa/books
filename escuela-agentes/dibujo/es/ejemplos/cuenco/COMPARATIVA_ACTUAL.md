@@ -1,5 +1,8 @@
 # Comparativa actual del dibujo
 
+**[Preparación de una sola tanda · 08:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/PREPARACION_LOTE_PERFILES.md).** Revisados los 18 puntos. A3, C4, D1 y D3 tienen ventanas separadas y apoyos tonales a ambos lados. Son cuatro propuestas delimitadas, no cuatro correcciones ejecutadas. El mínimo obligatorio son diez cambios distintos en una sola salida; no se genera otro dibujo. 1000 sigue descartada, 999 candidata, 992 retenida, 982 base, máster 452 intacto; 47 cotejos.
+
+
 **[Barrido de perfiles A1–D5 · 07:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/ANCLAS_CURVATURA_999.md).** 252 cortes, 123 parejas de picos del mismo signo. A3 concentra un desplazamiento local cerca del dedo; C4 cambia de signo siguiendo la vuelta. Los tramos centrales B2/C2 se protegen. Sin dibujo nuevo: sigue visible la 1000 descartada; 999 candidata, 992 retenida, 982 base, máster 452 intacto. 47 cotejos.
 
 

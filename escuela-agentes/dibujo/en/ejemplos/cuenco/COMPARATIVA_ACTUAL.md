@@ -1,5 +1,8 @@
 # Current drawing comparison
 
+**[Preparing one batch · 08:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/PREPARACION_LOTE_PERFILES.md).** All 18 markers reviewed. A3, C4, D1 and D3 have separate windows and tonal support on both sides. These are four bounded proposals, not four completed corrections. The required minimum is ten distinct changes in one output; no new drawing. 1000 remains rejected, 999 candidate, 992 retained, 982 base, master 452 untouched; 47 comparisons.
+
+
 **[A1–D5 profile screen · 07:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/ANCLAS_CURVATURA_999.md).** 252 sections, 123 same-sign peak pairs. A3 has a local displacement beside the toe; C4 changes sign along the turn. The middle B2/C2 runs are protected. No new drawing: rejected 1000 remains displayed; 999 candidate, 992 retained, 982 base, master 452 untouched. 47 comparisons.
 
 

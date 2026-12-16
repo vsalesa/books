@@ -1,5 +1,8 @@
 # Bowl · What goes into the session context
 
+**[Preparing one batch · 08:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/PREPARACION_LOTE_PERFILES.md).** All 18 markers reviewed. A3, C4, D1 and D3 have separate windows and tonal support on both sides. These are four bounded proposals, not four completed corrections. The required minimum is ten distinct changes in one output; no new drawing. 1000 remains rejected, 999 candidate, 992 retained, 982 base, master 452 untouched; 47 comparisons. Next: retain these four windows, check their masks, and expand the batch with independent visible boundaries. Priority: the C3 branch, B3 bridge (x1140–1158), and A5 junction; do not treat B4/D4 peaks as leather boundaries again. Apply together only once there are at least ten distinct, compatible changes.
+
+
 **[A1–D5 profile screen · 07:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/ANCLAS_CURVATURA_999.md).** 252 sections, 123 same-sign peak pairs. A3 has a local displacement beside the toe; C4 changes sign along the turn. The middle B2/C2 runs are protected. No new drawing: rejected 1000 remains displayed; 999 candidate, 992 retained, 982 base, master 452 untouched. 47 comparisons. Next: separate and rebuild the shared A3 boundary using donor skin and the C4 turn as full pieces, in the same output as other supported edits. At B3 protect the aligned run and check distal continuity. Do not repeat B4/D4; C3 stays open until a visible branch is identified.
 
 

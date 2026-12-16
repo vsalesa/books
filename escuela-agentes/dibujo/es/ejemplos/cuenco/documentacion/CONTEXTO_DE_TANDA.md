@@ -1,5 +1,8 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**[Preparación de una sola tanda · 08:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/PREPARACION_LOTE_PERFILES.md).** Revisados los 18 puntos. A3, C4, D1 y D3 tienen ventanas separadas y apoyos tonales a ambos lados. Son cuatro propuestas delimitadas, no cuatro correcciones ejecutadas. El mínimo obligatorio son diez cambios distintos en una sola salida; no se genera otro dibujo. 1000 sigue descartada, 999 candidata, 992 retenida, 982 base, máster 452 intacto; 47 cotejos. Siguiente: conservar estas cuatro ventanas, comprobar sus máscaras y ampliar la tanda con límites visibles independientes. Prioridad: bifurcación de C3, puente de B3 (x1140–1158), y cruce de A5; no volver a tomar picos de B4/D4 como fronteras del cuero. Aplicar juntos sólo cuando haya al menos diez cambios no repetidos y compatibles.
+
+
 **[Barrido de perfiles A1–D5 · 07:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/ANCLAS_CURVATURA_999.md).** 252 cortes, 123 parejas de picos del mismo signo. A3 concentra un desplazamiento local cerca del dedo; C4 cambia de signo siguiendo la vuelta. Los tramos centrales B2/C2 se protegen. Sin dibujo nuevo: sigue visible la 1000 descartada; 999 candidata, 992 retenida, 982 base, máster 452 intacto. 47 cotejos. Siguiente: separar y reconstruir el borde común A3 con piel donante y el giro de C4 como piezas completas, en la misma salida que otros cambios respaldados. En B3 preservar el segmento ya alineado y comprobar continuidad distal. No repetir B4/D4; C3 queda abierto hasta identificar una rama visible.
 
 
