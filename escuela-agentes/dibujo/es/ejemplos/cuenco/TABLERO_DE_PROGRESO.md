@@ -33,7 +33,15 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 16 dic., 01:00 Madrid · Selección de pruebas de encaje 992 · 39 cotejos desde la lámina 953.
+**Último cotejo para el SVG:** 16 dic., 01:30 Madrid · Contraste de planos receptores 993 · 40 cotejos desde la lámina 953.
+
+### Contraste de planos receptores 993
+
+Se revisaron los 18 puntos antes de intervenir. Una salida con tres correcciones de gradiente relativo A3/B4/D4 (737 píxeles frente a 992). Mejoran lecturas locales, pero no se aprecia un mejor encaje en el pie entero. No adoptar 993. Se conservan 992 como selección de estudios, 982 como base general y máster 452 intacto. D5 y los largos no se tocaron.
+
+[Registro numerado de los 18 puntos](pruebas/pie/correas/conjunto/encajes-visibles/revision/REVISION_993.md) · [Pie entero/rojo](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/RECEPTORES_993_PIE.jpg) · [A3](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/RECEPTORES_993_A.jpg) · [B4](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/RECEPTORES_993_B.jpg) · [D4](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/RECEPTORES_993_D.jpg) · [Lecturas](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/datos/medidas_993.csv) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/scripts/gradientes_receptores_993.py)
+
+No repetir retoques de valor o muestras locales en A3/B4/D4. Antes de otro dibujo, probar el encaje en un esquema de masas separadas sin sombreado (cuero, piel, plantilla, canto) y validar que las uniones se entienden a tamaño final. Si no se ven dos límites, dejar el punto pendiente. Mantener el repaso completo A1–D5.
 
 ### Selección de pruebas de encaje 992
 

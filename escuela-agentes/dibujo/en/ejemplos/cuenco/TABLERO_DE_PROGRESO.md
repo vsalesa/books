@@ -33,7 +33,15 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** Dec 16, 01:00 Madrid · Junction study selection 992 · 39 comparisons since plate 953.
+**Latest comparison for the SVG:** Dec 16, 01:30 Madrid · Receiving-plane contrast 993 · 40 comparisons since plate 953.
+
+### Receiving-plane contrast 993
+
+All 18 markers reviewed before painting. One output with three relative-gradient corrections A3/B4/D4 (737 pixels vs 992). Local readings improve but the whole-foot junctions do not. Do not adopt 993. Retain 992 as a selection of studies, 982 as overall base and master 452 unchanged. D5 and strap lengths untouched.
+
+[Numbered record of all 18 points](pruebas/pie/correas/conjunto/encajes-visibles/revision/REVISION_993.md) · [Whole foot/red](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/RECEPTORES_993_PIE.jpg) · [A3](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/RECEPTORES_993_A.jpg) · [B4](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/RECEPTORES_993_B.jpg) · [D4](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/RECEPTORES_993_D.jpg) · [Readings](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/datos/medidas_993.csv) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/scripts/gradientes_receptores_993.py)
+
+Do not repeat tonal tweaks or local samples at A3/B4/D4. Before another drawing, test the fit in an unshaded block-in (leather, skin, footbed, rim) and verify that the junctions read at final size. If two limits are not visible, keep the point open. Keep the full A1–D5 preflight.
 
 ### Junction study selection 992
 

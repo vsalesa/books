@@ -1,6 +1,6 @@
 # Current drawing comparison
 
-**Study 992 · red vs 991.** All 18 markers checked before compositing. One output reverts the three rejected 991 edits (A3/B4/D4; 1,390 pixels) and retains B1/C4 without new paint (1,002 pixels vs 990). Eleven candidate samples are checked across three areas. 992 is a study selection, not an accepted baseline. D5 and master 452 unchanged; 18 markers remain open.
+**Study 993 · red vs 992.** All 18 markers reviewed before painting. One output with three relative-gradient corrections A3/B4/D4 (737 pixels vs 992). Local readings improve but the whole-foot junctions do not. Do not adopt 993. Retain 992 as a selection of studies, 982 as overall base and master 452 unchanged. D5 and strap lengths untouched.
 
 ## Which strap is which
 
@@ -18,7 +18,9 @@
 
 [Seven-junction diagnosis, no repaint](pruebas/pie/correas/conjunto/encajes-visibles/revision/ORDEN_PLANOS_990.md)
 
-[![992](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/ENCAJES_992_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/ENCAJES_992_PIE.jpg)
+[![993](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/RECEPTORES_993_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/RECEPTORES_993_PIE.jpg)
+
+[Numbered record of all 18 points](pruebas/pie/correas/conjunto/encajes-visibles/revision/REVISION_993.md) · [Whole foot/red](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/RECEPTORES_993_PIE.jpg) · [A3](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/RECEPTORES_993_A.jpg) · [B4](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/RECEPTORES_993_B.jpg) · [D4](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/RECEPTORES_993_D.jpg) · [Readings](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/datos/medidas_993.csv) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/scripts/gradientes_receptores_993.py)
 
 [Numbered record of all 18 points](pruebas/pie/correas/conjunto/encajes-visibles/revision/REVISION_992.md) · [Whole foot/red](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/ENCAJES_992_PIE.jpg) · [Material samples](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/MUESTRAS_RECEPTORAS_992.jpg) · [Readings](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/datos/muestras_receptoras_992.csv) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/scripts/conservar_encajes_992.py)
 

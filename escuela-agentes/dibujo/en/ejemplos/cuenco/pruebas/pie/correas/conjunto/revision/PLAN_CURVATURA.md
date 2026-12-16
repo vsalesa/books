@@ -1,5 +1,9 @@
 # Strap outlines · 18 pending corrections
 
+**993 follow-up:** All 18 markers reviewed before painting. One output with three relative-gradient corrections A3/B4/D4 (737 pixels vs 992). Local readings improve but the whole-foot junctions do not. Do not adopt 993. Retain 992 as a selection of studies, 982 as overall base and master 452 unchanged. D5 and strap lengths untouched.
+
+[Full A1–D5 preflight and results](../encajes-visibles/revision/REVISION_993.md)
+
 **992 follow-up:** All 18 markers checked before compositing. One output reverts the three rejected 991 edits (A3/B4/D4; 1,390 pixels) and retains B1/C4 without new paint (1,002 pixels vs 990). Eleven candidate samples are checked across three areas. 992 is a study selection, not an accepted baseline. D5 and master 452 unchanged; 18 markers remain open.
 
 [Full A1–D5 preflight and results](../encajes-visibles/revision/REVISION_992.md)
