@@ -47,3 +47,18 @@ Clean crops and 50% original overlay. For A3, sum upward pixel steps within the 
 Two new hypotheses to batch together; do not recount 1004 adjustments as corrections. No repaint or changes to scores or effective weights.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/caras_conectadas_1004.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/caras_conectadas_1004.py)
+
+<a id="anclas-a2-b4"></a>
+
+## Anchors for the A2 crest and B4 seat · Dec 17, 00:00 Madrid
+
+Clean crops and 50% original overlay. Vertical probes around the transitions, with lateral shifts of −1/0/+1 px and scales σ 0.7/1.0/1.4. Band medians describe surfaces under the probe, not physical boundaries or a width change.
+
+- **A2:** before the arc already tested, at x1050/1054 the reference has an upper drop at y240–242 with a slope of −17.03 to −8.84; 1004 preserves the 999 profile, with only −4.90 to −1.61 and the peak spread over y240–248. At x1058 the receiving face remains too bright (subsequent difference +9.17 to +44.79 versus −5.82 to +10.38). Closing the gap at x1068 did not connect the crest to its start.
+- (corrección) **A2:** extend the upper face to its visible start at x1049–1060/y239–260, joining it to the leather already below it. Define a shared boundary with the skin before assigning tone and check at x1058 that no detached light band remains. Do not remake the x1068 patch or move the opposite edge or B. F1b (1.10 nominal).
+- **B4:** before the end, at x1196 the footbed brightens after the turn by +5.45 to +10.14 in the reference and +28.10 to +37.51 in 1004. Further on at x1208 the reference still brightens (+4.46 to +18.70), but 1004 darkens (−15.09 to −6.11). The main rise at x1208 already agrees at y347–348. The error changes sign within the same face and is not solved by another side patch.
+- (corrección) **B4:** construct a single narrow receiving face from x1195 to x1213, connected to the terminal turn and the support already visible at both ends. Check the order of values after the turn on both sides of x1204 instead of lighting another isolated point. Preserve the end of the diagonal and lower rim; do not draw under occlusion. P5a (0.40 nominal).
+
+A2, A3, B4 and C4 are defined for the next combined output. Do not recount 1004 retouches. No repaint below ten. No score or effective weight changes.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/caras_a2_b4_1004.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/caras_a2_b4_1004.py)

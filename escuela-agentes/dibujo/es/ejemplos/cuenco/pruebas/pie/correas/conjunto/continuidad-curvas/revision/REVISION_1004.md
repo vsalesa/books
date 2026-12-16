@@ -47,3 +47,18 @@ Recortes limpios y original superpuesto al 50 %. En A3, suma de subidas por píx
 Dos hipótesis nuevas para agrupar; no sumar como correcciones los ajustes de 1004. Sin repintar ni cambiar notas o pesos efectivos.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/caras_conectadas_1004.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/caras_conectadas_1004.py)
+
+<a id="anclas-a2-b4"></a>
+
+## Anclas de la cresta A2 y del asiento B4 · 17 dic., 00:00 Madrid
+
+Recortes limpios y original superpuesto al 50 %. Sondas verticales en torno a las transiciones, con desplazamientos laterales −1/0/+1 px y escalas σ 0,7/1,0/1,4. Las medianas de bandas describen caras bajo la sonda, no límites físicos ni un cambio de anchura.
+
+- **A2:** antes del arco ya probado, en x1050/1054 el original muestra una caída superior en y240–242, con pendiente −17,03 a −8,84; 1004 conserva el perfil de 999, con sólo −4,90 a −1,61 y el máximo repartido entre y240 y y248. En x1058 queda clara en exceso la cara que recibe el giro (diferencia posterior +9,17 a +44,79 frente a −5,82 a +10,38). Cerrar el claro de x1068 no conectó la cresta a su arranque.
+- (corrección) **A2:** prolongar la cara superior hasta su arranque visible de x1049–1060/y239–260, conectándola con el cuero ya presente por debajo. Definir la unión con la piel por un límite común, antes de asignar tono, y comprobar en x1058 que ya no quede una franja clara separada. No rehacer el parche de x1068 ni mover el canto opuesto o B. F1b (1,10 nominal).
+- **B4:** antes del remate, en x1196 la plantilla aclara después del giro +5,45 a +10,14 en el original y +28,10 a +37,51 en 1004. Más adelante, en x1208, el original aún aclara (+4,46 a +18,70), pero 1004 oscurece (−15,09 a −6,11). La subida principal de x1208 ya coincide en y347–348. El fallo cambia de signo dentro de la misma cara y no se corrige con otro parche lateral.
+- (corrección) **B4:** construir una sola cara receptora estrecha desde x1195 hasta x1213, enlazada con el remate y el apoyo que ya está visible en ambos extremos. Controlar el orden de valores después del giro tanto antes como después de x1204, en lugar de iluminar otro punto. Mantener el final de la diagonal y el canto inferior; no dibujar bajo la oclusión. P5a (0,40 nominal).
+
+A2, A3, B4 y C4 delimitadas para la próxima salida conjunta. No volver a contar los retoques de 1004. No se repinta con menos de diez. Sin cambio de notas ni de pesos efectivos.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/caras_a2_b4_1004.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/caras_a2_b4_1004.py)
