@@ -1,5 +1,8 @@
 # Bowl · What goes into the session context
 
+**[Contrast on both sides of A3 and A4 · 14:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1001.md#juntas-a3-a4).** No repaint. A3 lacks the light recovery on the leather side; A4 has the opposite fault, an overly deep trough next to the receiving plane. Prepare two distinct face corrections without moving edges. Seven proposals (A3, A4, A5, B1, C3, D4, D5); ten required. 1001 rejected, master untouched; 48 comparisons.
+
+
 **[D4 support transition · 14:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1000.md#apoyo-d4).** No repaint. At both D4 entry stations the reference separates the middle plane from the upper one at all three tested heights; 999 and 1001 do not. Scope a reconstruction of that face without touching the rim. B4 remains open. Five proposals prepared (A5, B1, C3, D4, D5); ten required. 1001 rejected, master untouched; 48 comparisons.
 
 

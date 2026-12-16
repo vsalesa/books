@@ -1,5 +1,8 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**[Contraste a ambos lados de A3 y A4 · 14:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1001.md#juntas-a3-a4).** Sin repintar. A3 pierde la recuperación de luz del lado del cuero; A4 tiene el defecto contrario, un surco demasiado profundo junto al receptor. Se preparan dos correcciones de cara distintas, sin desplazar los bordes. Siete propuestas (A3, A4, A5, B1, C3, D4, D5); mínimo diez. 1001 descartada y máster intacto; 48 cotejos.
+
+
 **[Transición de apoyo bajo D4 · 14:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1000.md#apoyo-d4).** Sin repintar. En las dos estaciones de entrada del apoyo D4, el original separa el plano intermedio del superior a las tres alturas probadas; 999 y 1001 no. Se acota una reconstrucción de esa cara, sin tocar el canto. B4 sigue abierto. Cinco propuestas preparadas (A5, B1, C3, D4, D5); mínimo diez. 1001 descartada y máster intacto; 48 cotejos.
 
 

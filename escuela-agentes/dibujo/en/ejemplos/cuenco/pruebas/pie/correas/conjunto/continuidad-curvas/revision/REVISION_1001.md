@@ -41,3 +41,19 @@ Red shows difference from 999, not proof of quality. The reference is used for m
 Next: retain D1/D3 as evidence and review A3; do not repeat the four pushes that introduced kinks. At A5 separate tab and footbed using continuous coverage; at C3 build an entire front face rather than intensifying the same resampling. D4, D5, lengths and weave untouched.
 
 `python lote_perfiles_1001.py original.png SELECCION_999_ESTUDIO.png output` (Python 3, Pillow, NumPy, SciPy).
+
+
+<a id="juntas-a3-a4"></a>
+
+## Contrast on both sides of A3 and A4 · 14:30 Madrid
+
+Clean registered crops and overlay were compared. Each horizontal profile is a three-row median smoothed at σ=0.7 px. A corridor bounds the local trough; compare bands 4–6 px away on both sides. A trough at the corridor boundary is marked invalid. The trough does not locate the physical edge and its position is not a target. Assisted comparison, L5c (0.59 nominal), no new effective weight or score.
+
+- **A3:** over six inner rows from y=336 to 351, the right (leather) side recovers 35.67–72.19 greyscale levels above the trough in the reference, versus 4.69–14.87 in 999. In 1001 one search reaches the boundary (y342), and the five valid rows recover at most +13.01, with one negative. Skin and leather separate in tone in the reference even where the copy fades broadly. Do not anchor to y330 or to the previously unstable y354.
+- (correction) **A3:** recover the leather face just past the junction (y=336–351), preserving the leather's own tones and continuity across both ends. Do not add a dark line, move the profile again, or drag the toe. Verify light recovery on the leather side without doubling the junction.
+- **A4:** at y=358, 362 and 366, receiving-plane contrast above the trough is 19.83 / 48.41 / 17.17 in the reference, 66.61 / 81.62 / 100.00 in 999, and 66.24 / 76.90 / 100.95 in 1001. The difference remains visible at whole-foot scale; shifting the receiving plane did not remove the dark line and added a bulge.
+- (correction) **A4:** integrate the excessive trough into the leather face at y=358–366 with one transition, preserving the outer edge and receiving skin. Do not shift the contour, redo the entire bend, or use the trough x as a target. Ensure the line loses weight without a new band or bulge.
+
+A3/A4/A5/B1/C3/D4/D5 prepared, not executed. A1/B4/C4 fail the turn check or lack a new junction; A2 lacks material separation; keep B2/C2 as controls; B3 lacks a sufficient run; C1 lacks a new anchor; D1/D3 are not counted again; D2 lacks an upper join. No repaint with seven.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/juntas_a3_a4_999.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/juntas_a3_a4_999.py)

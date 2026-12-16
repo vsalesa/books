@@ -41,3 +41,19 @@ El rojo es diferencia con 999, no prueba de calidad. La referencia se usa para m
 Siguiente: conservar como evidencia D1/D3 y revisar A3; no repetir los cuatro empujes que producen quiebros. En A5 separar pestaña y plantilla con cobertura continua; en C3 construir una cara frontal completa, no intensificar el mismo remuestreo. D4, D5, largos y trama intactos.
 
 `python lote_perfiles_1001.py original.png SELECCION_999_ESTUDIO.png output` (Python 3, Pillow, NumPy, SciPy).
+
+
+<a id="juntas-a3-a4"></a>
+
+## Contraste a ambos lados de A3 y A4 · 14:30 Madrid
+
+Se cotejaron los recortes limpios y la superposición. Cada perfil horizontal es la mediana de tres filas, suavizada con σ=0,7 px. Un corredor acota el mínimo local; se comparan las bandas a 4–6 px a ambos lados. Un mínimo en un extremo del corredor se marca no válido. El mínimo no es el borde físico, y su posición no se usa como destino. Cotejo asistido, L5c (0,59 nominal), sin peso efectivo ni nota nuevos.
+
+- **A3:** seis filas interiores entre y=336 y 351: el lado del cuero (derecho) recupera 35,67–72,19 niveles sobre el mínimo en el original; en la 999 sólo 4,69–14,87. En la 1001 una búsqueda llega al límite (y342) y las cinco válidas no pasan de +13,01, con una negativa. La piel y el cuero separan sus valores en el original incluso donde la transición de la copia es ancha. No usar la fila y330 ni el punto inestable y354 del historial como anclas.
+- (corrección) **A3:** recuperar la cara de cuero inmediatamente después de la junta (y=336–351), desde tonos propios del cuero y con continuidad a ambos lados del tramo. No añadir una raya oscura, mover el perfil de nuevo ni arrastrar el dedo. Verificar que la lectura se recupera del lado de cuero, sin duplicar la junta.
+- **A4:** y=358, 362 y 366 dan contraste del lado receptor sobre el mínimo de 19,83 / 48,41 / 17,17 en el original, 66,61 / 81,62 / 100,00 en 999 y 66,24 / 76,90 / 100,95 en 1001. La diferencia se mantiene al cotejar el pie; empujar el plano receptor no elimina la línea oscura y añadió la panza.
+- (corrección) **A4:** integrar el surco excesivo en la cara del cuero en y=358–366 con una transición única, preservando el borde exterior y la piel receptora. No desplazar el contorno, no rehacer el codo entero ni elegir como objetivo el x del mínimo. Validar que la línea pierda peso sin otra banda o abultamiento.
+
+A3/A4/A5/B1/C3/D4/D5 preparadas, sin ejecutar. A1/B4/C4 no superan el control de giros o no tienen nuevo empalme; A2 no separa materiales; B2/C2 mantienen control; B3 sin tramo suficiente; C1 sin ancla nueva; D1/D3 no se recuentan como cambios nuevos; D2 sin empalme superior. No dibujar con siete.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/juntas_a3_a4_999.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/juntas_a3_a4_999.py)
