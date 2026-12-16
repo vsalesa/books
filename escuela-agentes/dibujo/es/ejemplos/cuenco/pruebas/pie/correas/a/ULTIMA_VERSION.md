@@ -1,5 +1,8 @@
 # Correa A · Última versión de estudio
 
+**[1001](../conjunto/continuidad-curvas/revision/REVISION_1001.md).** A1/A3/A4/A5 se ensayan dentro del lote de diez cambios. Ganan lecturas locales, pero hay un hombro nuevo, una panza en el giro y una pestaña aún blanda. No adoptar 1001; 999 sigue como candidata anterior y máster 452 intacto.
+
+
 **16 dic., 06:00 Madrid · A1/A4 en 999.** Se combinan sin repintar el arco A1 de 994 y la cara A4 de 998. No se reabre el largo ni el ancho general. A1 y A4 parciales, A2/A3/A5 abiertas, máster 452 intacto.
 
 ![A/B · 999](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/SELECCION_999_AB.jpg)

@@ -1,5 +1,8 @@
 # Bowl · What goes into the session context
 
+**[Ten corrections together 1001](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1001.md).** Ten distinct changes in one output, 2,387 pixels from 999, no overlap. Of 26 comparable readings, 25 move closer and one stays put; the full foot shows kinks again at A1/A4, B4 and C4. Do not adopt 1001. 999 previous candidate, 992 retained, 982 base, master 452 untouched. 48 comparisons. Next: retain D1/D3 as evidence and review A3; do not repeat the four pushes that introduced kinks. At A5 separate tab and footbed using continuous coverage; at C3 build an entire front face rather than intensifying the same resampling. D4, D5, lengths and weave untouched.
+
+
 **[Separating visible branches · 09:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/RAMAS_VISIBLES_999.md).** All 18 markers reviewed; 66 probes in six zones, 29 pairs. Three bounded proposals added (A1, B4, C3): eight accumulated, none executed here. No new drawing below ten changes. 1000 rejected, 999 candidate, 992 retained, 982 base, master 452 untouched; 47 comparisons. Next: retain the eight proposals and prepare separate masks before rendering. Prioritize the A4 junction with its receiver and the three-piece A5 tip to expand the batch; if they overlap, reconcile geometry without promoting them separately. D4 does not need a global shift; do not repeat value tests.
 
 

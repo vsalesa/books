@@ -1,5 +1,10 @@
 # Comparativa actual del dibujo
 
+**[Diez correcciones juntas 1001](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1001.md).** Diez cambios distintos en una sola salida, 2.387 píxeles desde 999, sin solapes. De 26 lecturas comparables, 25 se acercan y una queda igual; en el pie entero vuelven quiebros en A1/A4, B4 y C4. No adoptar 1001. 999 candidata anterior, 992 retenida, 982 base, máster 452 intacto. 48 cotejos.
+
+[![1001](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PERFILES_1001_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PERFILES_1001_PIE.jpg) · [Recortes](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PERFILES_1001_RECORTES.jpg)
+
+
 **[Separación de ramas visibles · 09:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/RAMAS_VISIBLES_999.md).** Revisados los 18 puntos; 66 sondas en seis zonas, 29 pares. Se añaden tres propuestas acotadas (A1, B4, C3): ocho acumuladas, aún no ejecutadas. Sin nuevo dibujo por debajo de diez cambios. 1000 descartada, 999 candidata, 992 retenida, 982 base, máster 452 intacto; 47 cotejos.
 
 

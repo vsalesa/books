@@ -1,5 +1,8 @@
 # Strap A · Latest study version
 
+**[1001](../conjunto/continuidad-curvas/revision/REVISION_1001.md).** A1/A3/A4/A5 are tested as part of the ten-change batch. Local readings improve, but there is a new shoulder, a bulge at the turn and a soft tab. Do not adopt 1001; 999 remains the previous candidate and master 452 is untouched.
+
+
 **Dec 16, 06:00 Madrid · A1/A4 in 999.** The 994 A1 arch and the 998 A4 face are combined without repainting. Overall length and width are not reopened. A1 and A4 partial, A2/A3/A5 open, master 452 untouched.
 
 ![A/B · 999](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/SELECCION_999_AB.jpg)

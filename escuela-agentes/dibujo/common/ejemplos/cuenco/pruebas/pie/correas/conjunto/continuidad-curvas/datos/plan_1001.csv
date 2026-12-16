@@ -1,0 +1,19 @@
+id,envelope,decision
+A1,921:307:945:338,y
+A2,,unstable crossing branch
+A3,1044:326:1077:357,x
+A4,1105:353:1128:368,receiver
+A5,1057:379:1075:400,fill
+B1,,keep the supported section beneath A
+B2,,keep the measured mid-arc; no width change
+B3,1137:312:1150:335,y
+B4,1188:342:1204:360,y
+C1,,"keep aligned center, unstable endpoints"
+C2,,retain sixteen sections within one pixel
+C3,1225:222:1242:246,fill
+C4,1257:196:1288:221,x
+D1,1277:257:1303:275,x
+D2,,retain lower outer silhouette
+D3,1257:301:1284:322,x
+D4,,upper branch nearly aligned in two valid sections; no rim shift
+D5,,"lower peak belongs to attached shadow, mask not established"

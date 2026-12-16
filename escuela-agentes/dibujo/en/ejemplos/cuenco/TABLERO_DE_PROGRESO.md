@@ -33,7 +33,9 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** Dec 16, 07:00 Madrid · Two separate receiver faces 1000 · 47 comparisons since plate 953.
+**Latest comparison for the SVG:** Dec 16, 10:00 Madrid · Ten corrections together 1001 · 48 comparisons since plate 953.
+
+[Ten corrections together 1001](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1001.md) · Ten distinct changes in one output, 2,387 pixels from 999, no overlap. Of 26 comparable readings, 25 move closer and one stays put; the full foot shows kinks again at A1/A4, B4 and C4. Do not adopt 1001. 999 previous candidate, 992 retained, 982 base, master 452 untouched. 48 comparisons.
 
 [Two separate receiver faces 1000](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1000.md) · All 18 markers reviewed. B4 and D4 were tested together as receiver faces with their own turns, not as lines. 732 pixels from 999, with no change to leather position, length or D5. Neither restores two stable transitions nor improves contact in the whole foot. Do not adopt 1000. 999 previous candidate, 992 retained, 982 base, master 452 untouched. 47 comparisons since plate 953.
 

@@ -1,5 +1,8 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**[Diez correcciones juntas 1001](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1001.md).** Diez cambios distintos en una sola salida, 2.387 píxeles desde 999, sin solapes. De 26 lecturas comparables, 25 se acercan y una queda igual; en el pie entero vuelven quiebros en A1/A4, B4 y C4. No adoptar 1001. 999 candidata anterior, 992 retenida, 982 base, máster 452 intacto. 48 cotejos. Siguiente: conservar como evidencia D1/D3 y revisar A3; no repetir los cuatro empujes que producen quiebros. En A5 separar pestaña y plantilla con cobertura continua; en C3 construir una cara frontal completa, no intensificar el mismo remuestreo. D4, D5, largos y trama intactos.
+
+
 **[Separación de ramas visibles · 09:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/RAMAS_VISIBLES_999.md).** Revisados los 18 puntos; 66 sondas en seis zonas, 29 pares. Se añaden tres propuestas acotadas (A1, B4, C3): ocho acumuladas, aún no ejecutadas. Sin nuevo dibujo por debajo de diez cambios. 1000 descartada, 999 candidata, 992 retenida, 982 base, máster 452 intacto; 47 cotejos. Siguiente: conservar las ocho propuestas y preparar las máscaras independientes antes del render. Priorizar el empalme A4 con el plano receptor y el extremo A5 de tres piezas para ampliar la tanda; si se pisan, conciliar geometría sin promocionarlas por separado. D4 no requiere un desplazamiento global; no repetir los ensayos de valor.
 
 
