@@ -1,5 +1,11 @@
 # Correa A · Última versión de estudio
 
+**16 dic., 04:00 Madrid · (corrección) A4 en 996.** El perfil se acerca en y341, pero aún se lee un borde oscuro antes de la suela. A4 queda parcial; 992, 982 y máster 452 se conservan. A1 no se ha repetido y A2/A3/A5 siguen abiertos.
+
+![A4 · 996](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/RECEPTORES_996_A4.jpg)
+
+[Trayectorias y tres bordes 996](../conjunto/continuidad-curvas/revision/REVISION_996.md)
+
 **16 dic., 03:30 Madrid · A1 sin cambio en 995.** Conserva exactamente la intervención de la 994; no se amplió ni se repintó la correa A. Sigue parcial y su recorte anterior sigue vigente. [Contorno exterior separado 995](../conjunto/continuidad-curvas/revision/REVISION_995.md)
 
 **16 dic., 03:00 Madrid · (corrección) A1, estudio 994.** El arco se ajusta localmente en x950/958; el pie entero no muestra mejora clara. A1 sigue parcial y A2–A5 abiertas. La 994 no sustituye a la 992, 982 ni al máster 452.

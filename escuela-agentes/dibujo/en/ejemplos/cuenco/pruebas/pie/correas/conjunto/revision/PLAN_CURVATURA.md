@@ -1,5 +1,9 @@
 # Strap outlines · 18 pending corrections
 
+**996.** 18 markers reviewed; three corrections A4/C1/C2 together in one output, 1,065 pixels from 992, with no shortening, added weave, or changes to D5 or the knot. 996 is a separate study from 992 and does not include 995 edits. Local readings are closer, but no clear whole-foot improvement is visible. Do not adopt 996. 992 retained study, 982 base, master 452 untouched. 43 comparisons since plate 953.
+
+[Record of all 18 markers](../continuidad-curvas/revision/REVISION_996.md)
+
 **995.** All 18 markers reviewed. One output: A1/B2/B3 from 994 are retained exactly (700 pixels vs 992, without re-running those edits), and the stepped C4 edge is replaced by a new mask (298 pixels vs 992). No shortening or weave added. 995 is a candidate, neither adopted nor approved; 992 retained, 982 base, master 452, knot and D5 untouched. 42 comparisons since plate 953.
 
 [Record of all 18 markers](../continuidad-curvas/revision/REVISION_995.md)

@@ -1,5 +1,11 @@
 # Strap A · Latest study version
 
+**Dec 16, 04:00 Madrid · (corrección) A4 in 996.** The profile is closer at y341, but a dark rim remains before the sole. A4 remains partial; 992, 982 and master 452 stay unchanged. A1 was not repeated, and A2/A3/A5 remain open.
+
+![A4 · 996](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/RECEPTORES_996_A4.jpg)
+
+[Tracked paths and three edges 996](../conjunto/continuidad-curvas/revision/REVISION_996.md)
+
 **Dec 16, 03:30 Madrid · A1 unchanged in 995.** Retains the 994 edit exactly; strap A was neither widened nor repainted. It remains partial, and its previous crop still applies. [Separated outer contour 995](../conjunto/continuidad-curvas/revision/REVISION_995.md)
 
 **Dec 16, 03:00 Madrid · (corrección) A1, study 994.** Local changes at x950/958; no clear whole-foot improvement. A1 remains partial and A2–A5 open. Study 994 does not replace 992, 982, or master 452.
