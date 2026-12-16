@@ -1,5 +1,7 @@
 # Comparativa actual del dibujo
 
+**[Por qué se separan A2 y C4 en la 1003 · 20:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1003.md#costuras-a2-c4).** A2 conserva el borde antiguo y añade un claro entre él y la cresta nueva. C4 desplaza el escalón hacia abajo sin unir la vuelta al nudo. Una corrección nueva preparada; C4 sigue abierta. Sin dibujo nuevo. 1003 descartada, 992 retenida, máster intacto.
+
 **[Diez formas juntas 1003](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1003.md).** Una salida, diez correcciones y 1.840 píxeles desde 999, sin solapes. C3 recupera dos flancos en 10/13 cortes y A5 separa mejor la pestaña. A2 queda despegada, A3 dobla el canto y C4 deja un escalón. 1003 descartada, 992 retenida, máster intacto. 1 cotejo desde la 1002 mostrada a las 19:45 (50 desde la lámina 953).
 
 [![1003](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/FORMAS_1003_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/FORMAS_1003_PIE.jpg) · [Recortes](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/FORMAS_1003_RECORTES.jpg)

@@ -32,3 +32,17 @@ Nominal rubric: F1b (1.10) A2/A3/C2/C4; L5c (0.59) A3/C2/D3; P3c (0.50) B1/C3; P
 **Decision: do not adopt 1003.** Better measured points do not outweigh new kinks. Do not repeat the same synthetic profile clipped to a rectangle. The next hypothesis must join existing faces with masks that reach real junctions without leaving parallel outlines. Prioritize A2 crest continuity, the C3 flanks and the C4 boundary. None of these corrections is accepted. 999 previous candidate, 992 retained study, 982 paint base and 452 master untouched.
 
 [Máscaras / Masks](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/zonas_1003.csv) · [Cotejo / Comparison](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/cotejo_1003.csv) · [Python estudio / Study](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/lote_formas_1003.py) · [Python cotejo / Metrics](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/cotejar_formas_1003.py)
+
+<a id="costuras-a2-c4"></a>
+
+## Why A2 and C4 detach in 1003 · 20:30 Madrid
+
+The clean crops and 1003 overlay were compared. Vertical probes in the reference, 999 and 1003 repeat with −1/0/+1 px lateral offsets and σ 0.7/1.0/1.4. The gradients describe value transitions within the faces, not a measured width.
+
+- **A2:** at x1062–1071 the rise separating the two branches is +14.20 to +30.27 in all 36 probes in 1003, versus +0.12 to +11.53 in the matching reference probes. The lower drop stays at the same coordinates as in 999 and its gradient changes by less than 0.02. At x1068 the two transitions have opposite signs: rise at y262–263, drop at y269–272. The new crest did not replace the old boundary; it added a second piece above it.
+- (corrección) **A2:** replace the old boundary and intervening light gap as **one face connected** to the existing leather. At x1062–1071 the mask must cross the old drop (down to y278 in the lower sections) and end inside leather without leaving two apparent boundaries. Enter and leave the area at visible junctions rather than a narrow box. Preserve the skin above, unconfirmed width and x≥1083. Check that the gap diminishes without creating another boundary into leather or altering B. F1b (1.10 nominal).
+- **C4:** at x1270 the exit maximum in 999 falls at y216; 1003 concentrates it at y220 (+21.99 to +35.31, reference +1.92 to +4.99 in the same window). At x1270 and x1273 an early rise also appears at y206. The new boundary coincides with the edge of the mask rather than a knot junction. No replacement is ready: first locate the visible lower boundary of the return against the knot, rather than shifting the step again or forcing a tangent. F1b (1.10 nominal).
+
+One new proposal for the next pass; the ten from 1003 are not counted again. No change to scores or effective weights. Next, check where the C3 front ends and whether it coincides with the lower C4 step.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/costuras_1003.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/costuras_1003.py)
