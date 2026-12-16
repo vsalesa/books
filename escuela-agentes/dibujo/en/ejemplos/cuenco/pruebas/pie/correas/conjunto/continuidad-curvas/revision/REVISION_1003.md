@@ -91,3 +91,38 @@ Clean crops and 50% overlay of 1003. Horizontal differences in two spans at each
 Seven proposals: A2, A5, B1, B4, C3, D4 and D5. No repaint below ten. No change to scores or effective weights.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/conexion_talon_1003.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/conexion_talon_1003.py)
+
+<a id="salidas-a3-c2-c4"></a>
+
+## One edge at A3, C2 lip, and C4 exit · 22:30 Madrid
+
+Clean crop and 50% comparison. Probes on both sides of each junction, with −1/0/+1 px offsets and σ 0.7/1.0/1.4. Peaks describe transitions, not physical widths.
+
+- **A3:** at y346 and y350 1003 shows a rise at x1058 in all 18 probes, +3.18 to +11.02. In the reference the weaker first rise is at x1055–1057 and never exceeds +4.74. 1003 brings the right trough closer but adds a lip toward the toe. (corrección) Rebuild one contact arc at y342–351, x1055–1069, blending away the false lip without shifting the toe or lengthening the strap. Join leather front to skin through one transition; do not draw a second trough. F1b (1.10 nominal).
+- **C2:** at x1207 and x1210 the reference has a dark lip at y229–232 followed by the exit toward skin at y233–236. In 1003 the exit is down at y238–241 and the first flank is no stronger than −6.29 in magnitude, versus −22.19 to −11.00 in the reference. (corrección) Recover the face of the leather lip at x1205–1212/y227–236 and join it to the existing transition without extending the patch through y238–241 or changing skin from y244. Do not remake the whole profile. L5c (0.59 nominal).
+- **C4:** at y222–226 the inner drop around x1259–1261 broadly agrees between reference and copy. The reference background edge follows x1273–1274 in all 27 probes; 1003 returns to x1264–1268 immediately after y220. The measurable defect is the background exit, separate from the inner lace. (corrección) Build the outermost contour as one continuous exit through y226 while preserving the inner drop at x≤1261. Keep the existing lace and knot; do not create a step at y221 or force an unverified lower join. Check the distal join before repainting: do not use y227–229 as an anchor if it switches branches. F1b (1.10 nominal).
+
+### Complete map before execution
+
+First check that the ten masks respect controls and reach real joints. Use the existing linked numbered plate 986; its zones are unchanged. Apply each change once in a single output without taking pixels from the reference. Check at equal scale, with a 50% overlay, crop by ID and whole foot. If a correction fails preflight, do not draw with fewer than ten.
+
+- [ ] **A1** · No: no new separation of lower arch and the skin fold.
+- [ ] (corrección) **A2** · Yes: join the old edge and intervening light into the same face.
+- [ ] (corrección) **A3** · Yes: remove the double contact along the big toe.
+- [ ] **A4** · No: the turn and seat still lack a shared anchor.
+- [ ] (corrección) **A5** · Yes: restore continuity in the left shoulder of the tab.
+- [ ] (corrección) **B1** · Yes: rebuild the exposed leather shoulder without moving the exit.
+- [ ] **B2** · No: preserve the measured curve and width.
+- [ ] **B3** · No: the edge cannot be separated from shadow over a sufficient run.
+- [ ] (corrección) **B4** · Yes: join the footbed laterally into the terminal section.
+- [ ] **C1** · No: preserve the upper edge that already agrees.
+- [ ] (corrección) **C2** · Yes: recover the lip without extending the cut over the skin again.
+- [ ] (corrección) **C3** · Yes: join the front to the existing lace.
+- [ ] (corrección) **C4** · Yes: reconstruct the exit of the return through y226, with prior distal check.
+- [ ] **D1** · No: the lace-tip transition still switches branches.
+- [ ] **D2** · No: preserve the lower arc; do not infer the upper one.
+- [ ] **D3** · No: partial volume in 1003 does not justify retouching the same area again.
+- [ ] (corrección) **D4** · Yes: connect the entry side with the central seat.
+- [ ] (corrección) **D5** · Yes: restore the skin gradient without touching contact shadow or leather.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/salidas_a3_c2_c4_1003.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/salidas_a3_c2_c4_1003.py)

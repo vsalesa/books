@@ -1,5 +1,7 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**[Un solo borde en A3, labio en C2 y salida de C4 · 22:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1003.md#salidas-a3-c2-c4).** A3 duplica el borde, C2 pierde el labio antes del giro y C4 corta la vuelta por arriba de su salida visible. Tres correcciones nuevas: diez preparadas tras recorrer el mapa entero. No ejecutadas aún. 1003 descartada, 992 retenida, máster intacto.
+
 **[Entrada de D4 y pendiente de piel en D5 · 22:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1003.md#conexion-d4-d5).** D4 mejora en el centro, pero el apoyo arranca con la pendiente invertida. En D5 la piel empieza a oscurecerse antes de la sombra de contacto. Preparadas dos correcciones nuevas: siete de diez. Sin dibujo nuevo; 1003 descartada, 992 retenida, máster intacto.
 
 **[Cara de entrada B1 y empalme lateral B4 · 21:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1003.md#empalmes-b1-b4).** B1 ya aproxima la salida hacia la piel, pero sigue perdiendo el hombro del cuero. B4 mejora el centro del apoyo y deja un corte en el lateral. Dos correcciones nuevas preparadas: cinco de diez con A2, A5 y C3. Sin dibujo nuevo; 1003 descartada, 992 retenida, máster intacto.

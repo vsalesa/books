@@ -91,3 +91,38 @@ Recortes limpios y superposición de 1003 al 50 %. Se miden diferencias horizont
 Siete propuestas: A2, A5, B1, B4, C3, D4 y D5. No se repinta con menos de diez. Sin cambio de nota o pesos efectivos.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/conexion_talon_1003.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/conexion_talon_1003.py)
+
+<a id="salidas-a3-c2-c4"></a>
+
+## Un solo borde en A3, labio en C2 y salida de C4 · 22:30 Madrid
+
+Recorte limpio y comparación al 50 %. Sondas sobre los dos lados de cada unión con desplazamiento −1/0/+1 px y escalas σ 0,7/1,0/1,4. Los picos describen transiciones, no anchos físicos.
+
+- **A3:** en y346 y y350 aparece una subida en x1058 en las 18 sondas de 1003, de +3,18 a +11,02. En el original la primera subida más débil queda en x1055–1057 y no supera +4,74. 1003 acerca el valle correcto, pero añade un reborde hacia el dedo. (corrección) Reconstruir un único arco de contacto en y342–351, x1055–1069, suavizando el falso reborde sin desplazar el dedo ni alargar la correa. El frente de cuero y la piel se encuentran en una sola transición; no dibujar un segundo valle. F1b (1,10 nominal).
+- **C2:** en x1207 y x1210 el original tiene primero un labio oscuro a y229–232 y luego la salida hacia la piel en y233–236. En 1003 la salida ya cae en y238–241 y el primer flanco no supera −6,29 en magnitud, frente a −22,19 a −11,00 en el original. (corrección) Recuperar la cara del labio de cuero en x1205–1212/y227–236 y empalmarla con la transición que aún existe, sin extender el parche hacia y238–241 ni cambiar la piel desde y244. No rehacer el perfil completo. L5c (0,59 nominal).
+- **C4:** en y222–226, la caída interior próxima a x1259–1261 coincide aproximadamente entre original y copia. El borde de fondo del original se sigue en x1273–1274 en las 27 sondas; la 1003 vuelve a x1264–1268 justo después de y220. El defecto comprobable es la salida hacia el fondo, separada del cordón interior. (corrección) Construir el contorno extremo como una sola salida continua hasta y226, sin modificar la caída interior x≤1261. Mantener el cordón y el nudo originales; no crear un escalón en y221 ni forzar una unión más abajo sin validarla. Comprobar la conexión distal antes de repintar: y227–229 no se usa como ancla si cambia de rama. F1b (1,10 nominal).
+
+### Mapa completo antes de ejecutar
+
+Validar primero que las diez máscaras respetan los controles y llegan a juntas reales. Recorrer la lámina numerada 986 ya enlazada; siguen las mismas zonas. Aplicar una vez en una sola salida, sin traer píxeles de la referencia. Revisar a igual escala, original encima al 50 %, recortes por punto y pie entero. Si una corrección cae en el control previo, no ejecutar con menos de diez.
+
+- [ ] **A1** · No: no hay nueva separación entre el arco inferior y el pliegue de piel.
+- [ ] (corrección) **A2** · Sí: fundir el borde previo y el claro intermedio en la misma cara.
+- [ ] (corrección) **A3** · Sí: quitar el doble contacto junto al dedo gordo.
+- [ ] **A4** · No: el giro y el apoyo siguen sin ancla común.
+- [ ] (corrección) **A5** · Sí: devolver continuidad al hombro izquierdo de la pestaña.
+- [ ] (corrección) **B1** · Sí: reconstruir el hombro visible de cuero sin mover la salida.
+- [ ] **B2** · No: preservar la curva y el ancho medidos.
+- [ ] **B3** · No: no se separa el canto de la sombra en un tramo suficiente.
+- [ ] (corrección) **B4** · Sí: unir lateralmente la plantilla con el remate.
+- [ ] **C1** · No: preservar el borde alto que ya coincide.
+- [ ] (corrección) **C2** · Sí: recuperar el labio, no volver a extender el recorte sobre la piel.
+- [ ] (corrección) **C3** · Sí: empalmar el frente con el cordón existente.
+- [ ] (corrección) **C4** · Sí: reconstruir la salida de la vuelta hasta y226, con control distal previo.
+- [ ] **D1** · No: la transición del cabo sigue cambiando de rama.
+- [ ] **D2** · No: el arco inferior se conserva; no inferir el superior.
+- [ ] **D3** · No: el volumen parcial de 1003 no justifica volver a retocar la misma zona.
+- [ ] (corrección) **D4** · Sí: conectar el lado de entrada con el asiento central.
+- [ ] (corrección) **D5** · Sí: restituir la pendiente de piel sin tocar sombra de contacto ni cuero.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/salidas_a3_c2_c4_1003.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/salidas_a3_c2_c4_1003.py)

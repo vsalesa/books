@@ -1,5 +1,7 @@
 # Current drawing comparison
 
+**[One edge at A3, C2 lip, and C4 exit · 22:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1003.md#salidas-a3-c2-c4).** A3 doubles the edge, C2 loses the lip before the turn and C4 cuts the return above its visible exit. Three new corrections: ten prepared after checking the whole map. Not applied yet. 1003 rejected, 992 retained, master untouched.
+
 **[D4 entry and D5 skin gradient · 22:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1003.md#conexion-d4-d5).** D4 improves in the middle but the seat begins with a reversed slope. At D5 the skin darkens before the contact shadow. Two new corrections ready: seven of ten. No new drawing; 1003 rejected, 992 retained, master untouched.
 
 **[B1 entry face and B4 lateral join · 21:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1003.md#empalmes-b1-b4).** B1 is close at the exit into skin but still loses the leather shoulder. B4 improves the middle of the seat and leaves a cut to the side. Two new corrections ready: five of ten with A2, A5 and C3. No new drawing; 1003 rejected, 992 retained, master untouched.
