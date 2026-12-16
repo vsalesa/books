@@ -1,5 +1,8 @@
 # Comparativa actual del dibujo
 
+**[Frente continuo de C3 · 12:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/CARAS_POR_ORDEN_999.md#frente-c3).** Sin repintar. En las mismas 13 filas, la cara anterior contrasta a ambos lados en 13 del original, una de 999 y ninguna de 1001; con tolerancia lateral de ±2 px, 1001 recupera cinco, pero no una cara continua. C3 se añade como reconstrucción de cara visible, separada del retorno. Dos propuestas preparadas (A5 y C3); mínimo diez. 1001 descartada, 992 retenida, máster intacto; 48 cotejos.
+
+
 **[Control con giros reservados · 12:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/LIMITAR_GIROS_999.md).** Sin repintar. A1, B4 y C4 cumplen el límite angular al ajustar con todos los cortes, pero fallan en los giros donde se reservaron cortes. No basta mejorar el error de posición. No se añade ninguna corrección al lote por esta vía; A5 sigue preparada. 1001 descartada, 999 candidata previa, 992 retenida, 982 base, máster 452 intacto; 48 cotejos.
 
 

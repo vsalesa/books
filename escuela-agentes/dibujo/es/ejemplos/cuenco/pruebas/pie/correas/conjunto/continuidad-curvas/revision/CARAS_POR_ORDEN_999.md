@@ -28,3 +28,22 @@ Doce cajas de muestreo disjuntas, ubicadas sobre recortes registrados, no másca
 Siguiente: A5 es una propuesta para la próxima tanda, no un render. Usar la pauta de tres carriles para evaluar la cara reconstruida sin copiar píxeles del original. C3 requiere dos bordes claramente visibles del tramo frontal sin interpolar debajo del nudo. Mantener el requisito de al menos diez cambios distintos juntos.
 
 `python caras_por_orden_999.py original.png SELECCION_999_ESTUDIO.png PERFILES_1001_ESTUDIO.png output` (Python 3, Pillow, NumPy; `lote_perfiles_1001.py`).
+
+
+<a id="frente-c3"></a>
+
+## Frente continuo de C3 · 12:30 Madrid
+
+Se cotejaron los recortes limpios a igual escala. El frente visible baja hacia la izquierda; el retorno es una rama aparte. Las ventanas siguen una guía registrada de la referencia entre y=228 y 240, prolongada como control a y=225–227 y 241–242. Por fila se compara la mediana de tres píxeles centrales con dos bandas laterales de tres (separación de 3–5 px respecto al centro). Pasa si ambas diferencias son ≥20 niveles de gris. La lectura tolerante permite hasta 2 px de desplazamiento lateral, no es una medida de anchura ni un trazado de los bordes. El umbral es de diagnóstico, no de aceptación de rúbrica.
+
+| Imagen | Fijo (de 13) | Con tolerancia (de 13) |
+| --- | ---: | ---: |
+| Original | 13 | 13 |
+| 999 | 1 | 1 |
+| 1001 | 0 | 5 |
+
+(corrección) C3: reconstruir una sola cara frontal visible en y=228–237, siguiendo ambos flancos donde el original los muestra, y enlazar con el frente inferior sin invadir el retorno (control y=238–240). Mantener retorno, fondo y lado oculto sin intervenir. Verificar continuidad de los dos flancos, no sólo que la cara se aclare; inspeccionar la unión y el pie entero. No copiar píxeles de la referencia. F1b (1,10 nominal) y, como comprobación del orden en el cruce, P3c (0,50 nominal); no se puntúa ni se cuenta una segunda corrección por el control de oclusión.
+
+A5 sigue preparada. A1, B4 y C4 quedan fuera por giros reservados; A2 y B1 sin correspondencia de ramas cerca del solape; A3 y A4 sin apoyos seguidos; B2 y C2 protegidos en su tramo central; B3 sin tramo continuo suficiente; C1 sin ancla nueva; D1 y D3 con avance parcial no reutilizable como cambio nuevo; D2 sin nuevo empalme visible; D4 confunde canto y apoyo; D5 sin resto separable de la sombra con esta prueba. Sin render, no se recontaron correcciones de 1001.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/frente_visible_c3.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/frente_visible_c3.py)

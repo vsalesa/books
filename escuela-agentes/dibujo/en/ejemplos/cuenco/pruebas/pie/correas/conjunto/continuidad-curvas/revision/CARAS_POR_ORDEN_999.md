@@ -28,3 +28,22 @@ Twelve separate test boxes, located on registered crops, not paint masks. Compar
 Next: A5 is a proposal for the next batch, not a render. Use the three-lane test to check the rebuilt face without copying reference pixels. C3 needs two clearly visible boundaries of the front run without interpolating under the knot. Keep the minimum of ten distinct edits together.
 
 `python caras_por_orden_999.py original.png SELECCION_999_ESTUDIO.png PERFILES_1001_ESTUDIO.png output` (Python 3, Pillow, NumPy; `lote_perfiles_1001.py`).
+
+
+<a id="c3-front"></a>
+
+## Continuous C3 front face · 12:30 Madrid
+
+Clean crops were checked at the same scale. The visible front slopes down to the left; the return is a distinct branch. Windows follow a registered reference guide from y=228 to 240, extended as controls to y=225–227 and 241–242. In each row, the median of three central pixels is compared to two three-pixel bands (3–5 px from the centre). A row passes if both differences are ≥20 greyscale levels. The tolerant reading allows up to 2 px of lateral shift; it is not a width measurement or an edge trace. The threshold is diagnostic, not a rubric acceptance criterion.
+
+| Image | Fixed (of 13) | With tolerance (of 13) |
+| --- | ---: | ---: |
+| Reference | 13 | 13 |
+| 999 | 1 | 1 |
+| 1001 | 0 | 5 |
+
+(correction) C3: reconstruct one visible front face over y=228–237, following both flanks where seen in the reference, and connect it to the lower front without encroaching on the return (y=238–240 control). Leave the return, background and hidden side untouched. Verify continuity of both flanks, not just a lighter face; examine the junction and the whole foot. Do not copy reference pixels. F1b (1.10 nominal) and, to check occlusion order at the crossing, P3c (0.50 nominal); no score and no second correction counted for the occlusion check.
+
+A5 remains prepared. Exclude A1, B4 and C4 due to held-out turns; A2 and B1 lack corresponding branches near the overlap; A3 and A4 lack continuous anchors; protect the central runs of B2 and C2; B3 lacks a sufficiently continuous run; C1 has no new anchor; D1 and D3 have partial gains not counted again; D2 has no new visible join; D4 conflates rim and contact; this check does not separate D5 residue from the shadow. No render and no recounting of 1001 changes.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/frente_visible_c3.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/frente_visible_c3.py)

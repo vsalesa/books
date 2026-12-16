@@ -1,5 +1,8 @@
 # Strap outlines · 18 pending corrections
 
+**[Continuous C3 front face · 12:30 Madrid](../continuidad-curvas/revision/CARAS_POR_ORDEN_999.md#c3-front).** No repaint. On the same 13 rows, the front face contrasts with both sides on 13 in the reference, one in 999, and none in 1001. With ±2 px lateral tolerance, 1001 recovers five but still lacks a continuous face. Add C3 as a visible-face reconstruction separate from the return. Two prepared proposals (A5 and C3); ten required. 1001 rejected, 992 retained, master untouched; 48 comparisons.
+
+
 **[Held-out turn check · 12:00 Madrid](../continuidad-curvas/revision/LIMITAR_GIROS_999.md).** No repaint. A1, B4 and C4 meet the turn limit when all sections are used to fit, but fail on turns touching held-out sections. Better position error is not enough. This approach adds no correction to the batch; A5 stays prepared. 1001 rejected, 999 previous candidate, 992 retained, 982 base, master 452 untouched; 48 comparisons.
 
 
