@@ -1,5 +1,8 @@
 # Perfiles de las correas · 18 correcciones pendientes
 
+**[Control de continuidad del perfil · 10:30 Madrid](../continuidad-curvas/revision/TANGENTES_1001.md).** Sin repintar. En 185 cortes se obtienen 156 tríos de picos y 68 giros comparables. C4 añade hasta 31,4° de error de giro y B4 hasta 15,2° pese a mejorar posiciones. 1001 sigue descartada; 999 candidata previa, 992 retenida, 982 base, máster 452 intacto; 48 cotejos.
+
+
 **[Diez correcciones juntas 1001](../continuidad-curvas/revision/REVISION_1001.md).** Diez cambios distintos en una sola salida, 2.387 píxeles desde 999, sin solapes. De 26 lecturas comparables, 25 se acercan y una queda igual; en el pie entero vuelven quiebros en A1/A4, B4 y C4. No adoptar 1001. 999 candidata anterior, 992 retenida, 982 base, máster 452 intacto. 48 cotejos.
 
 

@@ -1,5 +1,8 @@
 # Strap outlines · 18 pending corrections
 
+**[Profile continuity check · 10:30 Madrid](../continuidad-curvas/revision/TANGENTES_1001.md).** No repaint. 185 sections yield 156 peak trios and 68 comparable turns. C4 adds up to 31.4° of turn error and B4 up to 15.2° despite better positions. 1001 remains rejected; 999 previous candidate, 992 retained, 982 base, master 452 untouched; 48 comparisons.
+
+
 **[Ten corrections together 1001](../continuidad-curvas/revision/REVISION_1001.md).** Ten distinct changes in one output, 2,387 pixels from 999, no overlap. Of 26 comparable readings, 25 move closer and one stays put; the full foot shows kinks again at A1/A4, B4 and C4. Do not adopt 1001. 999 previous candidate, 992 retained, 982 base, master 452 untouched. 48 comparisons.
 
 

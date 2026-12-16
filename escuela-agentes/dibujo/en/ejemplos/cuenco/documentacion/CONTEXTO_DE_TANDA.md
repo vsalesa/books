@@ -1,5 +1,8 @@
 # Bowl · What goes into the session context
 
+**[Profile continuity check · 10:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/TANGENTES_1001.md).** No repaint. 185 sections yield 156 peak trios and 68 comparable turns. C4 adds up to 31.4° of turn error and B4 up to 15.2° despite better positions. 1001 remains rejected; 999 previous candidate, 992 retained, 982 base, master 452 untouched; 48 comparisons. Next: prepare transitions that match position and tangent to intact segments on both sides of C4 and B4. Do not push the center and leave the rectangular mask to handle the end. Do not smooth the original or close detection gaps; D1/D3 are partial controls. Keep the minimum of ten distinct changes before the next render.
+
+
 **[Ten corrections together 1001](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1001.md).** Ten distinct changes in one output, 2,387 pixels from 999, no overlap. Of 26 comparable readings, 25 move closer and one stays put; the full foot shows kinks again at A1/A4, B4 and C4. Do not adopt 1001. 999 previous candidate, 992 retained, 982 base, master 452 untouched. 48 comparisons. Next: retain D1/D3 as evidence and review A3; do not repeat the four pushes that introduced kinks. At A5 separate tab and footbed using continuous coverage; at C3 build an entire front face rather than intensifying the same resampling. D4, D5, lengths and weave untouched.
 
 
