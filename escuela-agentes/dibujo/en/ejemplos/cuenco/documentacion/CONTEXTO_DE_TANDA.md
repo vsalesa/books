@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**[C4 return and D3 inner face · 19:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1002.md#vuelta-c4-d3).** Two distinct corrections are ready: C4 loses the bulge of the return; D3 retains the inner trough but its leather face does not recover volume. Eight proposals ready (A2, A5, B1, B4, C2, C3, C4, D3); minimum ten. D1 remains open. No new drawing. 1002 rejected, 992 retained, master untouched; 49 comparisons.
+
 **[Visible crest of A2 · 18:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/UNIONES_OCULTAS_992.md#cresta-a2).** The upper transition dominates in 26 of 27 reference probes; the lower transition dominates in all 27 probes in 999 and 1002. Rebuilding the crest of A is ready, without inferring or changing its width. Six proposals ready (A2, A5, B1, B4, C2, C3); minimum ten. No new drawing. 1002 rejected, 992 retained, master untouched; 49 comparisons.
 
 **[B4 contact with the footbed · 18:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1002.md#salida-b4).** The reference brightens continuously between the end of B and the footbed in all 36 probes; 999 and 1002 insert a dark band. B4 is prepared as a continuous contact, not a light patch or a change in length. Five proposals ready (A5, B1, B4, C2, C3); minimum ten. No new drawing. 1002 rejected, 992 retained, master untouched; 49 comparisons.

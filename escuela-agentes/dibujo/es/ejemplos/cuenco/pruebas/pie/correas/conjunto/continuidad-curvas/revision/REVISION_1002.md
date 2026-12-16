@@ -59,3 +59,19 @@ Recorte B4 de las tres imágenes limpias registradas. En cada vertical se compar
 Esta hipótesis cambia el límite de contacto, no vuelve a pintar la franja receptora ensayada en 1000 ni mueve sus extremos como 1001. La zona sigue abierta. Van cinco cambios delimitados para una sola pasada futura: A5, B1, B4, C2 y C3. No se repinta hasta reunir un mínimo de diez.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/salida_b4_1002.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/salida_b4_1002.py)
+
+<a id="vuelta-c4-d3"></a>
+
+## Vuelta de C4 y cara interior de D3 · 19:00 Madrid
+
+Se compararon el recorte limpio y la superposición al 50 %. Sondas horizontales a tres escalas (σ 0,7/1,0/1,4) y alturas desplazadas −1/0/+1 px. El máximo positivo asociado al fondo sólo se usa como referencia de contorno donde sigue la misma rama. Los pares interiores de D3 son transiciones de valor: no se interpretan como ancho.
+
+- **C4:** en y205 coinciden las bandas del borde de fondo (original x1275–1277; 999 y 1002 x1276–1277). Hacia y216 el original retiene la panza entre x1276–1277 y la copia se repliega a x1267–1270. En y218 sigue la separación: x1275–1276 frente a x1265–1267. No es un desplazamiento uniforme y el salto al cordón por debajo queda fuera.
+- (corrección) **C4:** reconstruir el contorno visible de la vuelta entre y207–219 como una panza continua que vira al nudo, conservando el arranque en y202–205, el nudo desde y221 y el frente C3. Dibujar un contorno propio ligado a la cara del retorno, no desplazar toda la forma ni forzar una curva por los extremos. Verificar el giro en alturas intermedias no usadas y a pie entero. F1b (1,10 nominal).
+- **D3:** en y304 el surco interior sigue cerca de su posición de referencia (original x1275–1276; 999 y 1002 x1274–1275), pero la subida inmediata hacia el cuero mide +10,07 a +23,48 en el original y +1,73 a +8,37 en las copias. El contorno de fondo alrededor de x1292–1293 coincide dentro de 1 px en esa altura. Corregir sólo la posición del surco no recupera la cara.
+- (corrección) **D3:** reconstruir la cara curva de cuero a la derecha del surco en y301–311, desde su cara visible hasta x1285 como máximo. Fijar el surco, la piel a su izquierda, el borde exterior y las secciones y298/313. No retocar el borrón D5 ni aplicar un brillo en raya. Comprobar la recuperación en varias alturas y que el ancho aparente no cambie. L5c (0,59 nominal), sin nuevos pesos efectivos ni notas.
+- **D1:** sin cambio preparado. En y257 se alternan dos ramas del original (x1280–1288) según la escala y la altura; una sola sonda no delimita ni el cabo ni el borde de cuero. No repetir el desplazamiento de 1001.
+
+Ocho propuestas distintas y compatibles: A2, A5, B1, B4, C2, C3, C4 y D3. No se repinta con menos de diez.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/vuelta_talon_1002.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/vuelta_talon_1002.py)

@@ -59,3 +59,19 @@ B4 crop from the three clean registered images. In each vertical section, compar
 This hypothesis changes the contact boundary. It does not repaint the receiving band tried in 1000 or shift the endpoints as in 1001. The item remains open. Five changes are defined for one future pass: A5, B1, B4, C2 and C3. No repaint before reaching the required ten.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/salida_b4_1002.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/salida_b4_1002.py)
+
+<a id="vuelta-c4-d3"></a>
+
+## C4 return and D3 inner face · 19:00 Madrid
+
+The clean crop and 50% overlay were compared. Horizontal probes at three scales (σ 0.7/1.0/1.4) and row offsets of −1/0/+1 px. The positive maximum at the background is used as a contour reference only when it follows the same branch. The inner D3 pairs are value transitions, not a width measurement.
+
+- **C4:** at y205 the background-edge bands agree (reference x1275–1277; 999 and 1002 x1276–1277). By y216 the reference retains its bulge at x1276–1277 while the copies tuck in to x1267–1270. At y218 the separation remains: x1275–1276 versus x1265–1267. This is not a uniform shift; the jump to the lace further down is excluded.
+- (corrección) **C4:** reconstruct the visible return contour from y207–219 as one continuous bulge turning into the knot, preserving the entry at y202–205, the knot from y221 and front face C3. Draw a contour for the return face rather than shifting the whole shape or forcing a curve through its endpoints. Check the turn at held-out intermediate heights and in the whole foot. F1b (1.10 nominal).
+- **D3:** at y304 the inner trough remains close to its reference position (reference x1275–1276; 999 and 1002 x1274–1275), but the immediate rise into leather is +10.07 to +23.48 in the reference and +1.73 to +8.37 in the copies. The background boundary around x1292–1293 agrees within 1 px at that height. Moving the trough alone does not recover the face.
+- (corrección) **D3:** reconstruct the curved leather face to the right of the trough in y301–311, from its exposed surface no farther than x1285. Hold the trough, the skin to its left, the outer edge and sections y298/313 fixed. Do not touch the D5 blur or apply a stripe highlight. Check that the recovery is present across multiple heights and that apparent width does not change. L5c (0.59 nominal); no new effective weights or scores.
+- **D1:** no prepared change. At y257 two reference branches alternate (x1280–1288) by scale and height; a single probe locates neither the lace tip nor the leather edge. Do not repeat the shift attempted in 1001.
+
+Eight distinct and compatible proposals: A2, A5, B1, B4, C2, C3, C4 and D3. No repaint below ten.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/vuelta_talon_1002.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/vuelta_talon_1002.py)
