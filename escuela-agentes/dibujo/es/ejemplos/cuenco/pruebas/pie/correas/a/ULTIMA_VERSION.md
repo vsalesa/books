@@ -1,5 +1,11 @@
 # Correa A · Última versión de estudio
 
+**16 dic., 05:30 Madrid · (corrección) A4 en 998.** Una sola cara sustituye el doble ribete de la 997; aún queda desvío arriba. A4 queda parcial, 998 candidata, 992 retenida, máster 452 intacto.
+
+![A4/B1 · 998](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/JUNTA_998_AB.jpg)
+
+[Una sola cara de A, encaje de B y piel del Aquiles 998](../conjunto/continuidad-curvas/revision/REVISION_998.md)
+
 **16 dic., 05:00 Madrid · (corrección) A4 en 997.** Se acerca el perfil en el recorte, pero el pie entero muestra dos ribetes. No incorporar; A4 sigue abierta, 992, 982 y máster 452 se conservan.
 
 ![A4/B1 · 997](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/JUNTA_997_AB.jpg)

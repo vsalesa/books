@@ -1,5 +1,11 @@
 # Current drawing comparison
 
+**Single A face, B overlap and Achilles skin 998.** All 18 markers reviewed. A4, B1 and D5 together in one output: 2,554 pixels from 992, including 60 at D5. The 997 double rim is gone, B enters beneath A more continuously and the smear is reduced. The overlap and shadow still do not match the original. 998 candidate, not adopted; 992 retained, 982 base, master 452 untouched. 45 comparisons since plate 953.
+
+[![998](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/JUNTA_998_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/JUNTA_998_PIE.jpg)
+
+[A1–D5 record](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_998.md) · [A4/B1](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/JUNTA_998_AB.jpg) · [D5](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/JUNTA_998_D5.jpg)
+
 **A-over-B junction 997.** All 18 markers reviewed. A4 and B1 together in one output: 577 pixels from 992, with no shortening, added weave or changes to D5. The A curve comes closer at measured sections but develops a double rim. B1 adjusts the visible lip but still does not tuck fully beneath A. Do not adopt 997. 992 retained study, 982 base, master 452 untouched. 44 comparisons since plate 953.
 
 [![997](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/JUNTA_997_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/JUNTA_997_PIE.jpg)

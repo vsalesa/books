@@ -33,7 +33,9 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** Dec 16, 05:00 Madrid · A-over-B junction 997 · 44 comparisons since plate 953.
+**Latest comparison for the SVG:** Dec 16, 05:30 Madrid · A face, B overlap and Achilles skin 998 · 45 comparisons since plate 953.
+
+[Single A face, B overlap and Achilles skin 998](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_998.md) · All 18 markers reviewed. A4, B1 and D5 together in one output: 2,554 pixels from 992, including 60 at D5. The 997 double rim is gone, B enters beneath A more continuously and the smear is reduced. The overlap and shadow still do not match the original. 998 candidate, not adopted; 992 retained, 982 base, master 452 untouched. 45 comparisons since plate 953.
 
 [A-over-B junction 997](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_997.md) · All 18 markers reviewed. A4 and B1 together in one output: 577 pixels from 992, with no shortening, added weave or changes to D5. The A curve comes closer at measured sections but develops a double rim. B1 adjusts the visible lip but still does not tuck fully beneath A. Do not adopt 997. 992 retained study, 982 base, master 452 untouched. 44 comparisons since plate 953.
 

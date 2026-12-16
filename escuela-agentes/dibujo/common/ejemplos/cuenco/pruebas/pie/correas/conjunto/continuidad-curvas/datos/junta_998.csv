@@ -1,0 +1,18 @@
+id,station,axis,original_candidate,study992,study998,measurement
+A4,309,x,1110,1094,1100,"selected transition, px"
+A4,321,x,1115,1101,1108,"selected transition, px"
+A4,330,x,1118,1107,1112,"selected transition, px"
+A4,342,x,1120,1113,1117,"selected transition, px"
+A4,348,x,1120,1115,1117,"selected transition, px"
+A4,363,x,1118,1115,1115,"selected transition, px"
+B1,1114,y,314,313,314,"selected transition, px"
+B1,1118,y,314,313,314,"selected transition, px"
+B1,1120,y,317,314,315,"selected transition, px"
+B1,1124,y,318,315,316,"selected transition, px"
+B1,1128,y,318,316,317,"selected transition, px"
+B1,1132,y,319,319,319,"selected transition, px"
+D5,269,1263,206.0,166.0,172.0,3x3 luminance median
+D5,269,1266,165.0,148.0,164.0,3x3 luminance median
+D5,271,1267,169.0,161.0,167.0,3x3 luminance median
+D5,269,1271,101.0,144.0,145.0,3x3 luminance median
+D5,274,1266,205.0,184.0,183.0,3x3 luminance median

@@ -33,7 +33,9 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 16 dic., 05:00 Madrid · Encuentro A sobre B 997 · 44 cotejos desde la lámina 953.
+**Último cotejo para el SVG:** 16 dic., 05:30 Madrid · Cara de A, encaje de B y piel del Aquiles 998 · 45 cotejos desde la lámina 953.
+
+[Una sola cara de A, encaje de B y piel del Aquiles 998](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_998.md) · Repasados los 18 puntos. A4, B1 y D5 juntos en una sola salida: 2.554 píxeles desde 992, 60 en D5. Se elimina el doble ribete de la 997, B entra bajo A con más continuidad y se atenúa el borrón. El encaje y la sombra aún no coinciden con el original. 998 candidata, no incorporada; 992 retenida, 982 base, máster 452 intacto. 45 cotejos desde la lámina 953.
 
 [Encuentro A sobre B 997](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_997.md) · Repasados los 18 puntos. A4 y B1 juntos en una sola salida: 577 píxeles desde 992, sin acortar, añadir trama ni tocar D5. La curva de A se acerca en las secciones medidas, pero aparece un ribete doble. B1 ajusta el labio visible y no termina de meterse bajo A. No adoptar 997. 992 estudio retenido, 982 base, máster 452 intacto. 44 cotejos desde la lámina 953.
 

@@ -1,5 +1,11 @@
 # Strap A · Latest study version
 
+**Dec 16, 05:30 Madrid · (corrección) A4 in 998.** One face replaces the 997 double rim; offset remains at the top. A4 stays partial, 998 candidate, 992 retained, master 452 untouched.
+
+![A4/B1 · 998](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/JUNTA_998_AB.jpg)
+
+[Single A face, B overlap and Achilles skin 998](../conjunto/continuidad-curvas/revision/REVISION_998.md)
+
 **Dec 16, 05:00 Madrid · (corrección) A4 in 997.** The profile is closer in the crop, but the whole foot shows two rims. Do not adopt; A4 remains open, 992, 982 and master 452 stay unchanged.
 
 ![A4/B1 · 997](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/JUNTA_997_AB.jpg)

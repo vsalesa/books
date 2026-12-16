@@ -1,5 +1,9 @@
 # Perfiles de las correas · 18 correcciones pendientes
 
+**998.** Repasados los 18 puntos. A4, B1 y D5 juntos en una sola salida: 2.554 píxeles desde 992, 60 en D5. Se elimina el doble ribete de la 997, B entra bajo A con más continuidad y se atenúa el borrón. El encaje y la sombra aún no coinciden con el original. 998 candidata, no incorporada; 992 retenida, 982 base, máster 452 intacto. 45 cotejos desde la lámina 953.
+
+[Registro de los 18 puntos](../continuidad-curvas/revision/REVISION_998.md)
+
 **997.** Repasados los 18 puntos. A4 y B1 juntos en una sola salida: 577 píxeles desde 992, sin acortar, añadir trama ni tocar D5. La curva de A se acerca en las secciones medidas, pero aparece un ribete doble. B1 ajusta el labio visible y no termina de meterse bajo A. No adoptar 997. 992 estudio retenido, 982 base, máster 452 intacto. 44 cotejos desde la lámina 953.
 
 [Registro de los 18 puntos](../continuidad-curvas/revision/REVISION_997.md)
