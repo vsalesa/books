@@ -4,6 +4,8 @@
 
 [![999](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/SELECCION_999_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/SELECCION_999_PIE.jpg)
 
+[Contact strips near A5, B4 and D4 · 06:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/PARES_APOYO_999.md)
+
 [A1–D5 record](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_999.md)
 
 **Single A face, B overlap and Achilles skin 998.** All 18 markers reviewed. A4, B1 and D5 together in one output: 2,554 pixels from 992, including 60 at D5. The 997 double rim is gone, B enters beneath A more continuously and the smear is reduced. The overlap and shadow still do not match the original. 998 candidate, not adopted; 992 retained, 982 base, master 452 untouched. 45 comparisons since plate 953.

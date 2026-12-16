@@ -4,6 +4,8 @@
 
 [![999](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/SELECCION_999_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/SELECCION_999_PIE.jpg)
 
+[Franjas de apoyo junto a A5, B4 y D4 · 06:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/PARES_APOYO_999.md)
+
 [Registro A1–D5](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_999.md)
 
 **Una sola cara de A, encaje de B y piel del Aquiles 998.** Repasados los 18 puntos. A4, B1 y D5 juntos en una sola salida: 2.554 píxeles desde 992, 60 en D5. Se elimina el doble ribete de la 997, B entra bajo A con más continuidad y se atenúa el borrón. El encaje y la sombra aún no coinciden con el original. 998 candidata, no incorporada; 992 retenida, 982 base, máster 452 intacto. 45 cotejos desde la lámina 953.
