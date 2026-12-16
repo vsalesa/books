@@ -33,7 +33,15 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 16 dic., 00:30 Madrid · Máscaras de material en cinco encuentros 991 · 38 cotejos desde la lámina 953.
+**Último cotejo para el SVG:** 16 dic., 01:00 Madrid · Selección de pruebas de encaje 992 · 39 cotejos desde la lámina 953.
+
+### Selección de pruebas de encaje 992
+
+Revisados los 18 puntos antes de componer. En una salida se revierten los tres retoques descartados de 991 (A3/B4/D4; 1.390 píxeles) y se conservan B1/C4 sin retoque nuevo (1.002 píxeles frente a 990). Se comprueban 11 muestras candidatas en tres zonas. 992 es selección de estudios, no base aprobada. D5 y máster 452 intactos; siguen 18 casillas abiertas.
+
+[Registro numerado de los 18 puntos](pruebas/pie/correas/conjunto/encajes-visibles/revision/REVISION_992.md) · [Pie entero/rojo](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/ENCAJES_992_PIE.jpg) · [Muestras de material](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/MUESTRAS_RECEPTORAS_992.jpg) · [Lecturas](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/datos/muestras_receptoras_992.csv) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/scripts/conservar_encajes_992.py)
+
+No regenerar este compuesto. Para B4/D4, localizar de nuevo el contacto en la foto y buscar dos o más muestras del mismo plano entre las fibras y la sombra; no copiar la cuña oscura. Para A3, comprobar el gradiente de la piel antes de redibujar el cuero. Mantener el repaso A1–D5 antes de la siguiente ejecución.
 
 ### Máscaras de material en cinco encuentros 991
 

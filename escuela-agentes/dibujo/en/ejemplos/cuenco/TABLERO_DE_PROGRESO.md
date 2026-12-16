@@ -33,7 +33,15 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** Dec 16, 00:30 Madrid · Material masks at five junctions 991 · 38 comparisons since plate 953.
+**Latest comparison for the SVG:** Dec 16, 01:00 Madrid · Junction study selection 992 · 39 comparisons since plate 953.
+
+### Junction study selection 992
+
+All 18 markers checked before compositing. One output reverts the three rejected 991 edits (A3/B4/D4; 1,390 pixels) and retains B1/C4 without new paint (1,002 pixels vs 990). Eleven candidate samples are checked across three areas. 992 is a study selection, not an accepted baseline. D5 and master 452 unchanged; 18 markers remain open.
+
+[Numbered record of all 18 points](pruebas/pie/correas/conjunto/encajes-visibles/revision/REVISION_992.md) · [Whole foot/red](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/ENCAJES_992_PIE.jpg) · [Material samples](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/MUESTRAS_RECEPTORAS_992.jpg) · [Readings](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/datos/muestras_receptoras_992.csv) · [Script](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/scripts/conservar_encajes_992.py)
+
+Do not regenerate this composite. For B4/D4, relocate the contact in the source and find two or more samples of the same plane between the weave and shadow; do not copy the dark wedge. For A3, check skin gradient before redrawing leather. Keep the A1–D5 preflight before the next render.
 
 ### Material masks at five junctions 991
 

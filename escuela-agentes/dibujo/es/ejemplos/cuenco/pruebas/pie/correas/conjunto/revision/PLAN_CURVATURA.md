@@ -1,5 +1,9 @@
 # Perfiles de las correas · 18 correcciones pendientes
 
+**Seguimiento 992:** Revisados los 18 puntos antes de componer. En una salida se revierten los tres retoques descartados de 991 (A3/B4/D4; 1.390 píxeles) y se conservan B1/C4 sin retoque nuevo (1.002 píxeles frente a 990). Se comprueban 11 muestras candidatas en tres zonas. 992 es selección de estudios, no base aprobada. D5 y máster 452 intactos; siguen 18 casillas abiertas.
+
+[Repaso completo A1–D5 y resultados](../encajes-visibles/revision/REVISION_992.md)
+
 **Seguimiento 991:** Revisados los 18 puntos antes de intervenir. Cinco correcciones juntas con máscaras de material (2.392 píxeles frente a 990); B1 y C4 parciales, A3/B4/D4 descartadas. 991 es estudio; D5, la base 982 y el máster 452 siguen intactos. Las 18 casillas quedan abiertas.
 
 [Repaso completo A1–D5 y resultados](../encajes-visibles/revision/REVISION_991.md)

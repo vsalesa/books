@@ -1,5 +1,9 @@
 # Strap outlines · 18 pending corrections
 
+**992 follow-up:** All 18 markers checked before compositing. One output reverts the three rejected 991 edits (A3/B4/D4; 1,390 pixels) and retains B1/C4 without new paint (1,002 pixels vs 990). Eleven candidate samples are checked across three areas. 992 is a study selection, not an accepted baseline. D5 and master 452 unchanged; 18 markers remain open.
+
+[Full A1–D5 preflight and results](../encajes-visibles/revision/REVISION_992.md)
+
 **991 follow-up:** All 18 markers reviewed before painting. Five corrections together with material masks (2,392 pixels vs 990); B1 and C4 partial, A3/B4/D4 rejected. 991 is a study; D5, baseline 982 and master 452 unchanged. All 18 markers remain open.
 
 [Full A1–D5 preflight and results](../encajes-visibles/revision/REVISION_991.md)
