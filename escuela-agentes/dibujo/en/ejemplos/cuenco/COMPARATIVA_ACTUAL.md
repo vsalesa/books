@@ -1,5 +1,11 @@
 # Current drawing comparison
 
+**Separated outer contour 995.** All 18 markers reviewed. One output: A1/B2/B3 from 994 are retained exactly (700 pixels vs 992, without re-running those edits), and the stepped C4 edge is replaced by a new mask (298 pixels vs 992). No shortening or weave added. 995 is a candidate, neither adopted nor approved; 992 retained, 982 base, master 452, knot and D5 untouched. 42 comparisons since plate 953.
+
+[![995](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CANTO_995_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CANTO_995_PIE.jpg)
+
+[A1–D5 record](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_995.md) · [C4](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CANTO_995_C4.jpg)
+
 **Four contour segments 994.** All 18 markers were reviewed before drawing. Four corrections in one output, 936 pixels vs 992, with no shortening, separate value change, or added texture. A1/B2/B3 improve locally; C4 introduces a step. Do not adopt 994. 992 retained study, 982 general base; master 452, D5 and knot untouched. 41 comparisons since plate 953.
 
 [![994](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CURVAS_994_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CURVAS_994_PIE.jpg)

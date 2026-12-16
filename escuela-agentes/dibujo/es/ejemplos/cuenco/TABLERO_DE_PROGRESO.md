@@ -33,7 +33,9 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 16 dic., 03:00 Madrid · Cuatro tramos de perfil 994 · 41 cotejos desde la lámina 953.
+**Último cotejo para el SVG:** 16 dic., 03:30 Madrid · Contorno exterior separado 995 · 42 cotejos desde la lámina 953.
+
+[Contorno exterior separado 995](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_995.md) · Revisados los 18 puntos. Una sola salida: se conservan exactamente A1/B2/B3 de la 994 (700 píxeles frente a 992, sin reejecutarlos) y se sustituye el C4 escalonado por una máscara nueva (298 píxeles frente a 992). No acorta ni añade trama. 995 candidata, no incorporada ni aprobada; 992 retenida, 982 base, máster 452, nudo y D5 intactos. 42 cotejos desde la lámina 953.
 
 [Cuatro tramos de perfil 994](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_994.md) · Los 18 puntos se revisaron antes del dibujo. Cuatro correcciones en una sola salida, 936 píxeles frente a 992, sin acortar, cambiar valores por separado ni añadir textura. A1/B2/B3 muestran acercamiento local; C4 introduce un escalón. No adoptar 994. 992 estudio retenido, 982 base general; máster 452, D5 y nudo sin intervenir. 41 cotejos desde la lámina 953.
 

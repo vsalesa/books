@@ -1,5 +1,7 @@
 # Correa A · Última versión de estudio
 
+**16 dic., 03:30 Madrid · A1 sin cambio en 995.** Conserva exactamente la intervención de la 994; no se amplió ni se repintó la correa A. Sigue parcial y su recorte anterior sigue vigente. [Contorno exterior separado 995](../conjunto/continuidad-curvas/revision/REVISION_995.md)
+
 **16 dic., 03:00 Madrid · (corrección) A1, estudio 994.** El arco se ajusta localmente en x950/958; el pie entero no muestra mejora clara. A1 sigue parcial y A2–A5 abiertas. La 994 no sustituye a la 992, 982 ni al máster 452.
 
 ![A1 · 994](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CURVAS_994_A1.jpg)

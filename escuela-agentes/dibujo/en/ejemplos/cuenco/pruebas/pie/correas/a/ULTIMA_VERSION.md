@@ -1,5 +1,7 @@
 # Strap A · Latest study version
 
+**Dec 16, 03:30 Madrid · A1 unchanged in 995.** Retains the 994 edit exactly; strap A was neither widened nor repainted. It remains partial, and its previous crop still applies. [Separated outer contour 995](../conjunto/continuidad-curvas/revision/REVISION_995.md)
+
 **Dec 16, 03:00 Madrid · (corrección) A1, study 994.** Local changes at x950/958; no clear whole-foot improvement. A1 remains partial and A2–A5 open. Study 994 does not replace 992, 982, or master 452.
 
 ![A1 · 994](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CURVAS_994_A1.jpg)

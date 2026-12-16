@@ -1,5 +1,9 @@
 # Perfiles de las correas · 18 correcciones pendientes
 
+**995.** Revisados los 18 puntos. Una sola salida: se conservan exactamente A1/B2/B3 de la 994 (700 píxeles frente a 992, sin reejecutarlos) y se sustituye el C4 escalonado por una máscara nueva (298 píxeles frente a 992). No acorta ni añade trama. 995 candidata, no incorporada ni aprobada; 992 retenida, 982 base, máster 452, nudo y D5 intactos. 42 cotejos desde la lámina 953.
+
+[Registro de los 18 puntos](../continuidad-curvas/revision/REVISION_995.md)
+
 **994.** Los 18 puntos se revisaron antes del dibujo. Cuatro correcciones en una sola salida, 936 píxeles frente a 992, sin acortar, cambiar valores por separado ni añadir textura. A1/B2/B3 muestran acercamiento local; C4 introduce un escalón. No adoptar 994. 992 estudio retenido, 982 base general; máster 452, D5 y nudo sin intervenir. 41 cotejos desde la lámina 953.
 
 [Registro de los 18 puntos](../continuidad-curvas/revision/REVISION_994.md)
