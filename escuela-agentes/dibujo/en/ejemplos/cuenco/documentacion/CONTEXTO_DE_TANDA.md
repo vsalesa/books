@@ -1,5 +1,8 @@
 # Bowl · What goes into the session context
 
+**[D4 support transition · 14:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1000.md#apoyo-d4).** No repaint. At both D4 entry stations the reference separates the middle plane from the upper one at all three tested heights; 999 and 1001 do not. Scope a reconstruction of that face without touching the rim. B4 remains open. Five proposals prepared (A5, B1, C3, D4, D5); ten required. 1001 rejected, master untouched; 48 comparisons.
+
+
 **[Outer shoulder of the D5 shadow · 13:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_998.md#hombro-d5).** No repaint. At six heights the faint Achilles blur extends 11–13 px from the core in 999 versus 7–8 in the reference; these sections do not show a second detached mark. Prepare D5 without moving the shadow core. Four proposals (A5, B1, C3 and D5); ten required. 1001 rejected, 992 retained, master untouched; 48 comparisons.
 
 

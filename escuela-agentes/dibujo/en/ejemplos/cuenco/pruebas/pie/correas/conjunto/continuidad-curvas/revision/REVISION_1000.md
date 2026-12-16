@@ -26,3 +26,18 @@ Upper faces and turns are interpolated from an adjacent section of 999 itself, p
 - [ ] (corrección) **D5** · Partial from 998 retained, 60 identical pixels; a diffuse trace remains.
 
 Do not repeat or intensify the tone of these two patches. Reconstruction must start from two faces and their visible geometric boundaries, without continuing under an occluder. Until there are new contact anchors, rotate to A3 or C3 without changing their stable neighbors.
+
+
+<a id="apoyo-d4"></a>
+
+## D4 support transition · 14:00 Madrid
+
+Compare three 3 × 3 medians per station (upper face, middle face, and lower control), shifting the full triple vertically by −1, 0 or +1 px. The clean crop and 50% overlay bound the hypothesis; peaks are not shifted and width is not measured.
+
+- **D4:** at x=1259, the middle face exceeds the upper in greyscale by 27–43 at all three reference sections; the difference is −6 to +2 in 999 and 1001. At x=1264 it is +41 to +65 in the reference and −4 to 0 in both studies. By contrast, at x=1274 the reference ordering changes sign with a 1 px shift and is excluded. No second parallel edge is needed at the leftward entry: at x=1259 the reference middle face and the control beneath it are nearly equal (absolute difference ≤4), not a bright added line.
+- **B4:** at x=1203 the middle-to-lower transition is +46 to +76 in the reference, +2 to +13 in 999, and −2 to +26 in 1001. This difference does not justify shifting the edge or reusing the adjustment. At x=1208 the ordering of the upper two faces also changes; a homologous endpoint for a new correction remains unlocated.
+- (correction) **D4:** reconstruct the entry's middle plane around x=1259–1266 as a continuation of the existing supporting plane to the left; do not interpolate a bright strip from the rim or repeat the 1000 adjustment. Protect the lower run, silhouette and D's leather end; do not connect to the ambiguous segment at x≥1269. Require the middle surface to read without a new line and preserve the lower control. P5a (0.40 nominal); diagnosed contact, no new study validation. No effective weight or score changes.
+
+A5/B1/C3/D4/D5 prepared, not executed. A1/B4/C4 fail the turn check or lack a new junction; A2 lacks material separation; A3/A4 lack continuous anchors; keep B2/C2 as controls; B3 lacks a sufficient run; C1 lacks a new anchor; D1/D3 are not counted again; D2 lacks an upper join. No repaint with five.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/puentes_apoyo_999.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/puentes_apoyo_999.py)

@@ -1,5 +1,8 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**[Transición de apoyo bajo D4 · 14:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1000.md#apoyo-d4).** Sin repintar. En las dos estaciones de entrada del apoyo D4, el original separa el plano intermedio del superior a las tres alturas probadas; 999 y 1001 no. Se acota una reconstrucción de esa cara, sin tocar el canto. B4 sigue abierto. Cinco propuestas preparadas (A5, B1, C3, D4, D5); mínimo diez. 1001 descartada y máster intacto; 48 cotejos.
+
+
 **[Borde exterior de la sombra D5 · 13:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_998.md#hombro-d5).** Sin repintar. A seis alturas el difuminado superficial del Aquiles alcanza 11–13 px desde el núcleo en 999, frente a 7–8 en el original; no forma una segunda mancha separada en esas secciones. Se prepara D5 sin mover el núcleo de la sombra. Cuatro propuestas (A5, B1, C3 y D5); mínimo diez. 1001 descartada, 992 retenida, máster intacto; 48 cotejos.
 
 

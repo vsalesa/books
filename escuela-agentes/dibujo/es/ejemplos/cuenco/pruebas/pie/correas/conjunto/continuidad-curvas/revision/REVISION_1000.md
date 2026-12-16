@@ -26,3 +26,18 @@ Planos superiores y giros interpolados desde una sección vecina de la propia 99
 - [ ] (corrección) **D5** · Conservado parcial de 998, 60 píxeles idénticos; queda un resto difuso.
 
 No repetir ni intensificar el tono de estos dos parches. La reconstrucción debe partir de dos caras y sus límites visibles en la geometría, sin continuar bajo material oculto. Mientras no haya anclas de apoyo nuevas, rotar a A3 o C3 sin retocar sus vecinos estables.
+
+
+<a id="apoyo-d4"></a>
+
+## Transición de apoyo bajo D4 · 14:00 Madrid
+
+Se comparan tres medianas de 3 × 3 píxeles por estación (cara superior, intermedia y control inferior), con desplazamientos verticales comunes −1, 0, +1 px para cada terna. El recorte limpio y la superposición al 50 % delimitan la hipótesis; no se trasladan máximos ni se mide el ancho.
+
+- **D4:** en x=1259, el claro intermedio supera al superior en 27–43 niveles de gris en las tres secciones del original; en 999 y 1001 la diferencia es de −6 a +2. En x=1264 son +41 a +65 en el original y −4 a 0 en ambas copias. Por contraste, en x=1274 el orden del original cambia de signo al variar 1 px, por lo que queda fuera. La entrada hacia la izquierda no necesita que se invente un segundo borde paralelo: en x=1259 la cara intermedia y el control por debajo son casi iguales en el original (diferencia absoluta ≤4), a diferencia de una raya aclarada.
+- **B4:** en x=1203 el paso de intermedia a inferior es +46 a +76 en el original, pero +2 a +13 en 999 y −2 a +26 en 1001. La diferencia no autoriza a empujar el borde ni a reutilizar el ajuste. En x=1208 también cambia el orden de las dos caras superiores; sigue sin localizarse el extremo homólogo al que anclar una nueva corrección.
+- (corrección) **D4:** reconstruir el plano intermedio de la entrada, en torno a x=1259–1266, como continuación del plano portante existente a la izquierda; no interpolar una banda brillante a partir del canto ni repetir el ajuste de 1000. Proteger tramo inferior, contorno y extremo del cuero de D; no conectar al tramo ambiguo x≥1269. Exigir que la superficie intermedia se lea sin línea nueva y que el control inferior se conserve. P5a (0,40 nominal); apoyo diagnosticado, no comprobado en una prueba nueva. Sin cambio de peso efectivo ni nota.
+
+A5/B1/C3/D4/D5 preparadas, sin ejecutar. A1/B4/C4 no superan el control de giros o no tienen nuevo empalme; A2 no separa materiales; A3/A4 sin apoyos seguidos; B2/C2 mantienen control; B3 sin tramo suficiente; C1 sin ancla nueva; D1/D3 no se recuentan como cambios nuevos; D2 sin empalme superior. No dibujar con cinco.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/puentes_apoyo_999.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/puentes_apoyo_999.py)
