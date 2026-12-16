@@ -1,5 +1,9 @@
 # Bowl · What goes into the session context
 
+**Dec 16, 02:30 Madrid · Outer profiles.** A1–D5 reviewed. C4 goes from projecting to sitting inside: do not narrow it. Lower D2 control within ±1 px; do not redraw the arc. Next: verify where the C4 return ends and the knot starts; look for usable independent anchors before painting. No new drawing; 993 still displayed, 992 retained, 982 base, master and D5 untouched. Still 40 comparisons.
+
+[C4 and D2 outer profiles · 02:30 Madrid](../pruebas/pie/correas/conjunto/revision/PLAN_CURVATURA.md)
+
 **Dec 16, 02:00 Madrid · Flat masses at A3, A5, B4, C4 and D4.** All 18 markers reviewed; five junctions traced without painting. The shapes show that A3 needs more than a line and that the receiving planes of B4/D4 cannot be followed continuously. C4 has a visible outer edge to verify before another study. 993 remains in the comparison; 992 retained study, 982 base, master and D5 untouched. Still 40 comparisons since plate 953; no new drawing.
 
 **Dec 16, 01:30 Madrid · Receiving-plane contrast 993 · 40 comparisons since plate 953.** All 18 markers reviewed before painting. One output with three relative-gradient corrections A3/B4/D4 (737 pixels vs 992). Local readings improve but the whole-foot junctions do not. Do not adopt 993. Retain 992 as a selection of studies, 982 as overall base and master 452 unchanged. D5 and strap lengths untouched. Do not repeat tonal tweaks or local samples at A3/B4/D4. Before another drawing, test the fit in an unshaded block-in (leather, skin, footbed, rim) and verify that the junctions read at final size. If two limits are not visible, keep the point open. Keep the full A1–D5 preflight.

@@ -18,6 +18,8 @@
 
 [Seven-junction diagnosis, no repaint](pruebas/pie/correas/conjunto/encajes-visibles/revision/ORDEN_PLANOS_990.md)
 
+[C4 and D2 outer profiles · 02:30 Madrid](pruebas/pie/correas/conjunto/revision/PLAN_CURVATURA.md)
+
 [Flat shapes at five junctions](pruebas/pie/correas/conjunto/encajes-visibles/revision/MASAS_VISIBLES_992.md)
 
 [![993](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/RECEPTORES_993_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/RECEPTORES_993_PIE.jpg)

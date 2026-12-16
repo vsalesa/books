@@ -1,5 +1,9 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**16 dic., 02:30 Madrid · Perfiles exteriores.** A1–D5 revisados. C4 pasa de sobresalir a quedar dentro: no estrechar. Control bajo D2 dentro de ±1 px; no redibujar el arco. Próximo: validar en el extremo de C4 dónde acaba la vuelta y empieza el nudo; buscar anclas independientes útiles antes de intervenir. Sin otro dibujo; 993 sigue expuesta, 992 retenida, 982 base, máster y D5 intactos. Se mantienen 40 cotejos.
+
+[Perfiles exteriores C4 y D2 · 02:30 Madrid](../pruebas/pie/correas/conjunto/revision/PLAN_CURVATURA.md)
+
 **16 dic., 02:00 Madrid · Masas sin sombreado de A3, A5, B4, C4 y D4.** Se revisaron los 18 puntos; cinco encuentros trazados sin pintar. Las formas confirman que en A3 no basta una raya; en B4/D4 los receptores no se siguen de forma continua. C4 tiene un contorno exterior visible que se puede verificar antes de otro ensayo. 993 sigue en la comparativa; 992 estudio retenido, 982 base, máster y D5 intactos. Se mantienen 40 cotejos desde la lámina 953; no se creó otro dibujo.
 
 **16 dic., 01:30 Madrid · Contraste de planos receptores 993 · 40 cotejos desde la lámina 953.** Se revisaron los 18 puntos antes de intervenir. Una salida con tres correcciones de gradiente relativo A3/B4/D4 (737 píxeles frente a 992). Mejoran lecturas locales, pero no se aprecia un mejor encaje en el pie entero. No adoptar 993. Se conservan 992 como selección de estudios, 982 como base general y máster 452 intacto. D5 y los largos no se tocaron. No repetir retoques de valor o muestras locales en A3/B4/D4. Antes de otro dibujo, probar el encaje en un esquema de masas separadas sin sombreado (cuero, piel, plantilla, canto) y validar que las uniones se entienden a tamaño final. Si no se ven dos límites, dejar el punto pendiente. Mantener el repaso completo A1–D5.

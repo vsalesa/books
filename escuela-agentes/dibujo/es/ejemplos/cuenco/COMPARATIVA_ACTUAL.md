@@ -18,6 +18,8 @@
 
 [Diagnóstico de siete uniones, sin repintar](pruebas/pie/correas/conjunto/encajes-visibles/revision/ORDEN_PLANOS_990.md)
 
+[Perfiles exteriores C4 y D2 · 02:30 Madrid](pruebas/pie/correas/conjunto/revision/PLAN_CURVATURA.md)
+
 [Masas sin sombreado en cinco encuentros](pruebas/pie/correas/conjunto/encajes-visibles/revision/MASAS_VISIBLES_992.md)
 
 [![993](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/RECEPTORES_993_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/RECEPTORES_993_PIE.jpg)

@@ -1,5 +1,33 @@
 # Strap outlines · 18 pending corrections
 
+## C4 and D2 outer profiles · 02:30 Madrid
+
+All 18 map markers were reviewed before deciding. No repaint: 27 horizontal scans on the clean registered original and 992. These are x positions, not widths or perpendicular cuts. Weak peaks, competing peaks, window limits, and unstable profiles or profiles without light background are rejected. The 50% overlay only checks location.
+
+[Comparison](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/PERFILES_EXTERIORES_992.jpg) · [CSV](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/datos/perfiles_exteriores_992.csv) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/scripts/medir_perfiles_exteriores_992.py)
+
+C4: 8/13 candidate pairs. It projects +3 px at y=200, crosses at y=204 and sits −5 px inside at y=210; two original peaks compete between y=192 and 198. Do not narrow the return: verify the knot junction before moving the contour continuously. D2: 10/14 candidate pairs. Valid pairs between y=289 and 313 are within ±1 px; above that are gaps and offsets of −2 to −2.5 px. Do not redraw the lower arc. F1b (1.10 nominal, rubric at 06e9ad7); assisted diagnosis, no effective weight assigned, no new score or closed boxes.
+
+- [ ] (corrección) **A1** · The skin fold competes with the leather arch.
+- [ ] (corrección) **A2** · There is no shared visible continuation at the crossing crest.
+- [ ] (corrección) **A3** · The band between skin and leather still lacks two matching anchors.
+- [ ] (corrección) **A4** · The lower turn ends at the contact; measuring it in isolation would confuse the rims.
+- [ ] (corrección) **A5** · The shared boundary of the three pieces is unresolved in 992.
+- [ ] (corrección) **B1** · The remaining step coincides with the shadow under A; do not repeat lightening.
+- [ ] (corrección) **B2** · The smoothed section alone does not establish the whole curve.
+- [ ] (corrección) **B3** · The edge shadow and the change in slope overlap.
+- [ ] (corrección) **B4** · The footbed cannot be followed continuously to the tip in 992.
+- [ ] (corrección) **C1** · The upper turn against skin is not a silhouette against the background.
+- [ ] (corrección) **C2** · The lower ripple still lacks clean controls on both sides.
+- [ ] (corrección) **C3** · The knot hides the entry of both edges; do not infer it.
+- [ ] (corrección) **C4** · Scans: the sign changes, not a constant excess of width.
+- [ ] (corrección) **D1** · The transition beside the loose end gives no unambiguous junction.
+- [ ] (corrección) **D2** · Scans: lower center nearly aligned; upper edge detected intermittently.
+- [ ] (corrección) **D3** · The inner transition still shares a signal with the skin fold.
+- [ ] (corrección) **D4** · The strip between footbed and leather contact cannot be followed.
+- [ ] (corrección) **D5** · The blur and short contact shadow are evaluated separately; no new skin mask has been validated.
+
+
 [Flat shapes at five junctions](../encajes-visibles/revision/MASAS_VISIBLES_992.md)
 
 **993 follow-up:** All 18 markers reviewed before painting. One output with three relative-gradient corrections A3/B4/D4 (737 pixels vs 992). Local readings improve but the whole-foot junctions do not. Do not adopt 993. Retain 992 as a selection of studies, 982 as overall base and master 452 unchanged. D5 and strap lengths untouched.

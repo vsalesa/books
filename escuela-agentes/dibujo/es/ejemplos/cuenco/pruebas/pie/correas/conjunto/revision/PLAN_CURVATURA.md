@@ -1,5 +1,33 @@
 # Perfiles de las correas · 18 correcciones pendientes
 
+## Perfiles exteriores C4 y D2 · 02:30 Madrid
+
+Se recorrieron los 18 puntos del mapa antes de decidir. No se repintó: se midieron 27 secciones horizontales sobre el original registrado y la 992 limpios. Son posiciones en x, no anchuras ni cortes perpendiculares. Se rechazan picos débiles, competidores, límites de ventana y perfiles inestables o sin fondo claro. La superposición al 50 % solo sirve para comprobar la ubicación.
+
+[Lámina](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/imagenes/PERFILES_EXTERIORES_992.jpg) · [CSV](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/datos/perfiles_exteriores_992.csv) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/encajes-visibles/scripts/medir_perfiles_exteriores_992.py)
+
+C4: 8/13 pares candidatos. Saliente de +3 px en y=200, se cruza en y=204 y entra −5 px en y=210; entre y=192 y 198 compiten dos picos del original. No estrechar la vuelta: comprobar el empalme con el nudo antes de mover el perfil de forma continua. D2: 10/14 pares candidatos. Entre y=289 y 313 los pares válidos están a ±1 px; arriba hay huecos y desviaciones de −2 a −2,5 px. No rehacer el arco inferior. F1b (1,10 nominal, rúbrica vigente a 06e9ad7); diagnóstico asistido, sin peso efectivo asignado, sin nueva nota ni casillas cerradas.
+
+- [ ] (corrección) **A1** · El pliegue de piel compite con el arco del cuero.
+- [ ] (corrección) **A2** · En la cresta del cruce no se ve una continuación común.
+- [ ] (corrección) **A3** · La banda entre piel y cuero sigue sin dos anclas homólogas.
+- [ ] (corrección) **A4** · El giro inferior termina en el apoyo; medir aislado confundiría los cantos.
+- [ ] (corrección) **A5** · Falta resolver la frontera común de las tres piezas en 992.
+- [ ] (corrección) **B1** · El escalón restante coincide con la sombra bajo A; no repetir aclarado.
+- [ ] (corrección) **B2** · El tramo suavizado no establece por sí solo el arco completo.
+- [ ] (corrección) **B3** · La sombra del canto y el cambio de pendiente se superponen.
+- [ ] (corrección) **B4** · No se sigue la plantilla hasta el remate de forma continua en 992.
+- [ ] (corrección) **C1** · El giro alto contra piel no se puede tratar como borde contra fondo.
+- [ ] (corrección) **C2** · La ondulación inferior aún carece de controles limpios a ambos lados.
+- [ ] (corrección) **C3** · El nudo oculta la entrada de ambos cantos; no inferirla.
+- [ ] (corrección) **C4** · Sondas: cambio de signo, no un exceso constante de ancho.
+- [ ] (corrección) **D1** · La transición con el cabo no da un empalme inequívoco.
+- [ ] (corrección) **D2** · Sondas: centro inferior casi alineado; borde superior discontinuo en la detección.
+- [ ] (corrección) **D3** · La transición interior aún comparte señal con el pliegue de piel.
+- [ ] (corrección) **D4** · No se sigue el corredor entre plantilla y contacto de cuero.
+- [ ] (corrección) **D5** · El borrón y la sombra corta se evalúan aparte; sin nueva máscara de piel validada.
+
+
 [Masas sin sombreado en cinco encuentros](../encajes-visibles/revision/MASAS_VISIBLES_992.md)
 
 **Seguimiento 993:** Se revisaron los 18 puntos antes de intervenir. Una salida con tres correcciones de gradiente relativo A3/B4/D4 (737 píxeles frente a 992). Mejoran lecturas locales, pero no se aprecia un mejor encaje en el pie entero. No adoptar 993. Se conservan 992 como selección de estudios, 982 como base general y máster 452 intacto. D5 y los largos no se tocaron.
