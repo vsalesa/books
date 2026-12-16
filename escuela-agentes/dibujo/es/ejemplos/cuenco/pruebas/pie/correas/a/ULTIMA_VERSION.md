@@ -1,5 +1,11 @@
 # Correa A · Última versión de estudio
 
+**16 dic., 03:00 Madrid · (corrección) A1, estudio 994.** El arco se ajusta localmente en x950/958; el pie entero no muestra mejora clara. A1 sigue parcial y A2–A5 abiertas. La 994 no sustituye a la 992, 982 ni al máster 452.
+
+![A1 · 994](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CURVAS_994_A1.jpg)
+
+[Cuatro tramos de perfil 994](../conjunto/continuidad-curvas/revision/REVISION_994.md)
+
 **15 dic., 20:30 Madrid · Piel de F1 junto a A 986 · 33 cotejos desde la lámina 953.** **(corrección) A/F1:** revertí solo el arrastre de píxeles de la 981 en la piel junto al dedo. Se atenúa la banda borrosa, pero queda una junta triangular y la unión no gana naturalidad a tamaño de pie entero. **Estado:** 282 píxeles de 982 cambian, todos heredados de 981 en la máscara. No es un ajuste de ancho: no hay dos bordes homólogos. 986 no se incorpora; 982 base de estudio, 452 máster intacto, diagonal sin tocar. N1 parcial, N2/N3 no aceptados, N4 sin medir, nota igual.
 
 ![Estudio 986](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/imagenes/PIE_A_REVERSION_PIEL_F1_ESTUDIO.png)

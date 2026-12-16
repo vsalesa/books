@@ -5,7 +5,7 @@
 Una casilla se marca solo con 4/4, un estado verificado y evidencia. Un ensayo, una selección provisional, un 3/4 o una nota ausente no cierran una comprobación.
 Esta lista se genera desde el [tablero](TABLERO_DE_PROGRESO.md#última-evolución-del-dibujo), no se edita por separado.
 
-**Última revisión:** 16 dic., 01:30 Madrid · Contraste de planos receptores 993 · 40 cotejos desde la lámina 953.
+**Última revisión:** 16 dic., 03:00 Madrid · Cuatro tramos de perfil 994 · 41 cotejos desde la lámina 953.
 
 ## Cuenco
 

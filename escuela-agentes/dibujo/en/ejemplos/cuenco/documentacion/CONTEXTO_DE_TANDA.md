@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**Dec 16, 03:00 Madrid.** All 18 markers were reviewed before drawing. Four corrections in one output, 936 pixels vs 992, with no shortening, separate value change, or added texture. A1/B2/B3 improve locally; C4 introduces a step. Do not adopt 994. 992 retained study, 982 general base; master 452, D5 and knot untouched. 41 comparisons since plate 953. [Four contour segments 994](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_994.md) Registered original for measurement only; no source pixels enter the study. Luminance profiles and smooth edge-limited deformation with disjoint supports. Readings are anchor-guided transition positions, not widths or automatic material detection. Red: changed pixels, not improvements. F1b (1.10 nominal; rubric at bc8d488); assisted review, no new effective weight or score. Do not repeat the local C4 shift: reconstruct a whole curve after checking its visible junctions and relationship between the two faces.
+
 **Dec 16, 02:30 Madrid · Outer profiles.** A1–D5 reviewed. C4 goes from projecting to sitting inside: do not narrow it. Lower D2 control within ±1 px; do not redraw the arc. Next: verify where the C4 return ends and the knot starts; look for usable independent anchors before painting. No new drawing; 993 still displayed, 992 retained, 982 base, master and D5 untouched. Still 40 comparisons.
 
 [C4 and D2 outer profiles · 02:30 Madrid](../pruebas/pie/correas/conjunto/revision/PLAN_CURVATURA.md)

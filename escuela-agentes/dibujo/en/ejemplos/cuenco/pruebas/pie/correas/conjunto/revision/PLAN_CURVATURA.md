@@ -1,5 +1,9 @@
 # Strap outlines · 18 pending corrections
 
+**994.** All 18 markers were reviewed before drawing. Four corrections in one output, 936 pixels vs 992, with no shortening, separate value change, or added texture. A1/B2/B3 improve locally; C4 introduces a step. Do not adopt 994. 992 retained study, 982 general base; master 452, D5 and knot untouched. 41 comparisons since plate 953.
+
+[Record of all 18 markers](../continuidad-curvas/revision/REVISION_994.md)
+
 ## C4 and D2 outer profiles · 02:30 Madrid
 
 All 18 map markers were reviewed before deciding. No repaint: 27 horizontal scans on the clean registered original and 992. These are x positions, not widths or perpendicular cuts. Weak peaks, competing peaks, window limits, and unstable profiles or profiles without light background are rejected. The 50% overlay only checks location.

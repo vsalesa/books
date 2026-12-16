@@ -1,5 +1,11 @@
 # Strap A · Latest study version
 
+**Dec 16, 03:00 Madrid · (corrección) A1, study 994.** Local changes at x950/958; no clear whole-foot improvement. A1 remains partial and A2–A5 open. Study 994 does not replace 992, 982, or master 452.
+
+![A1 · 994](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CURVAS_994_A1.jpg)
+
+[Four contour segments 994](../conjunto/continuidad-curvas/revision/REVISION_994.md)
+
 **15 Dec., 20:30 Madrid · F1 skin next to A 986 · 33 comparisons since study 953.** **(correction) A/F1:** rolled back only the pixel drag introduced in 981 on the skin by the toe. The blurred band weakens, but a triangular joint remains and the connection still looks unnatural at whole-foot scale. **Status:** 282 pixels change from 982, all inherited from 981 within the mask. This is not a width adjustment: there are no two homologous edges. 986 is not integrated; 982 remains the study baseline, master 452 unchanged, instep diagonal untouched. N1 partial, N2/N3 not accepted, N4 not measured, no score change.
 
 ![Study 986](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/union-f1/imagenes/PIE_A_REVERSION_PIEL_F1_ESTUDIO.png)

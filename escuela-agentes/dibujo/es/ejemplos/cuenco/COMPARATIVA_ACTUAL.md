@@ -1,5 +1,11 @@
 # Comparativa actual del dibujo
 
+**Cuatro tramos de perfil 994.** Los 18 puntos se revisaron antes del dibujo. Cuatro correcciones en una sola salida, 936 píxeles frente a 992, sin acortar, cambiar valores por separado ni añadir textura. A1/B2/B3 muestran acercamiento local; C4 introduce un escalón. No adoptar 994. 992 estudio retenido, 982 base general; máster 452, D5 y nudo sin intervenir. 41 cotejos desde la lámina 953.
+
+[![994](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CURVAS_994_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CURVAS_994_PIE.jpg)
+
+[Registro A1–D5 y todos los recortes](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_994.md)
+
 **Estudio 993 · rojo frente a 992.** Se revisaron los 18 puntos antes de intervenir. Una salida con tres correcciones de gradiente relativo A3/B4/D4 (737 píxeles frente a 992). Mejoran lecturas locales, pero no se aprecia un mejor encaje en el pie entero. No adoptar 993. Se conservan 992 como selección de estudios, 982 como base general y máster 452 intacto. D5 y los largos no se tocaron.
 
 ## Qué correa es cada una

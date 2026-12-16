@@ -1,5 +1,11 @@
 # Current drawing comparison
 
+**Four contour segments 994.** All 18 markers were reviewed before drawing. Four corrections in one output, 936 pixels vs 992, with no shortening, separate value change, or added texture. A1/B2/B3 improve locally; C4 introduces a step. Do not adopt 994. 992 retained study, 982 general base; master 452, D5 and knot untouched. 41 comparisons since plate 953.
+
+[![994](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CURVAS_994_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CURVAS_994_PIE.jpg)
+
+[A1–D5 record and all crops](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_994.md)
+
 **Study 993 · red vs 992.** All 18 markers reviewed before painting. One output with three relative-gradient corrections A3/B4/D4 (737 pixels vs 992). Local readings improve but the whole-foot junctions do not. Do not adopt 993. Retain 992 as a selection of studies, 982 as overall base and master 452 unchanged. D5 and strap lengths untouched.
 
 ## Which strap is which

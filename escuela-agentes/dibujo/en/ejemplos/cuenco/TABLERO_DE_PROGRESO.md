@@ -33,7 +33,9 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** Dec 16, 01:30 Madrid · Receiving-plane contrast 993 · 40 comparisons since plate 953.
+**Latest comparison for the SVG:** Dec 16, 03:00 Madrid · Four contour segments 994 · 41 comparisons since plate 953.
+
+[Four contour segments 994](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_994.md) · All 18 markers were reviewed before drawing. Four corrections in one output, 936 pixels vs 992, with no shortening, separate value change, or added texture. A1/B2/B3 improve locally; C4 introduces a step. Do not adopt 994. 992 retained study, 982 general base; master 452, D5 and knot untouched. 41 comparisons since plate 953.
 
 ### Receiving-plane contrast 993
 

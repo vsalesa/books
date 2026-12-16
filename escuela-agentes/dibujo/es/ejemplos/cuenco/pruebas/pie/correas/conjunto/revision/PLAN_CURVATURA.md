@@ -1,5 +1,9 @@
 # Perfiles de las correas · 18 correcciones pendientes
 
+**994.** Los 18 puntos se revisaron antes del dibujo. Cuatro correcciones en una sola salida, 936 píxeles frente a 992, sin acortar, cambiar valores por separado ni añadir textura. A1/B2/B3 muestran acercamiento local; C4 introduce un escalón. No adoptar 994. 992 estudio retenido, 982 base general; máster 452, D5 y nudo sin intervenir. 41 cotejos desde la lámina 953.
+
+[Registro de los 18 puntos](../continuidad-curvas/revision/REVISION_994.md)
+
 ## Perfiles exteriores C4 y D2 · 02:30 Madrid
 
 Se recorrieron los 18 puntos del mapa antes de decidir. No se repintó: se midieron 27 secciones horizontales sobre el original registrado y la 992 limpios. Son posiciones en x, no anchuras ni cortes perpendiculares. Se rechazan picos débiles, competidores, límites de ventana y perfiles inestables o sin fondo claro. La superposición al 50 % solo sirve para comprobar la ubicación.
