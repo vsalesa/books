@@ -1,5 +1,9 @@
 # Perfiles de las correas · 18 correcciones pendientes
 
+**1000.** Repasados los 18 puntos. B4 y D4 se ensayaron juntos como caras receptoras con giro propio, no como rayas. 732 píxeles desde 999, sin mover el cuero, cambiar los largos ni tocar D5. Ninguno recupera dos transiciones estables ni mejora el apoyo en el pie entero. No adoptar 1000. 999 candidata anterior, 992 retenida, 982 base, máster 452 intacto. 47 cotejos desde la lámina 953.
+
+[Registro de los 18 puntos](../continuidad-curvas/revision/REVISION_1000.md)
+
 [Franjas de apoyo junto a A5, B4 y D4 · 06:30 Madrid](../continuidad-curvas/revision/PARES_APOYO_999.md)
 
 **999.** Revisados los 18 puntos. Se reúnen ocho correcciones parciales de cuatro estudios en una salida: 4.009 píxeles desde 992, 1.455 desde 998. No se repinta ni se reejecuta ninguna corrección. La 999 conserva el cruce A/B y D5 de la 998, suma los avances locales de A1, B2 y C1–C2/C4 sin recuperar el doble ribete ni el escalón. 999 candidata, no incorporada; 992 retenida, 982 base, máster 452 intacto. 46 cotejos desde la lámina 953.

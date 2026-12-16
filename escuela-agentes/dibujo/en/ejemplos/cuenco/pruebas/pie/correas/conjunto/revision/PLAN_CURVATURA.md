@@ -1,5 +1,9 @@
 # Strap outlines · 18 pending corrections
 
+**1000.** All 18 markers reviewed. B4 and D4 were tested together as receiver faces with their own turns, not as lines. 732 pixels from 999, with no change to leather position, length or D5. Neither restores two stable transitions nor improves contact in the whole foot. Do not adopt 1000. 999 previous candidate, 992 retained, 982 base, master 452 untouched. 47 comparisons since plate 953.
+
+[Record of all 18 markers](../continuidad-curvas/revision/REVISION_1000.md)
+
 [Contact strips near A5, B4 and D4 · 06:30 Madrid](../continuidad-curvas/revision/PARES_APOYO_999.md)
 
 **999.** All 18 markers reviewed. Eight partial corrections from four studies are assembled in one output: 4,009 pixels from 992, 1,455 from 998. No repainting or re-running of any correction. 999 retains the 998 A/B crossing and D5, adding local gains at A1, B2 and C1–C2/C4 without bringing back the double rim or step. 999 candidate, not adopted; 992 retained, 982 base, master 452 untouched. 46 comparisons since plate 953.

@@ -5,7 +5,7 @@
 Tick a box only when it scores 4/4, has verified status and has evidence. A trial, provisional selection, 3/4 or missing score does not close a check.
 This list is generated from the [progress board](TABLERO_DE_PROGRESO.md#latest-development-of-the-drawing); do not edit it separately.
 
-**Latest review:** Dec 16, 06:00 Madrid · Eight corrections assembled in 999 · 46 comparisons since plate 953.
+**Latest review:** Dec 16, 07:00 Madrid · Two separate receiver faces 1000 · 47 comparisons since plate 953.
 
 ## Bowl
 

@@ -33,7 +33,9 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** Dec 16, 06:00 Madrid · Eight corrections assembled in 999 · 46 comparisons since plate 953.
+**Latest comparison for the SVG:** Dec 16, 07:00 Madrid · Two separate receiver faces 1000 · 47 comparisons since plate 953.
+
+[Two separate receiver faces 1000](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1000.md) · All 18 markers reviewed. B4 and D4 were tested together as receiver faces with their own turns, not as lines. 732 pixels from 999, with no change to leather position, length or D5. Neither restores two stable transitions nor improves contact in the whole foot. Do not adopt 1000. 999 previous candidate, 992 retained, 982 base, master 452 untouched. 47 comparisons since plate 953.
 
 [Eight partial corrections assembled in 999](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_999.md) · All 18 markers reviewed. Eight partial corrections from four studies are assembled in one output: 4,009 pixels from 992, 1,455 from 998. No repainting or re-running of any correction. 999 retains the 998 A/B crossing and D5, adding local gains at A1, B2 and C1–C2/C4 without bringing back the double rim or step. 999 candidate, not adopted; 992 retained, 982 base, master 452 untouched. 46 comparisons since plate 953.
 
