@@ -1,5 +1,9 @@
 # Perfiles de las correas · 18 correcciones pendientes
 
+**997.** Repasados los 18 puntos. A4 y B1 juntos en una sola salida: 577 píxeles desde 992, sin acortar, añadir trama ni tocar D5. La curva de A se acerca en las secciones medidas, pero aparece un ribete doble. B1 ajusta el labio visible y no termina de meterse bajo A. No adoptar 997. 992 estudio retenido, 982 base, máster 452 intacto. 44 cotejos desde la lámina 953.
+
+[Registro de los 18 puntos](../continuidad-curvas/revision/REVISION_997.md)
+
 [Continuidad en cuatro cruces · 04:30 Madrid](../continuidad-curvas/revision/UNIONES_OCULTAS_992.md)
 
 **996.** 18 puntos revisados; tres correcciones A4/C1/C2 juntas en una sola salida, 1.065 píxeles desde 992, sin acortar, añadir trama ni tocar D5 o el nudo. La 996 es otra rama de estudio desde 992, no incluye cambios de 995. Las lecturas se acercan localmente, pero no se aprecia mejora clara en el pie entero. No adoptar 996. 992 estudio retenido, 982 base, máster 452 intacto. 43 cotejos desde la lámina 953.

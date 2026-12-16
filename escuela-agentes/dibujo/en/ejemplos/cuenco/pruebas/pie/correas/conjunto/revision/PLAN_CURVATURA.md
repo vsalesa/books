@@ -1,5 +1,9 @@
 # Strap outlines · 18 pending corrections
 
+**997.** All 18 markers reviewed. A4 and B1 together in one output: 577 pixels from 992, with no shortening, added weave or changes to D5. The A curve comes closer at measured sections but develops a double rim. B1 adjusts the visible lip but still does not tuck fully beneath A. Do not adopt 997. 992 retained study, 982 base, master 452 untouched. 44 comparisons since plate 953.
+
+[Record of all 18 markers](../continuidad-curvas/revision/REVISION_997.md)
+
 [Continuity at four crossings · 04:30 Madrid](../continuidad-curvas/revision/UNIONES_OCULTAS_992.md)
 
 **996.** 18 markers reviewed; three corrections A4/C1/C2 together in one output, 1,065 pixels from 992, with no shortening, added weave, or changes to D5 or the knot. 996 is a separate study from 992 and does not include 995 edits. Local readings are closer, but no clear whole-foot improvement is visible. Do not adopt 996. 992 retained study, 982 base, master 452 untouched. 43 comparisons since plate 953.

@@ -33,7 +33,9 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** Dec 16, 04:00 Madrid · Tracked paths and three edges 996 · 43 comparisons since plate 953.
+**Latest comparison for the SVG:** Dec 16, 05:00 Madrid · A-over-B junction 997 · 44 comparisons since plate 953.
+
+[A-over-B junction 997](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_997.md) · All 18 markers reviewed. A4 and B1 together in one output: 577 pixels from 992, with no shortening, added weave or changes to D5. The A curve comes closer at measured sections but develops a double rim. B1 adjusts the visible lip but still does not tuck fully beneath A. Do not adopt 997. 992 retained study, 982 base, master 452 untouched. 44 comparisons since plate 953.
 
 [Tracked paths and three edges 996](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_996.md) · 18 markers reviewed; three corrections A4/C1/C2 together in one output, 1,065 pixels from 992, with no shortening, added weave, or changes to D5 or the knot. 996 is a separate study from 992 and does not include 995 edits. Local readings are closer, but no clear whole-foot improvement is visible. Do not adopt 996. 992 retained study, 982 base, master 452 untouched. 43 comparisons since plate 953.
 

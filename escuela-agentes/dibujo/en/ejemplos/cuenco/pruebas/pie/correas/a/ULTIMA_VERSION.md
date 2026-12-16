@@ -1,5 +1,11 @@
 # Strap A · Latest study version
 
+**Dec 16, 05:00 Madrid · (corrección) A4 in 997.** The profile is closer in the crop, but the whole foot shows two rims. Do not adopt; A4 remains open, 992, 982 and master 452 stay unchanged.
+
+![A4/B1 · 997](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/JUNTA_997_AB.jpg)
+
+[A-over-B junction 997](../conjunto/continuidad-curvas/revision/REVISION_997.md)
+
 **Dec 16, 04:00 Madrid · (corrección) A4 in 996.** The profile is closer at y341, but a dark rim remains before the sole. A4 remains partial; 992, 982 and master 452 stay unchanged. A1 was not repeated, and A2/A3/A5 remain open.
 
 ![A4 · 996](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/RECEPTORES_996_A4.jpg)

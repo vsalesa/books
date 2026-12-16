@@ -1,5 +1,11 @@
 # Correa A · Última versión de estudio
 
+**16 dic., 05:00 Madrid · (corrección) A4 en 997.** Se acerca el perfil en el recorte, pero el pie entero muestra dos ribetes. No incorporar; A4 sigue abierta, 992, 982 y máster 452 se conservan.
+
+![A4/B1 · 997](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/JUNTA_997_AB.jpg)
+
+[Encuentro A sobre B 997](../conjunto/continuidad-curvas/revision/REVISION_997.md)
+
 **16 dic., 04:00 Madrid · (corrección) A4 en 996.** El perfil se acerca en y341, pero aún se lee un borde oscuro antes de la suela. A4 queda parcial; 992, 982 y máster 452 se conservan. A1 no se ha repetido y A2/A3/A5 siguen abiertos.
 
 ![A4 · 996](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/RECEPTORES_996_A4.jpg)
