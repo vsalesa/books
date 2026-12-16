@@ -1,5 +1,9 @@
 # Strap A · Latest study version
 
+**[Ten joins together 1004](../conjunto/continuidad-curvas/revision/REVISION_1004.md).** Ten corrections in one output: 1,239 pixels from control 1003, without overlap. The A2 gap and D5 blur are reduced. The A3 double edge and C4 kink remain. 1004 rejected, 992 retained, master untouched. 2 comparisons since 1002 was shown at 19:45 (51 since plate 953).
+
+[![1004](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/EMPALMES_1004_RECORTES.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/EMPALMES_1004_RECORTES.jpg)
+
 **[Ten shapes together 1003](../conjunto/continuidad-curvas/revision/REVISION_1003.md).** One output, ten corrections and 1,840 pixels from 999, with no overlap. C3 recovers both flanks in 10/13 sections and A5 separates the tab better. A2 detaches, A3 doubles the edge and C4 adds a step. 1003 rejected, 992 retained, master untouched. 1 comparison since 1002 was shown at 19:45 (50 since plate 953).
 
 [![1003](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/FORMAS_1003_RECORTES.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/FORMAS_1003_RECORTES.jpg)

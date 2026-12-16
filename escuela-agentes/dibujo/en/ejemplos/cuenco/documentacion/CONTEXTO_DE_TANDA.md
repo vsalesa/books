@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**[Ten joins together 1004](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1004.md).** Ten corrections in one output: 1,239 pixels from control 1003, without overlap. The A2 gap and D5 blur are reduced. The A3 double edge and C4 kink remain. 1004 rejected, 992 retained, master untouched. 2 comparisons since 1002 was shown at 19:45 (51 since plate 953).
+
 **[One edge at A3, C2 lip, and C4 exit · 22:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1003.md#salidas-a3-c2-c4).** A3 doubles the edge, C2 loses the lip before the turn and C4 cuts the return above its visible exit. Three new corrections: ten prepared after checking the whole map. Not applied yet. 1003 rejected, 992 retained, master untouched.
 
 **[D4 entry and D5 skin gradient · 22:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1003.md#conexion-d4-d5).** D4 improves in the middle but the seat begins with a reversed slope. At D5 the skin darkens before the contact shadow. Two new corrections ready: seven of ten. No new drawing; 1003 rejected, 992 retained, master untouched.

@@ -1,5 +1,9 @@
 # Correa A · Última versión de estudio
 
+**[Diez empalmes juntos 1004](../conjunto/continuidad-curvas/revision/REVISION_1004.md).** Diez correcciones en una salida: 1.239 píxeles desde el control 1003, sin solapes. Se reduce el claro de A2 y el borrón D5. Siguen el doble borde A3 y el quiebro C4. 1004 descartada, 992 retenida, máster intacto. 2 cotejos desde la 1002 mostrada a las 19:45 (51 desde la lámina 953).
+
+[![1004](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/EMPALMES_1004_RECORTES.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/EMPALMES_1004_RECORTES.jpg)
+
 **[Diez formas juntas 1003](../conjunto/continuidad-curvas/revision/REVISION_1003.md).** Una salida, diez correcciones y 1.840 píxeles desde 999, sin solapes. C3 recupera dos flancos en 10/13 cortes y A5 separa mejor la pestaña. A2 queda despegada, A3 dobla el canto y C4 deja un escalón. 1003 descartada, 992 retenida, máster intacto. 1 cotejo desde la 1002 mostrada a las 19:45 (50 desde la lámina 953).
 
 [![1003](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/FORMAS_1003_RECORTES.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/FORMAS_1003_RECORTES.jpg)

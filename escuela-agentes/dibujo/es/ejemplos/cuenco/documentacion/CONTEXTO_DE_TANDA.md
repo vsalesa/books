@@ -1,5 +1,7 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**[Diez empalmes juntos 1004](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1004.md).** Diez correcciones en una salida: 1.239 píxeles desde el control 1003, sin solapes. Se reduce el claro de A2 y el borrón D5. Siguen el doble borde A3 y el quiebro C4. 1004 descartada, 992 retenida, máster intacto. 2 cotejos desde la 1002 mostrada a las 19:45 (51 desde la lámina 953).
+
 **[Un solo borde en A3, labio en C2 y salida de C4 · 22:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1003.md#salidas-a3-c2-c4).** A3 duplica el borde, C2 pierde el labio antes del giro y C4 corta la vuelta por arriba de su salida visible. Tres correcciones nuevas: diez preparadas tras recorrer el mapa entero. No ejecutadas aún. 1003 descartada, 992 retenida, máster intacto.
 
 **[Entrada de D4 y pendiente de piel en D5 · 22:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1003.md#conexion-d4-d5).** D4 mejora en el centro, pero el apoyo arranca con la pendiente invertida. En D5 la piel empieza a oscurecerse antes de la sombra de contacto. Preparadas dos correcciones nuevas: siete de diez. Sin dibujo nuevo; 1003 descartada, 992 retenida, máster intacto.

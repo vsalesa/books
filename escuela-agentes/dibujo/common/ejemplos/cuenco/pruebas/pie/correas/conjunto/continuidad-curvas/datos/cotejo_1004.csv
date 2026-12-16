@@ -1,0 +1,11 @@
+id,metric,unit,original,999,1003,1004
+A2,light gap rise x1068 y259..266,Y/px,6.0,0.44,21.68,5.18
+A3,secondary rise at y346,Y/px,2.6,-2.91,7.5,8.08
+A5,left shoulder drop y392 x1061..1067,Y/px,-12.44,-6.06,-27.15,-24.3
+B1,leather flank x1125 y304..312,Y/px,-18.0,-7.3,-9.69,-15.14
+B4,entry cross gradient at x1203,Y/px,4.2,1.85,14.36,13.22
+C2,lip drop x1210 y227..234,Y/px,-16.5,0.04,-4.29,-12.67
+C3,front to cord contrast x1233 y240 minus y244,Y,29.08,-21.48,22.78,26.03
+C4,exterior transition at y224,px,1273.0,1267.0,1267.0,1274.0
+D4,seat entry y330 x1258 minus x1254,Y,19.8,-15.56,-10.32,-8.3
+D5,skin drop y268 x1255 minus x1262,Y,-2.29,17.82,17.82,4.47
