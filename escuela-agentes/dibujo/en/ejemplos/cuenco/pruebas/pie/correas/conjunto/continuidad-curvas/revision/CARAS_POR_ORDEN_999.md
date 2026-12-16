@@ -47,3 +47,16 @@ Clean crops were checked at the same scale. The visible front slopes down to the
 A5 remains prepared. Exclude A1, B4 and C4 due to held-out turns; A2 and B1 lack corresponding branches near the overlap; A3 and A4 lack continuous anchors; protect the central runs of B2 and C2; B3 lacks a sufficiently continuous run; C1 has no new anchor; D1 and D3 have partial gains not counted again; D2 has no new visible join; D4 conflates rim and contact; this check does not separate D5 residue from the shadow. No render and no recounting of 1001 changes.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/frente_visible_c3.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/frente_visible_c3.py)
+
+
+<a id="corredor-c3-1002"></a>
+
+## Two connected flanks at C3 · 16:00 Madrid
+
+Check continuity of the visible face rather than matching isolated peaks. At rows y=228–240, inspect candidate bands 3 to 7 px wide whose centre is within ±3 px of the registered guide. Require the median of each band to exceed both flank medians, combining three horizontal scales (σ 0.55 / 0.85 / 1.15) and three minimum contrast levels (15 / 20 / 25). The chain cannot skip rows and either edge can move only −2 to +1 px between rows. The corridor and its search width do not measure the strap. Nominal F1b (1.10) and crossing order P3c (0.50), assisted diagnosis, no effective weight or score update.
+
+- The reference retains chains of 9–13 contiguous rows on all nine settings. At σ=1.15 and contrast 20 there are ten contiguous rows (y=228–237); the observed band moves from x=1237–1239 to x=1232–1234.
+- 999 and 1002 have exactly the same run lengths: 0–4 rows, only at the lower end y≥237 with the most tolerant settings. At σ=0.55 and contrast 15, the common run reaches y=239–240 with band x=1232–1234. At σ=1.15 neither study has a valid row at any of the three thresholds.
+- **C3 decision:** preserve the lower end as an anchor, do not brighten the face again or tune the detector to pass 1002. An upper geometry anchor independent of the return is missing; look for it at the knot overlap before proposing two-sided coverage. These readings do not authorize drawing the hidden part and do not count as a correction ready to paint. Partial gains from 1002 remain evidence, not new interventions.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/corredor_c3_1002.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/corredor_c3_1002.py)

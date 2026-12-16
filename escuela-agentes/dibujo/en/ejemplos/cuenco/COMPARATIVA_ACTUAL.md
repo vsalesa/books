@@ -1,5 +1,8 @@
 # Current drawing comparison
 
+**[Two connected flanks at C3 · 16:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/CARAS_POR_ORDEN_999.md#corredor-c3-1002).** No repaint. On all nine settings, 1002 does not extend the front face beyond 999: only the lower end can be followed at the most tolerant settings. Do not retry brightening. 1002 rejected, 992 retained, master untouched; 49 comparisons.
+
+
 **[Ten face corrections together 1002](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1002.md).** Ten distinct changes in one output, 1,101 pixels from 999, no overlap. D5 reduces the shallow blur without moving its core; A5 separates the tab more clearly. C2 is too dark and C3 still lacks a continuous face. 1002 rejected; 999 previous candidate, 992 retained, 982 base, master 452 untouched. 49 comparisons.
 
 [![1002](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CARAS_1002_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CARAS_1002_PIE.jpg) · [Crops](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CARAS_1002_RECORTES.jpg)

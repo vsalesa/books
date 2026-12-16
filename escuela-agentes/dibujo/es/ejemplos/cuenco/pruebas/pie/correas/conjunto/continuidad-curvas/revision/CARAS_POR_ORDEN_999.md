@@ -47,3 +47,16 @@ Se cotejaron los recortes limpios a igual escala. El frente visible baja hacia l
 A5 sigue preparada. A1, B4 y C4 quedan fuera por giros reservados; A2 y B1 sin correspondencia de ramas cerca del solape; A3 y A4 sin apoyos seguidos; B2 y C2 protegidos en su tramo central; B3 sin tramo continuo suficiente; C1 sin ancla nueva; D1 y D3 con avance parcial no reutilizable como cambio nuevo; D2 sin nuevo empalme visible; D4 confunde canto y apoyo; D5 sin resto separable de la sombra con esta prueba. Sin render, no se recontaron correcciones de 1001.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/frente_visible_c3.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/frente_visible_c3.py)
+
+
+<a id="corredor-c3-1002"></a>
+
+## Dos flancos conectados en C3 · 16:00 Madrid
+
+Se verifica la continuidad de la cara visible, no la coincidencia de picos sueltos. En las filas y=228–240 se examinan bandas candidatas de 3 a 7 px cuyo centro queda a ±3 px de la guía registrada. Para cada banda se exige que su mediana supere ambas medianas laterales; se combinan tres escalas horizontales (σ 0,55 / 0,85 / 1,15) y tres niveles mínimos de contraste (15 / 20 / 25). La cadena no puede saltar filas y cada lado sólo puede cambiar de −2 a +1 px entre filas. El corredor y su ancho de búsqueda no son una medida de la correa. F1b (1,10 nominal) y orden en el cruce P3c (0,50 nominal), diagnóstico asistido, sin peso efectivo ni nota nuevos.
+
+- El original conserva cadenas de 9–13 filas contiguas en las nueve combinaciones. A σ=1,15 y contraste 20 aparecen diez filas contiguas (y=228–237); la banda observada pasa de x=1237–1239 a x=1232–1234.
+- 999 y 1002 dan exactamente las mismas longitudes: 0–4 filas; sólo en el remate inferior y≥237 con los filtros más tolerantes. A σ=0,55 y contraste 15, el tramo común desciende hasta y=239–240, con banda x=1232–1234. A σ=1,15 no aparece ninguna fila válida en las copias con ninguno de los tres umbrales.
+- **Decisión C3:** mantener el remate inferior como ancla, no repetir otro aclarado ni ajustar el detector para aceptar la 1002. Falta un anclaje geométrico superior independiente del retorno; buscarlo en la oclusión del nudo y sólo entonces proponer una cobertura con dos flancos. El dato no autoriza a dibujar lo oculto, ni se cuenta como una corrección lista para pintar. Las mejoras parciales de 1002 quedan como evidencia, no como intervenciones nuevas.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/corredor_c3_1002.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/corredor_c3_1002.py)

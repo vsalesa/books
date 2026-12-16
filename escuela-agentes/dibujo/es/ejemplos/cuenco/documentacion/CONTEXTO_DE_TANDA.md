@@ -1,5 +1,8 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**[Dos flancos conectados en C3 · 16:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/CARAS_POR_ORDEN_999.md#corredor-c3-1002).** Sin repintar. En las nueve combinaciones probadas, 1002 no prolonga la cara anterior respecto a 999: sólo se puede seguir el remate inferior en las más tolerantes. No repetir el aclarado. 1002 descartada, 992 retenida, máster intacto; 49 cotejos.
+
+
 **[Diez correcciones de cara juntas 1002](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1002.md).** Diez cambios distintos en una sola salida, 1.101 píxeles desde 999, sin solapes. D5 reduce el difuminado superficial sin mover el núcleo; A5 separa mejor la pestaña. C2 oscurece demasiado y C3 no recupera la cara continua. 1002 descartada; 999 candidata anterior, 992 retenida, 982 base, máster 452 intacto. 49 cotejos.
 
 
