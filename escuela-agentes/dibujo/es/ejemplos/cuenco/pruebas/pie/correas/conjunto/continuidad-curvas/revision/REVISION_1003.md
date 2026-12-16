@@ -76,3 +76,18 @@ Recorte limpio y superposición al 50 %. Sondas verticales en torno al giro y gr
 Cinco propuestas preparadas: A2, A5, B1, B4 y C3. No se repinta con menos de diez. No cambian notas ni pesos efectivos.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/empalmes_b_1003.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/empalmes_b_1003.py)
+
+<a id="conexion-d4-d5"></a>
+
+## Entrada de D4 y pendiente de piel en D5 · 22:00 Madrid
+
+Recortes limpios y superposición de 1003 al 50 %. Se miden diferencias horizontales en dos tramos por altura con tres desplazamientos (−1/0/+1 px) y escalas σ 0,7/1,0/1,4. Los contrastes no miden anchura ni convierten un mínimo de valor en borde.
+
+- **D4:** en y330 el tramo x1254→1258 aclara en el original en las nueve lecturas (+8,83 a +25,37); 999, 1002 y 1003 oscurecen en las nueve. La 1003 va de −14,26 a −2,30 en la entrada, aunque sí aclara de x1258 hacia x1263. El problema no está en la misma parte que el parche central. A y334 hay cambio de signo y no se extrapola.
+- (corrección) **D4:** unir el plano que llega por x1254–1259 al asiento central sin moverlo ni aclararlo entero. Limitar a y329–332; desvanecer la llegada siguiendo el contacto real, sin dibujar un canto nuevo ni suprimir la sombra al pie del talón. Proteger x≥1260 en esta pasada y el canto inferior. P5a (0,40 nominal).
+- **D5:** de x1255 a x1262, el original no pierde luz en ninguna de las 27 lecturas de y268/270/272. La 1003 y la 999 oscurecen en las 27 (hasta +20,67 de caída). La 1002 acorta la mancha, pero no recupera la dirección del gradiente. Al mismo tiempo la caída contigua de x1262 a x1269 es más intensa en el original. No conviene aplanar ambas caras como si todo fuese el borrón.
+- (corrección) **D5:** prolongar la pendiente suave de piel hasta el arranque de la sombra, usando x1254–1256 como ancla estable. Recomponer sólo el plano de piel x1257–1265/y266–271 e incorporarlo a la pendiente existente antes de x1269, no blanquear una mancha aislada ni repetir la reducción de ancho por umbral. Mantener el núcleo de sombra y cuero desde x1269 y las alturas y≥272. Comprobar la dirección de la pendiente y la conservación del contacto, además del alcance anterior. L5c (0,59 nominal).
+
+Siete propuestas: A2, A5, B1, B4, C3, D4 y D5. No se repinta con menos de diez. Sin cambio de nota o pesos efectivos.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/conexion_talon_1003.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/conexion_talon_1003.py)

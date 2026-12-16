@@ -1,5 +1,7 @@
 # Comparativa actual del dibujo
 
+**[Entrada de D4 y pendiente de piel en D5 · 22:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1003.md#conexion-d4-d5).** D4 mejora en el centro, pero el apoyo arranca con la pendiente invertida. En D5 la piel empieza a oscurecerse antes de la sombra de contacto. Preparadas dos correcciones nuevas: siete de diez. Sin dibujo nuevo; 1003 descartada, 992 retenida, máster intacto.
+
 **[Cara de entrada B1 y empalme lateral B4 · 21:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1003.md#empalmes-b1-b4).** B1 ya aproxima la salida hacia la piel, pero sigue perdiendo el hombro del cuero. B4 mejora el centro del apoyo y deja un corte en el lateral. Dos correcciones nuevas preparadas: cinco de diez con A2, A5 y C3. Sin dibujo nuevo; 1003 descartada, 992 retenida, máster intacto.
 
 **[Empalme al cordón C3 y cuello de A5 · 21:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1003.md#empalme-c3-a5).** C3 mejora arriba, pero la cara no empalma con el cordón; A5 separa el remate de la plantilla a costa de un borde vertical. Dos uniones nuevas preparadas, tres de diez contando A2. C4 sigue abierta. Sin dibujo nuevo; 1003 descartada, 992 retenida, máster intacto.

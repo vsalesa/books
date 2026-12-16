@@ -76,3 +76,18 @@ Clean crop and 50% overlay. Vertical probes around the turn and horizontal gradi
 Five proposals ready: A2, A5, B1, B4 and C3. No repaint below ten. No change to scores or effective weights.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/empalmes_b_1003.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/empalmes_b_1003.py)
+
+<a id="conexion-d4-d5"></a>
+
+## D4 entry and D5 skin gradient · 22:00 Madrid
+
+Clean crops and 50% overlay of 1003. Horizontal differences in two spans at each height are measured with three offsets (−1/0/+1 px) and scales σ 0.7/1.0/1.4. The contrasts do not measure width or turn a value minimum into an edge.
+
+- **D4:** at y330 the x1254→1258 span brightens in all nine reference probes (+8.83 to +25.37); 999, 1002 and 1003 all darken in all nine. The 1003 entry ranges from −14.26 to −2.30 even though it brightens from x1258 into x1263. The problem is not in the same part as the central patch. At y334 the sign changes, so do not extrapolate.
+- (corrección) **D4:** connect the plane entering at x1254–1259 to the central seat without moving it or brightening it wholesale. Limit to y329–332; blend along the actual contact without drawing a new rim or suppressing the shadow against the heel. Protect x≥1260 in this pass and preserve the lower rim. P5a (0.40 nominal).
+- **D5:** from x1255 to x1262, the reference loses no light in any of the 27 probes at y268/270/272. 1003 and 999 darken in all 27 (up to +20.67 of loss). 1002 shortens the blur but does not restore the direction of the gradient. Meanwhile, the adjacent drop from x1262 to x1269 is stronger in the reference. Flattening both faces would treat the contact as if it were all blur.
+- (corrección) **D5:** extend the gentle skin slope to the beginning of the shadow, using x1254–1256 as a stable anchor. Rebuild only the x1257–1265/y266–271 skin plane and join it to the existing slope before x1269. Do not whiten an isolated blotch or repeat the threshold-width reduction. Hold the shadow core and leather from x1269 and rows y≥272 fixed. Verify slope direction and preserved contact as well as prior reach. L5c (0.59 nominal).
+
+Seven proposals: A2, A5, B1, B4, C3, D4 and D5. No repaint below ten. No change to scores or effective weights.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/conexion_talon_1003.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/conexion_talon_1003.py)
