@@ -1,5 +1,8 @@
 # Current drawing comparison
 
+**[Inner and outer faces at C1/C2 · 15:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_996.md#caras-c1-c2).** No repaint. C1 has an overly abrupt transition into the ankle; the dark leather turn is missing on the descending part of C2. Two independent corrections, without shifting both edges or narrowing the strap. Nine proposals prepared (A3, A4, A5, B1, C1, C2, C3, D4, D5); ten required. 1001 rejected, master untouched; 48 comparisons.
+
+
 **[Contrast on both sides of A3 and A4 · 14:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1001.md#juntas-a3-a4).** No repaint. A3 lacks the light recovery on the leather side; A4 has the opposite fault, an overly deep trough next to the receiving plane. Prepare two distinct face corrections without moving edges. Seven proposals (A3, A4, A5, B1, C3, D4, D5); ten required. 1001 rejected, master untouched; 48 comparisons.
 
 

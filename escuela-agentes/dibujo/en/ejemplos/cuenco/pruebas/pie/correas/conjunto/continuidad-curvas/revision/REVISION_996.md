@@ -24,3 +24,19 @@ Tone transitions tracked on the registered original and clean 992: 96 stations, 
 - [ ] (corrección) **D3** · Not tested: 9/10 pairs, almost all ≤2 px apart; the inner skin fold still needs to be distinguished from leather.
 - [ ] (corrección) **D4** · Not tested: the footbed and contact line still do not read separately.
 - [ ] (corrección) **D5** · Not tested: no validated mask preserves the natural shadow.
+
+
+<a id="caras-c1-c2"></a>
+
+## Inner and outer faces at C1/C2 · 15:00 Madrid
+
+Clean registered areas and the 50% overlay were compared. Use five-column medians, three scales (σ 0.85 / 1.3 / 1.7 px), and one window per band. Reject boundary maxima or insufficient adjacent skin/face. Compare slope as the peak divided by the step between far medians (when the step exceeds 8 levels). For the leather side compare the near median minus the far median. These are tonal transitions, not physical widths. L5c (0.59 nominal), assisted evidence, no new effective weight or score.
+
+- **C1:** at x=1146–1164 and σ=1.3, the slope divided by the step is 0.148–0.213 in the reference and 0.215–0.260 in 999 and 1001. The middle skin in the copy lacks the tonal descent into contact observed in several reference sections. Do not turn each profile into a new edge.
+- (correction) **C1:** recover the ankle turn toward C with a transition attached to the skin, interpolated between existing anchors; preserve contour, leather face, and outer light. At x=1146–1164, check that the concentrated slope falls without a halo or apparent widening. Do not extend the shadow to sectors where it is not seen.
+- **C2:** at x=1203, 1206, 1209 and 1212, the band near the leather edge lies −48.5, −40.5, −50.5 and −31.5 levels below the inner band in the reference, versus −9, +6.5, +28 and +18.5 in 999 and 1001. The bulge reads flat before descending into the knot. The transition position is less reliable toward the knot as its peak weakens. Do not extrapolate to x≥1218.
+- (correction) **C2:** recover the interior leather turn on the descent at x=1203–1212 and blend it into the preceding run without painting a new stripe or stretching the edge. Preserve neighbouring skin, the upper edge, and C3's entry into the knot. Inspect the turn at whole-foot scale.
+
+A3/A4/A5/B1/C1/C2/C3/D4/D5 prepared for the same batch. Exclude A1/B4/C4 for lack of a verifiable approach after held-out turns; A2 still lacks material separation; B2 remains a control and B3 lacks a continuous run; D1/D3 are not counted again; D2 lacks an upper join. No repaint with nine.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/caras_c1_c2_999.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/caras_c1_c2_999.py)

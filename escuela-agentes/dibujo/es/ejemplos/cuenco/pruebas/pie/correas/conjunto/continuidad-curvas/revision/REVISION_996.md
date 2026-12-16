@@ -24,3 +24,19 @@ Seguimiento de transiciones de tono sobre original registrado y 992 limpia: 96 e
 - [ ] (corrección) **D3** · Sin prueba: 9/10 pares, casi todos a ≤2 px; falta distinguir el pliegue interior del cuero.
 - [ ] (corrección) **D4** · Sin prueba: plantilla y línea de contacto aún no se leen por separado.
 - [ ] (corrección) **D5** · Sin prueba: no se ha validado una máscara que conserve la sombra natural.
+
+
+<a id="caras-c1-c2"></a>
+
+## Caras interior y exterior de C1/C2 · 15:00 Madrid
+
+Se cotejaron tramos limpios y superposición al 50 %. Mediana de cinco columnas, tres escalas (σ 0,85 / 1,3 / 1,7 px) y una ventana por banda. Se descartan los máximos en el límite o sin margen de piel/cara. Se compara la pendiente: pico dividido por el salto entre medianas lejanas (si el salto supera 8 niveles). Para el lado del cuero se comprueba la mediana próxima menos la lejana. Se diagnostican transiciones tonales, no anchuras físicas. L5c (0,59 nominal), evidencia asistida, sin nuevo peso efectivo ni nota.
+
+- **C1:** en x=1146–1164 y σ=1,3, la pendiente dividida por el salto es 0,148–0,213 en el original y 0,215–0,260 en 999 y 1001. La piel intermedia no muestra en la copia la caída tonal previa al contacto que sí se ve en varias secciones del original. No se convierte cada perfil en un borde nuevo.
+- (corrección) **C1:** recuperar el giro del tobillo hacia C con una transición pegada a la piel, interpolada entre sus anclas existentes; conservar contorno, cara de cuero y luz exterior. En x=1146–1164, verificar que cae la pendiente concentrada sin halo ni ensanche aparente. No ampliar la sombra a sectores donde no se ve.
+- **C2:** en x=1203, 1206, 1209 y 1212, la banda próxima del lado del cuero está −48,5, −40,5, −50,5 y −31,5 niveles respecto a la banda interior en el original; en la 999 y 1001 está −9, +6,5, +28 y +18,5. El bulto queda plano antes de caer hacia el nudo. La posición de la transición es cada vez menos fiable hacia el nudo, donde baja la fuerza del pico. No extrapolar a x≥1218.
+- (corrección) **C2:** restituir el giro interior del cuero en el descenso x=1203–1212, enlazándolo con el tramo anterior, sin dibujar un ribete nuevo ni estirar el borde. Conservar su piel vecina, el canto superior y la entrada del nudo C3. Revisar la lectura del giro a escala del pie entero.
+
+A3/A4/A5/B1/C1/C2/C3/D4/D5 se preparan en la misma tanda. Excluir A1/B4/C4 por falta de un enfoque validable tras los giros reservados; A2 sigue sin separar materiales; B2 queda de control y B3 no ofrece tramo continuo suficiente; D1/D3 no se recuentan como cambios nuevos; D2 sin empalme superior. No dibujar con nueve.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/caras_c1_c2_999.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/caras_c1_c2_999.py)
