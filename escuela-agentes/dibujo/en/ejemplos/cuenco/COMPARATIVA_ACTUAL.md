@@ -1,5 +1,7 @@
 # Current drawing comparison
 
+**[B1 entry face and B4 lateral join · 21:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1003.md#empalmes-b1-b4).** B1 is close at the exit into skin but still loses the leather shoulder. B4 improves the middle of the seat and leaves a cut to the side. Two new corrections ready: five of ten with A2, A5 and C3. No new drawing; 1003 rejected, 992 retained, master untouched.
+
 **[C3 lace join and A5 tab shoulder · 21:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1003.md#empalme-c3-a5).** C3 improves above but does not join the lace; A5 separates the tab from the footbed at the cost of a vertical edge. Two new junctions ready, three of ten including A2. C4 remains open. No new drawing; 1003 rejected, 992 retained, master untouched.
 
 **[Why A2 and C4 detach in 1003 · 20:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1003.md#costuras-a2-c4).** A2 retains the old edge and adds a bright gap between it and the new crest. C4 moves the step down without joining the return to the knot. One new correction ready; C4 remains open. No new drawing. 1003 rejected, 992 retained, master untouched.

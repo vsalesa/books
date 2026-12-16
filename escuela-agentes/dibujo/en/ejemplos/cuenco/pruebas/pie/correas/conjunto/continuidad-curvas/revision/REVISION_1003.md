@@ -61,3 +61,18 @@ Clean crop and 50% overlay. Horizontal probes with row offsets −1/0/+1 px and 
 A2, A5 and C3 are three new, compatible hypotheses. No repaint below ten. No change to scores or effective weights; C4 still needs the return separated from the lace tip.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/salidas_c3_a5_1003.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/salidas_c3_a5_1003.py)
+
+<a id="empalmes-b1-b4"></a>
+
+## B1 entry face and B4 lateral join · 21:30 Madrid
+
+Clean crop and 50% overlay. Vertical probes around the turn and horizontal gradient on its flank, with lateral offsets −1/0/+1 px and scales σ 0.7/1.0/1.4. The transitions describe changes in value within visible faces, not physical dimensions.
+
+- **B1:** at x1125 the 1003 rise into the skin agrees with the reference at y317–318. On the upper flank the drop lies at y311–312 (−11.17 to −7.84) versus y308–309 (−27.23 to −14.54) in the reference. The block in the copy does not resolve the leather face between that drop and the exit to skin. Moving the bright spot again does not restore the flank.
+- (corrección) **B1:** construct only the shoulder on the leather side, around x1121–1133 and y306–314, using the existing continuation of B as the join. Connect it into the turn while protecting the exit into skin at y317–319, A and x≥1136. Do not add a dark line or reconstruct under A. Require both flanks to read at whole-foot scale. P3c (0.50 nominal).
+- **B4:** the largest rise at x1209 already agrees at y347–348, but at x1203 1003 introduces a transverse gradient of +7.57 to +19.75 versus +0.96 to +4.61 in 999 and +1.92 to +10.13 in the reference. It coincides with the straight entry to the patch in the crop. This is not evidence that the lower edge should be moved or the terminal section lengthened.
+- (corrección) **B4:** rebuild only the side junction of the footbed with the entry to the terminal turn, x1199–1207/y343–351, following the continuity of the light face into the measured center. Do not reconstruct the entire band again. Avoid the jump at x1203 and protect y352 onward, x≥1208 and B's end. Check continuity and ensure the value does not fall again ahead of the rim. P5a (0.40 nominal).
+
+Five proposals ready: A2, A5, B1, B4 and C3. No repaint below ten. No change to scores or effective weights.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/empalmes_b_1003.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/empalmes_b_1003.py)

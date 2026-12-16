@@ -1,5 +1,7 @@
 # Comparativa actual del dibujo
 
+**[Cara de entrada B1 y empalme lateral B4 · 21:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1003.md#empalmes-b1-b4).** B1 ya aproxima la salida hacia la piel, pero sigue perdiendo el hombro del cuero. B4 mejora el centro del apoyo y deja un corte en el lateral. Dos correcciones nuevas preparadas: cinco de diez con A2, A5 y C3. Sin dibujo nuevo; 1003 descartada, 992 retenida, máster intacto.
+
 **[Empalme al cordón C3 y cuello de A5 · 21:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1003.md#empalme-c3-a5).** C3 mejora arriba, pero la cara no empalma con el cordón; A5 separa el remate de la plantilla a costa de un borde vertical. Dos uniones nuevas preparadas, tres de diez contando A2. C4 sigue abierta. Sin dibujo nuevo; 1003 descartada, 992 retenida, máster intacto.
 
 **[Por qué se separan A2 y C4 en la 1003 · 20:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1003.md#costuras-a2-c4).** A2 conserva el borde antiguo y añade un claro entre él y la cresta nueva. C4 desplaza el escalón hacia abajo sin unir la vuelta al nudo. Una corrección nueva preparada; C4 sigue abierta. Sin dibujo nuevo. 1003 descartada, 992 retenida, máster intacto.

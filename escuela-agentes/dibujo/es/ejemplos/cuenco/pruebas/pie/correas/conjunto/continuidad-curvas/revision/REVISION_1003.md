@@ -61,3 +61,18 @@ Recorte limpio y superposición al 50 %. Sondas horizontales con desplazamiento 
 A2, A5 y C3 quedan preparadas como tres hipótesis nuevas y compatibles. No se repinta con menos de diez. No cambian notas ni pesos efectivos; C4 sigue pendiente de separar su vuelta del cabo.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/salidas_c3_a5_1003.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/salidas_c3_a5_1003.py)
+
+<a id="empalmes-b1-b4"></a>
+
+## Cara de entrada B1 y empalme lateral B4 · 21:30 Madrid
+
+Recorte limpio y superposición al 50 %. Sondas verticales en torno al giro y gradiente horizontal en su flanco, con desviación lateral −1/0/+1 px y escalas σ 0,7/1,0/1,4. Las transiciones corresponden a cambios de valor dentro de las caras visibles, no a dimensiones físicas.
+
+- **B1:** en x1125 la subida hacia la piel de 1003 coincide con el original en y317–318. En el flanco superior, la caída queda en y311–312 (−11,17 a −7,84) frente a y308–309 (−27,23 a −14,54) en el original. En la copia el bloque no resuelve la cara de cuero entre esa caída y la salida hacia la piel. Tampoco se corrige el flanco con volver a desplazar el punto claro.
+- (corrección) **B1:** construir sólo el hombro del lado de cuero, hacia x1121–1133, y306–314, usando la continuación ya visible de B como empalme. Unirlo con el giro y dejar como controles la salida hacia la piel en y317–319, A y x≥1136. No añadir una raya oscura ni reconstruir por debajo de A. Exigir que ambos flancos se distingan a tamaño de pie entero. P3c (0,50 nominal).
+- **B4:** el máximo ascendente en x1209 ya coincide en y347–348, pero en x1203 1003 introduce un gradiente cruzado de +7,57 a +19,75 frente a +0,96 a +4,61 en 999 y +1,92 a +10,13 en el original. En el recorte coincide con la entrada recta del parche. No es evidencia de que haya que mover el borde inferior o alargar el remate.
+- (corrección) **B4:** rehacer únicamente la unión lateral de la plantilla con la entrada del remate, x1199–1207/y343–351, siguiendo la continuidad del plano claro hasta el centro ya medido; no repetir la reconstrucción completa de la franja. Evitar el salto en x1203 y proteger desde y352, x≥1208 y el final de B. Cotejar continuidad y que el valor no vuelva a caer delante del canto. P5a (0,40 nominal).
+
+Cinco propuestas preparadas: A2, A5, B1, B4 y C3. No se repinta con menos de diez. No cambian notas ni pesos efectivos.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/empalmes_b_1003.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/empalmes_b_1003.py)
