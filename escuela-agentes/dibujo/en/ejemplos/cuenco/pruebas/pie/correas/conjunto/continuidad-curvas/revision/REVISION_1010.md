@@ -36,3 +36,10 @@ Compared the 1010 PNG with the registered reference using `registered` (1009 scr
 - **D2:** preserve y296–310 (within 1 px). At y260–272, the 1010 edge is 3–4 px inward; y254 matches within 1 px, so keep the D1 loose end. At y314–324, the leather edge remains 2–7 px outward; from y322 the strongest reference peak belongs to the sole. Prepare entry and return on either side of the anchor; do not extend onto the sole or touch D3/D5.
 
 Same scales and registration. B2: negative vertical derivative at y266–326; D2: positive horizontal derivative at x1276–1309, branches traced at 3×. Transition positions, not widths. No new test; 992 retained, master unchanged, archive 3/100.
+
+## 17:30 Madrid · Exit from beneath A and the leading C junction
+
+- **B1:** at x1112 and x1116 the exit into skin matches within 0–1 px at all three scales. Before that exit, the reference has a dark falloff at y306/307; 1010 places it 2 px lower and much weaker (at σ1.2: 18.5/17.3 vs 5.7/5.9 Y′/px). Prepare shadow attached to the visible lip without moving the exit, touching B3 or extending it beneath A: x1092–1104 mixes occlusions. Protect x1132.
+- **C1:** the lower lip is 5–6 px higher at x1140/1144 and within 2 px by x1148/1152. The upper lip near x1140 leaves the usable frame; do not use the lower transition to shift the whole strap or infer a width. Prepare only the lower junction, retaining the segment from x1152 and avoiding C2.
+
+Same registration and scales as above; vertical cuts, B1 y293–325, C1 y176–233. Visible transitions, not widths. No new render; 992 retained, master unchanged, archive 3/100.

@@ -36,3 +36,10 @@ Cotejo sobre el PNG de 1010 y original registrado con `registered` (script 1009)
 - **D2:** conservar y296–310 (≤1 px). En y260–272, el borde de 1010 queda 3–4 px hacia dentro; y254 coincide a 1 px, no se mueve el cabo D1. En y314–324, el borde de cuero se queda 2–7 px hacia fuera; desde y322 el pico más fuerte del original ya es la suela. Preparar entrada y retorno a ambos lados del anclaje, sin prolongar la curva sobre la suela ni tocar D3/D5.
 
 Mismas escalas y registro. B2: derivada vertical negativa en y266–326; D2: horizontal positiva en x1276–1309, ramas seguidas a 3×. Posición de transición, no anchura. Sin nueva prueba; 992 retenida, máster intacto, archivo 3/100.
+
+## 17:30 Madrid · Salida bajo A y contraste del arranque de C
+
+- **B1:** en x1112 y x1116 la salida a piel coincide a 0–1 px a las tres escalas. Antes de esa salida, el original tiene una caída oscura en y306/307; en 1010 queda 2 px más abajo y notablemente más débil (a σ1,2: 18,5/17,3 frente a 5,7/5,9 Y′/px). Preparar la sombra unida al labio visible, sin trasladar la salida, tocar B3 ni prolongarla bajo A: x1092–1104 mezcla oclusiones. Proteger x1132.
+- **C1:** el labio inferior está 5–6 px más arriba en x1140/1144 y a ≤2 px desde x1148/1152. El superior cerca de x1140 sale del marco útil; no usar la lectura inferior para trasladar toda la cinta ni afirmar un ancho. Preparar solo el empalme inferior, conservando el tramo desde x1152 y sin invadir C2.
+
+Mismo registro y escalas del cotejo anterior; cortes verticales, B1 y293–325, C1 y176–233. Puntos sobre transiciones visibles, no anchuras. Sin nueva salida; 992 retenida, máster intacto, archivo 3/100.
