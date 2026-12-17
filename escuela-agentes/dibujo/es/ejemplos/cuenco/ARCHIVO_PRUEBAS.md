@@ -62,3 +62,9 @@ Para un script histórico con rutas relativas, ejecuta desde la raíz de este ej
 | [piedras-y-suelo/piedra-trasera · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/piedras-y-suelo/piedra-trasera`) | 1 |
 
 [Montajes editables](../../../common/ejemplos/cuenco/montajes/) · [Documentación del caso](../../../common/ejemplos/cuenco/documentacion/) · [Guía de carpetas y reproducción](herramientas/README.md).
+
+## Consultar el histórico y preparar la próxima rotación
+
+- El índice FTS5/QMD de `main` contiene solo documentación viva. Para una prueba archivada, localiza primero la ruta exacta en el inventario del lote y abre el ZIP o esa ruta en el commit fijado del archivo. Si no conoces la ruta, busca bajo demanda en una base FTS5 temporal e independiente sincronizada al commit del archivo. No mezcles sus resultados con el estado vigente.
+- Antes de la próxima mudanza, simula tres casos: evidencia compartida con alguna prueba de las 100 activas (se conserva), evidencia enteramente histórica sin consumidores vivos (se puede archivar) y una dependencia activa (se conserva). La agrupación 907–911 no es una excepción permanente: decide según las pruebas activas y sus dependencias reales. No reutilices el auditor inicial sin quitar esa excepción fija.
+- Antes de reescribir enlaces, coteja cada miembro extraído del ZIP con ruta, tamaño y blob Git del inventario. La huella del ZIP descargado identifica esa descarga; el cotejo de los miembros verifica el contenido aunque GitHub regenere la compresión. Prueba también que el enlace histórico indique la ruta interna correcta.

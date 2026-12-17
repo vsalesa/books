@@ -62,3 +62,9 @@ To run a historical script with relative paths, run it from this example’s roo
 | [piedras-y-suelo/piedra-trasera · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/piedras-y-suelo/piedra-trasera`) | 1 |
 
 [Editable composites](../../../common/ejemplos/cuenco/montajes/) · [Case documentation](../../../common/ejemplos/cuenco/documentacion/) · [Folder and reproduction guide](herramientas/README.md).
+
+## Looking up history and preparing the next rotation
+
+- The FTS5/QMD index for `main` contains live documentation only. For an archived trial, first find the exact path in that batch's inventory and open the ZIP or the path at the pinned archive commit. If the path is unknown, search on demand in a separate temporary FTS5 database synchronized to the archive commit. Do not mix its results with current-state evidence.
+- Before the next rotation, dry-run three cases: evidence shared with one of the 100 active trials (retain), exclusively historical evidence with no live consumers (eligible for archiving), and a live dependency (retain). The 907–911 bundle is not a permanent exception: use actual active-trial membership and dependencies. Do not reuse the initial auditor until that hard-coded exception is removed.
+- Before rewriting links, compare every extracted ZIP member with the inventory path, size, and Git blob. The downloaded ZIP checksum identifies that download; member checks verify the contents even if GitHub regenerates compression. Also confirm that the historical link gives the correct internal path.
