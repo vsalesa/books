@@ -46,3 +46,13 @@ python recorrido_a1_1007.py C08_CUENCO_PRUEBA_V1.png SELECCION_999_ESTUDIO.png o
 - **D4 (corrección):** el valle avanza aproximadamente 1 px en x1245–1257, pero en x1249/1253 queda 44/31 niveles más claro. El máximo inferior difiere mucho menos (7/16 niveles). La prioridad es dar continuidad al pie del plano superior, no añadir otra banda clara. En x1257 el máximo coincide en y334; úsalo como control de colocación. No extrapolar a x1265 ni tocar D5.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/apoyos_a5_d4.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_apoyos_a5_d4.py)
+
+
+## Contacto A1 y labio C2
+
+17 dic / Dec 17 · 11:30 Madrid. Y′ con suavizado σ=0,8 sobre el registro vigente. Las muestras fijas cuantifican contraste y no identifican un perfil físico. Rúbrica P5a (apoyo, peso nominal 0,40) y L5c (arista tonal, 0,59); sin subir nota. Mismo mapa. 992 retenida, 1008 descartada, máster y archivo intactos (1/100).
+
+- **A1 (corrección):** en x975 y x980 la muestra de sombra queda aproximadamente 37 y 43 niveles más clara que en el original; la muestra receptora queda 16 niveles más clara en x975 y casi igual en x980. Reponer el contraste en dos planos sin arrastrar la piel ni mover la trayectoria que ya recuperó 1008. x970 es control de transición: allí la subida no presenta el mismo déficit. x990 no justifica prolongar la intervención.
+- **C2 (corrección):** el contraste y228→y233 en x1206–1212 es positivo en 1008 y negativo en el original. En x1208 el original marca aproximadamente −46 niveles y la 1008 +29; la discrepancia está sobre todo arriba (y228), no en todo el centro. Recuperar la cresta con ancho variable y comprobar el flanco inferior por separado. x1214–1216 es control de transición: no pintar una raya de igual ancho.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/contacto_a1_labio_c2.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_contacto_a1_labio_c2.py)

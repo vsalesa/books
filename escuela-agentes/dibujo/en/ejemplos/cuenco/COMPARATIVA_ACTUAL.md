@@ -6,6 +6,8 @@
 
 [![1008](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1008_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1008_PIE.jpg) · [Crops](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1008_RECORTES.jpg)
 
+**[A1 contact and C2 lip · 11:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1008.md#a1-contact-and-c2-lip).** Separated the A1 contact shadow and the C2 lip crest. Six corrections scoped in total; no new drawing.
+
 **[A5 seating and D4 lower turn · 11:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1008.md#a5-seating-and-d4-lower-turn).** Separated the support planes at A5 and D4. Four corrections scoped in total; no new drawing.
 
 **[Separate planes in C3 and B4 · 10:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1008.md#separate-planes-in-c3-and-b4).** C3's crossing face loses prominence and B4 loses contrast against its support. Two corrections scoped; no new drawing.

@@ -6,6 +6,8 @@
 
 [![1008](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1008_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1008_PIE.jpg) · [Recortes](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1008_RECORTES.jpg)
 
+**[Contacto A1 y labio C2 · 11:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1008.md#contacto-a1-y-labio-c2).** Separadas la sombra de contacto A1 y la cresta del labio C2. Seis correcciones delimitadas en total; sin dibujo nuevo.
+
 **[Asiento A5 y vuelta inferior D4 · 11:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1008.md#asiento-a5-y-vuelta-inferior-d4).** Separados los planos de apoyo de A5 y D4. Cuatro correcciones delimitadas en total; sin dibujo nuevo.
 
 **[Separación de planos C3 y B4 · 10:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1008.md#separación-de-planos-c3-y-b4).** La cara que cruza C3 pierde dominio y B4 pierde contraste con el apoyo. Dos correcciones delimitadas; sin dibujo nuevo.

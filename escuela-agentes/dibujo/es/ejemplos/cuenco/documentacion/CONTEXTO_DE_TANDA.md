@@ -2,6 +2,8 @@
 
 **[17 dic., 10:00 Madrid · Diez planos acotados 1008 · 6 cotejos desde la 1002 mostrada a las 19:45 (55 desde la lámina 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1008.md).** A1 recupera posición pero pierde contraste; C3 queda plano y A5 demasiado oscura. 1008 descartada. 992 retenida, máster intacto.
 
+**[Contacto A1 y labio C2 · 11:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1008.md#contacto-a1-y-labio-c2).** Separadas la sombra de contacto A1 y la cresta del labio C2. Seis correcciones delimitadas en total; sin dibujo nuevo.
+
 **[Asiento A5 y vuelta inferior D4 · 11:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1008.md#asiento-a5-y-vuelta-inferior-d4).** Separados los planos de apoyo de A5 y D4. Cuatro correcciones delimitadas en total; sin dibujo nuevo.
 
 **[Separación de planos C3 y B4 · 10:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1008.md#separación-de-planos-c3-y-b4).** La cara que cruza C3 pierde dominio y B4 pierde contraste con el apoyo. Dos correcciones delimitadas; sin dibujo nuevo.
