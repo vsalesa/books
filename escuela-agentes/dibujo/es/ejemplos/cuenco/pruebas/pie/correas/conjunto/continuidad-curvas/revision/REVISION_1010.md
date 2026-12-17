@@ -51,3 +51,12 @@ Mismo registro y escalas del cotejo anterior; cortes verticales, B1 y293–325, 
 - **D1:** a y246–250 y σ1,2, el original conserva dos subidas interiores (x1266–67 y x1273–74) antes del borde hacia el fondo en x1281–82. 1010 deja una rampa dominante en x1275–77 y pierde el segundo resalte interior; la lectura se confirma a σ0,85 y 1,65. Preparar separación tonal de cabo y cuero únicamente por dentro del borde. Proteger y254 (anclaje de D2) y no extender el ajuste a D5.
 
 Cortes verticales en A, y243–308; horizontales en D, x1248–1295, con el mismo registro y escalas anteriores. No se infiere anchura. Sin nueva salida; 992 retenida, máster intacto, archivo 3/100.
+
+## 18:30 Madrid · Giro exterior C4 y control del apoyo D4
+
+- **C4:** el borde hacia el fondo en y200–208 coincide a ±1 px. Del giro en y212 a y220, 1010 se mete 4–8 px hacia dentro a las tres escalas. Preparar una sola curva exterior enlazada al anclaje y200–208, no otra franja dentro del nudo. La caída en x1259–1260 de y220/224 coincide a σ1,2 y queda como control, no como extremo del cuero.
+- **D4:** no usar el borde de la suela como prolongación de D. En x1278/1282/1286 hay una caída continua del canto del original en y336/333/331; en 1010 es débil, tardía o no homologable. No autoriza mover el remate de D: mantener fuera de esta tanda la reconstrucción del espesor de la suela.
+
+Mismo registro y escalas. C4: derivada horizontal positiva, x1253–1289. D4: vertical negativa, y314–353. No hay medición de anchura. Sin nueva salida; 992 retenida, máster intacto, archivo 3/100.
+
+**Para la siguiente tanda:** nueve zonas candidatas: A1, B1, B2, B3, C1, C4, D1, D2 y D3. D2 tiene dos tramos de signo contrario, separados por el arco que se conserva: entrada y260–272 y retorno y314–324. Contarlos como dos cambios solo si las máscaras son disjuntas, preservan el anclaje y cada tramo tiene su propia comprobación. Verificar que la transición D3 sigue el cuero y no salta al canto antes de darla por lista. Revisar A1–D5 completos; no generar si quedan menos de diez cambios válidos.

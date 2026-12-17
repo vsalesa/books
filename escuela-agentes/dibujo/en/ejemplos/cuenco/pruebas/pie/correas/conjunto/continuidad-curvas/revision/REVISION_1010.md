@@ -51,3 +51,12 @@ Same registration and scales as above; vertical cuts, B1 y293–325, C1 y176–2
 - **D1:** across y246–250 at σ1.2 the reference retains two inner rises (x1266–67 and x1273–74) before the background edge at x1281–82. 1010 leaves one dominant ramp at x1275–77 and loses the second inner rise; σ0.85 and 1.65 confirm the split. Prepare tonal separation between loose end and leather only inside the edge. Protect y254 (D2 anchor) and do not extend into D5.
 
 Vertical A cuts y243–308 and horizontal D cuts x1248–1295, same registration and scales as above. No width inferred. No new render; 992 retained, master unchanged, archive 3/100.
+
+## 18:30 Madrid · Outer C4 turn and D4 support control
+
+- **C4:** the edge against the background at y200–208 matches within 1 px. From the turn at y212 to y220, 1010 sits 4–8 px inward at all three scales. Prepare one exterior curve joined to the y200–208 anchor, not another stripe inside the knot. The falloff at x1259–1260 at y220/224 matches at σ1.2 and serves as a control, not the leather endpoint.
+- **D4:** do not use the sole edge as an extension of D. At x1278/1282/1286, the reference rim has a continuous falloff at y336/333/331; in 1010 it is weak, late or not homologous. This does not justify moving the D endpoint. Keep sole-thickness reconstruction out of this batch.
+
+Same registration and scales. C4: positive horizontal derivative at x1253–1289. D4: negative vertical derivative at y314–353. No width measurement. No new render; 992 retained, master unchanged, archive 3/100.
+
+**Next batch:** nine candidate zones: A1, B1, B2, B3, C1, C4, D1, D2 and D3. D2 has two opposite-direction segments separated by the retained arc: y260–272 entry and y314–324 return. Count them as two edits only if their masks are disjoint, preserve the anchor and each has a separate check. Verify the D3 transition stays on the leather rather than jumping to the rim before treating it as ready. Review all A1–D5 points; do not render if fewer than ten valid edits remain.
