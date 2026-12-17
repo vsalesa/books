@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**[B4 exit and C3 front face · 08:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1007.md#b4-exit-and-c3-front-face).** B4 needs contrast without retracing the path. C3’s isolated improvement does not hold across the knot. No new drawing.
+
 **[B1 contact and D4 seat · 07:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1007.md#b1-contact-and-d4-seat).** Five D4 stations retain position, not contrast. No evidence supports moving B1. No new drawing.
 
 **[Join between A1 and A3 · 07:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1007.md#join-between-a1-and-a3).** A3 regains position on three normals, not its shadow return. The join between them is not measurable. No new drawing.

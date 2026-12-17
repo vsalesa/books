@@ -95,3 +95,20 @@ Medí por separado posición y subida tonal en cinco normales de B1 y cinco de D
 ```sh
 python separar_contactos_b1_d4.py C08_CUENCO_PRUEBA_V1.png SELECCION_999_ESTUDIO.png DONANTES_1007_ESTUDIO.png > separar_contactos_b1_d4.csv
 ```
+
+## Salida B4 y cara frontal C3
+
+**08:00 Madrid.**
+
+Doce normales fijas, seis por zona. Mismos desplazamientos tangenciales, escalas y filtros que en B1/D4, para separar posición, subida del contraste a ±3 px y mesetas vecinas. Una ventana sin una transición estable se deja vacía; no se ajusta la sonda para encontrar un resultado.
+
+- **(corrección) B4:** en x1193–1213 la 1007 conserva cinco posiciones dentro de 2 px de la referencia (999: de 2,5 a 5 px de desvío en las tres comparables; otras dos no estables). A la 1007 le faltan todavía 13,7–29,4 niveles de subida en las mismas normales, según estación. Conservar su recorrido como guía geométrica y reconstruir solo el paso tonal hacia la plantilla en una nueva preparación, sin estirar la correa ni aclarar toda la cara. Proteger x1218: el original no da ancla distal.
+- **C3:** el salto en y247 de la 1007 era un resultado de una sección fija, no una trayectoria. En estas normales, 1007 no tiene ninguna estación estable. En 999, y252–255 da picos de +1/+2,5 contra −3/−3 en la referencia; la primera transición está entre 4 y 5,5 px hacia el lado claro. No rellenar ni prolongar y247: en y246–249 la referencia no resuelve la misma rama. Separar el giro inferior del frente central antes de autorizar una corrección.
+
+**Preparación:** cuatro cambios distintos en diagnóstico (A1, A3, B4 y D4). No se repinta ni se añade prueba al contador desde 1007. C3 pendiente, sin acreditar mejora conjunta; 992 retenida, máster intacto. Rúbrica F1b (1,10 nominal), L5c (0,59), P3c (0,50) y P5a (0,40) sin doble penalización, nota intacta. Siguiente: identificar qué parte de C3 no comparte rama con el nudo y contrastar C2 y el borrón D5 por separado.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/separar_contactos_b4_c3.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/separar_contactos_b4_c3.py)
+
+```sh
+python separar_contactos_b4_c3.py C08_CUENCO_PRUEBA_V1.png SELECCION_999_ESTUDIO.png DONANTES_1007_ESTUDIO.png > separar_contactos_b4_c3.csv
+```

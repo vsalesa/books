@@ -95,3 +95,20 @@ I measured position and tonal rise separately on five normals for B1 and five fo
 ```sh
 python separar_contactos_b1_d4.py C08_CUENCO_PRUEBA_V1.png SELECCION_999_ESTUDIO.png DONANTES_1007_ESTUDIO.png > separar_contactos_b1_d4.csv
 ```
+
+## B4 exit and C3 front face
+
+**08:00 Madrid.**
+
+Twelve fixed normals, six per zone. The same tangential offsets, scales, and filters as B1/D4 separate position, contrast rise at ±3 px, and neighboring plateaus. A window without a stable transition is left blank; the probe is not adjusted to obtain a result.
+
+- **(correction) B4:** at x1193–1213, 1007 keeps five positions within 2 px of the reference (999: 2.5 to 5 px off at the three comparable stations; two others unstable). 1007 still lacks 13.7 to 29.4 levels of rise on those same normals, depending on station. Keep its path as a geometric guide and rebuild only the tonal transition onto the footbed in a new preparation, without lengthening the strap or lightening the full face. Protect x1218: no distal anchor in the reference.
+- **C3:** 1007’s jump at y247 came from one fixed section, not a trajectory. In these normals 1007 has no stable station. In 999, y252–255 peaks are +1/+2.5 against −3/−3 in the reference; the first transition is 4 to 5.5 px toward the light side. Do not fill or extend y247: the reference does not resolve the same branch at y246–249. Distinguish the lower turn from the center face before approving any correction.
+
+**Preparation:** four distinct changes under diagnosis (A1, A3, B4, D4). No repaint and no trial added to the archive counter since 1007. C3 remains open, no whole-foot improvement credited; 992 retained, master untouched. Rubric F1b (1.10 nominal), L5c (0.59), P3c (0.50), and P5a (0.40), no double-counting, score unchanged. Next: identify the part of C3 that does not share the knot branch, and check C2 and the D5 blur separately.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/separar_contactos_b4_c3.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/separar_contactos_b4_c3.py)
+
+```sh
+python separar_contactos_b4_c3.py C08_CUENCO_PRUEBA_V1.png SELECCION_999_ESTUDIO.png DONANTES_1007_ESTUDIO.png > separar_contactos_b4_c3.csv
+```
