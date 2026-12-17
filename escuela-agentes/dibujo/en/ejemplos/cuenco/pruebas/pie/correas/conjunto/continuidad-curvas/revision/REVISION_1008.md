@@ -66,3 +66,34 @@ python recorrido_a1_1007.py C08_CUENCO_PRUEBA_V1.png SELECCION_999_ESTUDIO.png o
 - **C4 (corrección):** at x1264–1266 the study concentrates the rise at the start of the turn, whereas it continues from y221 to y226 in the reference (+49/+21 levels versus +4/−9). Rebuild the transition as an inner turning face; do not modify the silhouette. At x1268–1274 bright features are not homologous and remain outside the mask.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/flanco_a3_vuelta_c4.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_flanco_a3_vuelta_c4.py)
+
+
+## A4 rim and D5 skin shoulder
+
+17 dic / Dec 17 · 12:30 Madrid. Y′ with σ=0.8 smoothing on the same registration. A4 compares regions, not widths; D5 measures a bump relative to interpolation and does not identify materials by brightness. L5c (tonal edge, nominal 0.59) and P5a (contact, 0.40); no score increase. Reuse the numbered map. Before drawing, check disjoint masks, protected endpoints, and reference probes against the execution base. 992 retained, 1008 rejected, master and archive unchanged (1/100).
+
+- **A4 (corrección):** the right plane retains too much contrast near the bottom (y371–375: +16 to +40 levels versus −20 to +1). Integrate the lower end into the receiving plane while keeping the upper turn; do not add another rim or darken the entire strap.
+- **D5 (corrección):** on the skin shoulder at x1260–1264 the previous correction leaves an isolated bump at y274 between y270 and y278 (+9 to +13 levels versus +1 to +6). Replace the bump with a skin transition, not another spot brightening. Retain the shadow core next to the leather and protect x≥1267. Do not reinterpret D5 as D3.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/ribete_a4_hombro_d5.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_ribete_a4_hombro_d5.py)
+
+### Review of all 18 points
+
+- **A1** · Include · toe contact without shifting the recovered path.
+- **A2** · Exclude · no shared anchors distinguish crest from skin.
+- **A3** · Include · right flank as it emerges from shadow.
+- **A4** · Include · suppress the lower rim without changing the upper turn.
+- **A5** · Include · localized contact under A with rim path preserved.
+- **B1** · Exclude · x1116 control already has excess contrast.
+- **B2** · Exclude · preserve proportional width in the central section.
+- **B3** · Exclude · no new verification of both join tangents.
+- **B4** · Include · measurable contact at x1190–1205 without length change.
+- **C1** · Exclude · no new homologous pair for the ankle turn.
+- **C2** · Include · visible crest without widening.
+- **C3** · Include · upper front face separated from the return.
+- **C4** · Include · inner turn x1264–1266 with protected silhouette.
+- **D1** · Exclude · shared crossing needs leather and loose end separated first.
+- **D2** · Exclude · lower curve already agrees at valid stations.
+- **D3** · Exclude · do not interpret a skin feature as a leather border.
+- **D4** · Include · continuity at the foot of the upper plane.
+- **D5** · Include · skin-shoulder transition, shadow core protected.

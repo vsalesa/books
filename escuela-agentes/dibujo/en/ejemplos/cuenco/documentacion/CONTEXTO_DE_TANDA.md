@@ -2,6 +2,8 @@
 
 **[Dec 17, 10:00 Madrid · Ten bounded planes 1008 · 6 comparisons since 1002 was shown at 19:45 (55 since plate 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1008.md).** A1 regains position but loses contrast; C3 is flat and A5 too dark. 1008 rejected. 992 retained, master untouched.
 
+**[A4 rim and D5 skin shoulder · 12:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1008.md#a4-rim-and-d5-skin-shoulder).** Ten corrections scoped and all 18 points reviewed. Not yet rendered.
+
 **[A3 flank exit and C4 turn · 12:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1008.md#a3-flank-exit-and-c4-turn).** Separated the A3 shadow exit and the C4 inner turn. Eight corrections scoped; no new drawing.
 
 **[A1 contact and C2 lip · 11:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1008.md#a1-contact-and-c2-lip).** Separated the A1 contact shadow and the C2 lip crest. Six corrections scoped in total; no new drawing.

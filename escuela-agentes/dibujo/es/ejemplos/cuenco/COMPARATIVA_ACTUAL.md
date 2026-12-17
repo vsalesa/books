@@ -6,6 +6,8 @@
 
 [![1008](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1008_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1008_PIE.jpg) · [Recortes](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1008_RECORTES.jpg)
 
+**[Ribete A4 y hombro de piel D5 · 12:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1008.md#ribete-a4-y-hombro-de-piel-d5).** Diez correcciones delimitadas y revisados los 18 puntos. Aún sin ejecutar.
+
 **[Salida del flanco A3 y vuelta C4 · 12:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1008.md#salida-del-flanco-a3-y-vuelta-c4).** Separadas la salida de sombra en A3 y la vuelta interior de C4. Ocho correcciones delimitadas; sin dibujo nuevo.
 
 **[Contacto A1 y labio C2 · 11:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1008.md#contacto-a1-y-labio-c2).** Separadas la sombra de contacto A1 y la cresta del labio C2. Seis correcciones delimitadas en total; sin dibujo nuevo.

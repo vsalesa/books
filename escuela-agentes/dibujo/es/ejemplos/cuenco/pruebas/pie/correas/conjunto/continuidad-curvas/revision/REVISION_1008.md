@@ -66,3 +66,34 @@ python recorrido_a1_1007.py C08_CUENCO_PRUEBA_V1.png SELECCION_999_ESTUDIO.png o
 - **C4 (corrección):** en x1264–1266 el estudio concentra la subida al principio de la vuelta; en el original continúa de y221 a y226 (+49/+21 niveles frente a +4/−9). Reconstruir la transición como una cara que gira por dentro, no retocar la silueta. x1268–1274 atraviesa señales claras que no son homólogas y queda fuera de la máscara.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/flanco_a3_vuelta_c4.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_flanco_a3_vuelta_c4.py)
+
+
+## Ribete A4 y hombro de piel D5
+
+17 dic / Dec 17 · 12:30 Madrid. Y′ con suavizado σ=0,8 sobre el mismo registro. A4 compara zonas, no anchuras; D5 mide el resalte respecto a una interpolación y no identifica materiales por brillo. L5c (arista tonal, nominal 0,59) y P5a (apoyo, 0,40), sin subir nota. Reutilizar mapa numerado; antes del próximo dibujo comprobar máscaras disjuntas, extremos protegidos y referencias sobre la base de ejecución. 992 retenida, 1008 descartada, máster y archivo intactos (1/100).
+
+- **A4 (corrección):** el plano derecho mantiene demasiado contraste abajo (y371–375: +16 a +40 niveles frente a −20 a +1). Integrar el tramo terminal inferior con el plano receptor, conservando el giro superior; no añadir otro filo ni oscurecer toda la correa.
+- **D5 (corrección):** en el hombro de piel x1260–1264, la corrección anterior deja un resalte aislado en y274 entre y270 y y278 (+9 a +13 niveles frente a +1 a +6). Sustituir ese resalte por una transición de la piel; no repetir el aclarado puntual. Mantener el núcleo de la sombra al cuero y proteger x≥1267. No reinterpretar D5 como D3.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/ribete_a4_hombro_d5.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_ribete_a4_hombro_d5.py)
+
+### Revisión de los 18 puntos
+
+- **A1** · Entra · contacto de dedos sin mover el trazado recuperado.
+- **A2** · Fuera · cresta y piel no se separan con anclas comunes.
+- **A3** · Entra · flanco derecho al salir de la sombra.
+- **A4** · Entra · quitar ribete inferior sin tocar el giro superior.
+- **A5** · Entra · contacto localizado bajo A y canto estable.
+- **B1** · Fuera · el control en x1116 ya tiene exceso de contraste.
+- **B2** · Fuera · conservar anchura proporcional del tramo central.
+- **B3** · Fuera · no hay comprobación nueva de ambas tangentes de empalme.
+- **B4** · Entra · contacto medible x1190–1205, sin tocar largo.
+- **C1** · Fuera · sin nuevo par homólogo para el giro al tobillo.
+- **C2** · Entra · cresta visible, sin ensanchar.
+- **C3** · Entra · frente superior separado del retorno.
+- **C4** · Entra · vuelta interior x1264–1266, silueta protegida.
+- **D1** · Fuera · el cruce compartido exige separar primero cuero y cabo.
+- **D2** · Fuera · arco inferior ya coincide en las estaciones válidas.
+- **D3** · Fuera · no usar señal de piel como borde del cuero.
+- **D4** · Entra · continuidad del pie del plano superior.
+- **D5** · Entra · transición del hombro de piel, núcleo protegido.
