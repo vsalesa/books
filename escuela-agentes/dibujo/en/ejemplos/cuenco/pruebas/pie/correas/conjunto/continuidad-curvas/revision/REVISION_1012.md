@@ -72,3 +72,12 @@ No new test or rubric change. 992 retained, master unchanged, archive 5/100.
 - **C4:** a robust full-transition fit (median of three rows, x1265–1284) separates position from hardness. At y224, centers are x1272.7 vs x1267.0 in 992, with 10–90% ramps of 4.5 and 4.2 px at σ1.2: move the return without sharpening it. At y212–216, the reference fit has 5–6 Y′ median residual and an apparently broad ramp; the profile contains a competing transition. Do not join both segments with one ramp. Use y204 as the anchor and y224/226 to verify the return.
 
 A3: three-row medians over inclusive x bands. C4: left level + step × logistic, soft-L1 fit, x center and 10–90% ramp at σ0.85/1.2/1.65. Ramp measures tone transition, not leather width. Two candidate edits, no new test; 992 retained, master unchanged, archive 5/100.
+
+## 18 Dec, 00:00 Madrid · Three separate contacts on 992
+
+- **A1 (correction):** restore the turn at the contact over x1024–1032 rather than moving the whole strap. At x1032, y294/303/309: reference 103/202/200, 992 147/141/233. The trough is weak, the exit is late and the foot is too bright. Rebuild the turn as one transition, checking x1024 and leaving x1040 alone.
+- **B4 (correction):** restore the receiving face below the end without lengthening B. At x1204, y351/357: 161/153 versus 107/136. Keep it to x1196–1212 and the start of the face; do not extend to the rim or x1220, where y351 already matches (155/157).
+- **D4 (correction):** restore the bearing face above the rim. At x1254 y335 and x1266 y332: 183/188 versus 152/155; at x1272 y332 the sign is already reversed (165/172). Keep x1272 as a control and exclude the bright rim from y344 onward from this edit.
+- **D5:** the deficit extends beyond the blur: x1260 at y267/275/283 is 206/211/217 versus 171/184/187. Exclude for now: lightening the full span would repeat the mistake of treating a broad difference as an isolated stain. Separate the smooth skin field from the local residue without moving D.
+
+Y′ at σ1.2, median of three neighboring columns; σ0.85 and σ1.65 and equal-scale crops of the registered original and 992 were also checked. A1, B4 and D4 join A3 and C4: five candidates, no repaint. 992 retained, 1012 still the latest comparison, master untouched, archive 5/100.

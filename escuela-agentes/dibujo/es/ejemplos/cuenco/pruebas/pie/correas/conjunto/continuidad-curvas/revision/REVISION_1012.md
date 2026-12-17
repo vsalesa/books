@@ -72,3 +72,12 @@ Sin nueva prueba ni cambio de rúbrica. 992 retenida, máster intacto, archivo 5
 - **C4:** un ajuste robusto a toda la transición (mediana de 3 filas, x1265–1284) separa posición y dureza. En y224, el centro está en x1272,7 frente a x1267,0 de 992, con rampas 10–90 % de 4,5 y 4,2 px a σ1,2: ahí hace falta reposicionar, no endurecer. En y212–216 el ajuste del original tiene residuo mediano 5–6 Y′ y una rampa aparente ancha; el propio perfil contiene otra transición. No unir ambos tramos en una sola rampa. Usar y204 como anclaje y y224/226 como validación del retorno.
 
 A3: medianas de tres filas y bandas x inclusivas. C4: nivel izquierdo + salto × logística, ajuste soft-L1, centro x y rampa 10–90 %, a σ0,85/1,2/1,65. La rampa describe la transición tonal, no la anchura del cuero. Dos correcciones candidatas, sin nueva prueba; 992 retenida, máster intacto, archivo 5/100.
+
+## 18 dic., 00:00 Madrid · Tres contactos separados sobre 992
+
+- **A1 (corrección):** recuperar el giro del contacto en x1024–1032, no desplazar toda la correa. En x1032, y294/303/309: original 103/202/200, 992 147/141/233. El valle es débil, la salida tarda y el pie queda demasiado claro; reconstruir el giro como una sola transición, validando x1024 y sin extenderlo a x1040.
+- **B4 (corrección):** recuperar la cara receptora bajo el remate sin alargar B. En x1204, y351/357: 161/153 frente a 107/136. Acotar a x1196–1212 y al arranque del plano; no prolongar la intervención al canto ni a x1220, donde y351 ya coincide (155/157).
+- **D4 (corrección):** reponer el relieve del apoyo anterior al canto. En x1254 y335 y x1266 y332: 183/188 frente a 152/155; en x1272 y332 ya se invierte (165/172). Dejar x1272 de control y excluir el canto brillante de y344 en adelante del mismo ajuste.
+- **D5:** el déficit no se limita al borrón: x1260 y267/275/283 da 206/211/217 frente a 171/184/187. Excluido por ahora: aclarar todo el tramo repetiría el error de tratar una diferencia amplia como una mancha aislada. Separar el campo suave de piel del residuo local, sin mover D.
+
+Y′ a σ1,2, mediana de tres columnas contiguas; se comprobaron también σ0,85 y σ1,65 y los recortes del original registrado y 992 a igual escala. A1, B4 y D4 se suman a A3 y C4: cinco candidatos, sin repintar. 992 retenida, 1012 sigue siendo el último cotejo, máster intacto, archivo 5/100.
