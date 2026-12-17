@@ -2,6 +2,8 @@
 
 **[Dec 17, 13:00 Madrid · Ten separate planes 1009 · 7 comparisons since 1002 was shown at 19:45 (56 since plate 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1009.md).** All ten selected probes improve, but the full foot still lacks convincing contact at B4/D4 and volume in the knot. 1009 not adopted; 992 retained, master untouched.
 
+**[C2 shoulder and D5 upper transition · 15:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1009.md#c2-shoulder-and-d5-upper-transition).** Ten corrections scoped and all 18 points reviewed. Not yet rendered.
+
 **[A4 entry turn and A5 lateral ramp · 15:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1009.md#a4-entry-turn-and-a5-lateral-ramp).** The mismatch begins upstream of the A4 rim and at the side of the A5 tab. Eight corrections scoped; no new drawing.
 
 **[A1 and A3 entrances · 14:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1009.md#a1-and-a3-entrances).** Two sections upstream of the 1009 masks explain the missing continuity. Six corrections scoped; no new drawing.

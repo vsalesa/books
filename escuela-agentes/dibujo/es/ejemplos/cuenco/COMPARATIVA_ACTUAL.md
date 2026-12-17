@@ -6,6 +6,8 @@
 
 [![1009](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1009_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1009_PIE.jpg) · [Recortes](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1009_RECORTES.jpg)
 
+**[Hombro de C2 y transición superior D5 · 15:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1009.md#hombro-de-c2-y-transición-superior-d5).** Diez correcciones delimitadas y revisados los 18 puntos. Aún sin ejecutar.
+
 **[Giro previo A4 y rampa lateral A5 · 15:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1009.md#giro-previo-a4-y-rampa-lateral-a5).** El fallo empieza antes del ribete A4 y a un lado de la pestaña A5. Ocho correcciones delimitadas; sin dibujo nuevo.
 
 **[Entradas de A1 y A3 · 14:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1009.md#entradas-de-a1-y-a3).** Dos tramos antes de las máscaras de la 1009 explican la continuidad que falta. Seis correcciones delimitadas; sin dibujo nuevo.

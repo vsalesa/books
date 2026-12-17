@@ -62,3 +62,34 @@ Las sondas Y′ son comprobaciones dirigidas, no una nota ni diez repeticiones. 
 - **A5 (corrección):** en x1058–1062 coinciden las tres crestas en y400. La rampa anterior sube +0 a +12 niveles en 1009 frente a +55 a +63 en el original; la caída exterior ya tiene el signo correcto. Reconstruir el flanco lateral que entrega al canto, sin tocar su trayectoria ni repetir la sombra central de x1066–1070. x1078–1080 queda fuera: las crestas detectadas llegan al límite.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/giro_a4_rampa_a5.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_giro_a4_rampa_a5.py)
+
+
+## Hombro de C2 y transición superior D5
+
+17 dic / Dec 17 · 15:30 Madrid. Y′ con suavizado σ=0,8 sobre el mismo registro. Relación de bandas, no anchuras ni detección por umbral de material. L5c (arista tonal, nominal 0,59) y P3c (oclusiones, 0,50); sin subir nota. Reutilizar mapa numerado y verificar máscaras disjuntas, base y controles antes de ejecutar. 992 retenida, 1009 no adoptada, máster y archivo intactos (2/100).
+
+- **C2 (corrección):** en x1202–1204 la transición a la banda y225–227 sube +8/+19 niveles en el original, pero baja −10/−12 en 1009. El centro x1212 ya acierta las dos subidas. Reconstruir la entrada izquierda como cara enlazada, no repetir el ajuste central ni tocar la anchura.
+- **D5 (corrección):** en y269–271 el hombro de piel entre bandas x1255–1257 y x1259–1261 sube +8 a +14 niveles en el original y baja −4 a −12 en 1009. Recuperar la transición superior de la piel como plano continuo, no aclarar un punto en y274 (donde la prueba corrigió el resalte). Mantener y276–280 como control y respetar x≥1267 y la sombra pegada al cuero.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/hombros_c2_d5.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_hombros_c2_d5.py)
+
+### Revisión de los 18 puntos
+
+- **A1** · Entra · entrada x952–960, contacto fijo.
+- **A2** · Fuera · piel y cresta no tienen anclas concordantes.
+- **A3** · Entra · entrada y330–339, no el realce inferior.
+- **A4** · Entra · transición ancha y356–362, no el remate inferior.
+- **A5** · Entra · rampa lateral x1058–1062, no la sombra central.
+- **B1** · Fuera · el claro en la entrada ya excede la referencia.
+- **B2** · Fuera · conservar anchura central proporcional.
+- **B3** · Fuera · sin confirmación nueva de ambas tangentes de empalme.
+- **B4** · Entra · plano receptor x1206–1208, cresta y largo fijos.
+- **C1** · Fuera · no hay par repetible para el giro al tobillo.
+- **C2** · Entra · hombro de entrada x1202–1204.
+- **C3** · Entra · convergencia y234–238, control y240.
+- **C4** · Entra · entrada interior x1258–1260, canto protegido.
+- **D1** · Fuera · cuero y cabo del nudo siguen confundidos.
+- **D2** · Fuera · arco inferior válido; no hay ancla superior nueva.
+- **D3** · Fuera · no hay nuevo control que separe piel y cuero.
+- **D4** · Entra · receptor distal x1261–1269 sin mover el reborde.
+- **D5** · Entra · hombro superior y269–271, contacto y resalte corregido protegidos.

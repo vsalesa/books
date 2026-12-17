@@ -62,3 +62,34 @@ The targeted Y′ probes are checks, not a score or ten repeat tests. No checkli
 - **A5 (corrección):** at x1058–1062 all three ridges align at y400. The upstream ramp rises +0 to +12 levels in 1009 versus +55 to +63 in the reference; the outer fall already has the correct sign. Rebuild the lateral face leading into the rim without shifting the ridge or repeating the x1066–1070 shadow edit. Exclude x1078–1080: detected ridges hit a window limit.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/giro_a4_rampa_a5.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_giro_a4_rampa_a5.py)
+
+
+## C2 shoulder and D5 upper transition
+
+17 dic / Dec 17 · 15:30 Madrid. Y′ smoothed at σ=0.8 on the same registration. Band relationships, not widths or material detection by threshold. L5c (tonal edge, nominal 0.59) and P3c (occlusion, 0.50); no score increase. Reuse the numbered map and verify disjoint masks, base, and holdouts before drawing. 992 retained, 1009 not adopted, master and archive unchanged (2/100).
+
+- **C2 (corrección):** at x1202–1204 the transition into the y225–227 band rises +8/+19 levels in the reference but falls −10/−12 in 1009. The central x1212 probe already matches both rises. Rebuild the left entry as a connected face, rather than repeating the central adjustment or changing width.
+- **D5 (corrección):** at y269–271 the skin shoulder between bands x1255–1257 and x1259–1261 rises +8 to +14 levels in the reference and falls −4 to −12 in 1009. Restore the upper skin transition as a continuous plane; do not brighten a spot at y274, where the previous trial corrected the bump. Keep y276–280 as a control and preserve x≥1267 and the shadow attached to the leather.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/hombros_c2_d5.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_hombros_c2_d5.py)
+
+### Review of all 18 points
+
+- **A1** · Include · entry at x952–960; keep contact fixed.
+- **A2** · Exclude · skin and crest lack matching anchors.
+- **A3** · Include · entry at y330–339, not the lower highlight.
+- **A4** · Include · broad transition at y356–362, not the lower endpoint.
+- **A5** · Include · lateral ramp at x1058–1062, not the central shadow.
+- **B1** · Exclude · entrance highlight already exceeds the reference.
+- **B2** · Exclude · preserve proportional width centrally.
+- **B3** · Exclude · no new evidence for both join tangents.
+- **B4** · Include · receiver at x1206–1208; keep crest and length fixed.
+- **C1** · Exclude · no repeatable pair for the ankle turn.
+- **C2** · Include · entry shoulder at x1202–1204.
+- **C3** · Include · convergence at y234–238; y240 control.
+- **C4** · Include · inner entry at x1258–1260; protect the rim.
+- **D1** · Exclude · leather and loose end still overlap in the evidence.
+- **D2** · Exclude · lower arc is valid; no new upper anchor.
+- **D3** · Exclude · no new control separating skin and leather.
+- **D4** · Include · distal receiver at x1261–1269 without shifting the rim.
+- **D5** · Include · upper shoulder y269–271; protect contact and the corrected bump.
