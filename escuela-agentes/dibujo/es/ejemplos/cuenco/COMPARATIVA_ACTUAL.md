@@ -1,5 +1,7 @@
 # Comparativa actual del dibujo
 
+**[17 dic., 04:00 Madrid · Diez contornos por material 1006 · 4 cotejos desde la 1002 mostrada a las 19:45 (53 desde la lámina 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1006.md).** C4 recupera la vuelta continua y A4 suaviza el ribete. A2 deja un halo y C3 pierde el relieve. 1006 descartada; 992 retenida, máster intacto.
+
 **[Remates A4/A5/C2/C3 · 17 dic., 03:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1005.md#remates-a4-a5-c2-c3).** Diez correcciones delimitadas y revisados los 18 puntos. Aún sin ejecutar. D5 se protege, no se repite.
 
 **[Cruce B1 y apoyos B4/D4 · 17 dic., 03:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1005.md#recorridos-b1-b4-d4).** Tres cambios nuevos de recorrido y apoyo. Seis de diez preparados. Sin dibujo nuevo; 1005 descartada, 992 retenida, máster intacto.

@@ -1,5 +1,7 @@
 # Current drawing comparison
 
+**[Dec 17, 04:00 Madrid · Ten material boundaries 1006 · 4 comparisons since 1002 shown at 19:45 (53 since plate 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1006.md).** C4 regains a continuous return and A4 softens the rim. A2 leaves a halo and C3 loses relief. 1006 rejected; 992 retained, master untouched.
+
 **[A4/A5/C2/C3 terminations · Dec 17, 03:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1005.md#remates-a4-a5-c2-c3).** Ten corrections scoped and all 18 markers reviewed. Not yet rendered. Protect D5 rather than repeating the edit.
 
 **[B1 crossing and B4/D4 support · Dec 17, 03:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1005.md#recorridos-b1-b4-d4).** Three new path and support changes. Six of ten ready. No new drawing; 1005 rejected, 992 retained, master untouched.

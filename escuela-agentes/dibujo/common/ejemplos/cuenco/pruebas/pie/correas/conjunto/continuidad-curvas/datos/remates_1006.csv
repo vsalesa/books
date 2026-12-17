@@ -1,0 +1,703 @@
+image,id,station,offset,sigma,metric,position,value
+original,A5,1063,-1,0.7,exit to footbed,396,31.517
+original,A5,1066,-1,0.7,exit to footbed,396,26.148
+original,A5,1069,-1,0.7,exit to footbed,397,20.453
+original,A5,1072,-1,0.7,exit to footbed,395,27.117
+original,C2,1195,-1,0.7,leather drop,225,-24.105
+original,C2,1200,-1,0.7,leather drop,227,-40.63
+original,C2,1205,-1,0.7,leather drop,229,-61.164
+original,C2,1210,-1,0.7,leather drop,231,-49.587
+original,C2,1215,-1,0.7,leather drop,229,-20.499
+original,C3,241,-1,0.7,front crest (exclude left skin),1233,19.022
+original,C3,244,-1,0.7,front crest (exclude left skin),1232,18.355
+original,C3,247,-1,0.7,front crest (exclude left skin),1230,44.826
+original,C3,250,-1,0.7,front crest (exclude left skin),1230,71.101
+original,C3,253,-1,0.7,front crest (exclude left skin),1229,61.554
+original,C3,256,-1,0.7,front crest (exclude left skin),1229,45.053
+original,A4,348,-1,0.7,return to receiving plane,1120,19.914
+original,A4,352,-1,0.7,return to receiving plane,1116,21.889
+original,A4,356,-1,0.7,return to receiving plane,1120,12.293
+original,A4,360,-1,0.7,return to receiving plane,1110,12.99
+original,A4,364,-1,0.7,return to receiving plane,1118,14.614
+original,A4,368,-1,0.7,return to receiving plane,1116,6.53
+original,A4,372,-1,0.7,return to receiving plane,1115,9.329
+original,D5,274,-1,0.7,outer shoulder against skin,,6.554
+original,D5,277,-1,0.7,outer shoulder against skin,,-0.52
+original,D5,279,-1,0.7,outer shoulder against skin,,-1.703
+original,D5,282,-1,0.7,outer shoulder against skin,,-13.865
+original,A5,1063,0,0.7,exit to footbed,396,31.245
+original,A5,1066,0,0.7,exit to footbed,397,22.294
+original,A5,1069,0,0.7,exit to footbed,395,24.759
+original,A5,1072,0,0.7,exit to footbed,398,18.876
+original,C2,1195,0,0.7,leather drop,225,-15.391
+original,C2,1200,0,0.7,leather drop,228,-37.324
+original,C2,1205,0,0.7,leather drop,229,-68.637
+original,C2,1210,0,0.7,leather drop,231,-51.255
+original,C2,1215,0,0.7,leather drop,229,-15.156
+original,C3,241,0,0.7,front crest (exclude left skin),1233,5.201
+original,C3,244,0,0.7,front crest (exclude left skin),1231,32.598
+original,C3,247,0,0.7,front crest (exclude left skin),1231,53.814
+original,C3,250,0,0.7,front crest (exclude left skin),1230,76.436
+original,C3,253,0,0.7,front crest (exclude left skin),1229,59.719
+original,C3,256,0,0.7,front crest (exclude left skin),1229,37.34
+original,A4,348,0,0.7,return to receiving plane,1117,19.055
+original,A4,352,0,0.7,return to receiving plane,1116,18.496
+original,A4,356,0,0.7,return to receiving plane,1120,13.712
+original,A4,360,0,0.7,return to receiving plane,1116,13.767
+original,A4,364,0,0.7,return to receiving plane,1117,11.479
+original,A4,368,0,0.7,return to receiving plane,1119,5.462
+original,A4,372,0,0.7,return to receiving plane,1114,10.008
+original,D5,274,0,0.7,outer shoulder against skin,,2.151
+original,D5,277,0,0.7,outer shoulder against skin,,-0.067
+original,D5,279,0,0.7,outer shoulder against skin,,-2.981
+original,D5,282,0,0.7,outer shoulder against skin,,-5.693
+original,A5,1063,1,0.7,exit to footbed,396,30.166
+original,A5,1066,1,0.7,exit to footbed,398,23.878
+original,A5,1069,1,0.7,exit to footbed,395,27.487
+original,A5,1072,1,0.7,exit to footbed,392,24.042
+original,C2,1195,1,0.7,leather drop,226,-21.723
+original,C2,1200,1,0.7,leather drop,228,-40.135
+original,C2,1205,1,0.7,leather drop,229,-56.492
+original,C2,1210,1,0.7,leather drop,232,-49.352
+original,C2,1215,1,0.7,leather drop,233,-35.831
+original,C3,241,1,0.7,front crest (exclude left skin),1232,10.167
+original,C3,244,1,0.7,front crest (exclude left skin),1230,48.775
+original,C3,247,1,0.7,front crest (exclude left skin),1230,62.066
+original,C3,250,1,0.7,front crest (exclude left skin),1230,78.197
+original,C3,253,1,0.7,front crest (exclude left skin),1229,55.553
+original,C3,256,1,0.7,front crest (exclude left skin),1229,27.989
+original,A4,348,1,0.7,return to receiving plane,1117,22.236
+original,A4,352,1,0.7,return to receiving plane,1116,14.355
+original,A4,356,1,0.7,return to receiving plane,1110,14.261
+original,A4,360,1,0.7,return to receiving plane,1117,14.079
+original,A4,364,1,0.7,return to receiving plane,1116,7.639
+original,A4,368,1,0.7,return to receiving plane,1119,5.784
+original,A4,372,1,0.7,return to receiving plane,1114,13.905
+original,D5,274,1,0.7,outer shoulder against skin,,-2.621
+original,D5,277,1,0.7,outer shoulder against skin,,-1.703
+original,D5,279,1,0.7,outer shoulder against skin,,-8.938
+original,D5,282,1,0.7,outer shoulder against skin,,-1.143
+original,A5,1063,-1,1,exit to footbed,396,25.208
+original,A5,1066,-1,1,exit to footbed,396,22.694
+original,A5,1069,-1,1,exit to footbed,397,19.61
+original,A5,1072,-1,1,exit to footbed,395,20.294
+original,C2,1195,-1,1,leather drop,225,-17.791
+original,C2,1200,-1,1,leather drop,227,-37.748
+original,C2,1205,-1,1,leather drop,229,-52.043
+original,C2,1210,-1,1,leather drop,231,-44.24
+original,C2,1215,-1,1,leather drop,229,-17.796
+original,C3,241,-1,1,front crest (exclude left skin),1233,10.483
+original,C3,244,-1,1,front crest (exclude left skin),1231,18.317
+original,C3,247,-1,1,front crest (exclude left skin),1230,41.869
+original,C3,250,-1,1,front crest (exclude left skin),1230,61.539
+original,C3,253,-1,1,front crest (exclude left skin),1229,53.102
+original,C3,256,-1,1,front crest (exclude left skin),1229,39.745
+original,A4,348,-1,1,return to receiving plane,1120,16.469
+original,A4,352,-1,1,return to receiving plane,1116,15.072
+original,A4,356,-1,1,return to receiving plane,1120,10.76
+original,A4,360,-1,1,return to receiving plane,1110,9.715
+original,A4,364,-1,1,return to receiving plane,1118,11.76
+original,A4,368,-1,1,return to receiving plane,1116,4.957
+original,A4,372,-1,1,return to receiving plane,1115,5.533
+original,D5,274,-1,1,outer shoulder against skin,,3.485
+original,D5,277,-1,1,outer shoulder against skin,,-0.814
+original,D5,279,-1,1,outer shoulder against skin,,-2.008
+original,D5,282,-1,1,outer shoulder against skin,,-10.197
+original,A5,1063,0,1,exit to footbed,396,25.415
+original,A5,1066,0,1,exit to footbed,397,20.769
+original,A5,1069,0,1,exit to footbed,395,20.654
+original,A5,1072,0,1,exit to footbed,398,15.438
+original,C2,1195,0,1,leather drop,225,-12.274
+original,C2,1200,0,1,leather drop,227,-39.45
+original,C2,1205,0,1,leather drop,229,-56.334
+original,C2,1210,0,1,leather drop,231,-46.0
+original,C2,1215,0,1,leather drop,233,-19.026
+original,C3,241,0,1,front crest (exclude left skin),1233,-0.158
+original,C3,244,0,1,front crest (exclude left skin),1231,27.905
+original,C3,247,0,1,front crest (exclude left skin),1230,47.633
+original,C3,250,0,1,front crest (exclude left skin),1230,65.025
+original,C3,253,0,1,front crest (exclude left skin),1229,52.299
+original,C3,256,0,1,front crest (exclude left skin),1229,31.53
+original,A4,348,0,1,return to receiving plane,1117,14.864
+original,A4,352,0,1,return to receiving plane,1116,13.502
+original,A4,356,0,1,return to receiving plane,1120,11.57
+original,A4,360,0,1,return to receiving plane,1117,9.852
+original,A4,364,0,1,return to receiving plane,1117,8.94
+original,A4,368,0,1,return to receiving plane,1116,4.24
+original,A4,372,0,1,return to receiving plane,1114,8.038
+original,D5,274,0,1,outer shoulder against skin,,1.838
+original,D5,277,0,1,outer shoulder against skin,,-1.037
+original,D5,279,0,1,outer shoulder against skin,,-3.911
+original,D5,282,0,1,outer shoulder against skin,,-6.806
+original,A5,1063,1,1,exit to footbed,396,24.772
+original,A5,1066,1,1,exit to footbed,397,20.727
+original,A5,1069,1,1,exit to footbed,395,22.486
+original,A5,1072,1,1,exit to footbed,392,16.009
+original,C2,1195,1,1,leather drop,226,-15.722
+original,C2,1200,1,1,leather drop,228,-35.479
+original,C2,1205,1,1,leather drop,229,-48.857
+original,C2,1210,1,1,leather drop,231,-46.392
+original,C2,1215,1,1,leather drop,233,-27.067
+original,C3,241,1,1,front crest (exclude left skin),1232,8.968
+original,C3,244,1,1,front crest (exclude left skin),1230,37.818
+original,C3,247,1,1,front crest (exclude left skin),1230,55.701
+original,C3,250,1,1,front crest (exclude left skin),1230,66.725
+original,C3,253,1,1,front crest (exclude left skin),1229,47.707
+original,C3,256,1,1,front crest (exclude left skin),1229,20.479
+original,A4,348,1,1,return to receiving plane,1117,17.039
+original,A4,352,1,1,return to receiving plane,1116,10.798
+original,A4,356,1,1,return to receiving plane,1120,10.988
+original,A4,360,1,1,return to receiving plane,1117,11.425
+original,A4,364,1,1,return to receiving plane,1116,6.533
+original,A4,368,1,1,return to receiving plane,1119,4.056
+original,A4,372,1,1,return to receiving plane,1114,9.29
+original,D5,274,1,1,outer shoulder against skin,,-0.582
+original,D5,277,1,1,outer shoulder against skin,,-2.008
+original,D5,279,1,1,outer shoulder against skin,,-8.022
+original,D5,282,1,1,outer shoulder against skin,,-3.454
+original,A5,1063,-1,1.4,exit to footbed,397,19.937
+original,A5,1066,-1,1.4,exit to footbed,397,19.052
+original,A5,1069,-1,1.4,exit to footbed,397,18.49
+original,A5,1072,-1,1.4,exit to footbed,396,15.9
+original,C2,1195,-1,1.4,leather drop,225,-8.752
+original,C2,1200,-1,1.4,leather drop,227,-26.915
+original,C2,1205,-1,1.4,leather drop,229,-37.478
+original,C2,1210,-1,1.4,leather drop,231,-33.948
+original,C2,1215,-1,1.4,leather drop,233,-15.991
+original,C3,241,-1,1.4,front crest (exclude left skin),1233,2.218
+original,C3,244,-1,1.4,front crest (exclude left skin),1231,11.838
+original,C3,247,-1,1.4,front crest (exclude left skin),1230,32.2
+original,C3,250,-1,1.4,front crest (exclude left skin),1230,48.885
+original,C3,253,-1,1.4,front crest (exclude left skin),1229,42.455
+original,C3,256,-1,1.4,front crest (exclude left skin),1229,33.186
+original,A4,348,-1,1.4,return to receiving plane,1120,13.894
+original,A4,352,-1,1.4,return to receiving plane,1117,10.322
+original,A4,356,-1,1.4,return to receiving plane,1120,8.592
+original,A4,360,-1,1.4,return to receiving plane,1120,6.893
+original,A4,364,-1,1.4,return to receiving plane,1118,8.914
+original,A4,368,-1,1.4,return to receiving plane,1116,3.911
+original,A4,372,-1,1.4,return to receiving plane,1114,3.568
+original,D5,274,-1,1.4,outer shoulder against skin,,0.756
+original,D5,277,-1,1.4,outer shoulder against skin,,-1.069
+original,D5,279,-1,1.4,outer shoulder against skin,,-3.146
+original,D5,282,-1,1.4,outer shoulder against skin,,-7.805
+original,A5,1063,0,1.4,exit to footbed,397,19.825
+original,A5,1066,0,1.4,exit to footbed,397,18.988
+original,A5,1069,0,1.4,exit to footbed,396,18.632
+original,A5,1072,0,1.4,exit to footbed,397,12.671
+original,C2,1195,0,1.4,leather drop,225,-6.829
+original,C2,1200,0,1.4,leather drop,227,-30.468
+original,C2,1205,0,1.4,leather drop,229,-40.413
+original,C2,1210,0,1.4,leather drop,231,-35.645
+original,C2,1215,0,1.4,leather drop,233,-16.866
+original,C3,241,0,1.4,front crest (exclude left skin),1233,-4.431
+original,C3,244,0,1.4,front crest (exclude left skin),1231,19.341
+original,C3,247,0,1.4,front crest (exclude left skin),1230,38.395
+original,C3,250,0,1.4,front crest (exclude left skin),1230,51.535
+original,C3,253,0,1.4,front crest (exclude left skin),1229,41.99
+original,C3,256,0,1.4,front crest (exclude left skin),1229,26.064
+original,A4,348,0,1.4,return to receiving plane,1120,11.666
+original,A4,352,0,1.4,return to receiving plane,1116,8.953
+original,A4,356,0,1.4,return to receiving plane,1120,8.91
+original,A4,360,0,1.4,return to receiving plane,1117,7.854
+original,A4,364,0,1.4,return to receiving plane,1117,7.028
+original,A4,368,0,1.4,return to receiving plane,1116,3.456
+original,A4,372,0,1.4,return to receiving plane,1114,4.714
+original,D5,274,0,1.4,outer shoulder against skin,,0.788
+original,D5,277,0,1.4,outer shoulder against skin,,-1.998
+original,D5,279,0,1.4,outer shoulder against skin,,-4.854
+original,D5,282,0,1.4,outer shoulder against skin,,-6.74
+original,A5,1063,1,1.4,exit to footbed,397,19.344
+original,A5,1066,1,1.4,exit to footbed,397,18.89
+original,A5,1069,1,1.4,exit to footbed,396,18.195
+original,A5,1072,1,1.4,exit to footbed,392,10.715
+original,C2,1195,1,1.4,leather drop,226,-7.149
+original,C2,1200,1,1.4,leather drop,228,-26.934
+original,C2,1205,1,1.4,leather drop,229,-36.933
+original,C2,1210,1,1.4,leather drop,231,-35.277
+original,C2,1215,1,1.4,leather drop,234,-23.551
+original,C3,241,1,1.4,front crest (exclude left skin),1232,4.359
+original,C3,244,1,1.4,front crest (exclude left skin),1231,25.932
+original,C3,247,1,1.4,front crest (exclude left skin),1230,44.321
+original,C3,250,1,1.4,front crest (exclude left skin),1230,52.358
+original,C3,253,1,1.4,front crest (exclude left skin),1229,38.667
+original,C3,256,1,1.4,front crest (exclude left skin),1228,13.94
+original,A4,348,1,1.4,return to receiving plane,1117,11.689
+original,A4,352,1,1.4,return to receiving plane,1116,7.561
+original,A4,356,1,1.4,return to receiving plane,1120,8.606
+original,A4,360,1,1.4,return to receiving plane,1117,8.965
+original,A4,364,1,1.4,return to receiving plane,1117,5.194
+original,A4,368,1,1.4,return to receiving plane,1116,3.049
+original,A4,372,1,1.4,return to receiving plane,1113,5.234
+original,D5,274,1,1.4,outer shoulder against skin,,-0.124
+original,D5,277,1,1.4,outer shoulder against skin,,-3.146
+original,D5,279,1,1.4,outer shoulder against skin,,-6.909
+original,D5,282,1,1.4,outer shoulder against skin,,-5.318
+999,A5,1063,-1,0.7,exit to footbed,399,12.809
+999,A5,1066,-1,0.7,exit to footbed,392,5.755
+999,A5,1069,-1,0.7,exit to footbed,399,6.16
+999,A5,1072,-1,0.7,exit to footbed,396,11.335
+999,C2,1195,-1,0.7,leather drop,222,-18.496
+999,C2,1200,-1,0.7,leather drop,227,-5.547
+999,C2,1205,-1,0.7,leather drop,226,-25.563
+999,C2,1210,-1,0.7,leather drop,227,-0.795
+999,C2,1215,-1,0.7,leather drop,229,-11.849
+999,C3,241,-1,0.7,front crest (exclude left skin),1234,-17.991
+999,C3,244,-1,0.7,front crest (exclude left skin),1234,-2.865
+999,C3,247,-1,0.7,front crest (exclude left skin),1233,42.673
+999,C3,250,-1,0.7,front crest (exclude left skin),1233,53.172
+999,C3,253,-1,0.7,front crest (exclude left skin),1233,54.175
+999,C3,256,-1,0.7,front crest (exclude left skin),1233,49.605
+999,A4,348,-1,0.7,return to receiving plane,1117,39.84
+999,A4,352,-1,0.7,return to receiving plane,1117,41.154
+999,A4,356,-1,0.7,return to receiving plane,1116,36.975
+999,A4,360,-1,0.7,return to receiving plane,1116,31.265
+999,A4,364,-1,0.7,return to receiving plane,1115,37.65
+999,A4,368,-1,0.7,return to receiving plane,1114,36.396
+999,A4,372,-1,0.7,return to receiving plane,1113,39.133
+999,D5,274,-1,0.7,outer shoulder against skin,,-2.991
+999,D5,277,-1,0.7,outer shoulder against skin,,-2.621
+999,D5,279,-1,0.7,outer shoulder against skin,,-5.279
+999,D5,282,-1,0.7,outer shoulder against skin,,-1.594
+999,A5,1063,0,0.7,exit to footbed,398,10.331
+999,A5,1066,0,0.7,exit to footbed,399,7.614
+999,A5,1069,0,0.7,exit to footbed,399,5.673
+999,A5,1072,0,0.7,exit to footbed,396,10.919
+999,C2,1195,0,0.7,leather drop,222,-12.133
+999,C2,1200,0,0.7,leather drop,227,-11.935
+999,C2,1205,0,0.7,leather drop,225,-26.885
+999,C2,1210,0,0.7,leather drop,227,0.193
+999,C2,1215,0,0.7,leather drop,229,-20.226
+999,C3,241,0,0.7,front crest (exclude left skin),1234,-23.052
+999,C3,244,0,0.7,front crest (exclude left skin),1233,20.178
+999,C3,247,0,0.7,front crest (exclude left skin),1233,48.713
+999,C3,250,0,0.7,front crest (exclude left skin),1233,54.447
+999,C3,253,0,0.7,front crest (exclude left skin),1233,48.458
+999,C3,256,0,0.7,front crest (exclude left skin),1233,51.82
+999,A4,348,0,0.7,return to receiving plane,1117,39.453
+999,A4,352,0,0.7,return to receiving plane,1117,42.345
+999,A4,356,0,0.7,return to receiving plane,1116,35.76
+999,A4,360,0,0.7,return to receiving plane,1116,31.211
+999,A4,364,0,0.7,return to receiving plane,1115,38.467
+999,A4,368,0,0.7,return to receiving plane,1114,35.511
+999,A4,372,0,0.7,return to receiving plane,1112,37.812
+999,D5,274,0,0.7,outer shoulder against skin,,-2.899
+999,D5,277,0,0.7,outer shoulder against skin,,-5.093
+999,D5,279,0,0.7,outer shoulder against skin,,-3.947
+999,D5,282,0,0.7,outer shoulder against skin,,0.304
+999,A5,1063,1,0.7,exit to footbed,392,5.128
+999,A5,1066,1,0.7,exit to footbed,399,8.518
+999,A5,1069,1,0.7,exit to footbed,396,2.621
+999,A5,1072,1,0.7,exit to footbed,396,7.325
+999,C2,1195,1,0.7,leather drop,226,-8.217
+999,C2,1200,1,0.7,leather drop,227,-17.161
+999,C2,1205,1,0.7,leather drop,226,-27.186
+999,C2,1210,1,0.7,leather drop,227,-2.35
+999,C2,1215,1,0.7,leather drop,230,-8.043
+999,C3,241,1,0.7,front crest (exclude left skin),1234,-15.599
+999,C3,244,1,0.7,front crest (exclude left skin),1233,32.092
+999,C3,247,1,0.7,front crest (exclude left skin),1233,51.474
+999,C3,250,1,0.7,front crest (exclude left skin),1233,55.042
+999,C3,253,1,0.7,front crest (exclude left skin),1233,45.692
+999,C3,256,1,0.7,front crest (exclude left skin),1233,49.483
+999,A4,348,1,0.7,return to receiving plane,1117,37.781
+999,A4,352,1,0.7,return to receiving plane,1117,39.822
+999,A4,356,1,0.7,return to receiving plane,1116,32.177
+999,A4,360,1,0.7,return to receiving plane,1115,31.58
+999,A4,364,1,0.7,return to receiving plane,1115,37.138
+999,A4,368,1,0.7,return to receiving plane,1113,34.066
+999,A4,372,1,0.7,return to receiving plane,1112,30.933
+999,D5,274,1,0.7,outer shoulder against skin,,-2.785
+999,D5,277,1,0.7,outer shoulder against skin,,-5.279
+999,D5,279,1,0.7,outer shoulder against skin,,-2.194
+999,D5,282,1,0.7,outer shoulder against skin,,1.34
+999,A5,1063,-1,1,exit to footbed,399,8.623
+999,A5,1066,-1,1,exit to footbed,392,5.481
+999,A5,1069,-1,1,exit to footbed,399,2.927
+999,A5,1072,-1,1,exit to footbed,396,6.458
+999,C2,1195,-1,1,leather drop,222,-17.556
+999,C2,1200,-1,1,leather drop,226,-11.78
+999,C2,1205,-1,1,leather drop,226,-23.454
+999,C2,1210,-1,1,leather drop,227,-0.456
+999,C2,1215,-1,1,leather drop,229,-7.068
+999,C3,241,-1,1,front crest (exclude left skin),1234,-19.028
+999,C3,244,-1,1,front crest (exclude left skin),1234,-1.991
+999,C3,247,-1,1,front crest (exclude left skin),1233,32.211
+999,C3,250,-1,1,front crest (exclude left skin),1233,42.737
+999,C3,253,-1,1,front crest (exclude left skin),1233,41.397
+999,C3,256,-1,1,front crest (exclude left skin),1233,39.08
+999,A4,348,-1,1,return to receiving plane,1117,32.214
+999,A4,352,-1,1,return to receiving plane,1117,33.461
+999,A4,356,-1,1,return to receiving plane,1116,29.482
+999,A4,360,-1,1,return to receiving plane,1116,25.146
+999,A4,364,-1,1,return to receiving plane,1115,29.467
+999,A4,368,-1,1,return to receiving plane,1114,30.373
+999,A4,372,-1,1,return to receiving plane,1113,31.155
+999,D5,274,-1,1,outer shoulder against skin,,-4.192
+999,D5,277,-1,1,outer shoulder against skin,,-3.581
+999,D5,279,-1,1,outer shoulder against skin,,-5.106
+999,D5,282,-1,1,outer shoulder against skin,,-1.673
+999,A5,1063,0,1,exit to footbed,399,7.159
+999,A5,1066,0,1,exit to footbed,399,3.713
+999,A5,1069,0,1,exit to footbed,398,1.828
+999,A5,1072,0,1,exit to footbed,396,7.25
+999,C2,1195,0,1,leather drop,222,-13.066
+999,C2,1200,0,1,leather drop,227,-8.254
+999,C2,1205,0,1,leather drop,226,-24.049
+999,C2,1210,0,1,leather drop,227,1.104
+999,C2,1215,0,1,leather drop,229,-14.322
+999,C3,241,0,1,front crest (exclude left skin),1234,-20.662
+999,C3,244,0,1,front crest (exclude left skin),1234,8.306
+999,C3,247,0,1,front crest (exclude left skin),1233,38.247
+999,C3,250,0,1,front crest (exclude left skin),1233,43.294
+999,C3,253,0,1,front crest (exclude left skin),1233,37.88
+999,C3,256,0,1,front crest (exclude left skin),1233,41.994
+999,A4,348,0,1,return to receiving plane,1117,31.618
+999,A4,352,0,1,return to receiving plane,1117,33.84
+999,A4,356,0,1,return to receiving plane,1116,27.941
+999,A4,360,0,1,return to receiving plane,1116,25.523
+999,A4,364,0,1,return to receiving plane,1115,30.69
+999,A4,368,0,1,return to receiving plane,1114,30.045
+999,A4,372,0,1,return to receiving plane,1112,29.068
+999,D5,274,0,1,outer shoulder against skin,,-3.442
+999,D5,277,0,1,outer shoulder against skin,,-4.751
+999,D5,279,0,1,outer shoulder against skin,,-4.081
+999,D5,282,0,1,outer shoulder against skin,,-0.425
+999,A5,1063,1,1,exit to footbed,392,5.918
+999,A5,1066,1,1,exit to footbed,399,4.09
+999,A5,1069,1,1,exit to footbed,396,1.666
+999,A5,1072,1,1,exit to footbed,396,4.763
+999,C2,1195,1,1,leather drop,225,-11.884
+999,C2,1200,1,1,leather drop,227,-13.907
+999,C2,1205,1,1,leather drop,226,-24.237
+999,C2,1210,1,1,leather drop,227,-0.772
+999,C2,1215,1,1,leather drop,229,-13.591
+999,C3,241,1,1,front crest (exclude left skin),1234,-13.473
+999,C3,244,1,1,front crest (exclude left skin),1233,23.622
+999,C3,247,1,1,front crest (exclude left skin),1233,41.385
+999,C3,250,1,1,front crest (exclude left skin),1233,43.167
+999,C3,253,1,1,front crest (exclude left skin),1233,36.494
+999,C3,256,1,1,front crest (exclude left skin),1233,41.803
+999,A4,348,1,1,return to receiving plane,1117,31.463
+999,A4,352,1,1,return to receiving plane,1117,32.551
+999,A4,356,1,1,return to receiving plane,1116,25.639
+999,A4,360,1,1,return to receiving plane,1116,25.059
+999,A4,364,1,1,return to receiving plane,1115,30.455
+999,A4,368,1,1,return to receiving plane,1114,28.931
+999,A4,372,1,1,return to receiving plane,1112,25.294
+999,D5,274,1,1,outer shoulder against skin,,-3.298
+999,D5,277,1,1,outer shoulder against skin,,-5.106
+999,D5,279,1,1,outer shoulder against skin,,-2.727
+999,D5,282,1,1,outer shoulder against skin,,0.309
+999,A5,1063,-1,1.4,exit to footbed,392,7.765
+999,A5,1066,-1,1.4,exit to footbed,392,4.675
+999,A5,1069,-1,1.4,exit to footbed,398,0.621
+999,A5,1072,-1,1.4,exit to footbed,396,2.338
+999,C2,1195,-1,1.4,leather drop,222,-16.306
+999,C2,1200,-1,1.4,leather drop,226,-8.307
+999,C2,1205,-1,1.4,leather drop,226,-19.455
+999,C2,1210,-1,1.4,leather drop,227,0.452
+999,C2,1215,-1,1.4,leather drop,229,-1.207
+999,C3,241,-1,1.4,front crest (exclude left skin),1234,-17.632
+999,C3,244,-1,1.4,front crest (exclude left skin),1234,-2.318
+999,C3,247,-1,1.4,front crest (exclude left skin),1233,21.386
+999,C3,250,-1,1.4,front crest (exclude left skin),1233,30.859
+999,C3,253,-1,1.4,front crest (exclude left skin),1233,29.162
+999,C3,256,-1,1.4,front crest (exclude left skin),1233,28.008
+999,A4,348,-1,1.4,return to receiving plane,1117,24.446
+999,A4,352,-1,1.4,return to receiving plane,1117,25.478
+999,A4,356,-1,1.4,return to receiving plane,1116,21.56
+999,A4,360,-1,1.4,return to receiving plane,1116,18.394
+999,A4,364,-1,1.4,return to receiving plane,1115,21.234
+999,A4,368,-1,1.4,return to receiving plane,1114,23.682
+999,A4,372,-1,1.4,return to receiving plane,1113,22.993
+999,D5,274,-1,1.4,outer shoulder against skin,,-5.52
+999,D5,277,-1,1.4,outer shoulder against skin,,-4.486
+999,D5,279,-1,1.4,outer shoulder against skin,,-5.173
+999,D5,282,-1,1.4,outer shoulder against skin,,-2.512
+999,A5,1063,0,1.4,exit to footbed,392,6.506
+999,A5,1066,0,1.4,exit to footbed,392,2.847
+999,A5,1069,0,1.4,exit to footbed,398,0.185
+999,A5,1072,0,1.4,exit to footbed,396,2.902
+999,C2,1195,0,1.4,leather drop,222,-13.703
+999,C2,1200,0,1.4,leather drop,226,-10.534
+999,C2,1205,0,1.4,leather drop,225,-21.225
+999,C2,1210,0,1.4,leather drop,227,1.706
+999,C2,1215,0,1.4,leather drop,229,-7.387
+999,C3,241,0,1.4,front crest (exclude left skin),1234,-16.49
+999,C3,244,0,1.4,front crest (exclude left skin),1234,5.521
+999,C3,247,0,1.4,front crest (exclude left skin),1233,26.323
+999,C3,250,0,1.4,front crest (exclude left skin),1233,31.214
+999,C3,253,0,1.4,front crest (exclude left skin),1233,27.391
+999,C3,256,0,1.4,front crest (exclude left skin),1233,29.681
+999,A4,348,0,1.4,return to receiving plane,1117,24.17
+999,A4,352,0,1.4,return to receiving plane,1117,25.504
+999,A4,356,0,1.4,return to receiving plane,1116,20.198
+999,A4,360,0,1.4,return to receiving plane,1116,18.874
+999,A4,364,0,1.4,return to receiving plane,1115,22.659
+999,A4,368,0,1.4,return to receiving plane,1114,23.829
+999,A4,372,0,1.4,return to receiving plane,1112,20.745
+999,D5,274,0,1.4,outer shoulder against skin,,-4.272
+999,D5,277,0,1.4,outer shoulder against skin,,-5.058
+999,D5,279,0,1.4,outer shoulder against skin,,-4.544
+999,D5,282,0,1.4,outer shoulder against skin,,-1.592
+999,A5,1063,1,1.4,exit to footbed,392,5.761
+999,A5,1066,1,1.4,exit to footbed,398,0.789
+999,A5,1069,1,1.4,exit to footbed,397,0.822
+999,A5,1072,1,1.4,exit to footbed,396,1.785
+999,C2,1195,1,1.4,leather drop,222,-11.835
+999,C2,1200,1,1.4,leather drop,226,-13.443
+999,C2,1205,1,1.4,leather drop,225,-21.238
+999,C2,1210,1,1.4,leather drop,227,0.187
+999,C2,1215,1,1.4,leather drop,229,-9.221
+999,C3,241,1,1.4,front crest (exclude left skin),1234,-10.612
+999,C3,244,1,1.4,front crest (exclude left skin),1233,14.718
+999,C3,247,1,1.4,front crest (exclude left skin),1233,29.386
+999,C3,250,1,1.4,front crest (exclude left skin),1233,30.65
+999,C3,253,1,1.4,front crest (exclude left skin),1233,26.802
+999,C3,256,1,1.4,front crest (exclude left skin),1233,29.893
+999,A4,348,1,1.4,return to receiving plane,1117,24.375
+999,A4,352,1,1.4,return to receiving plane,1117,24.695
+999,A4,356,1,1.4,return to receiving plane,1116,18.804
+999,A4,360,1,1.4,return to receiving plane,1116,19.057
+999,A4,364,1,1.4,return to receiving plane,1115,23.308
+999,A4,368,1,1.4,return to receiving plane,1114,23.234
+999,A4,372,1,1.4,return to receiving plane,1112,19.254
+999,D5,274,1,1.4,outer shoulder against skin,,-4.092
+999,D5,277,1,1.4,outer shoulder against skin,,-5.173
+999,D5,279,1,1.4,outer shoulder against skin,,-3.531
+999,D5,282,1,1.4,outer shoulder against skin,,-1.086
+1006,A5,1063,-1,0.7,exit to footbed,395,12.986
+1006,A5,1066,-1,0.7,exit to footbed,396,22.11
+1006,A5,1069,-1,0.7,exit to footbed,396,19.332
+1006,A5,1072,-1,0.7,exit to footbed,396,18.462
+1006,C2,1195,-1,0.7,leather drop,222,-10.52
+1006,C2,1200,-1,0.7,leather drop,227,-5.983
+1006,C2,1205,-1,0.7,leather drop,229,4.99
+1006,C2,1210,-1,0.7,leather drop,229,5.198
+1006,C2,1215,-1,0.7,leather drop,229,-4.098
+1006,C3,241,-1,0.7,front crest (exclude left skin),1234,-16.874
+1006,C3,244,-1,0.7,front crest (exclude left skin),1233,-2.917
+1006,C3,247,-1,0.7,front crest (exclude left skin),1233,11.837
+1006,C3,250,-1,0.7,front crest (exclude left skin),1232,12.144
+1006,C3,253,-1,0.7,front crest (exclude left skin),1232,12.185
+1006,C3,256,-1,0.7,front crest (exclude left skin),1228,4.092
+1006,A4,348,-1,0.7,return to receiving plane,1117,39.505
+1006,A4,352,-1,0.7,return to receiving plane,1117,31.581
+1006,A4,356,-1,0.7,return to receiving plane,1116,26.56
+1006,A4,360,-1,0.7,return to receiving plane,1116,23.689
+1006,A4,364,-1,0.7,return to receiving plane,1115,23.819
+1006,A4,368,-1,0.7,return to receiving plane,1115,25.437
+1006,A4,372,-1,0.7,return to receiving plane,1114,24.66
+1006,D5,274,-1,0.7,outer shoulder against skin,,-2.991
+1006,D5,277,-1,0.7,outer shoulder against skin,,-2.621
+1006,D5,279,-1,0.7,outer shoulder against skin,,-5.279
+1006,D5,282,-1,0.7,outer shoulder against skin,,-1.594
+1006,A5,1063,0,0.7,exit to footbed,396,17.633
+1006,A5,1066,0,0.7,exit to footbed,396,19.888
+1006,A5,1069,0,0.7,exit to footbed,396,17.775
+1006,A5,1072,0,0.7,exit to footbed,396,15.408
+1006,C2,1195,0,0.7,leather drop,226,1.623
+1006,C2,1200,0,0.7,leather drop,228,-2.54
+1006,C2,1205,0,0.7,leather drop,229,4.255
+1006,C2,1210,0,0.7,leather drop,228,3.754
+1006,C2,1215,0,0.7,leather drop,230,-1.926
+1006,C3,241,0,0.7,front crest (exclude left skin),1233,-5.905
+1006,C3,244,0,0.7,front crest (exclude left skin),1233,2.762
+1006,C3,247,0,0.7,front crest (exclude left skin),1233,14.546
+1006,C3,250,0,0.7,front crest (exclude left skin),1232,11.279
+1006,C3,253,0,0.7,front crest (exclude left skin),1228,0.599
+1006,C3,256,0,0.7,front crest (exclude left skin),1228,4.827
+1006,A4,348,0,0.7,return to receiving plane,1117,37.975
+1006,A4,352,0,0.7,return to receiving plane,1117,31.25
+1006,A4,356,0,0.7,return to receiving plane,1116,26.434
+1006,A4,360,0,0.7,return to receiving plane,1116,23.576
+1006,A4,364,0,0.7,return to receiving plane,1115,24.904
+1006,A4,368,0,0.7,return to receiving plane,1115,25.351
+1006,A4,372,0,0.7,return to receiving plane,1113,23.06
+1006,D5,274,0,0.7,outer shoulder against skin,,-2.899
+1006,D5,277,0,0.7,outer shoulder against skin,,-5.093
+1006,D5,279,0,0.7,outer shoulder against skin,,-3.947
+1006,D5,282,0,0.7,outer shoulder against skin,,0.304
+1006,A5,1063,1,0.7,exit to footbed,396,22.223
+1006,A5,1066,1,0.7,exit to footbed,396,18.928
+1006,A5,1069,1,0.7,exit to footbed,396,18.014
+1006,A5,1072,1,0.7,exit to footbed,395,12.103
+1006,C2,1195,1,0.7,leather drop,227,11.122
+1006,C2,1200,1,0.7,leather drop,228,-7.923
+1006,C2,1205,1,0.7,leather drop,225,-6.747
+1006,C2,1210,1,0.7,leather drop,228,1.677
+1006,C2,1215,1,0.7,leather drop,230,-2.958
+1006,C3,241,1,0.7,front crest (exclude left skin),1233,-6.039
+1006,C3,244,1,0.7,front crest (exclude left skin),1233,7.532
+1006,C3,247,1,0.7,front crest (exclude left skin),1233,15.433
+1006,C3,250,1,0.7,front crest (exclude left skin),1232,11.329
+1006,C3,253,1,0.7,front crest (exclude left skin),1228,3.156
+1006,C3,256,1,0.7,front crest (exclude left skin),1228,6.116
+1006,A4,348,1,0.7,return to receiving plane,1117,34.523
+1006,A4,352,1,0.7,return to receiving plane,1117,30.327
+1006,A4,356,1,0.7,return to receiving plane,1116,25.043
+1006,A4,360,1,0.7,return to receiving plane,1116,23.154
+1006,A4,364,1,0.7,return to receiving plane,1115,25.455
+1006,A4,368,1,0.7,return to receiving plane,1115,25.205
+1006,A4,372,1,0.7,return to receiving plane,1112,23.289
+1006,D5,274,1,0.7,outer shoulder against skin,,-2.785
+1006,D5,277,1,0.7,outer shoulder against skin,,-5.279
+1006,D5,279,1,0.7,outer shoulder against skin,,-2.194
+1006,D5,282,1,0.7,outer shoulder against skin,,1.34
+1006,A5,1063,-1,1,exit to footbed,395,7.813
+1006,A5,1066,-1,1,exit to footbed,396,17.056
+1006,A5,1069,-1,1,exit to footbed,396,15.293
+1006,A5,1072,-1,1,exit to footbed,396,13.497
+1006,C2,1195,-1,1,leather drop,222,-10.003
+1006,C2,1200,-1,1,leather drop,227,-2.652
+1006,C2,1205,-1,1,leather drop,228,-3.256
+1006,C2,1210,-1,1,leather drop,228,4.197
+1006,C2,1215,-1,1,leather drop,229,-3.879
+1006,C3,241,-1,1,front crest (exclude left skin),1234,-16.041
+1006,C3,244,-1,1,front crest (exclude left skin),1233,-2.291
+1006,C3,247,-1,1,front crest (exclude left skin),1232,8.214
+1006,C3,250,-1,1,front crest (exclude left skin),1232,12.25
+1006,C3,253,-1,1,front crest (exclude left skin),1228,2.341
+1006,C3,256,-1,1,front crest (exclude left skin),1228,6.827
+1006,A4,348,-1,1,return to receiving plane,1117,31.86
+1006,A4,352,-1,1,return to receiving plane,1117,27.316
+1006,A4,356,-1,1,return to receiving plane,1116,22.641
+1006,A4,360,-1,1,return to receiving plane,1116,20.114
+1006,A4,364,-1,1,return to receiving plane,1115,20.555
+1006,A4,368,-1,1,return to receiving plane,1115,23.181
+1006,A4,372,-1,1,return to receiving plane,1114,21.168
+1006,D5,274,-1,1,outer shoulder against skin,,-4.192
+1006,D5,277,-1,1,outer shoulder against skin,,-3.581
+1006,D5,279,-1,1,outer shoulder against skin,,-5.106
+1006,D5,282,-1,1,outer shoulder against skin,,-1.673
+1006,A5,1063,0,1,exit to footbed,396,13.222
+1006,A5,1066,0,1,exit to footbed,396,16.129
+1006,A5,1069,0,1,exit to footbed,396,14.354
+1006,A5,1072,0,1,exit to footbed,396,11.468
+1006,C2,1195,0,1,leather drop,222,-5.78
+1006,C2,1200,0,1,leather drop,227,-5.529
+1006,C2,1205,0,1,leather drop,228,-1.542
+1006,C2,1210,0,1,leather drop,228,3.498
+1006,C2,1215,0,1,leather drop,229,-5.697
+1006,C3,241,0,1,front crest (exclude left skin),1233,-5.604
+1006,C3,244,0,1,front crest (exclude left skin),1233,1.761
+1006,C3,247,0,1,front crest (exclude left skin),1232,10.796
+1006,C3,250,0,1,front crest (exclude left skin),1232,11.999
+1006,C3,253,0,1,front crest (exclude left skin),1228,3.888
+1006,C3,256,0,1,front crest (exclude left skin),1228,7.585
+1006,A4,348,0,1,return to receiving plane,1117,30.529
+1006,A4,352,0,1,return to receiving plane,1117,26.88
+1006,A4,356,0,1,return to receiving plane,1116,22.092
+1006,A4,360,0,1,return to receiving plane,1116,20.219
+1006,A4,364,0,1,return to receiving plane,1115,21.773
+1006,A4,368,0,1,return to receiving plane,1115,23.178
+1006,A4,372,0,1,return to receiving plane,1113,19.84
+1006,D5,274,0,1,outer shoulder against skin,,-3.442
+1006,D5,277,0,1,outer shoulder against skin,,-4.751
+1006,D5,279,0,1,outer shoulder against skin,,-4.081
+1006,D5,282,0,1,outer shoulder against skin,,-0.425
+1006,A5,1063,1,1,exit to footbed,396,16.72
+1006,A5,1066,1,1,exit to footbed,396,15.652
+1006,A5,1069,1,1,exit to footbed,396,13.909
+1006,A5,1072,1,1,exit to footbed,395,8.2
+1006,C2,1195,1,1,leather drop,226,-0.573
+1006,C2,1200,1,1,leather drop,228,-2.71
+1006,C2,1205,1,1,leather drop,225,-5.305
+1006,C2,1210,1,1,leather drop,228,1.957
+1006,C2,1215,1,1,leather drop,230,-1.496
+1006,C3,241,1,1,front crest (exclude left skin),1233,-5.178
+1006,C3,244,1,1,front crest (exclude left skin),1232,5.099
+1006,C3,247,1,1,front crest (exclude left skin),1232,12.057
+1006,C3,250,1,1,front crest (exclude left skin),1228,1.173
+1006,C3,253,1,1,front crest (exclude left skin),1228,5.675
+1006,C3,256,1,1,front crest (exclude left skin),1228,8.697
+1006,A4,348,1,1,return to receiving plane,1117,29.067
+1006,A4,352,1,1,return to receiving plane,1117,26.211
+1006,A4,356,1,1,return to receiving plane,1116,20.892
+1006,A4,360,1,1,return to receiving plane,1116,20.102
+1006,A4,364,1,1,return to receiving plane,1115,22.643
+1006,A4,368,1,1,return to receiving plane,1114,22.775
+1006,A4,372,1,1,return to receiving plane,1112,19.522
+1006,D5,274,1,1,outer shoulder against skin,,-3.298
+1006,D5,277,1,1,outer shoulder against skin,,-5.106
+1006,D5,279,1,1,outer shoulder against skin,,-2.727
+1006,D5,282,1,1,outer shoulder against skin,,0.309
+1006,A5,1063,-1,1.4,exit to footbed,396,5.126
+1006,A5,1066,-1,1.4,exit to footbed,396,12.333
+1006,A5,1069,-1,1.4,exit to footbed,396,11.584
+1006,A5,1072,-1,1.4,exit to footbed,396,9.324
+1006,C2,1195,-1,1.4,leather drop,222,-9.707
+1006,C2,1200,-1,1.4,leather drop,223,-7.515
+1006,C2,1205,-1,1.4,leather drop,228,1.078
+1006,C2,1210,-1,1.4,leather drop,227,1.427
+1006,C2,1215,-1,1.4,leather drop,229,-2.32
+1006,C3,241,-1,1.4,front crest (exclude left skin),1234,-14.458
+1006,C3,244,-1,1.4,front crest (exclude left skin),1236,-2.28
+1006,C3,247,-1,1.4,front crest (exclude left skin),1232,6.422
+1006,C3,250,-1,1.4,front crest (exclude left skin),1228,0.597
+1006,C3,253,-1,1.4,front crest (exclude left skin),1228,5.723
+1006,C3,256,-1,1.4,front crest (exclude left skin),1228,9.739
+1006,A4,348,-1,1.4,return to receiving plane,1117,24.125
+1006,A4,352,-1,1.4,return to receiving plane,1117,22.143
+1006,A4,356,-1,1.4,return to receiving plane,1117,17.898
+1006,A4,360,-1,1.4,return to receiving plane,1116,15.521
+1006,A4,364,-1,1.4,return to receiving plane,1115,16.35
+1006,A4,368,-1,1.4,return to receiving plane,1115,20.001
+1006,A4,372,-1,1.4,return to receiving plane,1114,17.239
+1006,D5,274,-1,1.4,outer shoulder against skin,,-5.52
+1006,D5,277,-1,1.4,outer shoulder against skin,,-4.486
+1006,D5,279,-1,1.4,outer shoulder against skin,,-5.173
+1006,D5,282,-1,1.4,outer shoulder against skin,,-2.512
+1006,A5,1063,0,1.4,exit to footbed,396,9.344
+1006,A5,1066,0,1.4,exit to footbed,396,12.267
+1006,A5,1069,0,1.4,exit to footbed,396,10.935
+1006,A5,1072,0,1.4,exit to footbed,396,7.706
+1006,C2,1195,0,1.4,leather drop,222,-7.039
+1006,C2,1200,0,1.4,leather drop,223,-8.374
+1006,C2,1205,0,1.4,leather drop,225,-3.675
+1006,C2,1210,0,1.4,leather drop,227,1.461
+1006,C2,1215,0,1.4,leather drop,229,-4.068
+1006,C3,241,0,1.4,front crest (exclude left skin),1236,-14.523
+1006,C3,244,0,1.4,front crest (exclude left skin),1233,1.19
+1006,C3,247,0,1.4,front crest (exclude left skin),1232,8.7
+1006,C3,250,0,1.4,front crest (exclude left skin),1228,2.652
+1006,C3,253,0,1.4,front crest (exclude left skin),1228,7.159
+1006,C3,256,0,1.4,front crest (exclude left skin),1228,10.751
+1006,A4,348,0,1.4,return to receiving plane,1117,23.387
+1006,A4,352,0,1.4,return to receiving plane,1117,21.761
+1006,A4,356,0,1.4,return to receiving plane,1116,16.951
+1006,A4,360,0,1.4,return to receiving plane,1116,15.768
+1006,A4,364,0,1.4,return to receiving plane,1115,17.707
+1006,A4,368,0,1.4,return to receiving plane,1115,19.977
+1006,A4,372,0,1.4,return to receiving plane,1113,16.197
+1006,D5,274,0,1.4,outer shoulder against skin,,-4.272
+1006,D5,277,0,1.4,outer shoulder against skin,,-5.058
+1006,D5,279,0,1.4,outer shoulder against skin,,-4.544
+1006,D5,282,0,1.4,outer shoulder against skin,,-1.592
+1006,A5,1063,1,1.4,exit to footbed,396,11.648
+1006,A5,1066,1,1.4,exit to footbed,396,12.017
+1006,A5,1069,1,1.4,exit to footbed,396,10.229
+1006,A5,1072,1,1.4,exit to footbed,395,5.571
+1006,C2,1195,1,1.4,leather drop,222,-6.322
+1006,C2,1200,1,1.4,leather drop,223,-8.414
+1006,C2,1205,1,1.4,leather drop,225,-4.387
+1006,C2,1210,1,1.4,leather drop,228,2.126
+1006,C2,1215,1,1.4,leather drop,229,-4.703
+1006,C3,241,1,1.4,front crest (exclude left skin),1236,-6.414
+1006,C3,244,1,1.4,front crest (exclude left skin),1233,4.559
+1006,C3,247,1,1.4,front crest (exclude left skin),1232,10.215
+1006,C3,250,1,1.4,front crest (exclude left skin),1228,4.294
+1006,C3,253,1,1.4,front crest (exclude left skin),1228,8.563
+1006,C3,256,1,1.4,front crest (exclude left skin),1228,12.006
+1006,A4,348,1,1.4,return to receiving plane,1117,22.839
+1006,A4,352,1,1.4,return to receiving plane,1117,21.097
+1006,A4,356,1,1.4,return to receiving plane,1116,16.052
+1006,A4,360,1,1.4,return to receiving plane,1116,15.983
+1006,A4,364,1,1.4,return to receiving plane,1115,18.86
+1006,A4,368,1,1.4,return to receiving plane,1114,19.289
+1006,A4,372,1,1.4,return to receiving plane,1112,15.424
+1006,D5,274,1,1.4,outer shoulder against skin,,-4.092
+1006,D5,277,1,1.4,outer shoulder against skin,,-5.173
+1006,D5,279,1,1.4,outer shoulder against skin,,-3.531
+1006,D5,282,1,1.4,outer shoulder against skin,,-1.086
