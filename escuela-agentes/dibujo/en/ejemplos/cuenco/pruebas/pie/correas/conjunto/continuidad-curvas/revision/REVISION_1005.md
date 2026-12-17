@@ -20,3 +20,15 @@
 - (corrección) **D5:** lower skin flank goes from −4.04 to +6.22 at y274 (reference +10.13). Shadow core and 1004 upper improvement are intact; blur not resolved at full-foot scale.
 
 **Do not adopt.** Local measurements cannot offset C4's step and the A2/A3/D4 spots. Do not retry these short joins or increase contrast again. Next hypothesis: register only measurable geometric boundaries of full faces, with multiple anchors and occlusions; validate continuous shapes and material order at final scale before coloring with study pigments. Defer thread texture. No change to rubric or master.
+
+<a id="perfiles-largos-a2-a3-c4"></a>
+
+### Three continuous profiles · Dec 17, 02:30 Madrid
+
+- (corrección) **A2:** recover the leather silhouette against the background rather than darkening x1049–1059 again. At x1045 the upper reference edge falls at y243 in all nine probes (−20.3 to −10.6); 999 and 1005 jump between y240–247 with −6.1 to −0.7. At x1055, 1005 falls at y244–245 versus reference y241–243. Trace the full visible face between x1040 and x1075 with upper crest landmarks at y245–247, y243, y239–241, y241–243, y249–251 and y256–258 along the arc. Do not select the lower drop as the upper edge; preserve the lower occlusion pending identification.
+- (corrección) **A3:** rebuild a continuous skin-to-leather boundary, not a local shadow. Reference: x1060–1061 at y331, x1064–1065 at y347, x1065–1066 at y359. The 1005 boundary stays at x1055–1056 at y347 and x1054 at y359 despite removing the secondary rise. Anchor across y331–359 and validate held-out stations; y339 switches peaks so reserve it for a two-branch check rather than anchoring to the highest peak. Preserve A4 contact.
+- (corrección) **C4:** build the whole visible return profile instead of grafting its center. At y215/y219/y225/y229 the reference gives x1276–1278 / 1274–1276 / 1273–1274 / 1274–1275. In 1005 the transition seems aligned at y219, but moves inward to x1269–1271 at y215 and back to x1268–1269 at y229. Join both ends before applying pigment. At y231 the elbow mixes branches; reserve that area for a cord arrival check and do not extrapolate the return onto the knot.
+
+Axis-oriented transects on registered images at three scales with ±1 px offsets. Peaks locate visible branches but do not establish leather width. Next: scope the rest of the map and validate the surfaces at held-out stations. No render before ten new changes.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/bordes_largos_1005.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/bordes_largos_1005.py)

@@ -1,5 +1,7 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**[Tres perfiles continuos · 17 dic., 02:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1005.md#perfiles-largos-a2-a3-c4).** Preparadas A2, A3 y C4 como cambios de contorno, no de contraste. Sin dibujo nuevo; 1005 descartada, 992 retenida, máster intacto.
+
 **[17 dic., 02:00 Madrid · Diez encuentros de piel y cuero 1005 · 3 cotejos desde la 1002 mostrada a las 19:45 (52 desde la lámina 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1005.md).** Una ejecución sobre 999. B1, C2 y el borrón D5 mejoran en recorte; A2 se pasa de contraste y C4 deja un escalón exterior. 1005 descartada; 992 retenida, máster intacto.
 
 **[Flanco inferior del borrón D5 · 17 dic., 01:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1004.md#flanco-inferior-d5).** Diez correcciones delimitadas y revisados los 18 puntos. Aún no ejecutadas; 992 retenida, máster intacto.

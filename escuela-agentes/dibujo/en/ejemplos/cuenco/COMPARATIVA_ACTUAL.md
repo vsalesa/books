@@ -1,5 +1,7 @@
 # Current drawing comparison
 
+**[Three continuous profiles · Dec 17, 02:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1005.md#perfiles-largos-a2-a3-c4).** A2, A3 and C4 scoped as contour changes, not contrast edits. No new drawing; 1005 rejected, 992 retained, master untouched.
+
 **[Dec 17, 02:00 Madrid · Ten skin and leather joins 1005 · 3 comparisons since 1002 shown at 19:45 (52 since plate 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1005.md).** One run from 999. B1, C2 and the D5 blur improve in crops, but contrast overshoots at A2 and C4 gains an outer step. 1005 rejected; 992 retained, master untouched.
 
 **[Lower flank of the D5 blur · Dec 17, 01:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1004.md#flanco-inferior-d5).** Ten corrections scoped and all 18 markers reviewed. Not yet rendered; 992 retained, master untouched.
