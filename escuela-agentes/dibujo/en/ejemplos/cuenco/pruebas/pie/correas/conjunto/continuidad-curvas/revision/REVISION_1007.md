@@ -60,3 +60,21 @@ Where A passes over the toes, there is a visible dark leather-to-skin contact di
 ```sh
 python recorrido_a1_1007.py C08_CUENCO_PRUEBA_V1.png SELECCION_999_ESTUDIO.png DONANTES_1007_ESTUDIO.png > recorrido_a1_1007.csv
 ```
+
+## Join between A1 and A3
+
+**07:00 Madrid.**
+
+Nine fixed normals turn from vertical to horizontal (skin toward leather), with three tangential offsets (−2/0/+2) and two scales (σ1/1.8). The initial tonal drop and a rise 2–11 px later are detected separately, with the same strength, uniqueness, and spread filters as before. The distance between two responses is not strap width.
+
+- **A1, start of the turn:** at x1028/y301 the drop changes from −2.5 to +3 px between study and original, and the return is 4 versus 7 px away. x1036 confirms a 5 px offset of the first transition. This supports the A1 candidate without adding another change.
+- **No bridge:** x1043, x1050, and x1055 do not yield a stable pair in the original. Shadow continuity does not justify drawing a leather line there. Do not join A1 and A3 by interpolation.
+- **A3, inner turn:** at y331/339/347, 1007's first transition is +0.5/+1/−1 px from the original (999: −5.5/−3/−4), but neither study has a reliable return on any of the three normals. The original does, at 4.5/6/5 px. Prepare **(correction) A3**, recover the return's relief without shifting the first drop, enlarging the patch into the unmeasurable stretch, or darkening the entire skin area. Reuse 1007 as local evidence, never as an approved base.
+
+A1 and A3 are two distinct interventions in preparation; ten have not been validated and no drawing was made. F1b (1.10 nominal), L5c (0.59), and P3c (0.50), no double-counting, score unchanged. 1007 rejected, 992 retained, master untouched. Next: use the same edge/shadow separation at an independent B or D join before accumulating more A changes.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/bisagra_a_1007.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/bisagra_a_1007.py)
+
+```sh
+python bisagra_a_1007.py C08_CUENCO_PRUEBA_V1.png SELECCION_999_ESTUDIO.png DONANTES_1007_ESTUDIO.png > bisagra_a_1007.csv
+```

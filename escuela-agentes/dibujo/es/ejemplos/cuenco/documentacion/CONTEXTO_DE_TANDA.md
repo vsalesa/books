@@ -1,5 +1,7 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**[Enlace entre A1 y A3 · 07:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1007.md#enlace-entre-a1-y-a3).** A3 recupera posición en tres normales, no la salida de su sombra. El empalme intermedio no es medible. Sin dibujo nuevo.
+
 **[Contacto visible de A1 · 06:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1007.md#contacto-visible-de-a1).** El borde tonal bajo la correa discrepa hasta 3,5 px; se conservan los anclajes y los tramos ambiguos. Sin dibujo nuevo.
 
 **[Registro de A completa · 06:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1007.md#registro-de-a-completa).** Ninguna de las cuatro referencias externas ni el dedo de control permiten deducir un desplazamiento común. Sin dibujo nuevo.

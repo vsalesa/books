@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**[Join between A1 and A3 · 07:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1007.md#join-between-a1-and-a3).** A3 regains position on three normals, not its shadow return. The join between them is not measurable. No new drawing.
+
 **[Visible A1 contact · 06:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1007.md#visible-a1-contact).** The tonal edge beneath the strap differs by up to 3.5 px; keep the anchors and ambiguous stretches. No new drawing.
 
 **[Full A registration · 06:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1007.md#full-a-registration).** Neither the four external references nor the held-out toe support a common shift. No new drawing.

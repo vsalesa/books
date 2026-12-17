@@ -2,6 +2,8 @@
 
 **[17 dic., 05:30 Madrid · Diez correcciones con muestras separadas 1007 · 5 cotejos desde la 1002 mostrada a las 19:45 (54 desde la lámina 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1007.md).** B1, B4 y C3 recuperan contraste en recorte; C4 conserva la curva. A2 aún se ve como una pieza pegada, así que no se adopta. 992 retenida, máster intacto.
 
+**[Enlace entre A1 y A3 · 07:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1007.md#enlace-entre-a1-y-a3).** A3 recupera posición en tres normales, no la salida de su sombra. El empalme intermedio no es medible. Sin dibujo nuevo.
+
 **[Contacto visible de A1 · 06:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1007.md#contacto-visible-de-a1).** El borde tonal bajo la correa discrepa hasta 3,5 px; se conservan los anclajes y los tramos ambiguos. Sin dibujo nuevo.
 
 **[Registro de A completa · 06:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1007.md#registro-de-a-completa).** Ninguna de las cuatro referencias externas ni el dedo de control permiten deducir un desplazamiento común. Sin dibujo nuevo.

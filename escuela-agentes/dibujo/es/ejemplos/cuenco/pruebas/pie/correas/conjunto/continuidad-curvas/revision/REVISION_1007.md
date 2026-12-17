@@ -60,3 +60,21 @@ La salida de A sobre los dedos deja ver un contacto oscuro de cuero y piel, dist
 ```sh
 python recorrido_a1_1007.py C08_CUENCO_PRUEBA_V1.png SELECCION_999_ESTUDIO.png DONANTES_1007_ESTUDIO.png > recorrido_a1_1007.csv
 ```
+
+## Enlace entre A1 y A3
+
+**07:00 Madrid.**
+
+Nueve normales fijas giran de vertical a horizontal (piel hacia cuero), con tres desplazamientos tangenciales (−2/0/+2) y dos escalas (σ1/1,8). Se buscan por separado la bajada tonal inicial y la subida 2–11 px después; mismos filtros de fuerza, unicidad y dispersión del diagnóstico previo. La distancia entre dos respuestas no es el ancho de la correa.
+
+- **A1, inicio del giro:** en x1028/y301 la caída va de −2,5 a +3 px entre estudio y original, y el retorno queda a 4 frente a 7 px. x1036 confirma un desfase de 5 px de la primera transición. Refuerza la candidata A1; no añade otro cambio.
+- **Sin puente:** x1043, x1050 y x1055 no dan un par estable en el original. La continuidad de la sombra no justifica trazar allí una línea de cuero. No unir A1 y A3 por interpolación.
+- **A3, vuelta interior:** en y331/339/347 la primera transición de 1007 está a +0,5/+1/−1 px de la original (999: −5,5/−3/−4), pero no tiene retorno fiable en ninguna de las tres normales. El original sí retorna a 4,5/6/5 px. Preparar **(corrección) A3**, recuperar relieve del retorno sin mover la primera caída, sin ampliar su caja al tramo no medible y sin oscurecer toda la piel. Reusar 1007 como evidencia local, nunca como base aprobada.
+
+A1 y A3 son dos intervenciones distintas en preparación; no hay diez validadas ni dibujo nuevo. F1b (1,10 nominal), L5c (0,59) y P3c (0,50), sin doble penalización, nota intacta. 1007 descartada, 992 retenida, máster intacto. Siguiente: llevar la misma separación de borde y sombra a una unión independiente de B o D antes de acumular más cambios en A.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/bisagra_a_1007.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/bisagra_a_1007.py)
+
+```sh
+python bisagra_a_1007.py C08_CUENCO_PRUEBA_V1.png SELECCION_999_ESTUDIO.png DONANTES_1007_ESTUDIO.png > bisagra_a_1007.csv
+```
