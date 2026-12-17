@@ -65,3 +65,10 @@ Medianas de Y′ (estudio menos original), σ1,2. Las ventanas incluyen más de 
 - **D4/B4:** queda un desacople de superficies aun donde mejora la mediana. Medir su plano receptor y el canto por separado antes de tocar los remates.
 
 Sin nueva prueba ni cambio de rúbrica. 992 retenida, máster intacto, archivo 5/100.
+
+## 23:30 Madrid · A3 y C4 medidos sobre la 992 limpia
+
+- **A3:** en y348 (σ1,2), las bandas x1055–1058 / x1062–1065 / x1067–1070 / x1074–1078 dan 220 / 162 / 117 / 152 en el original y 149 / 127 / 135 / 148 en 992. En y348–356 la cara de piel está mucho más oscura y la hendidura ya es más clara que la referencia, con el mismo signo a tres escalas. Preparar un giro de piel a sombra y labio con ambos flancos como restricciones; no oscurecer otra vez x1062 ni tocar y332–336 con la misma máscara.
+- **C4:** un ajuste robusto a toda la transición (mediana de 3 filas, x1265–1284) separa posición y dureza. En y224, el centro está en x1272,7 frente a x1267,0 de 992, con rampas 10–90 % de 4,5 y 4,2 px a σ1,2: ahí hace falta reposicionar, no endurecer. En y212–216 el ajuste del original tiene residuo mediano 5–6 Y′ y una rampa aparente ancha; el propio perfil contiene otra transición. No unir ambos tramos en una sola rampa. Usar y204 como anclaje y y224/226 como validación del retorno.
+
+A3: medianas de tres filas y bandas x inclusivas. C4: nivel izquierdo + salto × logística, ajuste soft-L1, centro x y rampa 10–90 %, a σ0,85/1,2/1,65. La rampa describe la transición tonal, no la anchura del cuero. Dos correcciones candidatas, sin nueva prueba; 992 retenida, máster intacto, archivo 5/100.

@@ -65,3 +65,10 @@ Median Y′ (study minus reference), σ1.2. Windows include multiple planes: dia
 - **D4/B4:** planes remain disconnected even where the median improves. Measure receiving face and rim independently before altering endpoints.
 
 No new test or rubric change. 992 retained, master unchanged, archive 5/100.
+
+## 23:30 Madrid · A3 and C4 measured on clean 992
+
+- **A3:** at y348 (σ1.2), bands x1055–1058 / x1062–1065 / x1067–1070 / x1074–1078 read 220 / 162 / 117 / 152 in the reference and 149 / 127 / 135 / 148 in 992. At y348–356 the skin plane is much darker and the trough brighter than reference, with the same signs at all three scales. Prepare a continuous skin-to-shadow-to-lip turn using both flanks as constraints; do not darken x1062 again or include y332–336 in the same mask.
+- **C4:** a robust full-transition fit (median of three rows, x1265–1284) separates position from hardness. At y224, centers are x1272.7 vs x1267.0 in 992, with 10–90% ramps of 4.5 and 4.2 px at σ1.2: move the return without sharpening it. At y212–216, the reference fit has 5–6 Y′ median residual and an apparently broad ramp; the profile contains a competing transition. Do not join both segments with one ramp. Use y204 as the anchor and y224/226 to verify the return.
+
+A3: three-row medians over inclusive x bands. C4: left level + step × logistic, soft-L1 fit, x center and 10–90% ramp at σ0.85/1.2/1.65. Ramp measures tone transition, not leather width. Two candidate edits, no new test; 992 retained, master unchanged, archive 5/100.
