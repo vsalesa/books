@@ -41,3 +41,27 @@ Antes de una nueva salida, resolver identificación de materiales en A3 y ajusta
 - **D3** · No: no oscurecer una rama cuya pertenencia aún es dudosa.
 - (corrección) **D4** · Sí: unir la cara receptora, sin tocar el canto exterior.
 - (corrección) **D5** · Sí: recuperar el plano de piel sin tocar la sombra de contacto.
+
+## 23:00 Madrid · Comparación con la 992, no con la última descartada
+
+Volví a comparar el original registrado, la 992 limpia y la 1012 a escala de pie. En 1012 se acumulan una junta oscura en A3 y una marca dura junto al nudo que no están en la 992. **La siguiente tanda partirá de 992**, no de otra descartada. Las mejoras locales orientan los objetivos, pero no se arrastran máscaras completas ni se incorporan al máster.
+
+Medianas de Y′ (estudio menos original), σ1,2. Las ventanas incluyen más de un plano: son diagnóstico, no receta de oscurecer o aclarar todo.
+
+| ID | x | y | Δ Y′ 992 | Δ Y′ 1012 |
+|---|---:|---:|---:|---:|
+| A1 | 1006–1043 | 283–317 | +13.9 | +11.9 |
+| A3 | 1047–1083 | 322–370 | −25.5 | −17.6 |
+| A4 | 1098–1135 | 347–382 | +16.0 | +12.9 |
+| B4 | 1180–1240 | 329–368 | +6.6 | +5.9 |
+| C3 | 1225–1255 | 220–249 | +5.9 | +3.9 |
+| C4 | 1259–1289 | 200–231 | +6.2 | +4.2 |
+| D4 | 1246–1286 | 322–350 | +30.4 | +21.9 |
+| D5 | 1251–1265 | 263–284 | −22.2 | −9.1 |
+
+- **A3:** la mediana mejora, pero el pie entero empeora al crear una junta oscura. Rechazar la máscara; primero separar labio, sombra y piel.
+- **C4:** el error horizontal medio baja 7,0→4,7 Y′/px a σ1,2, pero el borde duro sigue visible. Conservar como objetivo la curva y medir por separado el perfil de transición.
+- **D5:** baja el sesgo tonal, pero el error vertical de gradiente sube 1,7→2,7 Y′/px (también empeora a σ0,85/1,65). Conservar el objetivo de tono, no el perímetro de la máscara.
+- **D4/B4:** queda un desacople de superficies aun donde mejora la mediana. Medir su plano receptor y el canto por separado antes de tocar los remates.
+
+Sin nueva prueba ni cambio de rúbrica. 992 retenida, máster intacto, archivo 5/100.

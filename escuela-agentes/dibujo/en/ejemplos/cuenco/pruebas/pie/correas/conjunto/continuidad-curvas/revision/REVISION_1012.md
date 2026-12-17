@@ -41,3 +41,27 @@ Before any new render, resolve material ownership at A3 and adjust the full C4 t
 - **D3** · Exclude: uncertain which material owns the branch.
 - (corrección) **D4** · Include: join receiving face, keep exterior rim.
 - (corrección) **D5** · Include: restore skin, not contact shadow.
+
+## 23:00 Madrid · Comparison against retained 992, not the last rejected study
+
+Compared the registered original, clean 992 and 1012 at foot scale. 1012 accumulates a dark A3 seam and a hard mark beside the knot absent from 992. **The next batch will start from 992**, not from another rejected study. Local improvements inform targets; do not carry over whole masks or promote changes to master.
+
+Median Y′ (study minus reference), σ1.2. Windows include multiple planes: diagnostic only, not a prescription to darken or lighten the whole area.
+
+| ID | x | y | Δ Y′ 992 | Δ Y′ 1012 |
+|---|---:|---:|---:|---:|
+| A1 | 1006–1043 | 283–317 | +13.9 | +11.9 |
+| A3 | 1047–1083 | 322–370 | −25.5 | −17.6 |
+| A4 | 1098–1135 | 347–382 | +16.0 | +12.9 |
+| B4 | 1180–1240 | 329–368 | +6.6 | +5.9 |
+| C3 | 1225–1255 | 220–249 | +5.9 | +3.9 |
+| C4 | 1259–1289 | 200–231 | +6.2 | +4.2 |
+| D4 | 1246–1286 | 322–350 | +30.4 | +21.9 |
+| D5 | 1251–1265 | 263–284 | −22.2 | −9.1 |
+
+- **A3:** the median improves but the whole foot loses continuity through a dark seam. Reject the mask; separate lip, contact shadow and skin first.
+- **C4:** mean horizontal gradient error decreases 7.0→4.7 Y′/px at σ1.2, but the hard edge remains visible. Retain the curve as the target and measure the transition profile separately.
+- **D5:** tonal bias improves while vertical gradient error increases 1.7→2.7 Y′/px (also worse at σ0.85/1.65). Retain the tonal objective, not the mask perimeter.
+- **D4/B4:** planes remain disconnected even where the median improves. Measure receiving face and rim independently before altering endpoints.
+
+No new test or rubric change. 992 retained, master unchanged, archive 5/100.
