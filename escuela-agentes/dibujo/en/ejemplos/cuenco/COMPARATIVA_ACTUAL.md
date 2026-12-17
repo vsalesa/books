@@ -2,6 +2,10 @@
 
 [Historical archive of bowl trials](ARCHIVO_PRUEBAS.md#initial-archive--through-trial-907) · The current comparison stays here.
 
+**[Dec 17, 10:00 Madrid · Ten bounded planes 1008 · 6 comparisons since 1002 was shown at 19:45 (55 since plate 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1008.md).** A1 regains position but loses contrast; C3 is flat and A5 too dark. 1008 rejected. 992 retained, master untouched.
+
+[![1008](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1008_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1008_PIE.jpg) · [Crops](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1008_RECORTES.jpg)
+
 **[Dec 17, 05:30 Madrid · Ten separated-material corrections 1007 · 5 comparisons since 1002 shown at 19:45 (54 since plate 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1007.md).** B1, B4 and C3 recover contrast in crops; C4 holds its curve. A2 still looks pasted on, so the study is not adopted. 992 retained, master untouched.
 
 **[C3 crest and inner C4 turn · 09:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1007.md#c3-crest-and-inner-c4-turn).** Ten bounded corrections and all 18 points reviewed. No new drawing; check the masks together next.

@@ -1,5 +1,7 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**[17 dic., 10:00 Madrid · Diez planos acotados 1008 · 6 cotejos desde la 1002 mostrada a las 19:45 (55 desde la lámina 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1008.md).** A1 recupera posición pero pierde contraste; C3 queda plano y A5 demasiado oscura. 1008 descartada. 992 retenida, máster intacto.
+
 **[Cresta C3 y vuelta interior C4 · 09:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1007.md#cresta-c3-y-vuelta-interior-c4).** Diez correcciones delimitadas y 18 puntos revisados. Sin dibujo nuevo; queda comprobar las máscaras juntas.
 
 **[Ribete A4 y asiento A5 · 09:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1007.md#ribete-a4-y-asiento-a5).** A4 necesita perder el ribete solo al final; A5 necesita separar el asiento sin tocar la suela. Ocho en preparación.
