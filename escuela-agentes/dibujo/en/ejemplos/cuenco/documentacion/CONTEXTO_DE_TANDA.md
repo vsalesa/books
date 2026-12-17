@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**[A4/A5/C2/C3 terminations · Dec 17, 03:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1005.md#remates-a4-a5-c2-c3).** Ten corrections scoped and all 18 markers reviewed. Not yet rendered. Protect D5 rather than repeating the edit.
+
 **[B1 crossing and B4/D4 support · Dec 17, 03:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1005.md#recorridos-b1-b4-d4).** Three new path and support changes. Six of ten ready. No new drawing; 1005 rejected, 992 retained, master untouched.
 
 **[Three continuous profiles · Dec 17, 02:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1005.md#perfiles-largos-a2-a3-c4).** A2, A3 and C4 scoped as contour changes, not contrast edits. No new drawing; 1005 rejected, 992 retained, master untouched.

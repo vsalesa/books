@@ -44,3 +44,36 @@ Axis-oriented transects on registered images at three scales with ±1 px offsets
 Registered reference checked against 999/1005 with lateral offsets of 1 px and three scales. These maxima show material transitions, not widths. Six ready: A2, A3, B1, B4, C4, and D4. Next: scope A5, C2, C3, and the remaining D5 blur without undoing useful partial results.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/recorridos_b1_b4_d4_1005.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/recorridos_b1_b4_d4_1005.py)
+
+<a id="remates-a4-a5-c2-c3"></a>
+
+### A4/A5/C2/C3 terminations · Dec 17, 03:30 Madrid
+
+- **A4:** at y352 the edge almost matches (x1116–1117 in reference, x1117 in 999 and 1005), but the rise is +7.6 to +21.9 versus +24.7 to +42.3. At y368 the reference drops to +3.0…+6.5 while 1005 stays at +23.2…+36.4. Use one wider transition from y352 into the seat at y372, not another dark line or a shift of both edges. At y356–360, reference peaks switch branches; use them to check tone, not as anchors. L5c (0.59 nominal).
+- **A5:** at x1066 and x1069, the reference seat brightens again at y395–398, with rises of +18.2…+27.5. 1005 reaches only +4.1…+8.5 and +2.5…+7.8 respectively. Continue the tab into the seat rather than stopping at y394; protect the long footbed rim and y≥399. P5a (0.40 nominal).
+- **C2:** at x1210 the y231–232 drop is still missing: reference −51.3 to −33.9 versus only −2.4 to +1.7 at 1005’s y227 peak. Trace the lower edge from x1195 to x1210 and meet the C3 turn without painting it. Check the exit at x1215 without switching branches. L5c (0.59 nominal).
+- **C3:** 1005 aligns the crest at y247 but splits between x1228 and x1233 at y250 (reference x1230) and goes back to x1233 at y253 (reference x1229). Make one front face from y241 to y256, with y250 a holdout. Do not paint the branch at x≥1241. P3c (0.50 nominal).
+- **D5:** at y274 the 1005 interval overlaps the reference, and all three intervals already overlap at y279. Differences remain at y282 but do not define another reliable edge. Exclude rather than repainting the same blur twice.
+
+Full review for a single execution. Do not repaint markers separately. No new drawing; 1005 rejected, 992 retained, master untouched.
+
+- **A1** · Out: cannot separate the lower edge and fold.
+- (corrección) **A2** · Draw the missing crest silhouette against the background without a spot.
+- (corrección) **A3** · Rebuild the full skin-to-leather contact, checking held-out stations.
+- (corrección) **A4** · Replace the dark rim across the return with a material transition.
+- (corrección) **A5** · Join the tab to its actual seat without extending it onto the rim.
+- (corrección) **B1** · Continue the leather edge to x1133 without moving the lower boundary.
+- **B2** · Out: preserve measured width and curve.
+- **B3** · Out: cannot force separation of ambiguous rim and shadow.
+- (corrección) **B4** · Rebuild the continuous receiving surface through x1213.
+- **C1** · Out: preserve the upper edge already aligned.
+- (corrección) **C2** · Rebuild the full lip through x1210 instead of cutting it off.
+- (corrección) **C3** · Continue the front face of the cord between y241 and y256.
+- (corrección) **C4** · Rebuild the full return before coloring rather than grafting its center.
+- **D1** · Out: the tab still switches branches.
+- **D2** · Out: preserve the lower arc; do not infer the upper.
+- **D3** · Out: no newly supported face to justify another retouch.
+- (corrección) **D4** · Join the heel seat continuously without moving the rim.
+- **D5** · Out: local improvement measured; no other reliable blur boundary and no shadow edit.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/remates_1005.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/remates_1005.py)

@@ -44,3 +44,36 @@ Sondas orientadas al eje más normal de cada tramo, registro deloriginal y tres 
 Original registrado y cotejo sobre 999/1005, con traslaciones laterales de 1 px y tres escalas. Los máximos de estas sondas indican cambios de plano, no anchuras. Seis puntos preparados: A2, A3, B1, B4, C4 y D4. Siguiente: delimitar A5, C2, C3 y el residuo D5 sin deshacer las zonas parcialmente útiles.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/recorridos_b1_b4_d4_1005.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/recorridos_b1_b4_d4_1005.py)
+
+<a id="remates-a4-a5-c2-c3"></a>
+
+### Remates A4/A5/C2/C3 · 17 dic., 03:30 Madrid
+
+- **A4:** en y352 el perfil casi coincide (x1116–1117 en original, x1117 en 999 y 1005), pero la subida es +7,6 a +21,9 frente a +24,7 a +42,3. En y368 el original baja a +3,0…+6,5 mientras 1005 conserva +23,2…+36,4. Preparar una sola transición más abierta desde y352 al apoyo en y372, no oscurecer otra línea ni desplazar ambos bordes. Los máximos de y356–360 cambian de rama en el original; se usan como control de tono, no como ancla. L5c (0,59 nominal).
+- **A5:** en x1066 y x1069 el apoyo original vuelve a aclarar en y395–398, con subida +18,2…+27,5; 1005 llega a sólo +4,1…+8,5 y +2,5…+7,8, respectivamente. La salida tiene que llegar al apoyo, no parar en y394. Mantener el borde largo de la plantilla y y≥399 fuera de la cara de cuero. P5a (0,40 nominal).
+- **C2:** en x1210 sigue perdida la bajada de y231–232; el original cae entre −51,3 y −33,9, pero 1005 sólo mide −2,4 a +1,7 en su máximo y227. Trazar el borde bajo de x1195 a x1210 enlazando con el giro de C3 sin tocarlo; validar la salida en x1215 sin saltar de rama. L5c (0,59 nominal).
+- **C3:** 1005 alinea la cresta en y247, pero en y250 se divide entre x1228 y x1233 (original x1230) y en y253 vuelve a x1233 (original x1229). Resolver el frente como una cara entre y241 y y256; y250 queda como comprobación independiente. No pintar el ramal x≥1241. P3c (0,50 nominal).
+- **D5:** en y274 el intervalo de 1005 se solapa con el del original y en y279 ya se solapan 999, 1005 y original. En y282 aún hay diferencia entre sondas pero no define otro borde fiable. Se excluye de la tanda en vez de cambiar dos veces el mismo borrón.
+
+Repaso completo para una sola ejecución. No repintar cada punto por separado. Sin dibujo nuevo, 1005 descartada, 992 retenida, máster intacto.
+
+- **A1** · Fuera: canto bajo y pliegue sin separar.
+- (corrección) **A2** · Dibujar el contorno omitido de la cresta sobre fondo, sin mancha.
+- (corrección) **A3** · Reconstruir el contacto piel–cuero completo y comprobar estaciones nuevas.
+- (corrección) **A4** · Sustituir el ribete oscuro de todo el retorno por una transición de planos.
+- (corrección) **A5** · Unir la pestaña con su apoyo real, sin prolongarla al canto.
+- (corrección) **B1** · Continuar la unión de cuero hasta x1133, sin mover el límite inferior.
+- **B2** · Fuera: mantener anchura y curva medidas.
+- **B3** · Fuera: no separar por fuerza sombra y canto ambiguos.
+- (corrección) **B4** · Reconstruir el plano receptor continuo hasta x1213.
+- **C1** · Fuera: conservar borde alto ya alineado.
+- (corrección) **C2** · Reconstruir el labio completo hasta x1210 en vez de cortarlo.
+- (corrección) **C3** · Hacer continua la cara frontal del cordón entre y241 y y256.
+- (corrección) **C4** · Reconstruir el retorno entero antes de colorear; no injertar el centro.
+- **D1** · Fuera: el cabo sigue cambiando de rama.
+- **D2** · Fuera: mantener arco inferior; no inferir el superior.
+- **D3** · Fuera: sin cara visible nueva que justifique otro retoque.
+- (corrección) **D4** · Unir el apoyo continuo del talón sin mover el canto.
+- **D5** · Fuera: mejora local ya comprobada; no hay otro límite fiable para el borrón y no se tocará la sombra.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/remates_1005.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/remates_1005.py)

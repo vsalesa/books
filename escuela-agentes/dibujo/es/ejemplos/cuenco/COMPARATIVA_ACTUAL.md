@@ -1,5 +1,7 @@
 # Comparativa actual del dibujo
 
+**[Remates A4/A5/C2/C3 · 17 dic., 03:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1005.md#remates-a4-a5-c2-c3).** Diez correcciones delimitadas y revisados los 18 puntos. Aún sin ejecutar. D5 se protege, no se repite.
+
 **[Cruce B1 y apoyos B4/D4 · 17 dic., 03:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1005.md#recorridos-b1-b4-d4).** Tres cambios nuevos de recorrido y apoyo. Seis de diez preparados. Sin dibujo nuevo; 1005 descartada, 992 retenida, máster intacto.
 
 **[Tres perfiles continuos · 17 dic., 02:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1005.md#perfiles-largos-a2-a3-c4).** Preparadas A2, A3 y C4 como cambios de contorno, no de contraste. Sin dibujo nuevo; 1005 descartada, 992 retenida, máster intacto.
