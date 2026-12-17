@@ -1,0 +1,24 @@
+# 1011 · Diez correcciones de contorno 1011
+
+17 dic., 19:30 Madrid · Diez correcciones de contorno 1011 · 9 cotejos desde la 1002 mostrada a las 19:45 (58 desde la lámina 953).
+
+Una sola salida: diez cambios distintos tras revisar los 18 puntos, 2.210 píxeles cambiados con respecto a 1010. Máscaras disjuntas y seis controles intactos. Se transportaron perfiles del propio estudio, no píxeles del original. El rojo muestra cambios, no mejoras.
+
+B2, B3 y el arco D2 mejoran en las sondas. A1 crea un halo y C4 un doble borde. 1011 no se adopta; 992 retenida, máster intacto.
+
+[A1–D5](REVISION_1010.md#1900-madrid--prevuelo-de-diez-cambios-sin-salida)
+
+- (corrección) **A1** · La salida pasa de y303 a y298 (original y298), pero deja un halo claro visible.
+- (corrección) **B1** · La sombra no enlaza con el labio; el máximo salta de y309 a y304 (original y307).
+- (corrección) **B2** · En x1156 baja la pendiente 19,0→14,3 (original 13,6) sin mover el borde.
+- (corrección) **B3** · En x1140, y322→325 frente a y326; mejora local, no confirma todo el labio.
+- (corrección) **C1** · El empalme aún hace un quiebro; y203→202 en x1144 frente a y209.
+- (corrección) **C4** · Aparece una franja suave exterior; el máximo en y216 permanece en x1269, no llega a x1277.
+- (corrección) **D1** · Aumenta la subida en x1273; falta la rama de x1266 y el cabo no se separa limpiamente.
+- (corrección) **D2a** · En y266 el borde pasa x1288→1291, coincide con el original; se ve algo blando.
+- (corrección) **D2b** · En y318 pasa x1290→1285, coincide con el original; persiste una transición secundaria.
+- (corrección) **D3** · La rama de y321 sigue en x1265 frente a x1267 y queda más débil.
+
+No repetir estos transportes como parches. Siguiente: identificar qué caras hay que reconstruir juntas sin forzar máximos aislados. No cambia ninguna casilla ni la rúbrica. Archivo: 4/100 pruebas nuevas.
+
+[Pie / Foot](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CURVAS_1011_PIE.jpg) · [Recortes](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CURVAS_1011_RECORTES.jpg) · [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/zonas_1011.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/lote_curvas_1011.py)
