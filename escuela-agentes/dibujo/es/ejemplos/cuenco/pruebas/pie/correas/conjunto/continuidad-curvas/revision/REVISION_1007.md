@@ -129,3 +129,20 @@ Medí diferencias de luminancia en muestras vecinas, con mediana transversal de 
 ```sh
 python labio_y_borron_1007.py C08_CUENCO_PRUEBA_V1.png SELECCION_999_ESTUDIO.png SUPERFICIES_1005_ESTUDIO.png DONANTES_1007_ESTUDIO.png > labio_y_borron_1007.csv
 ```
+
+## Ribete A4 y asiento A5
+
+**09:00 Madrid.**
+
+Medí doce alturas de A4 y ocho secciones de A5, en crudo y con σ1,15, usando la mediana de bandas fijas. Cada lectura principal tiene una lectura vecina y un control protegido. En A4 son bandas x1107–1110, 1114–1117, 1120–1124 y 1126–1129. En A5 son tramos y382–384, 388–390, 391–393, 398–400 y 401–403. Son diferencias tonales, no medidas de anchura.
+
+- **(corrección) A4:** atenuar solo el ribete inferior y366–372. En el original la lectura principal pasa de +20,98 a −19,12; 1007 queda entre +60,96 y +74,67. En cambio, en y354–362 el original necesita más contraste que 1007: no suavizar toda A4 ni desplazar el contorno. Recuperar la transición del cuero en el receptor próximo, no copiar ni pintar sobre x1126–1129.
+- **(corrección) A5:** recuperar la separación entre la pestaña y la plantilla en x1068–1070. La subida entre y391–393 y y398–400 es +88,69/+90,79 en referencia, −15,12/−26,85 en 999 y +45,04/+42,18 en 1007. Preparar el lado de cuero (y<398), protegiendo la banda de suela: el control y401–403 vs y398–400 se conserva cerca del original en esas dos estaciones. No extrapolar a x1072–1076: ahí cambia el control de suela o la lectura cae.
+
+**Preparación:** ocho correcciones distintas (A1, A3, A4, A5, B4, C2, D4 y D5). No se repinta ni cambia el contador del archivo. Rúbrica A4 L5c/P3c; A5 P5a/L5c (0,59/0,50/0,40 nominal; no sumar dos veces). 1007 descartada, 992 retenida, máster y nota intactos. Siguiente: cerrar C3 y C4 solo con anclas continuas, o buscar otros cambios independientes, y pasar por los 18 IDs antes de dibujar.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/remates_a4_a5_1007.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/remates_a4_a5_1007.py)
+
+```sh
+python remates_a4_a5_1007.py C08_CUENCO_PRUEBA_V1.png SELECCION_999_ESTUDIO.png DONANTES_1007_ESTUDIO.png > remates_a4_a5_1007.csv
+```
