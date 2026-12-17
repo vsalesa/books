@@ -79,3 +79,15 @@ Clean crops and 50% original overlay. Vertical probes with lateral offsets −1/
 A2, A3, A5, B1, B4, C2 and C4 are seven new changes. No repaint or score or weight change. Do not draw an output below ten.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/raices_a5_b1_c2_1004.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/raices_a5_b1_c2_1004.py)
+
+### Apoyos C3 y D4 · Dec 17, 01:00 Madrid
+
+Registered reference, controls 999/1004, clean crops and 50% overlay. Tonal probes use three radii and three heights per station; the crest does not measure width.
+
+- (corrección) **C3:** connect the short crest of the front branch to the cord without touching the C4 return. At y241, the 1004 crest matches the reference at x1232–1233, but at y247–250 it stays at x1233 versus x1230–1231. At y247 the x1231−x1236 difference is +8.78 to +23.51 in 1004 versus +26.71 to +59.47 in the reference. Join x1228–1238/y242–251 as one face aligned to y241; protect x≥1241. F1b (1.10 nominal).
+- (corrección) **D4:** rebuild the receiving surface from x1253–1259/y326–332 into the middle face without shifting the sole rim. At y330, the x1254→1258 step is negative in all nine 1004 probes (−12.38 to −0.53) and positive in the reference (+8.83 to +25.37). At y334 the 1004 step instead overshoots (+4.66 to +11.33 versus −10.58 to +1.36). Use the lower seat from y334 as a control rather than extending the lift. P5a (0.40 nominal).
+- **D5:** the blur is reduced, but the y272–274 skin gradient still has the opposite sign from the reference. Do not count another edit before finding a reproducible boundary between skin and contact shadow.
+
+Nine changes ready: A2, A3, A5, B1, B4, C2, C3, C4, and D4. No repaint. One independent change is still needed before the batch; 1004 rejected, 992 retained, master untouched.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/receptores_c3_d4_1004.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/receptores_c3_d4_1004.py)

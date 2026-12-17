@@ -79,3 +79,15 @@ Recortes limpios y original superpuesto al 50 %. Sondas verticales con desplazam
 A2, A3, A5, B1, B4, C2 y C4 delimitadas como siete cambios nuevos. Sin repintar ni cambiar peso o nota. No aplicar una salida por debajo de diez.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/raices_a5_b1_c2_1004.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/raices_a5_b1_c2_1004.py)
+
+### Apoyos C3 y D4 · 17 dic., 01:00 Madrid
+
+Original registrado, controles 999/1004, recortes limpios y cotejo al 50 %. Sondas de tono con tres radios y tres alturas por estación; la cresta no mide el ancho.
+
+- (corrección) **C3:** conectar la cresta corta del ramal frontal al cordón, sin tocar la vuelta de C4. En y241 la cresta de 1004 coincide con el original en x1232–1233, pero en y247–250 sigue en x1233 frente a x1230–1231. En y247, la diferencia x1231−x1236 es +8,78 a +23,51 en 1004 y +26,71 a +59,47 en el original. Empalmar x1228–1238/y242–251 como una cara continua, alineada con y241; proteger x≥1241. F1b (1,10 nominal).
+- (corrección) **D4:** reconstruir el plano receptor desde la entrada x1253–1259/y326–332 hasta la cara central, sin mover el canto. En y330 el salto x1254→1258 sigue negativo en las nueve sondas de 1004 (−12,38 a −0,53); en el original es positivo (+8,83 a +25,37). En y334, por el contrario, 1004 ya se excede (+4,66 a +11,33 frente a −10,58 a +1,36). Usar el apoyo inferior desde y334 como control, no extender el aclarado. P5a (0,40 nominal).
+- **D5:** el borrón se reduce, pero el gradiente de piel y272–274 sigue invertido respecto del original. No se cuenta otra corrección hasta localizar un límite reproducible entre piel y sombra de contacto.
+
+Nueve cambios preparados: A2, A3, A5, B1, B4, C2, C3, C4 y D4. Sin repintar. Falta un cambio independiente antes de ejecutar la tanda; 1004 no se adopta, 992 retenida, máster intacto.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/receptores_c3_d4_1004.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/receptores_c3_d4_1004.py)
