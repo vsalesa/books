@@ -1,5 +1,7 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**[Labio C2 y flanco del borrón D5 · 08:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1007.md#labio-c2-y-flanco-del-borrón-d5).** Dos correcciones delimitadas con controles vecinos: C2 y D5. Seis en preparación, sin dibujo nuevo.
+
 **[Salida B4 y cara frontal C3 · 08:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1007.md#salida-b4-y-cara-frontal-c3).** B4 necesita recuperar contraste sin redibujar el trayecto. La mejora aislada de C3 no se sostiene en el nudo. Sin dibujo nuevo.
 
 **[Contacto de B1 y apoyo de D4 · 07:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1007.md#contacto-de-b1-y-apoyo-de-d4).** Cinco estaciones de D4 conservan posición, no contraste. B1 no admite mover el tramo. Sin dibujo nuevo.

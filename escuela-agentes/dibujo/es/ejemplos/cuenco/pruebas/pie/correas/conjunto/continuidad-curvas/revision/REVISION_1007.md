@@ -112,3 +112,20 @@ Doce normales fijas, seis por zona. Mismos desplazamientos tangenciales, escalas
 ```sh
 python separar_contactos_b4_c3.py C08_CUENCO_PRUEBA_V1.png SELECCION_999_ESTUDIO.png DONANTES_1007_ESTUDIO.png > separar_contactos_b4_c3.csv
 ```
+
+## Labio C2 y flanco del borrón D5
+
+**08:30 Madrid.**
+
+Medí diferencias de luminancia en muestras vecinas, con mediana transversal de tres píxeles, en crudo y con σ1,15. Comparé el original registrado, 999, 1005 y 1007. No usé el rojo como borde ni interpreté la diferencia como ancho.
+
+- **(corrección) C2:** en y229→233 hay una caída continua en x1206–1214 en el original (−20,98/−36,72/−41,81/−37,51/−16,01 en σ1,15). En 999 toda esa banda sube; en 1007 el centro x1210–1212 recupera un poco la caída, pero x1206–1208 sigue subiendo. Delimitar el labio entre x1206–1214 y mantener los extremos: x1202 aún debe subir, x1216 casi plano. El tramo vecino de control y221→225 no sigue la misma señal. No hacer otra mancha oscura ni extender a C3.
+- **(corrección) D5:** separar el velo de piel del contacto pegado a D, no cambiar el contorno. En y273–275, la diferencia x1262−x1254 sube en el original (+8,09/+6,79/+3,15 suavizado) y baja en 999/1007 (−4,61/−4,12/−4,53). La 1005 recupera el signo (+1,67/+4,78/+3,63), sin alterar en crudo el control independiente x1270−x1266. Usar solo como evidencia para reconstruir el plano de piel en y273–275; proteger x≥1267, y≤272 y la salida y≥277. En y276 ya no hay subida en el original. No volver a borrar todo el halo ni tocar D3.
+
+**Preparación:** seis correcciones distintas (A1, A3, B4, C2, D4 y D5), aún sin ejecutar. Rúbrica C2 L5c/P3c; D5 L5c/P5a (nominales 0,59/0,50/0,40; no sumar dos veces el mismo fallo), nota intacta. C3 aún pendiente de una rama comprobable. No suma al contador de archivado; 992 retenida, máster intacto. Siguiente: documentar el remate A4/A5 contra el canto y revisar C3 y el giro exterior C4 sin alterar curvas verificadas.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/labio_y_borron_1007.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/labio_y_borron_1007.py)
+
+```sh
+python labio_y_borron_1007.py C08_CUENCO_PRUEBA_V1.png SELECCION_999_ESTUDIO.png SUPERFICIES_1005_ESTUDIO.png DONANTES_1007_ESTUDIO.png > labio_y_borron_1007.csv
+```

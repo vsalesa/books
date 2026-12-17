@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**[C2 lip and D5 blur flank · 08:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1007.md#c2-lip-and-d5-blur-flank).** Two corrections bounded with neighboring controls: C2 and D5. Six in preparation, no new drawing.
+
 **[B4 exit and C3 front face · 08:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1007.md#b4-exit-and-c3-front-face).** B4 needs contrast without retracing the path. C3’s isolated improvement does not hold across the knot. No new drawing.
 
 **[B1 contact and D4 seat · 07:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1007.md#b1-contact-and-d4-seat).** Five D4 stations retain position, not contrast. No evidence supports moving B1. No new drawing.
