@@ -81,3 +81,13 @@ A3: three-row medians over inclusive x bands. C4: left level + step × logistic,
 - **D5:** the deficit extends beyond the blur: x1260 at y267/275/283 is 206/211/217 versus 171/184/187. Exclude for now: lightening the full span would repeat the mistake of treating a broad difference as an isolated stain. Separate the smooth skin field from the local residue without moving D.
 
 Y′ at σ1.2, median of three neighboring columns; σ0.85 and σ1.65 and equal-scale crops of the registered original and 992 were also checked. A1, B4 and D4 join A3 and C4: five candidates, no repaint. 992 retained, 1012 still the latest comparison, master untouched, archive 5/100.
+
+## 18 Dec, 00:30 Madrid · Four more transitions on 992
+
+- **A5 (correction):** restore the hollow just above the rim, not a darker rim. At x1066, y394/400: reference 94/184, 992 166/159; x1070 confirms both signs. Adjust the hollow and its transition, leaving y403 alone, where the readings come closer again.
+- **B1 (correction):** soften the exit into skin at x1116–1120. At x1120, y311→314: 117→133 versus 121→168. Keep the start at y311 and check y320 (207/215); do not darken the whole area.
+- **C2 (correction):** restore the turn just below the fold. The reference minimum moves from y232 at x1210 to y235 at x1214; the readings at those points are 117/97 versus 149/162. Follow that diagonal and keep the upper flank at x1210 y229; do not paint a horizontal pocket.
+- **C3 (correction):** restore relief just past the crossing. At y237, x1239/1245/1254: 161/94/138 versus 136/131/138. Rebuild the light-to-dark turn without widening the strap, keeping x1254 as a control toward the return.
+- **A4:** excluded for now. The dark line in 992 has no stable matching transition: at y363 the differences from the reference are −25 Y′ at x1113 and +34 at x1117, but at y369 they are +1 and +56. Separate the edge from the receiving face before softening the line.
+
+Y′ at σ1.2, median of three columns for A5/B1/C2 and three rows for C3/A4, with sign checks at σ0.85/1.65 and visual comparison. Nine candidate edits in total, none run. Review the full map and add a tenth only with independent evidence. 992 retained, 1012 still the latest comparison, master untouched, archive 5/100.

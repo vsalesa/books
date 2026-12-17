@@ -81,3 +81,13 @@ A3: medianas de tres filas y bandas x inclusivas. C4: nivel izquierdo + salto ×
 - **D5:** el déficit no se limita al borrón: x1260 y267/275/283 da 206/211/217 frente a 171/184/187. Excluido por ahora: aclarar todo el tramo repetiría el error de tratar una diferencia amplia como una mancha aislada. Separar el campo suave de piel del residuo local, sin mover D.
 
 Y′ a σ1,2, mediana de tres columnas contiguas; se comprobaron también σ0,85 y σ1,65 y los recortes del original registrado y 992 a igual escala. A1, B4 y D4 se suman a A3 y C4: cinco candidatos, sin repintar. 992 retenida, 1012 sigue siendo el último cotejo, máster intacto, archivo 5/100.
+
+## 18 dic., 00:30 Madrid · Cuatro transiciones más en 992
+
+- **A5 (corrección):** recuperar el hueco justo antes del canto, no oscurecer el canto. En x1066, y394/400: original 94/184, 992 166/159; x1070 confirma ambos signos. Ajustar el hueco y su transición sin tocar y403, donde ambas lecturas vuelven a acercarse.
+- **B1 (corrección):** suavizar la salida hacia la piel en x1116–1120. En x1120, y311→314: 117→133 frente a 121→168. Conservar el arranque en y311 y verificar y320 (207/215); no bajar toda la zona.
+- **C2 (corrección):** recuperar el giro de la cara justo debajo de la doblez. El mínimo del original baja de y232 en x1210 a y235 en x1214; en esos puntos da 117/97 frente a 149/162. Delimitar esa diagonal y mantener el flanco alto en x1210 y229; no pintar un bolsillo horizontal.
+- **C3 (corrección):** recuperar el relieve al salir del cruce. En y237, x1239/1245/1254: 161/94/138 frente a 136/131/138. Reconstruir el giro claro→oscuro sin ampliar la correa y mantener x1254 como control hacia el retorno.
+- **A4:** excluida por ahora. La línea oscura de 992 no tiene una transición homóloga estable: y363 da −25 Y′ respecto al original en x1113 y +34 en x1117, pero en y369 da +1 y +56. Separar borde y plano receptor antes de suavizar la línea.
+
+Y′ a σ1,2, mediana de tres columnas para A5/B1/C2 y de tres filas para C3/A4, con control de signo a σ0,85/1,65 y cotejo visual. Nueve cambios candidatos en total, ninguno ejecutado. Revisar el mapa completo y añadir el décimo solo con evidencia independiente. 992 retenida, último cotejo 1012, máster intacto, archivo 5/100.
