@@ -1,0 +1,57 @@
+image,kind,zone,coordinates,p10,p50,p90
+original,sample,A2_cloth,x1035:1048 y230:238,211.0,223.0,232.0
+original,sample,A2_skin_control,x1080:1100 y250:265,191.5,212.0,222.0
+original,sample,A2_leather,x1072:1082 y284:294,129.0,145.0,166.0
+original,sample,A2_old_mixed,x1042:1063 y260:271,145.0,161.0,181.0
+original,sample,A3_skin,x1050:1055 y341:353,208.0,217.0,223.0
+original,sample,A3_trough,x1064:1066 y341:353,100.4,127.0,155.0
+original,sample,A3_leather,x1072:1077 y341:353,127.7,151.5,172.3
+original,sample,B1_face,x1122:1131 y301:305,153.9,166.5,178.1
+original,sample,B1_shadow,x1124:1130 y312:315,101.2,115.5,132.0
+original,sample,C3_front,x1232:1234 y256:263,129.0,149.5,161.7
+original,sample,C3_right_shade,x1237:1238 y256:263,104.5,130.5,135.5
+original,sample,C3_skin_control,x1242:1245 y245:251,133.1,140.5,152.6
+999,sample,A2_cloth,x1035:1048 y230:238,174.0,184.0,195.0
+999,sample,A2_skin_control,x1080:1100 y250:265,215.0,223.0,230.0
+999,sample,A2_leather,x1072:1082 y284:294,139.0,154.0,174.0
+999,sample,A2_old_mixed,x1042:1063 y260:271,154.0,171.0,225.0
+999,sample,A3_skin,x1050:1055 y341:353,151.7,161.0,169.0
+999,sample,A3_trough,x1064:1066 y341:353,114.6,128.0,136.8
+999,sample,A3_leather,x1072:1077 y341:353,121.0,136.0,154.3
+999,sample,B1_face,x1122:1131 y301:305,129.9,136.5,148.1
+999,sample,B1_shadow,x1124:1130 y312:315,107.4,112.0,124.1
+999,sample,C3_front,x1232:1234 y256:263,145.8,162.5,170.4
+999,sample,C3_right_shade,x1237:1238 y256:263,93.5,105.5,147.0
+999,sample,C3_skin_control,x1242:1245 y245:251,169.4,187.0,192.3
+1006,sample,A2_cloth,x1035:1048 y230:238,174.0,184.0,195.0
+1006,sample,A2_skin_control,x1080:1100 y250:265,214.5,223.0,230.0
+1006,sample,A2_leather,x1072:1082 y284:294,139.0,154.0,174.0
+1006,sample,A2_old_mixed,x1042:1063 y260:271,154.6,168.5,180.0
+1006,sample,A3_skin,x1050:1055 y341:353,151.7,161.0,169.0
+1006,sample,A3_trough,x1064:1066 y341:353,125.8,129.0,141.0
+1006,sample,A3_leather,x1072:1077 y341:353,121.0,136.0,154.3
+1006,sample,B1_face,x1122:1131 y301:305,131.0,136.5,148.1
+1006,sample,B1_shadow,x1124:1130 y312:315,108.0,113.0,124.1
+1006,sample,C3_front,x1232:1234 y256:263,144.6,156.5,162.7
+1006,sample,C3_right_shade,x1237:1238 y256:263,99.0,133.5,147.0
+1006,sample,C3_skin_control,x1242:1245 y245:251,169.4,187.0,192.3
+1006,donor estimate,A2_outside,x1045 y246,,183.43,
+1006,donor estimate,A2_outside,x1050 y247,,181.09,
+1006,donor estimate,A2_outside,x1055 y247,,183.18,
+1006,donor estimate,A2_outside,x1060 y247,,191.01,
+1006,donor estimate,A2_leather,x1045 y246,,174.6,
+1006,donor estimate,A2_leather,x1050 y247,,171.19,
+1006,donor estimate,A2_leather,x1055 y247,,177.26,
+1006,donor estimate,A2_leather,x1060 y247,,186.6,
+1006,donor estimate,C3_left,x1231 y243,,116.77,
+1006,donor estimate,C3_left,x1232 y245,,128.0,
+1006,donor estimate,C3_left,x1233 y247,,138.6,
+1006,donor estimate,C3_left,x1233 y250,,151.1,
+1006,donor estimate,C3_front,x1231 y243,,146.7,
+1006,donor estimate,C3_front,x1232 y245,,152.17,
+1006,donor estimate,C3_front,x1233 y247,,155.93,
+1006,donor estimate,C3_front,x1233 y250,,158.64,
+1006,donor estimate,C3_right,x1231 y243,,149.0,
+1006,donor estimate,C3_right,x1232 y245,,147.6,
+1006,donor estimate,C3_right,x1233 y247,,147.1,
+1006,donor estimate,C3_right,x1233 y250,,146.78,

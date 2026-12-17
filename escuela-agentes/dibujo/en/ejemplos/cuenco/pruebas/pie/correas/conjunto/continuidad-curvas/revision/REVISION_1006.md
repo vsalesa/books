@@ -20,3 +20,18 @@
 - (corrección) **D4:** x1264/x1269 move to y329/y329 (reference y328/y329), but value changes are weak and the seat does not separate from the rim. Partial.
 
 **Do not adopt.** Separating geometry and material fixed some positions, but donor identity cannot be inferred only from distance to the old edge: A2 mixed skin and background, and C3 averaged two cords. Next hypothesis: rebuild only from verified material regions (not copied reference pigment), testing layer ownership and contrast before joining them. Keep C4 as evidence rather than redoing its outline. No master or weave changes.
+
+<a id="donantes-a2-a3-b1-c3"></a>
+
+### Separated material samples · Dec 17, 04:30 Madrid
+
+1006's seed samples were audited against registered reference and 999 windows. These are relative contrast checks; we neither copy values nor identify materials by tone alone.
+
+- (corrección) **A2:** separate background, skin and leather before filling the arc. At x1050/y247 the 1006 donor estimates are 181.1 outside and 171.2 inside; at x1060/y247 the gap falls to 4.4. The old seed window x1042–1063/y260–271 includes values up to 225 (p90), close to skin (median 223). The continuous A leather at x1072–1082/y284–294 has median 154. Use that face as a separate sample and cloth x1035–1048/y230–238 as an outer control; lock the skin x1080–1100/y250–265. Do not extend the sampling radius across mixed surfaces again.
+- (corrección) **A3:** keep the improved boundary at y343–351, but separate the trough from the leather face beyond it. The 1006 trough at x1064–1066/y341–353 rises to p10 125.8 (999: 114.6; reference: 100.4), though the farther leather face holds. Scope the trough below the edge, with independent skin x1050–1055 and leather x1072–1077 donors. Do not reopen skin or redo the already improved position; check y355 without widening the dark area.
+- (corrección) **B1:** keep the aligned path but restore occlusion shadow as a separate plane from the upper face. In windows x1122–1131/y301–305 and x1124–1130/y312–315, 1006 medians are 136.5 and 113.0 (gap 23.5); reference medians are 166.5 and 115.5 (gap 51.0). Most of the gap is missing on the upper face. Separate leather, shadow and skin samples; protect the lower boundary rather than adding a line or moving the crossing.
+- (corrección) **C3:** separate the lit front cord from the dark return. At x1233/y247 the 1006 layers are estimated at 155.9 and 147.1, a gap of only 8.8. In 999, material controls give median 162.5 for the front at x1232–1234/y256–263, 105.5 for right shade at x1237–1238/y256–263, and 187 for skin at x1242–1245/y245–251. Do not average those three faces. Extend the front backward from the untouched distal span without moving the right cord; check rise and fall at y247/250/253.
+
+Keep the 1006 C4 outline as evidence only; do not count another correction until a distinct adjustment is justified. No rubric change.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/donantes_1006.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/donantes_1006.py)

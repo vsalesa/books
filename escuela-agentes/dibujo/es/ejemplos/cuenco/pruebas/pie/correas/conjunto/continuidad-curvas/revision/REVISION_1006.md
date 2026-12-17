@@ -20,3 +20,18 @@
 - (corrección) **D4:** en x1264/x1269 pasa a y329/y329 (referencia y328/y329), pero los cambios de valor son débiles y el apoyo no se separa bien del canto. Parcial.
 
 **No adoptar.** Resolver geometría y material por separado mejoró algunas posiciones, pero el donante de un lado no puede elegirse sólo por su distancia al borde previo: en A2 se remezclaron fondo y piel; en C3 se promediaron los dos cordones. Próxima hipótesis: reconstruir sólo con regiones de material verificadas contra el original (sin calcar pigmento), comprobar su pureza y el contraste de esa cara antes de unirla a otras. Conservar C4 como evidencia, no repetir su silueta. No tocar el máster ni añadir trama.
+
+<a id="donantes-a2-a3-b1-c3"></a>
+
+### Muestras de material separadas · 17 dic., 04:30 Madrid
+
+Se auditaron las muestras de la 1006 frente a ventanas registradas en el original y en 999. Se comparan contrastes relativos, no se copian valores ni se identifican materiales sólo por el tono.
+
+- (corrección) **A2:** separar fondo, piel y cuero antes de rellenar el arco. Los donantes de 1006 en x1050/y247 estiman 181,1 fuera y 171,2 dentro; en x1060/y247 la diferencia se reduce a 4,4. La zona de semillas candidata x1042–1063/y260–271 incluye valores hasta 225 (p90) parecidos a la piel (mediana 223); la cara continua de A en x1072–1082/y284–294 tiene mediana 154. Usar esa cara como muestra separada, el paño x1035–1048/y230–238 como control exterior, y bloquear la piel x1080–1100/y250–265. No ampliar de nuevo el radio de muestreo sobre superficies mezcladas.
+- (corrección) **A3:** mantener la alineación lograda en y343–351, pero separar el surco del plano de cuero que le sigue. El surco de 1006 en x1064–1066/y341–353 sube a p10 125,8 (999: 114,6; original: 100,4), aun cuando la cara de cuero más lejos se conserva. Acotar el surco bajo el borde, tomar la piel de x1050–1055 y la cara de cuero de x1072–1077 como donantes separados, y no reabrir la piel ni rehacer la posición ya acercada. Comprobar y355 sin ensanchar el oscuro.
+- (corrección) **B1:** mantener los puntos alineados del recorrido, pero devolver una sombra de oclusión diferenciada del plano alto. En ventanas x1122–1131/y301–305 y x1124–1130/y312–315 las medianas de 1006 son 136,5 y 113,0 (separación 23,5); las de la referencia son 166,5 y 115,5 (separación 51,0). La diferencia falla sobre todo en la cara alta. Separar las muestras de cuero, sombra y piel, proteger el límite inferior; no dibujar otra línea ni mover el cruce.
+- (corrección) **C3:** separar el frente iluminado del cordón de la vuelta oscura. En x1233/y247 las capas estimadas de 1006 son 155,9 y 147,1; sólo 8,8 de diferencia. Como controles de material, en 999 el frente x1232–1234/y256–263 da mediana 162,5, la sombra derecha x1237–1238/y256–263 da 105,5 y la piel x1242–1245/y245–251 da 187. No promediar estas tres caras. Usar el último tramo no tocado para extender hacia atrás el frente, sin mover el cordón derecho; cotejar la subida y la caída a y247/250/253.
+
+C4 conserva su traza de 1006 sólo como evidencia. No se cuenta como otra corrección hasta que se justifique un ajuste distinto. Sin cambios en la rúbrica.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/donantes_1006.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/donantes_1006.py)
