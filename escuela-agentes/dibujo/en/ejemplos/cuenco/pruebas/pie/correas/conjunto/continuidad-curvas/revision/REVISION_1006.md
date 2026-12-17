@@ -35,3 +35,37 @@
 Keep the 1006 C4 outline as evidence only; do not count another correction until a distinct adjustment is justified. No rubric change.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/donantes_1006.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/donantes_1006.py)
+
+<a id="seis-transiciones-de-material"></a>
+
+### Six material transitions · Dec 17, 05:00 Madrid
+
+- **A4:** at y367, leather-to-seat step is +1.79…+18.77 in the reference versus +77.60…+94.95 in 1006. The rim persists. Replace the artificial trough with a turn of the leather face (sample x1107–1110/y351–365), while protecting the receiver x1120–1124 and the seat from y374. Do not shift the contour axis. L5c (0.59 nominal).
+- **A5:** at x1069, y392 to y398, 1006 restores the sign (+30.74…+41.75 versus +71.50…+81.45), but rounds the tab and flattens grain in the fill. Preserve the footbed from y398 and rebuild only the tab shadow from the root; retain the improved contact location. P5a (0.40 nominal).
+- **B4:** at x1206, 1006's rise is closer to reference (+44.30…+58.51 versus +51.99…+71.84). At x1213 it disappears (−0.19…+6.87 versus +59.35…+81.90). Keep x1206 as a landmark and rebuild the x1208–1215 exit with leather above and an independent footbed sample below. Do not extend the strap or move the rim. P5a (0.40 nominal).
+- **C2:** at x1210 the y229–233 lip falls −46.59…−30.52 in the reference, while 1006 brightens +21.19…+33.84. Do not drag skin below the line; build the dark edge from leather and leave a distinct recovery onto the receiving surface. Protect y≥237 and knot C3. L5c (0.59 nominal).
+- **C4:** keep the 1006 silhouette; this is a material change only. At y215, step x1274→1280 is +127.45…+137.72 versus +71.35…+80.81. At y225 the intervals already overlap partly. Lift the inner flank at y213–221 without moving the external curve; keep y225 as a control and do not graft the silhouette again. L5c (0.59 nominal).
+- **D4:** at x1264, y325 to y331, 1006 rises only +6.02…+8.20 versus +54.59…+70.12. The gap persists at x1269. Separate entry shadow and visible seat while protecting the lower rim; also test x1259 and x1274 so the repair does not turn into a local mark. P5a (0.40 nominal).
+
+Registered reference and study; fixed pairs at three scales and ±1 px. These checks cover material transitions, not widths. A2, A3, B1 and C3 from the preceding audit complete a single execution.
+
+- **A1** · Out: cannot separate the lower edge and fold.
+- (corrección) **A2** · Separate cloth, skin and leather to remove the halo.
+- (corrección) **A3** · Restore trough without shifting the useful contour.
+- (corrección) **A4** · Replace the dark rim with the A face's turn.
+- (corrección) **A5** · Preserve the footbed and let the tab end on its own plane.
+- (corrección) **B1** · Separate upper face and occlusion shadow without moving the crossing.
+- **B2** · Out: preserve the verified curve and width.
+- **B3** · Out: do not force separation of rim and shadow.
+- (corrección) **B4** · Build the B termination on its own receiving plane.
+- **C1** · Out: protect the aligned upper edge.
+- (corrección) **C2** · Separate the lip drop from the recovery toward skin.
+- (corrección) **C3** · Separate front cord, dark return and skin.
+- (corrección) **C4** · Reduce inner return contrast without changing its silhouette.
+- **D1** · Out: the tab still switches branches.
+- **D2** · Out: preserve lower arc rather than inferring the upper.
+- **D3** · Out: no new visible face justifies another retouch.
+- (corrección) **D4** · Separate heel contact shadow and receiving platform.
+- **D5** · Out: remaining blur has no other reliable boundary; protect it.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/gradientes_material_1006.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/gradientes_material_1006.py)

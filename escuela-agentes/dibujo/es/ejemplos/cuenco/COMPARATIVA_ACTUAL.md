@@ -1,5 +1,7 @@
 # Comparativa actual del dibujo
 
+**[Seis transiciones de material · 17 dic., 05:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1006.md#seis-transiciones-de-material).** Diez correcciones delimitadas y revisados los 18 puntos. Aún sin ejecutar; 1006 descartada, 992 retenida, máster intacto.
+
 **[Muestras de material separadas · 17 dic., 04:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1006.md#donantes-a2-a3-b1-c3).** Cuatro correcciones preparadas (A2, A3, B1 y C3). Sin dibujo nuevo; 1006 descartada, 992 retenida, máster intacto.
 
 **[17 dic., 04:00 Madrid · Diez contornos por material 1006 · 4 cotejos desde la 1002 mostrada a las 19:45 (53 desde la lámina 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1006.md).** C4 recupera la vuelta continua y A4 suaviza el ribete. A2 deja un halo y C3 pierde el relieve. 1006 descartada; 992 retenida, máster intacto.

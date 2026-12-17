@@ -35,3 +35,37 @@ Se auditaron las muestras de la 1006 frente a ventanas registradas en el origina
 C4 conserva su traza de 1006 sólo como evidencia. No se cuenta como otra corrección hasta que se justifique un ajuste distinto. Sin cambios en la rúbrica.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/donantes_1006.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/donantes_1006.py)
+
+<a id="seis-transiciones-de-material"></a>
+
+### Seis transiciones de material · 17 dic., 05:00 Madrid
+
+- **A4:** en y367 el paso de cuero a receptor es +1,79…+18,77 en el original y +77,60…+94,95 en 1006. El ribete persiste. Reemplazar el surco artificial por la vuelta de la propia cara de cuero (muestra x1107–1110/y351–365), dejando el receptor x1120–1124 y el apoyo y≥374 intactos. No mover el eje del perfil. L5c (0,59 nominal).
+- **A5:** en x1069, de y392 a y398, 1006 recupera el signo (+30,74…+41,75 frente a +71,50…+81,45), pero la pestaña queda redondeada y su relleno aplana el grano. Preservar el suelo a partir de y398 y reconstruir sólo la sombra de la pestaña desde la raíz; conservar el punto de contacto que se acercó al original. P5a (0,40 nominal).
+- **B4:** en x1206 la subida de 1006 se acerca al original (+44,30…+58,51 frente a +51,99…+71,84), pero en x1213 desaparece (−0,19…+6,87 frente a +59,35…+81,90). Mantener como control x1206 y rehacer la salida x1208–1215 con cuero arriba y una muestra independiente de plantilla abajo. No prolongar la correa ni deslizar el canto. P5a (0,40 nominal).
+- **C2:** en x1210 el labio oscuro entre y229–233 cae −46,59…−30,52 en el original; en 1006 aclara +21,19…+33,84. No arrastrar piel debajo de la línea: construir el borde oscuro con cuero, y dejar la recuperación hacia el receptor como plano distinto. Proteger y≥237 y el nudo C3. L5c (0,59 nominal).
+- **C4:** conservar la silueta de 1006; esta corrección es sólo de material. En y215 el salto x1274→1280 es +127,45…+137,72 frente a +71,35…+80,81; en y225 ya se solapan parcialmente. Aclarar el flanco interior en y213–221 respetando la curva exterior, controlar y225 y no repetir el injerto de silueta. L5c (0,59 nominal).
+- **D4:** en x1264, de y325 a y331, 1006 sólo gana +6,02…+8,20 frente a +54,59…+70,12. En x1269 se repite la pérdida. Separar sombra en la entrada y plataforma de apoyo visible, conservando el canto inferior; validar también x1259 y x1274 para no añadir otra mancha local. P5a (0,40 nominal).
+
+Original y estudio registrados; pares anclados en el mismo sitio con tres escalas y ±1 px. Este es un control de transiciones de material y no de anchuras. A2, A3, B1 y C3 de la auditoría anterior completan una sola ejecución.
+
+- **A1** · Fuera: canto bajo y pliegue sin separar.
+- (corrección) **A2** · Separar paño, piel y cuero para quitar el halo.
+- (corrección) **A3** · Recuperar el surco sin desplazar el contorno útil.
+- (corrección) **A4** · Sustituir el ribete oscuro por el giro de la cara de A.
+- (corrección) **A5** · Conservar la plantilla y dar salida a la pestaña en su propio plano.
+- (corrección) **B1** · Separar cara alta y sombra de oclusión, sin mover el cruce.
+- **B2** · Fuera: preservar la curva y anchura comprobadas.
+- **B3** · Fuera: no separar por fuerza canto y sombra.
+- (corrección) **B4** · Reconstruir el final del apoyo de B con un plano receptor propio.
+- **C1** · Fuera: proteger el canto alto ya alineado.
+- (corrección) **C2** · Separar el labio descendente y la recuperación hacia piel.
+- (corrección) **C3** · Separar frente del cordón, vuelta oscura y piel.
+- (corrección) **C4** · Rebajar el contraste interior de la vuelta, sin alterar su silueta.
+- **D1** · Fuera: el cabo aún cambia de rama.
+- **D2** · Fuera: preservar arco inferior; no inferir el superior.
+- **D3** · Fuera: sin cara visible nueva que justifique un retoque.
+- (corrección) **D4** · Separar sombra de contacto y plataforma receptora del talón.
+- **D5** · Fuera: el resto del borrón no define otro límite fiable; protegerlo.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/gradientes_material_1006.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/gradientes_material_1006.py)

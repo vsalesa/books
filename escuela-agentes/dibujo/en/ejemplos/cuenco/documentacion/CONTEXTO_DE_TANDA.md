@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**[Six material transitions · Dec 17, 05:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1006.md#seis-transiciones-de-material).** Ten corrections scoped and all 18 markers reviewed. Not yet rendered; 1006 rejected, 992 retained, master untouched.
+
 **[Separated material samples · Dec 17, 04:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1006.md#donantes-a2-a3-b1-c3).** Four corrections scoped (A2, A3, B1 and C3). No new drawing; 1006 rejected, 992 retained, master untouched.
 
 **[Dec 17, 04:00 Madrid · Ten material boundaries 1006 · 4 comparisons since 1002 shown at 19:45 (53 since plate 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1006.md).** C4 regains a continuous return and A4 softens the rim. A2 leaves a halo and C3 loses relief. 1006 rejected; 992 retained, master untouched.
