@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**[Dec 17, 02:00 Madrid · Ten skin and leather joins 1005 · 3 comparisons since 1002 shown at 19:45 (52 since plate 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1005.md).** One run from 999. B1, C2 and the D5 blur improve in crops, but contrast overshoots at A2 and C4 gains an outer step. 1005 rejected; 992 retained, master untouched.
+
 **[Lower flank of the D5 blur · Dec 17, 01:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1004.md#flanco-inferior-d5).** Ten corrections scoped and all 18 markers reviewed. Not yet rendered; 992 retained, master untouched.
 
 **[C3 and D4 connections · Dec 17, 01:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1004.md#apoyos-c3-y-d4--dec-17-0100-madrid).** Nine of ten corrections prepared. D5 (Achilles blur) remains open. No new drawing; 1004 rejected, 992 retained, master untouched.
