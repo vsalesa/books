@@ -22,3 +22,10 @@ B2, B3 and the D2 arc improve at the probes. A1 develops a halo and C4 a double 
 Do not repeat these transports as patches. Next: identify which planes must be reconstructed together without forcing isolated peaks. No checklist or rubric change. Archive: 4/100 new tests.
 
 [Pie / Foot](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CURVAS_1011_PIE.jpg) · [Crops](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CURVAS_1011_RECORTES.jpg) · [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/zonas_1011.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/lote_curvas_1011.py)
+
+## 20:00 Madrid · Why A1 and C4 fail despite position changes
+
+- **A1:** the position probe improves, but at x1018/1024/1027, y304 sits 20–35 Y′ levels above the reference depending on section and scale. At σ1.2 it reads 225/224/227 versus 196/201/200. The halo is not just a misplaced edge: the light plane spreads too far. Do not shift the profile again. Separate contact shadow and skin using nearby native skin values; check y299, y304 and y308 and the lateral join.
+- **C4:** at y216, 1011 has two rises: x1269 (18.8) and x1277 (13.2 Y′/px at σ1.2). Reference values are 8.0 and 16.9; the 1011 ordering persists across all three scales. At y224 the new branch does not carry through: x1267 versus x1273. Do not layer another edge over the old one. Reconstruct leather coverage and background as a single join, preserve y208 as anchor and check y224 for continuity outside the old mask.
+
+Registered cuts, Y′ and σ0.85/1.2/1.65 as in 1010. No repaint. 1011 not adopted, 992 retained, master unchanged, archive 4/100.

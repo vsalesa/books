@@ -22,3 +22,10 @@ B2, B3 y el arco D2 mejoran en las sondas. A1 crea un halo y C4 un doble borde. 
 No repetir estos transportes como parches. Siguiente: identificar qué caras hay que reconstruir juntas sin forzar máximos aislados. No cambia ninguna casilla ni la rúbrica. Archivo: 4/100 pruebas nuevas.
 
 [Pie / Foot](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CURVAS_1011_PIE.jpg) · [Recortes](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CURVAS_1011_RECORTES.jpg) · [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/zonas_1011.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/lote_curvas_1011.py)
+
+## 20:00 Madrid · Por qué fallan A1 y C4 aunque cambie la posición
+
+- **A1:** la sonda de posición mejora, pero en x1018/1024/1027, y304 queda 20–35 niveles Y′ por encima del original según sección y escala. A σ1,2, son 225/224/227 frente a 196/201/200. El halo no es solo una línea de borde equivocada: el plano claro ocupa demasiado. No desplazar otra vez el perfil. Separar sombra de contacto y piel, reutilizando niveles de piel próximos del propio estudio; comprobar y299, y304 e y308 y el empalme lateral.
+- **C4:** en y216 aparecen dos subidas en 1011: x1269 (18,8) y x1277 (13,2 Y′/px a σ1,2). El original da 8,0 y 16,9, respectivamente, y el orden observado en 1011 se mantiene a las tres escalas. En y224 no llega la rama nueva: x1267 frente a x1273. No sumar otro borde al viejo. Reconstruir la cobertura del cuero y el fondo como una sola unión; preservar y208 como anclaje y usar y224 para comprobar la continuidad fuera de la máscara anterior.
+
+Secciones a escala registrada, Y′ y σ0,85/1,2/1,65 como en 1010. No se retoca ninguna zona. 1011 no adoptada, 992 retenida, máster intacto, archivo 4/100.
