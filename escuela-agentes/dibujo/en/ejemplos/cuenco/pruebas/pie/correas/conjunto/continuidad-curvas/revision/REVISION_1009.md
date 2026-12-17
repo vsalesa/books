@@ -32,3 +32,13 @@ The targeted Y′ probes are checks, not a score or ten repeat tests. No checkli
 - **D4 (corrección):** at x1261–1269 the peaks are inside the window and at most 1 px from the reference. Yet the fall to the receiving plane is only −4 to −11 levels in 1009 versus −30 to −58. Scope a distal receiving face without shifting the rim; retain x1257–1259 as an unchanged control. Clipped peaks at the entrance do not establish a second edge.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/corredores_b4_d4.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_corredores_b4_d4.py)
+
+
+## C3 front-face join and entry to C4
+
+17 dic / Dec 17 · 14:00 Madrid. 16 sections per image, Y′ smoothed at σ=0.8 on the same registration. These are signal paths, not a physical edge pair for width. F1b (curve, nominal 1.10), P3c (occlusion, 0.50), L5c (tonal edge, 0.59); no score increase. 992 retained, 1009 not adopted, master and archive unchanged (2/100).
+
+- **C3 (corrección):** at y234–238 the two peaks are separated by 7/7/6 px in the reference and 9/7/7 px in 1009. The front peak sits inward by 1/2/1 px; the return arrives 3/2/2 px late. Bring both paths together towards the y240 control, where the return aligns at x1239. Do not repeat 1009's local brightening or interpolate through y242 to y244, as the valley at y242 hits a boundary.
+- **C4 (corrección):** the turn changes which half carries most of the rise. Between x1258 and x1260 the reference's second rise grows from +21 to +34 levels, whereas the study jumps from −1 to +39. Improve continuity at that entrance rather than repeating the inner x1264–1266 correction. Keep x1268–1272 excluded as a control and do not touch the exterior rim.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/empalme_c3_c4.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_empalme_c3_c4.py)

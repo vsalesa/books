@@ -32,3 +32,13 @@ Las sondas Y′ son comprobaciones dirigidas, no una nota ni diez repeticiones. 
 - **D4 (corrección):** en x1261–1269 los máximos están dentro de ventana y a no más de 1 px de la referencia. Aun así, la caída hasta el receptor es solo −4 a −11 niveles en 1009 frente a −30 a −58. Acotar una cara receptora en ese tramo distal sin mover el reborde; x1257–1259 sirve de control intacto. Los máximos de entrada recortados no demuestran un segundo borde.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/corredores_b4_d4.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_corredores_b4_d4.py)
+
+
+## Empalme del frente C3 y entrada a C4
+
+17 dic / Dec 17 · 14:00 Madrid. 16 secciones por imagen, Y′ suavizado con σ=0,8 sobre el mismo registro. Son recorridos de señales, no dos bordes para medir anchura. F1b (curva, nominal 1,10), P3c (oclusiones, 0,50), L5c (arista tonal, 0,59); sin subir nota. 992 retenida, 1009 no adoptada, máster y archivo intactos (2/100).
+
+- **C3 (corrección):** en y234–238, la separación entre los dos máximos es de 7/7/6 px en el original y 9/7/7 px en 1009. El máximo frontal va hacia dentro 1/2/1 px; el retorno llega tarde 3/2/2 px. Hacer converger ambos tramos hacia el control y240, donde el retorno coincide en x1239. No repetir el realce del frente de 1009; tampoco interpolar hasta y244 pasando por y242, donde el valle toca el límite.
+- **C4 (corrección):** la vuelta cambia qué mitad concentra el ascenso. En el enlace x1258→1260, el segundo ascenso del original crece de +21 a +34 niveles, mientras la copia salta de −1 a +39. Resolver la continuidad en esa entrada, no repetir la corrección interior de x1264–1266. Mantener el tramo x1268–1272 como control excluido, y no tocar el canto exterior.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/empalme_c3_c4.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_empalme_c3_c4.py)
