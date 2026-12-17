@@ -60,3 +60,44 @@ Vertical A cuts y243–308 and horizontal D cuts x1248–1295, same registration
 Same registration and scales. C4: positive horizontal derivative at x1253–1289. D4: negative vertical derivative at y314–353. No width measurement. No new render; 992 retained, master unchanged, archive 3/100.
 
 **Next batch:** nine candidate zones: A1, B1, B2, B3, C1, C4, D1, D2 and D3. D2 has two opposite-direction segments separated by the retained arc: y260–272 entry and y314–324 return. Count them as two edits only if their masks are disjoint, preserve the anchor and each has a separate check. Verify the D3 transition stays on the leather rather than jumping to the rim before treating it as ready. Review all A1–D5 points; do not render if fewer than ten valid edits remain.
+
+## 19:00 Madrid · Ten-edit preflight (no render)
+
+D3: one-pixel cuts at y314–325, all three scales. At y320–322 the inner reference branch moves x1268–69 → x1266–67; 1010 tracks x1266 → x1263–64 and loses contrast. The other reference branch is 8–10 px farther right; reject it even when stronger at y321 and σ0.85. In 1010 the inner branch is unreliable from y323 at σ1.65: stop at y322. D2b ends at y321 to avoid following the sole peak.
+
+Inclusive upper bounds, not final paint masks. Ten independent domains, zero overlap; D2's y254/y296–310 anchors and D5 are excluded. D2a moves outward and D2b inward, with separate checks and an unchanged common anchor.
+
+| ID | x | y |
+|---|---:|---:|
+| A1 | 1013–1036 | 283–307 |
+| B1 | 1109–1129 | 300–318 |
+| B2 | 1136–1177 | 273–298 |
+| B3 | 1134–1146 | 317–331 |
+| C1 | 1138–1150 | 195–216 |
+| C4 | 1262–1285 | 209–223 |
+| D1 | 1259–1274 | 240–253 |
+| D2a | 1277–1297 | 258–276 |
+| D2b | 1281–1294 | 312–321 |
+| D3 | 1261–1277 | 315–322 |
+
+### A1–D5 map review
+- (corrección) **A1** · Include distal shadow-to-toe ramp, no repeat of the 1010 crop.
+- **A2** · Exclude: occlusions obscure both edges.
+- **A3** · Exclude: no second bright stripe without identifying its plane.
+- **A4** · Exclude: patched edge does not warrant another local blot.
+- **A5** · Exclude: separate the lip and rim before adjusting the recovered ridge.
+- (corrección) **B1** · Include attached shadow, fixed exit.
+- (corrección) **B2** · Include softer slope, fixed edge.
+- (corrección) **B3** · Include departure from x1132 while the homogeneous lip can be traced.
+- **B4** · Exclude: local falloff does not verify support or justify shortening.
+- (corrección) **C1** · Include lower-lip junction; preserve x1152 onward.
+- **C2** · Exclude: another patch will not solve the dark pocket.
+- **C3** · Exclude: two local tracks cannot reconstruct the whole knot.
+- (corrección) **C4** · Include exterior turn, not its inner approach.
+- (corrección) **D1** · Include loose-end and leather separation inside the edge.
+- (corrección) **D2** · Include opposing entry and return changes with separate domains and controls.
+- (corrección) **D3** · Include inner branch through y322, not its outer neighbor.
+- **D4** · Exclude: sole rim is not the leather support.
+- **D5** · Exclude: preserve skin and contact while repairing the outer arc.
+
+At render: combine all ten fields once, no pixels copied from the reference; check actual masks, anchors, each zone and whole foot before adoption. No new test yet; 992 retained, master unchanged, archive 3/100.

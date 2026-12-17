@@ -60,3 +60,44 @@ Cortes verticales en A, y243–308; horizontales en D, x1248–1295, con el mism
 Mismo registro y escalas. C4: derivada horizontal positiva, x1253–1289. D4: vertical negativa, y314–353. No hay medición de anchura. Sin nueva salida; 992 retenida, máster intacto, archivo 3/100.
 
 **Para la siguiente tanda:** nueve zonas candidatas: A1, B1, B2, B3, C1, C4, D1, D2 y D3. D2 tiene dos tramos de signo contrario, separados por el arco que se conserva: entrada y260–272 y retorno y314–324. Contarlos como dos cambios solo si las máscaras son disjuntas, preservan el anclaje y cada tramo tiene su propia comprobación. Verificar que la transición D3 sigue el cuero y no salta al canto antes de darla por lista. Revisar A1–D5 completos; no generar si quedan menos de diez cambios válidos.
+
+## 19:00 Madrid · Prevuelo de diez cambios (sin salida)
+
+D3: cortes cada píxel, y314–325, a las tres escalas. En y320–322, la rama interior del original avanza x1268–69 → x1266–67; en 1010, x1266 → x1263–64 y pierde contraste. La otra rama en el original está 8–10 px más a la derecha; no usarla aunque sea más fuerte en y321 a σ0,85. En 1010 la rama interior deja de ser fiable desde y323 a σ1,65: cortar en y322. D2b termina en y321 para no perseguir el pico de la suela.
+
+Ventanas máximas inclusivas, no máscaras definitivas. Diez dominios independientes: cero píxeles de solape; el arco de D2 y254/y296–310 y D5 quedan fuera. D2a empuja hacia fuera, D2b hacia dentro; se verifican por separado y mantienen el anclaje común sin modificarlo.
+
+| ID | x | y |
+|---|---:|---:|
+| A1 | 1013–1036 | 283–307 |
+| B1 | 1109–1129 | 300–318 |
+| B2 | 1136–1177 | 273–298 |
+| B3 | 1134–1146 | 317–331 |
+| C1 | 1138–1150 | 195–216 |
+| C4 | 1262–1285 | 209–223 |
+| D1 | 1259–1274 | 240–253 |
+| D2a | 1277–1297 | 258–276 |
+| D2b | 1281–1294 | 312–321 |
+| D3 | 1261–1277 | 315–322 |
+
+### Revisión del mapa A1–D5
+- (corrección) **A1** · Sí: rampa distal de sombra a dedos; no repetir el recorte de 1010.
+- **A2** · No: oclusiones impiden localizar ambos bordes.
+- **A3** · No: no añadir otra veta; falta confirmar la cara que la recibe.
+- **A4** · No: la transición parcheada no autoriza otra mancha local.
+- **A5** · No: cresta recuperada parcialmente; desvincular primero labio y reborde.
+- (corrección) **B1** · Sí: sombra unida al labio con salida fija.
+- (corrección) **B2** · Sí: bajar el exceso de pendiente sin desplazar el borde.
+- (corrección) **B3** · Sí: salida desde x1132, solo donde sigue el labio homólogo.
+- **B4** · No: caída puntual no confirma el apoyo ni permite acortar B.
+- (corrección) **C1** · Sí: unir labio inferior a tramo conservado desde x1152.
+- **C2** · No: la bolsa oscura no se corrige con otro parche.
+- **C3** · No: dos trayectorias locales no reconstruyen el nudo completo.
+- (corrección) **C4** · Sí: cerrar la curva exterior, no retocar la entrada interior.
+- (corrección) **D1** · Sí: separar cabo y cuero por el interior.
+- (corrección) **D2** · Sí: entrada y retorno opuestos, con controles y dominios separados.
+- (corrección) **D3** · Sí: devolver continuidad a la rama interna hasta y322, no a la exterior.
+- **D4** · No: el canto de suela no homologa el apoyo del cuero.
+- **D5** · No: preservar piel y contacto mientras se recompone el arco exterior.
+
+Al ejecutar: una sola composición de los diez campos, sin píxeles copiados del original; comprobar máscaras reales, anclajes, cada zona y pie completo antes de adoptar. Todavía sin nueva prueba; 992 retenida, máster intacto, archivo 3/100.
