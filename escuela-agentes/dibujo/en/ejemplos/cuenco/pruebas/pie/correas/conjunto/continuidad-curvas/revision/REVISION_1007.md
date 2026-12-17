@@ -20,3 +20,23 @@
 - (corrección) **D4:** at x1264 the rise onto the seat reaches +29.26 (reference +62.79); the seat still looks too smooth. Partial.
 
 **Do not adopt the plate.** The dominant failure remains A2; its edge cannot read as a separate cutout against the arc over the instep. Next, check registration and anchors across the full A shape separately from its shadows before repainting. Do not repeat the same fill. Keep B1/B4/C3/C4 as partial evidence. Scores and master are unchanged.
+
+## Full A registration
+
+**17 dic. / Dec 17 · 06:00 Madrid.**
+
+The pasted-looking A2 crest might reflect global registration or incorrectly assigned shapes. To distinguish these, I compared 999 and 1007 with the registered reference without moving any image. Ten 21×21 px windows: four controls outside A, a held-out toe pad, and five regions spanning A from the toes to the seat. I compared band-pass tonal patterns with normalized correlation and integer shifts of ±10 px. A probe was accepted only with correlation ≥0.55, margin ≥0.10 over the best peak at least 4 px away, and no contact with the search limit.
+
+- **Registration:** 0/4 external controls accepted in either study. The held-out toe pad reaches 0.813 but has a margin of just 0.017. No evidence supports shifting A (nor does this prove the existing registration is exact).
+- **A2:** the crest peaks at 0.361 in 999 and 0.367 in 1007, both at the search limit. The new lobe does not identify an edge; do not use it as an anchor.
+- **A3 and seat:** A3's fixed local score rises from 0.092 to 0.663, but the free maximum is ambiguous. Only the seat passes in both studies, with different shifts (−7, −6 and +3, −2 px). Its window includes the sole, so those shifts are not leather displacement.
+
+Next: trace visible skin–leather and cloth–background contacts as separate guides. Confirm edges by continuity with the neighboring section rather than an isolated tonal peak. A2, A3 and A5 remain open; no changes supported by this measurement and no new drawing. 1007 rejected, 992 retained, master untouched. No weights or scores change.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/registro_a_1007.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/registrar_a_1007.py)
+
+Reproduce from any directory with Python, Pillow, NumPy and SciPy:
+
+```sh
+python registrar_a_1007.py C08_CUENCO_PRUEBA_V1.png SELECCION_999_ESTUDIO.png DONANTES_1007_ESTUDIO.png > registro_a_1007.csv
+```

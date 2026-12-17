@@ -20,3 +20,23 @@
 - (corrección) **D4:** en x1264 el paso hacia la plataforma sube a +29,26 (referencia +62,79); el apoyo aún se ve demasiado liso. Parcial.
 
 **No adoptar la lámina.** El problema dominante sigue siendo A2: su borde no puede leerse como un recorte independiente del arco que baja sobre el empeine. El siguiente paso es comprobar el registro y las anclas de toda A por separado de sus sombras antes de repintar. No repetir el relleno de la misma loma. Conservar evidencia parcial de B1/B4/C3/C4. Las notas y el máster no cambian.
+
+## Registro de A completa
+
+**17 dic. / Dec 17 · 06:00 Madrid.**
+
+El arco pegado de A2 podría ser un problema de registro global o de pertenencia de las formas. Para distinguirlos, cotejé la 999 y la 1007 con el original registrado sin mover ninguna imagen. Diez ventanas de 21×21 px: cuatro controles fuera de A, la yema del dedo reservada sin ajustar, y cinco zonas de A que abarcan el recorrido desde los dedos hasta el asiento. Comparé el patrón tonal tras quitar la iluminación lenta, con correlación normalizada y traslaciones enteras de ±10 px. Sonda aceptada solo con correlación ≥0,55, margen ≥0,10 frente al mejor pico separado al menos 4 px, y sin tocar el borde de búsqueda.
+
+- **Registro:** 0/4 controles externos aceptados en ambos estudios. La yema reservada llega a 0,813, pero su margen es solo 0,017. No hay evidencia para trasladar A (ni prueba de que el registro existente sea exacto).
+- **A2:** el mejor cotejo de la cresta es 0,361 en 999 y 0,367 en 1007, ambos en el límite de búsqueda. El nuevo lóbulo no identifica el borde; no usarlo como ancla.
+- **A3 y asiento:** el cotejo local fijo de A3 sube de 0,092 a 0,663, pero el máximo libre es ambiguo. Solo el asiento supera el filtro en ambos estudios, con soluciones distintas (−7, −6 y +3, −2 px). La ventana incluye la suela: no equivale a un desplazamiento del cuero.
+
+Siguiente: trazar como guías distintas los contactos visibles piel–cuero y paño–fondo. Confirmar los bordes por su continuidad con la sección vecina, no por el pico tonal aislado. A2, A3 y A5 quedan abiertos, 0 cambios autorizados por esta medición y sin nuevo dibujo. 1007 descartada, 992 retenida, máster intacto. La prueba no altera pesos ni notas.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/registro_a_1007.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/registrar_a_1007.py)
+
+Reproducción desde cualquier directorio, con Python, Pillow, NumPy y SciPy:
+
+```sh
+python registrar_a_1007.py C08_CUENCO_PRUEBA_V1.png SELECCION_999_ESTUDIO.png DONANTES_1007_ESTUDIO.png > registro_a_1007.csv
+```
