@@ -22,3 +22,13 @@ Mejoran las diez sondas elegidas, pero el pie entero aún no recupera los apoyos
 Las sondas Y′ son comprobaciones dirigidas, no una nota ni diez repeticiones. No se cierran casillas. Prioridad: inspeccionar los empalmes completos por caras; no repetir los mismos ajustes de contraste. Archivo: 2/100 pruebas nuevas.
 
 [Pie / Foot](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1009_PIE.jpg) · [Recortes / Crops](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1009_RECORTES.jpg) · [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/cotejo_1009.csv) · [Máscaras / Masks](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/zonas_1009.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/lote_planos_1009.py) · [Medición / Probes](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_cotejo_1009.py)
+
+
+## Continuidad de los apoyos B4 y D4
+
+17 dic / Dec 17 · 13:30 Madrid. 34 estaciones sobre el registro vigente, Y′ suavizado con σ=1,1 px. El CSV conserva extremos pegados al límite para descartarlos, no los trata como contorno físico. P5a (apoyo, peso nominal 0,40) y L5c (arista tonal, 0,59); sin subir nota. Dos candidatas nuevas, sin repintar ni tocar el máster. 992 retenida, 1009 no adoptada, archivo 2/100.
+
+- **B4 (corrección):** en x1206 y x1208 el máximo sigue en y352 como en el original; no debe moverse ni subir otra vez. Lo que no acompaña es la caída hacia el receptor: −20/−18 niveles en 1009 frente a −39/−44. Separar el plano receptor en esas estaciones. En x1210–1218 las ventanas de la copia tocan un límite, así que no hay ancla homologable para extender la corrección ni acortar la diagonal.
+- **D4 (corrección):** en x1261–1269 los máximos están dentro de ventana y a no más de 1 px de la referencia. Aun así, la caída hasta el receptor es solo −4 a −11 niveles en 1009 frente a −30 a −58. Acotar una cara receptora en ese tramo distal sin mover el reborde; x1257–1259 sirve de control intacto. Los máximos de entrada recortados no demuestran un segundo borde.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/corredores_b4_d4.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_corredores_b4_d4.py)
