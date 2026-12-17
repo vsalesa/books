@@ -6,6 +6,8 @@
 
 [![1008](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1008_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1008_PIE.jpg) · [Crops](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1008_RECORTES.jpg)
 
+**[Separate planes in C3 and B4 · 10:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1008.md#separate-planes-in-c3-and-b4).** C3's crossing face loses prominence and B4 loses contrast against its support. Two corrections scoped; no new drawing.
+
 **[Dec 17, 05:30 Madrid · Ten separated-material corrections 1007 · 5 comparisons since 1002 shown at 19:45 (54 since plate 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1007.md).** B1, B4 and C3 recover contrast in crops; C4 holds its curve. A2 still looks pasted on, so the study is not adopted. 992 retained, master untouched.
 
 **[C3 crest and inner C4 turn · 09:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1007.md#c3-crest-and-inner-c4-turn).** Ten bounded corrections and all 18 points reviewed. No new drawing; check the masks together next.

@@ -26,3 +26,13 @@ python lote_curvas_1008.py C08_CUENCO_PRUEBA_V1.png SELECCION_999_ESTUDIO.png ou
 python lote_curvas_1008.py C08_CUENCO_PRUEBA_V1.png SELECCION_999_ESTUDIO.png out
 python recorrido_a1_1007.py C08_CUENCO_PRUEBA_V1.png SELECCION_999_ESTUDIO.png out/PLANOS_1008_ESTUDIO.png | sed 's/^1007,/1008,/' > out/a1_1008.csv
 ```
+
+
+## Separate planes in C3 and B4
+
+17 dic / Dec 17 · 10:30 Madrid. Y′ smoothed at σ=0.8 px on the same registration. These are tonal peaks and control samples, not physical borders or widths. 992 retained, 1008 rejected, master untouched. Two candidates out of at least ten; archive remains at 1/100.
+
+- **C3 (corrección):** at y232–236, the first light peak sits 2–3 px too far right and rises only 12–16 levels above the valley, versus 46–77 in the reference. The second peak already exceeds reference contrast in two of those three rows; darkening the entire valley would also add contrast to the plane that does not need it. Rebuild the front face as a continuous independent shape, preserving the return from y238; do not shift the whole knot or touch the hanging cord.
+- **B4 (corrección):** at x1190–1205, the band's peak stands 19–34 levels above the lower plane at y363–365 in 1008, versus 41–64 in the reference. At x1205 both peaks already align at y352: separate the planes there without moving the peak. The sign reverses at x1210–1215; do not extend the intervention without confirming that the lower sample still belongs to the same material.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/planos_c3_b4.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_planos_c3_b4.py)

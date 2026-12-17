@@ -2,6 +2,8 @@
 
 **[Dec 17, 10:00 Madrid · Ten bounded planes 1008 · 6 comparisons since 1002 was shown at 19:45 (55 since plate 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1008.md).** A1 regains position but loses contrast; C3 is flat and A5 too dark. 1008 rejected. 992 retained, master untouched.
 
+**[Separate planes in C3 and B4 · 10:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1008.md#separate-planes-in-c3-and-b4).** C3's crossing face loses prominence and B4 loses contrast against its support. Two corrections scoped; no new drawing.
+
 **[C3 crest and inner C4 turn · 09:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1007.md#c3-crest-and-inner-c4-turn).** Ten bounded corrections and all 18 points reviewed. No new drawing; check the masks together next.
 
 **[A4 rim and A5 seat · 09:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1007.md#a4-rim-and-a5-seat).** Soften A4 only at its endpoint and separate A5’s seat from the sole without touching the sole. Eight in preparation.

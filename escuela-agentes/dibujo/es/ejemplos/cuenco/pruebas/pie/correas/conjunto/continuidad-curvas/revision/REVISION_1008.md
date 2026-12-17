@@ -26,3 +26,13 @@ python lote_curvas_1008.py C08_CUENCO_PRUEBA_V1.png SELECCION_999_ESTUDIO.png ou
 python lote_curvas_1008.py C08_CUENCO_PRUEBA_V1.png SELECCION_999_ESTUDIO.png out
 python recorrido_a1_1007.py C08_CUENCO_PRUEBA_V1.png SELECCION_999_ESTUDIO.png out/PLANOS_1008_ESTUDIO.png | sed 's/^1007,/1008,/' > out/a1_1008.csv
 ```
+
+
+## Separación de planos C3 y B4
+
+17 dic / Dec 17 · 10:30 Madrid. Y′ con suavizado σ=0,8 px sobre el mismo registro. Son máximos tonales y muestras de control, no bordes físicos ni anchuras. 992 retenida, 1008 descartada y máster intacto. Dos candidatas de al menos diez; el archivo sigue en 1/100.
+
+- **C3 (corrección):** en y232–236, el primer máximo claro está 2–3 px a la derecha y sube solo 12–16 niveles desde el valle, frente a 46–77 en el original. El segundo máximo ya supera el contraste original en dos de esas tres filas; oscurecer todo el valle añadiría contraste también al plano que no lo necesita. Reconstruir la cara delantera como forma continua e independiente, conservando el retorno desde y238; no trasladar todo el nudo ni tocar el cordón que cuelga.
+- **B4 (corrección):** en x1190–1205, el máximo de la franja se separa del plano bajo y363–365 por 19–34 niveles en 1008, frente a 41–64 en el original. En x1205 el máximo ya coincide en y352: ahí trabajar la separación de planos sin desplazarlo. En x1210–1215 cambia el signo; no prolongar la intervención sin confirmar que la muestra inferior sigue en el mismo material.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/planos_c3_b4.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_planos_c3_b4.py)
