@@ -91,3 +91,32 @@ Original registrado, controles 999/1004, recortes limpios y cotejo al 50 %. Sond
 Nueve cambios preparados: A2, A3, A5, B1, B4, C2, C3, C4 y D4. Sin repintar. Falta un cambio independiente antes de ejecutar la tanda; 1004 no se adopta, 992 retenida, máster intacto.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/receptores_c3_d4_1004.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/receptores_c3_d4_1004.py)
+
+<a id="flanco-inferior-d5"></a>
+
+### Flanco inferior del borrón D5 · 17 dic., 01:30 Madrid
+
+En x1255→1260/y272–274, los nueve cortes crudos del original suben (+6 a +22); 1004 sube sólo en uno (−6 a +3). A tres escalas, original 27/27 subidas (+6,26 a +16,66), 1004 0/27 (−6,49 a −1,77). Los píxeles de 999/1004 son idénticos en x1252–1272/y272–277 (la huella D5 de 1004 acaba en y271). La caída fuerte sigue a la derecha: delimitar el flanco receptor de piel x1255–1263/y272–276 entre el empalme superior y la piel inferior. Mantener intactos el núcleo x≥1267 y el tramo superior y≤271. L5c (0,59 nominal). No repetir el aclarado de 1004.
+
+- **A1** · Fuera: arco bajo y pliegue sin separar.
+- (corrección) **A2** · Unir la cresta alta a su raíz.
+- (corrección) **A3** · Quitar el doble labio con una transición piel–cuero.
+- **A4** · Fuera: sin ancla común entre giro y apoyo.
+- (corrección) **A5** · Conectar la pestaña con el cuero superior.
+- (corrección) **B1** · Completar la entrada visible sin mover A.
+- **B2** · Fuera: mantener ancho y curva medidos.
+- **B3** · Fuera: canto y sombra aún ambiguos.
+- (corrección) **B4** · Unir la salida con la plantilla, sin acortar.
+- **C1** · Fuera: conservar el borde alto alineado.
+- (corrección) **C2** · Conectar el inicio del labio, no extenderlo sobre piel.
+- (corrección) **C3** · Conectar el nudo frontal con el cordón.
+- (corrección) **C4** · Quitar la junta interior conservando el contorno exterior.
+- **D1** · Fuera: el cabo aún cambia de rama en el cotejo.
+- **D2** · Fuera: preservar el arco inferior sin inferir el superior.
+- **D3** · Fuera: sin contorno nuevo que justifique otro retoque.
+- (corrección) **D4** · Reconstruir el arranque del apoyo sin mover el canto.
+- (corrección) **D5** · Recuperar el flanco inferior de piel sin pintar el núcleo de la sombra.
+
+Diez correcciones delimitadas y revisados los 18 puntos. Aún no ejecutadas; 992 retenida, máster intacto.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/flanco_d5_1004.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/flanco_d5_1004.py)

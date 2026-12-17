@@ -91,3 +91,32 @@ Registered reference, controls 999/1004, clean crops and 50% overlay. Tonal prob
 Nine changes ready: A2, A3, A5, B1, B4, C2, C3, C4, and D4. No repaint. One independent change is still needed before the batch; 1004 rejected, 992 retained, master untouched.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/receptores_c3_d4_1004.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/receptores_c3_d4_1004.py)
+
+<a id="flanco-inferior-d5"></a>
+
+### Lower flank of the D5 blur · Dec 17, 01:30 Madrid
+
+At x1255→1260/y272–274, all nine raw reference transects rise (+6 to +22); only one rises in 1004 (−6 to +3). Across three scales, the reference rises in 27/27 (+6.26 to +16.66), versus 0/27 in 1004 (−6.49 to −1.77). The 999/1004 pixels at x1252–1272/y272–277 are identical (1004 D5 footprint ends at y271). The steep drop sits further right: scope the receiving skin flank x1255–1263/y272–276 between the upper join and lower skin. Hold the core x≥1267 and the upper section y≤271 fixed. L5c (0.59 nominal). Do not repeat the upper 1004 lift.
+
+- **A1** · Out: lower arc and fold cannot be separated.
+- (corrección) **A2** · Connect the upper crest to its root.
+- (corrección) **A3** · Remove the double lip with one skin-to-leather transition.
+- **A4** · Out: no shared turning and support landmark.
+- (corrección) **A5** · Connect the tab to the leather above it.
+- (corrección) **B1** · Complete the visible entry without moving A.
+- **B2** · Out: preserve measured width and curve.
+- **B3** · Out: rim and shadow are still ambiguous.
+- (corrección) **B4** · Join the exit to the footbed without shortening.
+- **C1** · Out: preserve the aligned upper edge.
+- (corrección) **C2** · Connect the lip root without extending it onto skin.
+- (corrección) **C3** · Connect the front knot to the cord.
+- (corrección) **C4** · Remove the internal join while holding the outer contour.
+- **D1** · Out: the tab still switches branches in comparison.
+- **D2** · Out: preserve the lower arc without inferring the upper.
+- **D3** · Out: no new contour to justify a repeat edit.
+- (corrección) **D4** · Rebuild the entry of the seat without shifting the rim.
+- (corrección) **D5** · Recover the lower skin flank without painting the shadow core.
+
+Ten corrections scoped and all 18 markers reviewed. Not yet rendered; 992 retained, master untouched.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/flanco_d5_1004.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/flanco_d5_1004.py)

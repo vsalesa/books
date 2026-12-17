@@ -1,5 +1,7 @@
 # Current drawing comparison
 
+**[Lower flank of the D5 blur · Dec 17, 01:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1004.md#flanco-inferior-d5).** Ten corrections scoped and all 18 markers reviewed. Not yet rendered; 992 retained, master untouched.
+
 **[C3 and D4 connections · Dec 17, 01:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1004.md#apoyos-c3-y-d4--dec-17-0100-madrid).** Nine of ten corrections prepared. D5 (Achilles blur) remains open. No new drawing; 1004 rejected, 992 retained, master untouched.
 
 **[Visible roots of A5, B1, and C2 · Dec 17, 00:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1004.md#raices-a5-b1-c2).** Three new corrections: connect the tab to A, restore the entry of B and join the C lip to its preceding section. Seven of ten ready. No new drawing; 1004 rejected, 992 retained, master untouched.

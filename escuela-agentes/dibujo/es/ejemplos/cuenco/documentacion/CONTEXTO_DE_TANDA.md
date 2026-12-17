@@ -1,5 +1,7 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**[Flanco inferior del borrón D5 · 17 dic., 01:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1004.md#flanco-inferior-d5).** Diez correcciones delimitadas y revisados los 18 puntos. Aún no ejecutadas; 992 retenida, máster intacto.
+
 **[Apoyos C3 y D4 · 17 dic., 01:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1004.md#apoyos-c3-y-d4--17-dic-0100-madrid).** Nueve de diez correcciones preparadas. D5 (borrón del Aquiles) sigue abierto. Sin dibujo nuevo; 1004 descartada, 992 retenida, máster intacto.
 
 **[Arranques visibles de A5, B1 y C2 · 17 dic., 00:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1004.md#raices-a5-b1-c2).** Tres correcciones nuevas: conectar la pestaña con A, recuperar la entrada de B y unir el labio de C con su tramo anterior. Siete de diez preparadas. Sin dibujo nuevo; 1004 descartada, 992 retenida, máster intacto.
