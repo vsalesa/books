@@ -2,6 +2,10 @@
 
 [Archivo histórico de las pruebas del cuenco](ARCHIVO_PRUEBAS.md#archivo-inicial--hasta-la-prueba-907) · La comparación actual permanece aquí.
 
+**[17 dic., 22:30 Madrid · Diez uniones de superficie 1012 · 10 cotejos desde la 1002 mostrada a las 19:45 (59 desde la lámina 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1012.md)** Bajan el halo de A1 y el borrón de D5 en el recorte, pero A3 gana una costura oscura y C4 un borde duro. 1012 no se adopta; 992 retenida, máster intacto.
+
+[![1012](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/SUPERFICIES_1012_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/SUPERFICIES_1012_PIE.jpg) · [Recortes](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/SUPERFICIES_1012_RECORTES.jpg)
+
 **[17 dic., 19:30 Madrid · Diez correcciones de contorno 1011 · 9 cotejos desde la 1002 mostrada a las 19:45 (58 desde la lámina 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1011.md)** B2, B3 y el arco D2 mejoran en las sondas. A1 crea un halo y C4 un doble borde. 1011 no se adopta; 992 retenida, máster intacto.
 
 [![1011](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CURVAS_1011_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CURVAS_1011_PIE.jpg) · [Recortes](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CURVAS_1011_RECORTES.jpg)

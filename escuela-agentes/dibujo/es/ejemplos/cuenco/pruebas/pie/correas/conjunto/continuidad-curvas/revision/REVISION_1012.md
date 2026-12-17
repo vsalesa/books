@@ -1,0 +1,43 @@
+# 1012 · Diez uniones de superficie 1012
+
+17 dic., 22:30 Madrid · Diez uniones de superficie 1012 · 10 cotejos desde la 1002 mostrada a las 19:45 (59 desde la lámina 953).
+
+Una sola salida, 1.835 píxeles frente a 1011, diez máscaras disjuntas y siete controles intactos. Niveles propios del estudio y una sola cobertura en C4; sin copiar píxeles del original. Sondas Y′ a σ1,2.
+
+Bajan el halo de A1 y el borrón de D5 en el recorte, pero A3 gana una costura oscura y C4 un borde duro. 1012 no se adopta; 992 retenida, máster intacto.
+
+- (corrección) **A1** · 205,7 frente a 224,4 (original 200,9); baja el halo, queda un filo claro.
+- (corrección) **A3** · Oscurece piel en lugar de devolver relieve al cuero; deja una costura oscura.
+- (corrección) **A4** · La pendiente baja 24,7→12,4 (original 2,3) sin mover el borde.
+- (corrección) **A5** · La sombra sobrepasa el original: 75,4 frente a 87,3.
+- (corrección) **B1** · La piel baja a 181,5 desde 211,4 (original 186,8); el labio no cambia.
+- (corrección) **C2** · La caída vuelve en la sonda (109,6 frente a 111,9); el recorte aún parece un parche.
+- (corrección) **C3** · Vuelve parte de la oclusión (102,7 frente a 97,4); el nudo completo sigue plano.
+- (corrección) **C4** · Se debilita el borde viejo (18,8→5,6), pero el exterior sobrepasa el original (29,4 frente a 16,9).
+- (corrección) **D4** · La cara receptora sube a 172,6 (original 178,7); no basta para definir todo el apoyo.
+- (corrección) **D5** · La piel llega a 209,0 (original 210,7); conserva la sombra de contacto, queda un reborde difuso.
+
+Antes de una nueva salida, resolver identificación de materiales en A3 y ajustar la transición completa de C4, no su máximo. No se cierra ninguna casilla. Archivo: 5/100 pruebas nuevas.
+
+[Pie / Foot](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/SUPERFICIES_1012_PIE.jpg) · [Recortes](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/SUPERFICIES_1012_RECORTES.jpg) · [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/zonas_1012.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/lote_superficies_1012.py)
+
+## Mapa revisado antes de dibujar
+
+- (corrección) **A1** · Sí: contener el exceso de luz del plano de piel.
+- **A2** · No: no están confirmados los dos bordes.
+- (corrección) **A3** · Sí: restaurar sombra continua en el labio inferior.
+- (corrección) **A4** · Sí: suavizar el límite cuero–piel sin moverlo.
+- (corrección) **A5** · Sí: recuperar contacto y conservar el reborde.
+- (corrección) **B1** · Sí: oscurecer el plano receptor, no el cuero.
+- **B2** · No: conservar el perfil suavizado de 1011.
+- **B3** · No: conservar el avance local y no prolongar un labio ambiguo.
+- **B4** · No: no están separados los dos planos del apoyo.
+- **C1** · No: falta resolver el borde superior; no repetir el transporte.
+- (corrección) **C2** · Sí: reconstruir caída inferior sin tocar la bolsa superior.
+- (corrección) **C3** · Sí: recuperar oclusión entre caras visibles.
+- (corrección) **C4** · Sí: sustituir un único límite entre cuero y fondo.
+- **D1** · No: falta confirmar ambas ramas del cabo.
+- **D2** · No: conservar anclaje y no repetir los dos desplazamientos de 1011.
+- **D3** · No: no oscurecer una rama cuya pertenencia aún es dudosa.
+- (corrección) **D4** · Sí: unir la cara receptora, sin tocar el canto exterior.
+- (corrección) **D5** · Sí: recuperar el plano de piel sin tocar la sombra de contacto.
