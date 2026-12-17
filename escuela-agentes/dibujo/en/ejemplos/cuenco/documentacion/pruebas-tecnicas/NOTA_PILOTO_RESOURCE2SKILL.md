@@ -43,6 +43,6 @@ Result: two entries recognized and both marked `skipped`; zero extractions. Blen
 
 ### Trial M2a: front ridge of the blanket
 
-[Comparison of original / A / B with reduced microdetail](../../../../../common/ejemplos/cuenco/pruebas/manta/pliegues-y-volumen/imagenes/MANTA_M2A_MASAS_COMPARATIVA.jpg) · [Code](../../../../../common/ejemplos/cuenco/pruebas/composicion/estudio-global/scripts/prueba_masas_m2a.py).
+[Comparison of original / A / B with reduced microdetail · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/manta/pliegues-y-volumen/imagenes/MANTA_M2A_MASAS_COMPARATIVA.jpg`) · [Code · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/composicion/estudio-global/scripts/prueba_masas_m2a.py`).
 
 B adds a short curved value mass to the cloth layer; it does not change grain, alpha, perimeter, the rest of the drawing, or global contrast. In the measurement window, luminance percentiles P10/P50/P90 go from 131,0/166,5/194,0 to 128,2/161,3/192,9. The crest stays light and the local valley becomes clearer, but the falloff remains too uniform compared with the original, even when detail is reduced. **Kept as a test; M2a remains at 2/4.** A second fabric still needs to be checked before promotion.

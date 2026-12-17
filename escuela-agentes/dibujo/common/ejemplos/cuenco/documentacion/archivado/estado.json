@@ -1,0 +1,19 @@
+{
+  "scene": "cuenco",
+  "cutoff_last_historical": 907,
+  "first_active": 908,
+  "last_active_at_archive": 1007,
+  "active_count": 100,
+  "next_check_after_new_distinct_trials": 100,
+  "source": "6825bd61c16fa012bdc82db5ab77b8abc16e1219",
+  "archive_commit": "aaefdca3783e81946e144be977d55ebefbd66432",
+  "download": "https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip",
+  "archive_sha256": "c3581b1df79f7c0777461919eadb6fb3757d96eaf756aee1218624e3446272f0",
+  "archive_files": 881,
+  "removed_from_main": 871,
+  "archived_route_entries": 209,
+  "cross_boundary_group": [
+    907,
+    911
+  ]
+}

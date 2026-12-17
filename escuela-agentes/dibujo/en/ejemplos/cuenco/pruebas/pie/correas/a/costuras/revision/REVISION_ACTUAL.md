@@ -2,7 +2,7 @@
 
 **Status: OPEN · 1/7 checks verified.** Last A session 06:39 Madrid, 587–589. [Back to the board](../../../../../../TABLERO_DE_PROGRESO.md).
 
-- [x] **Instep coverage, no regression** · **Verified**. The outline of base 452 is preserved; the script checks that skin and sole remain outside the modified area. [Comparison](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_COSTURAS_POR_CANTO_COTEJO.jpg).
+- [x] **Instep coverage, no regression** · **Verified**. The outline of base 452 is preserved; the script checks that skin and sole remain outside the modified area. [Comparison · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_COSTURAS_POR_CANTO_COTEJO.jpg`).
 - [ ] **Toe-facing edge: thread origin and path** · **Candidates not accepted**. Trials 566–568 soften the entry but do not make the join legible at full-foot scale. [Compression around strap A thread entries 566–568](#compression-around-strap-a-thread-entries-566568). [Leather plane beneath strap A stitching 569–571](#leather-plane-beneath-strap-a-stitching-569571). The tested leather plane looks like piping and does not resolve anchoring.
 - [ ] **Outer edge: visible segments and disappearance around the turn** · **Candidate not accepted**. Trial 471 disappears when reduced. Distinguish the stitching from the edge highlight; do not fill in hidden segments.
 - [ ] **Frayed fibers near the contact point** · **Candidate not accepted**. Trial 475 does not make the contact read more clearly. Leave the check open and do not strengthen the thread before correcting the leather's tonal masses.
@@ -10,13 +10,13 @@
 - [ ] **Leather–sole junction without a double edge or gap** · **Pending**. Compare the cross-section and contact shadow with the fibers turned off on the control.
 - [ ] **Overall readability at delivery scale** · **Pending**. Materials and stitching must read together, without touching C or advancing a trial that only works enlarged.
 
-[Observations by edge](OBSERVACION_COSTURAS_A.md) · [Reproducible code](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/scripts/estudio_correa_a_costuras_por_canto.py). The diagnosis of stitching on both edges is assisted; it is not evidence of autonomous detection.
+[Observations by edge · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/en/ejemplos/cuenco/pruebas/pie/correas/a/costuras/revision/OBSERVACION_COSTURAS_A.md`) · [Reproducible code · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/scripts/estudio_correa_a_costuras_por_canto.py`). The diagnosis of stitching on both edges is assisted; it is not evidence of autonomous detection.
 
-[Comparison 473–475](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_ANCLAJES_HILO_COTEJO.jpg) · [Anchor code](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/scripts/estudio_correa_a_anclajes_hilo.py).
+[Comparison 473–475 · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_ANCLAJES_HILO_COTEJO.jpg`) · [Anchor code · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/scripts/estudio_correa_a_anclajes_hilo.py`).
 
 ## Turn and wear 476–478
 
-13 Dec. 2026, 11:30 Madrid session. Control 452; comparison with the anchored original, crop, 50% blend used only for diagnosis, and view at the scale of the foot. [Plate](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_MASAS_DESGASTE_COTEJO.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/scripts/estudio_correa_a_masas_desgaste.py).
+13 Dec. 2026, 11:30 Madrid session. Control 452; comparison with the anchored original, crop, 50% blend used only for diagnosis, and view at the scale of the foot. [Plate · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_MASAS_DESGASTE_COTEJO.jpg`) · [Script · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/scripts/estudio_correa_a_masas_desgaste.py`).
 
 - **Outline and skin** · **Verified unchanged**. All three proposals change only the interior of A and preserve its coverage. Stitching, sole and the rest of the foot are protected.
 - **Turn** · **476 rejected**. A broad transition lightens the near face but does not break up the smooth, continuous dark edge. Contact does not read better when reduced. L2d (0.67 nominal), L5c (0.59).
@@ -28,7 +28,7 @@ No effective weight set, no new score, and no modification to the master. The or
 
 ## Face light and scuffing 497–499
 
-**13 Dec., 15:00 Madrid session.** [50% original overlay, control and full foot](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_LUZ_ROCE_CLAROS_COTEJO.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/scripts/estudio_correa_a_luz_roce_claros.py). Run `python path/to/estudio_correa_a_luz_roce_claros.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png` from the directory prepared with `pie-correas` at `200572afcc9b255b90bd368a3217a0c1ff8c1b88`.
+**13 Dec., 15:00 Madrid session.** [50% original overlay, control and full foot · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_LUZ_ROCE_CLAROS_COTEJO.jpg`) · [Script · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/scripts/estudio_correa_a_luz_roce_claros.py`). Run `python path/to/estudio_correa_a_luz_roce_claros.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png` from the directory prepared with `pie-correas` at `200572afcc9b255b90bd368a3217a0c1ff8c1b88`.
 
 The RAG package confirmed control 452, 1/7 checks for A and 1/30 for the group. It retrieved the rule for separating leather reflection, thread shine and edge light; the original and control determined the visual decision. In the reference, the glints are short and break within the same relief; in 452 the face is too smooth. No thread is changed and no reference pixels are copied.
 
@@ -42,7 +42,7 @@ Effective weights not set. Keep 452; scores and master unchanged.
 
 ## Roughness at two scales 500–502
 
-**13 Dec., 15:30 Madrid session.** [50% original overlay, control and full foot](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_ASPEREZA_DOS_ESCALAS_COTEJO.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/scripts/estudio_correa_a_aspereza_dos_escalas.py). Run `python path/to/estudio_correa_a_aspereza_dos_escalas.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png` from the directory prepared with `pie-correas` at `78f3c5e5cb0f2783487074645fa715f37cf1bd2d`.
+**13 Dec., 15:30 Madrid session.** [50% original overlay, control and full foot · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_ASPEREZA_DOS_ESCALAS_COTEJO.jpg`) · [Script · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/scripts/estudio_correa_a_aspereza_dos_escalas.py`). Run `python path/to/estudio_correa_a_aspereza_dos_escalas.py original.png CUENCO_MONTAJE_SEPIA.ora PIE_F1_APOYO_CAPA.png` from the directory prepared with `pie-correas` at `78f3c5e5cb0f2783487074645fa715f37cf1bd2d`.
 
 The RAG package confirmed control 452, 1/7 checks for A and 1/30 for the group. Comparison with the reference shows broken broad relief and small particles that follow the turn. This test reduces the broad highlight from the previous test and draws mid-scale and fine relief on the same face. No texture from the reference is used.
 
@@ -56,7 +56,7 @@ Effective weights not set. Keep 452; scores and master unchanged.
 
 ## Relief of toe-side stitches 518–520
 
-**13 Dec., 19:30 Madrid session.** [Crop, overlay and full foot](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_RELIEVE_HILO_COTEJO.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/scripts/estudio_relieve_hilo_a.py). Run from pie-correas staging with the inputs used for 473–475.
+**13 Dec., 19:30 Madrid session.** [Crop, overlay and full foot · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_RELIEVE_HILO_COTEJO.jpg`) · [Script · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/scripts/estudio_relieve_hilo_a.py`). Run from pie-correas staging with the inputs used for 473–475.
 
 The three short bridges have more volume in the crop, but in the full foot they still read as isolated dots on the leather rather than stitching attached to its edge. Keep 452.
 
@@ -69,7 +69,7 @@ Next: check the direction of thread entering and leaving the leather against the
 
 ## Thread following the edge 521–523
 
-**13 Dec., 20:00 Madrid session.** [Crop, overlay and full foot](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_GIRO_HILO_COTEJO.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/scripts/estudio_giro_hilo_a.py). Run from pie-correas staging with the inputs used for 518–520.
+**13 Dec., 20:00 Madrid session.** [Crop, overlay and full foot · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_GIRO_HILO_COTEJO.jpg`) · [Script · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/scripts/estudio_giro_hilo_a.py`). Run from pie-correas staging with the inputs used for 518–520.
 
 The interrupted thread now follows the edge in the crop and is visible in the full foot. It still starts abruptly and looks applied to the leather rather than disappearing into it. No trial adopted; retain 452.
 
@@ -84,7 +84,7 @@ The two stitch studies leave the attachment unresolved. Rotate to the big toe: t
 
 14 Dec., 00:00 Madrid session. The reference shows uneven highlights on the leather face and smaller, localized stitch highlights. The control's horizontal sheen was first reduced; then separate wear masses were tried inside the face. Stitching, edges, arch opening, sole and skin were held fixed.
 
-[Face reflection separate from strap A stitching 542–544](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_REFLEJO_CARA_COTEJO.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/scripts/estudio_a_reflejo_cara.py).
+[Face reflection separate from strap A stitching 542–544 · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_REFLEJO_CARA_COTEJO.jpg`) · [Script · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/scripts/estudio_a_reflejo_cara.py`).
 
 - [x] **Verified:** 1,087, 1,485 and 1,521 pixels change, all inside the interior mask.
 - [ ] **542, rejected:** the stripe is attenuated but leaves an even smoother face.
@@ -102,7 +102,7 @@ Prepare the pie-correas group in an empty external directory, pinned to b6cfc5e6
 
 The reference has irregular relief integrated across the entire face. The short marks look detached in the crop and still read as scratches on a smooth face in the full foot. Keep 452 and rotate to F3 contact with the sandal held fixed.
 
-[Strap A compression creases 545–547](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_PLIEGUES_COMPRESION_COTEJO.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/scripts/estudio_a_pliegues_compresion.py).
+[Strap A compression creases 545–547 · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/imagenes/PIE_CORREA_A_PLIEGUES_COMPRESION_COTEJO.jpg`) · [Script · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/scripts/estudio_a_pliegues_compresion.py`).
 
 - [x] **Verified:** 87, 166 and 252 pixels changed within the inner mask; edges and stitching untouched.
 - [ ] **545, rejected:** the short mark does not convey volume at smaller scale.
@@ -120,7 +120,7 @@ Prepare the pie-correas group in an empty external directory, pinning `f232a8158
 
 **14 Dec., 04:00 Madrid session.** The thread entries no longer look sharply cut in the crop, but the stitches disappear in the full foot. No variant adopted; retain 452.
 
-[Compression around strap A thread entries 566–568](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_COMPRESION_HILO_COTEJO.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/scripts/estudio_hilo_a_compresion.py).
+[Compression around strap A thread entries 566–568 · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_COMPRESION_HILO_COTEJO.jpg`) · [Script · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/scripts/estudio_hilo_a_compresion.py`).
 
 - [x] **Verified:** 98, 151 and 150 pixels changed within the stitching mask. Outline, skin, sole and other straps are untouched.
 - [ ] **566, rejected:** three groups leave faint highlights without reading as thread when reduced.
@@ -138,7 +138,7 @@ Prepare the pie-correas group in an empty external directory, pinning `9645c8490
 
 **14 Dec., 04:30 Madrid session.** The leather highlight beside the stitching is visible in the crop, but looks like smooth added piping in the full foot. No variant adopted; retain 452.
 
-[Leather plane beneath strap A stitching 569–571](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_CUERO_BAJO_COSTURA_COTEJO.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/scripts/estudio_a_cuero_bajo_costura.py).
+[Leather plane beneath strap A stitching 569–571 · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_CUERO_BAJO_COSTURA_COTEJO.jpg`) · [Script · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/scripts/estudio_a_cuero_bajo_costura.py`).
 
 - [x] **Verified:** 410, 466 and 479 pixels changed within the inner mask. No stitches were added; outline, sole and C were untouched.
 - [ ] **569, rejected:** a broad highlight creates a soft, nearly vertical stripe.
@@ -156,7 +156,7 @@ Prepare the pie-correas group in an empty external directory, pinning `dab83a106
 
 **14 Dec., 06:30 Madrid session.** The central gradient is visible at foot scale, but still looks like a smooth highlight. Stitching is visible in the crop, not in the full foot. No variant adopted; retain 452. Each layer was reviewed separately and then combined, without incorporating pixels from the reference. The reference has a gradual turn and uneven material; 452 retains the shape, but lacks variation on the leather face and neither stitched edge reads clearly.
 
-[Strap A leather face and stitch anchoring 581–583](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_CARA_Y_ANCLAJE_COTEJO.jpg) · [Separate view: changes in red against 452](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_CARA_Y_ANCLAJE_CAMBIOS.png) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/scripts/estudio_a_cara_y_anclaje.py).
+[Strap A leather face and stitch anchoring 581–583 · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_CARA_Y_ANCLAJE_COTEJO.jpg`) · [Separate view: changes in red against 452 · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_CARA_Y_ANCLAJE_CAMBIOS.png`) · [Script · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/scripts/estudio_a_cara_y_anclaje.py`).
 
 - [x] **Verified:** disjoint masks; outline, skin, sole and C unchanged.
 - [ ] **581, not adopted:** 1,679 pixels on the face; the highlight turns, but remains smooth and too concentrated.
@@ -174,7 +174,7 @@ Prepare the pie-correas group in an empty external directory, pinned to `c7fa381
 
 **14 Dec., manual session started at 06:34 Madrid.** 585 gives more volume than 583 at foot scale without moving the outline. The light and dark areas are still too continuous to read as worn leather. Keep 585 as a volume candidate; it does not replace 452.
 
-[Strap A leather tonal masses 584–586](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_MASAS_TONALES_COTEJO.jpg) · [Separate view: changes in red against 583](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_MASAS_TONALES_CAMBIOS.png) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/scripts/estudio_a_masas_tonales.py) · [581–583 dependency](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/scripts/estudio_a_cara_y_anclaje.py).
+[Strap A leather tonal masses 584–586 · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_MASAS_TONALES_COTEJO.jpg`) · [Separate view: changes in red against 583 · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/imagenes/PIE_CORREA_A_MASAS_TONALES_CAMBIOS.png`) · [Script · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/scripts/estudio_a_masas_tonales.py`) · [581–583 dependency · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/a/costuras/scripts/estudio_a_cara_y_anclaje.py`).
 
 - [x] **Verified:** increasing light–shadow separation does not alter either stitched edge, the outline, skin or sole.
 - [ ] **584, not adopted:** 2,406 pixels change from 583; the side shadow is too dark and looks like an added band.

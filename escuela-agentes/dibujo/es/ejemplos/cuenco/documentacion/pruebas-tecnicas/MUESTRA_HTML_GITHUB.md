@@ -30,17 +30,17 @@ Piezas de la prueba: `<p>`, `<a>`, `<img>` con `alt` y `width`, y `<sub>` como p
     <tr>
       <td><strong>F1 · Dedo gordo</strong></td>
       <td><code>1/4</code></td>
-      <td>Curva, unión y apoyo. <a href="../../pruebas/pie/dedos/conjunto/revision/PLAN_RECONSTRUCCION_DEDO.md">Ver ficha y decisión</a>.</td>
+      <td>Curva, unión y apoyo. <a href="https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip">Ver ficha y decisión · ZIP</a> <code>escuela-agentes/dibujo/es/ejemplos/cuenco/pruebas/pie/dedos/conjunto/revision/PLAN_RECONSTRUCCION_DEDO.md</code>.</td>
     </tr>
     <tr>
       <td><strong>R2a · Vuelta de la cuerda</strong></td>
       <td><code>2/4</code></td>
-      <td>Recorrido bajo el cuello. <a href="../../../../../common/ejemplos/cuenco/pruebas/cuerda/recorrido-y-nudo/imagenes/CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg">Abrir comparativa</a>.</td>
+      <td>Recorrido bajo el cuello. <a href="https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip">Abrir comparativa · ZIP</a> <code>escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/cuerda/recorrido-y-nudo/imagenes/CUERDA_Y_PIE_SEPIA_COMPARATIVA.jpg</code>.</td>
     </tr>
     <tr>
       <td><strong>IC · Sepia</strong></td>
       <td><code>3/4</code></td>
-      <td>Temperatura y conservación de valores. <a href="../../../../../common/ejemplos/cuenco/pruebas/cuenco/montaje-y-tono/imagenes/CUENCO_SEPIA_COMPARATIVA.jpg">Abrir comparativa</a>.</td>
+      <td>Temperatura y conservación de valores. <a href="https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip">Abrir comparativa · ZIP</a> <code>escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/cuenco/montaje-y-tono/imagenes/CUENCO_SEPIA_COMPARATIVA.jpg</code>.</td>
     </tr>
   </tbody>
 </table>
@@ -52,9 +52,9 @@ La tabla usa encabezados semánticos, énfasis y enlaces internos al repositorio
 <details>
 <summary><strong>F1 · Abrir el antes/después del dedo gordo</strong></summary>
 
-[![Original, antes y ensayos del dedo gordo](../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/f1/imagenes/DEDO_GORDO_RECONSTRUCCION_COMPARATIVA.jpg)](../../../../../common/ejemplos/cuenco/pruebas/pie/dedos/f1/imagenes/DEDO_GORDO_RECONSTRUCCION_COMPARATIVA.jpg)
+[Original, antes y ensayos del dedo gordo · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/dedos/f1/imagenes/DEDO_GORDO_RECONSTRUCCION_COMPARATIVA.jpg`)
 
-- [Nota de reconstrucción, pruebas y por qué no se incorporó](../../pruebas/pie/dedos/conjunto/revision/PLAN_RECONSTRUCCION_DEDO.md)
+- [Nota de reconstrucción, pruebas y por qué no se incorporó · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/es/ejemplos/cuenco/pruebas/pie/dedos/conjunto/revision/PLAN_RECONSTRUCCION_DEDO.md`)
 - [Criterio de 4/4 y método](../PLAN_DESPIECE_MINUCIOSO_CUENCO.md#objetivo-de-calidad-44-por-detalle-aplicable)
 
 </details>
@@ -63,10 +63,10 @@ La tabla usa encabezados semánticos, énfasis y enlaces internos al repositorio
 <summary><strong>IC · Abrir el montaje y la evidencia del sepia</strong></summary>
 
 <p>
-  <a href="../../../../../common/ejemplos/cuenco/pruebas/cuenco/montaje-y-tono/imagenes/CUENCO_SEPIA_COMPARATIVA.jpg"><img src="../../../../../common/ejemplos/cuenco/pruebas/cuenco/montaje-y-tono/imagenes/CUENCO_SEPIA_COMPARATIVA.jpg" width="740" alt="Original, estudio anterior y migración a sepia"></a>
+  <a href="https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip">&lt;img src=&quot;../../../../../common/ejemplos/cuenco/pruebas/cuenco/montaje-y-tono/imagenes/CUENCO_SEPIA_COMPARATIVA.jpg&quot; width=&quot;740&quot; alt=&quot;Original, estudio anterior y migración a sepia&quot;&gt; · ZIP</a> <code>escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/cuenco/montaje-y-tono/imagenes/CUENCO_SEPIA_COMPARATIVA.jpg</code>
 </p>
 
-[Plan de color y comprobaciones](../../pruebas/cuenco/montaje-y-tono/revision/PLAN_SEPIA_CUENCO.md) · [Montaje de 18 capas](../../../../../common/ejemplos/cuenco/montajes/CUENCO_MONTAJE_SEPIA.ora)
+[Plan de color y comprobaciones · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/es/ejemplos/cuenco/pruebas/cuenco/montaje-y-tono/revision/PLAN_SEPIA_CUENCO.md`) · [Montaje de 18 capas](../../../../../common/ejemplos/cuenco/montajes/CUENCO_MONTAJE_SEPIA.ora)
 
 </details>
 
@@ -112,8 +112,8 @@ HTML de esta sección: párrafos, citas, lista ordenada con inicio, lista de def
     <tr><th scope="col">Forma y luz</th><th scope="col">Materia</th></tr>
   </thead>
   <tbody>
-    <tr><th scope="row">Cuenco</th><td><a href="../../../../../common/ejemplos/cuenco/pruebas/cuenco/montaje-y-tono/imagenes/CUENCO_SOMBRA_APOYO_COMPARATIVA.jpg">Apoyo</a></td><td><a href="../../../../../common/ejemplos/cuenco/pruebas/manta/pliegues-y-volumen/imagenes/MANTA_Y_CUENCO_MATERIA_SEPIA_COMPARATIVA.jpg">Veta</a></td></tr>
-    <tr><th scope="row">Manta</th><td><a href="../../../../../common/ejemplos/cuenco/pruebas/manta/pliegue-bajo-cuerda/imagenes/MANTA_PLIEGUE_BAJO_CUERDA_COMPARATIVA.jpg">Pliegues</a></td><td><a href="../../../../../common/ejemplos/cuenco/pruebas/manta/trama-y-grano/imagenes/MANTA_PUNTAS_GRANO_COMPARATIVA.jpg">Trama</a></td></tr>
+    <tr><th scope="row">Cuenco</th><td><a href="https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip">Apoyo · ZIP</a> <code>escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/cuenco/montaje-y-tono/imagenes/CUENCO_SOMBRA_APOYO_COMPARATIVA.jpg</code></td><td><a href="https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip">Veta · ZIP</a> <code>escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/manta/pliegues-y-volumen/imagenes/MANTA_Y_CUENCO_MATERIA_SEPIA_COMPARATIVA.jpg</code></td></tr>
+    <tr><th scope="row">Manta</th><td><a href="https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip">Pliegues · ZIP</a> <code>escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/manta/pliegue-bajo-cuerda/imagenes/MANTA_PLIEGUE_BAJO_CUERDA_COMPARATIVA.jpg</code></td><td><a href="https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip">Trama · ZIP</a> <code>escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/manta/trama-y-grano/imagenes/MANTA_PUNTAS_GRANO_COMPARATIVA.jpg</code></td></tr>
   </tbody>
 </table>
 

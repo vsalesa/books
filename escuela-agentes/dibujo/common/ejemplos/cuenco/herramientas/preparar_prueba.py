@@ -6,6 +6,7 @@ import hashlib
 import json
 from pathlib import Path, PurePosixPath
 import re
+import subprocess
 from urllib.error import HTTPError
 from urllib.parse import quote
 from urllib.request import urlopen
@@ -43,7 +44,16 @@ def main():
     def read(rel,ref=None):
         rel=safe_rel(rel)
         if a.clon:
-            return (a.clon/rel).read_bytes()
+            if not ref:
+                return (a.clon/rel).read_bytes()
+            # A local repository may already contain the pinned archive.
+            local=subprocess.run(['git','-C',str(a.clon),'show',f'{ref}:{rel}'],
+                                 capture_output=True,check=False)
+            if local.returncode==0:
+                return local.stdout
+            # A shallow clone can fetch the exact archived object over HTTPS.
+        if ref and not re.fullmatch(r"[a-fA-F0-9]{40}",ref):
+            raise ValueError(f"Referencia de archivo no válida: {ref}")
         from time import sleep
         for i in range(3):
             try:
@@ -72,7 +82,7 @@ def main():
         p.error("Archivos no inventariados: "+", ".join(sorted(set(names)-routes["files"].keys())))
     def fetch(n):
         if PurePosixPath(n).name!=n or n in {".",".."}:raise ValueError(n)
-        x=routes["files"][n]; v=read(f"{anchor}/{x['path']}")
+        x=routes["files"][n]; v=read(f"{anchor}/{x['path']}",x.get("archive_ref"))
         if byte_sha(v)!=x["sha"]:raise ValueError(f"Contenido distinto del manifiesto: {n}")
         return n,v
     dst.mkdir(parents=True,exist_ok=True)

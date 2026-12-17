@@ -1,5 +1,7 @@
 # Current drawing comparison
 
+[Historical archive of bowl trials](ARCHIVO_PRUEBAS.md#initial-archive--through-trial-907) · The current comparison stays here.
+
 **[Dec 17, 05:30 Madrid · Ten separated-material corrections 1007 · 5 comparisons since 1002 shown at 19:45 (54 since plate 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1007.md).** B1, B4 and C3 recover contrast in crops; C4 holds its curve. A2 still looks pasted on, so the study is not adopted. 992 retained, master untouched.
 
 **[Join between A1 and A3 · 07:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1007.md#join-between-a1-and-a3).** A3 regains position on three normals, not its shadow return. The join between them is not measurable. No new drawing.

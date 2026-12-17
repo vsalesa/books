@@ -52,7 +52,7 @@
 
 **Overall status: OPEN · 1/30 checks.** Focus: combined readability of A, D and the sole edge. Other open checks remain pending.
 
-[Map of the four pieces](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md) · [Latest trial for A](../../a/ULTIMA_VERSION.md) · [Overall drawing checklist](../../../../../CHECKLIST_REVISION.md).
+[Map of the four pieces · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/en/ejemplos/cuenco/pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md`) · [Latest trial for A](../../a/ULTIMA_VERSION.md) · [Overall drawing checklist](../../../../../CHECKLIST_REVISION.md).
 
 When shifting focus, update only the checks addressed and leave the others with their latest status, evidence and next action. “Out of focus” does not mean out of scope or approved. This checklist breaks down F7 and its junctions with F8/F10 on the board without adding points or counting scores twice.
 
@@ -80,14 +80,14 @@ When shifting focus, update only the checks addressed and leave the others with 
 
 **15 Dec., 12:00 Madrid session:** 923 adjusts the emergence under A and takes the face of B to the footbed. Its upper curve moves closer to the reference in five normals read from the clean export. A little light gap survives at the crossing and the end still reads as a stuck-on rectangle in the whole foot; stitching is not legible. 923 stays unintegrated, no grade change; retain 917 for C/D and 690 as general control; master untouched. [Comparison and P-02 checks](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#visible-profile-and-support-of-strap-b-918923).
 
-[Observations by piece](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md). Inferences about hidden areas have not been accepted as valid.
+[Observations by piece · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/en/ejemplos/cuenco/pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md`). Inferences about hidden areas have not been accepted as valid.
 
 - [ ] **Body and width by section** · **Pending: out of focus**. Review the arc and tip without imposing A's width or an abrupt ending.
 - [ ] **Toe-facing edge** · **Pending: no specific comparison**. Note which edge and stitching are visible; if they cannot be distinguished, record the uncertainty.
 - [ ] **Outer edge** · **Pending: no specific comparison**. Compare changes in visibility as it approaches A, without duplicating edges.
 - [ ] **Thread and wear** · **Pending: no specific comparison**. Separate visible fibers, pores and wear; do not inherit A's pattern.
 - [ ] **Leather: turn, gradient and highlight** · **Pending: out of focus**. Check the visible plane and the darkening at the end against the uniform arc.
-- [ ] **Crossing beneath A and near-side seat** · **Pending: crossing tested**. Trials 503–505 did not resolve the bright gap at the crossing. [Comparison](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#b-emerging-from-under-a-503505). Confirm where B disappears behind A and where it makes contact without adding a separate piece. [Adjacent plane at the seat of B 557–559](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#adjacent-plane-at-the-seat-of-b-557559). Separate trials on the face and adjacent surface did not resolve the seat. The crossing remains pending separately.
+- [ ] **Crossing beneath A and near-side seat** · **Pending: crossing tested**. Trials 503–505 did not resolve the bright gap at the crossing. [Comparison · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/en/ejemplos/cuenco/pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#b-emerging-from-under-a-503505`). Confirm where B disappears behind A and where it makes contact without adding a separate piece. [Adjacent plane at the seat of B 557–559 · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/en/ejemplos/cuenco/pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#adjacent-plane-at-the-seat-of-b-557559`). Separate trials on the face and adjacent surface did not resolve the seat. The crossing remains pending separately.
 - [ ] **Overall readability** · **Pending**. Check that B retains its own path and disappears naturally beneath A.
 
 **Turn and seat of strap B 924–929:** 929 separates the leather turn from the shadow on the footbed, preserving the upper arch of 923. The wedge regains darkness, but the pale sole rim and the pasted-on appearance of the end remain. P-02 stays open and the score is unchanged. [Evidence and method](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#turn-and-seat-of-strap-b-924929).
@@ -100,7 +100,7 @@ When shifting focus, update only the checks addressed and leave the others with 
 
 **15 Dec., 10:30 Madrid session:** 906 replaces hollow outlines with a turned knot and a longer tail with two visible faces. The change reads in the whole foot, but the knot highlight remains even, traces of the old loop survive, and the band leather is still regular. 906 remains an unintegrated study; 901 is the heel study; 889, tonal control; 690, general control; master untouched. [Comparison and P-05 checks](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#fastening-overlap-and-ankle-contact-902906).
 
-[Study candidate 365, not integrated](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/imagenes/PIE_CORREA_C_RAIZ_SELECCION.jpg).
+[Study candidate 365, not integrated · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/c/imagenes/PIE_CORREA_C_RAIZ_SELECCION.jpg`).
 
 - [ ] **Body and side return** · **Pending final sign-off; 365 retained as a study**. Trial 365 restores the ankle return. Do not reopen that shape over a finishing problem.
 - [ ] **Front edge** · **Pending: out of focus**. Distinguish the edge highlight from the smooth strap on the visible front.
@@ -116,7 +116,7 @@ When shifting focus, update only the checks addressed and leave the others with 
 
 ## D · heel side
 
-[Observations by piece](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md). Inferences about hidden areas have not been accepted as valid.
+[Observations by piece · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/en/ejemplos/cuenco/pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md`). Inferences about hidden areas have not been accepted as valid.
 
 - [ ] **Side section and width** · **Pending: width unverified**. Keep its actual narrowness; do not widen it to match A or B.
 - [ ] **Heel-facing edge** · **Pending: tested**. Distinguish the change of plane from the heel shadow.
@@ -138,7 +138,7 @@ When shifting focus, update only the checks addressed and leave the others with 
 
 Rubric v2: L2d (0.67 nominal), continuity of the turn; L5c (0.59), tonal-edge distribution; P5a (0.40), contact still pending. No effective-weight calculation and no duplicate scoring. Pinned FTS5, sources and sheets opened, 50% diagnostic overlay and whole foot; no QMD.
 
-[Lower face of D 578–580](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/imagenes/PIE_CORREA_D_CARA_INFERIOR_COTEJO.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/scripts/estudio_d_cara_inferior.py).
+[Lower face of D 578–580 · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/imagenes/PIE_CORREA_D_CARA_INFERIOR_COTEJO.jpg`) · [Script · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/scripts/estudio_d_cara_inferior.py`).
 
 From the external directory prepared with the `pie-correas` group at commit `1a5cc18759baf2c658845d40a97f39caca91fb4e`:
 
@@ -151,7 +151,7 @@ python /path/to/estudio_d_cara_inferior.py original.png CUENCO_MONTAJE_SEPIA.ora
 
 13 Dec., 22:30 Madrid session. The reference separates the heel-side curve from the supporting face of the sole. In 452 they merge into a wedge and the overlay does not align both contact points. Diagnosis only, with no repaint or inferred link to C; retain 452. No change to the master, painting, C or score; the diagnosis does not count as a variant.
 
-[Visible landmarks for D at the heel](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/imagenes/PIE_CORREA_D_TALON_ANCLAJES.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/scripts/cotejo_d_talon_anclajes.py).
+[Visible landmarks for D at the heel · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/imagenes/PIE_CORREA_D_TALON_ANCLAJES.jpg`) · [Script · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/scripts/cotejo_d_talon_anclajes.py`).
 
 - [x] **Diagnosis:** observed the visible curve, side transition and sole profile separately.
 - [ ] **Contact:** local registration cannot fix both edges of the join. First anchor the upper edge and back tip of the sole in each image.
@@ -167,7 +167,7 @@ Prepare the pie-correas group in an empty external directory, pinned to 4eb3d470
 
 13 Dec., 23:00 Madrid session. Two landmarks roughly aligned the upper face of the sole for comparison only. The reference separates skin, leather and the supporting face through changes of value and edges rather than a continuous bright stripe. A highlight was tested within the visible face of the study, with the leather path, topstitching, sole and C held fixed.
 
-[Leather turn near the D contact 536–538](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/imagenes/PIE_CORREA_D_GIRO_APOYO_COTEJO.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/scripts/estudio_d_giro_apoyo.py).
+[Leather turn near the D contact 536–538 · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/imagenes/PIE_CORREA_D_GIRO_APOYO_COTEJO.jpg`) · [Script · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/scripts/estudio_d_giro_apoyo.py`).
 
 - [x] **Verified:** 291, 307 and 273 pixels change, exclusively inside the local region.
 - [ ] **536, rejected:** the narrow highlight does not separate the planes in the full foot.
@@ -185,7 +185,7 @@ Prepare the pie-correas group in an empty external directory, pinned to 718b00f5
 
 13 Dec., 23:30 Madrid session. The local sole alignment was kept for comparison only, and the shadow was tested solely on the skin side without repainting C, the topstitching or the sole. A wide, concentrated and interrupted shadow were compared. The reference changes plane around the heel without drawing a uniform arc of shadow.
 
-[Boundary between D and the heel 539–541](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/imagenes/PIE_CORREA_D_LIMITE_TALON_COTEJO.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/scripts/estudio_d_limite_talon.py).
+[Boundary between D and the heel 539–541 · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/imagenes/PIE_CORREA_D_LIMITE_TALON_COTEJO.jpg`) · [Script · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/scripts/estudio_d_limite_talon.py`).
 
 - [x] **Verified:** 182, 154 and 170 pixels change, with no changes outside the local region.
 - [ ] **539, rejected:** the wide shadow extends the dark wedge instead of locating contact.

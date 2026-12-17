@@ -52,7 +52,7 @@
 
 **Estado total: ABIERTO · 1/30 comprobaciones.** Foco: lectura conjunta de A, D y canto de la suela. Los otros pendientes siguen abiertos.
 
-[Mapa de las cuatro piezas](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md) · [Última prueba de A](../../a/ULTIMA_VERSION.md) · [Checklist global del dibujo](../../../../../CHECKLIST_REVISION.md).
+[Mapa de las cuatro piezas · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/es/ejemplos/cuenco/pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md`) · [Última prueba de A](../../a/ULTIMA_VERSION.md) · [Checklist global del dibujo](../../../../../CHECKLIST_REVISION.md).
 
 Al cambiar de foco, actualizar solo las comprobaciones intervenidas y mantener las demás con su último estado, evidencia y próxima acción. “Fuera del foco” no significa fuera del encargo, ni aprobado. Este control desglosa F7 y las uniones con F8/F10 del tablero sin añadir puntos ni duplicar notas.
 
@@ -80,14 +80,14 @@ Al cambiar de foco, actualizar solo las comprobaciones intervenidas y mantener l
 
 **15 dic., tanda 12:00 Madrid:** 923 corrige el inicio bajo A y lleva la cara de B hasta la plantilla. La curva alta se acerca al original en cinco normales tomadas sobre la exportación limpia. La salida aún tiene un claro residual y el apoyo parece un rectángulo pegado en el pie entero; la costura no se lee. Estudio 923 sin integrar ni subir nota; 917 conserva C/D; 690, control general; máster intacto. [Cotejo y casillas P-02](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#perfil-visible-y-apoyo-de-la-correa-b-918923).
 
-[Observaciones por pieza](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md). No se han dado por válidas las inferencias sobre zonas tapadas.
+[Observaciones por pieza · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/es/ejemplos/cuenco/pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md`). No se han dado por válidas las inferencias sobre zonas tapadas.
 
 - [ ] **Cuerpo y anchura por tramos** · **Pendiente: fuera del foco**. Revisar el arco y la punta sin imponer el ancho de A ni una terminación brusca.
 - [ ] **Canto hacia los dedos** · **Pendiente: sin cotejo específico**. Anotar qué borde y qué costura se ven; si no se distinguen, registrar la incertidumbre.
 - [ ] **Canto exterior** · **Pendiente: sin cotejo específico**. Cotejar sus cambios de visibilidad al acercarse a A y no duplicar aristas.
 - [ ] **Hilo y desgaste** · **Pendiente: sin cotejo específico**. Separar hebras observables, poro y desgaste; no heredar el patrón de A.
 - [ ] **Cuero: giro, degradado y brillo** · **Pendiente: fuera del foco**. Comprobar el plano visible y el oscurecimiento en el remate frente al arco uniforme.
-- [ ] **Cruce bajo A y asiento cercano** · **Pendiente: ensayado en el cruce**. Las pruebas 503–505 no resolvieron el claro del cruce. [Cotejo](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#salida-de-b-bajo-a-503505). Confirmar dónde desaparece B detrás de A y dónde se apoya, sin añadir otra pieza. [Plano contiguo al asiento de B 557–559](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#plano-contiguo-al-asiento-de-b-557559). Cambiar la cara y el plano contiguo por separado no resuelve el asiento. El cruce queda pendiente por separado.
+- [ ] **Cruce bajo A y asiento cercano** · **Pendiente: ensayado en el cruce**. Las pruebas 503–505 no resolvieron el claro del cruce. [Cotejo · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/es/ejemplos/cuenco/pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#salida-de-b-bajo-a-503505`). Confirmar dónde desaparece B detrás de A y dónde se apoya, sin añadir otra pieza. [Plano contiguo al asiento de B 557–559 · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/es/ejemplos/cuenco/pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md#plano-contiguo-al-asiento-de-b-557559`). Cambiar la cara y el plano contiguo por separado no resuelve el asiento. El cruce queda pendiente por separado.
 - [ ] **Lectura conjunta** · **Pendiente**. Revisar que B conserve su propia trayectoria y se pierda de forma natural bajo A.
 
 **Giro y asiento de la correa B 924–929:** La 929 separa la vuelta del cuero y la sombra que cae en la plantilla, conservando el arco alto de 923. La cuña recupera oscuridad; siguen el ribete claro sobre la suela y la impresión de remate pegado. No se cierra P-02 ni se cambia la nota. [Cotejo y método](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#giro-y-asiento-de-la-correa-b-924929).
@@ -100,7 +100,7 @@ Al cambiar de foco, actualizar solo las comprobaciones intervenidas y mantener l
 
 **15 dic., tanda 10:30 Madrid:** 906 reemplaza los contornos vacíos por un nudo con vuelta y un cabo más largo de dos caras. Se ve en el pie entero, pero el brillo del nudo aún es continuo, queda un resto del lazo viejo y el cuero de la banda sigue regular. 906 queda de estudio sin integrar; 901 de estudio de talón; 889, control tonal; 690, control general; máster intacto. [Cotejo y casillas P-05](../../../conjunto/materiales/revision/REVISION_TRES_ZONAS.md#cruce-del-amarre-y-contacto-con-el-tobillo-902906).
 
-[Candidata de estudio 365, no integración](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/c/imagenes/PIE_CORREA_C_RAIZ_SELECCION.jpg).
+[Candidata de estudio 365, no integración · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/c/imagenes/PIE_CORREA_C_RAIZ_SELECCION.jpg`).
 
 - [ ] **Cuerpo y vuelta lateral** · **Pendiente de cierre final; 365 conservada como estudio**. La 365 recupera el retorno del tobillo. No volver a abrir esa forma por un problema de acabado.
 - [ ] **Canto anterior** · **Pendiente: fuera del foco**. Distinguir el claro del filo de la banda lisa en el frente visible.
@@ -116,7 +116,7 @@ Al cambiar de foco, actualizar solo las comprobaciones intervenidas y mantener l
 
 ## D · lateral del talón
 
-[Observaciones por pieza](../recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md). No se han dado por válidas las inferencias sobre zonas tapadas.
+[Observaciones por pieza · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/es/ejemplos/cuenco/pruebas/pie/correas/conjunto/recorrido-y-forma/revision/REVISION_CORREAS_POR_PIEZA.md`). No se han dado por válidas las inferencias sobre zonas tapadas.
 
 - [ ] **Tramo lateral y anchura** · **Pendiente: anchura sin verificar**. Conservar su estrechez real; no llevarlo al ancho de A o B.
 - [ ] **Canto hacia el talón** · **Pendiente: ensayado**. Distinguir el cambio de plano de la sombra del talón.
@@ -138,7 +138,7 @@ Al cambiar de foco, actualizar solo las comprobaciones intervenidas y mantener l
 
 Rúbrica v2: L2d (0,67 nominal), continuidad del giro; L5c (0,59), distribución del borde tonal; P5a (0,40), contacto pendiente. Sin cálculo del peso efectivo; no se puntuó dos veces. FTS5 fijado, fuentes y láminas abiertas, superposición diagnóstica al 50 % y pie entero; sin QMD.
 
-[Cara inferior de D 578–580](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/imagenes/PIE_CORREA_D_CARA_INFERIOR_COTEJO.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/scripts/estudio_d_cara_inferior.py).
+[Cara inferior de D 578–580 · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/imagenes/PIE_CORREA_D_CARA_INFERIOR_COTEJO.jpg`) · [Script · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/scripts/estudio_d_cara_inferior.py`).
 
 Desde el directorio externo preparado con el grupo `pie-correas` del commit `1a5cc18759baf2c658845d40a97f39caca91fb4e`:
 
@@ -151,7 +151,7 @@ python /path/to/estudio_d_cara_inferior.py original.png CUENCO_MONTAJE_SEPIA.ora
 
 13 dic., tanda 22:30 Madrid. El original separa la curva lateral del talón y la cara de apoyo de la suela. En 452 se funden en una cuña y la superposición no alinea ambos apoyos. Diagnóstico sin repintar ni inferir la unión con C; se conserva 452. Sin cambio de máster, pintura, C ni puntuación; el diagnóstico no cuenta como variante.
 
-[Anclas visibles de D junto al talón](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/imagenes/PIE_CORREA_D_TALON_ANCLAJES.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/scripts/cotejo_d_talon_anclajes.py).
+[Anclas visibles de D junto al talón · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/imagenes/PIE_CORREA_D_TALON_ANCLAJES.jpg`) · [Script · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/scripts/cotejo_d_talon_anclajes.py`).
 
 - [x] **Diagnóstico:** observadas por separado la curva visible, la transición del lateral y el perfil de suela.
 - [ ] **Apoyo:** el registro local no permite fijar ambos límites de la unión. Anclar primero el borde superior y la punta posterior de la suela en cada imagen.
@@ -167,7 +167,7 @@ Preparar el grupo pie-correas en un directorio externo vacío, fijando 4eb3d470b
 
 13 dic., tanda 23:00 Madrid. Se alineó de forma orientativa la cara alta de la suela mediante dos anclas, solo para el cotejo. El original separa piel, cuero y cara de apoyo por cambios de valor y de canto, no por una raya clara continua. Se ensayó un claro dentro de la cara visible del estudio, con la ruta de cuero, el pespunte, la suela y C congelados.
 
-[Giro del cuero junto al apoyo D 536–538](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/imagenes/PIE_CORREA_D_GIRO_APOYO_COTEJO.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/scripts/estudio_d_giro_apoyo.py).
+[Giro del cuero junto al apoyo D 536–538 · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/imagenes/PIE_CORREA_D_GIRO_APOYO_COTEJO.jpg`) · [Script · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/scripts/estudio_d_giro_apoyo.py`).
 
 - [x] **Verificado:** cambian 291, 307 y 273 píxeles, exclusivamente dentro de la zona local.
 - [ ] **536, descartado:** el claro estrecho no separa los planos en el conjunto.
@@ -185,7 +185,7 @@ Preparar el grupo pie-correas en un directorio externo vacío, fijando 718b00f50
 
 13 dic., tanda 23:30 Madrid. Se conservó el anclaje local de la suela para comparar, y se ensayó la sombra solo del lado de la piel sin repintar la C, el pespunte ni la suela. Se comparó una sombra ancha, una concentrada y una interrumpida. El original cambia de plano alrededor del talón sin dibujar un arco de sombra uniforme.
 
-[Límite entre D y el talón 539–541](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/imagenes/PIE_CORREA_D_LIMITE_TALON_COTEJO.jpg) · [Script](../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/scripts/estudio_d_limite_talon.py).
+[Límite entre D y el talón 539–541 · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/imagenes/PIE_CORREA_D_LIMITE_TALON_COTEJO.jpg`) · [Script · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/d/apoyo/scripts/estudio_d_limite_talon.py`).
 
 - [x] **Verificado:** cambian 182, 154 y 170 píxeles, sin cambios fuera de la zona local.
 - [ ] **539, descartado:** la sombra ancha prolonga la cuña oscura, en vez de localizar el apoyo.
