@@ -146,3 +146,41 @@ I sampled twelve heights in A4 and eight sections in A5, raw and at σ1.15, usin
 ```sh
 python remates_a4_a5_1007.py C08_CUENCO_PRUEBA_V1.png SELECCION_999_ESTUDIO.png DONANTES_1007_ESTUDIO.png > remates_a4_a5_1007.csv
 ```
+
+## C3 crest and inner C4 turn
+
+**09:30 Madrid.**
+
+I measured luminance bands and inspected the shapes in the registered original, 999, and 1007. Three-pixel medians are read raw and at σ1.15. Each face is compared with its flank without treating the flank as a material boundary.
+
+- **(correction) C3:** 1007’s y247 peak belongs to the hanging end, not the knot crest. The missing face is at x1236–1240/y229–235. Against the x1243–1246 flank, the original reads +18.10 to +35.81 (smoothed), whereas 999 and 1007 have the opposite sign at every one of the four stations. At y229/231, the left flank also supports the crest, +81.00/+55.92 versus +3.83/+7.33 in 1007. Rebuild that relief using both flanks without copying reference pixels. Protect y≥238 and the loose end’s branch; do not extend the previous patch.
+- **(correction) C4:** the inner turn spreads the light rise over y214–216→220–222 and y220–222→225–227. At x1264/1266 the reference gives +17.79/+36.23 and +16.10/+19.97; 1007 moves the rise earlier (+45.22/+6.78 and +38.87/+13.55). Redistribute the rise across the inner face; do not repeat the y215 outer-edge treatment. Lock the edge at x≥1273 and check the later change at y232–234. Do not apply a uniform gradient through x1268: the reference stops rising there.
+
+**Combined plan:** ten distinct changes before painting. Keep the existing A1–D5 map. Before drawing, verify that none of the masks crosses another region's face, shadow, or control; if one fails, do not draw under the minimum of ten. No change to the archive counter. Rubric F1b (1.10 nominal), L5c (0.59), and P3c (0.50); probe results do not raise the score. 992 retained, 1007 rejected, master untouched.
+
+### Review of all 18 points
+
+- (correction) **A1:** Yes: correct the short contact at x970–980; do not connect ambiguous branches.
+- **A2:** No: the lobe in 1007 has no corresponding edge.
+- (correction) **A3:** Yes: recover the shadow return at y331–347, preserving the edge.
+- (correction) **A4:** Yes: soften just the lower termination at y366–372.
+- (correction) **A5:** Yes: separate the tab from the footbed at x1068–1070; protect the sole.
+- **B1:** No: x1116 already aligns; there is no second anchor.
+- **B2:** No: preserve the comparable width and arc.
+- **B3:** No: the exit is hidden in the reference; do not extend the diagonal.
+- (correction) **B4:** Yes: restore contrast along x1193–1213; protect the endpoint.
+- **C1:** No: the root cannot be separated from its neighboring plane.
+- (correction) **C2:** Yes: recover the lip drop at x1206–1214.
+- (correction) **C3:** Yes: rebuild the upper relief at x1236–1240/y229–235 without touching the loose end.
+- (correction) **C4:** Yes: redistribute contrast onto the inner transition at x1264–1266 without moving the contour.
+- **D1:** No: no stable corresponding anchor at the start.
+- **D2:** No: do not repeat the shift that introduced a step.
+- **D3:** No: protect the inner turn and keep it separate from D5.
+- (correction) **D4:** Yes: strengthen the light transition without moving the measured seat.
+- (correction) **D5:** Yes: y273–275 in skin, without encroaching on the contact or D3.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/caras_c3_c4_1007.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/caras_c3_c4_1007.py)
+
+```sh
+python caras_c3_c4_1007.py C08_CUENCO_PRUEBA_V1.png SELECCION_999_ESTUDIO.png DONANTES_1007_ESTUDIO.png > caras_c3_c4_1007.csv
+```

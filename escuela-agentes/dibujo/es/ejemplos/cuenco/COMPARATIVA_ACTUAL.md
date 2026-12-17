@@ -4,6 +4,8 @@
 
 **[17 dic., 05:30 Madrid · Diez correcciones con muestras separadas 1007 · 5 cotejos desde la 1002 mostrada a las 19:45 (54 desde la lámina 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1007.md).** B1, B4 y C3 recuperan contraste en recorte; C4 conserva la curva. A2 aún se ve como una pieza pegada, así que no se adopta. 992 retenida, máster intacto.
 
+**[Cresta C3 y vuelta interior C4 · 09:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1007.md#cresta-c3-y-vuelta-interior-c4).** Diez correcciones delimitadas y 18 puntos revisados. Sin dibujo nuevo; queda comprobar las máscaras juntas.
+
 **[Ribete A4 y asiento A5 · 09:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1007.md#ribete-a4-y-asiento-a5).** A4 necesita perder el ribete solo al final; A5 necesita separar el asiento sin tocar la suela. Ocho en preparación.
 
 **[Labio C2 y flanco del borrón D5 · 08:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1007.md#labio-c2-y-flanco-del-borrón-d5).** Dos correcciones delimitadas con controles vecinos: C2 y D5. Seis en preparación, sin dibujo nuevo.

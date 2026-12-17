@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**[C3 crest and inner C4 turn · 09:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1007.md#c3-crest-and-inner-c4-turn).** Ten bounded corrections and all 18 points reviewed. No new drawing; check the masks together next.
+
 **[A4 rim and A5 seat · 09:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1007.md#a4-rim-and-a5-seat).** Soften A4 only at its endpoint and separate A5’s seat from the sole without touching the sole. Eight in preparation.
 
 **[C2 lip and D5 blur flank · 08:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1007.md#c2-lip-and-d5-blur-flank).** Two corrections bounded with neighboring controls: C2 and D5. Six in preparation, no new drawing.

@@ -146,3 +146,41 @@ Medí doce alturas de A4 y ocho secciones de A5, en crudo y con σ1,15, usando l
 ```sh
 python remates_a4_a5_1007.py C08_CUENCO_PRUEBA_V1.png SELECCION_999_ESTUDIO.png DONANTES_1007_ESTUDIO.png > remates_a4_a5_1007.csv
 ```
+
+## Cresta C3 y vuelta interior C4
+
+**09:30 Madrid.**
+
+Medí bandas de luminancia y contrasté la forma en el original registrado, 999 y 1007. Usé medianas de 3 px en crudo y σ1,15. La lectura de cada cara se apoya en el flanco contiguo pero no lo convierte en límite de material.
+
+- **(corrección) C3:** el pico en y247 de la 1007 pertenece al cabo que cae, no a la cresta del nudo. La cara que falta está en x1236–1240/y229–235: frente al flanco x1243–1246, el original da +18,10 a +35,81 (suavizado), y 999 y 1007 dan signo negativo en las cuatro estaciones. En y229/231 el flanco izquierdo también sostiene la cresta, +81,00/+55,92 frente a +3,83/+7,33 en 1007. Reconstruir allí el relieve con dos flancos sin copiar píxeles de la referencia. Proteger y≥238 y la rama del cabo; no prolongar el parche del estudio anterior.
+- **(corrección) C4:** la vuelta interior reparte el claro entre y214–216→220–222 y y220–222→225–227. En x1264/1266 la referencia reparte +17,79/+36,23 y +16,10/+19,97; la 1007 adelanta el claro (+45,22/+6,78 y +38,87/+13,55). Redistribuir el avance del claro en la cara interior, no repetir la corrección del borde exterior de y215. Bloquear el canto x≥1273 y contrastar el cambio posterior de y232–234. No aplicar un gradiente uniforme a través de x1268: allí deja de subir en la referencia.
+
+**Plan conjunto:** diez cambios distintos antes de pintar. Se conserva el mapa A1–D5 vigente. Antes de ejecutar, verificar que las máscaras no invadan cara, sombra o control de otra zona; si una se cae, no dibujar por debajo de diez. No hay cambio en el contador del archivo. Rúbrica F1b (1,10 nominal), L5c (0,59) y P3c (0,50); no subir nota por sondas. 992 retenida, 1007 descartada, máster intacto.
+
+### Revisión de los 18 puntos
+
+- (corrección) **A1:** Sí: corregir el contacto corto x970–980; no unir las ramas ambiguas.
+- **A2:** No: la loma de 1007 no tiene borde homólogo.
+- (corrección) **A3:** Sí: recuperar la salida de sombra y331–347, manteniendo el borde.
+- (corrección) **A4:** Sí: suavizar solo el remate inferior y366–372.
+- (corrección) **A5:** Sí: separar pestaña de plantilla en x1068–1070; suela protegida.
+- **B1:** No: x1116 cabe en la misma posición; no hay otro ancla.
+- **B2:** No: conservar el ancho comparable y el arco.
+- **B3:** No: la referencia de salida está cubierta; no extender la diagonal.
+- (corrección) **B4:** Sí: recuperar contraste sobre el recorrido x1193–1213; extremo protegido.
+- **C1:** No: la raíz no se distingue del plano vecino.
+- (corrección) **C2:** Sí: recuperar la caída del labio en x1206–1214.
+- (corrección) **C3:** Sí: rehacer el relieve superior x1236–1240/y229–235 sin tocar el cabo.
+- (corrección) **C4:** Sí: desplazar el contraste a la transición interior x1264–1266 sin mover contorno.
+- **D1:** No: falta ancla homóloga estable en el arranque.
+- **D2:** No: no repetir el traslado que introduce escalón.
+- **D3:** No: conservar el giro interior y la separación respecto a D5.
+- (corrección) **D4:** Sí: reforzar el paso de luz sin mover el asiento medido.
+- (corrección) **D5:** Sí: y273–275 en piel, sin invadir el contacto ni D3.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/caras_c3_c4_1007.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/caras_c3_c4_1007.py)
+
+```sh
+python caras_c3_c4_1007.py C08_CUENCO_PRUEBA_V1.png SELECCION_999_ESTUDIO.png DONANTES_1007_ESTUDIO.png > caras_c3_c4_1007.csv
+```
