@@ -6,6 +6,8 @@
 
 [![1009](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1009_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1009_PIE.jpg) · [Recortes](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1009_RECORTES.jpg)
 
+**[Giro previo A4 y rampa lateral A5 · 15:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1009.md#giro-previo-a4-y-rampa-lateral-a5).** El fallo empieza antes del ribete A4 y a un lado de la pestaña A5. Ocho correcciones delimitadas; sin dibujo nuevo.
+
 **[Entradas de A1 y A3 · 14:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1009.md#entradas-de-a1-y-a3).** Dos tramos antes de las máscaras de la 1009 explican la continuidad que falta. Seis correcciones delimitadas; sin dibujo nuevo.
 
 **[Empalme del frente C3 y entrada a C4 · 14:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1009.md#empalme-del-frente-c3-y-entrada-a-c4).** El frente C3 aún gira tarde y falta continuidad antes de la vuelta C4. Cuatro propuestas delimitadas; sin dibujo nuevo.

@@ -52,3 +52,13 @@ Las sondas Y′ son comprobaciones dirigidas, no una nota ni diez repeticiones. 
 - **A3 (corrección):** en y330/333/336, antes de la máscara de 1009, la cara derecha solo sube 1/7/12 niveles desde el valle; en la referencia sube 61/72/59. El valle se adelanta 3/2/1 px en x. Reconstruir la entrada superior como dos superficies con un enlace progresivo hacia y339; no repetir el realce inferior y no forzar la fila y327, donde la sonda de la copia toca el límite.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/entradas_a1_a3.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_entradas_a1_a3.py)
+
+
+## Giro previo A4 y rampa lateral A5
+
+17 dic / Dec 17 · 15:00 Madrid. 21 secciones por imagen, luminancia Y′ suavizada con σ=1,05 sobre el registro vigente. Las muestras cuantifican superficies y no la anchura del cuero. F1b (curva, nominal 1,10), P5a (apoyo, 0,40) y L5c (arista tonal, 0,59); sin subir nota. 992 retenida, 1009 no adoptada, máster y archivo intactos (2/100).
+
+- **A4 (corrección):** en y356–362, antes del retoque inferior, el valle de 1009 aparece 5–6 px a la derecha y el ascenso posterior es +63 a +71 niveles frente a +14 a +17. La geometría del valle por sí sola no acredita un borde de cuero. Reconstruir la transición ancha entre caras en esa entrada, sin mover toda la correa ni tratar el valle de y354, que toca el límite. Conservar la comprobación terminal y373 por separado.
+- **A5 (corrección):** en x1058–1062 coinciden las tres crestas en y400. La rampa anterior sube +0 a +12 niveles en 1009 frente a +55 a +63 en el original; la caída exterior ya tiene el signo correcto. Reconstruir el flanco lateral que entrega al canto, sin tocar su trayectoria ni repetir la sombra central de x1066–1070. x1078–1080 queda fuera: las crestas detectadas llegan al límite.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/giro_a4_rampa_a5.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_giro_a4_rampa_a5.py)

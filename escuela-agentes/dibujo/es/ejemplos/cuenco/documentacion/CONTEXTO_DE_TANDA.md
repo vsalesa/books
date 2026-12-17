@@ -2,6 +2,8 @@
 
 **[17 dic., 13:00 Madrid · Diez planos separados 1009 · 7 cotejos desde la 1002 mostrada a las 19:45 (56 desde la lámina 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1009.md).** Mejoran las diez sondas elegidas, pero el pie entero aún no recupera los apoyos B4 y D4 ni el volumen del nudo. 1009 no se adopta; 992 retenida, máster intacto.
 
+**[Giro previo A4 y rampa lateral A5 · 15:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1009.md#giro-previo-a4-y-rampa-lateral-a5).** El fallo empieza antes del ribete A4 y a un lado de la pestaña A5. Ocho correcciones delimitadas; sin dibujo nuevo.
+
 **[Entradas de A1 y A3 · 14:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1009.md#entradas-de-a1-y-a3).** Dos tramos antes de las máscaras de la 1009 explican la continuidad que falta. Seis correcciones delimitadas; sin dibujo nuevo.
 
 **[Empalme del frente C3 y entrada a C4 · 14:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1009.md#empalme-del-frente-c3-y-entrada-a-c4).** El frente C3 aún gira tarde y falta continuidad antes de la vuelta C4. Cuatro propuestas delimitadas; sin dibujo nuevo.

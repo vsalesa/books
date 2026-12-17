@@ -52,3 +52,13 @@ The targeted Y′ probes are checks, not a score or ten repeat tests. No checkli
 - **A3 (corrección):** at y330/333/336, upstream of the 1009 mask, the right face rises only 1/7/12 levels from the valley, versus 61/72/59 in the reference. The valley sits 3/2/1 px to the left. Rebuild the upper entrance as two surfaces with a progressive join towards y339; do not repeat the lower highlight or force row y327, where the study probe hits the limit.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/entradas_a1_a3.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_entradas_a1_a3.py)
+
+
+## A4 entry turn and A5 lateral ramp
+
+17 dic / Dec 17 · 15:00 Madrid. 21 sections per image, Y′ luminance smoothed at σ=1.05 on the current registration. Samples quantify surfaces, not leather width. F1b (curve, nominal 1.10), P5a (contact, 0.40), and L5c (tonal edge, 0.59); no score increase. 992 retained, 1009 not adopted, master and archive unchanged (2/100).
+
+- **A4 (corrección):** at y356–362, upstream of the lower edit, the 1009 valley sits 5–6 px to the right and its following rise is +63 to +71 levels versus +14 to +17. The valley path alone does not establish a leather edge. Rebuild the broad transition between faces at the entrance without shifting the whole strap or using y354, where the valley hits a limit. Keep the y373 terminal check separate.
+- **A5 (corrección):** at x1058–1062 all three ridges align at y400. The upstream ramp rises +0 to +12 levels in 1009 versus +55 to +63 in the reference; the outer fall already has the correct sign. Rebuild the lateral face leading into the rim without shifting the ridge or repeating the x1066–1070 shadow edit. Exclude x1078–1080: detected ridges hit a window limit.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/giro_a4_rampa_a5.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_giro_a4_rampa_a5.py)
