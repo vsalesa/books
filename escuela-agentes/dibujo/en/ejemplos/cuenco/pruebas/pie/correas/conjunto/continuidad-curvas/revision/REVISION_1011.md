@@ -51,3 +51,11 @@ Registered horizontal cuts, A3 x1050–1084 and A4 x1096–1134; checked at 3×.
 - **D5:** a lit skin plane is missing, not just a single blur spot. Left of the contact shadow, x1258–1262 at y273–277 sits 19–23 Y′ levels too dark at σ1.2. At x1266, y269 matches and is protected; x1270 reverses sign between y269 and y277. Prepare only the inner skin plane with a continuous fade into the untouched area; do not correct contact shadow under the same mask.
 
 Registered reference and 1011; vertical cuts for C2 and horizontal cuts for C3/D5 at σ0.85/1.2/1.65, with the planes checked at 3×. No new test; 992 retained, master unchanged, archive 4/100.
+
+## 22:00 Madrid · B1 and D4: correct the plane receiving the shadow
+
+- **B1:** the 1011 lip edit leaves the receiving skin unresolved. At y316 for x1112/1116/1120, 1011 reads 218/211/189 versus reference 183/187/162 (σ1.2). The difference persists across smoothing scales. Prepare a penumbra that falls from the lip into the skin, not another dark band on the leather or a shift at the A junction. Preserve x1128–1132 and the y308–312 lip.
+- **D4:** at y335 and x1254/1260/1266, the receiving footbed face is 21/11/27 levels darker (σ1.2); x1272 matches at 157 and serves as a control. Prepare continuity on that face without moving the exterior edge or chasing the large plane change near y339 toward x1272.
+- **Candidate batch:** A1, A3, A4, A5, B1, C2, C3, C4, D4 and D5. Keep B4 out: the footbed rim is not the strap endpoint. Before rendering, review all 18 points, validate disjoint masks and 10 real edits, and inspect the whole foot with an overlay. A test base can preserve B2/B3 and D2 partials from 1011 without promoting it to master.
+
+Registered vertical cuts, Y′ at σ0.85/1.2/1.65, planes inspected at 3×. No new test; 992 retained, master unchanged, archive 4/100.

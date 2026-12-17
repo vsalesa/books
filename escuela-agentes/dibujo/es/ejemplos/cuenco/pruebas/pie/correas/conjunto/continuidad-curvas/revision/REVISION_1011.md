@@ -51,3 +51,11 @@ Cortes horizontales registrados, A3 x1050–1084 y A4 x1096–1134; se comprobó
 - **D5:** falta superficie de piel clara, no solo quitar un punto de borrón. A la izquierda de la sombra de contacto, x1258–1262 entre y273 y277 queda 19–23 niveles Y′ por debajo a σ1,2. En x1266, y269 coincide y se protege; x1270 cambia de signo entre y269 y y277. Preparar únicamente el plano interior de piel, con transición continua hacia el área sin tocar; no corregir la sombra de contacto en la misma máscara.
 
 Original registrado y 1011; cortes verticales para C2 y horizontales para C3/D5 a σ0,85/1,2/1,65, y separación de planos comprobada a 3×. Sin prueba nueva; 992 retenida, máster intacto, archivo 4/100.
+
+## 22:00 Madrid · B1 y D4: corregir el plano que recibe la sombra
+
+- **B1:** el retoco de 1011 centrado en el labio deja sin resolver la piel que recibe la sombra. En y316 para x1112/1116/1120, 1011 marca 218/211/189 frente a 183/187/162 de referencia (σ1,2). La diferencia se mantiene al cambiar el suavizado. Preparar una penumbra que salga del labio y decaiga en el plano de piel, no oscurecer otra vez el cuero ni mover la unión con A. Conservar x1128–1132 y el labio y308–312.
+- **D4:** en y335, x1254/1260/1266 pierde 21/11/27 niveles de la cara de plantilla que recibe el apoyo (σ1,2); x1272 coincide en 157 y sirve de control. Preparar continuidad en la cara receptora, sin tocar el borde exterior ni perseguir el cambio de plano grande que aparece en y339 al avanzar hacia x1272.
+- **Tanda candidata:** A1, A3, A4, A5, B1, C2, C3, C4, D4 y D5. B4 sigue fuera: el reborde de plantilla no es el extremo de la correa. Antes de ejecutar, revisar los 18 puntos, validar máscaras disjuntas y 10 cambios reales y revisar el pie completo con superposición. La base de prueba puede conservar B2/B3 y los parciales de D2 de 1011 sin adoptarla como máster.
+
+Cortes verticales registrados, Y′ a σ0,85/1,2/1,65, y lectura de planos a 3×. Sin prueba nueva; 992 retenida, máster intacto, archivo 4/100.
