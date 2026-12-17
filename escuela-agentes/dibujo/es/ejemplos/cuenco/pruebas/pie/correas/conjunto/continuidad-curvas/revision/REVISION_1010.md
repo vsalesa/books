@@ -43,3 +43,11 @@ Mismas escalas y registro. B2: derivada vertical negativa en y266–326; D2: hor
 - **C1:** el labio inferior está 5–6 px más arriba en x1140/1144 y a ≤2 px desde x1148/1152. El superior cerca de x1140 sale del marco útil; no usar la lectura inferior para trasladar toda la cinta ni afirmar un ancho. Preparar solo el empalme inferior, conservando el tramo desde x1152 y sin invadir C2.
 
 Mismo registro y escalas del cotejo anterior; cortes verticales, B1 y293–325, C1 y176–233. Puntos sobre transiciones visibles, no anchuras. Sin nueva salida; 992 retenida, máster intacto, archivo 3/100.
+
+## 18:00 Madrid · Salida distal de A y separación del cabo D1
+
+- **A1, tramo distal (x1016–1032, fuera de 1010):** la salida al plano de los dedos está 3–7 px más abajo que en el original a las tres escalas. En el original, la caída a la sombra la precede de forma estable en y289/291/292; el pico anterior que se ve en 1010 no sigue esa rama. Preparar una sola transición amplia sombra–piel anclada al arco, sin sumar una raya clara ni desplazar A2. Parar antes de x1040, donde compiten ramas.
+- **A2:** no trasladar la cara superior. Entre x1048 y 1080 cambian el plano ocluido y los máximos entre escalas; ninguna medición nueva fija los dos bordes de la correa.
+- **D1:** a y246–250 y σ1,2, el original conserva dos subidas interiores (x1266–67 y x1273–74) antes del borde hacia el fondo en x1281–82. 1010 deja una rampa dominante en x1275–77 y pierde el segundo resalte interior; la lectura se confirma a σ0,85 y 1,65. Preparar separación tonal de cabo y cuero únicamente por dentro del borde. Proteger y254 (anclaje de D2) y no extender el ajuste a D5.
+
+Cortes verticales en A, y243–308; horizontales en D, x1248–1295, con el mismo registro y escalas anteriores. No se infiere anchura. Sin nueva salida; 992 retenida, máster intacto, archivo 3/100.

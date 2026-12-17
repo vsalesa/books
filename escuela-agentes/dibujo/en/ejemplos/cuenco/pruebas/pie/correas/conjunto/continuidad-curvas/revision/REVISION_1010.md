@@ -43,3 +43,11 @@ Same scales and registration. B2: negative vertical derivative at y266–326; D2
 - **C1:** the lower lip is 5–6 px higher at x1140/1144 and within 2 px by x1148/1152. The upper lip near x1140 leaves the usable frame; do not use the lower transition to shift the whole strap or infer a width. Prepare only the lower junction, retaining the segment from x1152 and avoiding C2.
 
 Same registration and scales as above; vertical cuts, B1 y293–325, C1 y176–233. Visible transitions, not widths. No new render; 992 retained, master unchanged, archive 3/100.
+
+## 18:00 Madrid · Distal A exit and D1 loose-end separation
+
+- **A1, distal segment (x1016–1032, outside 1010):** the transition into the toe plane is 3–7 px lower than the reference at all three scales. In the reference, the fall into shadow consistently precedes it at y289/291/292; the weaker preceding peak in 1010 does not follow that branch. Prepare one broad shadow-to-skin transition anchored to the arc, without adding a bright stripe or shifting A2. Stop before x1040, where branches compete.
+- **A2:** do not shift the upper face. Across x1048–1080 the occluded plane and gradient peaks vary with scale; no new measurement fixes both strap edges.
+- **D1:** across y246–250 at σ1.2 the reference retains two inner rises (x1266–67 and x1273–74) before the background edge at x1281–82. 1010 leaves one dominant ramp at x1275–77 and loses the second inner rise; σ0.85 and 1.65 confirm the split. Prepare tonal separation between loose end and leather only inside the edge. Protect y254 (D2 anchor) and do not extend into D5.
+
+Vertical A cuts y243–308 and horizontal D cuts x1248–1295, same registration and scales as above. No width inferred. No new render; 992 retained, master unchanged, archive 3/100.
