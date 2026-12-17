@@ -40,3 +40,23 @@ Reproducción desde cualquier directorio, con Python, Pillow, NumPy y SciPy:
 ```sh
 python registrar_a_1007.py C08_CUENCO_PRUEBA_V1.png SELECCION_999_ESTUDIO.png DONANTES_1007_ESTUDIO.png > registro_a_1007.csv
 ```
+
+## Contacto visible de A1
+
+**06:30 Madrid.**
+
+La salida de A sobre los dedos deja ver un contacto oscuro de cuero y piel, distinto del giro superior de A2 contra el paño. Sin forzar un traslado de A, muestreé ese contacto en ocho estaciones, tres columnas por estación (−2/0/+2 px) y dos escalas (σ1 y 1,8). Se descarta el pico de subida inferior a 2,8 niveles/px, o con competidor separado ≥4 px y al menos el 80 % de su fuerza. Una estación exige 5 de 6 sondas y dispersión ≤4 px. La medida vertical describe la posición de una transición tonal visible, no anchura ni desplazamiento perpendicular.
+
+- x950 y x960: conservar inicio (313/307 en ambos estudios frente a 312/307).
+- x970–980: la transición está más abajo (306,5/304 frente a 303/302). Es una sola candidata de continuidad, no dos cambios. Verificar la unión con la sombra bajo el cuero antes de fijar la guía.
+- x990–1000: referencia ambigua (3/6 en x990; rango de 8 px en x1000). No interpolar ni ocupar esa piel con cuero.
+- x1010–1020: las transiciones están en 301,5/302 frente a 300,5/298,5. El segundo tramo cambia de pendiente al entrar en la vuelta; verificar rama visible antes de agruparlo con A1. No contar otro cambio.
+- A2 no hereda estos anclajes: su cresta toca paño, piel y fondo, no la yema que define esta serie. No repintar la loma ni extrapolar el contacto de A1 a esa cresta.
+
+**Estado:** A1, candidata por perfilar y confirmar, no ejecutada. Criterios F1b (1,10 nominal) y P3c (0,50 nominal), sin doble penalización, nota intacta. 1007 sin adoptar; 992 retenida, máster intacto. Siguiente: cerrar un empalme visible entre A1 y A3, o dejarlos separados donde haya oclusión, y verificar los demás IDs antes de pintar.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/recorrido_a1_1007.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/recorrido_a1_1007.py)
+
+```sh
+python recorrido_a1_1007.py C08_CUENCO_PRUEBA_V1.png SELECCION_999_ESTUDIO.png DONANTES_1007_ESTUDIO.png > recorrido_a1_1007.csv
+```

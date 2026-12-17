@@ -40,3 +40,23 @@ Reproduce from any directory with Python, Pillow, NumPy and SciPy:
 ```sh
 python registrar_a_1007.py C08_CUENCO_PRUEBA_V1.png SELECCION_999_ESTUDIO.png DONANTES_1007_ESTUDIO.png > registro_a_1007.csv
 ```
+
+## Visible A1 contact
+
+**06:30 Madrid.**
+
+Where A passes over the toes, there is a visible dark leather-to-skin contact distinct from A2's upper turn against the cloth. Without forcing a shift of A, I sampled eight stations across that contact, using three columns per station (−2/0/+2 px) and two scales (σ1 and 1.8). Reject a rising peak below 2.8 levels/px, or with a competitor ≥4 px away and at least 80% as strong. A station needs 5 of 6 probes and a spread ≤4 px. The vertical reading describes where the visible tonal transition sits, not width or perpendicular displacement.
+
+- x950 and x960: preserve the start (313/307 in both studies versus 312/307).
+- x970–980: the transition is lower (306.5/304 versus 303/302). This is one continuity candidate, not two changes. Verify its join to the shadow under the leather before finalizing a guide.
+- x990–1000: ambiguous reference (3/6 at x990; 8 px spread at x1000). Do not interpolate or paint leather over that skin.
+- x1010–1020: transitions sit at 301.5/302 versus 300.5/298.5. The second stretch changes slope on entry to the turn; verify the visible branch before grouping it with A1. Do not count another change.
+- A2 does not inherit these anchors: its crest meets cloth, skin, and background, not the toe pad defining this series. Do not repaint the lobe or extrapolate A1's contact to that crest.
+
+**Status:** A1 is a candidate to refine and confirm, not executed. Criteria F1b (1.10 nominal) and P3c (0.50 nominal), no double-counting; score unchanged. 1007 not adopted, 992 retained, master untouched. Next: verify a visible join between A1 and A3 or leave them separate where occluded, and check the remaining IDs before painting.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/recorrido_a1_1007.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/recorrido_a1_1007.py)
+
+```sh
+python recorrido_a1_1007.py C08_CUENCO_PRUEBA_V1.png SELECCION_999_ESTUDIO.png DONANTES_1007_ESTUDIO.png > recorrido_a1_1007.csv
+```
