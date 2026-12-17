@@ -1,9 +1,0 @@
-# Decidir con evidencia
-
-[English edition](../../en/wiki/DECIDIR_CON_EVIDENCIA.md)
-
-Antes de intervenir, hace falta identificar **la versión que se conserva, los pendientes pertinentes y las dependencias vecinas, el criterio exacto y el antes/después que permite juzgarlo**. Para una decisión visual se añade referencia original y variante comparable, sin mezcla y a escala de entrega. Una respuesta de búsqueda útil no demuestra que esas imágenes se hayan inspeccionado.
-
-- Si no cabe todo, eliminar primero búsquedas suplementarias, duplicados y resúmenes irrelevantes. No recortar a mitad una evidencia necesaria ni llenar el hueco con la nota más parecida.
-- Si falta un dato, marcarlo e indicar cómo obtenerlo. Separar **paquete documental encontrado**, **imagen inspeccionada** y **decisión artística validada**.
-- [Paquete de contexto](../skills/copiar-por-observacion/GESTION_CONTEXTO.md) · [Conservar pendientes fuera del foco](../skills/copiar-por-observacion/CONTROL_COBERTURA.md#arrastre-de-pendientes) · [Detección sin pistas](../skills/copiar-por-observacion/REVISION_AUTONOMA.md).

@@ -1,7 +1,0 @@
-id,requested_lo,requested_hi,anchored_lo,anchored_hi,pairs,state,base_mae_px,out_of_fold_mae_px,common_turns,max_extra_turn_deg,max_delta_px,1001_mae_on_available_rows
-A1,921,949,921,949,28,hold: weak gain or angular evidence,3.49,1.213,19.0,26.534,5.76,1.589
-A3,326,357,326,355,21,insufficient contiguous evidence
-A4,351,371,351,371,14,insufficient contiguous evidence
-B3,1137,1153,1137,1153,12,insufficient contiguous evidence
-B4,1187,1204,1187,1203,17,hold: weak gain or angular evidence,2.921,2.179,9.0,31.251,2.163,1.256
-C4,198,222,198,219,22,hold: weak gain or angular evidence,3.755,2.933,14.0,35.879,3.146,1.598
