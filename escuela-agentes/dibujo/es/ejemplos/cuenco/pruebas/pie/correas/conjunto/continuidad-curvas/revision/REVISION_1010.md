@@ -29,3 +29,10 @@ Las sondas Y′ son dirigidas, no una nota. No se cierra ninguna casilla. No rep
 - **D3:** la rama interior entre y294 e y314 coincide a ±2 px. En y322 hay varias ramas en el original; la interior mantiene 2–4 px de diferencia y el gradiente de 1010 es 5–7 niveles de luminancia/px menor. Conservar y294–314 como control. Antes de corregir la transición a D4, separar la sombra adherida del labio y validar con cortes intermedios que no se une a la rama exterior.
 
 Cotejo sobre el PNG de 1010 y original registrado con `registered` (script 1009): Y′ 0,2126 R + 0,7152 G + 0,0722 B, suavizado gaussiano σ 0,85/1,2/1,65 px, derivada central. B3: cortes verticales, y302–362, gradiente positivo; D3: horizontales, x1249–1292, negativo. Son transiciones de tono, no medidas de anchura. Sin nueva salida, sin cambios al máster; 992 retenida, archivo 3/100.
+
+## 17:00 Madrid · Bordes exteriores B2 y D2
+
+- **B2:** conservar x1132–1180 (máximos a ≤1 px). En x1140–1172, el borde de 1010 tiene 2,5–10,7 niveles Y′/px de exceso de pendiente a las tres escalas. Preparar suavizado continuo localizado sin mover el borde, estrechar B ni tocar B3.
+- **D2:** conservar y296–310 (≤1 px). En y260–272, el borde de 1010 queda 3–4 px hacia dentro; y254 coincide a 1 px, no se mueve el cabo D1. En y314–324, el borde de cuero se queda 2–7 px hacia fuera; desde y322 el pico más fuerte del original ya es la suela. Preparar entrada y retorno a ambos lados del anclaje, sin prolongar la curva sobre la suela ni tocar D3/D5.
+
+Mismas escalas y registro. B2: derivada vertical negativa en y266–326; D2: horizontal positiva en x1276–1309, ramas seguidas a 3×. Posición de transición, no anchura. Sin nueva prueba; 992 retenida, máster intacto, archivo 3/100.

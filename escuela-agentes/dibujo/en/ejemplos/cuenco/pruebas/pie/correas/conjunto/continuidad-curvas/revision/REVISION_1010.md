@@ -29,3 +29,10 @@ The targeted Y′ probes are not a score. No checklist items close. Do not retry
 - **D3:** the inner branch from y294 to y314 matches within 2 px. At y322 the reference has competing branches; the inner one remains 2–4 px apart and the 1010 gradient is 5–7 luma levels/px weaker. Keep y294–314 as a control. Before correcting the transition to D4, separate contact shadow from the lip and use intermediate sections to ensure the trace does not jump to the outer branch.
 
 Compared the 1010 PNG with the registered reference using `registered` (1009 script): Y′ 0.2126 R + 0.7152 G + 0.0722 B, Gaussian σ 0.85/1.2/1.65 px, central derivative. B3: vertical sections, y302–362, positive gradient; D3: horizontal, x1249–1292, negative. These are tonal transitions, not width measurements. No new render or master change; 992 retained, archive 3/100.
+
+## 17:00 Madrid · Outer B2 and D2 edges
+
+- **B2:** preserve x1132–1180 (peaks within 1 px). At x1140–1172, the 1010 edge slope exceeds the reference by 2.5–10.7 Y′ levels/px at all three scales. Prepare localized, continuous softening without edge movement, narrowing B or touching B3.
+- **D2:** preserve y296–310 (within 1 px). At y260–272, the 1010 edge is 3–4 px inward; y254 matches within 1 px, so keep the D1 loose end. At y314–324, the leather edge remains 2–7 px outward; from y322 the strongest reference peak belongs to the sole. Prepare entry and return on either side of the anchor; do not extend onto the sole or touch D3/D5.
+
+Same scales and registration. B2: negative vertical derivative at y266–326; D2: positive horizontal derivative at x1276–1309, branches traced at 3×. Transition positions, not widths. No new test; 992 retained, master unchanged, archive 3/100.
