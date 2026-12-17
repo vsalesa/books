@@ -42,3 +42,13 @@ Las sondas Y′ son comprobaciones dirigidas, no una nota ni diez repeticiones. 
 - **C4 (corrección):** la vuelta cambia qué mitad concentra el ascenso. En el enlace x1258→1260, el segundo ascenso del original crece de +21 a +34 niveles, mientras la copia salta de −1 a +39. Resolver la continuidad en esa entrada, no repetir la corrección interior de x1264–1266. Mantener el tramo x1268–1272 como control excluido, y no tocar el canto exterior.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/empalme_c3_c4.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_empalme_c3_c4.py)
+
+
+## Entradas de A1 y A3
+
+17 dic / Dec 17 · 14:30 Madrid. Y′ con suavizado σ=0,8 sobre el mismo registro. Son mínimos y subidas de tono, no bordes físicos ni anchuras. F1b (curva, nominal 1,10) y L5c (arista tonal, 0,59); sin subir nota. 992 retenida, 1009 no adoptada, máster y archivo intactos (2/100).
+
+- **A1 (corrección):** en x952, x955 y x960, el gradiente de contacto coincide en y311/309/307, pero el fondo de la sombra es 68–71 niveles más claro y su mínimo queda 2–4 px más abajo. Preparar la masa de sombra anterior a x968 sin llevarse el contacto ni el plano de los dedos. x962 cambia de rama y x965 queda al límite; no usarlos para mover el arco.
+- **A3 (corrección):** en y330/333/336, antes de la máscara de 1009, la cara derecha solo sube 1/7/12 niveles desde el valle; en la referencia sube 61/72/59. El valle se adelanta 3/2/1 px en x. Reconstruir la entrada superior como dos superficies con un enlace progresivo hacia y339; no repetir el realce inferior y no forzar la fila y327, donde la sonda de la copia toca el límite.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/entradas_a1_a3.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_entradas_a1_a3.py)

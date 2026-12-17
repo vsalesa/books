@@ -6,6 +6,8 @@
 
 [![1009](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1009_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1009_PIE.jpg) · [Crops](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1009_RECORTES.jpg)
 
+**[A1 and A3 entrances · 14:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1009.md#a1-and-a3-entrances).** Two sections upstream of the 1009 masks explain the missing continuity. Six corrections scoped; no new drawing.
+
 **[C3 front-face join and entry to C4 · 14:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1009.md#c3-front-face-join-and-entry-to-c4).** The C3 front face still turns late and C4 lacks continuity at its entrance. Four proposals scoped; no new drawing.
 
 **[Continuity at the B4 and D4 contacts · 13:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1009.md#continuity-at-the-b4-and-d4-contacts).** Scoped the contact breaks outside 1009's successful probes. No new drawing.

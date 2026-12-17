@@ -6,6 +6,8 @@
 
 [![1009](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1009_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1009_PIE.jpg) · [Recortes](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1009_RECORTES.jpg)
 
+**[Entradas de A1 y A3 · 14:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1009.md#entradas-de-a1-y-a3).** Dos tramos antes de las máscaras de la 1009 explican la continuidad que falta. Seis correcciones delimitadas; sin dibujo nuevo.
+
 **[Empalme del frente C3 y entrada a C4 · 14:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1009.md#empalme-del-frente-c3-y-entrada-a-c4).** El frente C3 aún gira tarde y falta continuidad antes de la vuelta C4. Cuatro propuestas delimitadas; sin dibujo nuevo.
 
 **[Continuidad de los apoyos B4 y D4 · 13:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1009.md#continuidad-de-los-apoyos-b4-y-d4).** Delimitados los tramos donde se rompe el apoyo, fuera de las sondas acertadas de la 1009. Sin dibujo nuevo.

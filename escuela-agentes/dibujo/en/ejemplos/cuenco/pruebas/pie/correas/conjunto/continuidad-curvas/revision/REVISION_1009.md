@@ -42,3 +42,13 @@ The targeted Y′ probes are checks, not a score or ten repeat tests. No checkli
 - **C4 (corrección):** the turn changes which half carries most of the rise. Between x1258 and x1260 the reference's second rise grows from +21 to +34 levels, whereas the study jumps from −1 to +39. Improve continuity at that entrance rather than repeating the inner x1264–1266 correction. Keep x1268–1272 excluded as a control and do not touch the exterior rim.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/empalme_c3_c4.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_empalme_c3_c4.py)
+
+
+## A1 and A3 entrances
+
+17 dic / Dec 17 · 14:30 Madrid. Y′ smoothed at σ=0.8 on the same registration. These are tonal minima and rises, not physical borders or widths. F1b (curve, nominal 1.10) and L5c (tonal edge, 0.59); no score increase. 992 retained, 1009 not adopted, master and archive unchanged (2/100).
+
+- **A1 (corrección):** at x952, x955, and x960 the contact gradient aligns at y311/309/307, but the shadow floor is 68–71 levels brighter and its minimum lies 2–4 px lower. Prepare the shadow mass before x968 without dragging the contact or toe plane. x962 shifts branch and x965 hits the limit; do not use them to shift the arch.
+- **A3 (corrección):** at y330/333/336, upstream of the 1009 mask, the right face rises only 1/7/12 levels from the valley, versus 61/72/59 in the reference. The valley sits 3/2/1 px to the left. Rebuild the upper entrance as two surfaces with a progressive join towards y339; do not repeat the lower highlight or force row y327, where the study probe hits the limit.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/entradas_a1_a3.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_entradas_a1_a3.py)

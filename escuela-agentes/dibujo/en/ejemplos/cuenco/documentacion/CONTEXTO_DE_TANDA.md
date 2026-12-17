@@ -2,6 +2,8 @@
 
 **[Dec 17, 13:00 Madrid · Ten separate planes 1009 · 7 comparisons since 1002 was shown at 19:45 (56 since plate 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1009.md).** All ten selected probes improve, but the full foot still lacks convincing contact at B4/D4 and volume in the knot. 1009 not adopted; 992 retained, master untouched.
 
+**[A1 and A3 entrances · 14:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1009.md#a1-and-a3-entrances).** Two sections upstream of the 1009 masks explain the missing continuity. Six corrections scoped; no new drawing.
+
 **[C3 front-face join and entry to C4 · 14:00 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1009.md#c3-front-face-join-and-entry-to-c4).** The C3 front face still turns late and C4 lacks continuity at its entrance. Four proposals scoped; no new drawing.
 
 **[Continuity at the B4 and D4 contacts · 13:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1009.md#continuity-at-the-b4-and-d4-contacts).** Scoped the contact breaks outside 1009's successful probes. No new drawing.
