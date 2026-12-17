@@ -32,3 +32,15 @@
 Axis-oriented transects on registered images at three scales with ±1 px offsets. Peaks locate visible branches but do not establish leather width. Next: scope the rest of the map and validate the surfaces at held-out stations. No render before ten new changes.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/bordes_largos_1005.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/bordes_largos_1005.py)
+
+<a id="recorridos-b1-b4-d4"></a>
+
+### B1 crossing and B4/D4 support · Dec 17, 03:00 Madrid
+
+- (corrección) **B1:** carry the upper leather junction to x1133 without moving the lower boundary against the skin or narrowing the strap. At x1113, 1005 brings the drop to y307 (reference y306), but at x1128 it stays at y306 in all nine transects (reference y309–312) and nearly loses its contrast at x1133. Follow x1113/y306 → x1123/y309 → x1133/y313–314; use x1118 to check branch identity rather than as a single anchor. The lower boundary at x1118 already matches at y314–315 and is protected. P3c (0.50 nominal).
+- (corrección) **B4:** rebuild the continuous receiving surface between x1193 and x1213. The reference footbed transition runs at y350 → 348–349 → 346–347 (x1193/1203/1213). 1005 swings through y353–354, y346–347 and y352–353: the middle overshoots without joining the ends. Do not follow the branch switch at x1218 or move the sole rim. P5a (0.40 nominal).
+- (corrección) **D4:** follow the entire heel seat rather than darkening the entry. At x1264 the reference rises to the receiving face at y328–329, +49.0 to +59.9 between the two samples; 1005 gives y331 and only +9.0 to +12.4. Anchors x1249/y332–334, x1259/y329–330, x1269/y328–329 and x1274/y327–328; hold the outer rim and check x1254 and x1264 to prevent another dark spot. P5a (0.40 nominal).
+
+Registered reference checked against 999/1005 with lateral offsets of 1 px and three scales. These maxima show material transitions, not widths. Six ready: A2, A3, B1, B4, C4, and D4. Next: scope A5, C2, C3, and the remaining D5 blur without undoing useful partial results.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/recorridos_b1_b4_d4_1005.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/recorridos_b1_b4_d4_1005.py)

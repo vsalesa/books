@@ -32,3 +32,15 @@
 Sondas orientadas al eje más normal de cada tramo, registro deloriginal y tres escalas con ±1 px. Estos picos localizan ramas visibles y no demuestran la anchura del cuero. Siguiente: preparar el resto del mapa y revisar continuidad de las caras con estaciones no usadas para trazarlas. No renderizar hasta reunir diez cambios nuevos.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/bordes_largos_1005.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/bordes_largos_1005.py)
+
+<a id="recorridos-b1-b4-d4"></a>
+
+### Cruce B1 y apoyos B4/D4 · 17 dic., 03:00 Madrid
+
+- (corrección) **B1:** prolongar la juntura alta del cuero hasta x1133, sin mover el límite inferior que revela la piel ni estrechar la correa. En x1113 1005 acerca la caída a y307 (original y306), pero en x1128 queda en y306 en nueve de nueve cortes (original y309–312) y en x1133 cae casi sin contraste. Usar el recorrido x1113/y306 → x1123/y309 → x1133/y313–314; x1118 es un control de rama, no un ancla única. El límite inferior en x1118 ya coincide en y314–315 y se protege. P3c (0,50 nominal).
+- (corrección) **B4:** reconstruir el plano receptor continuo entre x1193 y x1213. El original centra el paso a plantilla en y350 → 348–349 → 346–347 (x1193/1203/1213). 1005 oscila entre y353–354, y346–347 e y352–353: el tramo central corrige y se pasa sin unir los dos extremos. No perseguir el cambio de rama en x1218 ni mover el canto de la suela. P5a (0,40 nominal).
+- (corrección) **D4:** seguir todo el apoyo del talón, no un punto oscuro en la entrada. En x1264 el original sube a la cara receptora en y328–329, +49,0 a +59,9 entre las dos muestras; 1005 en y331 y sólo +9,0 a +12,4. Anclas x1249/y332–334, x1259/y329–330, x1269/y328–329 y x1274/y327–328; conservar borde exterior y validar en x1254 y x1264 para que no reaparezca la mancha. P5a (0,40 nominal).
+
+Original registrado y cotejo sobre 999/1005, con traslaciones laterales de 1 px y tres escalas. Los máximos de estas sondas indican cambios de plano, no anchuras. Seis puntos preparados: A2, A3, B1, B4, C4 y D4. Siguiente: delimitar A5, C2, C3 y el residuo D5 sin deshacer las zonas parcialmente útiles.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/recorridos_b1_b4_d4_1005.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/recorridos_b1_b4_d4_1005.py)
