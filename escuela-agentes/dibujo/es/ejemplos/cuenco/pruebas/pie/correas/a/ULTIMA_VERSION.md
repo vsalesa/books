@@ -1,5 +1,9 @@
 # Correa A · Última versión de estudio
 
+**[17 dic., 13:00 Madrid · Diez planos separados 1009 · 7 cotejos desde la 1002 mostrada a las 19:45 (56 desde la lámina 953).](../conjunto/continuidad-curvas/revision/REVISION_1009.md).** Mejoran las diez sondas elegidas, pero el pie entero aún no recupera los apoyos B4 y D4 ni el volumen del nudo. 1009 no se adopta; 992 retenida, máster intacto.
+
+[![1009](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1009_RECORTES.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1009_RECORTES.jpg)
+
 **[17 dic., 10:00 Madrid · Diez planos acotados 1008 · 6 cotejos desde la 1002 mostrada a las 19:45 (55 desde la lámina 953).](../conjunto/continuidad-curvas/revision/REVISION_1008.md).** A1 recupera posición pero pierde contraste; C3 queda plano y A5 demasiado oscura. 1008 descartada. 992 retenida, máster intacto.
 
 [![1008](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1008_RECORTES.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1008_RECORTES.jpg)

@@ -1,0 +1,11 @@
+zone,signal,reference,1008,1009
+A1,"contact x975, 305-298",79.7,58.3,80.1
+A3,"outer rise y346, 1071-1067",57.8,-1.4,30.3
+A4,right plane minus inner y373,-17.9,32.0,-1.5
+A5,"rim minus valley x1068, y400-393",109.9,33.3,69.1
+B4,"band minus support x1205, y352-364",40.5,24.4,40.8
+C2,"lip slope x1208, y233-228",-46.1,28.8,-12.6
+C3,"front flank y234, x1234-1239",70.4,-9.0,29.2
+C4,inner rise x1264 y226-221,54.0,3.7,21.7
+D4,rise x1253 y336-329,71.1,4.9,34.6
+D5,"skin bend at x1264, y274",0.9,12.4,1.6

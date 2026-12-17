@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**[Dec 17, 13:00 Madrid · Ten separate planes 1009 · 7 comparisons since 1002 was shown at 19:45 (56 since plate 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1009.md).** All ten selected probes improve, but the full foot still lacks convincing contact at B4/D4 and volume in the knot. 1009 not adopted; 992 retained, master untouched.
+
 **[Dec 17, 10:00 Madrid · Ten bounded planes 1008 · 6 comparisons since 1002 was shown at 19:45 (55 since plate 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1008.md).** A1 regains position but loses contrast; C3 is flat and A5 too dark. 1008 rejected. 992 retained, master untouched.
 
 **[A4 rim and D5 skin shoulder · 12:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1008.md#a4-rim-and-d5-skin-shoulder).** Ten corrections scoped and all 18 points reviewed. Not yet rendered.
