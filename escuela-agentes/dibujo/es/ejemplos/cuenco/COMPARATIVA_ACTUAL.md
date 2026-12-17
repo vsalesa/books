@@ -6,6 +6,8 @@
 
 [![1008](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1008_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1008_PIE.jpg) · [Recortes](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1008_RECORTES.jpg)
 
+**[Asiento A5 y vuelta inferior D4 · 11:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1008.md#asiento-a5-y-vuelta-inferior-d4).** Separados los planos de apoyo de A5 y D4. Cuatro correcciones delimitadas en total; sin dibujo nuevo.
+
 **[Separación de planos C3 y B4 · 10:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1008.md#separación-de-planos-c3-y-b4).** La cara que cruza C3 pierde dominio y B4 pierde contraste con el apoyo. Dos correcciones delimitadas; sin dibujo nuevo.
 
 **[17 dic., 05:30 Madrid · Diez correcciones con muestras separadas 1007 · 5 cotejos desde la 1002 mostrada a las 19:45 (54 desde la lámina 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1007.md).** B1, B4 y C3 recuperan contraste en recorte; C4 conserva la curva. A2 aún se ve como una pieza pegada, así que no se adopta. 992 retenida, máster intacto.

@@ -36,3 +36,13 @@ python recorrido_a1_1007.py C08_CUENCO_PRUEBA_V1.png SELECCION_999_ESTUDIO.png o
 - **B4 (corrección):** at x1190–1205, the band's peak stands 19–34 levels above the lower plane at y363–365 in 1008, versus 41–64 in the reference. At x1205 both peaks already align at y352: separate the planes there without moving the peak. The sign reverses at x1210–1215; do not extend the intervention without confirming that the lower sample still belongs to the same material.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/planos_c3_b4.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_planos_c3_b4.py)
+
+
+## A5 seating and D4 lower turn
+
+17 dic / Dec 17 · 11:00 Madrid. Y′ with σ=0.8 smoothing on the current registration. Windows measure tonal relationships, not widths or physical thickness. Rubric P5a (contact, nominal weight 0.40) and L5c (tonal edge, 0.59) are checks, not duplicate scores for the same junction. Existing map and IDs stay unchanged. 992 retained, 1008 rejected, master and archive unchanged (1/100).
+
+- **A5 (corrección):** at x1064–1070 the valley rises 14–35 levels to the rim peak, versus 100–114 in the reference. At x1068 both peaks are at y400, but the peak is 23 levels lower and the valley 53 levels brighter. Do not darken the entire strap: rebuild only the contact shadow at x1064–1070, tapering towards x1072, and separate the rim without shifting its path. Keep x1074–1076 as a transition control, not an extension of the shadow.
+- **D4 (corrección):** the valley differs by about 1 px at x1245–1257, but at x1249/1253 it is 44/31 levels brighter. The lower peak differs much less (7/16 levels). Prioritize continuity at the foot of the upper plane rather than adding another bright band. At x1257 both peaks align at y334; use this as a placement control. Do not extrapolate to x1265 or touch D5.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/apoyos_a5_d4.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_apoyos_a5_d4.py)
