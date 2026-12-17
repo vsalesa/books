@@ -33,7 +33,7 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación](pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 17 dic., 04:00 Madrid · Diez contornos por material 1006 · 4 cotejos desde la 1002 mostrada a las 19:45 (53 desde la lámina 953).
+**Último cotejo para el SVG:** 17 dic., 05:30 Madrid · Diez correcciones con muestras separadas 1007 · 5 cotejos desde la 1002 mostrada a las 19:45 (54 desde la lámina 953).
 
 **[Diez empalmes juntos 1004](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1004.md).** Diez correcciones en una salida: 1.239 píxeles desde el control 1003, sin solapes. Se reduce el claro de A2 y el borrón D5. Siguen el doble borde A3 y el quiebro C4. 1004 descartada, 992 retenida, máster intacto. 2 cotejos desde la 1002 mostrada a las 19:45 (51 desde la lámina 953).
 

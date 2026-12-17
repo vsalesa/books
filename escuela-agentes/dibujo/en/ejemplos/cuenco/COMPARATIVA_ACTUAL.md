@@ -1,5 +1,7 @@
 # Current drawing comparison
 
+**[Dec 17, 05:30 Madrid · Ten separated-material corrections 1007 · 5 comparisons since 1002 shown at 19:45 (54 since plate 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1007.md).** B1, B4 and C3 recover contrast in crops; C4 holds its curve. A2 still looks pasted on, so the study is not adopted. 992 retained, master untouched.
+
 **[Six material transitions · Dec 17, 05:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1006.md#seis-transiciones-de-material).** Ten corrections scoped and all 18 markers reviewed. Not yet rendered; 1006 rejected, 992 retained, master untouched.
 
 **[Separated material samples · Dec 17, 04:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1006.md#donantes-a2-a3-b1-c3).** Four corrections scoped (A2, A3, B1 and C3). No new drawing; 1006 rejected, 992 retained, master untouched.

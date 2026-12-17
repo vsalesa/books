@@ -1,5 +1,7 @@
 # Comparativa actual del dibujo
 
+**[17 dic., 05:30 Madrid · Diez correcciones con muestras separadas 1007 · 5 cotejos desde la 1002 mostrada a las 19:45 (54 desde la lámina 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1007.md).** B1, B4 y C3 recuperan contraste en recorte; C4 conserva la curva. A2 aún se ve como una pieza pegada, así que no se adopta. 992 retenida, máster intacto.
+
 **[Seis transiciones de material · 17 dic., 05:00 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1006.md#seis-transiciones-de-material).** Diez correcciones delimitadas y revisados los 18 puntos. Aún sin ejecutar; 1006 descartada, 992 retenida, máster intacto.
 
 **[Muestras de material separadas · 17 dic., 04:30 Madrid](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1006.md#donantes-a2-a3-b1-c3).** Cuatro correcciones preparadas (A2, A3, B1 y C3). Sin dibujo nuevo; 1006 descartada, 992 retenida, máster intacto.
