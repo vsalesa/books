@@ -43,3 +43,11 @@ Cortes verticales registrados, Y′ y σ1,2; contraste revisado con la imagen a 
 - **A4:** en y366 el borde principal coincide a 1–2 px, pero la subida es 16,5–33,0 frente a 4,0–7,0 Y′/px según la escala. En y358–362 compite otra rama cerca de x1126–27: no unirla al borde por ser más fuerte. Preparar la transición cuero–piel del tramo bajo sin mover el contorno ni suavizar la rama secundaria como si fuera el mismo plano.
 
 Cortes horizontales registrados, A3 x1050–1084 y A4 x1096–1134; se comprobó a 3×. No son anchuras. Sin repintar ni cambiar rúbrica; 992 retenida, máster intacto, archivo 4/100.
+
+## 21:30 Madrid · Qué planos faltan bajo C2, en C3 y junto a D5
+
+- **C2:** en x1210/1214, el tramo y228→234 cambia de 146→112 y 129→98 en el original a 142→142 y 125→136 en 1011 (Y′, σ1,2). Preservar el plano en y228; reconstruir la caída inferior continua, no volver a tocar la bolsa superior de x1202 ni prolongar esta sombra hasta el nudo.
+- **C3:** las luces no bastan. En y237/241, tras la cara en x1240, el valle x1244–1248 está 25–43 niveles Y′ demasiado claro a σ1,2. A las tres escalas sigue separado de ambas caras. Priorizar el valle de oclusión, manteniendo el frente y su unión inferior; no trasladar en bloque el nudo ni pintar una tercera lazada.
+- **D5:** falta superficie de piel clara, no solo quitar un punto de borrón. A la izquierda de la sombra de contacto, x1258–1262 entre y273 y277 queda 19–23 niveles Y′ por debajo a σ1,2. En x1266, y269 coincide y se protege; x1270 cambia de signo entre y269 y y277. Preparar únicamente el plano interior de piel, con transición continua hacia el área sin tocar; no corregir la sombra de contacto en la misma máscara.
+
+Original registrado y 1011; cortes verticales para C2 y horizontales para C3/D5 a σ0,85/1,2/1,65, y separación de planos comprobada a 3×. Sin prueba nueva; 992 retenida, máster intacto, archivo 4/100.

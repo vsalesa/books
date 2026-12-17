@@ -43,3 +43,11 @@ Registered vertical cuts, Y′ at σ1.2; contrast checked at 3×. These are not 
 - **A4:** at y366 the main edge is within 1–2 px but rises 16.5–33.0 versus 4.0–7.0 Y′/px across scales. At y358–362 a competing branch near x1126–27 should not be joined to the edge just because it is stronger. Prepare the lower leather-to-skin transition without moving the contour or treating the second branch as the same plane.
 
 Registered horizontal cuts, A3 x1050–1084 and A4 x1096–1134; checked at 3×. Not width readings. No repaint or rubric change; 992 retained, master unchanged, archive 4/100.
+
+## 21:30 Madrid · Missing planes below C2, inside C3 and by D5
+
+- **C2:** at x1210/1214, y228→234 changes from 146→112 and 129→98 in the reference to 142→142 and 125→136 in 1011 (Y′ at σ1.2). Preserve the y228 plane and rebuild the continuous lower falloff; do not revisit the upper x1202 pocket or extend this shadow into the knot.
+- **C3:** highlights alone are insufficient. At y237/241, beyond the x1240 face, the x1244–1248 trough is 25–43 Y′ levels too light at σ1.2. It stays distinct from both faces across all scales. Prioritize the occlusion trough, retaining the front and its lower join; do not shift the whole knot or paint a third loop.
+- **D5:** a lit skin plane is missing, not just a single blur spot. Left of the contact shadow, x1258–1262 at y273–277 sits 19–23 Y′ levels too dark at σ1.2. At x1266, y269 matches and is protected; x1270 reverses sign between y269 and y277. Prepare only the inner skin plane with a continuous fade into the untouched area; do not correct contact shadow under the same mask.
+
+Registered reference and 1011; vertical cuts for C2 and horizontal cuts for C3/D5 at σ0.85/1.2/1.65, with the planes checked at 3×. No new test; 992 retained, master unchanged, archive 4/100.
