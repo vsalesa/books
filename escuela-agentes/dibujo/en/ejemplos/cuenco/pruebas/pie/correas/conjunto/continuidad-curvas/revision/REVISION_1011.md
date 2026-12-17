@@ -29,3 +29,10 @@ Do not repeat these transports as patches. Next: identify which planes must be r
 - **C4:** at y216, 1011 has two rises: x1269 (18.8) and x1277 (13.2 Y′/px at σ1.2). Reference values are 8.0 and 16.9; the 1011 ordering persists across all three scales. At y224 the new branch does not carry through: x1267 versus x1273. Do not layer another edge over the old one. Reconstruct leather coverage and background as a single join, preserve y208 as anchor and check y224 for continuity outside the old mask.
 
 Registered cuts, Y′ and σ0.85/1.2/1.65 as in 1010. No repaint. 1011 not adopted, 992 retained, master unchanged, archive 4/100.
+
+## 20:30 Madrid · A5 and B4 contacts: separate leather, footbed and rim
+
+- **A5:** at x1064/1068, the footbed rim rise stays within 1–2 px of the reference (y396–398, σ1.2). Before the rim, y394 contact shadow is too light: 138/115 versus 99/87 Y′ levels. At x1072 it no longer has the same sign. Prepare only a continuous x1064–1068 contact while preserving the rim; do not extend through x1072 or mistake the sole edge for A's endpoint.
+- **B4:** at x1212, y349→365 reads 160→129 in the reference versus 107→208 in 1011. At x1216 it reads 167→115 versus 131→216. The shadow that seems to close B in 1011 does not meet a footbed with the same structure as the reference; the largest gradient jumps planes. Do not shift or shorten the diagonal. First delineate the receiving plane and rim separately, with a control outside the endpoint.
+
+Registered vertical cuts, Y′ at σ1.2; contrast checked at 3×. These are not width measurements. No repaint: 1011 not adopted, 992 retained, master unchanged, archive 4/100.

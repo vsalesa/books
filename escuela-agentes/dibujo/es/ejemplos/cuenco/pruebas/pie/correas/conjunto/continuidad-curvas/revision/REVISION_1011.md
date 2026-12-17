@@ -29,3 +29,10 @@ No repetir estos transportes como parches. Siguiente: identificar qué caras hay
 - **C4:** en y216 aparecen dos subidas en 1011: x1269 (18,8) y x1277 (13,2 Y′/px a σ1,2). El original da 8,0 y 16,9, respectivamente, y el orden observado en 1011 se mantiene a las tres escalas. En y224 no llega la rama nueva: x1267 frente a x1273. No sumar otro borde al viejo. Reconstruir la cobertura del cuero y el fondo como una sola unión; preservar y208 como anclaje y usar y224 para comprobar la continuidad fuera de la máscara anterior.
 
 Secciones a escala registrada, Y′ y σ0,85/1,2/1,65 como en 1010. No se retoca ninguna zona. 1011 no adoptada, 992 retenida, máster intacto, archivo 4/100.
+
+## 20:30 Madrid · Apoyos A5 y B4: separar cuero, plantilla y canto
+
+- **A5:** en x1064/1068, la subida del reborde de la plantilla se mantiene a 1–2 px del original (y396–398, σ1,2). Antes, en y394, la sombra de contacto está demasiado clara: 138/115 frente a 99/87 niveles Y′. En x1072 ya no conserva el mismo signo. Preparar solo el contacto continuo de x1064–1068, con el reborde como control; no extender por x1072 ni convertir el borde de la suela en extremo de A.
+- **B4:** en x1212 original/1011, el perfil y349→365 es 160→129 frente a 107→208. La diferencia se prolonga por x1216: 167→115 frente a 131→216. La sombra que parece cerrar B en 1011 no termina en una plantilla de la misma lectura que la del original; el mayor gradiente cambia de plano. No mover ni acortar la diagonal. Antes de corregir, definir el plano receptor y el canto como dos superficies distintas, con un control fuera del remate.
+
+Cortes verticales registrados, Y′ y σ1,2; contraste revisado con la imagen a 3×. No son medidas de ancho. Sin repintar: la 1011 sigue descartada, 992 retenida, máster intacto, archivo 4/100.
