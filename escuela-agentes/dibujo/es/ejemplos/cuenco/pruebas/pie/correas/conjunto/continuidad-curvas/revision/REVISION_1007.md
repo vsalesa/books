@@ -78,3 +78,20 @@ A1 y A3 son dos intervenciones distintas en preparación; no hay diez validadas 
 ```sh
 python bisagra_a_1007.py C08_CUENCO_PRUEBA_V1.png SELECCION_999_ESTUDIO.png DONANTES_1007_ESTUDIO.png > bisagra_a_1007.csv
 ```
+
+## Contacto de B1 y apoyo de D4
+
+**07:30 Madrid.**
+
+Medí por separado posición y subida tonal en cinco normales de B1 y cinco de D4. Por normal: tres desplazamientos tangenciales (−2/0/+2) y dos escalas (σ1/1,8). Suprimí picos débiles (<2,8 niveles/px) o ambiguos (competidor separado ≥4 px con ≥80 % de su fuerza). Se exige 5 de 6 sondas y dispersión ≤4 px. La subida usa muestras a ±3 px del pico; no mide anchura ni equivale al contraste de toda la cara.
+
+- **B1:** el único punto común estable, x1116/y309, conserva el pico a +5 px de la normal en las tres imágenes. La subida sube a 94,70 en 1007 frente a 89,67 en 999 y 80,02 en el original. Proteger posición y no aumentar aquí el contraste; el pico nuevo en x1132 no tiene homólogo aceptado. No contar B1 en el próximo lote sin otra ancla.
+- **(corrección) D4:** la 1007 recupera cinco posiciones estables dentro de 1 px de las del original (999 solo una de cinco). La subida en esas posiciones es 15,48–28,13 frente a 39,96–70,88 en el original. Preparar recuperar el paso de luz, sin mover el borde de la suela ni extender la rampa al flanco D5. La alta lectura distal de la meseta de 1007/999 no autoriza aclarar toda la plataforma. Solo evidencia local: la lámina entera sigue descartada.
+
+**Preparación:** A1, A3 y D4 son tres correcciones distintas; todavía no hay diez verificadas para dibujar. Rúbrica L5c (0,59 nominal), P3c (0,50) y P5a (0,40), sin doble penalización, nota intacta. 992 retenida, máster intacto. Siguiente: cotejar el apoyo de B4 y la cara frontal C3 con controles vecinos protegidos. El archivo inicial sigue cerrado en la 1007: este diagnóstico no añade prueba.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/separar_contactos_b1_d4.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/separar_contactos_b1_d4.py)
+
+```sh
+python separar_contactos_b1_d4.py C08_CUENCO_PRUEBA_V1.png SELECCION_999_ESTUDIO.png DONANTES_1007_ESTUDIO.png > separar_contactos_b1_d4.csv
+```

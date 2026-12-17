@@ -78,3 +78,20 @@ A1 and A3 are two distinct interventions in preparation; ten have not been valid
 ```sh
 python bisagra_a_1007.py C08_CUENCO_PRUEBA_V1.png SELECCION_999_ESTUDIO.png DONANTES_1007_ESTUDIO.png > bisagra_a_1007.csv
 ```
+
+## B1 contact and D4 seat
+
+**07:30 Madrid.**
+
+I measured position and tonal rise separately on five normals for B1 and five for D4. Each normal uses three tangential offsets (−2/0/+2) at two scales (σ1/1.8). Weak peaks (<2.8 levels/px) and ambiguous peaks (competitor ≥4 px away with ≥80% of its strength) are rejected. At least 5 of 6 probes and ≤4 px spread are required. Rise uses samples ±3 px from the peak; it is not strap width or the full face contrast.
+
+- **B1:** the only common stable point, x1116/y309, stays at +5 px along the normal in all three images. The rise increases to 94.70 in 1007 versus 89.67 in 999 and 80.02 in the original. Preserve position and do not increase contrast here; the new peak at x1132 has no accepted counterpart. Do not count B1 in the next group without another anchor.
+- **(correction) D4:** 1007 recovers five stable positions within 1 px of the original (999 has one of five). Rise there is 15.48–28.13 versus 39.96–70.88 in the original. Prepare to recover that light transition without moving the sole edge or extending the ramp onto D5. The bright distal plateau in 1007/999 does not justify lightening the full platform. Local evidence only: the full study remains rejected.
+
+**Preparation:** A1, A3, and D4 are three distinct corrections; there are not yet ten verified for drawing. Rubric L5c (0.59 nominal), P3c (0.50), and P5a (0.40), no double-counting, score unchanged. 992 retained, master untouched. Next: check the B4 seat and C3 front face with neighboring controls protected. The initial archive stays closed at 1007: this diagnostic adds no trial.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/separar_contactos_b1_d4.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/separar_contactos_b1_d4.py)
+
+```sh
+python separar_contactos_b1_d4.py C08_CUENCO_PRUEBA_V1.png SELECCION_999_ESTUDIO.png DONANTES_1007_ESTUDIO.png > separar_contactos_b1_d4.csv
+```
