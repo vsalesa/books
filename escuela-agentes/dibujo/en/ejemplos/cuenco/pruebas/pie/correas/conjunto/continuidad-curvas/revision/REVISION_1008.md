@@ -56,3 +56,13 @@ python recorrido_a1_1007.py C08_CUENCO_PRUEBA_V1.png SELECCION_999_ESTUDIO.png o
 - **C2 (corrección):** contrast from y228 to y233 at x1206–1212 is positive in 1008 and negative in the reference. At x1208 the reference is about −46 levels and 1008 about +29; the mismatch is primarily at the upper sample (y228), not the entire center. Recover the crest with variable width and check the lower flank separately. Keep x1214–1216 as the transition control and avoid a uniform stripe.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/contacto_a1_labio_c2.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_contacto_a1_labio_c2.py)
+
+
+## A3 flank exit and C4 turn
+
+17 dic / Dec 17 · 12:00 Madrid. Y′ with σ=0.8 smoothing on the current registration. Samples quantify contrast, not width. F1b (curve, nominal 1.10) and L5c (tonal edge, 0.59); no score increase. Same map. 992 retained, 1008 rejected, master and archive unchanged (1/100).
+
+- **A3 (corrección):** at y344–348 both valleys lie close to the same segment, but are 2 px apart and the right rise falls from 45–65 to 10–17 levels. Rebuild a continuous leather face only as it emerges from shadow, keeping a separate left control and without adding a second border. Do not shift the entire contour or extend this hypothesis to the upper section.
+- **C4 (corrección):** at x1264–1266 the study concentrates the rise at the start of the turn, whereas it continues from y221 to y226 in the reference (+49/+21 levels versus +4/−9). Rebuild the transition as an inner turning face; do not modify the silhouette. At x1268–1274 bright features are not homologous and remain outside the mask.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/flanco_a3_vuelta_c4.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_flanco_a3_vuelta_c4.py)

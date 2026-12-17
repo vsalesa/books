@@ -56,3 +56,13 @@ python recorrido_a1_1007.py C08_CUENCO_PRUEBA_V1.png SELECCION_999_ESTUDIO.png o
 - **C2 (corrección):** el contraste y228→y233 en x1206–1212 es positivo en 1008 y negativo en el original. En x1208 el original marca aproximadamente −46 niveles y la 1008 +29; la discrepancia está sobre todo arriba (y228), no en todo el centro. Recuperar la cresta con ancho variable y comprobar el flanco inferior por separado. x1214–1216 es control de transición: no pintar una raya de igual ancho.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/contacto_a1_labio_c2.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_contacto_a1_labio_c2.py)
+
+
+## Salida del flanco A3 y vuelta C4
+
+17 dic / Dec 17 · 12:00 Madrid. Y′ con suavizado σ=0,8 sobre el registro vigente. Las muestras cuantifican contraste, no anchura. F1b (curva, nominal 1,10) y L5c (arista tonal, 0,59); sin subir nota. Mismo mapa. 992 retenida, 1008 descartada, máster y archivo intactos (1/100).
+
+- **A3 (corrección):** en y344–348 ambos valles caen cerca del mismo tramo, pero hay 2 px de diferencia y la subida derecha cae de 45–65 a 10–17 niveles. Recuperar una cara de cuero coherente solo al salir de la sombra, con control izquierdo separado y sin añadir un segundo borde. No trasladar el contorno entero ni prolongar esta hipótesis al tramo superior.
+- **C4 (corrección):** en x1264–1266 el estudio concentra la subida al principio de la vuelta; en el original continúa de y221 a y226 (+49/+21 niveles frente a +4/−9). Reconstruir la transición como una cara que gira por dentro, no retocar la silueta. x1268–1274 atraviesa señales claras que no son homólogas y queda fuera de la máscara.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/flanco_a3_vuelta_c4.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_flanco_a3_vuelta_c4.py)
