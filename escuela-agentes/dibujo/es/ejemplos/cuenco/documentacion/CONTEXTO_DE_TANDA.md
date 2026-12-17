@@ -1,5 +1,7 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**[17 dic., 16:00 Madrid · Diez empalmes acotados 1010 · 8 cotejos desde la 1002 mostrada a las 19:45 (57 desde la lámina 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1010.md).** Mejoran las diez sondas elegidas, pero A3 y C2 añaden marcas y el apoyo no se lee bien a escala final. 1010 no se adopta; 992 retenida, máster intacto.
+
 **[17 dic., 13:00 Madrid · Diez planos separados 1009 · 7 cotejos desde la 1002 mostrada a las 19:45 (56 desde la lámina 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1009.md).** Mejoran las diez sondas elegidas, pero el pie entero aún no recupera los apoyos B4 y D4 ni el volumen del nudo. 1009 no se adopta; 992 retenida, máster intacto.
 
 **[Hombro de C2 y transición superior D5 · 15:30 Madrid](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1009.md#hombro-de-c2-y-transición-superior-d5).** Diez correcciones delimitadas y revisados los 18 puntos. Aún sin ejecutar.

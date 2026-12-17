@@ -46,9 +46,9 @@ def registered(path):
     c=(237.47354+1.32193154*y+.03077790*x,1222.65518+1.3210791*x-.03008875*y)
     return np.stack([map_coordinates(v[:,:,k],c,order=1) for k in range(3)],-1)
 def asim(v):return Image.fromarray(np.uint8(np.clip(np.rint(v),0,255)))
-def panels(outs,ref,base,after,mark,boxes,zoom):
+def panels(outs,ref,base,after,mark,boxes,zoom,labels=None):
     ims=[ref,base,after,mark,(ref+after)*.5]
-    labels=['ORIGINAL','1008 - CONTROL','1009 - ESTUDIO','ROJO vs 1008','SUPERPOSICION 50%']
+    labels=labels or ['ORIGINAL','1008 - CONTROL','1009 - ESTUDIO','ROJO vs 1008','SUPERPOSICION 50%']
     sizes=[((x1-x0)*zoom,(y1-y0)*zoom) for (_,x0,y0,x1,y1) in boxes]
     w=max(x for x,y in sizes);h=sum(y+19 for x,y in sizes)
     out=Image.new('RGB',(5*(w+4),h+26),'#eee6da')

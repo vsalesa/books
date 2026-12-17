@@ -2,6 +2,10 @@
 
 [Archivo histórico de las pruebas del cuenco](ARCHIVO_PRUEBAS.md#archivo-inicial--hasta-la-prueba-907) · La comparación actual permanece aquí.
 
+**[17 dic., 16:00 Madrid · Diez empalmes acotados 1010 · 8 cotejos desde la 1002 mostrada a las 19:45 (57 desde la lámina 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1010.md).** Mejoran las diez sondas elegidas, pero A3 y C2 añaden marcas y el apoyo no se lee bien a escala final. 1010 no se adopta; 992 retenida, máster intacto.
+
+[![1010](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1010_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1010_PIE.jpg) · [Recortes](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1010_RECORTES.jpg)
+
 **[17 dic., 13:00 Madrid · Diez planos separados 1009 · 7 cotejos desde la 1002 mostrada a las 19:45 (56 desde la lámina 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1009.md).** Mejoran las diez sondas elegidas, pero el pie entero aún no recupera los apoyos B4 y D4 ni el volumen del nudo. 1009 no se adopta; 992 retenida, máster intacto.
 
 [![1009](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1009_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1009_PIE.jpg) · [Recortes](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1009_RECORTES.jpg)
