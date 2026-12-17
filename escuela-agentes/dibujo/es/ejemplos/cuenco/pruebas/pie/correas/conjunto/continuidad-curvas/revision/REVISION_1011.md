@@ -36,3 +36,10 @@ Secciones a escala registrada, Y′ y σ0,85/1,2/1,65 como en 1010. No se retoca
 - **B4:** en x1212 original/1011, el perfil y349→365 es 160→129 frente a 107→208. La diferencia se prolonga por x1216: 167→115 frente a 131→216. La sombra que parece cerrar B en 1011 no termina en una plantilla de la misma lectura que la del original; el mayor gradiente cambia de plano. No mover ni acortar la diagonal. Antes de corregir, definir el plano receptor y el canto como dos superficies distintas, con un control fuera del remate.
 
 Cortes verticales registrados, Y′ y σ1,2; contraste revisado con la imagen a 3×. No son medidas de ancho. Sin repintar: la 1011 sigue descartada, 992 retenida, máster intacto, archivo 4/100.
+
+## 21:00 Madrid · Dos caras de A, no dos vetas
+
+- **A3:** proteger y332–336: la subida principal está a 0–1 px del original. En y344/348, la bajada de piel a sombra ronda x1063–64 en ambos, pero en 1011 pierde relieve (σ1,2: 9,9/7,8 frente a 18,2/22,8 Y′/px). La misma pérdida aparece a las otras dos escalas. Preparar una unión oscura continua en el tramo inferior, no otra veta clara ni un desplazamiento de toda A. Usar y332/336 como controles y revisar la terminación antes de A5.
+- **A4:** en y366 el borde principal coincide a 1–2 px, pero la subida es 16,5–33,0 frente a 4,0–7,0 Y′/px según la escala. En y358–362 compite otra rama cerca de x1126–27: no unirla al borde por ser más fuerte. Preparar la transición cuero–piel del tramo bajo sin mover el contorno ni suavizar la rama secundaria como si fuera el mismo plano.
+
+Cortes horizontales registrados, A3 x1050–1084 y A4 x1096–1134; se comprobó a 3×. No son anchuras. Sin repintar ni cambiar rúbrica; 992 retenida, máster intacto, archivo 4/100.

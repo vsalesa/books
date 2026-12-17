@@ -36,3 +36,10 @@ Registered cuts, Y′ and σ0.85/1.2/1.65 as in 1010. No repaint. 1011 not adopt
 - **B4:** at x1212, y349→365 reads 160→129 in the reference versus 107→208 in 1011. At x1216 it reads 167→115 versus 131→216. The shadow that seems to close B in 1011 does not meet a footbed with the same structure as the reference; the largest gradient jumps planes. Do not shift or shorten the diagonal. First delineate the receiving plane and rim separately, with a control outside the endpoint.
 
 Registered vertical cuts, Y′ at σ1.2; contrast checked at 3×. These are not width measurements. No repaint: 1011 not adopted, 992 retained, master unchanged, archive 4/100.
+
+## 21:00 Madrid · Two faces of A, not two streaks
+
+- **A3:** preserve y332–336: the main rise is within 0–1 px of the reference. At y344/348, the skin-to-shadow falloff is near x1063–64 in both, but 1011 loses relief (σ1.2: 9.9/7.8 versus 18.2/22.8 Y′/px). Both other scales show the loss. Prepare a continuous dark junction in the lower segment, not a bright stripe or a shift of the whole strap. Use y332/336 as controls and check the end before A5.
+- **A4:** at y366 the main edge is within 1–2 px but rises 16.5–33.0 versus 4.0–7.0 Y′/px across scales. At y358–362 a competing branch near x1126–27 should not be joined to the edge just because it is stronger. Prepare the lower leather-to-skin transition without moving the contour or treating the second branch as the same plane.
+
+Registered horizontal cuts, A3 x1050–1084 and A4 x1096–1134; checked at 3×. Not width readings. No repaint or rubric change; 992 retained, master unchanged, archive 4/100.
