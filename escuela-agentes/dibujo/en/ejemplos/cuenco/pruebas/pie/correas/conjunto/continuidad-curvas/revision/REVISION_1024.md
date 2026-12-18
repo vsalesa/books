@@ -45,3 +45,5 @@ Sixteen cuts outside the 1024 edits; 992 and 1024 match in all of them. Three-sa
 - **D2 (corrección, L5c · nominal 0.59):** in the lower reach y305–313 the outside exit aligns within 1 px, but rises 14–18 levels per pixel faster in 992. Soften it without moving the contour. At y317 a different edge interferes, so leave that section out.
 
 Seven edits delimited including A1, A3 and B2 from the previous check. Three more distinct edits and the full map review are needed before rendering. D4 remains paused. No new trial, scores or effective weights: 992 retained, master untouched, archive 17/100. [Section CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/reservas_1024.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/reservas_1024.py).
+
+**Dec 19, 00:30 Madrid:** [Batch after 1024: ten edits, full map reviewed](TANDA_TRAS_1024.md). No render; D4 excluded.

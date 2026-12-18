@@ -45,3 +45,5 @@ Dieciséis cortes que 1024 no tocó; 992 y 1024 coinciden en todos. Mediana tang
 - **D2 (corrección, L5c · 0,59 nominal):** en el tramo bajo y305–313, la salida exterior coincide o difiere como máximo 1 px, pero sube entre 14 y 18 niveles por píxel más rápido en 992. Suavizar allí sin mover el contorno. y317 ya mezcla otra arista y queda fuera del ajuste.
 
 Siete cambios delimitados contando A1, A3 y B2 de la revisión anterior. Antes de ejecutar faltan tres distintos y revisar todo el mapa. D4 sigue en pausa. Sin prueba nueva, notas o pesos efectivos: 992 retenida, máster intacto, archivado 17/100. [Cortes CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/reservas_1024.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/reservas_1024.py).
+
+**19 dic., 00:30 Madrid:** [Tanda preparada tras 1024: diez cambios, mapa completo](TANDA_TRAS_1024.md). Sin render; D4 fuera.
