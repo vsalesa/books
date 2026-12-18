@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**[Dec 18, 03:30 Madrid · Ten separate flanks 1014 · 12 comparisons since 1002 was shown at 19:45 (61 since plate 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1014.md)** A3 and C3 gain relief in crops, but C4 and D1 leave halos and A1 does not close the arc. 1014 not adopted; 992 retained, master untouched.
+
 **[Dec 18, 01:00 Madrid · Ten bounded turns 1013 · 11 comparisons since 1002 was shown at 19:45 (60 since plate 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1013.md)** B2 regains part of its curve and B1/A5 improve locally, but C4 gains a light bulge and the bearing faces still do not read at final scale. 1013 not adopted; 992 retained, master untouched.
 
 **[Dec 17, 22:30 Madrid · Ten surface junctions 1012 · 10 comparisons since 1002 was shown at 19:45 (59 since plate 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1012.md)** A1 halo and D5 blur recede in crops, but A3 develops a dark seam and C4 a hard edge. 1012 not adopted; 992 retained, master untouched.

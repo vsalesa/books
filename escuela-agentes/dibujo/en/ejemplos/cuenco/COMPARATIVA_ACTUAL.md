@@ -2,6 +2,10 @@
 
 [Historical archive of bowl trials](ARCHIVO_PRUEBAS.md#initial-archive--through-trial-907) · The current comparison stays here.
 
+**[Dec 18, 03:30 Madrid · Ten separate flanks 1014 · 12 comparisons since 1002 was shown at 19:45 (61 since plate 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1014.md)** A3 and C3 gain relief in crops, but C4 and D1 leave halos and A1 does not close the arc. 1014 not adopted; 992 retained, master untouched.
+
+[![1014](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/FLANCOS_1014_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/FLANCOS_1014_PIE.jpg) · [Crops](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/FLANCOS_1014_RECORTES.jpg)
+
 **[Dec 18, 01:00 Madrid · Ten bounded turns 1013 · 11 comparisons since 1002 was shown at 19:45 (60 since plate 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1013.md)** B2 regains part of its curve and B1/A5 improve locally, but C4 gains a light bulge and the bearing faces still do not read at final scale. 1013 not adopted; 992 retained, master untouched.
 
 [![1013](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/GIROS_1013_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/GIROS_1013_PIE.jpg) · [Crops](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/GIROS_1013_RECORTES.jpg)

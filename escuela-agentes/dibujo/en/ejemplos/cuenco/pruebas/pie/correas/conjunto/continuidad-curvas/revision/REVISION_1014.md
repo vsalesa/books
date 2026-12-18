@@ -1,0 +1,47 @@
+# Trial 1014 · Ten separate flanks on 992
+
+**Dec 18, 03:30 Madrid · Ten separate flanks 1014 · 12 comparisons since 1002 was shown at 19:45 (61 since plate 953).** A3 and C3 gain relief in crops, but C4 and D1 leave halos and A1 does not close the arc. 1014 not adopted; 992 retained, master untouched.
+
+[Foot](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/FLANCOS_1014_PIE.jpg) · [Crops](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/FLANCOS_1014_RECORTES.jpg) · [Study](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/FLANCOS_1014_ESTUDIO.png) · [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/flancos_1014.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/lote_flanques_1014.py)
+
+[Numbered A1–D5 map](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/imagenes/MAPA_CORRECCIONES_CURVATURA_986.jpg)
+
+Ten changes in a single output, 2,387 pixels from 992, no overlap and all six held-out crops unchanged. Cubic luminance profiles, transport within 992 at B3/D2, and local softening at C1. No reference pixels copied. Same-scale views and 50% overlay; red marks changes from 992.
+
+Tenth correction, **C3**: at y231/x1237 the crest reads 161 in the reference and 109 in 992; at y234/x1235, 180/110. Median of three rows at σ1.2, signs checked at σ0.85/1.65. This edit targets the lead-in to the crest at y228–235, not the exit edited in 1013. The other nine edits are justified in the [preceding review](REVISION_1013.md).
+
+## Review of all 18 points before execution
+
+- **A1 · Included.** Start of the contact shadow at x992–1007; preserve the exit.
+- **A2 · Out.** No second matching flank; do not repeat the pasted-on shape.
+- **A3 · Included.** Upper toe-side entry at y330–342, not the old y348 mask.
+- **A4 · Out.** The ridge still lacks a matching receiving face.
+- **A5 · Out.** No new hypothesis for the hollow; do not repeat 1013.
+- **B1 · Included.** Arm of the T before the exit gradient.
+- **B2 · Out.** Do not bring the partial results of 1013 forward into 992.
+- **B3 · Included.** First lower join at x1136–1154, leave the x1160 branch out.
+- **B4 · Out.** Receiving face reads as a different material; do not repeat a light patch.
+- **C1 · Included.** Upper edge sharpness before x1172; leave the lower edge.
+- **C2 · Out.** The discrepancy at x1222 does not identify the edge.
+- **C3 · Included.** Crest entering the knot at y228–235, before the tested exit.
+- **C4 · Included.** Missing visible outline above the return; preserve the lower return.
+- **D1 · Included.** Face between the loose end and heel start at y241–252.
+- **D2 · Included.** Upper outer shoulder at y263–286, no extrapolation into the closure.
+- **D3 · Included.** Inner flank at y299–309, keep the second flank.
+- **D4 · Out.** No matching bright rim point; do not expand into the shared plane.
+- **D5 · Out.** Blur visible; slope removal did not isolate a dark trough.
+
+## Result by point
+
+- (correction) **A1** · The shadow is closer in level but cuts off in the middle of the arc.
+- (correction) **A3** · The face lightens without repeating the dark seam; the whole flank does not connect.
+- (correction) **B1** · The arm of the T is more visible, but overshoots x1111/y309.
+- (correction) **B3** · First segment softer; the complete outline remains unresolved.
+- (correction) **C1** · Upper edge softens only slightly; the x1156 probe worsens.
+- (correction) **C3** · Crossing crest reads better in the crop.
+- (correction) **C4** · No continuous leather outline; a halo forms by the return.
+- (correction) **D1** · The strip darkens but forms a patch detached from the loose end.
+- (correction) **D2** · All three probes improve and the shoulder curves better, but the edge is not clean enough.
+- (correction) **D3** · One side of the first flank sharpens without restoring the whole profile.
+
+Keep the C3 crest as local evidence (x1237/y231: 109.2→156.3, reference 160.5). For C4/D1, assign the surfaces and rebuild the edge with separate leather and background. Another masked luminance shift would repeat the halo. 992 retained study, 982 paint base, master 452 unchanged. Archive: 7/100.

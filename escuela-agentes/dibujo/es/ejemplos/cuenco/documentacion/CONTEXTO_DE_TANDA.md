@@ -1,5 +1,7 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**[18 dic., 03:30 Madrid · Diez flancos separados 1014 · 12 cotejos desde la 1002 mostrada a las 19:45 (61 desde la lámina 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1014.md)** A3 y C3 ganan relieve en recorte, pero C4 y D1 dejan halos y A1 no cierra el arco. 1014 no se adopta; 992 retenida, máster intacto.
+
 **[18 dic., 01:00 Madrid · Diez giros acotados 1013 · 11 cotejos desde la 1002 mostrada a las 19:45 (60 desde la lámina 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1013.md)** B2 recupera parte de la curva y B1/A5 se acercan localmente, pero C4 gana un abultamiento claro y los apoyos siguen sin leerse a escala final. 1013 no se adopta; 992 retenida, máster intacto.
 
 **[17 dic., 22:30 Madrid · Diez uniones de superficie 1012 · 10 cotejos desde la 1002 mostrada a las 19:45 (59 desde la lámina 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1012.md)** Bajan el halo de A1 y el borrón de D5 en el recorte, pero A3 gana una costura oscura y C4 un borde duro. 1012 no se adopta; 992 retenida, máster intacto.
