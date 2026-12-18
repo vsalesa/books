@@ -2,6 +2,10 @@
 
 [Archivo histórico de las pruebas del cuenco](ARCHIVO_PRUEBAS.md#archivo-inicial--hasta-la-prueba-907) · La comparación actual permanece aquí.
 
+**[18 dic., 07:30 Madrid · Diez correcciones de superficie 1016 · 14 cotejos desde la 1002 mostrada a las 19:45 (63 desde la lámina 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1016.md)** B2 y B4 se acercan localmente, pero C4 y D1 deforman el contorno y D2 deja una mancha. No se adopta: 992 retenida, máster intacto.
+
+[![1016](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/SUPERFICIES_1016_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/SUPERFICIES_1016_PIE.jpg) · [Recortes](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/SUPERFICIES_1016_RECORTES.jpg)
+
 **[18 dic., 05:30 Madrid · Diez perfiles sustituidos 1015 · 13 cotejos desde la 1002 mostrada a las 19:45 (62 desde la lámina 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1015.md)** B4 recupera valores locales, pero C4 y D1 se leen como recortes pegados y A1 deja una mancha. 1015 no se adopta; 992 retenida, máster intacto.
 
 [![1015](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1015_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1015_PIE.jpg) · [Recortes](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1015_RECORTES.jpg)

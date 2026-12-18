@@ -2,6 +2,10 @@
 
 [Historical archive of bowl trials](ARCHIVO_PRUEBAS.md#initial-archive--through-trial-907) · The current comparison stays here.
 
+**[Dec 18, 07:30 Madrid · Ten surface corrections 1016 · 14 comparisons since 1002 was shown at 19:45 (63 since plate 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1016.md)** B2 and B4 improve locally; C4 and D1 distort the contour and D2 adds a stain. Not adopted: 992 retained, master untouched.
+
+[![1016](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/SUPERFICIES_1016_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/SUPERFICIES_1016_PIE.jpg) · [Crops](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/SUPERFICIES_1016_RECORTES.jpg)
+
 **[Dec 18, 05:30 Madrid · Ten replacement profiles 1015 · 13 comparisons since 1002 was shown at 19:45 (62 since plate 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1015.md)** B4 recovers local values, but C4 and D1 read as pasted pieces and A1 leaves a stain. 1015 not adopted; 992 retained, master untouched.
 
 [![1015](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1015_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1015_PIE.jpg) · [Crops](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1015_RECORTES.jpg)
