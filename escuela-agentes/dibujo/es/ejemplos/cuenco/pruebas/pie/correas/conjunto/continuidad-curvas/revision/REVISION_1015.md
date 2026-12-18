@@ -45,3 +45,13 @@ Décima corrección, **C2**: en x1220/1224/1228 la caída del original se sitúa
 - (corrección) **D5** · El borrón no desaparece; el flanco lateral sigue sin la transición correcta.
 
 En B4 la lectura x1202/y354 pasa de 140,5 a 164,6 (referencia 163,8), pero no compensa la pérdida de continuidad. No repetir el reemplazo por ventanas rectas: el comienzo y fin de esas ventanas aparecen como bordes nuevos. Antes de otra salida hay que trazar el contorno completo de las superficies, comprobarlo con puntos reservados y componer los planos siguiendo ese contorno, no por filas aisladas. 992 estudio retenido, 982 base de pintura y máster 452 intacto. Archivo: 8/100.
+
+## 18 dic., 06:00 Madrid · Contornos continuos antes de volver a pintar
+
+Dejé de ajustar puntos aislados. Seguí una transición con el mismo signo, penalizando saltos entre cortes, y reservé cortes alternos: el suavizado se hizo solo en la dirección normal, sin usar el corte reservado para ajustar la trayectoria. Luego comprobé las tres escalas. El recorrido describe una transición visible, no el ancho de la correa.
+
+- **C4 (corrección candidata):** entre y209/213/217/221/225, la salida del original pasa por x1278/1278/1276/1273/1273. La 1015 pasa por x1274/1280/1279/1274/1268: se acerca en el centro y vuelve de golpe a la frontera antigua. Preparar una sola curva unida al retorno, con sus extremos fuera de la ventana fallida.
+- **D1 (corrección candidata):** el original sigue x1279/1281/1282/1281/1281 en y238/242/246/250/254. La trayectoria continua de 1015 sigue la de 992 (1275/1275/1275/1276/1280 a σ1,2), pero pierde fuerza: mediana en los cortes reservados de 21,2 a 8,0 (referencia 15,2). Reconstruir la salida exterior desde el cabo y su enlace inferior, no debilitar otra vez el borde interior. En la franja x1279–1284, el gradiente vertical medio de y243 subió de 0,7 a 12,7 frente a 5,3 del original: el extremo de la ventana se ve.
+- **A1 (corrección candidata):** la entrada del contacto es casi horizontal en el original, y289–291 entre x990–1022. 1015 alcanza y289 en x994–1006, pero regresa a y296/298/299 en x1014/1018/1022. El fallo es de unión a los lados de la sombra. Extender la trayectoria de forma continua antes de decidir cuánta oscuridad necesita; conservar el pliegue inferior.
+
+[Script de trazado y cortes reservados](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/trazar_contornos_1015.py). Mediana del desacuerdo entre traza completa y cortes alternos: 0–0,5 px para el original a σ1,2. Tres candidatos de contorno, no repintados. 1015 último cotejo, 992 retenida, máster intacto, archivo 8/100.

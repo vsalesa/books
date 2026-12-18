@@ -45,3 +45,13 @@ Tenth correction, **C2**: at x1220/1224/1228 the reference falls at y235/236/237
 - (correction) **D5** · The blur remains and the lateral transition is still incorrect.
 
 At B4, x1202/y354 moves from 140.5 to 164.6 (reference 163.8), but this does not offset the loss of continuity. Do not repeat straight-window replacement: the endpoints of the windows show as new edges. Before another output, trace the full surface outline, validate it on held-out points, and composite along that outline rather than replacing isolated rows. 992 retained study, 982 paint base, master 452 unchanged. Archive: 8/100.
+
+## 18 Dec, 06:00 Madrid · Continuous outlines before repainting
+
+Rather than adjusting isolated probes, I traced one transition of the same sign, penalizing jumps between sections. Alternate sections were held out: smoothing was only across the edge, so a held-out section did not feed into the fitted path. I then checked all three scales. The path tracks a visible transition, not the strap width.
+
+- **C4 (candidate correction):** at y209/213/217/221/225, the reference exit runs through x1278/1278/1276/1273/1273. In 1015 it runs through x1274/1280/1279/1274/1268: the center comes closer, then it cuts back to the old boundary. Prepare a single curve joining the return, with endpoints outside the failed window.
+- **D1 (candidate correction):** the reference follows x1279/1281/1282/1281/1281 at y238/242/246/250/254. The continuous 1015 path still follows 992 (1275/1275/1275/1276/1280 at σ1.2) but gets weaker: held-out median falls from 21.2 to 8.0 (reference 15.2). Rebuild the outer exit from the loose end to its lower join, rather than weakening the inner edge. Across x1279–1284, mean vertical gradient near y243 rose from 0.7 to 12.7 against 5.3 in the reference: the window boundary shows.
+- **A1 (candidate correction):** the start of the contact is almost horizontal in the reference, y289–291 across x990–1022. 1015 reaches y289 across x994–1006 but returns to y296/298/299 at x1014/1018/1022. The shadow fails to join at its sides. Extend the continuous path before choosing its darkness and preserve the lower fold.
+
+[Tracing and held-out section script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/trazar_contornos_1015.py). Median disagreement between full and alternate-section paths: 0–0.5 px for the reference at σ1.2. Three outline candidates, no repaint. 1015 latest comparison, 992 retained, master untouched, archive 8/100.
