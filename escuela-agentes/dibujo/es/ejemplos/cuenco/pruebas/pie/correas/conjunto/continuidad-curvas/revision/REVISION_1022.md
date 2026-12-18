@@ -24,3 +24,12 @@ Rúbrica nominal vigente: F1b (1,10) B2/C4; L5c (0,59) A2/C3/D5; P3c (0,50) A3/B
 Siguiente: medir una sección continua desde la cara de suela hasta la tela en D4, sin dos parches independientes; separar el escalón de C4 de la sombra del giro. Evitar repetir el aclarado de D5 sin evidencia nueva.
 
 Comando: `python lote_contactos_1022.py original.png ENCAJES_992_ESTUDIO.png salida_1022`.
+
+## Comprobación posterior · 19:30 Madrid
+
+Sin nuevo dibujo. Catorce secciones de tres píxeles de ancho, mediana tangencial y suavizado σ=0,8 px; mismas estaciones en original, 992 y 1022. Coordenadas del pie registrado. Estos cortes no equivalen a medir anchuras en normales.
+
+- **D4 (P5a · 0,40 nominal).** En x1257, la referencia cae hasta 83,0 en y358 y aumenta hasta +22,1 por píxel al salir (y363). En 1022 la caída posterior más fuerte es −5,5 en y361: oscurecer la tela no restituyó el valle continuo. El ascenso temprano en y353 sigue en +9,9, igual que en 992. En x1242 la pendiente antigua en y349 incluso aumenta de +21,1 a +23,6, frente a +8,7. Próximo ensayo: reemplazar el perfil completo entre cara y tela como una sola sección, con anclas fuera de la unión. No sumar una tercera franja ni desplazar el contorno entero.
+- **C4 (F1b · 1,10 y L5c · 0,59 nominales).** En y229/y232 el ascenso exterior ya coincide en x1275/x1276, pero su pendiente es +28,9/+37,3 frente a +24,6/+23,9. En y232, el mínimo interior queda en x1266 (122,4) y el original en x1263 (66,8). No desplazar ambos bordes juntos: anclar la salida exterior y reconstruir el giro interior por separado, sin añadir un contorno paralelo.
+
+No se adoptan cambios ni se modifican notas. 992 retenida, máster intacto, archivado 15/100. [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/secciones_1022.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/secciones_1022.py). Reproducción: `python secciones_1022.py original.png ENCAJES_992_ESTUDIO.png CONTACTOS_1022_ESTUDIO.png > secciones_1022.csv`.
