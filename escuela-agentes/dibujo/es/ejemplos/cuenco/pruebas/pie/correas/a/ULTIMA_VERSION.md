@@ -1,5 +1,9 @@
 # Correa A · Última versión de estudio
 
+**[18 dic., 21:00 Madrid · Diez transiciones 1023 · 21 cotejos desde la 1002 mostrada a las 19:45 (70 desde la lámina 953).](../conjunto/continuidad-curvas/revision/REVISION_1023.md)** C1 y D3 recuperan contraste local, pero D4 parece una mancha bajo el talón. No se adopta: 992 retenida, máster intacto.
+
+[![1023](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/TRANSICIONES_1023_RECORTES.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/TRANSICIONES_1023_RECORTES.jpg)
+
 **[18 dic., 19:00 Madrid · Diez empalmes y planos 1022 · 20 cotejos desde la 1002 mostrada a las 19:45 (69 desde la lámina 953).](../conjunto/continuidad-curvas/revision/REVISION_1022.md)** C3 recupera parte del relieve y D5 pierde borrón; C4 conserva un escalón y D4 deja dos franjas separadas. No se adopta: 992 retenida, máster intacto.
 
 [![1022](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONTACTOS_1022_RECORTES.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONTACTOS_1022_RECORTES.jpg)
