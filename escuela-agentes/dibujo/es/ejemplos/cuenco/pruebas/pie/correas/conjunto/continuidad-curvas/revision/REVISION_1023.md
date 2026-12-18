@@ -24,3 +24,11 @@ Rúbrica nominal vigente: F1b (1,10) C4; L5c (0,59) A3/A4/C1/C2/C4/D2/D3; P3c (0
 D4: anclar arriba y abajo no basta si el perfil atraviesa tela que ya no pertenece al apoyo. Pausar esa zona hasta separar la máscara continua de suela de una sombra más estrecha, con límites tangenciales verificados. No repetir oscurecimiento ni usar 1023 como base.
 
 Comando: `python lote_transiciones_1023.py original.png ENCAJES_992_ESTUDIO.png salida_1023`.
+
+## Comprobación posterior · 21:30 Madrid
+
+Sin nuevo dibujo. Nueve perfiles en normales de la salida inferior, no del canto superior. Tres muestras tangenciales por posición; σ=0,65 px. Desplazamiento positivo hacia la tela. El valle más próximo al apoyo oscila de −8 a −2 px y la subida más marcada de −3 a +4 px: no usar una sola anchura ni un borde de sombra universal.
+
+En x1240–1270, 1023 oscurece la tela a +4 px entre 29,7 y 42,7 niveles respecto a 992, pero a +10 apenas entre 0,9 y 2,2. Es **una banda añadida** a una tela de base casi plana, no una continuación de la luz que recibe la tela en la referencia. Ejemplo x1258: original/992/1023 = 158,3/234,7/192,0 a +4 y 196,7/234,7/232,6 a +10. Ambas sondas quedan más claras que el original: la mancha visible no prueba un exceso de oscuridad absoluto. A x1246 la propia tela baja de 200,7 a 144,1 entre +6 y +10; parte de la señal exterior es un pliegue o su textura, no el límite de la suela.
+
+**Decisión D4 (P5a · 0,40 nominal):** no seguir oscureciendo ni definir la máscara con un umbral de luminancia. Dejar D4 fuera de la próxima ejecución hasta separar el borde físico, la sombra de contacto y lo que sigue la dirección de la tela. Usar una franja de control exterior antes de tocar el apoyo. 992 retenida, máster intacto, archivado 16/100. [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/limites_d4_1023.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/limites_d4_1023.py).

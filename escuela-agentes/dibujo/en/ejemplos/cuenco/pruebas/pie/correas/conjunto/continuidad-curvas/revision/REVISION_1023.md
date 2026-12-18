@@ -24,3 +24,11 @@ Current nominal rubric: F1b (1.10) C4; L5c (0.59) A3/A4/C1/C2/C4/D2/D3; P3c (0.5
 D4: upper and lower anchors are not enough if the profile crosses cloth outside the contact. Pause this area until the connected sole mask can be separated from a narrower shadow with verified tangential limits. Do not repeat darkening or use 1023 as a base.
 
 Command: `python lote_transiciones_1023.py original.png ENCAJES_992_ESTUDIO.png salida_1023`.
+
+## Follow-up check · 21:30 Madrid
+
+No new drawing. Nine normal profiles from the lower exit, not the upper ridge. Three tangential samples per point; σ=0.65 px. Positive offset is toward the cloth. The trough nearest the contact varies from −8 to −2 px and the strongest rise from −3 to +4 px: do not use one width or a universal shadow edge.
+
+At x1240–1270, 1023 darkens the cloth 4 px beyond the exit by 29.7–42.7 levels against 992, but only 0.9–2.2 at +10. This is **an added band** on almost flat base cloth, not a continuation of the lighting on the reference cloth. Example at x1258: original/992/1023 = 158.3/234.7/192.0 at +4 and 196.7/234.7/232.6 at +10. Both probes stay lighter than the original: the visible blotch does not show excess absolute darkness. At x1246 the reference cloth itself drops from 200.7 to 144.1 between +6 and +10; some outer signal comes from a crease or texture, not the edge of the sole.
+
+**D4 decision (P5a · nominal 0.40):** do not darken it again or define a mask with a luminance threshold. Keep D4 out of the next render until the physical edge, contact shadow and features following the cloth direction can be separated. Use an outer control strip before touching the contact. 992 retained, master untouched, archive 16/100. [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/limites_d4_1023.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/limites_d4_1023.py).
