@@ -1,0 +1,45 @@
+# Trial 1013 · Ten bounded turns on 992
+
+**Dec 18, 01:00 Madrid · Ten bounded turns 1013 · 11 comparisons since 1002 was shown at 19:45 (60 since plate 953).** B2 regains part of its curve and B1/A5 improve locally, but C4 gains a light bulge and the bearing faces still do not read at final scale. 1013 not adopted; 992 retained, master untouched.
+
+[Foot](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/GIROS_1013_PIE.jpg) · [Crops](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/GIROS_1013_RECORTES.jpg) · [Study](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/GIROS_1013_ESTUDIO.png) · [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/giros_1013.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/lote_giros_1013.py)
+
+[Numbered A1–D5 map](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/imagenes/MAPA_CORRECCIONES_CURVATURA_986.jpg)
+
+One study output, 2,484 pixels from 992, ten non-overlapping edits. Eight faces use a smoothed luminance adjustment (σ2.2), retaining fine detail from 992; B2/C4 move the transition within 992 without copying reference pixels. Registered scale, 50% overlay, and red changes from 992, not a measure of success. All pixels in six held-out crops, including D5, were unchanged.
+
+## All 18 map points checked before execution
+
+- **A1 · Included.** Contact turn x1011–1038; leave strap position alone.
+- **A2 · Out.** No second matching skin/leather flank; do not repeat the halo.
+- **A3 · Included.** Skin–shadow–lip turn y343–359; protect y332–336.
+- **A4 · Out.** The dark line and receiving face lack a stable corresponding transition.
+- **A5 · Included.** Hollow above the rim x1058–1073; protect y403.
+- **B1 · Included.** Smooth the exit into skin x1108–1125; protect the start at y311.
+- **B2 · Included.** Join the upper arc x1152–1178 with gentle phase correction; leave B3 alone.
+- **B3 · Out.** Shadow and lower edge still compete; no shift based on the tonal peak.
+- **B4 · Included.** Receiving face x1193–1216; no shortening and no rim.
+- **C1 · Out.** Two matching flanks not confirmed in the upper turn of 992.
+- **C2 · Included.** Lower turn x1205–1218; no horizontal pocket or changes to the upper y229 lead-in.
+- **C3 · Included.** Exit from the crossing x1235–1253, keep x1254 as an anchor.
+- **C4 · Included.** Reposition only lower return at y219–229; anchor above.
+- **D1 · Out.** No matching junction confirmed between loose cord and strap.
+- **D2 · Out.** 1011 readings do not justify reusing both offsets on 992.
+- **D3 · Out.** Keep the retained kink until skin and leather edges are separate.
+- **D4 · Included.** Bearing face x1247–1271; protect x1272 and rim from y344 onward.
+- **D5 · Out.** Do not repeat the mask: broad skin deficit not yet separated from the blur.
+
+## Readings and decision
+
+- (correction) **A1** · Turn too soft; the contact still looks flat.
+- (correction) **A3** · Face lightens without a dark seam but lacks relief.
+- (correction) **A5** · Hollow visible without darkening the rim; still short of reference.
+- (correction) **B1** · Smaller jump into skin; the T-junction is not quite connected.
+- (correction) **B2** · Transition centers improve at four sections; two level probes worsen.
+- (correction) **B4** · Light receiving face is separate; end still floats at final scale.
+- (correction) **C2** · Measured dark turn improves; a soft patch remains visible.
+- (correction) **C3** · Restores part of the trough, not the light flank.
+- (correction) **C4** · Local movement at the cost of a bulge in the skin and a new kink.
+- (correction) **D4** · Bearing face lightens without touching the rim; not integrated at foot scale.
+
+New B2 evidence: center of the falling edge at x1152/1160/1168/1176, reference 283.24/286.67/289.52/294.60; 992 284.15/286.42/288.93/292.77; 1013 283.41/286.65/289.47/293.82 (σ1.2). These are tonal positions, not widths. The full view does not improve. Retain B2 measurements as evidence only. For C4, separate the leather branch from the background before testing a shift again. 992 retained study, 982 paint base, master 452 unchanged. Archive: 6/100.
