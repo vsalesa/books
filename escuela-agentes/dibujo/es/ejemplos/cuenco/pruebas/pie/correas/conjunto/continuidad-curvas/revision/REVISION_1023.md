@@ -44,3 +44,5 @@ Veinte cortes registrados a igual escala, cuatro por zona. 992 y 1023 coinciden 
 - **A2, pendiente:** entre y252–261 los máximos cambian de dirección y el recorte mezcla piel clara y cuero. No hay borde homólogo continuo que justifique un desplazamiento.
 
 Cuatro cambios delimitados. D4 sigue excluida. Faltan seis cambios independientes y revisar el mapa completo antes de ejecutar. Sin nuevas puntuaciones ni pesos efectivos; 992 retenida, máster intacto, archivado 16/100. [Cortes CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/perfiles_libres_1023.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/perfiles_libres_1023.py).
+
+**22:30 Madrid:** [Tanda preparada tras 1023: diez cambios, mapa completo](TANDA_TRAS_1023.md). Sin render; D4 fuera.

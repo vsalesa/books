@@ -44,3 +44,5 @@ Twenty registered sections at equal scale, four per zone. 992 and 1023 are ident
 - **A2, pending:** between y252 and 261, peak direction changes and the crop mixes light skin and leather. No continuous like-for-like edge justifies a shift.
 
 Four edits delimited. D4 remains excluded. Six more independent edits and a full map review are needed before rendering. No new scores or effective weights; 992 retained, master untouched, archive 16/100. [Section CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/perfiles_libres_1023.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/perfiles_libres_1023.py).
+
+**22:30 Madrid:** [Batch after 1023: ten edits, full map reviewed](TANDA_TRAS_1023.md). No render; D4 excluded.
