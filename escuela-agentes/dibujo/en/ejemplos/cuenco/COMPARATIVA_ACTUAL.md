@@ -2,6 +2,10 @@
 
 [Historical archive of bowl trials](ARCHIVO_PRUEBAS.md#initial-archive--through-trial-907) · The current comparison stays here.
 
+**[Dec 18, 05:30 Madrid · Ten replacement profiles 1015 · 13 comparisons since 1002 was shown at 19:45 (62 since plate 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1015.md)** B4 recovers local values, but C4 and D1 read as pasted pieces and A1 leaves a stain. 1015 not adopted; 992 retained, master untouched.
+
+[![1015](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1015_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1015_PIE.jpg) · [Crops](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1015_RECORTES.jpg)
+
 **[Dec 18, 03:30 Madrid · Ten separate flanks 1014 · 12 comparisons since 1002 was shown at 19:45 (61 since plate 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1014.md)** A3 and C3 gain relief in crops, but C4 and D1 leave halos and A1 does not close the arc. 1014 not adopted; 992 retained, master untouched.
 
 [![1014](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/FLANCOS_1014_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/FLANCOS_1014_PIE.jpg) · [Crops](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/FLANCOS_1014_RECORTES.jpg)

@@ -1,0 +1,47 @@
+# Prueba 1015 · Diez perfiles sustituidos sobre 992
+
+**18 dic., 05:30 Madrid · Diez perfiles sustituidos 1015 · 13 cotejos desde la 1002 mostrada a las 19:45 (62 desde la lámina 953).** B4 recupera valores locales, pero C4 y D1 se leen como recortes pegados y A1 deja una mancha. 1015 no se adopta; 992 retenida, máster intacto.
+
+[Pie](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1015_PIE.jpg) · [Recortes](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1015_RECORTES.jpg) · [Estudio](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1015_ESTUDIO.png) · [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/planos_1015.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/lote_planos_1015.py)
+
+[Mapa numerado A1–D5](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/imagenes/MAPA_CORRECCIONES_CURVATURA_986.jpg)
+
+Diez cambios en una sola salida, 3.505 píxeles desde 992, sin solapes y seis recortes reservados idénticos. En vez de sumar cintas de luz, se reemplazaron los perfiles normales con extremos conservados de 992 y se atenuó parte de su detalle fino cerca de la transición anterior. No se copiaron píxeles del original. Misma escala, superposición al 50 % y rojo contra 992.
+
+Décima corrección, **C2**: en x1220/1224/1228 la caída del original se sitúa en y235/236/237; 992 conserva casi la posición, pero da −3,1/−6,9/−5,3 frente a −12,4/−13,4/−10,1 Y′/px. A σ1,2 y controles σ0,85/1,65, usando mediana de tres columnas. Reemplazar la caída en el tramo final, no el bolsillo anterior de 1013. Las otras nueve se justifican en la [revisión precedente](REVISION_1014.md).
+
+## Revisión de los 18 puntos antes de ejecutar
+
+- **A1 · Incluido.** Entrada al contacto antes de y296; conservar pliegue inferior.
+- **A2 · Fuera.** No se ha homologado el segundo flanco; no repetir la pieza pegada.
+- **A3 · Incluido.** Sustituir el flanco prematuro y recuperar las dos caras de la hendidura.
+- **A4 · Fuera.** El ribete no es homólogo del plano receptor aún.
+- **A5 · Incluido.** Reconstruir la rampa anterior al canto, sin mover la caída.
+- **B1 · Incluido.** Recuperar el labio anterior sin trasladar la salida.
+- **B2 · Fuera.** La evidencia favorable de 1013 no se arrastra a 992.
+- **B3 · Fuera.** No reejecutar el tramo de 1014 sin una nueva delimitación.
+- **B4 · Incluido.** Reemplazar los dos flancos del arco receptor temprano, no el extremo de B.
+- **C1 · Fuera.** No se vuelve a suavizar un borde que no se resolvió en 1014.
+- **C2 · Incluido.** Reponer la caída x1218–1228 sin moverla; conservar C3.
+- **C3 · Fuera.** Cresta de 1014 solo como evidencia, no se reejecuta.
+- **C4 · Incluido.** Sustituir la frontera prematura y recuperar la salida visible del cuero.
+- **D1 · Incluido.** Componer las dos transiciones entre cabo y arranque, sin entrar en D2.
+- **D2 · Fuera.** La corrección del hombro no se arrastra desde 1014.
+- **D3 · Fuera.** No hay nueva evidencia para cambiar el flanco interior.
+- **D4 · Incluido.** Flanco alto de apoyo antes de la raya clara, sin modificar la suela.
+- **D5 · Incluido.** Concentrar el contacto en y274–278 conservando centro, sombra natural y extremos.
+
+## Resultado por punto
+
+- (corrección) **A1** · El valle aparece, pero se lee como una mancha aislada.
+- (corrección) **A3** · Regresa la cara iluminada en el recorte; queda un canal demasiado liso.
+- (corrección) **A5** · La rampa sigue sin alcanzar el original y aparece una marca antes del canto.
+- (corrección) **B1** · Se acerca la salida medida y persiste el cambio de plano brusco.
+- (corrección) **B4** · El perfil local se acerca, pero el pie entero muestra un área plana en vez del apoyo.
+- (corrección) **C2** · Pierde continuidad en el flanco claro; no mejora el borde.
+- (corrección) **C4** · Desaparece parte del borde prematuro, pero el plano añadido termina como una pestaña abrupta.
+- (corrección) **D1** · Mejoran dos puntos interiores y aparece un recorte visible al salir al fondo.
+- (corrección) **D4** · El apoyo queda plano y su cresta sube demasiado.
+- (corrección) **D5** · El borrón no desaparece; el flanco lateral sigue sin la transición correcta.
+
+En B4 la lectura x1202/y354 pasa de 140,5 a 164,6 (referencia 163,8), pero no compensa la pérdida de continuidad. No repetir el reemplazo por ventanas rectas: el comienzo y fin de esas ventanas aparecen como bordes nuevos. Antes de otra salida hay que trazar el contorno completo de las superficies, comprobarlo con puntos reservados y componer los planos siguiendo ese contorno, no por filas aisladas. 992 estudio retenido, 982 base de pintura y máster 452 intacto. Archivo: 8/100.

@@ -33,7 +33,9 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/en/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md`). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** Dec 18, 03:30 Madrid · Ten separate flanks 1014 · 12 comparisons since 1002 was shown at 19:45 (61 since plate 953).
+**Latest comparison for the SVG:** Dec 18, 05:30 Madrid · Ten replacement profiles 1015 · 13 comparisons since 1002 was shown at 19:45 (62 since plate 953).
+
+**[Dec 18, 05:30 Madrid · Ten replacement profiles 1015 · 13 comparisons since 1002 was shown at 19:45 (62 since plate 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1015.md)** B4 recovers local values, but C4 and D1 read as pasted pieces and A1 leaves a stain. 1015 not adopted; 992 retained, master untouched.
 
 **[Dec 18, 03:30 Madrid · Ten separate flanks 1014 · 12 comparisons since 1002 was shown at 19:45 (61 since plate 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1014.md)** A3 and C3 gain relief in crops, but C4 and D1 leave halos and A1 does not close the arc. 1014 not adopted; 992 retained, master untouched.
 

@@ -33,7 +33,9 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/es/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md`). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 18 dic., 03:30 Madrid · Diez flancos separados 1014 · 12 cotejos desde la 1002 mostrada a las 19:45 (61 desde la lámina 953).
+**Último cotejo para el SVG:** 18 dic., 05:30 Madrid · Diez perfiles sustituidos 1015 · 13 cotejos desde la 1002 mostrada a las 19:45 (62 desde la lámina 953).
+
+**[18 dic., 05:30 Madrid · Diez perfiles sustituidos 1015 · 13 cotejos desde la 1002 mostrada a las 19:45 (62 desde la lámina 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1015.md)** B4 recupera valores locales, pero C4 y D1 se leen como recortes pegados y A1 deja una mancha. 1015 no se adopta; 992 retenida, máster intacto.
 
 **[18 dic., 03:30 Madrid · Diez flancos separados 1014 · 12 cotejos desde la 1002 mostrada a las 19:45 (61 desde la lámina 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1014.md)** A3 y C3 ganan relieve en recorte, pero C4 y D1 dejan halos y A1 no cierra el arco. 1014 no se adopta; 992 retenida, máster intacto.
 
