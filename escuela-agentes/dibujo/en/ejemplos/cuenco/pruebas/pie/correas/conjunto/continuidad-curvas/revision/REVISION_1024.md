@@ -34,3 +34,14 @@ No new drawing. Twelve sections, two fixed bands per section, slopes in both dir
 - **B2 (F1b · nominal 1.10).** At x1192 the early drop changes from −16.7 to −20.4 at y304, versus −18.3 at y303 in the reference. The later drop improves at x1196 but does not offset the hard entrance. Keep x1188 as a control and do not extend the edit toward it.
 
 No score or effective weight change. Keep 992; master untouched, archive 17/100. D4 remains paused. [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/lectura_bordes_1024.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/lectura_bordes_1024.py).
+
+## Held-out reaches · Dec 19, 00:00 Madrid
+
+Sixteen cuts outside the 1024 edits; 992 and 1024 match in all of them. Three-sample tangential median and σ=0.8 px. The crops were checked before interpreting a rise as an edge.
+
+- **A4 (corrección, F1b · nominal 1.10):** in the upper reach at y331–343, the detected exit from leather to skin is 4–10 px farther left in 992. At y335 x1116/1110, at y339 x1116/1112. Rebuild only the upper curve between anchors; do not repeat the y348/352 tonal transition or move the entire strap. There is only one supported edge, not a width.
+- **B4 (corrección, P5a · nominal 0.40):** at x1198 and x1202, a local rise from the trough before the sole is visible. The rise is y349 in both reference cuts and y353 in both 992 cuts. Limit the edit to the visible end of the join: near x1206 the dominant ridge jumps to the sole and no longer measures the same edge. Do not extrapolate.
+- **C4 (corrección, F1b/L5c · nominal 1.10/0.59):** at y200–212, the upper profile closes too early. External offsets 992–original are +2, +1, −4, −6 px, with exit slopes +50 to +57 versus +31 to +34. The sign change rules out a uniform shift. Try one upper curve anchored at y200/204 and correct the turn toward y208/212, without repeating the lower join edit.
+- **D2 (corrección, L5c · nominal 0.59):** in the lower reach y305–313 the outside exit aligns within 1 px, but rises 14–18 levels per pixel faster in 992. Soften it without moving the contour. At y317 a different edge interferes, so leave that section out.
+
+Seven edits delimited including A1, A3 and B2 from the previous check. Three more distinct edits and the full map review are needed before rendering. D4 remains paused. No new trial, scores or effective weights: 992 retained, master untouched, archive 17/100. [Section CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/reservas_1024.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/reservas_1024.py).

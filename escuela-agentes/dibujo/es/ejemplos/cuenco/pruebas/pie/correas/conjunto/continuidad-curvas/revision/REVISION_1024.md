@@ -34,3 +34,14 @@ Sin nuevo dibujo. Doce cortes, dos bandas fijas por corte, pendientes de ambos s
 - **B2 (F1b · 1,10 nominal).** En x1192 el descenso temprano pasa de −16,7 a −20,4 en y304, frente a −18,3 en y303 original. En x1196 mejora el descenso tardío, pero no compensa el endurecimiento del comienzo. Conservar x1188 como control y no prolongar la corrección hacia ese extremo.
 
 No hay cambio de nota o de peso efectivo. Conservar 992; máster intacto, archivado 17/100. D4 sigue en pausa. [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/lectura_bordes_1024.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/lectura_bordes_1024.py).
+
+## Tramos de reserva · 19 dic., 00:00 Madrid
+
+Dieciséis cortes que 1024 no tocó; 992 y 1024 coinciden en todos. Mediana tangencial de tres muestras y σ=0,8 px. Se cotejaron los recortes antes de interpretar el ascenso como borde.
+
+- **A4 (corrección, F1b · 1,10 nominal):** en el tramo alto y331–343, la salida de cuero a piel se detecta 4–10 px más a la izquierda en 992. En y335 x1116/1110, en y339 x1116/1112. Reconstruir solo la curva superior entre sus anclas; no repetir la transición tonal y348/352 ni mover la correa completa. Solo se dispone de un borde, no de ancho.
+- **B4 (corrección, P5a · 0,40 nominal):** en x1198 y x1202 se distingue una salida local de un valle previo a la suela. El ascenso está a y349 en ambos cortes del original y a y353 en ambos de 992. Limitar la intervención al extremo de la unión visible: cerca de x1206 la cresta dominante salta a la suela y deja de ser una medida del mismo borde. No extrapolar.
+- **C4 (corrección, F1b/L5c · 1,10/0,59 nominales):** entre y200 y 212, el perfil superior se cierra demasiado pronto. Desviación exterior 992–original +2, +1, −4, −6 px, con pendientes de salida de +50 a +57 frente a +31 a +34. El cambio de signo impide una traslación uniforme. Probar una sola curva superior con y200/204 de ancla y corregir el giro hacia y208/212, sin volver al empalme inferior ensayado.
+- **D2 (corrección, L5c · 0,59 nominal):** en el tramo bajo y305–313, la salida exterior coincide o difiere como máximo 1 px, pero sube entre 14 y 18 niveles por píxel más rápido en 992. Suavizar allí sin mover el contorno. y317 ya mezcla otra arista y queda fuera del ajuste.
+
+Siete cambios delimitados contando A1, A3 y B2 de la revisión anterior. Antes de ejecutar faltan tres distintos y revisar todo el mapa. D4 sigue en pausa. Sin prueba nueva, notas o pesos efectivos: 992 retenida, máster intacto, archivado 17/100. [Cortes CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/reservas_1024.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/reservas_1024.py).
