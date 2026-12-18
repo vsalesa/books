@@ -44,3 +44,5 @@ Sin nuevo dibujo. Dieciséis cortes con el mismo método de las secciones anteri
 - **B4, pendiente:** en x1219–1228, la cresta más fuerte salta 8–10 px entre original y copia. No prueba que la correa deba moverse: falta separar su fin de la arista de suela. No se cuenta para la tanda.
 
 Cinco cambios delimitados contando C4 y D4 de la revisión anterior. Antes de pintar faltan cinco cambios distintos y el barrido completo A1–D5. Sin nuevas puntuaciones ni pesos efectivos; 992 retenida, máster intacto, archivado 15/100. [Cortes CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/anclas_laterales_1022.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/anclas_laterales_1022.py); mismos tres argumentos que el script de secciones.
+
+**20:30 Madrid:** [Tanda preparada tras 1022: diez cambios, mapa completo](TANDA_TRAS_1022.md). Sin render.

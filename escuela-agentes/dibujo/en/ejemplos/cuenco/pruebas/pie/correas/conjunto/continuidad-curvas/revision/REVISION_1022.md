@@ -44,3 +44,5 @@ No new drawing. Sixteen sections using the method above, in zones untouched by 1
 - **B4, pending:** at x1219–1228, the strongest rise shifts 8–10 px between reference and study. This does not show that the strap should move: its end still needs to be separated from the sole ridge. Not counted toward the batch.
 
 Five edits delimited, including C4 and D4 from the previous review. Five more distinct edits and the full A1–D5 pass are needed before painting. No new scores or effective weights; 992 retained, master untouched, archive 15/100. [Section CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/anclas_laterales_1022.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/anclas_laterales_1022.py); same three arguments as the section script.
+
+**20:30 Madrid:** [Batch after 1022: ten edits, full map reviewed](TANDA_TRAS_1022.md). No render.
