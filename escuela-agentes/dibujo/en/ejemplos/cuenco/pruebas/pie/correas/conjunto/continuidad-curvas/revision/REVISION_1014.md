@@ -61,3 +61,12 @@ Luminance profiles: median of three rows or columns, positive derivative peaks a
 - **B1 (candidate correction):** at x1111/x1115 both exits are at y312/y313, but in 992 they are sharper (27.6/25.9 versus 15.5/16.7). The preceding fall is also weaker (−5.8/−5.6 versus −17.6/−17.8). Keep the exit in place, restore the lip before it and reduce the jump. Do not repaint the arm of the T at x1103–1107. Check x1119 before approaching B3.
 
 Y′: median of three parallel lines and signed derivative at σ1.2, checked at σ0.85/1.65. These positions delimit transitions, not widths. Five candidates including C4/D1, none executed. 1014 latest comparison, 992 retained, master untouched, archive 7/100.
+
+## 18 Dec, 05:00 Madrid · Four profiles without moving the rim
+
+- **A5 (correction):** rebuild the ramp just above the rim instead of deepening the hollow with another patch. At x1064 the reference's main rise is at y396 (21.2 Y′/px); the strong rise in 992 is earlier at y390 (21.2), with only 3.4 left at y399. The early rise recurs at x1068. Rebuild the y389–398 exit while protecting the fall at y401–403.
+- **B4 (correction):** the receiving face, not the strap end, shows an earlier arc in the reference. At x1196/1202 it rises at y350/349 and falls at y360/358; 992 rises at y353/352 and falls at y364/363. Replace that short section with both flanks, leaving the other sole rises alone and stopping before x1214, where the branches compete.
+- **D4 (correction):** recover the upper bearing flank before the bright line of the rim. At x1252/1258/1264 the reference rises at y331/330/328 with 14.1/12.2/14.5; 992 barely rises at y330/332/331 with 2.0/3.9/3.6. Its strong rise lies lower at y345/344/340 and is a different boundary. Preserve it; do not combine both flanks in a patch or expand into the entire sole outline.
+- **D5 (correction):** at y274/278 the lateral dark flank lies within 1 px, but is too diffuse (−7.8/−9.4 in 992 against −15.3/−14.2). Concentrate the transition while keeping its ends and center, rather than brightening the whole blur. Do not extend to y266 or y282, where there is no reliable correspondence. Check that the natural contact does not become a hard line.
+
+Y′/px, signed derivative and position at σ1.2 with checks at σ0.85/1.65 on three-line profiles. These are tonal flanks, not widths. Nine candidate edits, none executed. 1014 latest comparison, 992 retained, master untouched, archive 7/100.

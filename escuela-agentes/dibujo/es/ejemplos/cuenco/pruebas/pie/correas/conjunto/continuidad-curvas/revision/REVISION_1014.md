@@ -61,3 +61,12 @@ Perfiles de luminancia: mediana de tres filas o columnas, máximos ascendentes d
 - **B1 (corrección candidata):** en x1111/x1115 ambos tienen salida en y312/y313, pero en 992 es más abrupta (27,6/25,9 frente a 15,5/16,7). El descenso anterior también está debilitado (−5,8/−5,6 frente a −17,6/−17,8). Conservar la salida, recuperar el labio anterior y reducir el salto; no volver a pintar el brazo de la T de x1103–1107. Validar x1119 antes de acercarse a B3.
 
 Y′: mediana de tres líneas paralelas y derivada con signo a σ1,2, comprobada a σ0,85/1,65. Las posiciones delimitan transiciones, no anchuras. Cinco candidatos junto con C4/D1, ninguno ejecutado. 1014 último cotejo, 992 retenida, máster intacto, archivo 7/100.
+
+## 18 dic., 05:00 Madrid · Cuatro perfiles, sin mover el canto
+
+- **A5 (corrección):** cambiar la rampa anterior al canto, en vez de profundizar el hueco con otro parche. En x1064, la subida principal llega en y396 en el original (21,2 Y′/px); en 992 la subida fuerte se adelanta a y390 (21,2) y en y399 solo queda 3,4. En x1068 se repite el adelanto. Reconstruir la salida y389–398, protegiendo la caída de y401–403.
+- **B4 (corrección):** la cara receptora, no el extremo de la correa, presenta un arco adelantado en el original. En x1196/1202, subida y350/349 y caída y360/358; 992 sube en y353/352 y cae en y364/363. Sustituir ese pequeño tramo de dos flancos sin copiar las otras subidas de la suela ni abordar x1214+, donde las ramas compiten.
+- **D4 (corrección):** recobrar el flanco alto del apoyo antes de la raya clara del canto. En x1252/1258/1264 la referencia sube en y331/330/328 con 14,1/12,2/14,5; 992 apenas sube en y330/332/331 con 2,0/3,9/3,6. La subida fuerte de 992 está más abajo (y345/344/340) y es otro límite. Conservarla: no unir los dos flancos en un parche ni extender el alcance al perfil completo de la suela.
+- **D5 (corrección):** en y274/278, el flanco oscuro lateral coincide a ±1 px, pero es demasiado difuso (−7,8/−9,4 en 992 frente a −15,3/−14,2). Concentrar la transición conservando sus extremos y su centro, en vez de aclarar todo el borrón. No extender el ajuste a y266 o y282, donde no sigue una correspondencia fiable. Validar que el contacto natural no se convierta en línea dura.
+
+Y′/px, signo y posición de la derivada a σ1,2 y controles σ0,85/1,65 sobre perfiles de tres líneas. Son flancos tonales, no anchuras. Nueve correcciones candidatas, ninguna ejecutada. 1014 último cotejo, 992 retenida, máster intacto, archivo 7/100.
