@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**[Dec 18, 09:30 Madrid · Ten analytic profiles 1017 · 15 comparisons since 1002 was shown at 19:45 (64 since plate 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1017.md)** B3 and C3 improve locally, but C4–D2 retain halos and contact is unclear across the full foot. Not adopted: 992 retained, master untouched.
+
 **[Dec 18, 07:30 Madrid · Ten surface corrections 1016 · 14 comparisons since 1002 was shown at 19:45 (63 since plate 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1016.md)** B2 and B4 improve locally; C4 and D1 distort the contour and D2 adds a stain. Not adopted: 992 retained, master untouched.
 
 **[Dec 18, 05:30 Madrid · Ten replacement profiles 1015 · 13 comparisons since 1002 was shown at 19:45 (62 since plate 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1015.md)** B4 recovers local values, but C4 and D1 read as pasted pieces and A1 leaves a stain. 1015 not adopted; 992 retained, master untouched.
