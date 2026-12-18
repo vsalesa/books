@@ -1,5 +1,9 @@
 # Strap A · Latest study version
 
+**[Dec 18, 19:00 Madrid · Ten joins and planes 1022 · 20 comparisons since 1002 was shown at 19:45 (69 since plate 953).](../conjunto/continuidad-curvas/revision/REVISION_1022.md)** C3 recovers some relief and D5 loses some blur; C4 retains a step and D4 leaves two separate bands. Not adopted: 992 retained, master untouched.
+
+[![1022](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONTACTOS_1022_RECORTES.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONTACTOS_1022_RECORTES.jpg)
+
 **[Dec 17, 16:00 Madrid · Ten bounded joins 1010 · 8 comparisons since 1002 was shown at 19:45 (57 since plate 953).](../conjunto/continuidad-curvas/revision/REVISION_1010.md).** All ten selected probes improve, but A3 and C2 introduce marks and the contact remains unclear at final scale. 1010 not adopted; 992 retained, master untouched.
 
 [![1010](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1010_RECORTES.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1010_RECORTES.jpg)

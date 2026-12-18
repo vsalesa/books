@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**[Dec 18, 19:00 Madrid · Ten joins and planes 1022 · 20 comparisons since 1002 was shown at 19:45 (69 since plate 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1022.md)** C3 recovers some relief and D5 loses some blur; C4 retains a step and D4 leaves two separate bands. Not adopted: 992 retained, master untouched.
+
 **[Dec 18, 17:30 Madrid · Ten edits in normal coordinates 1021 · 19 comparisons since 1002 was shown at 19:45 (68 since plate 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1021.md)** B4, C1 and C2 improve locally; D4 looks like a second sole and C4 kinks at the join. Not adopted: 992 retained, master untouched.
 
 **[Dec 18, 15:30 Madrid · Eleven joins 1020 · 18 comparisons since 1002 was shown at 19:45 (67 since plate 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1020.md)** D1 joins without the step and the D5 blur recedes. D4 looks swollen and A1 leaves a bulge. Not adopted: 992 retained, master untouched.

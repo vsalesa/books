@@ -1,5 +1,9 @@
 # Correa A · Última versión de estudio
 
+**[18 dic., 19:00 Madrid · Diez empalmes y planos 1022 · 20 cotejos desde la 1002 mostrada a las 19:45 (69 desde la lámina 953).](../conjunto/continuidad-curvas/revision/REVISION_1022.md)** C3 recupera parte del relieve y D5 pierde borrón; C4 conserva un escalón y D4 deja dos franjas separadas. No se adopta: 992 retenida, máster intacto.
+
+[![1022](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONTACTOS_1022_RECORTES.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONTACTOS_1022_RECORTES.jpg)
+
 **[17 dic., 16:00 Madrid · Diez empalmes acotados 1010 · 8 cotejos desde la 1002 mostrada a las 19:45 (57 desde la lámina 953).](../conjunto/continuidad-curvas/revision/REVISION_1010.md).** Mejoran las diez sondas elegidas, pero A3 y C2 añaden marcas y el apoyo no se lee bien a escala final. 1010 no se adopta; 992 retenida, máster intacto.
 
 [![1010](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1010_RECORTES.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1010_RECORTES.jpg)

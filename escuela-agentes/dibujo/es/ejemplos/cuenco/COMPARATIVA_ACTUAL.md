@@ -2,6 +2,10 @@
 
 [Archivo histórico de las pruebas del cuenco](ARCHIVO_PRUEBAS.md#archivo-inicial--hasta-la-prueba-907) · La comparación actual permanece aquí.
 
+**[18 dic., 19:00 Madrid · Diez empalmes y planos 1022 · 20 cotejos desde la 1002 mostrada a las 19:45 (69 desde la lámina 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1022.md)** C3 recupera parte del relieve y D5 pierde borrón; C4 conserva un escalón y D4 deja dos franjas separadas. No se adopta: 992 retenida, máster intacto.
+
+[![1022](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONTACTOS_1022_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONTACTOS_1022_PIE.jpg) · [Recortes](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONTACTOS_1022_RECORTES.jpg)
+
 **[18 dic., 17:30 Madrid · Diez cambios en normales 1021 · 19 cotejos desde la 1002 mostrada a las 19:45 (68 desde la lámina 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1021.md)** B4, C1 y C2 mejoran localmente; D4 parece una segunda suela y C4 quiebra al final. No se adopta: 992 retenida, máster intacto.
 
 [![1021](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/NORMALES_1021_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/NORMALES_1021_PIE.jpg) · [Recortes / Crops](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/NORMALES_1021_RECORTES.jpg)
