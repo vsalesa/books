@@ -24,3 +24,13 @@ Current nominal rubric: F1b (1.10) B2; L5c (0.59) A3/B3/C2/C3/D1/D5; P3c (0.50) 
 Next: check whether the old contact line and new ramp in A1 read as two surfaces. At A3, check the full turn before painting the flank again. Do not retry D4 until sole, shadow and cloth can be distinguished.
 
 Command: `python lote_remates_1024.py original.png ENCAJES_992_ESTUDIO.png salida_1024`.
+
+## Follow-up check · 23:30 Madrid
+
+No new drawing. Twelve sections, two fixed bands per section, slopes in both directions. Compare position and strength of each change, not isolated pixel values. Three-sample tangential median and σ=0.8 px; slope is not a width measurement.
+
+- **A1 (P3c · nominal 0.50).** At x1031 a weak rise appears at y297 (+10.5), near the reference y298 (+22.1), but the old edge at y304 still dominates (+37.3 versus +44.6 in 992). At x1035 the same occurs (+8.7 at y299, +49.1 at y305). If the contact is edited, replace the old edge in the same profile rather than adding a ramp. Reject it if the old ridge still dominates the central sections.
+- **A3 (L5c · nominal 0.59).** At y329 the positive exit moves closer (x1064 +10.7 versus reference x1065 +31.2), but the old drop stays at x1055 (−12.0, previously −12.4), far from x1061 (−21.8). The 6 px displacement recurs at y333. This matches the visible stripe: the face was lifted without replacing the trough. Test only a paired drop-and-rise profile with fixed endpoints, not an isolated highlight.
+- **B2 (F1b · nominal 1.10).** At x1192 the early drop changes from −16.7 to −20.4 at y304, versus −18.3 at y303 in the reference. The later drop improves at x1196 but does not offset the hard entrance. Keep x1188 as a control and do not extend the edit toward it.
+
+No score or effective weight change. Keep 992; master untouched, archive 17/100. D4 remains paused. [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/lectura_bordes_1024.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/lectura_bordes_1024.py).
