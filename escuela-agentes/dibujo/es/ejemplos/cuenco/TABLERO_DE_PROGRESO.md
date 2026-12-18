@@ -33,7 +33,9 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/es/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md`). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 18 dic., 21:00 Madrid · Diez transiciones 1023 · 21 cotejos desde la 1002 mostrada a las 19:45 (70 desde la lámina 953).
+**Último cotejo para el SVG:** 18 dic., 23:00 Madrid · Diez remates 1024 · 22 cotejos desde la 1002 mostrada a las 19:45 (71 desde la lámina 953).
+
+**[18 dic., 23:00 Madrid · Diez remates 1024 · 22 cotejos desde la 1002 mostrada a las 19:45 (71 desde la lámina 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1024.md)** B3 y D5 mejoran en recorte, pero A1/A3 dejan marcas y B2 endurece la entrada. No se adopta: 992 retenida, máster intacto.
 
 **[18 dic., 21:00 Madrid · Diez transiciones 1023 · 21 cotejos desde la 1002 mostrada a las 19:45 (70 desde la lámina 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1023.md)** C1 y D3 recuperan contraste local, pero D4 parece una mancha bajo el talón. No se adopta: 992 retenida, máster intacto.
 

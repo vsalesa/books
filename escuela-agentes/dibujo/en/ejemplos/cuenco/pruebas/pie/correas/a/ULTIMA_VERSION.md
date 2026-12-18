@@ -1,5 +1,9 @@
 # Strap A · Latest study version
 
+**[Dec 18, 23:00 Madrid · Ten finishing edits 1024 · 22 comparisons since 1002 was shown at 19:45 (71 since plate 953).](../conjunto/continuidad-curvas/revision/REVISION_1024.md)** B3 and D5 improve in crop, but A1/A3 leave marks and B2 hardens the entrance. Not adopted: 992 retained, master untouched.
+
+[![1024](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/REMATES_1024_RECORTES.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/REMATES_1024_RECORTES.jpg)
+
 **[Dec 18, 21:00 Madrid · Ten transitions 1023 · 21 comparisons since 1002 was shown at 19:45 (70 since plate 953).](../conjunto/continuidad-curvas/revision/REVISION_1023.md)** C1 and D3 regain local contrast, but D4 reads as a blotch below the heel. Not adopted: 992 retained, master untouched.
 
 [![1023](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/TRANSICIONES_1023_RECORTES.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/TRANSICIONES_1023_RECORTES.jpg)
