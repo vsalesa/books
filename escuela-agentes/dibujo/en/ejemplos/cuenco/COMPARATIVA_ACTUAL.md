@@ -2,6 +2,10 @@
 
 [Historical archive of bowl trials](ARCHIVO_PRUEBAS.md#initial-archive--through-trial-907) · The current comparison stays here.
 
+**[Dec 18, 17:30 Madrid · Ten edits in normal coordinates 1021 · 19 comparisons since 1002 was shown at 19:45 (68 since plate 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1021.md)** B4, C1 and C2 improve locally; D4 looks like a second sole and C4 kinks at the join. Not adopted: 992 retained, master untouched.
+
+[![1021](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/NORMALES_1021_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/NORMALES_1021_PIE.jpg) · [Recortes / Crops](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/NORMALES_1021_RECORTES.jpg)
+
 **[Dec 18, 15:30 Madrid · Eleven joins 1020 · 18 comparisons since 1002 was shown at 19:45 (67 since plate 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1020.md)** D1 joins without the step and the D5 blur recedes. D4 looks swollen and A1 leaves a bulge. Not adopted: 992 retained, master untouched.
 
 [![1020](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/EMPALMES_1020_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/EMPALMES_1020_PIE.jpg) · [Recortes / Crops](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/EMPALMES_1020_RECORTES.jpg)

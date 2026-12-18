@@ -1,5 +1,7 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**[18 dic., 17:30 Madrid · Diez cambios en normales 1021 · 19 cotejos desde la 1002 mostrada a las 19:45 (68 desde la lámina 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1021.md)** B4, C1 y C2 mejoran localmente; D4 parece una segunda suela y C4 quiebra al final. No se adopta: 992 retenida, máster intacto.
+
 **[18 dic., 15:30 Madrid · Once empalmes 1020 · 18 cotejos desde la 1002 mostrada a las 19:45 (67 desde la lámina 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1020.md)** D1 enlaza sin escalón y el borrón D5 baja. La suela D4 queda inflada y A1 deja un resalte. No se adopta: 992 retenida, máster intacto.
 
 **[18 dic., 13:30 Madrid · Diez reconstrucciones 1019 · 17 cotejos desde la 1002 mostrada a las 19:45 (66 desde la lámina 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1019.md)** A5, C2 y C3 mejoran localmente; C4/D1 pierden suavidad y D4 queda separado de la suela. No se adopta: 992 retenida, máster intacto.

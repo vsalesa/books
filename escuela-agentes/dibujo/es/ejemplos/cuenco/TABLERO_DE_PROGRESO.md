@@ -33,7 +33,9 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/es/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md`). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 18 dic., 15:30 Madrid · Once empalmes 1020 · 18 cotejos desde la 1002 mostrada a las 19:45 (67 desde la lámina 953).
+**Último cotejo para el SVG:** 18 dic., 17:30 Madrid · Diez cambios en normales 1021 · 19 cotejos desde la 1002 mostrada a las 19:45 (68 desde la lámina 953).
+
+**[18 dic., 17:30 Madrid · Diez cambios en normales 1021 · 19 cotejos desde la 1002 mostrada a las 19:45 (68 desde la lámina 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1021.md)** B4, C1 y C2 mejoran localmente; D4 parece una segunda suela y C4 quiebra al final. No se adopta: 992 retenida, máster intacto.
 
 **[18 dic., 15:30 Madrid · Once empalmes 1020 · 18 cotejos desde la 1002 mostrada a las 19:45 (67 desde la lámina 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1020.md)** D1 enlaza sin escalón y el borrón D5 baja. La suela D4 queda inflada y A1 deja un resalte. No se adopta: 992 retenida, máster intacto.
 
