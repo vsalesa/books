@@ -53,3 +53,11 @@ Do not repeat the C4 shift or just brighten the bearing faces again. All three c
 - **D4:** at x1254 y335, the bearing face moves from 151.6 to 166.1 (reference 182.4), but at x1272 y339 it stays at 208.6 (reference 123.6). Locate the boundary between the bearing face and rim independently over y338–344 before editing this highlight.
 
 Y′ at σ1.2. C4: median of five columns by three rows; B4/D4: 3×3 neighborhood. Tone and gradient-vector errors checked within each crop at σ0.85/1.2/1.65. No new painting: 1013 is still the latest comparison, 992 retained, master untouched, archive 6/100.
+
+## 18 Dec, 02:00 Madrid · Return edge and shared bearing surface
+
+- **C4 (candidate correction):** reconstruct the missing visible leather outline just above the lower return, rather than shifting a whole gradient or painting over the knot. At y214, x1272/1276/1280, the reference reads 151/171/232 and 992 reads 229/242/241; at y222 they read 168/231/235 versus 239/240/242. The curved boundary narrows downward; separate leather face, transition and light plane. Bound the segment by y210/222 and check y216/218, protecting the outer plane from x1280 and the lower branch at y226.
+- **B4/D4:** the strongest rise into the light plane is 7–9 px earlier in 992 near B4 (x1208, y365 instead of y372; x1216, y361 instead of y370). At D4, x1254/1264/1272, the main rises are y345/340/337 versus y361/359/358. The reference and study do not show the same allocation of surfaces. These transitions do not measure thickness or authorize moving the rim. Review the shared bearing line from both ends before committing to a correction.
+- **D5:** after removing the slope between y262–266 and y280–284 for each column, no stable isolated dark dip appears in the center. At x1259–1261 the median residual is +3.3 in 992 and +6.1 in the reference; at x1262–1264 it is +3.9 and +9.5. The blur is still visible, but a local level adjustment does not identify its source. Do not repeat the brightening; measure continuity between skin and the contact shadow.
+
+Y′ at σ1.2; C4 and the D5 residual were cross-checked at σ0.85/1.65. B4/D4 use the median of five columns and do not treat secondary maxima as automatic anchors; the peak at x1216 in 992 disappears at σ1.65. One candidate correction (C4), no repaint. 1013 is the latest comparison, 992 retained, master untouched, archive 6/100.
