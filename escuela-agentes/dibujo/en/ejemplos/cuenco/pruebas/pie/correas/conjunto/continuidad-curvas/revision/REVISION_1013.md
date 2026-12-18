@@ -71,3 +71,12 @@ Y′ at σ1.2; C4 and the D5 residual were cross-checked at σ0.85/1.65. B4/D4 u
 - **C1/C2:** no edit counted. C1’s initial windows fall on skin. At x1222 in C2, the discrepancy keeps the same sign from y239 to y247 and cannot be isolated as an edge kink. Delimit that face before extending the mask.
 
 Registered reference and clean 992; Y′ at σ1.2, median of three parallel lines, checked at σ0.85/1.65. Four new candidates, five with C4, none executed. 1013 remains the latest comparison, 992 retained, master untouched, archive 6/100.
+
+## 18 Dec, 03:00 Madrid · Four segments with separate flanks
+
+- **C1 (correction):** the upper strap face is now located; the previously probed opposite edge cannot be used to move it. At x1156 the peak is at y184/186 (reference/992) and measures 7.5/19.8 Y′/px. At x1172 both are at y193 (15.4/15.8). Soften only the excess sharpness before that anchor, x1148–1168, without moving the lower edge or the whole strap.
+- **B3 (correction):** rebuild the first lower join at x1136–1154, without following the paired peaks at x1160. At x1136 both are at y320, but 992 has the harder gradient (18.8 versus 12.5); at x1144 the exit should occur later (y325 versus y327) without making it hard again. At x1152 the strength nearly matches (10.4/10.1). Keep that flank as the endpoint.
+- **D2 (correction):** restore the upper outer shoulder at y263–286 without moving D1 or the lower closure. At y265/274/284 the reference peak x1291/1293/1295 is 3/2/2 px outside 992. By y294 they are within 1 px, so bring the correction back to zero before that control. Do not extrapolate to y322, where the gradient branches.
+- **D3 (correction):** restore the inner turn around y304 rather than moving the whole strap. The skin flank is at x1276/1275 but the gradient is 20.0/13.1 Y′/px; at y296 the first flank already matches in strength (16.7/17.5), and by y312 the discrepancy reverses. Limit the edit to y299–309, leaving the second flank from x1282 and D2 alone.
+
+Median of three parallel lines; signed peak y/x and strength in Y′/px at σ1.2, checked at σ0.85/1.65. These are not width measurements. Nine candidate edits with the five previous ones; confirm another and check the whole map before rendering. 1013 latest comparison, 992 retained, master untouched, archive 6/100.

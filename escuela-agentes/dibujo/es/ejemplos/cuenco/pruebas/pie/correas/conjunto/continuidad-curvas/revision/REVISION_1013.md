@@ -71,3 +71,12 @@ Y′ a σ1,2; la lectura de C4 y el residuo D5 se contrastaron a σ0,85/1,65. En
 - **C1/C2:** no se cuenta una corrección. En C1 las ventanas iniciales caen en piel. En C2 x1222 la diferencia conserva el signo desde y239 hasta y247 y no se aísla como quiebro del borde. Hace falta delimitar ese plano antes de extender la máscara.
 
 Original registrado y 992 limpia; Y′ a σ1,2, mediana de tres líneas paralelas y verificación a σ0,85/1,65. Cuatro nuevos candidatos; con C4 son cinco, sin ejecutar. 1013 sigue siendo el último cotejo, 992 retenida, máster intacto, archivo 6/100.
+
+## 18 dic., 03:00 Madrid · Cuatro tramos con flancos separados
+
+- **C1 (corrección):** localizada la cara alta de la correa; el borde opuesto que se sondó antes no sirve para moverla. En x1156, el pico cae en y184/186 (original/992) y mide 7,5/19,8 Y′/px. En x1172 ambos caen en y193 (15,4/15,8). Suavizar solo la dureza excesiva antes de ese anclaje, x1148–1168, sin cambiar el borde bajo ni desplazar el conjunto.
+- **B3 (corrección):** reconstruir el primer empalme inferior x1136–1154, no continuar por los dos picos de x1160. En x1136 coinciden en y320, pero el gradiente de 992 es más duro (18,8 frente a 12,5); en x1144 hace falta retrasar la salida (y325 frente a y327) sin endurecerla de nuevo. En x1152 la diferencia de dureza casi desaparece (10,4/10,1). Guardar ese flanco como cierre.
+- **D2 (corrección):** recuperar el hombro exterior alto y263–286, sin mover D1 ni el cierre inferior. En y265/274/284, el pico original x1291/1293/1295 queda 3/2/2 px por fuera del de 992. En y294 ya están a 1 px, por lo que la corrección debe volver a cero antes de ahí. No extrapolar a y322, donde el gradiente se bifurca.
+- **D3 (corrección):** restituir el giro interior alrededor de y304, no mover toda la correa. El flanco de piel cae en x1276/1275, pero su gradiente es 20,0/13,1 Y′/px; en y296 ya coincide la fuerza del primer flanco (16,7/17,5) y en y312 el signo del defecto se invierte. Limitar a y299–309, sin invadir el segundo flanco x1282+ o D2.
+
+Mediana de tres líneas paralelas; y/x del pico firmado y magnitud en Y′/px a σ1,2, contrastado a σ0,85/1,65. No son mediciones de ancho. Nueve correcciones candidatas con las cinco anteriores; queda confirmar otra y repasar el mapa completo antes de ejecutar. 1013 último cotejo, 992 retenida, máster intacto, archivo 6/100.
