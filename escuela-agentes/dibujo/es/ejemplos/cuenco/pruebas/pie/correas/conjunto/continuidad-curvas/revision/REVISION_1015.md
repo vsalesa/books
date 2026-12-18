@@ -55,3 +55,14 @@ Dejé de ajustar puntos aislados. Seguí una transición con el mismo signo, pen
 - **A1 (corrección candidata):** la entrada del contacto es casi horizontal en el original, y289–291 entre x990–1022. 1015 alcanza y289 en x994–1006, pero regresa a y296/298/299 en x1014/1018/1022. El fallo es de unión a los lados de la sombra. Extender la trayectoria de forma continua antes de decidir cuánta oscuridad necesita; conservar el pliegue inferior.
 
 [Script de trazado y cortes reservados](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/trazar_contornos_1015.py). Mediana del desacuerdo entre traza completa y cortes alternos: 0–0,5 px para el original a σ1,2. Tres candidatos de contorno, no repintados. 1015 último cotejo, 992 retenida, máster intacto, archivo 8/100.
+
+## 18 dic., 06:30 Madrid · separar perfil y plano de apoyo
+
+Diagnóstico desde 992, sin dibujo nuevo. Coordenadas de la comparativa registrada. Picos de derivada firmada a σ=1,2, comprobados también a 0,85 y 1,65; son transiciones tonales, no anchuras físicas.
+
+- (corrección) **A3:** a y=346, las dos transiciones de la referencia están en x1064/1068, con fuerzas 23,4/17,6. La 1015 se acerca (1065/1071), pero ambas se debilitan (11,0/10,2). Mantener dos caras desiguales (en la referencia, medias 222,2 y 154,8 a ambos lados); no añadir otra raya oscura.
+- (corrección) **B4:** a x1208, el plano receptor y366–369 conserva la media 212,7 en 992 y en 1015, frente a 126,0 en el original. En 1015 el borde anterior ya coincide en y347. Separar el plano receptor del borde y conservar ese anclaje; no prolongar la correa ni mover la suela.
+- **D4:** a x1264, el límite anterior de 1015 vuelve a y328, pero el segundo sigue en y347 frente a y338 en la referencia; el sector y350–353 sigue en 217,2 frente a 147,2. No desplazar el contorno de la suela siguiendo ese pico. Falta delimitar dónde termina el plano de apoyo.
+- (corrección) **C2:** a x1220/1224 el repintado elevó la fuerza del rebote a 16,2/16,8 frente a 6,3/5,5 en el original. El rebote del original es suave; la caída precedente domina. No extrapolar el tramo más allá de x1228: en x1230 cambia la forma del perfil.
+
+Se añaden A3, B4 y C2 a los candidatos de geometría C4, D1 y A1. D4 sigue en diagnóstico. 992 retenida, 1015 último cotejo, máster intacto; archivo 8/100.

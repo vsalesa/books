@@ -55,3 +55,14 @@ Rather than adjusting isolated probes, I traced one transition of the same sign,
 - **A1 (candidate correction):** the start of the contact is almost horizontal in the reference, y289–291 across x990–1022. 1015 reaches y289 across x994–1006 but returns to y296/298/299 at x1014/1018/1022. The shadow fails to join at its sides. Extend the continuous path before choosing its darkness and preserve the lower fold.
 
 [Tracing and held-out section script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/trazar_contornos_1015.py). Median disagreement between full and alternate-section paths: 0–0.5 px for the reference at σ1.2. Three outline candidates, no repaint. 1015 latest comparison, 992 retained, master untouched, archive 8/100.
+
+## 18 Dec, 06:30 Madrid · separate the profile from its receiving plane
+
+Read-only diagnostic from 992. Registered comparison coordinates. Signed gradient peaks at σ=1.2, checked at 0.85 and 1.65; these are tonal transitions, not physical widths.
+
+- (corrección) **A3:** at y=346 the reference transitions are x1064/1068, strengths 23.4/17.6. Trial 1015 gets closer (1065/1071), but both weaken (11.0/10.2). Keep unequal adjacent planes (reference means 222.2 and 154.8); don't paint another dark seam.
+- (corrección) **B4:** at x1208 the receiving plane y366–369 stays at 212.7 in both 992 and 1015, vs 126.0 in the reference. The leading edge in 1015 already matches y347. Treat the receiving plane separately; don't lengthen the strap or move the sole.
+- **D4:** at x1264 the leading transition returns to y328 in 1015, but the second stays at y347 vs y338 in the reference; y350–353 remains 217.2 vs 147.2. Do not follow that peak to shift the sole outline. The receiving plane's endpoint remains unconfirmed.
+- (corrección) **C2:** at x1220/1224 the repaint raised the rebound to 16.2/16.8 vs 6.3/5.5 in the reference. Keep the rebound soft and the preceding fall dominant. Don't extrapolate past x1228: the profile changes shape at x1230.
+
+Add A3, B4 and C2 to contour candidates C4, D1 and A1. D4 still in diagnosis. Retain 992; latest comparison 1015; master untouched; archive count 8/100.
