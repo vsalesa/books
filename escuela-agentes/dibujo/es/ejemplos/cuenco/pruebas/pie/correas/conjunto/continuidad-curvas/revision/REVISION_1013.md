@@ -61,3 +61,13 @@ Y′ a σ1,2. C4: medianas de cinco columnas por tres filas; B4/D4: vecindad 3×
 - **D5:** al quitar por columna la pendiente entre las bandas y262–266 e y280–284, no aparece un valle oscuro aislado estable en la zona central. En x1259–1261, el residuo mediano queda en +3,3 en 992 y +6,1 en el original; en x1262–1264, +3,9 y +9,5. El borrón sigue visible, pero el ajuste local de tono no distingue su origen. No repetir el aclarado; medir la continuidad entre piel y sombra de contacto.
 
 Y′ a σ1,2; la lectura de C4 y el residuo D5 se contrastaron a σ0,85/1,65. En B4/D4 se usó la mediana de cinco columnas y se descartaron los máximos secundarios como anclas automáticas; el máximo de x1216 en 992 se pierde al suavizar a σ1,65. Una corrección candidata (C4), nada repintado. 1013 es el último cotejo, 992 retenida, máster intacto, archivo 6/100.
+
+## 18 dic., 02:30 Madrid · Cuatro arranques antes de las zonas ensayadas
+
+- **A1 (corrección):** recuperar el inicio de la sombra de contacto en x992–1007, antes de la máscara de 1013. En x999/y294 y x1006/y295: 83/75 en el original frente a 160/158 en 992. Anclar la salida en x1006/y307–309, donde ambos ya se acercan. No volver a empujar el tramo x1024–1038.
+- **A3 (corrección):** restituir el flanco alto al entrar desde el dedo, y330–342, no retocar otra vez el flanco de y348. En y332 x1062/1068: 125/177 frente a 138/142; en y340 x1058/1066: 191/135 frente a 145/126. Preparar una unión con los dos flancos, sin prolongarla al tramo ya probado.
+- **B1 (corrección):** recuperar el brazo de la T en x1103–1112 antes del gradiente de salida. En x1105/y307 la cara es 153 frente a 101; hacia x1111/y309 hay coincidencia 109/109. Cerrar el cambio en ese anclaje, no volver a bajar la piel en y314–319.
+- **D1 (corrección):** reconstruir la cara que se pierde entre el cabo y el arranque del talón, no desplazar el contorno D2. En y244 x1275/1277: 143/147 frente a 195/233; en y250 x1278/1280: 154/173 frente a 232/244. La franja que debería leerse como material queda clara como fondo. Delimitarla entre y241–252, fijando el cabo por arriba y dejando y256 como control.
+- **C1/C2:** no se cuenta una corrección. En C1 las ventanas iniciales caen en piel. En C2 x1222 la diferencia conserva el signo desde y239 hasta y247 y no se aísla como quiebro del borde. Hace falta delimitar ese plano antes de extender la máscara.
+
+Original registrado y 992 limpia; Y′ a σ1,2, mediana de tres líneas paralelas y verificación a σ0,85/1,65. Cuatro nuevos candidatos; con C4 son cinco, sin ejecutar. 1013 sigue siendo el último cotejo, 992 retenida, máster intacto, archivo 6/100.

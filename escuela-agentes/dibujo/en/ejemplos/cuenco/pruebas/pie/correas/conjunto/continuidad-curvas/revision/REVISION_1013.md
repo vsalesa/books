@@ -61,3 +61,13 @@ Y′ at σ1.2. C4: median of five columns by three rows; B4/D4: 3×3 neighborhoo
 - **D5:** after removing the slope between y262–266 and y280–284 for each column, no stable isolated dark dip appears in the center. At x1259–1261 the median residual is +3.3 in 992 and +6.1 in the reference; at x1262–1264 it is +3.9 and +9.5. The blur is still visible, but a local level adjustment does not identify its source. Do not repeat the brightening; measure continuity between skin and the contact shadow.
 
 Y′ at σ1.2; C4 and the D5 residual were cross-checked at σ0.85/1.65. B4/D4 use the median of five columns and do not treat secondary maxima as automatic anchors; the peak at x1216 in 992 disappears at σ1.65. One candidate correction (C4), no repaint. 1013 is the latest comparison, 992 retained, master untouched, archive 6/100.
+
+## 18 Dec, 02:30 Madrid · Four lead-ins before the trial areas
+
+- **A1 (correction):** restore the start of the contact shadow at x992–1007, before the 1013 mask. At x999/y294 and x1006/y295: 83/75 in the reference versus 160/158 in 992. Anchor the exit at x1006/y307–309, where they are already close. Do not shift x1024–1038 again.
+- **A3 (correction):** restore the upper flank coming off the toe, y330–342, without reworking the flank at y348. At y332 x1062/1068: 125/177 versus 138/142; at y340 x1058/1066: 191/135 versus 145/126. Prepare a join across both flanks without extending into the area already tested.
+- **B1 (correction):** restore the arm of the T at x1103–1112 before the exit gradient. At x1105/y307 the face reads 153 versus 101; toward x1111/y309 they match at 109/109. End the change at that anchor rather than darkening the skin at y314–319 again.
+- **D1 (correction):** restore the face lost between the loose cord and the heel start, without moving the D2 outline. At y244 x1275/1277: 143/147 versus 195/233; at y250 x1278/1280: 154/173 versus 232/244. The strip reads as light background instead of material. Bound it between y241–252, anchoring the cord above and retaining y256 as a control.
+- **C1/C2:** no edit counted. C1’s initial windows fall on skin. At x1222 in C2, the discrepancy keeps the same sign from y239 to y247 and cannot be isolated as an edge kink. Delimit that face before extending the mask.
+
+Registered reference and clean 992; Y′ at σ1.2, median of three parallel lines, checked at σ0.85/1.65. Four new candidates, five with C4, none executed. 1013 remains the latest comparison, 992 retained, master untouched, archive 6/100.
