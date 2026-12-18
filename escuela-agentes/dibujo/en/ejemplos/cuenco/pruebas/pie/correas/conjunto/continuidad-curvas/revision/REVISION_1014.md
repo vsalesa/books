@@ -45,3 +45,11 @@ Tenth correction, **C3**: at y231/x1237 the crest reads 161 in the reference and
 - (correction) **D3** · One side of the first flank sharpens without restoring the whole profile.
 
 Keep the C3 crest as local evidence (x1237/y231: 109.2→156.3, reference 160.5). For C4/D1, assign the surfaces and rebuild the edge with separate leather and background. Another masked luminance shift would repeat the halo. 992 retained study, 982 paint base, master 452 unchanged. Archive: 7/100.
+
+## 18 Dec, 04:00 Madrid · The previous edge is still there
+
+- **C4 (candidate correction):** at y215/y218, 1014 keeps an edge at x1268/x1266 (23.4/23.1 Y′/px) and adds x1277/x1276 (11.5/10.6). The reference has the dominant exit at x1277/x1275 (17.8/18.7), with only a weaker inner transition at y215. Replace the premature boundary with the leather plane up to its exit rather than adding a second strip. Hold out y212 to check the join and protect the return at y224.
+- **D1 (candidate correction):** at y244, the reference has two transitions of similar strength at x1273/x1281 (16.6/16.8), but 1014 leaves the inner one dominant and a weak exit shifted to x1283 (19.0/9.7). The loss of outer-edge dominance recurs at y247–250. Rebuild the two boundaries and their planes separately, anchoring the loose end before y241 and holding out y253. Do not extend into D2.
+- **A1:** the shadow in 1014 moves the minimum closer (y296 versus y295 in the reference over x998–1006), but at x1002 the exit remains at y302 while the reference shows y297 and y306. The leather exit and skin fold do not align; do not darken it further or count an edit until their continuity is identified.
+
+Luminance profiles: median of three rows or columns, positive derivative peaks at σ1.2 with checks at σ0.85/1.65; these do not measure width. Two candidate edits based on separate material planes, no repaint. 1014 latest comparison, 992 retained, master untouched, archive 7/100.
