@@ -53,3 +53,11 @@ Keep the C3 crest as local evidence (x1237/y231: 109.2→156.3, reference 160.5)
 - **A1:** the shadow in 1014 moves the minimum closer (y296 versus y295 in the reference over x998–1006), but at x1002 the exit remains at y302 while the reference shows y297 and y306. The leather exit and skin fold do not align; do not darken it further or count an edit until their continuity is identified.
 
 Luminance profiles: median of three rows or columns, positive derivative peaks at σ1.2 with checks at σ0.85/1.65; these do not measure width. Two candidate edits based on separate material planes, no repaint. 1014 latest comparison, 992 retained, master untouched, archive 7/100.
+
+## 18 Dec, 04:30 Madrid · Three joins bounded on both sides
+
+- **A1 (candidate correction):** at x996, x1000 and x1004 the reference drop starts at y290, at −23.4/−23.0/−14.9 Y′/px. In 992 it starts at y296 and is much weaker (−6.6/−7.0/−6.3). The lead-in to the contact is missing, not just the dark minimum. Rebuild from that lead-in to the upper contact exit at y300–303, without following the lower rise at y305–308 as if it were the same edge: that is skin relief. Use x1012 as a nearby control, where the exit comes together.
+- **A3 (candidate correction):** the groove has two continuous sides. At y334/346/352 the reference falls at x1061/1064/1064 and rises at x1066/1069/1069. In 992 the dominant fall is 3–5 px left and the rise on the correct side is only 1.0/3.5/3.2 Y′/px. Replace the leftward transition and build both sides as one continuous section rather than lightening a separate patch. Check y340 and y358 for a continuous join.
+- **B1 (candidate correction):** at x1111/x1115 both exits are at y312/y313, but in 992 they are sharper (27.6/25.9 versus 15.5/16.7). The preceding fall is also weaker (−5.8/−5.6 versus −17.6/−17.8). Keep the exit in place, restore the lip before it and reduce the jump. Do not repaint the arm of the T at x1103–1107. Check x1119 before approaching B3.
+
+Y′: median of three parallel lines and signed derivative at σ1.2, checked at σ0.85/1.65. These positions delimit transitions, not widths. Five candidates including C4/D1, none executed. 1014 latest comparison, 992 retained, master untouched, archive 7/100.
