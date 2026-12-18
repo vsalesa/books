@@ -2,6 +2,10 @@
 
 [Historical archive of bowl trials](ARCHIVO_PRUEBAS.md#initial-archive--through-trial-907) · The current comparison stays here.
 
+**[Dec 18, 13:30 Madrid · Ten reconstructions 1019 · 17 comparisons since 1002 was shown at 19:45 (66 since plate 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1019.md)** A5, C2 and C3 improve locally; C4/D1 lose smoothness and D4 stays detached from the sole. Not adopted: 992 retained, master untouched.
+
+[![1019](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/RECONSTRUCCION_1019_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/RECONSTRUCCION_1019_PIE.jpg) · [Recortes / Crops](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/RECONSTRUCCION_1019_RECORTES.jpg)
+
 **[Dec 18, 11:30 Madrid · Ten material planes 1018 · 16 comparisons since 1002 was shown at 19:45 (65 since plate 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1018.md)** A5, B4 and C2 improve locally; C4 and D1 retain duplicate boundaries and D4 leaves a detached stain. Not adopted: 992 retained, master untouched.
 
 [![1018](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1018_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1018_PIE.jpg) · [Crops](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1018_RECORTES.jpg)
