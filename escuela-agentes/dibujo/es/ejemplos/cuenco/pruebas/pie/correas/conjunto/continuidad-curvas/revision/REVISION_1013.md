@@ -43,3 +43,13 @@ Una salida de estudio, 2.484 píxeles desde 992, diez cambios sin solape. Ajuste
 - (corrección) **D4** · Aclara el apoyo sin tocar el canto; no queda integrado a escala de pie.
 
 B2 nuevo: centro del descenso a x1152/1160/1168/1176, original 283,24/286,67/289,52/294,60; 992 284,15/286,42/288,93/292,77; 1013 283,41/286,65/289,47/293,82 (σ1,2). Son posiciones tonales, no anchuras. El pleno no mejora: conservar solo la lectura de B2 como evidencia. Para C4, separar la rama de cuero del fondo antes de volver a probar una traslación. 992 estudio retenido, 982 base de pintura y máster 452 intacto. Archivo: 6/100.
+
+## 18 dic., 01:30 Madrid · Qué queda fuera de las sondas acertadas
+
+Descarté repetir el desplazamiento de C4 o subir solo la luz de los apoyos. Los tres recortes mejoran tanto en error de tono como de gradiente a tres escalas, pero siguen fallando en el pie. Estas lecturas delimitan dónde buscar la causa; no cuentan como correcciones preparadas.
+
+- **C4:** en y224, x1267–1271, original / 992 / 1013 = 134,6 / 233,8 / 191,4. En y218, x1272–1276, = 164,0 / 241,9 / 242,0. Se corrige una parte de abajo pero el material visible por encima sigue sustituido por un plano claro. Medir el puente de y212–221 de forma separada del retorno y conservar x1277–1281 como control del plano claro; no trasladar una rampa completa.
+- **B4:** en x1204, y354 la cara clara recupera 136,7→154,5 (original 164,8), pero en x1216 y358 queda 178,1 (original 120,3). Buscar primero la salida hacia la plantilla en la franja x1216–1222, no volver a iluminar la cara.
+- **D4:** en x1254 y335, el apoyo recupera 151,6→166,1 (original 182,4), pero en x1272 y339 queda 208,6 (original 123,6). Localizar el límite entre apoyo y canto por separado en y338–344 antes de retocar ese claro.
+
+Y′ a σ1,2. C4: medianas de cinco columnas por tres filas; B4/D4: vecindad 3×3. Control de error de tono y vector de gradiente en el recorte, a σ0,85/1,2/1,65. No se repintó: 1013 sigue siendo el último cotejo, 992 retenida, máster intacto, archivo 6/100.

@@ -43,3 +43,13 @@ One study output, 2,484 pixels from 992, ten non-overlapping edits. Eight faces 
 - (correction) **D4** · Bearing face lightens without touching the rim; not integrated at foot scale.
 
 New B2 evidence: center of the falling edge at x1152/1160/1168/1176, reference 283.24/286.67/289.52/294.60; 992 284.15/286.42/288.93/292.77; 1013 283.41/286.65/289.47/293.82 (σ1.2). These are tonal positions, not widths. The full view does not improve. Retain B2 measurements as evidence only. For C4, separate the leather branch from the background before testing a shift again. 992 retained study, 982 paint base, master 452 unchanged. Archive: 6/100.
+
+## 18 Dec, 01:30 Madrid · What the improving probes missed
+
+Do not repeat the C4 shift or just brighten the bearing faces again. All three crops improve in tone and gradient error at three scales, but the foot view still fails. These measurements narrow the search and are not counted as prepared edits.
+
+- **C4:** at y224, x1267–1271, reference / 992 / 1013 = 134.6 / 233.8 / 191.4. At y218, x1272–1276, = 164.0 / 241.9 / 242.0. One part of the lower return improves, but a bright plane still replaces the visible material above it. Measure the bridge y212–221 separately from the return and retain x1277–1281 as a light-plane control; do not shift an entire ramp.
+- **B4:** at x1204, y354 the bright face moves from 136.7 to 154.5 (reference 164.8), but at x1216 y358 it stays at 178.1 (reference 120.3). Find the exit onto the footbed across x1216–1222 before brightening the face again.
+- **D4:** at x1254 y335, the bearing face moves from 151.6 to 166.1 (reference 182.4), but at x1272 y339 it stays at 208.6 (reference 123.6). Locate the boundary between the bearing face and rim independently over y338–344 before editing this highlight.
+
+Y′ at σ1.2. C4: median of five columns by three rows; B4/D4: 3×3 neighborhood. Tone and gradient-vector errors checked within each crop at σ0.85/1.2/1.65. No new painting: 1013 is still the latest comparison, 992 retained, master untouched, archive 6/100.
