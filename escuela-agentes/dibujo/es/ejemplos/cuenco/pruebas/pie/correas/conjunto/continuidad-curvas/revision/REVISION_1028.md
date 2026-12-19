@@ -47,3 +47,12 @@ Son dos propuestas para sumar a la próxima tanda, no un render. Usar fuera del 
 - **D3 (corrección):** recuperar la cara interna del cuero en y293–310 manteniendo su sombra. En y298 la caída de entrada ya comparte posición x1275,5 (−19,53/−24,89), pero en x1280,5 la referencia sube +17,18 mientras 992 sigue cayendo −4,38. Anclar la caída existente y recuperar solo la cara siguiente; no trasladar el contorno D2 ni repetir el hombro inferior y329–337.
 
 Son dos ajustes distintos que se suman a A3 y B3. No se modificó ningún píxel. 992 retenida, máster intacto, archivado 21/100.
+
+## A4 y C1: corregir tramos distintos · 19 dic., 14:00 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/empalmes_pos1028.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_empalmes_pos1028.py)
+
+- **A4 (corrección):** acotar el tramo medio, sin repetir el retoque de y350–354. En y342 el ascenso al pie sale en x1119,5 en el original y x1113,5 en 992 (+32,06/+38,53); en y345, x1119,5/x1114,5 (+26,88/+42,76). La diferencia es de posición, no solo de contraste. Unir la curva medida a la salida inferior sin desplazar todo el borde. No extrapolar por encima de y339: en y333–336 aparecen candidatos de borde distintos.
+- **C1 (corrección):** corregir la entrada bajo la correa de tobillo en x1133–1141, antes del tramo x1144–1164 de 1027. En x1137 el original baja en y201,5 (−27,32) y sale en y204,5 (+26,49). 992 tiene un ascenso previo en y198,5 (+26,76) y solo +7,25 en y203,5. Sustituir ese resalte prematuro por la sombra y su salida, sin tocar el cruce alto ni repetir el ajuste anterior.
+
+Ocho cambios justificados hasta ahora, contando las nuevas soluciones de A1 y D4 sin repetir 1028. Sin dibujo nuevo: 992 retenida, máster intacto, archivado 21/100.

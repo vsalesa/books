@@ -47,3 +47,12 @@ Two pending edits, not a render. Check controls outside the edited area so bette
 - **D3 (corrección):** restore the inner leather face at y293–310 while preserving its shadow. At y298 the initial drop agrees in position at x1275.5 (−19.53/−24.89), but at x1280.5 the reference rises +17.18 while 992 still falls −4.38. Anchor the existing drop and restore only the adjacent face; do not move the D2 silhouette or repeat the lower shoulder at y329–337.
 
 Two distinct edits to add to A3 and B3. No pixels changed. 992 retained, master untouched, archive 21/100.
+
+## A4 and C1: target different segments · 19 Dec, 14:00 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/empalmes_pos1028.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_empalmes_pos1028.py)
+
+- **A4 (corrección):** isolate the middle segment rather than repeating the y350–354 fix. At y342 the rise into the foot is x1119.5 in the reference and x1113.5 in 992 (+32.06/+38.53); at y345, x1119.5/x1114.5 (+26.88/+42.76). This is a placement difference, not just contrast. Join the measured curve to the lower exit without shifting the whole edge. Do not extrapolate above y339: y333–336 show competing edge candidates.
+- **C1 (corrección):** fix the entry beneath the ankle strap at x1133–1141, before the x1144–1164 segment of 1027. At x1137 the reference drops at y201.5 (−27.32) and rises at y204.5 (+26.49). 992 has a premature rise at y198.5 (+26.76) and only +7.25 at y203.5. Replace the premature ridge with the shadow and recovery without changing the upper crossing or repeating the earlier edit.
+
+Eight supported edits so far, counting new approaches to A1 and D4 rather than repeating 1028. Not rendered: 992 retained, master untouched, archive 21/100.
