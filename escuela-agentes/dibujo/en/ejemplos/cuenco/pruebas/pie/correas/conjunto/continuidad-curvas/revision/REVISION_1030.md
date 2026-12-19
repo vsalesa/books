@@ -46,3 +46,12 @@ No new drawing or trial. Retained 992, master unchanged, archive 23/100.
 The strongest drop in x1124–1135 moves **x1132.5 → x1134.5 → x1131.5 → x1127.5** at y364/366/368/370 (σ=1). In 1030 it stays at x1127.5–1128.5 and is roughly twice as steep at y366–370 (−21 vs −10 to −12). At y372 the original already rises at x1131.5 (+13.68); the trial rises only +1.80 nearby.
 
 **A5 (corrección):** reconstruct a transition that follows the contact rather than retouching the same rectangular strip. Bound the drop at each row to the reference range and verify the y372 rise becomes dominant. Keep x1117–1123 as a seam control. No new drawing or trial: retained 992, master unchanged, archive 23/100.
+
+## Two joins the patch does not follow: A2 and D5 · Dec 19, 21:00 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/costuras_a2_d5_pos1030.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_costuras_a2_d5_pos1030.py)
+
+- **A2 (corrección):** at y302 the exposed face of B rises at x1103.5 (+18.57) and falls at x1107.5 (−18.15), σ=1. Trial 1030 leaves the rise at x1100.5 (+8.91) and misses the drop. Anchor the separation to that pair rather than extending the straight rise from y297; protect A's lip outside the pair.
+- **D5 (corrección):** 1030 creates a fixed vertical drop at x1263.5. The reference drop lies at x1265.5 at y263–265 and x1267.5 at y267. On the skin side x≤1263, reduce the artificial edge toward y267; do not move, brighten, or rebuild the true x1264–1272 shadow. The patch seam at x1263.5 should no longer dominate.
+
+Five measured changes of approach: A1/A4 without old-edge residual, curved A5 contact, paired A2 edges, and a seamless D5 skin-side transition. Not yet ten; no repeat drawing. Retained 992, master unchanged, archive 23/100.

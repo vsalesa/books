@@ -46,3 +46,12 @@ Sin dibujo ni prueba nueva. 992 retenida, máster intacto, archivado 23/100.
 La caída más fuerte en la ventana x1124–1135 migra **x1132,5 → x1134,5 → x1131,5 → x1127,5** en y364/366/368/370 (σ=1). La 1030 deja todas en x1127,5–1128,5 y en y366–370 duplica aproximadamente la profundidad de la pendiente (−21 frente a −10/−12). En y372 el original ya recupera luz en x1131,5 (+13,68); la 1030 solo sube +1,80 ahí cerca.
 
 **A5 (corrección):** reconstruir una transición que se desplace con el apoyo, no retocar la misma franja rectangular. Limitar la caída al rango del original en cada fila y comprobar que la subida en y372 es la transición dominante. Mantener el tramo x1117–1123 como control de empalme. Sin dibujo ni prueba nueva: 992 retenida, máster intacto, archivado 23/100.
+
+## Dos uniones que el parche no sigue: A2 y D5 · 19 dic., 21:00 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/costuras_a2_d5_pos1030.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_costuras_a2_d5_pos1030.py)
+
+- **A2 (corrección):** en la fila y302 la cara expuesta de B sube en x1103,5 (+18,57) y cae en x1107,5 (−18,15), σ=1. La 1030 deja la subida en x1100,5 (+8,91) y no recupera la caída. Anclar la separación a esa pareja, no prolongar el ascenso recto desde y297; preservar el labio de A fuera de la pareja.
+- **D5 (corrección):** la 1030 crea una caída vertical fija en x1263,5. El original lleva la caída hacia x1265,5 en y263–265 y x1267,5 en y267. En el lado de piel x≤1263, reducir el borde artificial al acercarse a y267; no trasladar, aclarar ni reconstruir la sombra real x1264–1272. Aceptación: ya no domina el corte del parche en x1263,5.
+
+Cinco cambios de enfoque medidos: A1 y A4 sin residuo de borde, A5 con apoyo curvo, A2 con la pareja de aristas y D5 sin costura. Todavía no hay diez; no se repitió el dibujo. 992 retenida, máster intacto, archivado 23/100.
