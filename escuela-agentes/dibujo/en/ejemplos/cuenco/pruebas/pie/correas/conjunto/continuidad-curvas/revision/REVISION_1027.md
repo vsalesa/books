@@ -47,3 +47,11 @@ No render or score change. Next: seek upper crossing anchors and advance other I
 - **D2/D4, starting at y311:** the strongest right-edge slope begins to diverge (y311: x1288.5 reference / x1289.5 retained; y317: x1285.5 / x1289.5). At the same time the brighter crossings jump to a different transition. The crop shows the leather edge beginning to mix with the background and contact surface. Do not read these offsets as width or extend a D2 edit into D4. First isolate the leather lip and identify where it meets the sole.
 
 Diagnostic only. 992 retained, master unchanged, archive 20/100.
+
+## A2: an anchor on the exposed edge of B · 19 Dec, 09:00 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/cruce_a2_pos1027.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_cruce_a2_pos1027.py)
+
+In the overlay, I separated B’s edge against the background from the diagonal lip of A in front of it. I measured 50 columns per image, averaging three adjacent profiles per column so individual pores would not drive the edge reading. At x1098/1101/1104/1107/1110/1113 the exposed edge of B is 2/2/1/2/2/3 px lower in 992. At x1131/1134/1137 it aligns. At x1128 the reference has two nearby drops (y275.5 and y277.5): do not interpret the strongest peak as an offset if it breaks the traced edge.
+
+For the next batch, anchor B on the right and measure A’s overlapping lip separately. This narrows the join, but does not justify moving all of B, changing its width, or extending an A2 correction before separating both materials. No new drawing: 992 retained, master unchanged, archive 20/100.

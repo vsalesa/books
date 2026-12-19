@@ -47,3 +47,11 @@ Sin dibujo ni cambio de puntuación. Próximo paso: buscar anclajes en el cruce 
 - **D2/D4, desde y311:** la pendiente máxima a la derecha empieza a separarse (y311: x1288,5 original / x1289,5 retenida; y317: x1285,5 / x1289,5). A la vez, los cruces más claros saltan a otra transición. El recorte muestra que ahí empiezan a mezclarse el perfil de cuero, el fondo y el apoyo. No convertir esas distancias en anchura ni extender una corrección de D2 dentro de D4. Para la próxima tanda, aislar primero el canto de cuero y ubicar su encuentro con la suela.
 
 Solo diagnóstico. 992 retenida, máster intacto, archivado 20/100.
+
+## A2: anclaje en el borde visible de B · 19 dic., 09:00 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/cruce_a2_pos1027.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_cruce_a2_pos1027.py)
+
+Al superponer las correas, separé el borde de B que da al fondo del canto diagonal de A que pasa por encima. Medí 50 columnas por imagen, promediando tres perfiles vecinos por columna para no confundir poros con el borde. En x1098/1101/1104/1107/1110/1113, el borde visible de B queda 2/2/1/2/2/3 px más abajo en 992. En x1131/1134/1137 coincide. En x1128 el original tiene dos descensos cercanos (y275,5 e y277,5): no tomar el pico más fuerte como desplazamiento si rompe el trazado.
+
+Para la próxima tanda, fijar el extremo derecho de B y medir por separado el canto superpuesto de A. Esta lectura acota el empalme, pero no justifica mover toda B, cambiar su anchura ni extender un retoque sobre A2 sin delimitar ambos materiales. Sin dibujo nuevo: 992 retenida, máster intacto, archivado 20/100.
