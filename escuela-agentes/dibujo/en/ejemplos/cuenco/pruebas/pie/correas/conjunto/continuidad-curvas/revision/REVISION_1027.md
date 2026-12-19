@@ -38,3 +38,12 @@ No new drawing. C1's local improvement is recorded in the rejected study, not in
 - **B1:** The reference remains brighter beyond x1130 at y305–311. At x1137 and y305/307/309/311, reference−992 is +50/+34/+51/+80 levels. At y314 it even changes sign between x1132 (−7) and x1136 (+58). Do not close the patch at x1130: follow the diagonal face to a real anchor and treat the lip transition separately.
 
 No render or score change. Next: seek upper crossing anchors and advance other IDs independently of D1/B1. 992 and master unchanged, 20/100.
+
+## D2: outer edge and contact transition · 19 Dec, 08:30 Madrid
+
+[135 lecturas / readings](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/d2_pos1027.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_d2_pos1027.py)
+
+- **D2, y294–310:** all four 190–220 luma crossings are unique in both images and differ by at most 0.92 px across 17 rows. Do not shift this segment wholesale or mistake the 230 crossing for the silhouette.
+- **D2/D4, starting at y311:** the strongest right-edge slope begins to diverge (y311: x1288.5 reference / x1289.5 retained; y317: x1285.5 / x1289.5). At the same time the brighter crossings jump to a different transition. The crop shows the leather edge beginning to mix with the background and contact surface. Do not read these offsets as width or extend a D2 edit into D4. First isolate the leather lip and identify where it meets the sole.
+
+Diagnostic only. 992 retained, master unchanged, archive 20/100.

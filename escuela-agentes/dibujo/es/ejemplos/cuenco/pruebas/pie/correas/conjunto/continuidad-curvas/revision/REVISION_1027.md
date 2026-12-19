@@ -38,3 +38,12 @@ Sin nuevo dibujo. C1 conserva la mejora local de la prueba rechazada como eviden
 - **B1:** Más allá de x1130 la referencia sigue más clara en y305–311. En x1137, y305/307/309/311, la diferencia original−992 es +50/+34/+51/+80 niveles. En y314 incluso cambia de signo entre x1132 (−7) y x1136 (+58). La mancha no se corrige cerrándola en x1130: seguir la cara diagonal hasta un anclaje real y tratar la transición del labio por separado.
 
 Sin dibujo ni cambio de puntuación. Próximo paso: buscar anclajes en el cruce alto y, mientras tanto, avanzar otros IDs sin depender de D1/B1. 992 y máster intactos, 20/100.
+
+## D2: borde lateral y entrada al apoyo · 19 dic., 08:30 Madrid
+
+[135 lecturas / readings](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/d2_pos1027.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_d2_pos1027.py)
+
+- **D2, y294–310:** los cuatro cruces de luminancia 190–220 son únicos en ambos dibujos y difieren como máximo 0,92 px en las 17 filas. No desplazar en bloque este tramo ni confundir el cruce 230 con la silueta.
+- **D2/D4, desde y311:** la pendiente máxima a la derecha empieza a separarse (y311: x1288,5 original / x1289,5 retenida; y317: x1285,5 / x1289,5). A la vez, los cruces más claros saltan a otra transición. El recorte muestra que ahí empiezan a mezclarse el perfil de cuero, el fondo y el apoyo. No convertir esas distancias en anchura ni extender una corrección de D2 dentro de D4. Para la próxima tanda, aislar primero el canto de cuero y ubicar su encuentro con la suela.
+
+Solo diagnóstico. 992 retenida, máster intacto, archivado 20/100.
