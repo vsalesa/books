@@ -2,6 +2,10 @@
 
 [Historical archive of bowl trials](ARCHIVO_PRUEBAS.md#initial-archive--through-trial-907) · The current comparison stays here.
 
+**[Dec 19, 15:00 Madrid · Ten curve edits 1029 · 27 comparisons since 1002 was shown at 19:45 (76 since plate 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1029.md)** D4 loses part of the double edge and A3 reads more continuously. A1 leaves a second curve above the old edge and A4 still reads as cut off. Not adopted: 992 retained, master untouched.
+
+[![1029](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CURVAS_1029_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CURVAS_1029_PIE.jpg) · [Recortes / Crops](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CURVAS_1029_RECORTES.jpg)
+
 **[Dec 19, 12:00 Madrid · Ten anchored edits 1028 · 26 comparisons since 1002 was shown at 19:45 (75 since plate 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1028.md)** B1 connects better and the D5 smear is reduced. The A1 join is still straight and D4 still reads as separate from the sole. Not adopted: 992 retained, master untouched.
 
 [![1028](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/ANCLAJES_1028_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/ANCLAJES_1028_PIE.jpg) · [Recortes / Crops](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/ANCLAJES_1028_RECORTES.jpg)
