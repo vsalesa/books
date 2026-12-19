@@ -55,3 +55,7 @@ La caída más fuerte en la ventana x1124–1135 migra **x1132,5 → x1134,5 →
 - **D5 (corrección):** la 1030 crea una caída vertical fija en x1263,5. El original lleva la caída hacia x1265,5 en y263–265 y x1267,5 en y267. En el lado de piel x≤1263, reducir el borde artificial al acercarse a y267; no trasladar, aclarar ni reconstruir la sombra real x1264–1272. Aceptación: ya no domina el corte del parche en x1263,5.
 
 Cinco cambios de enfoque medidos: A1 y A4 sin residuo de borde, A5 con apoyo curvo, A2 con la pareja de aristas y D5 sin costura. Todavía no hay diez; no se repitió el dibujo. 992 retenida, máster intacto, archivado 23/100.
+
+## Tanda 1031: diez cambios en una ejecución · 19 Dec, 21:30 Madrid
+
+[Plan 1031](PLAN_1031.md) · [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/cinco_pos1030.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_cinco_pos1030.py)

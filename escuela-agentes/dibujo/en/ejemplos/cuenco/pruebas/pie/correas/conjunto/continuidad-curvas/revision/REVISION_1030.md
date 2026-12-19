@@ -55,3 +55,7 @@ The strongest drop in x1124–1135 moves **x1132.5 → x1134.5 → x1131.5 → x
 - **D5 (corrección):** 1030 creates a fixed vertical drop at x1263.5. The reference drop lies at x1265.5 at y263–265 and x1267.5 at y267. On the skin side x≤1263, reduce the artificial edge toward y267; do not move, brighten, or rebuild the true x1264–1272 shadow. The patch seam at x1263.5 should no longer dominate.
 
 Five measured changes of approach: A1/A4 without old-edge residual, curved A5 contact, paired A2 edges, and a seamless D5 skin-side transition. Not yet ten; no repeat drawing. Retained 992, master unchanged, archive 23/100.
+
+## Trial 1031: ten edits in one execution · 19 Dec, 21:30 Madrid
+
+[Plan 1031](PLAN_1031.md) · [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/cinco_pos1030.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_cinco_pos1030.py)
