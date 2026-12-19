@@ -20,3 +20,12 @@ Una ejecución desde 992, diez cambios y 1.711 píxeles. Sondas: 25 más cerca, 
 - **D3 (corrección):** Resalte interior visible sin tocar la unión con la suela.
 
 C1: medianas de error en entrada/salida 7,45→6,95 y 9,30→9,05, máximos 10,3/14,6 sin cambio. D1: signo correcto en los cinco valles y cinco salidas; error mediano del valle 116,5→2,7 y de salida 33,3→14,4. Falla el cotejo visual: el borde lateral avanza y retrocede; en otra tanda hay que fijar el contorno y reconstruir solo el relieve que cae dentro. B1: revisar la continuidad longitudinal del labio y la cara en vez de intensificar la mancha. C4 y D4 siguen en pausa.
+
+## Comprobación del contorno y de la mancha · 19 dic., 07:30 Madrid
+
+[142 lecturas reproducibles](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/contorno_1027.csv) · [Script de lectura](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_contorno_1027.py)
+
+- **D1:** Como indicador del lado luminoso, seguí el último cruce ascendente de luminancia 218, separado del máximo de pendiente. Entre y257/258 salta x1282→1287 al entrar en la 1027, mientras el original va x1287→1288; al salir, en y268/269 vuelve x1292→1289, frente a x1292→1292. Entre esos extremos sí se acerca el original. No fijar el borde de 992 como si fuera el original ni volver a cortar en y258/269: localizar los empalmes reales por arriba y abajo antes de trasladar el contorno completo. Este trazado no es una silueta física; sirve para localizar el quiebro del recorte.
+- **B1:** La mancha clara se corta longitudinalmente. En y308, x1129→1130, la referencia sube +12,5, la 992 cae −3,7 y la 1027 cae −42,7. En y307 se repite el cambio de signo (+8,2 / +3,7 / −32,3). Antes de retocar el contraste normal, mantener continuidad de la cara más allá de x1130; no oscurecer toda la mancha para esconder su borde.
+
+Sin nuevo dibujo. C1 conserva la mejora local de la prueba rechazada como evidencia; no se ha integrado. 992 y máster intactos, 20/100.

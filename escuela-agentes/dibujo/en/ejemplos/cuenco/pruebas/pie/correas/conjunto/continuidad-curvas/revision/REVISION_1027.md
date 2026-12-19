@@ -20,3 +20,12 @@ One execution from 992, ten edits and 1,711 changed pixels. Probes: 25 closer, o
 - **D3 (corrección):** Interior highlight visible without editing the sole join.
 
 C1 median entry/exit errors 7.45→6.95 and 9.30→9.05, maxima 10.3/14.6 unchanged. D1: correct signs in all five dips and exits; median dip error 116.5→2.7 and exit 33.3→14.4. Visual check fails: lateral edge advances and retreats; fix the silhouette before rebuilding just the relief inside it. B1: check tangential continuity of lip and face instead of strengthening the patch. C4 and D4 remain on hold.
+
+## Contour and patch check · Dec 19, 07:30 Madrid
+
+[142 reproducible readings](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/contorno_1027.csv) · [Read-only script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_contorno_1027.py)
+
+- **D1:** As a bright-side indicator, trace the rightmost upward luma crossing at 218, separately from the strongest slope. At y257/258 the 1027 entry jumps x1282→1287 while the reference goes x1287→1288. At y268/269 it returns x1292→1289, while the reference stays at x1292. Between those ends, the study does get closer. Do not equate the 992 edge with the reference or terminate another edit at y258/269. Find both real joins before moving the full contour. This is a local luminance indicator, not a physical silhouette.
+- **B1:** The light patch cuts across the face. At y308, x1129→1130, reference +12.5, 992 −3.7, 1027 −42.7. At y307 the sign reverses again (+8.2 / +3.7 / −32.3). Preserve continuity across x1130 before editing normal contrast; do not darken the entire patch to hide its edge.
+
+No new drawing. C1's local improvement is recorded in the rejected study, not integrated. 992 and master unchanged, 20/100.
