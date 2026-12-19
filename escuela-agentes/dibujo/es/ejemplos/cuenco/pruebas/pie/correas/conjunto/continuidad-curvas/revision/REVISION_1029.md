@@ -20,3 +20,14 @@ Diez correcciones juntas desde 992, con dos perfiles reconstruidos y ocho ajuste
 - **D4 (corrección):** Menor predominio del borde tardío; apoyo local más continuo.
 
 Control fuera de las sondas: en x1262 el primer ascenso de D4 pasa de y330,5/+3,93 a y329,5/+9,53 (original y328,5/+20,44); la pendiente tardía baja de +19,07 a +9,05. En A1/x1022 el ascenso fuerte sigue en y302,5 (original y298,5): suavizarlo de +42,77 a +26,36 no desplaza el borde. Para otra tanda, separar y recolocar de verdad la frontera de materiales antes de volver a pintar A1/A4.
+
+## A1 y A4: el borde nuevo aún no domina · 19 dic., 15:30 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/bordes_pos1029.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/auditar_bordes_pos1029.py)
+
+Medí por separado la pendiente del corredor objetivo y la del borde antiguo: siete estaciones y tres suavizados por zona. En el original gana el corredor objetivo en 21/21 lecturas de A1 y en 21/21 de A4. En 992 y en 1029 gana siempre el corredor antiguo, aunque la separación disminuye.
+
+- **A1, x1022:** el ascenso nuevo aparece en el lugar correcto, y298,5 (+11,84), pero el antiguo de y302,5 sigue siendo más fuerte (+26,36). El original da +20,61/+5,87 en esas ventanas.
+- **A4, y342:** 1029 alcanza +11,38 a x1120,5, cerca del original en x1119,5, pero el ascenso de x1113,5 aún domina (+24,19). El original da +32,06 en la ventana objetivo y +0,25 en la antigua.
+
+Para evaluar el próximo método, exigir que gane el corredor objetivo en la mayoría de las estaciones a las tres escalas, que desaparezca el borde doble en el pie completo y que las uniones exteriores queden intactas. Medir ambas pendientes, no solo el ascenso que mejora. Esto descarta repetir la transferencia de 1029: antes hay que reconstruir la frontera entre materiales como única transición. Sin dibujo nuevo; 992 retenida, máster intacto, archivado 22/100.

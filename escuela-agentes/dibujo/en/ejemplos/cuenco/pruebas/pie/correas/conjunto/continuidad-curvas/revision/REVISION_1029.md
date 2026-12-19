@@ -20,3 +20,14 @@ Ten edits together from 992, with two rebuilt profiles and eight local changes. 
 - **D4 (corrección):** The late edge is weaker; local support reads more continuously.
 
 Control beyond edit-area probes: at x1262 the first D4 rise moves from y330.5/+3.93 to y329.5/+9.53 (reference y328.5/+20.44). Its late slope drops from +19.07 to +9.05. At A1/x1022 the strong rise is still at y302.5 (reference y298.5): softening from +42.77 to +26.36 did not move it. Next, separate and actually reposition the material boundary before repainting A1/A4.
+
+## A1 and A4: the new edge does not yet dominate · 19 Dec, 15:30 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/bordes_pos1029.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/auditar_bordes_pos1029.py)
+
+I measured the target and old-edge slope corridors separately at seven stations and three smoothing scales per zone. In the reference the target wins 21/21 readings in both A1 and A4. The old corridor still wins every reading in 992 and in 1029, although the gap is smaller.
+
+- **A1, x1022:** the new rise appears at the correct y298.5 (+11.84), but the old y302.5 rise remains stronger (+26.36). The reference gives +20.61/+5.87 in those windows.
+- **A4, y342:** 1029 reaches +11.38 at x1120.5, near the reference x1119.5, but the x1113.5 rise still dominates (+24.19). The reference gives +32.06 in the target corridor and +0.25 in the old one.
+
+For the next method, require that the target wins at most stations across all three scales, the double edge disappears in the full-foot view, and the outer joins remain intact. Measure both slopes, not just the rise that improved. This rules out simply repeating the 1029 transfer: the material boundary must be rebuilt as one transition. No new drawing; 992 retained, master untouched, archive 22/100.
