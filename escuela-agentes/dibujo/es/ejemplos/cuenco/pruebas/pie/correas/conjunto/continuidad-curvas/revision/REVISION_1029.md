@@ -42,3 +42,14 @@ Calculé el soporte de una deformación local, a partir de las 14 posiciones med
 - **A4:** en y339, d = −8 px; el corredor tendría que ir de x1095,5 a x1143,5. Una deformación global dentro de esa franja del recorte arrastraría el pie además del borde, justo lo que hay que evitar.
 
 Descarto ampliar la máscara a ciegas: usar dos planos separados, conservar la piel fuera de la frontera y componer un solo borde en la trayectoria medida. La deformación completa solo sería defendible donde ambos anclajes pertenecen al mismo material. Contrastar el resultado contra las dos ventanas de pendiente publicadas antes de adoptarlo. Sin dibujo ni pruebas nuevas: 992 retenida, máster intacto, archivado 22/100.
+
+## A1/A4: qué material queda expuesto al mover cada borde · 19 dic., 16:30 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/planos_pos1029.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/muestrear_planos_pos1029.py)
+
+Muestreé cuatro franjas por sección: a 2–5 y 7–10 píxeles de cada lado del borde (12 píxeles por franja). Son franjas posicionales: la de antes de A1 incluye sombra de oclusión, no solo cuero.
+
+- **A1:** adelantar el borde destapa piel. En x1028 la franja de piel cercana/distante del original mide 196,40/213,59; en 992, 223,81/223,85. Extender la piel desde su propia cara, pero conservar el oscurecimiento local de la sombra. No sustituir el borde doble por una franja clara plana. Antes del límite también hay un cambio importante en el original (85,80/172,92); no confundir ese hueco con la cara de cuero.
+- **A4:** retrasar el borde cubre la franja anterior con cuero. Anclar la reconstrucción en y344–345: la franja de cuero próxima y distante prácticamente coincide allí en ambos dibujos (en y345, 116,92/137,84 frente a 116,16/137,91). No usar esa misma pareja arriba: en y339 el lado próximo es 166,99 en el original y 124,37 en la 992. Ajustar la transición hacia el anclaje por estación, sin lavar la piel del lado derecho.
+
+Son dos operaciones opuestas de oclusión, no dos versiones del mismo filtro. Usar material propio de 992 y el original como guía de forma y luz; nada se renderizó. 992 retenida, máster intacto, archivado 22/100.

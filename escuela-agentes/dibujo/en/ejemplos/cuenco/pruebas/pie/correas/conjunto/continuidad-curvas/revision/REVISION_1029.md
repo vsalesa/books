@@ -42,3 +42,14 @@ Calculated local warp support from 14 measured positions without repainting. For
 - **A4:** at y339, d = −8 px; the corridor would span x1095.5 to x1143.5. A whole-strip warp there would move the foot as well as the edge, which is not the goal.
 
 Do not simply widen the mask: use two separate material faces, preserve the skin outside the boundary, and compose one edge along the measured path. A full-area warp is only justified where both anchors belong to the same material. Compare the result against the two published gradient windows before adoption. No drawing or new trials: 992 retained, master untouched, archive 22/100.
+
+## A1/A4: which material a shifted edge exposes · 19 Dec, 16:30 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/planos_pos1029.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/muestrear_planos_pos1029.py)
+
+I sampled four lanes per section: 2–5 and 7–10 pixels to either side of the edge (12 samples per lane). These are positional lanes: the near side before A1 includes occlusion shadow, not only leather.
+
+- **A1:** moving the edge up reveals skin. At x1028 the reference’s near/far skin lanes read 196.40/213.59; in 992 they read 223.81/223.85. Extend skin from its own face but retain the local darkening from occlusion. Do not trade the double edge for a flat bright strip. The reference also changes sharply before the boundary (85.80/172.92); do not mistake that gap for the leather face.
+- **A4:** moving the edge out covers the old lane with leather. Anchor the reconstruction at y344–345; the near and far leather lanes closely agree there (at y345, 116.92/137.84 versus 116.16/137.91). Do not use the same pair further up: at y339 the near lane is 166.99 in the reference and 124.37 in 992. Blend into the anchor by station without washing out skin on the right.
+
+These are opposite occlusion operations, not two versions of one filter. Use 992’s own material and the reference as a guide to form and light; nothing was rendered. 992 retained, master untouched, archive 22/100.
