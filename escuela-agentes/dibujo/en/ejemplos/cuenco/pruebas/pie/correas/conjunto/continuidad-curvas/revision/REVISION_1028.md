@@ -38,3 +38,12 @@ Do not rerun this same transfer. For A1, distinguish the real gap under the stra
 - **B3 (corrección):** remove the small false fold preceding the contact shadow, instead of darkening the lower shade again at x1165–1176. At x1157 and x1160, 992 drops −17.40/−18.22 at y338.5 and recovers +11.89/+15.42 shortly after. The reference does not show that pair; its stronger drop comes lower at y353.5/y352.5. Limit to x1154–1163 without overwriting B1’s valley or the lower contact.
 
 Two pending edits, not a render. Check controls outside the edited area so better readings cannot hide a seam. 992 retained, master untouched, archive 21/100.
+
+## C3 and D3: recover continuity without repeating the terminal edits · 19 Dec, 13:30 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/nudo_talon_pos1028.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_nudo_talon_pos1028.py)
+
+- **C3 (corrección):** restore the bright fold to the left of the knot at y228–240 without repeating the central ridge at y219–225. At y232 the reference rises +33.48 at x1232.5 and falls −31.40 at x1237.5; 992 rises only +3.81 at x1232.5 and its next rise is delayed to x1242.5. At y240, two slopes already agree in position and sign (x1234.5 and x1237.5). End the correction at that anchor without redrawing the cord.
+- **D3 (corrección):** restore the inner leather face at y293–310 while preserving its shadow. At y298 the initial drop agrees in position at x1275.5 (−19.53/−24.89), but at x1280.5 the reference rises +17.18 while 992 still falls −4.38. Anchor the existing drop and restore only the adjacent face; do not move the D2 silhouette or repeat the lower shoulder at y329–337.
+
+Two distinct edits to add to A3 and B3. No pixels changed. 992 retained, master untouched, archive 21/100.

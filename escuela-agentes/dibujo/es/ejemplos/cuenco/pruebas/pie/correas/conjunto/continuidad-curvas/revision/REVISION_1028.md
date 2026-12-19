@@ -38,3 +38,12 @@ No repetir esta misma transferencia. Para A1, distinguir el hueco real bajo la c
 - **B3 (corrección):** retirar el pequeño pliegue falso que precede a la sombra de apoyo, no volver a oscurecer la sombra baja en x1165–1176. En x1157 y x1160, 992 cae −17,40/−18,22 en y338,5 y recupera +11,89/+15,42 poco después. La referencia no presenta ese par; su caída sostenida aparece abajo en y353,5/y352,5. Limitar a x1154–1163 y no sobrescribir el valle de B1 ni el apoyo inferior.
 
 Son dos propuestas para sumar a la próxima tanda, no un render. Usar fuera del área editada puntos de control para que mejorar la sonda no esconda una costura. 992 retenida, máster intacto, archivado 21/100.
+
+## C3 y D3: recuperar continuidad sin repetir los remates · 19 dic., 13:30 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/nudo_talon_pos1028.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_nudo_talon_pos1028.py)
+
+- **C3 (corrección):** recuperar el doblez luminoso a la izquierda del nudo en y228–240, sin repetir la arista central de y219–225. En y232 la referencia sube +33,48 en x1232,5 y cae −31,40 en x1237,5; 992 apenas sube +3,81 en x1232,5 y su siguiente ascenso se retrasa hasta x1242,5. En y240 ya coinciden dos cambios de signo y posición (x1234,5 y x1237,5); usar esa fila para terminar el ajuste sin redibujar el cordón.
+- **D3 (corrección):** recuperar la cara interna del cuero en y293–310 manteniendo su sombra. En y298 la caída de entrada ya comparte posición x1275,5 (−19,53/−24,89), pero en x1280,5 la referencia sube +17,18 mientras 992 sigue cayendo −4,38. Anclar la caída existente y recuperar solo la cara siguiente; no trasladar el contorno D2 ni repetir el hombro inferior y329–337.
+
+Son dos ajustes distintos que se suman a A3 y B3. No se modificó ningún píxel. 992 retenida, máster intacto, archivado 21/100.
