@@ -61,3 +61,5 @@ No render. Four new stretches plus C1 and D1 make six candidates, still below te
 - **D2, y317–329, held:** At y323–326 the outer reference ridge follows x1297, versus x1288/1286 in 992. The crop shows a missing or compressed heel plane; do not extend the old ramp or infer physical width from maxima. Locate the join toward the sole without editing D4.
 
 Two new bounded edits (B1 and B2), bringing the evidence-backed count to eight. Two geometric reserves are not ready. No render, master and 992 unchanged, 19/100.
+
+[Plan after 1026](TANDA_TRAS_1026.md)

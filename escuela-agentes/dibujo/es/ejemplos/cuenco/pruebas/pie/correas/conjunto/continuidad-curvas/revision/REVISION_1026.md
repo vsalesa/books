@@ -61,3 +61,5 @@ Sin render. Esta lectura añade cuatro tramos candidatos; con C1 y D1 hay seis, 
 - **D2, y317–329, reserva:** En y323–326 la cresta exterior original continúa por x1297; la 992 la tiene en x1288/1286. En el recorte, un plano visible del talón falta o queda comprimido; no alargar la rampa anterior ni inferir ancho físico de estos máximos. Localizar el cierre hacia la suela sin tocar D4.
 
 Dos cambios nuevos delimitados (B1 y B2): ocho candidatos con evidencia, más dos reservas geométricas no listas. Sin render, máster y 992 intactos, 19/100.
+
+[Plan tras 1026](TANDA_TRAS_1026.md)
