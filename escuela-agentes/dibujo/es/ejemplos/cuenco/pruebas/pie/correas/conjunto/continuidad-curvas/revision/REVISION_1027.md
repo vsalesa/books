@@ -89,3 +89,5 @@ Diez secciones cotejadas con el original, desde x1116 hasta x1161. El valle visi
 - **D4 (corrección):** en x1262 y x1270 el original sube hacia el apoyo en y328,5 (aprox. +20). En 992 el primer ascenso está en y330,5 (+4/+11) y domina otro en y341,5/337,5 (+19/+20). Recuperar la transición superior usando una sola sección continua, conservando el contorno inferior de la suela y sin agregar otra arista. Limitar a x1254–1270: desde x1278 se superponen vías distintas, incluido D2.
 
 Se suman a A2, A5, B1 y B4: seis ajustes pendientes, aún sin ejecución. Los picos son lecturas de luz sobre el recorte, no anchuras. 992 retenida, máster intacto, archivado 20/100.
+
+[Plan conjunto A1–D5: diez correcciones medidas, sin ejecutar](TANDA_TRAS_1027.md).

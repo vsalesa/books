@@ -89,3 +89,5 @@ Ten profiles compared with the reference, from x1116 to x1161. At x1116/1136/114
 - **D4 (corrección):** at x1262 and x1270 the reference rises into the contact at y328.5 (about +20). In 992 its first rise is at y330.5 (+4/+11), followed by a stronger one at y341.5/337.5 (+19/+20). Rebuild the upper contact in a single continuous profile, keeping the lower sole outline and adding no extra rim. Limit to x1254–1270; from x1278 multiple features overlap, including D2.
 
 Queued with A2, A5, B1 and B4: six planned edits, none rendered yet. The peaks are tonal readings checked against the crop, not width estimates. 992 retained, master unchanged, archive 20/100.
+
+[Combined A1–D5 plan: ten measured corrections, not rendered](TANDA_TRAS_1027.md).
