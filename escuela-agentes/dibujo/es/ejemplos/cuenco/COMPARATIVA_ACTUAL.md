@@ -2,6 +2,10 @@
 
 [Archivo histórico de las pruebas del cuenco](ARCHIVO_PRUEBAS.md#archivo-inicial--hasta-la-prueba-907) · La comparación actual permanece aquí.
 
+**[19 dic., 07:00 Madrid · Diez correcciones 1027 · 25 cotejos desde la 1002 mostrada a las 19:45 (74 desde la lámina 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1027.md)** C1 enlaza mejor y D1 recupera el valle medido, pero D1 deforma el contorno y B1 deja una mancha clara. No se adopta: 992 retenida, máster intacto.
+
+[![1027](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONTINUIDAD_1027_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONTINUIDAD_1027_PIE.jpg) · [Recortes](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONTINUIDAD_1027_RECORTES.jpg)
+
 **[19 dic., 04:00 Madrid · Diez empalmes 1026 · 24 cotejos desde la 1002 mostrada a las 19:45 (73 desde la lámina 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1026.md)** A4 y D3 mejoran localmente, pero C1 pierde continuidad y D1 deja un halo. No se adopta: 992 retenida, máster intacto.
 
 [![1026](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/EMPALMES_1026_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/EMPALMES_1026_PIE.jpg) · [Recortes](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/EMPALMES_1026_RECORTES.jpg)
