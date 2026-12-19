@@ -2,6 +2,10 @@
 
 [Historical archive of bowl trials](ARCHIVO_PRUEBAS.md#initial-archive--through-trial-907) · The current comparison stays here.
 
+**[Dec 20, 00:30 Madrid · Ten sections 1032 · 30 comparisons since 1002 was shown at 19:45 (79 since plate 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1032.md)** C1 and D3 gain local continuity. A4 no longer cuts at y350, but still has a ledge above; D4 retains a second strip. Not adopted: retained 992, master unchanged.
+
+[![1032](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/TRAMOS_1032_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/TRAMOS_1032_PIE.jpg) · [Recortes / Crops](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/TRAMOS_1032_RECORTES.jpg)
+
 **[Dec 19, 22:00 Madrid · Ten joins 1031 · 29 comparisons since 1002 was shown at 19:45 (78 since plate 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1031.md)** A1 largely loses the second edge and A5 no longer shows an isolated patch. A4 produces a blunt ledge and C2 still reads as pasted. Not adopted: retained 992, master unchanged.
 
 [![1031](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/UNIONES_1031_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/UNIONES_1031_PIE.jpg) · [Recortes / Crops](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/UNIONES_1031_RECORTES.jpg)

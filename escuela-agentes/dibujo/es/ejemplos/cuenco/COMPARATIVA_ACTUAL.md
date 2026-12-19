@@ -2,6 +2,10 @@
 
 [Archivo histórico de las pruebas del cuenco](ARCHIVO_PRUEBAS.md#archivo-inicial--hasta-la-prueba-907) · La comparación actual permanece aquí.
 
+**[20 dic., 00:30 Madrid · Diez tramos 1032 · 30 cotejos desde la 1002 mostrada a las 19:45 (79 desde la lámina 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1032.md)** C1 y D3 ganan continuidad local. A4 ya no corta en y350, pero sigue formando un saliente más arriba; D4 conserva una segunda franja. No se adopta: 992 retenida, máster intacto.
+
+[![1032](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/TRAMOS_1032_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/TRAMOS_1032_PIE.jpg) · [Recortes / Crops](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/TRAMOS_1032_RECORTES.jpg)
+
 **[19 dic., 22:00 Madrid · Diez uniones 1031 · 29 cotejos desde la 1002 mostrada a las 19:45 (78 desde la lámina 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1031.md)** A1 pierde gran parte del segundo borde y A5 ya no deja una mancha aislada. A4 forma un saliente romo y C2 aún parece pegada. No se adopta: 992 retenida, máster intacto.
 
 [![1031](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/UNIONES_1031_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/UNIONES_1031_PIE.jpg) · [Recortes / Crops](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/UNIONES_1031_RECORTES.jpg)

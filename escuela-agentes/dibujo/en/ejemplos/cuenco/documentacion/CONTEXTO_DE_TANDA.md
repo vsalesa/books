@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**[Dec 20, 00:30 Madrid · Ten sections 1032 · 30 comparisons since 1002 was shown at 19:45 (79 since plate 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1032.md)** C1 and D3 gain local continuity. A4 no longer cuts at y350, but still has a ledge above; D4 retains a second strip. Not adopted: retained 992, master unchanged.
+
 **[Dec 19, 22:00 Madrid · Ten joins 1031 · 29 comparisons since 1002 was shown at 19:45 (78 since plate 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1031.md)** A1 largely loses the second edge and A5 no longer shows an isolated patch. A4 produces a blunt ledge and C2 still reads as pasted. Not adopted: retained 992, master unchanged.
 
 **[Dec 19, 19:00 Madrid · Ten plane edits 1030 · 28 comparisons since 1002 was shown at 19:45 (77 since plate 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1030.md)** A4 improves in the crop, but A1 retains a double edge and A5 gets an isolated dark patch. Not adopted: retained 992, master unchanged.
