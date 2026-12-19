@@ -20,3 +20,12 @@ Una ejecución desde 992, diez cambios y 1.707 píxeles. Sondas: 26 más cerca, 
 - **D3 (corrección):** Giro interior más legible en recorte.
 
 En A1 x1032, el salto y303→304 baja de +56,4 a +13,4; la subida y296→297 queda +21,0 frente a +30,2 en el original. En A3 y331, la pendiente del valle se desplaza a x1060–1061 pero llega a −17,0 frente a −37,0 en x1061→1062 en el original. C4: no repetir un desplazamiento local del contorno sin alinear la unión con el resto del arco. D4 sigue en pausa.
+
+## Cotejo de empalmes · 19 dic., 01:30 Madrid
+
+Sin render nuevo. [Medidas](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/empalmes_1025.csv) · [Script de lectura](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_empalmes_1025.py)
+
+- **C4:** En y208–212 la cresta de la 1025 cae en x1277 como la referencia en la ventana exterior; en y214 vuelve a x1273 y en y216 a x1268. El original en esas estaciones sigue en x1277 y x1274. Ampliar la ventana rescata la cresta de la 992 en y216–224, pero mezcla el borde interior del original en y210–212. Próximo diseño: identificar y seguir las dos crestas por separado; extender el diagnóstico hasta reencontrar los dos extremos, no desplazar solo el tramo central.
+- **A4:** En x1111, y329→330, el original sube +33,8 y la 992 apenas cambia (+0,2); la 1025 baja −38,8. Entre y332–342 el máximo local de la nueva rampa sigue en la misma x que en 992. Reducir el contraste del borde viejo no basta: antes de ensayar otro perfil hay que ubicar el contorno en toda la entrada y comprobar también la pendiente longitudinal.
+
+Son picos y pendientes de luminancia, no ancho físico ni medidas de calidad. La 992 se mantiene. D4 sigue en pausa. Archivo: 18/100.
