@@ -72,3 +72,11 @@ I followed nine sections of A’s lip, using three smoothing scales per section.
 - **B4 (corrección), x1199–1202:** the original’s main recovery is y347.5/348.5 (+23.05/+23.48). 992 already has a weaker early rise (+9.90/+9.94), followed by a stronger second edge at y352.5 (+18.96/+17.28). Join these as one continuous contact-to-sole profile, not another raised lip. Keep the x1190 anchor (y354.5/355.5); do not extend into x1205–1214 without separating its peaks.
 
 Two distinct changes compatible with A2. The measurements are tonality slopes checked against the crop, not width estimates. No new drawing: 992 retained, master unchanged, archive 20/100.
+
+## B1: follow the diagonal face, valley and recovery · 19 Dec, 10:30 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/b1_diagonal_pos1027.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_b1_diagonal_pos1027.py)
+
+Ten profiles compared with the reference, from x1116 to x1161. At x1116/1136/1141/1146 the visible valley runs through y310, y317, y320 and y323–324. The face and its recovery cannot share one brightness change: at x1136/y311 the reference face is 185 versus 115 in 992, while at x1146/y326 the reference recovery is 120 versus 153. At x1146 the valley position roughly agrees (y323–324), but the recovery does not. This is a local geometric anchor, not a tone or width anchor.
+
+**B1 (corrección):** rebuild the muted face, valley and overly steep recovery in one continuous diagonal profile without stopping at x1130. Anchor valley placement at x1146 and check recovery separately. From x1151 the valley splits into several minima; do not extend the edit into B3. Queued alongside A2, A5 and B4 with no partial drawing pass. 992 retained, master unchanged, archive 20/100.

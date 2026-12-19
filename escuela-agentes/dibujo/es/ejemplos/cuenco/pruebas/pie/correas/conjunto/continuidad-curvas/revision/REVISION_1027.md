@@ -72,3 +72,11 @@ Seguí nueve secciones del labio de A, con tres suavizados por sección. A escal
 - **B4 (corrección), x1199–1202:** el ascenso principal del original hacia la suela está en y347,5/348,5 (+23,05/+23,48). En 992 ya existe un ascenso anterior más débil (+9,90/+9,94) y domina una segunda arista en y352,5 (+18,96/+17,28). Reunir ambas en un único perfil de contacto y transición, no superponer otro reborde. Conservar el anclaje en x1190 (y354,5/355,5) y no prolongar al tramo x1205–1214 sin separar sus crestas.
 
 Son dos cambios distintos y compatibles con A2. Los registros son pendientes tonales cotejadas con el recorte, no mediciones de anchura. Sin dibujo nuevo: 992 retenida, máster intacto, archivado 20/100.
+
+## B1: seguir la diagonal de cara, valle y salida · 19 dic., 10:30 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/b1_diagonal_pos1027.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_b1_diagonal_pos1027.py)
+
+Diez secciones cotejadas con el original, desde x1116 hasta x1161. El valle visible pasa por y310, y317, y320 y y323–324 en x1116/1136/1141/1146. Su cara y su salida no se corrigen con el mismo cambio de brillo: en x1136/y311 la cara original mide 185 frente a 115 en 992, pero en x1146/y326 la salida original mide 120 frente a 153. En x1146, la posición del valle coincide aproximadamente (y323–324); su salida todavía no. Ese punto sirve de anclaje geométrico local, no de anclaje tonal ni de anchura.
+
+**B1 (corrección):** reconstruir en un único perfil diagonal la cara apagada, el valle y la salida demasiado rápida, sin cerrar en x1130. Anclar la posición del valle en x1146 y verificar la salida por separado. Desde x1151 el valle se divide entre varios mínimos: no extender esa corrección a B3. Se suma a A2, A5 y B4 para la próxima tanda, sin ejecutar un dibujo parcial. 992 retenida, máster intacto, archivado 20/100.
