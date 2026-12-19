@@ -63,3 +63,12 @@ Para la próxima tanda, fijar el extremo derecho de B y medir por separado el ca
 Seguí nueve secciones del labio de A, con tres suavizados por sección. A escala 0,9, en y295 la referencia sube en x1100 (+11,66) y cae en x1103 (−16,61); 992 apenas sube (+3,76) y no recupera esa caída (−0,18). En y304 el par es +27,56/−15,44 frente a +0,57/−0,23. El máximo positivo en esas ventanas sigue el mismo canto, no el límite B/fondo. En y286 la segunda pendiente del original es positiva: ese tramo no admite copiar el mismo par de pendientes.
 
 **Pendiente A2 (corrección):** recuperar el relieve continuo del canto donde el par claro–oscuro se verifica (y289–304), sin arrastrar B, sin extender el ajuste por y286 y sin medir anchura con esos picos. Usar los extremos de la diagonal y comprobar la unión de ambas caras antes de fijar el perfil. Es un cambio distinto del desplazamiento de borde descartado. Se reserva para una tanda conjunta, no se ha dibujado. 992 retenida, máster intacto, archivado 20/100.
+
+## A5 y B4: separar el contacto de la suela · 19 dic., 10:00 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/apoyos_pos1027.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_apoyos_pos1027.py)
+
+- **A5 (corrección), x1117–1123:** en el original, después del contacto oscuro, la cara iluminada de la suela aparece en y378,5/376,5/375,5 con pendientes +19,19/+17,30/+12,80. En 992 no hay un ascenso comparable ahí; en x1120 y1123 persiste una caída en y379,5 (−12,06/−14,86). Reconstruir la salida hacia la suela sin mover el pie de la correa ni aclarar todo el bajo. No extrapolar hacia x1105–1114: ahí cambian las crestas y su secuencia.
+- **B4 (corrección), x1199–1202:** el ascenso principal del original hacia la suela está en y347,5/348,5 (+23,05/+23,48). En 992 ya existe un ascenso anterior más débil (+9,90/+9,94) y domina una segunda arista en y352,5 (+18,96/+17,28). Reunir ambas en un único perfil de contacto y transición, no superponer otro reborde. Conservar el anclaje en x1190 (y354,5/355,5) y no prolongar al tramo x1205–1214 sin separar sus crestas.
+
+Son dos cambios distintos y compatibles con A2. Los registros son pendientes tonales cotejadas con el recorte, no mediciones de anchura. Sin dibujo nuevo: 992 retenida, máster intacto, archivado 20/100.

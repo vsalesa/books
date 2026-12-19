@@ -63,3 +63,12 @@ For the next batch, anchor B on the right and measure A’s overlapping lip sepa
 I followed nine sections of A’s lip, using three smoothing scales per section. At scale 0.9 and y295 the reference rises at x1100 (+11.66) and drops at x1103 (−16.61); 992 barely rises (+3.76) and does not reproduce the drop (−0.18). At y304 the pair is +27.56/−15.44 versus +0.57/−0.23. The positive peaks in those cropped windows follow the same lip, not B’s edge against the background. At y286 the second slope is positive in the reference; that segment does not support the same slope pair.
 
 **Pending A2 (corrección):** restore the continuous lip relief where both slopes are supported (y289–304), without dragging B, extending the edit into y286, or treating the peaks as width. Use the diagonal endpoints and check both faces meet before fixing the profile. This is different from the rejected edge shift. Queued for a combined batch, not drawn. 992 retained, master unchanged, archive 20/100.
+
+## A5 and B4: separate strap contact from the sole · 19 Dec, 10:00 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/apoyos_pos1027.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_apoyos_pos1027.py)
+
+- **A5 (corrección), x1117–1123:** after the contact shadow the original rises into the lit sole at y378.5/376.5/375.5, with slopes +19.19/+17.30/+12.80. 992 has no comparable rise there; at x1120 and x1123 it still drops at y379.5 (−12.06/−14.86). Rebuild the recovery into the sole without moving the strap end or lighting the whole underside. Do not extrapolate into x1105–1114, where the peaks change order.
+- **B4 (corrección), x1199–1202:** the original’s main recovery is y347.5/348.5 (+23.05/+23.48). 992 already has a weaker early rise (+9.90/+9.94), followed by a stronger second edge at y352.5 (+18.96/+17.28). Join these as one continuous contact-to-sole profile, not another raised lip. Keep the x1190 anchor (y354.5/355.5); do not extend into x1205–1214 without separating its peaks.
+
+Two distinct changes compatible with A2. The measurements are tonality slopes checked against the crop, not width estimates. No new drawing: 992 retained, master unchanged, archive 20/100.
