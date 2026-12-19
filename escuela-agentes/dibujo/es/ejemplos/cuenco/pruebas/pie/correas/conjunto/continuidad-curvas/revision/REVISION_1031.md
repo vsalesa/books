@@ -45,3 +45,7 @@ Cuatro correcciones medidas contando A4 y C2. Sin dibujo nuevo. 992 retenida, m�
 - **D1 (corrección):** restaurar la media sombra **interior** en y243–248. En y244 la caída coincide aproximadamente con x1268,5 en el original (−22,3) y es casi plana en 992. Conservar x≥1273; las subidas exteriores no son un contorno inequívoco.
 
 Ocho correcciones medidas contando A4, C2, C4 y D4. Sin dibujo nuevo. 992 retenida, máster intacto, archivado 24/100.
+
+## Tanda 1032: diez cambios en una ejecución · 20 Dec, 00:00 Madrid
+
+[Plan 1032](PLAN_1032.md) · [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/b2_d3_pos1031.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_b2_d3_pos1031.py)

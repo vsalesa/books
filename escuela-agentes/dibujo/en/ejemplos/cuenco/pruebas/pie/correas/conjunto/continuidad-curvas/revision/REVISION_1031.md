@@ -45,3 +45,7 @@ Four measured corrections including A4 and C2. No new drawing. Retained 992, mas
 - **D1 (corrección):** restore the **inner** halftone at y243–248. At y244 the reference drops at x1268.5 (−22.3), almost flat in 992. Protect x≥1273; outer rises do not identify a unique contour.
 
 Eight measured corrections including A4, C2, C4 and D4. No new drawing. Retained 992, master unchanged, archive 24/100.
+
+## Trial 1032: ten edits in one execution · 20 Dec, 00:00 Madrid
+
+[Plan 1032](PLAN_1032.md) · [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/b2_d3_pos1031.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_b2_d3_pos1031.py)
