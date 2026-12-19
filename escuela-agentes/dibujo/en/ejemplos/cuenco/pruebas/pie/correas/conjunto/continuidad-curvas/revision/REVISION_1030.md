@@ -16,3 +16,12 @@ One execution with ten corrections: 3,156 pixels, no overlap or control changes.
 - (corrección) C4: inner fold clearer; full turn not corrected.
 - (corrección) D2: local valley reads, contour preserved.
 - (corrección) D5: veil lightens but reads as a patch.
+
+## Why a double edge and patch survived · Dec 19, 19:30 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/residuo_1030.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_residuo_1030.py)
+
+- **A1/A4:** 992's high-frequency detail carried the old boundary, not just grain. At A1 x1022, σ=0.6, the trial's old peak is +29.48; the retained residual alone contributes +26.65 at the same coordinate. Subtracting it for measurement reduces the old window peak to +5.11, with the new edge winning at 7/7 stations instead of 2/7. At A4 y342 the old +18.12 drops to +0.25, which does not yet validate the shape. Replace residual only at the obsolete boundary with grain from each material; do not blur the entire area.
+- **A5:** the patch has a different cause. At y369 its lateral edge starts earlier and is stronger (x1127.5, −26.49 vs x1128.5, −12.03 in the original). Removing the residual makes it stronger still, −28.79. Fix tangential continuity and the sole-face anchor rather than applying the A1 remedy.
+
+These are scalar diagnostics, not new drawings or trials. Retained 992, master unchanged, archive 23/100.

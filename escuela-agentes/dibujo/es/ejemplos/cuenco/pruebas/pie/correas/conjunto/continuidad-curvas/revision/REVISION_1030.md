@@ -16,3 +16,12 @@ Una sola ejecución con diez correcciones: 3156 píxeles, sin solapes ni cambios
 - (corrección) C4: pliegue interior más legible; no arregla el giro completo.
 - (corrección) D2: valle local legible; el contorno queda intacto.
 - (corrección) D5: velo más claro, pero parece un parche.
+
+## Por qué quedaron el doble borde y el parche · 19 dic., 19:30 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/residuo_1030.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_residuo_1030.py)
+
+- **A1/A4:** el residuo de alta frecuencia conservado de 992 no era solo grano: mantenía el borde antiguo. En A1 x1022, σ=0,6, el pico antiguo de 1030 vale +29,48; el residuo solo aporta +26,65 en la misma coordenada. Al restarlo para medir, el máximo de la ventana antigua baja a +5,11 y el borde nuevo gana 7/7 estaciones (frente a 2/7). En A4 y342 el antiguo +18,12 baja a +0,25 sin el residuo, pero eso no valida todavía la forma. Sustituir solo el residuo de la frontera vieja por grano de cada material, no difuminar la zona entera.
+- **A5:** el parche tiene otra causa. En y369 el corte lateral aparece antes y es más fuerte (x1127,5, −26,49 frente a x1128,5, −12,03 en el original). Sin residuo se acentúa a −28,79. Revisar la continuidad tangencial y el anclaje de la cara de la suela, no aplicar el arreglo de A1.
+
+Son sustracciones de señal para localizar la causa, no dibujos ni pruebas nuevas. 992 retenida, máster intacto, archivado 23/100.
