@@ -29,3 +29,12 @@ No new render. [288 samples across 18 cuts](../../../../../../../../../common/ej
 - **D1:** At y262 the rising ridge in 992 is at x1286. 1026 darkens x1287 by 48 levels and still darkens by 8 six pixels outside that ridge. The reference does call for a dip at x1287, but it comes **after** a lighter face at x1282–1283 and rises sharply at x1288→1289 (+28.1; 1026 only +7.4). Darkening the entire band improves isolated levels but flattens the exit. Rebuild face, dip and exit in one cross-section; do not treat all points outside the 992 ridge as physical background.
 
 992, master and archive count (19/100) unchanged.
+
+## Checks before retrying C1 or D1 · Dec 19, 05:00 Madrid
+
+[22 slope readings](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/control_perfiles_1026.csv) · [Reusable check](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/control_perfiles_1026.py)
+
+- **C1:** Measure entry and exit separately. Median reference error goes from 7.45 to 10.05 at entry and from 9.30 to 26.50 at exit. Worst entry error goes from 10.3 to 33.5. In the next trial neither join should worsen in median or worst error. Check visual continuity too: these cuts are only probes.
+- **D1:** Measure the dip relative to the face, rather than evaluating each level separately. In all five rows the original falls from face to dip (−8.7 to −37.6), while 992 and 1026 rise in all five (+39.6 to +97.2 and +26.6 to +57.2). Median dip error falls from 116.5 to 72.5 and median exit error from 33.3 to 28.3, but the relief is still inverted. Do not accept another band that merely lowers the average error; check for a relative dip and rising exit in all five cuts, with no halo at full-view scale.
+
+Case-specific check, not a score or rubric change. Image unchanged.

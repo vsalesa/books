@@ -29,3 +29,12 @@ Sin dibujo nuevo. [288 muestras de 18 cortes](../../../../../../../../../common/
 - **D1:** En y262 la cresta ascendente de 992 cae en x1286. La 1026 oscurece −48 en x1287 y todavía −8 seis píxeles por fuera de esa cresta. La referencia sí necesita una depresión en x1287, pero viene **después** de una cara más clara en x1282–1283 y sube con fuerza en x1288→1289 (+28,1; la 1026 solo +7,4). Oscurecer toda la franja mejora niveles aislados pero aplana la salida. Antes de otro ensayo, reconstruir cara, valle y salida en el mismo perfil; no usar la cresta de 992 para etiquetar todo lo exterior como fondo físico.
 
 Se mantienen la 992, el máster y el contador 19/100.
+
+## Comprobaciones antes de repetir C1 o D1 · 19 dic., 05:00 Madrid
+
+[22 lecturas de pendiente](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/control_perfiles_1026.csv) · [Control reutilizable](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/control_perfiles_1026.py)
+
+- **C1:** Medir entrada y salida por separado. Error mediano frente a referencia: entrada 7,45→10,05; salida 9,30→26,50. El peor error de entrada pasa de 10,3 a 33,5. En el siguiente ensayo, exigir que no empeoren la mediana ni el máximo en ninguno de los dos empalmes; cotejar además la continuidad visual, porque los cortes son solo sondas.
+- **D1:** Medir el valle respecto a la cara, no sus niveles por separado. En cinco filas el original baja de la cara al valle (−8,7 a −37,6), pero 992 y 1026 suben en las cinco (+39,6 a +97,2 y +26,6 a +57,2). La mediana del error del valle baja de 116,5 a 72,5 y la de la salida de 33,3 a 28,3, pero el relieve sigue invertido. No aceptar otra franja que solo baje el error medio: comprobar la caída relativa y la salida positiva en los cinco cortes, sin halo en vista completa.
+
+Control específico de este estudio, no puntuación ni ajuste de rúbrica. No se ha modificado la imagen.
