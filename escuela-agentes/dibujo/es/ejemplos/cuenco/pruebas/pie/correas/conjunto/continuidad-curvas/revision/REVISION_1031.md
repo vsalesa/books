@@ -16,3 +16,12 @@ Una sola ejecución: 2168 píxeles, diez huellas sin solape, controles intactos.
 - (corrección) C4: pliegue interior más visible, exterior intacto.
 - (corrección) D2: valle legible sin desplazar el contorno.
 - (corrección) D5: corrección suave; sombra central protegida.
+
+## Dos fallos que el control de pendiente no detectaba · 19 dic., 22:30 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/uniones_pos1031.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_uniones_pos1031.py)
+
+- **A4 (corrección):** el borde nuevo gana dentro de su ventana, pero se queda marcado al salir. En y350 la 1031 mantiene un cruce en x1120,29 (nivel 180) que no aparece en el original, y el resalte es +9,33 frente a +3,18. En y344 el contraste resulta insuficiente (+22,51 vs +32,15). Mantener intensidad donde la curva apoya y desvanecerla progresivamente de y347 a y351; no trasladar todo el contorno.
+- **C2 (corrección):** la salida hacia el nudo falla en sentido longitudinal. En y237 el máximo sube en x1225,5 (+10,89) en vez de x1230,5 (+30,30 en el original). En y243 aparece una caída previa en x1227,5 (−17,68 frente a un mínimo de −2,85 en esa ventana). Suprimir esa caída prematura y orientar la cara hacia el contacto sin repintar el nudo.
+
+Control adicional para la siguiente tanda: medir también la continuidad al final de cada unión, no solo el borde dentro de su ventana. Sin dibujo nuevo. 992 retenida, máster intacto, archivado 24/100.
