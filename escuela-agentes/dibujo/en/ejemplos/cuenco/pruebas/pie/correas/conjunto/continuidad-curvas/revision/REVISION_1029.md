@@ -62,3 +62,12 @@ These are opposite occlusion operations, not two versions of one filter. Use 992
 - **D2 (corrección):** restore the small valley inside the leather at y312–320. At y318 the reference drops at x1278.5 (−12.37) and recovers at x1284.5 (+17.01); 992 rises at x1282.5 (+13.89) without that dip. Limit to x1275–1287, preserving the outline from x1288 and D4. Do not extrapolate below y320, where the edge structure changes.
 
 Four measured edits including A1 and A4. Not rerendered: 992 retained, master untouched, archive 22/100.
+
+## A2 and C4: separate planes at the crossing and turn · Dec 19, 17:30 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/entradas_pos1029.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_entradas_pos1029.py)
+
+- **A2 (corrección):** the exposed face of B under A lacks its rise, not just height. At x1104/y296.5 the reference rises +21.49 and 992 falls −5.82 (σ=1 px); at x1107/y302.5 the reference rises +17.53, much stronger than 992. At x1131/y296.5 the sign reverses (+10.78 vs −9.60). Protect A's upper lip and reconstruct B's face locally rather than shifting the whole crossing. All three smoothing scales confirm the contrast at x1104.
+- **C4 (corrección):** restore the small inner fold at the exit of the turn, separate from the previous y203–221 edit. At y230 and y233 the reference falls at x1260.5 by −26.50 and −21.16 (σ=1 px); the strongest drops in the same window are weaker and displaced in 992. At y230 recover the rise at x1263.5 (+20.06 in the reference), without extending that highlight to y233 or moving the outer edge (x≥1267).
+
+Six bounded changes for the next execution: A1, A2, A4, B4, C4 and D2. No new trial. Retained 992, master unchanged, archive 22/100.

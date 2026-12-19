@@ -62,3 +62,12 @@ Son dos operaciones opuestas de oclusión, no dos versiones del mismo filtro. Us
 - **D2 (corrección):** recuperar el valle dentro del cuero en y312–320. En y318 la referencia cae en x1278,5 (−12,37) y recupera en x1284,5 (+17,01); 992 sube en x1282,5 (+13,89) sin ese valle. Limitar a x1275–1287, sin mover el contorno desde x1288 ni tocar D4. No prolongar por debajo de y320, donde cambian las aristas.
 
 Cuatro correcciones medidas contando A1 y A4. No se repitió el dibujo: 992 retenida, máster intacto, archivado 22/100.
+
+## A2 y C4: separar los planos en el cruce y en el giro · 19 dic., 17:30 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/entradas_pos1029.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_entradas_pos1029.py)
+
+- **A2 (corrección):** en la entrada de B bajo A falta el resalte de la cara visible, no solo altura. En x1104/y296,5 la referencia sube +21,49 y 992 baja −5,82 (σ=1 px); en x1107/y302,5 sube +17,53 frente a +1,90 En x1131/y296,5 cambia incluso el signo (+10,78 frente a −9,60). Conservar el labio superior de A; recuperar la cara de B localmente, sin trasladar de golpe el cruce. Las tres escalas confirman el contraste en x1104.
+- **C4 (corrección):** recuperar el pliegue interior al salir del giro, separado del retoque previo y203–221. En y230 y y233 la referencia cae en x1260,5 con −26,50 y −21,16 (σ=1 px); en 992 la caída principal de esa ventana es débil y desplazada. En y230 debe reaparecer la subida en x1263,5 (+20,06 en la referencia), sin extender el perfil de luz a y233 ni mover el borde exterior (x≥1267).
+
+Seis cambios acotados para la siguiente ejecución: A1, A2, A4, B4, C4 y D2. Sin prueba nueva. 992 retenida, máster intacto, archivado 22/100.
