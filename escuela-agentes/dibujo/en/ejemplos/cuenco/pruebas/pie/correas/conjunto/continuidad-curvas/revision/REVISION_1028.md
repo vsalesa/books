@@ -29,3 +29,12 @@ Do not rerun this same transfer. For A1, distinguish the real gap under the stra
 - **D4:** At x1262 the first rise grows from +3.93 to +8.20, but remains at y330.5 (reference: y328.5/+20.44). The late rise at y341.5 even grows (+19.07→+20.32). Measure both peaks in the same section and require that the late rise no longer dominates; do not merely increase general contrast or shift the lower sole.
 
 216 readings at three smoothing scales. Positions are local gradient extrema within windows, not confirmed physical edges. No rerender or scoring change: 992 retained, master untouched, archive 21/100.
+
+## A3 and B3: two edits distinct from the earlier terminal corrections · 19 Dec, 13:00 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/oclusiones_pos1028.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_oclusiones_pos1028.py)
+
+- **A3 (corrección):** recover the inner leather lip over the foot at y329–357 instead of repeating 1027’s lower return at y363–376. At y333 the reference has a pair at x1061.5/1065.5 (−22.97/+27.89); at y345 it continues at x1064.5/1068.5 (−24.76/+28.95). The retained image drops earlier, at x1055.5/1059.5, with weaker contrast. Separate the foot’s cast shadow from the leather face; do not broaden all of A to force the peaks.
+- **B3 (corrección):** remove the small false fold preceding the contact shadow, instead of darkening the lower shade again at x1165–1176. At x1157 and x1160, 992 drops −17.40/−18.22 at y338.5 and recovers +11.89/+15.42 shortly after. The reference does not show that pair; its stronger drop comes lower at y353.5/y352.5. Limit to x1154–1163 without overwriting B1’s valley or the lower contact.
+
+Two pending edits, not a render. Check controls outside the edited area so better readings cannot hide a seam. 992 retained, master untouched, archive 21/100.

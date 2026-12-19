@@ -29,3 +29,12 @@ No repetir esta misma transferencia. Para A1, distinguir el hueco real bajo la c
 - **D4:** En x1262 el primer ascenso sube de +3,93 a +8,20, pero no se mueve de y330,5 (el original: y328,5/+20,44); el ascenso tardío y341,5 incluso se refuerza (+19,07→+20,32). Medir ambas pendientes en la misma sección y exigir que no sobreviva el predominio tardío; no aumentar solo el contraste general ni mover la suela baja.
 
 216 lecturas en tres suavizados. Las posiciones son máximos de pendiente en ventanas, no bordes físicos confirmados. Sin repetir el dibujo ni cambiar la puntuación: 992 retenida, máster intacto, archivado 21/100.
+
+## A3 y B3: dos correcciones distintas del remate anterior · 19 dic., 13:00 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/oclusiones_pos1028.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_oclusiones_pos1028.py)
+
+- **A3 (corrección):** recuperar el canto interior donde la correa tapa el pie en y329–357, no repetir el retorno inferior y363–376 de 1027. En y333 la referencia forma un par en x1061,5/1065,5 (−22,97/+27,89); en y345 el par prosigue en x1064,5/1068,5 (−24,76/+28,95). La 992 cae antes, en x1055,5/1059,5, con menor contraste. Para dibujar, separar la sombra que cae sobre el pie de la cara de cuero: no ensanchar toda A para forzar esos picos.
+- **B3 (corrección):** retirar el pequeño pliegue falso que precede a la sombra de apoyo, no volver a oscurecer la sombra baja en x1165–1176. En x1157 y x1160, 992 cae −17,40/−18,22 en y338,5 y recupera +11,89/+15,42 poco después. La referencia no presenta ese par; su caída sostenida aparece abajo en y353,5/y352,5. Limitar a x1154–1163 y no sobrescribir el valle de B1 ni el apoyo inferior.
+
+Son dos propuestas para sumar a la próxima tanda, no un render. Usar fuera del área editada puntos de control para que mejorar la sonda no esconda una costura. 992 retenida, máster intacto, archivado 21/100.
