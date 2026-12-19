@@ -53,3 +53,12 @@ I sampled four lanes per section: 2–5 and 7–10 pixels to either side of the 
 - **A4:** moving the edge out covers the old lane with leather. Anchor the reconstruction at y344–345; the near and far leather lanes closely agree there (at y345, 116.92/137.84 versus 116.16/137.91). Do not use the same pair further up: at y339 the near lane is 166.99 in the reference and 124.37 in 992. Blend into the anchor by station without washing out skin on the right.
 
 These are opposite occlusion operations, not two versions of one filter. Use 992’s own material and the reference as a guide to form and light; nothing was rendered. 992 retained, master untouched, archive 22/100.
+
+## B4 and D2: two edits outside the earlier patches · 19 Dec, 17:00 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/apoyos_pos1029.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_apoyos_pos1029.py)
+
+- **B4 (corrección):** recover the advance of the lit sole beneath B at x1210–1216. At x1212/y346.5 the reference rises +25.37 while 992 falls −15.27. At y352.5 the reference falls −25.14 while 992 rises +13.92. Reorder these transitions without repainting x1199–1202; from x1218 two different rises appear.
+- **D2 (corrección):** restore the small valley inside the leather at y312–320. At y318 the reference drops at x1278.5 (−12.37) and recovers at x1284.5 (+17.01); 992 rises at x1282.5 (+13.89) without that dip. Limit to x1275–1287, preserving the outline from x1288 and D4. Do not extrapolate below y320, where the edge structure changes.
+
+Four measured edits including A1 and A4. Not rerendered: 992 retained, master untouched, archive 22/100.

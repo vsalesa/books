@@ -53,3 +53,12 @@ Muestreé cuatro franjas por sección: a 2–5 y 7–10 píxeles de cada lado de
 - **A4:** retrasar el borde cubre la franja anterior con cuero. Anclar la reconstrucción en y344–345: la franja de cuero próxima y distante prácticamente coincide allí en ambos dibujos (en y345, 116,92/137,84 frente a 116,16/137,91). No usar esa misma pareja arriba: en y339 el lado próximo es 166,99 en el original y 124,37 en la 992. Ajustar la transición hacia el anclaje por estación, sin lavar la piel del lado derecho.
 
 Son dos operaciones opuestas de oclusión, no dos versiones del mismo filtro. Usar material propio de 992 y el original como guía de forma y luz; nada se renderizó. 992 retenida, máster intacto, archivado 22/100.
+
+## B4 y D2: dos cambios distintos lejos de los retoques anteriores · 19 dic., 17:00 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/apoyos_pos1029.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_apoyos_pos1029.py)
+
+- **B4 (corrección):** recuperar el avance de la luz de la suela bajo B en x1210–1216. En x1212/y346,5 la referencia sube +25,37 y 992 cae −15,27. En y352,5 la referencia cae −25,14 y 992 sube +13,92. Reordenar ambas transiciones sin repintar x1199–1202; desde x1218 ya aparecen dos ascensos separados.
+- **D2 (corrección):** recuperar el valle dentro del cuero en y312–320. En y318 la referencia cae en x1278,5 (−12,37) y recupera en x1284,5 (+17,01); 992 sube en x1282,5 (+13,89) sin ese valle. Limitar a x1275–1287, sin mover el contorno desde x1288 ni tocar D4. No prolongar por debajo de y320, donde cambian las aristas.
+
+Cuatro correcciones medidas contando A1 y A4. No se repitió el dibujo: 992 retenida, máster intacto, archivado 22/100.
