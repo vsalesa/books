@@ -50,3 +50,14 @@ Case-specific check, not a score or rubric change. Image unchanged.
 - **A5 and B4:** Held. In A5 the dominant peak changes across x1107–1119. In distal B4 the upper rise at x1218–1224 is 10–12 px ahead of the study's dominant rise; without separating leather from sole this is not a measured width.
 
 No render. Four new stretches plus C1 and D1 make six candidates, still below ten. 992, master and archive count (19/100) unchanged.
+
+## Four reserve checks · Dec 19, 06:00 Madrid
+
+[20 cuts, 400 samples](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/reservas_pos1026.csv) · [Read-only script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_reservas_1026.py)
+
+- **B1, x1121–1127:** Reference drop follows y308 (−33.5 to −47.9) and exits at y316–317. The 992 dominant rise is y313–315, and the reference is 77 levels lighter at x1127/y308. Rebuild drop and rise together; do not extend the 1026 x1096–1102 patch.
+- **B2, x1207–1216:** At x1207, 992 drops/rises at y308/309, versus y316/y319 in the reference. At x1216 both already drop at y320. Replace the paired-ridge mismatch with a fixed lower join, rather than darkening the whole band. Protect x1183.
+- **A2, x1068–1080, held:** The difference reaches 90–110 levels well above the last fold. In the crop part of that band reads as material in the original but light space in 992. It is not a luma-only edit: locate the strap and crossing boundaries first.
+- **D2, y317–329, held:** At y323–326 the outer reference ridge follows x1297, versus x1288/1286 in 992. The crop shows a missing or compressed heel plane; do not extend the old ramp or infer physical width from maxima. Locate the join toward the sole without editing D4.
+
+Two new bounded edits (B1 and B2), bringing the evidence-backed count to eight. Two geometric reserves are not ready. No render, master and 992 unchanged, 19/100.

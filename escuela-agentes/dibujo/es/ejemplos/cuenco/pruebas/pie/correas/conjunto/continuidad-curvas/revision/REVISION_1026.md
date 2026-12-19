@@ -50,3 +50,14 @@ Control específico de este estudio, no puntuación ni ajuste de rúbrica. No se
 - **A5 y B4:** Reservas, no correcciones aprobadas. En A5 cambia qué pico domina de x1107 a x1119. En B4 distal la subida superior en x1218–1224 está 10–12 px antes que la subida dominante del estudio; sin separar cuero y suela ese desfase no es un ancho medido.
 
 Sin render. Esta lectura añade cuatro tramos candidatos; con C1 y D1 hay seis, todavía por debajo de diez. No cambia la 992, el máster ni el contador 19/100.
+
+## Comprobación de cuatro reservas · 19 dic., 06:00 Madrid
+
+[20 cortes, 400 muestras](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/reservas_pos1026.csv) · [Script de lectura](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_reservas_1026.py)
+
+- **B1, x1121–1127:** La caída original recorre y308 (−33,5 a −47,9) y la cresta de salida y316–317. En la 992, la subida dominante está en y313–315, y en x1127/y308 el original es 77 niveles más claro. Reconstruir caída y salida conjuntamente; no alargar el recorte x1096–1102 de la 1026.
+- **B2, x1207–1216:** En x1207 la 992 baja/sube en y308/309, cuando el original baja en y316 y recupera en y319. En x1216 ambos ya bajan en y320. La transición puede hacerse en el extremo con un empalme inferior fijo, sustituyendo la doble cresta, no oscureciendo toda la franja. Proteger x1183.
+- **A2, x1068–1080, reserva:** La diferencia alcanza 90–110 niveles muy por encima del último pliegue. En recorte, parte de esa banda se lee como material en el original pero como espacio claro en 992. No es un mero ajuste de tono: localizar el límite de la correa y el del cruce antes de cambiarlo.
+- **D2, y317–329, reserva:** En y323–326 la cresta exterior original continúa por x1297; la 992 la tiene en x1288/1286. En el recorte, un plano visible del talón falta o queda comprimido; no alargar la rampa anterior ni inferir ancho físico de estos máximos. Localizar el cierre hacia la suela sin tocar D4.
+
+Dos cambios nuevos delimitados (B1 y B2): ocho candidatos con evidencia, más dos reservas geométricas no listas. Sin render, máster y 992 intactos, 19/100.
