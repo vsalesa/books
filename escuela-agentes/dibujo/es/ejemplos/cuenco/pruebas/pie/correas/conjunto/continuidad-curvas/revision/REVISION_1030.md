@@ -25,3 +25,16 @@ Una sola ejecución con diez correcciones: 3156 píxeles, sin solapes ni cambios
 - **A5:** el parche tiene otra causa. En y369 el corte lateral aparece antes y es más fuerte (x1127,5, −26,49 frente a x1128,5, −12,03 en el original). Sin residuo se acentúa a −28,79. Revisar la continuidad tangencial y el anclaje de la cara de la suela, no aplicar el arreglo de A1.
 
 Son sustracciones de señal para localizar la causa, no dibujos ni pruebas nuevas. 992 retenida, máster intacto, archivado 23/100.
+
+## De dónde tomar grano sin arrastrar otro borde · 19 dic., 20:00 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/grano_pos1030.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_grano_pos1030.py)
+
+Seleccioné donantes pequeños dentro de cada cara de 992, lejos de la arista. A σ=0,8, el percentil 95 de la pendiente normal del residuo es **51,77** en el borde antiguo de A1 y **34,56** en A4; los donantes limpios tienen:
+
+- **A1:** cuero x1029–1037/y278–282 (3,02); piel x1033–1041/y311–315 (3,48).
+- **A4:** cuero x1101–1107/y337–346 (2,48); piel x1126–1130/y340–346 (3,17).
+
+Las franjas de piel más anchas tienen picos de 13,25 y 15,09: no son donantes limpios. Trasladar solo el residuo centrado, sin trasladar el brillo de la piel ni repetir el mismo mosaico. Mantener el tono reconstruido y usar el original para controlar la transición, no como donante. El test de aceptación une el máximo de pendiente con la lectura visual: no basta con que gane el borde nuevo si aún se ve el viejo.
+
+Sin dibujo ni prueba nueva. 992 retenida, máster intacto, archivado 23/100.

@@ -25,3 +25,16 @@ One execution with ten corrections: 3,156 pixels, no overlap or control changes.
 - **A5:** the patch has a different cause. At y369 its lateral edge starts earlier and is stronger (x1127.5, −26.49 vs x1128.5, −12.03 in the original). Removing the residual makes it stronger still, −28.79. Fix tangential continuity and the sole-face anchor rather than applying the A1 remedy.
 
 These are scalar diagnostics, not new drawings or trials. Retained 992, master unchanged, archive 23/100.
+
+## Grain sources that do not carry another edge · Dec 19, 20:00 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/grano_pos1030.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_grano_pos1030.py)
+
+I selected small material-interior donors from 992. At σ=0.8, the 95th percentile of the residual's normal gradient is **51.77** at A1's obsolete edge and **34.56** at A4. The clean donors measure:
+
+- **A1:** leather x1029–1037/y278–282 (3.02); skin x1033–1041/y311–315 (3.48).
+- **A4:** leather x1101–1107/y337–346 (2.48); skin x1126–1130/y340–346 (3.17).
+
+Broader skin bands reach 13.25 and 15.09 and are not clean donors. Transfer only centered residual, not the skin brightness or a repeatedly tiled raster. Preserve reconstructed tone and use the original to check the transition, not as a donor. Require both the quantitative edge gate and one visually readable edge.
+
+No new drawing or trial. Retained 992, master unchanged, archive 23/100.
