@@ -1,6 +1,6 @@
 # Tanda tras 1025 · 19 dic., 03:00 Madrid
 
-**Diez propuestas distintas, una ejecución desde 992, revisión por ID y de pie completo.** No se ha dibujado. Antes de ejecutar, confirmar los dos extremos de A4 a igual escala; si no se pueden enlazar sin pico lateral, esta lista baja a nueve y no se ejecuta. Mantener el [mapa numerado A1–D5](https://github.com/vsalesa/books/blob/7bb8b427c3da1fc7e4274afc64cc6980e0d8e868/escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/conjunto/imagenes/MAPA_CORRECCIONES_CURVATURA_986.jpg).
+**Diez cambios delimitados, una ejecución desde 992, revisión por ID y de pie completo.** No se ha dibujado. A4 queda limitada al empalme inferior: el superior no se ha podido identificar con fiabilidad. Mantener el [mapa numerado A1–D5](https://github.com/vsalesa/books/blob/7bb8b427c3da1fc7e4274afc64cc6980e0d8e868/escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/conjunto/imagenes/MAPA_CORRECCIONES_CURVATURA_986.jpg).
 
 [Medidas nuevas: 571 muestras](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/cierre_tanda_1025.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_cierre_tanda_1025.py) · [Cotejo y medidas anteriores](REVISION_1025.md)
 
@@ -9,7 +9,7 @@
 | A1 | Fuera: ya se rebajó la cresta antigua en 1025; sin otra hipótesis. |
 | A2 | Dentro (corrección): pliegue interior x1058–1064/y269–280. En x1058/y274, −40 niveles en el original; no repetir y282–286. |
 | A3 | Fuera: la 1025 recupera el par valle/subida; no repetir sin evaluar su continuidad. |
-| A4 | Dentro **condicional** (corrección): seguir el borde de entrada desde el cruce alto hasta el empalme inferior; la distancia decrece +13→+1 px. En y319 el par está en x1114/1100; y313 no es anclaje fiable. Enlazar sin parche horizontal; proteger B1 en y298–312. |
+| A4 | Dentro (corrección): suavizar el salto inferior en y348–354/x1112–1120 con salida de intensidad gradual. En y350–354 el borde ya coincide con diferencia de 0–1 px; no moverlo. Proteger tramo superior y B1. |
 | A5 | Fuera: dos crestas cerca de x1095–1107. |
 | B1 | Dentro (corrección): entrada proximal x1096–1102, y298–312; levantar cara sin desplazar el labio ni confundirlo con A4. |
 | B2 | Dentro (corrección): x1177–1183/y306–311; recuperar la sombra interior donde baja 37–48 niveles, sin alterar el borde de entrada y296–302. |
@@ -26,3 +26,9 @@
 | D5 | Fuera: proteger como control, no repetir aclarado. |
 
 Validar con recortes al mismo tamaño y superposición 50%; comprobar las uniones con el resto del arco, la pendiente longitudinal y las máscaras B1/A4, C1/C2 y D1/D5. Rojo indica píxeles cambiados, no mejora. Se mantienen 992 y máster; archivo 18/100.
+
+## Validación de A4 · 03:30 Madrid
+
+[Recorte a 5×, original y 992](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/recorte_A4_anclajes_1025.png) · [140 lecturas de cresta](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/anclajes_a4_1025.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/anclajes_a4_1025.py)
+
+En y313–317 el máximo de referencia cambia de rama alrededor de una oclusión; el recorte no permite afirmar un anclaje superior equivalente. El empalme inferior sí se distingue: y350/352/354 original x1116/1116/1115, 992 x1115/1115/1115. Los saltos son +46,6/+26,7/+20,6 frente a +78,6/+95,9/+78,1. No repetir el recorte y329–344 de la 1025 ni trasladar el contorno. Aplicar solo una redistribución normal y suave del contraste en y348–354, con peso máximo y350–352 y anclaje a cero en y347/y356. Validar que el pico en x1115 no se duplica y que la pendiente longitudinal no se invierte. Es un cambio distinto respaldado por la medición; la tanda vuelve a completar diez sin contar el tramo superior.
