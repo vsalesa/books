@@ -34,3 +34,14 @@ Add a check for continuity beyond the join, not only slope inside the target win
 - **D4 (corrección):** the support begins farther forward at x1234–1246. At x1242 the reference rises at y334.5 (+25.1) then falls at y343.5 (−21.3), whereas 992 concentrates the rise at y348.5. Rebuild a single section through the drop, not another strip below it. Do not repeat the x1254–1270 heel patch or extend into the background.
 
 Four measured corrections including A4 and C2. No new drawing. Retained 992, master unchanged, archive 24/100.
+
+## Four sections outside the 1031 footprints · Dec 19, 23:30 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/cuatro_tramos_pos1031.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_cuatro_tramos_pos1031.py)
+
+- **A3 (corrección):** at y320 the inner face falls at x1057.5 (−12.1), then rises at x1060.5 (+27.3); the retained rise is under +4. Restore the pair at y320–326 while protecting x≤1054 and the lower 1029 section.
+- **B1 (corrección):** continue the valley beyond x1116–1146. At x1151 the reference drops at y322.5 (−20.2) before rising at y330.5. Retained 992 misses the drop and rises too early at y328.5. Limit to x1149–1155, away from the B3 fold.
+- **C1 (corrección):** restore the softer step at x1172–1187. At x1178 the reference drops −22.4 at y218.5 and recovers +20.1 at y221.5; retained 992 barely drops (−5.1) and recovers too early and too strongly (+26.0 at y220.5). Protect x≤1170.
+- **D1 (corrección):** restore the **inner** halftone at y243–248. At y244 the reference drops at x1268.5 (−22.3), almost flat in 992. Protect x≥1273; outer rises do not identify a unique contour.
+
+Eight measured corrections including A4, C2, C4 and D4. No new drawing. Retained 992, master unchanged, archive 24/100.

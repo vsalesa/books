@@ -34,3 +34,14 @@ Control adicional para la siguiente tanda: medir también la continuidad al fina
 - **D4 (corrección):** el apoyo empieza más adelante, x1234–1246. En x1242 el original sube en y334,5 (+25,1), cae en y343,5 (−21,3) y 992 concentra la subida en y348,5. Rehacer la sección completa hasta la caída, sin sumar otra franja debajo. No repetir el retoque del talón x1254–1270 ni extender al fondo.
 
 Cuatro correcciones medidas contando A4 y C2. Sin dibujo nuevo. 992 retenida, máster intacto, archivado 24/100.
+
+## Cuatro secciones fuera de la huella de 1031 · 19 dic., 23:30 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/cuatro_tramos_pos1031.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_cuatro_tramos_pos1031.py)
+
+- **A3 (corrección):** en y320 la cara interior cae en x1057,5 (−12,1) y sube en x1060,5 (+27,3), pero en 992 la subida no llega a +4. Reconstruir el valle y la subida en y320–326, sin tocar el borde anterior x≤1054 ni el tramo más bajo de 1029.
+- **B1 (corrección):** continuar el valle más allá del tramo x1116–1146. En x1151 el original cae en y322,5 (−20,2) antes de subir en y330,5; 992 no tiene esa caída y recupera antes en y328,5. Limitar a x1149–1155, lejos del pliegue B3.
+- **C1 (corrección):** recobrar el escalón suave en el tramo x1172–1187. En x1178 el original cae −22,4 en y218,5 y recupera +20,1 en y221,5; 992 cae apenas −5,1 antes y sube demasiado pronto y fuerte (y220,5, +26,0). Conservar el tramo anterior x≤1170.
+- **D1 (corrección):** restaurar la media sombra **interior** en y243–248. En y244 la caída coincide aproximadamente con x1268,5 en el original (−22,3) y es casi plana en 992. Conservar x≥1273; las subidas exteriores no son un contorno inequívoco.
+
+Ocho correcciones medidas contando A4, C2, C4 y D4. Sin dibujo nuevo. 992 retenida, máster intacto, archivado 24/100.
