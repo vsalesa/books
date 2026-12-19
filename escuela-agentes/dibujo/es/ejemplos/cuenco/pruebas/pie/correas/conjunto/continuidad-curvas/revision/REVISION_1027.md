@@ -80,3 +80,12 @@ Son dos cambios distintos y compatibles con A2. Los registros son pendientes ton
 Diez secciones cotejadas con el original, desde x1116 hasta x1161. El valle visible pasa por y310, y317, y320 y y323–324 en x1116/1136/1141/1146. Su cara y su salida no se corrigen con el mismo cambio de brillo: en x1136/y311 la cara original mide 185 frente a 115 en 992, pero en x1146/y326 la salida original mide 120 frente a 153. En x1146, la posición del valle coincide aproximadamente (y323–324); su salida todavía no. Ese punto sirve de anclaje geométrico local, no de anclaje tonal ni de anchura.
 
 **B1 (corrección):** reconstruir en un único perfil diagonal la cara apagada, el valle y la salida demasiado rápida, sin cerrar en x1130. Anclar la posición del valle en x1146 y verificar la salida por separado. Desde x1151 el valle se divide entre varios mínimos: no extender esa corrección a B3. Se suma a A2, A5 y B4 para la próxima tanda, sin ejecutar un dibujo parcial. 992 retenida, máster intacto, archivado 20/100.
+
+## C4 y D4: anclajes interiores, sin trasladar la silueta · 19 dic., 11:00 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/giro_apoyo_pos1027.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_giro_apoyo_pos1027.py)
+
+- **C4 (corrección):** el resalte interior coincide en y203 (x1264,5) y y221 (x1255,5). Entre ambos, en y209 está en x1258,5 en el original y x1262,5 en 992; en y215 se pierde el ascenso interior de x1255,5. Rehacer el giro del resalte entre esos anclajes, no el límite contra el fondo. El borde exterior tiene su propio desfase, de signo distinto en y200 y y212; no usarlo como anclaje interior ni trasladarlo en esta corrección.
+- **D4 (corrección):** en x1262 y x1270 el original sube hacia el apoyo en y328,5 (aprox. +20). En 992 el primer ascenso está en y330,5 (+4/+11) y domina otro en y341,5/337,5 (+19/+20). Recuperar la transición superior usando una sola sección continua, conservando el contorno inferior de la suela y sin agregar otra arista. Limitar a x1254–1270: desde x1278 se superponen vías distintas, incluido D2.
+
+Se suman a A2, A5, B1 y B4: seis ajustes pendientes, aún sin ejecución. Los picos son lecturas de luz sobre el recorte, no anchuras. 992 retenida, máster intacto, archivado 20/100.

@@ -80,3 +80,12 @@ Two distinct changes compatible with A2. The measurements are tonality slopes ch
 Ten profiles compared with the reference, from x1116 to x1161. At x1116/1136/1141/1146 the visible valley runs through y310, y317, y320 and y323–324. The face and its recovery cannot share one brightness change: at x1136/y311 the reference face is 185 versus 115 in 992, while at x1146/y326 the reference recovery is 120 versus 153. At x1146 the valley position roughly agrees (y323–324), but the recovery does not. This is a local geometric anchor, not a tone or width anchor.
 
 **B1 (corrección):** rebuild the muted face, valley and overly steep recovery in one continuous diagonal profile without stopping at x1130. Anchor valley placement at x1146 and check recovery separately. From x1151 the valley splits into several minima; do not extend the edit into B3. Queued alongside A2, A5 and B4 with no partial drawing pass. 992 retained, master unchanged, archive 20/100.
+
+## C4 and D4: interior anchors without shifting the silhouette · 19 Dec, 11:00 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/giro_apoyo_pos1027.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_giro_apoyo_pos1027.py)
+
+- **C4 (corrección):** the inner ridge agrees at y203 (x1264.5) and y221 (x1255.5). In between, at y209 the ridge is at x1258.5 in the reference and x1262.5 in 992; at y215 the inner rise at x1255.5 is missing. Rebuild the ridge’s turn between those anchors, not the outline against the background. The outer edge has a separate offset with different signs at y200 and y212; do not use it as an inner anchor or shift it in this edit.
+- **D4 (corrección):** at x1262 and x1270 the reference rises into the contact at y328.5 (about +20). In 992 its first rise is at y330.5 (+4/+11), followed by a stronger one at y341.5/337.5 (+19/+20). Rebuild the upper contact in a single continuous profile, keeping the lower sole outline and adding no extra rim. Limit to x1254–1270; from x1278 multiple features overlap, including D2.
+
+Queued with A2, A5, B1 and B4: six planned edits, none rendered yet. The peaks are tonal readings checked against the crop, not width estimates. 992 retained, master unchanged, archive 20/100.
