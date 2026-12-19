@@ -55,3 +55,11 @@ Diagnostic only. 992 retained, master unchanged, archive 20/100.
 In the overlay, I separated B’s edge against the background from the diagonal lip of A in front of it. I measured 50 columns per image, averaging three adjacent profiles per column so individual pores would not drive the edge reading. At x1098/1101/1104/1107/1110/1113 the exposed edge of B is 2/2/1/2/2/3 px lower in 992. At x1131/1134/1137 it aligns. At x1128 the reference has two nearby drops (y275.5 and y277.5): do not interpret the strongest peak as an offset if it breaks the traced edge.
 
 For the next batch, anchor B on the right and measure A’s overlapping lip separately. This narrows the join, but does not justify moving all of B, changing its width, or extending an A2 correction before separating both materials. No new drawing: 992 retained, master unchanged, archive 20/100.
+
+## A2: diagonal lip measured separately from B’s edge · 19 Dec, 09:30 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/canto_a2_pos1027.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_canto_a2_pos1027.py)
+
+I followed nine sections of A’s lip, using three smoothing scales per section. At scale 0.9 and y295 the reference rises at x1100 (+11.66) and drops at x1103 (−16.61); 992 barely rises (+3.76) and does not reproduce the drop (−0.18). At y304 the pair is +27.56/−15.44 versus +0.57/−0.23. The positive peaks in those cropped windows follow the same lip, not B’s edge against the background. At y286 the second slope is positive in the reference; that segment does not support the same slope pair.
+
+**Pending A2 (corrección):** restore the continuous lip relief where both slopes are supported (y289–304), without dragging B, extending the edit into y286, or treating the peaks as width. Use the diagonal endpoints and check both faces meet before fixing the profile. This is different from the rejected edge shift. Queued for a combined batch, not drawn. 992 retained, master unchanged, archive 20/100.

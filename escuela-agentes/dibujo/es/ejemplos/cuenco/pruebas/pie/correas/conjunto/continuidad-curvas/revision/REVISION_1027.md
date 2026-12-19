@@ -55,3 +55,11 @@ Solo diagnóstico. 992 retenida, máster intacto, archivado 20/100.
 Al superponer las correas, separé el borde de B que da al fondo del canto diagonal de A que pasa por encima. Medí 50 columnas por imagen, promediando tres perfiles vecinos por columna para no confundir poros con el borde. En x1098/1101/1104/1107/1110/1113, el borde visible de B queda 2/2/1/2/2/3 px más abajo en 992. En x1131/1134/1137 coincide. En x1128 el original tiene dos descensos cercanos (y275,5 e y277,5): no tomar el pico más fuerte como desplazamiento si rompe el trazado.
 
 Para la próxima tanda, fijar el extremo derecho de B y medir por separado el canto superpuesto de A. Esta lectura acota el empalme, pero no justifica mover toda B, cambiar su anchura ni extender un retoque sobre A2 sin delimitar ambos materiales. Sin dibujo nuevo: 992 retenida, máster intacto, archivado 20/100.
+
+## A2: canto diagonal separado del borde de B · 19 dic., 09:30 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/canto_a2_pos1027.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_canto_a2_pos1027.py)
+
+Seguí nueve secciones del labio de A, con tres suavizados por sección. A escala 0,9, en y295 la referencia sube en x1100 (+11,66) y cae en x1103 (−16,61); 992 apenas sube (+3,76) y no recupera esa caída (−0,18). En y304 el par es +27,56/−15,44 frente a +0,57/−0,23. El máximo positivo en esas ventanas sigue el mismo canto, no el límite B/fondo. En y286 la segunda pendiente del original es positiva: ese tramo no admite copiar el mismo par de pendientes.
+
+**Pendiente A2 (corrección):** recuperar el relieve continuo del canto donde el par claro–oscuro se verifica (y289–304), sin arrastrar B, sin extender el ajuste por y286 y sin medir anchura con esos picos. Usar los extremos de la diagonal y comprobar la unión de ambas caras antes de fijar el perfil. Es un cambio distinto del desplazamiento de borde descartado. Se reserva para una tanda conjunta, no se ha dibujado. 992 retenida, máster intacto, archivado 20/100.
