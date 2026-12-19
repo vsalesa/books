@@ -29,3 +29,12 @@ No new render. [Measurements](../../../../../../../../../common/ejemplos/cuenco/
 - **A4:** At x1111, y329→330, the original rises +33.8 and 992 barely changes (+0.2); 1025 falls −38.8. Across y332–342, the local maximum of the new ramp remains at the same x as in 992. Lowering contrast on the old edge is not enough: locate the contour across the whole entry and check its tangential slope before testing another profile.
 
 These are luminance peaks and slopes, not physical width or quality scores. 992 retained. D4 remains on hold. Archive: 18/100.
+
+## Two continuous boundary traces · Dec 19, 02:00 Madrid
+
+[81 lines: header and 80 sections](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/arcos_1025.csv) · [Tracer](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/seguimiento_arcos_1025.py)
+
+- **C4:** Following the same outer ridge along the arc, reference−992 differences at y197/203/209/215/218/224/236 are −4/−1/+4/+9/+10/+6/+4 px. The error changes sign and does not close at the end of the 1025 patch. Do not patch or translate uniformly. Extend measurement below the window until a verified join, while protecting the inner ridge.
+- **A4:** At y323/329/335/343/350, reference−992 differences are +13/+12/+9/+6/+1 px. Error begins before the edited window. The outer reference ridge weakens at y335–338, where an unconstrained maximum can jump onto a different structure. Do not darken the existing edge again; check physical correspondence from the entry first.
+
+Corridor- and continuity-guided trace, not automatic segmentation or physical width. This uses 43 C4 sections and 37 A4 sections at 992 scale, with no render or score change. Next: verify anchors outside both windows and review the rest of the map before a batch of at least ten independent edits.
