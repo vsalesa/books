@@ -1,5 +1,9 @@
 # Correa A · Última versión de estudio
 
+**[19 dic., 01:00 Madrid · Diez perfiles 1025 · 23 cotejos desde la 1002 mostrada a las 19:45 (72 desde la lámina 953).](../conjunto/continuidad-curvas/revision/REVISION_1025.md)** A3 y D3 recuperan relieve local, pero C4 deforma el contorno y A4 deja una marca. No se adopta: 992 retenida, máster intacto.
+
+[![1025](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PERFILES_1025_RECORTES.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PERFILES_1025_RECORTES.jpg) · [Recortes](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PERFILES_1025_RECORTES.jpg)
+
 **[18 dic., 23:00 Madrid · Diez remates 1024 · 22 cotejos desde la 1002 mostrada a las 19:45 (71 desde la lámina 953).](../conjunto/continuidad-curvas/revision/REVISION_1024.md)** B3 y D5 mejoran en recorte, pero A1/A3 dejan marcas y B2 endurece la entrada. No se adopta: 992 retenida, máster intacto.
 
 [![1024](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/REMATES_1024_RECORTES.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/REMATES_1024_RECORTES.jpg)

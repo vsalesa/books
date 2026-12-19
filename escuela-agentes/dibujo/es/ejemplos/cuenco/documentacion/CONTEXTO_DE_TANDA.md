@@ -1,5 +1,7 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**[19 dic., 01:00 Madrid · Diez perfiles 1025 · 23 cotejos desde la 1002 mostrada a las 19:45 (72 desde la lámina 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1025.md)** A3 y D3 recuperan relieve local, pero C4 deforma el contorno y A4 deja una marca. No se adopta: 992 retenida, máster intacto.
+
 **[18 dic., 23:00 Madrid · Diez remates 1024 · 22 cotejos desde la 1002 mostrada a las 19:45 (71 desde la lámina 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1024.md)** B3 y D5 mejoran en recorte, pero A1/A3 dejan marcas y B2 endurece la entrada. No se adopta: 992 retenida, máster intacto.
 
 **[18 dic., 21:00 Madrid · Diez transiciones 1023 · 21 cotejos desde la 1002 mostrada a las 19:45 (70 desde la lámina 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1023.md)** C1 y D3 recuperan contraste local, pero D4 parece una mancha bajo el talón. No se adopta: 992 retenida, máster intacto.
