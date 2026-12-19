@@ -56,3 +56,5 @@ Two distinct edits to add to A3 and B3. No pixels changed. 992 retained, master 
 - **C1 (corrección):** fix the entry beneath the ankle strap at x1133–1141, before the x1144–1164 segment of 1027. At x1137 the reference drops at y201.5 (−27.32) and rises at y204.5 (+26.49). 992 has a premature rise at y198.5 (+26.76) and only +7.25 at y203.5. Replace the premature ridge with the shadow and recovery without changing the upper crossing or repeating the earlier edit.
 
 Eight supported edits so far, counting new approaches to A1 and D4 rather than repeating 1028. Not rendered: 992 retained, master untouched, archive 21/100.
+
+[Combined A1–D5 plan: ten measured corrections, not rendered yet](TANDA_TRAS_1028.md).

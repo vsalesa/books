@@ -56,3 +56,5 @@ Son dos ajustes distintos que se suman a A3 y B3. No se modificó ningún píxel
 - **C1 (corrección):** corregir la entrada bajo la correa de tobillo en x1133–1141, antes del tramo x1144–1164 de 1027. En x1137 el original baja en y201,5 (−27,32) y sale en y204,5 (+26,49). 992 tiene un ascenso previo en y198,5 (+26,76) y solo +7,25 en y203,5. Sustituir ese resalte prematuro por la sombra y su salida, sin tocar el cruce alto ni repetir el ajuste anterior.
 
 Ocho cambios justificados hasta ahora, contando las nuevas soluciones de A1 y D4 sin repetir 1028. Sin dibujo nuevo: 992 retenida, máster intacto, archivado 21/100.
+
+[Plan conjunto A1–D5: diez correcciones medidas, aún sin ejecución](TANDA_TRAS_1028.md).
