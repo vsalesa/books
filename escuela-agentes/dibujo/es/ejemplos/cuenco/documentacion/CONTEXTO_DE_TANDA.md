@@ -1,5 +1,7 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**[19 dic., 22:00 Madrid · Diez uniones 1031 · 29 cotejos desde la 1002 mostrada a las 19:45 (78 desde la lámina 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1031.md)** A1 pierde gran parte del segundo borde y A5 ya no deja una mancha aislada. A4 forma un saliente romo y C2 aún parece pegada. No se adopta: 992 retenida, máster intacto.
+
 **[19 dic., 19:00 Madrid · Diez planos 1030 · 28 cotejos desde la 1002 mostrada a las 19:45 (77 desde la lámina 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1030.md)** A4 mejora en el recorte, pero A1 conserva dos bordes y A5 deja una mancha en el apoyo. No se adopta: 992 retenida, máster intacto.
 
 **[19 dic., 15:00 Madrid · Diez curvas 1029 · 27 cotejos desde la 1002 mostrada a las 19:45 (76 desde la lámina 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1029.md)** D4 pierde parte del doble borde y A3 gana continuidad; A1 deja una segunda curva encima del borde anterior y A4 conserva el corte. No se adopta: 992 retenida, máster intacto.
