@@ -71,3 +71,12 @@ Four measured edits including A1 and A4. Not rerendered: 992 retained, master un
 - **C4 (corrección):** restore the small inner fold at the exit of the turn, separate from the previous y203–221 edit. At y230 and y233 the reference falls at x1260.5 by −26.50 and −21.16 (σ=1 px); the strongest drops in the same window are weaker and displaced in 992. At y230 recover the rise at x1263.5 (+20.06 in the reference), without extending that highlight to y233 or moving the outer edge (x≥1267).
 
 Six bounded changes for the next execution: A1, A2, A4, B4, C4 and D2. No new trial. Retained 992, master unchanged, archive 22/100.
+
+## A5 and C2: sole contact and exit toward the knot · Dec 19, 18:00 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/remates_pos1029.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_remates_pos1029.py)
+
+- **A5 (corrección):** reconstruct the sole face just beyond the previously studied contact, x1130–1142, without revisiting x1117–1123. At x1133 the reference rises at y370.5 (+12.81) and falls at y382.5 (−23.80); 992 falls where it should rise and cuts off earlier (y377.5, −14.24). The rise is also missing at x1136 across three smoothing scales. Keep the contact anchored rather than thickening the full sole.
+- **C2 (corrección):** recover the leather face's lower edge before the knot, x1218–1227, without revisiting x1191–1210. At x1218/y235.5 the reference falls −19.38 while 992 rises; at x1227/y236.5 position agrees but contrast does not (−14.49 vs −5.42). Blend from positional to contrast correction and protect the knot from x1230 onward.
+
+Eight measured changes: A1, A2, A4, A5, B4, C2, C4 and D2. No new drawing. Retained 992, master unchanged, archive 22/100.

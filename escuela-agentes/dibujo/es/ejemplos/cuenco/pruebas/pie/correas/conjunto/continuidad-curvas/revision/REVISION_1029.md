@@ -71,3 +71,12 @@ Cuatro correcciones medidas contando A1 y A4. No se repitió el dibujo: 992 rete
 - **C4 (corrección):** recuperar el pliegue interior al salir del giro, separado del retoque previo y203–221. En y230 y y233 la referencia cae en x1260,5 con −26,50 y −21,16 (σ=1 px); en 992 la caída principal de esa ventana es débil y desplazada. En y230 debe reaparecer la subida en x1263,5 (+20,06 en la referencia), sin extender el perfil de luz a y233 ni mover el borde exterior (x≥1267).
 
 Seis cambios acotados para la siguiente ejecución: A1, A2, A4, B4, C4 y D2. Sin prueba nueva. 992 retenida, máster intacto, archivado 22/100.
+
+## A5 y C2: contacto con la suela y salida hacia el nudo · 19 dic., 18:00 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/remates_pos1029.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_remates_pos1029.py)
+
+- **A5 (corrección):** reconstruir la cara de la suela inmediatamente después del apoyo ya estudiado, x1130–1142, sin volver a x1117–1123. En x1133 la referencia sube en y370,5 (+12,81) y cae en y382,5 (−23,80); 992 aún cae donde debería subir y corta antes (y377,5, −14,24). El ascenso también falta en x1136 en las tres escalas. Mantener el contacto anclado, no engrosar toda la suela.
+- **C2 (corrección):** recuperar el borde inferior de la cara de cuero antes del nudo, x1218–1227, sin repetir el tramo x1191–1210. En x1218/y235,5 la referencia cae −19,38 mientras 992 sube; en x1227/y236,5 coinciden las posiciones, no el contraste (−14,49 frente a −5,42). Modular de desplazamiento a contraste y proteger el nudo desde x1230.
+
+Ocho cambios medidos: A1, A2, A4, A5, B4, C2, C4 y D2. Sin dibujo nuevo. 992 retenida, máster intacto, archivado 22/100.
