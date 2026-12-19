@@ -31,3 +31,14 @@ I measured the target and old-edge slope corridors separately at seven stations 
 - **A4, y342:** 1029 reaches +11.38 at x1120.5, near the reference x1119.5, but the x1113.5 rise still dominates (+24.19). The reference gives +32.06 in the target corridor and +0.25 in the old one.
 
 For the next method, require that the target wins at most stations across all three scales, the double edge disappears in the full-foot view, and the outer joins remain intact. Measure both slopes, not just the rise that improved. This rules out simply repeating the 1029 transfer: the material boundary must be rebuilt as one transition. No new drawing; 992 retained, master untouched, archive 22/100.
+
+## A1/A4: how much support an edge move needs · 19 Dec, 16:00 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/soporte_geometrico_pos1029.csv)
+
+Calculated local warp support from 14 measured positions without repainting. For a maximum normal displacement d tapered to zero on each side with a cubic smoothstep, the maximum slope change is 1.5·|d|/r, where r is the distance to the fixed anchor. To keep the slope between 0.5 and 1.5 for this proposed approach, r must be at least 3·|d|. This is a bound for one method, not a rubric tolerance.
+
+- **A1:** at x1028, d = +6 px in the inverse map; that condition requires y279.5 to y315.5. The previous y283.5–308.5 support does not contain those anchors.
+- **A4:** at y339, d = −8 px; the corridor would span x1095.5 to x1143.5. A whole-strip warp there would move the foot as well as the edge, which is not the goal.
+
+Do not simply widen the mask: use two separate material faces, preserve the skin outside the boundary, and compose one edge along the measured path. A full-area warp is only justified where both anchors belong to the same material. Compare the result against the two published gradient windows before adoption. No drawing or new trials: 992 retained, master untouched, archive 22/100.

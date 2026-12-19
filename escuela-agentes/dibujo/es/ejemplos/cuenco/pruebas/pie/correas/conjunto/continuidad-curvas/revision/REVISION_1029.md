@@ -31,3 +31,14 @@ Medí por separado la pendiente del corredor objetivo y la del borde antiguo: si
 - **A4, y342:** 1029 alcanza +11,38 a x1120,5, cerca del original en x1119,5, pero el ascenso de x1113,5 aún domina (+24,19). El original da +32,06 en la ventana objetivo y +0,25 en la antigua.
 
 Para evaluar el próximo método, exigir que gane el corredor objetivo en la mayoría de las estaciones a las tres escalas, que desaparezca el borde doble en el pie completo y que las uniones exteriores queden intactas. Medir ambas pendientes, no solo el ascenso que mejora. Esto descarta repetir la transferencia de 1029: antes hay que reconstruir la frontera entre materiales como única transición. Sin dibujo nuevo; 992 retenida, máster intacto, archivado 22/100.
+
+## A1/A4: cuánto soporte requiere mover un borde · 19 dic., 16:00 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/soporte_geometrico_pos1029.csv)
+
+Calculé el soporte de una deformación local, a partir de las 14 posiciones medidas, sin volver a pintar. Para un desplazamiento normal máximo d que cae a cero con una transición cúbica suave a cada lado, el peor cambio de pendiente es 1,5·|d|/r, donde r es la distancia al anclaje fijo. Si exigimos pendiente entre 0,5 y 1,5 para esta prueba, r debe ser al menos 3·|d|. Es un límite del método propuesto, no una tolerancia de la rúbrica.
+
+- **A1:** en x1028, d = +6 px en el mapa inverso; con esa condición el corredor va de y279,5 a y315,5. El soporte anterior de y283,5–308,5 no contiene esos anclajes.
+- **A4:** en y339, d = −8 px; el corredor tendría que ir de x1095,5 a x1143,5. Una deformación global dentro de esa franja del recorte arrastraría el pie además del borde, justo lo que hay que evitar.
+
+Descarto ampliar la máscara a ciegas: usar dos planos separados, conservar la piel fuera de la frontera y componer un solo borde en la trayectoria medida. La deformación completa solo sería defendible donde ambos anclajes pertenecen al mismo material. Contrastar el resultado contra las dos ventanas de pendiente publicadas antes de adoptarlo. Sin dibujo ni pruebas nuevas: 992 retenida, máster intacto, archivado 22/100.
