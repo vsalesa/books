@@ -80,3 +80,9 @@ Six bounded changes for the next execution: A1, A2, A4, B4, C4 and D2. No new tr
 - **C2 (corrección):** recover the leather face's lower edge before the knot, x1218–1227, without revisiting x1191–1210. At x1218/y235.5 the reference falls −19.38 while 992 rises; at x1227/y236.5 position agrees but contrast does not (−14.49 vs −5.42). Blend from positional to contrast correction and protect the knot from x1230 onward.
 
 Eight measured changes: A1, A2, A4, A5, B4, C2, C4 and D2. No new drawing. Retained 992, master unchanged, archive 22/100.
+
+## B3 and D5: ten measured corrections, no new drawing · 19 Dec, 18:30 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/contacto_b3_d5_pos1029.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_contacto_b3_d5.py) · [Trial 1030 plan](PLAN_1030.md)
+
+B3: the contact rise is late and weak, and the following drop barely reads. D5: the upper veil darkens skin and flattens its exit, separate from the real shadow.

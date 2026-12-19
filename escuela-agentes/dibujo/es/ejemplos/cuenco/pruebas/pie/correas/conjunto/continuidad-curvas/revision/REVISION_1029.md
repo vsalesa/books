@@ -80,3 +80,9 @@ Seis cambios acotados para la siguiente ejecución: A1, A2, A4, B4, C4 y D2. Sin
 - **C2 (corrección):** recuperar el borde inferior de la cara de cuero antes del nudo, x1218–1227, sin repetir el tramo x1191–1210. En x1218/y235,5 la referencia cae −19,38 mientras 992 sube; en x1227/y236,5 coinciden las posiciones, no el contraste (−14,49 frente a −5,42). Modular de desplazamiento a contraste y proteger el nudo desde x1230.
 
 Ocho cambios medidos: A1, A2, A4, A5, B4, C2, C4 y D2. Sin dibujo nuevo. 992 retenida, máster intacto, archivado 22/100.
+
+## B3 y D5: diez correcciones medidas, sin volver a pintar · 19 Dec, 18:30 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/contacto_b3_d5_pos1029.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_contacto_b3_d5.py) · [Plan de la tanda 1030](PLAN_1030.md)
+
+B3: la cresta del contacto está retrasada y débil, y la caída posterior no se lee. D5: el velo superior oscurece la piel y aplana su salida; no es la sombra real.
