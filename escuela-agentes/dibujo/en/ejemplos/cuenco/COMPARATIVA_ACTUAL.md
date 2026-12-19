@@ -2,6 +2,10 @@
 
 [Historical archive of bowl trials](ARCHIVO_PRUEBAS.md#initial-archive--through-trial-907) · The current comparison stays here.
 
+**[Dec 19, 19:00 Madrid · Ten plane edits 1030 · 28 comparisons since 1002 was shown at 19:45 (77 since plate 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1030.md)** A4 improves in the crop, but A1 retains a double edge and A5 gets an isolated dark patch. Not adopted: retained 992, master unchanged.
+
+[![1030](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1030_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1030_PIE.jpg) · [Recortes / Crops](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PLANOS_1030_RECORTES.jpg)
+
 **[Dec 19, 15:00 Madrid · Ten curve edits 1029 · 27 comparisons since 1002 was shown at 19:45 (76 since plate 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1029.md)** D4 loses part of the double edge and A3 reads more continuously. A1 leaves a second curve above the old edge and A4 still reads as cut off. Not adopted: 992 retained, master untouched.
 
 [![1029](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CURVAS_1029_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CURVAS_1029_PIE.jpg) · [Recortes / Crops](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CURVAS_1029_RECORTES.jpg)
