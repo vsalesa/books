@@ -50,3 +50,5 @@ Corridor- and continuity-guided trace, not automatic segmentation or physical wi
 - **A5 and C3:** Held without an edit recipe. Two ridges still cross around A5 x1095–1107. C3 changes sign at y219 versus y207–216; check for the fold return before extending a shadow.
 
 No render. These observations do not measure width or change 992, the master or the archive count (18/100). Do not execute without ten compatible evidence-backed corrections.
+
+[Plan tras 1025 / Plan after 1025](TANDA_TRAS_1025.md)

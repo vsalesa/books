@@ -50,3 +50,5 @@ Trazado guiado por corredores y continuidad, no segmentación automática ni anc
 - **A5 y C3:** Reservas sin receta. En A5 aún se cruzan dos crestas cerca de x1095–1107. En C3 y219 cambia de signo respecto al tramo y207–216: comprobar si ya pertenece al retorno del pliegue antes de extender una sombra.
 
 Sin render. Estas observaciones no prueban ancho ni alteran la 992, el máster o el archivo (18/100). No ejecutar sin 10 correcciones compatibles y con evidencia.
+
+[Plan tras 1025 / Plan after 1025](TANDA_TRAS_1025.md)
