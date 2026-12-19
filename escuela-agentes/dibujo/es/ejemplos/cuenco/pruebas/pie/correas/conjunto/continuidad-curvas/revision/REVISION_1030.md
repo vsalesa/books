@@ -38,3 +38,11 @@ Seleccioné donantes pequeños dentro de cada cara de 992, lejos de la arista. A
 Las franjas de piel más anchas tienen picos de 13,25 y 15,09: no son donantes limpios. Trasladar solo el residuo centrado, sin trasladar el brillo de la piel ni repetir el mismo mosaico. Mantener el tono reconstruido y usar el original para controlar la transición, no como donante. El test de aceptación une el máximo de pendiente con la lectura visual: no basta con que gane el borde nuevo si aún se ve el viejo.
 
 Sin dibujo ni prueba nueva. 992 retenida, máster intacto, archivado 23/100.
+
+## A5: el contacto cambia de dirección; el parche no · 19 dic., 20:30 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/costura_a5_pos1030.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_costura_a5_pos1030.py)
+
+La caída más fuerte en la ventana x1124–1135 migra **x1132,5 → x1134,5 → x1131,5 → x1127,5** en y364/366/368/370 (σ=1). La 1030 deja todas en x1127,5–1128,5 y en y366–370 duplica aproximadamente la profundidad de la pendiente (−21 frente a −10/−12). En y372 el original ya recupera luz en x1131,5 (+13,68); la 1030 solo sube +1,80 ahí cerca.
+
+**A5 (corrección):** reconstruir una transición que se desplace con el apoyo, no retocar la misma franja rectangular. Limitar la caída al rango del original en cada fila y comprobar que la subida en y372 es la transición dominante. Mantener el tramo x1117–1123 como control de empalme. Sin dibujo ni prueba nueva: 992 retenida, máster intacto, archivado 23/100.

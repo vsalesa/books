@@ -38,3 +38,11 @@ I selected small material-interior donors from 992. At σ=0.8, the 95th percenti
 Broader skin bands reach 13.25 and 15.09 and are not clean donors. Transfer only centered residual, not the skin brightness or a repeatedly tiled raster. Preserve reconstructed tone and use the original to check the transition, not as a donor. Require both the quantitative edge gate and one visually readable edge.
 
 No new drawing or trial. Retained 992, master unchanged, archive 23/100.
+
+## A5: the contact changes direction, the patch does not · Dec 19, 20:30 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/costura_a5_pos1030.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_costura_a5_pos1030.py)
+
+The strongest drop in x1124–1135 moves **x1132.5 → x1134.5 → x1131.5 → x1127.5** at y364/366/368/370 (σ=1). In 1030 it stays at x1127.5–1128.5 and is roughly twice as steep at y366–370 (−21 vs −10 to −12). At y372 the original already rises at x1131.5 (+13.68); the trial rises only +1.80 nearby.
+
+**A5 (corrección):** reconstruct a transition that follows the contact rather than retouching the same rectangular strip. Bound the drop at each row to the reference range and verify the y372 rise becomes dominant. Keep x1117–1123 as a seam control. No new drawing or trial: retained 992, master unchanged, archive 23/100.
