@@ -25,3 +25,12 @@ One execution: 2,168 pixels, ten non-overlapping footprints, controls unchanged.
 - **C2 (corrección):** the exit toward the knot fails along the strap. At y237 the largest rise occurs at x1225.5 (+10.89) instead of x1230.5 (+30.30 in the reference). At y243 an early drop appears at x1227.5 (−17.68 vs a minimum of −2.85 in the same window). Suppress that early drop and steer the face toward contact without painting over the knot.
 
 Add a check for continuity beyond the join, not only slope inside the target window. No new drawing. Retained 992, master unchanged, archive 24/100.
+
+## Two new anchors outside the 1031 edits · Dec 19, 23:00 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/anclajes_c4_d4_pos1031.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_anclajes_c4_d4_pos1031.py)
+
+- **C4 (corrección):** the inner drop at the upper entry to the turn, y189–198, needs to move right. At y192 the drop is at x1263.5 (−37.2), not x1261.5 (−24.4); y195 still differs by 2 px. Rebuild the inner fold and taper to the y201 anchor without moving the outside edge. This is separate from the lower y235–237 fold.
+- **D4 (corrección):** the support begins farther forward at x1234–1246. At x1242 the reference rises at y334.5 (+25.1) then falls at y343.5 (−21.3), whereas 992 concentrates the rise at y348.5. Rebuild a single section through the drop, not another strip below it. Do not repeat the x1254–1270 heel patch or extend into the background.
+
+Four measured corrections including A4 and C2. No new drawing. Retained 992, master unchanged, archive 24/100.

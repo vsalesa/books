@@ -25,3 +25,12 @@ Una sola ejecución: 2168 píxeles, diez huellas sin solape, controles intactos.
 - **C2 (corrección):** la salida hacia el nudo falla en sentido longitudinal. En y237 el máximo sube en x1225,5 (+10,89) en vez de x1230,5 (+30,30 en el original). En y243 aparece una caída previa en x1227,5 (−17,68 frente a un mínimo de −2,85 en esa ventana). Suprimir esa caída prematura y orientar la cara hacia el contacto sin repintar el nudo.
 
 Control adicional para la siguiente tanda: medir también la continuidad al final de cada unión, no solo el borde dentro de su ventana. Sin dibujo nuevo. 992 retenida, máster intacto, archivado 24/100.
+
+## Dos anclajes nuevos fuera de los retoques de 1031 · 19 dic., 23:00 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/anclajes_c4_d4_pos1031.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/medir_anclajes_c4_d4_pos1031.py)
+
+- **C4 (corrección):** en la entrada alta del giro, y189–198, la caída interior debe ir más a la derecha. En y192 cae en x1263,5 (−37,2), no x1261,5 (−24,4); en y195 la separación sigue siendo 2 px. Rehacer el pliegue interior y volver al anclaje en y201, sin mover el borde exterior. Es un tramo distinto del pliegue inferior y235–237.
+- **D4 (corrección):** el apoyo empieza más adelante, x1234–1246. En x1242 el original sube en y334,5 (+25,1), cae en y343,5 (−21,3) y 992 concentra la subida en y348,5. Rehacer la sección completa hasta la caída, sin sumar otra franja debajo. No repetir el retoque del talón x1254–1270 ni extender al fondo.
+
+Cuatro correcciones medidas contando A4 y C2. Sin dibujo nuevo. 992 retenida, máster intacto, archivado 24/100.
