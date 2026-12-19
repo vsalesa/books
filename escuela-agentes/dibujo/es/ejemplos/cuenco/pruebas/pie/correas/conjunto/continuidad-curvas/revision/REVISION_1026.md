@@ -38,3 +38,15 @@ Se mantienen la 992, el máster y el contador 19/100.
 - **D1:** Medir el valle respecto a la cara, no sus niveles por separado. En cinco filas el original baja de la cara al valle (−8,7 a −37,6), pero 992 y 1026 suben en las cinco (+39,6 a +97,2 y +26,6 a +57,2). La mediana del error del valle baja de 116,5 a 72,5 y la de la salida de 33,3 a 28,3, pero el relieve sigue invertido. No aceptar otra franja que solo baje el error medio: comprobar la caída relativa y la salida positiva en los cinco cortes, sin halo en vista completa.
 
 Control específico de este estudio, no puntuación ni ajuste de rúbrica. No se ha modificado la imagen.
+
+## Transiciones candidatas tras 1026 · 19 dic., 05:30 Madrid
+
+[30 cortes, 740 muestras](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/transiciones_1026.csv) · [Script de lectura](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_transiciones_1026.py)
+
+- **A1, salida x1044–1048:** En x1048 las subidas y302 (original, +30,2) y y303 (992, +48,2) están próximas. El problema no es desplazar toda la forma: en y305 la 992 queda 82 niveles por encima y se pierde la caída que precede a la subida. Corregir el par en el tramo nuevo, conservar el borde de entrada y no repetir x1031–1035.
+- **A3, retorno bajo y367–373:** En y367 la 992 aún sube donde el original cae (x1073→1074, +13 frente a −17,9); en y370, x1078 sigue 55 niveles demasiado claro. La sombra cambia de posición: seguir el retorno hacia x1075–1078, no bajar uniformemente toda la cara ni repetir y329–333.
+- **C3, giro central y221–224:** En y222, la subida a x1240 queda a una posición de la existente; el contraste original es +42,5 frente a +27,6. Tratar solo esa pequeña arista. En y225 cambia el máximo dominante y hay que dejar el retorno inferior intacto hasta confirmar que es la misma cresta.
+- **D3, hombro inferior y331–336:** En y333/x1267 el original está 53 niveles por encima y cae en x1268→1269 (−32,5). Se puede comprobar un resalte seguido de caída dentro del plano, separado de los ajustes y303–309 y y318–324. No llegar a y339: cambia la transición hacia la suela.
+- **A5 y B4:** Reservas, no correcciones aprobadas. En A5 cambia qué pico domina de x1107 a x1119. En B4 distal la subida superior en x1218–1224 está 10–12 px antes que la subida dominante del estudio; sin separar cuero y suela ese desfase no es un ancho medido.
+
+Sin render. Esta lectura añade cuatro tramos candidatos; con C1 y D1 hay seis, todavía por debajo de diez. No cambia la 992, el máster ni el contador 19/100.

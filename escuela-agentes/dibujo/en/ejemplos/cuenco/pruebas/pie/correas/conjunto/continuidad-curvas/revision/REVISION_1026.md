@@ -38,3 +38,15 @@ No new render. [288 samples across 18 cuts](../../../../../../../../../common/ej
 - **D1:** Measure the dip relative to the face, rather than evaluating each level separately. In all five rows the original falls from face to dip (−8.7 to −37.6), while 992 and 1026 rise in all five (+39.6 to +97.2 and +26.6 to +57.2). Median dip error falls from 116.5 to 72.5 and median exit error from 33.3 to 28.3, but the relief is still inverted. Do not accept another band that merely lowers the average error; check for a relative dip and rising exit in all five cuts, with no halo at full-view scale.
 
 Case-specific check, not a score or rubric change. Image unchanged.
+
+## Candidate transitions after 1026 · Dec 19, 05:30 Madrid
+
+[30 cuts, 740 samples](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/transiciones_1026.csv) · [Read-only script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_transiciones_1026.py)
+
+- **A1, x1044–1048 exit:** At x1048, the rises at y302 (reference, +30.2) and y303 (992, +48.2) are nearby. The entire shape need not move: at y305 the study is 82 levels too light and lacks the dip before the rise. Restore the pair in the new stretch, protect the entry and do not repeat x1031–1035.
+- **A3, lower return y367–373:** At y367 the study is still rising where the reference falls (x1073→1074, +13 vs −17.9); at y370, x1078 is 55 levels too light. Follow the moving return toward x1075–1078, rather than uniformly darkening the face or repeating y329–333.
+- **C3, central turn y221–224:** At y222 the rise to x1240 is one pixel from the current position; reference +42.5 vs +27.6. Limit the edit to that small ridge. At y225 the dominant peak switches, so protect the lower return unless confirmed as the same ridge.
+- **D3, lower shoulder y331–336:** At y333/x1267 the reference is 53 levels brighter and falls at x1268→1269 (−32.5). Verify a rise followed by a dip within the face, separate from y303–309 and y318–324. Do not extend to y339, where the sole transition changes.
+- **A5 and B4:** Held. In A5 the dominant peak changes across x1107–1119. In distal B4 the upper rise at x1218–1224 is 10–12 px ahead of the study's dominant rise; without separating leather from sole this is not a measured width.
+
+No render. Four new stretches plus C1 and D1 make six candidates, still below ten. 992, master and archive count (19/100) unchanged.
