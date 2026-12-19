@@ -20,3 +20,12 @@ One execution from 992, ten edits and 1,284 changed pixels. Probes: 26 closer, o
 - **D3 (corrección):** Upper bend reads better; lower bend untouched.
 
 At A4 y350, x1115→1116 falls from +78.6 to +37.6 vs +4.9 at that exact point in the original; the nearby original maximum is +46.6 one pixel later. A lower slope does not imply matching geometry. C1 needs a continuous strap face rather than a local channel; at D1 separate the edge from exterior shade before editing. C4 and D4 remain on hold.
+
+## Continuity comparison · Dec 19, 04:30 Madrid
+
+No new render. [288 samples across 18 cuts](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/halos_1026.csv) · [Read-only script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_halos_1026.py)
+
+- **C1:** Improved normal probes do not carry over along the face. At y208 and x1144→1145, the reference/992/1026 slope is −13.8/−7.7/−42.7; at the exit x1157→1158 it is −9.4/+4.0/−33.0. At y214 that exit rises from +4.7 to +28.7 vs −0.8 in the reference. These are tangential cuts, not width. Follow the continuous leather face between the two ends and verify tangential steps before another painted profile.
+- **D1:** At y262 the rising ridge in 992 is at x1286. 1026 darkens x1287 by 48 levels and still darkens by 8 six pixels outside that ridge. The reference does call for a dip at x1287, but it comes **after** a lighter face at x1282–1283 and rises sharply at x1288→1289 (+28.1; 1026 only +7.4). Darkening the entire band improves isolated levels but flattens the exit. Rebuild face, dip and exit in one cross-section; do not treat all points outside the 992 ridge as physical background.
+
+992, master and archive count (19/100) unchanged.
