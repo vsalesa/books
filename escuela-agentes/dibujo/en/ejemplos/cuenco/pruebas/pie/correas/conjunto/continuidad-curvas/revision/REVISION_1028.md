@@ -20,3 +20,12 @@ Ten edits applied together from 992 using smoothed tone profiles, without copyin
 - **D5 (corrección):** Smear median 190.91→194.63 (reference 205.28), shadow protected.
 
 Do not rerun this same transfer. For A1, distinguish the real gap under the strap from light on the foot and measure its curve first. D4 at y328/x1262 is almost unchanged (138.2→138.3, reference 125.5): test the start of contact, not just the middle of the edit.
+
+## Why A1 and D4 still fail · 19 Dec, 12:30 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/uniones_pos1028.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/control_uniones_pos1028.py)
+
+- **A1:** Across all seven x1016–1034 sections (smoothing 0.9), 1028 does not shift the bright recovery: it remains 2 to 6 px below the reference. At x1028 its slope drops from +45.14 to +36.94, but it stays at y303.5 versus y297.5. The earlier drop appears at y290.5, at −6.04 versus −30.93. The next profile should anchor both sides of the gap rather than dimming the existing edge.
+- **D4:** At x1262 the first rise grows from +3.93 to +8.20, but remains at y330.5 (reference: y328.5/+20.44). The late rise at y341.5 even grows (+19.07→+20.32). Measure both peaks in the same section and require that the late rise no longer dominates; do not merely increase general contrast or shift the lower sole.
+
+216 readings at three smoothing scales. Positions are local gradient extrema within windows, not confirmed physical edges. No rerender or scoring change: 992 retained, master untouched, archive 21/100.

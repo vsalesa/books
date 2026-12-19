@@ -20,3 +20,12 @@ Diez correcciones aplicadas juntas desde 992, con perfiles tonales suavizados y 
 - **D5 (corrección):** Mediana del borrón 190,91→194,63 (original 205,28), sombra protegida.
 
 No repetir esta misma transferencia. Para A1, distinguir el hueco real bajo la correa de la luz del pie y medir su curva antes de ajustar. En D4, y328/x1262 quedó prácticamente igual (138,2→138,3; referencia 125,5): fortalecer las pruebas sobre la entrada al apoyo, no solo el centro de la intervención.
+
+## Por qué siguen fallando A1 y D4 · 19 dic., 12:30 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/uniones_pos1028.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/control_uniones_pos1028.py)
+
+- **A1:** En las siete secciones de x1016–1034 (suavizado 0,9), 1028 no desplaza en ninguna la salida luminosa: sigue de 2 a 6 px más abajo que en el original. En x1028 baja su pendiente de +45,14 a +36,94, pero queda en y303,5 frente a y297,5. La caída anterior sí aparece a y290,5, con −6,04 frente a −30,93. El próximo perfil debe apoyar la curva en ambos límites del hueco, no solo apagar el borde que ya estaba.
+- **D4:** En x1262 el primer ascenso sube de +3,93 a +8,20, pero no se mueve de y330,5 (el original: y328,5/+20,44); el ascenso tardío y341,5 incluso se refuerza (+19,07→+20,32). Medir ambas pendientes en la misma sección y exigir que no sobreviva el predominio tardío; no aumentar solo el contraste general ni mover la suela baja.
+
+216 lecturas en tres suavizados. Las posiciones son máximos de pendiente en ventanas, no bordes físicos confirmados. Sin repetir el dibujo ni cambiar la puntuación: 992 retenida, máster intacto, archivado 21/100.
