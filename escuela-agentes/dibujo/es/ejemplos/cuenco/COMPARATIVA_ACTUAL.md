@@ -2,6 +2,10 @@
 
 [Archivo histórico de las pruebas del cuenco](ARCHIVO_PRUEBAS.md#archivo-inicial--hasta-la-prueba-907) · La comparación actual permanece aquí.
 
+**[19 dic., 04:00 Madrid · Diez empalmes 1026 · 24 cotejos desde la 1002 mostrada a las 19:45 (73 desde la lámina 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1026.md)** A4 y D3 mejoran localmente, pero C1 pierde continuidad y D1 deja un halo. No se adopta: 992 retenida, máster intacto.
+
+[![1026](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/EMPALMES_1026_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/EMPALMES_1026_PIE.jpg) · [Recortes](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/EMPALMES_1026_RECORTES.jpg)
+
 **[19 dic., 01:00 Madrid · Diez perfiles 1025 · 23 cotejos desde la 1002 mostrada a las 19:45 (72 desde la lámina 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1025.md)** A3 y D3 recuperan relieve local, pero C4 deforma el contorno y A4 deja una marca. No se adopta: 992 retenida, máster intacto.
 
 [![1025](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PERFILES_1025_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PERFILES_1025_PIE.jpg) · [Recortes](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/PERFILES_1025_RECORTES.jpg)

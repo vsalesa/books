@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**[Dec 19, 04:00 Madrid · Ten joins 1026 · 24 comparisons since 1002 was shown at 19:45 (73 since plate 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1026.md)** A4 and D3 improve locally, but C1 loses continuity and D1 leaves a halo. Not adopted: 992 retained, master untouched.
+
 **[Dec 19, 01:00 Madrid · Ten profiles 1025 · 23 comparisons since 1002 was shown at 19:45 (72 since plate 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1025.md)** A3 and D3 regain local relief, but C4 distorts the contour and A4 leaves a mark. Not adopted: 992 retained, master untouched.
 
 **[Dec 18, 23:00 Madrid · Ten finishing edits 1024 · 22 comparisons since 1002 was shown at 19:45 (71 since plate 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1024.md)** B3 and D5 improve in crop, but A1/A3 leave marks and B2 hardens the entrance. Not adopted: 992 retained, master untouched.
