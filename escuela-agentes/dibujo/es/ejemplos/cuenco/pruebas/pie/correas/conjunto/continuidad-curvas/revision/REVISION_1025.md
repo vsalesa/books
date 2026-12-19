@@ -38,3 +38,15 @@ Son picos y pendientes de luminancia, no ancho físico ni medidas de calidad. La
 - **A4:** En y323/329/335/343/350, las diferencias original−992 son +13/+12/+9/+6/+1 px. El error ya está antes de la ventana editada. La cresta exterior del original se debilita en y335–338, donde el máximo sin seguimiento puede saltar a otra estructura. No volver a oscurecer el borde existente: primero comprobar la correspondencia física desde la entrada.
 
 Trazado guiado por corredores y continuidad, no segmentación automática ni ancho físico. Se usan 43 cortes de C4 y 37 de A4 a escala de la 992, sin render ni cambio de puntuación. Próximo paso: buscar anclajes verificables fuera de ambas ventanas y revisar el resto del mapa antes de armar una tanda de al menos diez correcciones independientes.
+
+## Zonas de reserva · 19 dic., 02:30 Madrid
+
+[30 cortes, 540 muestras](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/reservas_pos1025.csv) · [Script de lectura](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_reservas_1025.py)
+
+- **B1:** Entrada proximal, x1096–1102. En x1099 el original es +68 a +69 niveles más claro en el centro (y302–304); no repetir el ajuste distal x1111. Antes de desplazar la transición de y310, separar labio y sombra del cruce.
+- **B3:** Cara distal x1158–1164. En x1158/y335 el original baja 56 niveles; en x1164/y345 baja 68. Seguir la banda oblicua, no extender el resalte de x1147.
+- **C2:** Hombro proximal x1177–1189. En x1177/y220 la cresta ascendente coincide (+35 original, +61 estudio) pero le falta la caída anterior (−43 original, −5 estudio en sus mínimos). No mover el borde como primera medida; aislar el par.
+- **D1:** Salida y259–265. En y262/x1287 el original está 85 niveles por debajo; en y265 la subida más fuerte se desplaza de x1287 a x1290. Delimitar este enlace antes de y268, sin entrar en D5 ni en D4.
+- **A5 y C3:** Reservas sin receta. En A5 aún se cruzan dos crestas cerca de x1095–1107. En C3 y219 cambia de signo respecto al tramo y207–216: comprobar si ya pertenece al retorno del pliegue antes de extender una sombra.
+
+Sin render. Estas observaciones no prueban ancho ni alteran la 992, el máster o el archivo (18/100). No ejecutar sin 10 correcciones compatibles y con evidencia.

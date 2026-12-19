@@ -38,3 +38,15 @@ These are luminance peaks and slopes, not physical width or quality scores. 992 
 - **A4:** At y323/329/335/343/350, reference−992 differences are +13/+12/+9/+6/+1 px. Error begins before the edited window. The outer reference ridge weakens at y335–338, where an unconstrained maximum can jump onto a different structure. Do not darken the existing edge again; check physical correspondence from the entry first.
 
 Corridor- and continuity-guided trace, not automatic segmentation or physical width. This uses 43 C4 sections and 37 A4 sections at 992 scale, with no render or score change. Next: verify anchors outside both windows and review the rest of the map before a batch of at least ten independent edits.
+
+## Reserve zones · Dec 19, 02:30 Madrid
+
+[30 sections, 540 samples](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/reservas_pos1025.csv) · [Read-only script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_reservas_1025.py)
+
+- **B1:** Proximal entry x1096–1102. At x1099 the reference is 68–69 levels lighter at y302–304; do not repeat the distal x1111 edit. Separate lip and crossing shadow before moving the y310 transition.
+- **B3:** Distal face x1158–1164. At x1158/y335 the reference is 56 levels darker; at x1164/y345 it is 68 darker. Follow the oblique band rather than extending the x1147 highlight.
+- **C2:** Proximal shoulder x1177–1189. At x1177/y220 the rising ridge matches in position (+35 reference, +61 retained), but lacks the prior drop (−43 reference vs −5 retained, at their minima). Isolate the pair before attempting to move the boundary.
+- **D1:** Exit y259–265. At y262/x1287 the reference is 85 levels darker; at y265 the strongest rise shifts from x1287 to x1290. Bound the join above y268; protect D5 and D4.
+- **A5 and C3:** Held without an edit recipe. Two ridges still cross around A5 x1095–1107. C3 changes sign at y219 versus y207–216; check for the fold return before extending a shadow.
+
+No render. These observations do not measure width or change 992, the master or the archive count (18/100). Do not execute without ten compatible evidence-backed corrections.
