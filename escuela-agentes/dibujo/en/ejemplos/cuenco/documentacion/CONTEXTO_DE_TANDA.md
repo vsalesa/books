@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**[Dec 19, 12:00 Madrid · Ten anchored edits 1028 · 26 comparisons since 1002 was shown at 19:45 (75 since plate 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1028.md)** B1 connects better and the D5 smear is reduced. The A1 join is still straight and D4 still reads as separate from the sole. Not adopted: 992 retained, master untouched.
+
 **[Dec 19, 07:00 Madrid · Ten corrections 1027 · 25 comparisons since 1002 was shown at 19:45 (74 since plate 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1027.md)** C1 joins better and D1 regains its measured dip, but D1 distorts the contour and B1 leaves a light patch. Not adopted: 992 retained, master untouched.
 
 **[Dec 19, 04:00 Madrid · Ten joins 1026 · 24 comparisons since 1002 was shown at 19:45 (73 since plate 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1026.md)** A4 and D3 improve locally, but C1 loses continuity and D1 leaves a halo. Not adopted: 992 retained, master untouched.

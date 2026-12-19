@@ -1,5 +1,9 @@
 # Correa A · Última versión de estudio
 
+**[19 dic., 12:00 Madrid · Diez anclajes 1028 · 26 cotejos desde la 1002 mostrada a las 19:45 (75 desde la lámina 953).](../conjunto/continuidad-curvas/revision/REVISION_1028.md)** B1 enlaza mejor y D5 pierde parte del borrón. A1 sigue recta en la unión y D4 todavía parece separado de la suela. No se adopta: 992 retenida, máster intacto.
+
+[![1028](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/ANCLAJES_1028_RECORTES.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/ANCLAJES_1028_RECORTES.jpg) · [Recortes / Crops](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/ANCLAJES_1028_RECORTES.jpg)
+
 **[19 dic., 07:00 Madrid · Diez correcciones 1027 · 25 cotejos desde la 1002 mostrada a las 19:45 (74 desde la lámina 953).](../conjunto/continuidad-curvas/revision/REVISION_1027.md)** C1 enlaza mejor y D1 recupera el valle medido, pero D1 deforma el contorno y B1 deja una mancha clara. No se adopta: 992 retenida, máster intacto.
 
 [![1027](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONTINUIDAD_1027_RECORTES.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONTINUIDAD_1027_RECORTES.jpg) · [Recortes](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONTINUIDAD_1027_RECORTES.jpg)
