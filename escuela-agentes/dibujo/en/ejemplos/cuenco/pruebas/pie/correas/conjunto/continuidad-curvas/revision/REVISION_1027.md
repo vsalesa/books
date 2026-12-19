@@ -29,3 +29,12 @@ C1 median entry/exit errors 7.45→6.95 and 9.30→9.05, maxima 10.3/14.6 unchan
 - **B1:** The light patch cuts across the face. At y308, x1129→1130, reference +12.5, 992 −3.7, 1027 −42.7. At y307 the sign reverses again (+8.2 / +3.7 / −32.3). Preserve continuity across x1130 before editing normal contrast; do not darken the entire patch to hide its edge.
 
 No new drawing. C1's local improvement is recorded in the rejected study, not integrated. 992 and master unchanged, 20/100.
+
+## Extending the join search beyond the patch · Dec 19, 08:00 Madrid
+
+[336 readings](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/anclajes_pos1027.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_anclajes_1027.py)
+
+- **D1:** Extended to y297 at four luma levels: 200, 211, 218 and 226. At y249 the offset is still 5–8 px; there is no verified upper closure, and the 226 trace can jump to another structure at y246. Below, offsets converge to 0–1 px at y294–297 (0/0/0/+1 at y297). Lower anchor plausible; no matching upper anchor. Hold any D1 translation until the connection to C4 is located; do not repeat a rectangular cutoff. These crossings do not measure width.
+- **B1:** The reference remains brighter beyond x1130 at y305–311. At x1137 and y305/307/309/311, reference−992 is +50/+34/+51/+80 levels. At y314 it even changes sign between x1132 (−7) and x1136 (+58). Do not close the patch at x1130: follow the diagonal face to a real anchor and treat the lip transition separately.
+
+No render or score change. Next: seek upper crossing anchors and advance other IDs independently of D1/B1. 992 and master unchanged, 20/100.

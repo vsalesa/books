@@ -29,3 +29,12 @@ C1: medianas de error en entrada/salida 7,45→6,95 y 9,30→9,05, máximos 10,3
 - **B1:** La mancha clara se corta longitudinalmente. En y308, x1129→1130, la referencia sube +12,5, la 992 cae −3,7 y la 1027 cae −42,7. En y307 se repite el cambio de signo (+8,2 / +3,7 / −32,3). Antes de retocar el contraste normal, mantener continuidad de la cara más allá de x1130; no oscurecer toda la mancha para esconder su borde.
 
 Sin nuevo dibujo. C1 conserva la mejora local de la prueba rechazada como evidencia; no se ha integrado. 992 y máster intactos, 20/100.
+
+## Búsqueda de empalmes fuera del parche · 19 dic., 08:00 Madrid
+
+[336 lecturas](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/anclajes_pos1027.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_anclajes_1027.py)
+
+- **D1:** Extendí el cotejo hasta y297 y varié el nivel de luminancia: 200, 211, 218 y 226. En y249 la separación es todavía de 5–8 px; por encima no hay cierre verificado y el nivel 226 llega a saltar a otra estructura en y246. Abajo, los niveles convergen a 0–1 px en y294–297 (en y297 son 0/0/0/+1). Hay anclaje inferior probable; no hay anclaje superior equivalente. Pausar la traslación de D1 y localizar el enlace con C4, sin repetir un corte rectangular. Estos cruces no miden anchura.
+- **B1:** Más allá de x1130 la referencia sigue más clara en y305–311. En x1137, y305/307/309/311, la diferencia original−992 es +50/+34/+51/+80 niveles. En y314 incluso cambia de signo entre x1132 (−7) y x1136 (+58). La mancha no se corrige cerrándola en x1130: seguir la cara diagonal hasta un anclaje real y tratar la transición del labio por separado.
+
+Sin dibujo ni cambio de puntuación. Próximo paso: buscar anclajes en el cruce alto y, mientras tanto, avanzar otros IDs sin depender de D1/B1. 992 y máster intactos, 20/100.
