@@ -2,6 +2,10 @@
 
 [Archivo histórico de las pruebas del cuenco](ARCHIVO_PRUEBAS.md#archivo-inicial--hasta-la-prueba-907) · La comparación actual permanece aquí.
 
+**[20 dic., 04:00 Madrid · Diez corredores 1034 · 32 cotejos desde la 1002 mostrada a las 19:45 (81 desde la lámina 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1034.md)** A3 y C4 acercan sus bordes al original, pero C2 dobla el cordón y D4 parece una mancha aislada. No se adopta: 992 retenida, máster intacto.
+
+[![1034](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CORREDORES_1034_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CORREDORES_1034_PIE.jpg) · [Recortes / Crops](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CORREDORES_1034_RECORTES.jpg)
+
 **[20 dic., 02:30 Madrid · Once caras y uniones 1033 · 31 cotejos desde la 1002 mostrada a las 19:45 (80 desde la lámina 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1033.md)** B4 y C3 ganan relieve local. D4 acentúa la banda distal y A1 deja una mancha clara. No se adopta: 992 retenida, máster intacto.
 
 [![1033](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CARAS_1033_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CARAS_1033_PIE.jpg) · [Recortes / Crops](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CARAS_1033_RECORTES.jpg)

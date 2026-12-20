@@ -1,0 +1,20 @@
+# Dec 20, 04:00 Madrid · Ten corridors 1034 · 32 comparisons since 1002 was shown at 19:45 (81 since plate 953).
+
+A3 and C4 move their edges toward the reference, but C2 bends the cord and D4 looks like a detached patch. Not adopted: retained 992, master unchanged.
+
+[A1–D5](PLAN_1034.md) · [Pie / Foot](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CORREDORES_1034_PIE.jpg) · [Recortes / Crops](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CORREDORES_1034_RECORTES.jpg) · [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/corredores_1034.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/lote_corredores_1034.py)
+
+One rendering, 1748 pixels, ten disjoint masks, 0/42 closed checks; archive 27/100. A3/y348 moves x1059.5→1064.5 as in the reference, but contrast remains −8.79 vs −26.30. C4/y210 moves x1265.5→1262.5 while preserving the outer edge. D4/x1240 reaches y355.5 but falls only −6.55 vs −11.36 and lacks material continuity.
+
+- (corrección) A1: the ridge does not return at x1028.
+- (corrección) A3: lower boundary moves closer; contrast remains weak.
+- (corrección) A4: a ledge appears at the unedited span.
+- (corrección) B1: longer transition leaves a tooth at the end.
+- (corrección) C1: exit turns but adds a step.
+- (corrección) C2: improved probe location, distorted cord.
+- (corrección) C4: inner fold improves; outer edge protected.
+- (corrección) D2: exit turns, but the end looks cut out.
+- (corrección) D3: slight recovery of the inner curve.
+- (corrección) D4: fall moves into place but looks detached.
+
+Next: only move edges that can move without deforming an adjacent part. Measure both sides of C2 as a coupled pair, and check whether the base supports D4 without another patch.
