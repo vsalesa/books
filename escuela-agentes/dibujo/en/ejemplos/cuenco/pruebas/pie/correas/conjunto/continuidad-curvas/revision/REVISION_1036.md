@@ -63,3 +63,12 @@ Next: trace the upper turn between two anchors and taper it before the junction.
 - D5: exclude; no centered brightening.
 
 Four reusable contributions for comparison, **not approved as a group**. Not enough to execute. Combine only when there are at least ten distinct defensible changes, including new treatments for failures without a contribution, and check the whole foot. Reproduce alongside the clean PNGs for 1031, 1032, 1035 and 1036: `python cotejo_aportes_pos1036.py ORIGINAL RETAINED OUTPUT_PREFIX`. 992 retained, 29/100.
+
+## 20 Dec, 11:00 Madrid · B1 and B3: separate the fields, do not crop the result
+
+The footprints touch when dilated (B1: 9 neighboring pixels; B3: 7), but their original fields do not overlap. The sum of all 11 fields reproduces archived 1035 **exactly**. No candidate was recomposed and no reference pixels were copied. The sheet shows unmodified 1035 in the clean panel; only red isolates a footprint.
+
+- **B1 is a recoverable local contribution:** 176 pixels. Across 24 stations the slope-peak RMS error drops from 2.29 to 1.87 px; at x1143–1153 it drops from 3.19 to 2.39 px. The maximum second-difference jump does not increase (1 px). This is not width or acceptance; review the join at final scale.
+- **B3 stays out:** 210 pixels. All four fitted contrasts get closer, but the light strip over the neighboring material remains visible. Before rebuilding, separate contact from face lighting instead of trimming the same strip.
+
+B1 joins B2, C1, C2 and D4 as the fifth isolatable contribution. The minimum of ten is not met. [Sheet](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/anclas_aisladas_pos1036.jpg) · [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/anclas_aisladas_pos1036.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/aislar_anclas_pos1036.py). From scripts/, run `python aislar_anclas_pos1036.py ORIGINAL RETAINED PNG_1035 OUTPUT_PREFIX`. 992 retained; master and 29/100 counter unchanged.

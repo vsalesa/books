@@ -63,3 +63,12 @@ Siguiente: trazar el giro alto con dos anclas y limitarlo antes de la unión. Ma
 - D5: fuera; no incorporar aclarados centrados.
 
 Cuatro aportes reutilizables para cotejo, **no aprobados en conjunto**. No basta para ejecutar. Combinar solo cuando haya al menos diez cambios distintos defendibles, incluidos tratamientos nuevos de los fallos sin aporte, y comprobar en pie entero. Reproducir junto a los PNG limpios de 1031, 1032, 1035 y 1036: `python cotejo_aportes_pos1036.py ORIGINAL RETENIDA BASE_DE_SALIDA`. 992 retenida, 29/100.
+
+## 20 dic., 11:00 Madrid · B1 y B3: separar campos, no recortar el resultado
+
+Las huellas se tocan al dilatarlas (B1: 9 píxeles vecinos; B3: 7), pero los campos originales no se superponen. La suma de los 11 campos reproduce **exactamente** la 1035 archivada. No se recompuso una candidata ni se copiaron píxeles del original. La lámina muestra la 1035 sin cambios en su panel limpio; solo el rojo selecciona una huella.
+
+- **B1 entra como aporte local recuperable:** 176 píxeles. En 24 estaciones el error RMS del pico de pendiente baja de 2,29 a 1,87 px; en x1143–1153, de 3,19 a 2,39 px. No aumenta el salto máximo de segunda diferencia (1 px). No equivale a anchura ni aceptación; cotejar la unión a escala final.
+- **B3 queda fuera:** 210 píxeles. Los cuatro contrastes ajustados se acercan, pero la franja clara sobre el material vecino sigue visible. Antes de rehacerla, separar el apoyo de la luz de cara, no recortar la misma franja.
+
+B1 se suma a B2, C1, C2 y D4 como quinto aporte aislable. No se alcanza el mínimo de diez. [Lámina](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/anclas_aisladas_pos1036.jpg) · [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/anclas_aisladas_pos1036.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/aislar_anclas_pos1036.py). Ejecutar desde scripts/: `python aislar_anclas_pos1036.py ORIGINAL RETENIDA PNG_1035 BASE_DE_SALIDA`. 992 retenida, máster y contador 29/100 intactos.
