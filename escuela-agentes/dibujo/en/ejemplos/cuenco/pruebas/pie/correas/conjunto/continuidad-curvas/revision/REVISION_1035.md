@@ -47,3 +47,28 @@ No new drawing. 992 retained, master unchanged, archive 28/100.
 Tested against unchanged 992 (exit 0) and the existing 1033–1035 images, without drawing them again. It rejects the distal edits in 1033 and 1034, flags artificial C2 curvature in 1034 and finds 14 pixels in the rectangular C4 protection in 1035. The previous count of ten required those pixels to fall within the leather polygon; this control adds a margin.
 
 It does not replace visual comparison: it does not by itself detect the blurred D5 strip in 1035. No new drawing, 992 retained, master unchanged, archive 28/100.
+
+## Plan 1036 · 20 Dec, 08:30 Madrid
+
+[Numbered map A1–D5](https://github.com/vsalesa/books/blob/7bb8b427c3da1fc7e4274afc64cc6980e0d8e868/escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/conjunto/imagenes/MAPA_CORRECCIONES_CURVATURA_986.jpg) · [Sections](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/secciones_pos1035.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_secciones_pos1035.py). Ten changes, in one pass from 992. Shape tonal curvature within the material by measuring the center against the line between its endpoints. This is not a silhouette coordinate or a request to match absolute brightness.
+
+- A1 (corrección): recover the upper ridge at x992–1016, not the toe join. At x1000 −29.50 vs +30.48; retain the valley at x1008.
+- A2: out; preserve the crossing control.
+- A3 (corrección): recover convexity in confirmed leather east of x1066, not uncertain skin. At y352 +5.68 vs +48.16.
+- A4: out; two edges not yet identified.
+- A5 (corrección): shape the hollow below the seat at x1069–1077 without copying the background. At x1069 +48.79 vs −33.28; keep the light at x1061.
+- B1: out; do not retry the tangent without new evidence.
+- B2 (corrección): restore the high ramp valley at x1186–1194 without moving the ramp. At x1186 −2.79 vs −27.46.
+- B3: out; avoid another isolated wedge.
+- B4 (corrección): separate the lit shoulder at x1198 from contact shadow on either side. −27.24 vs +45.34; preserve contact.
+- C1 (corrección): curve the upper face, not the already checked lower edge. At x1200 +0.36 vs +44.70.
+- C2 (corrección): shape the hollow before the cord at y237–240 without moving its axes. At y237 +0.82 vs −21.93.
+- C3 (corrección): restore the small upper ridge at y207–213, x1243–1252. At y213 −15.65 vs +46.08. Lock the C4 neighbor strip.
+- C4 (corrección): recover the upper inner valley west of x1267, y184–192. At y187 +26.89 vs −84.01; do not touch silhouette or lower join.
+- D1: out; do not displace heel.
+- D2: out; do not choose between competing peaks before verification.
+- D3: out; no other confirmed turn.
+- D4: out; protect distal background and retain 1035 as local evidence.
+- D5 (corrección): restore mild skin convexity y255–263; at y259 +1.20 vs +32.58. Preserve original grain and shadow from x1264; do not blur the image.
+
+Pending: run strict anchor checks and compare sections, crops and the full foot with overlay. Not yet rendered: 992 retained, master unchanged, archive 28/100.

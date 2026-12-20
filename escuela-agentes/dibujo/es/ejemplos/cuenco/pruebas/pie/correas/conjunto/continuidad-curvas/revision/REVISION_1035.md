@@ -47,3 +47,28 @@ Sin dibujo nuevo. 992 retenida, máster intacto, archivado 28/100.
 Probado con 992 intacta (salida 0) y con las imágenes 1033–1035 ya publicadas, sin redibujarlas. Rechaza los cambios distales de 1033 y 1034, detecta la curvatura artificial de C2 en 1034 y encuentra 14 píxeles en la protección rectangular de C4 en 1035. Esto no contradice el recuento anterior de diez píxeles: aquel exigía que quedaran dentro del polígono de cuero, mientras este control añade margen.
 
 El control no sustituye al cotejo visual: no detecta por sí solo la franja borrosa de D5 en 1035. Sin dibujo nuevo, 992 retenida, máster intacto, archivado 28/100.
+
+## Plan 1036 · 20 dic., 08:30 Madrid
+
+[Mapa A1–D5](https://github.com/vsalesa/books/blob/7bb8b427c3da1fc7e4274afc64cc6980e0d8e868/escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/conjunto/imagenes/MAPA_CORRECCIONES_CURVATURA_986.jpg) · [Secciones](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/secciones_pos1035.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_secciones_pos1035.py). Diez cambios en una ejecución sobre 992. Ajustar la curvatura de luz dentro de cada plano: se mide cuánto se aparta el centro de la recta entre sus dos extremos. No es una cota del contorno ni una orden para igualar todo el tono.
+
+- A1 (corrección): recuperar el lomo superior en x992–1016, no la unión del dedo. Centro en x1000: −29,50 frente a +30,48; dejar el valle de x1008.
+- A2: fuera; se conserva el control del cruce.
+- A3 (corrección): recuperar la convexidad solo en el cuero confirmado al este de x1066. En y352: +5,68 frente a +48,16. No pintar la franja ambigua de piel.
+- A4: fuera; no mover el remate sin separar sus dos filos.
+- A5 (corrección): formar la concavidad bajo el asiento por x1069–1077, sin copiar el fondo; en x1069 +48,79 frente a −33,28. Mantener el claro de x1061.
+- B1: fuera; no repetir la tangente sin nueva evidencia.
+- B2 (corrección): recuperar el valle en la cara alta de la rampa (x1186–1194), sin desplazarla. En x1186 −2,79 frente a −27,46.
+- B3: fuera; evitar una nueva cuña aislada.
+- B4 (corrección): separar el hombro iluminado de x1198 del contacto oscuro a ambos lados; −27,24 frente a +45,34. Mantener el apoyo.
+- C1 (corrección): girar la cara superior, no el borde inferior ya cotejado. En x1200, +0,36 frente a +44,70.
+- C2 (corrección): modelar la concavidad anterior al cordón y237–240, sin mover sus ejes. En y237 +0,82 frente a −21,93.
+- C3 (corrección): recuperar el pequeño lomo alto en y207–213, x1243–1252. En y213 −15,65 frente a +46,08. Bloquear la franja vecina de C4.
+- C4 (corrección): recuperar el valle interior alto, solo al oeste de x1267, en y184–192. En y187 +26,89 frente a −84,01; no tocar silueta ni la unión inferior.
+- D1: fuera; no desplazar el talón.
+- D2: fuera; no elegir entre picos rivales sin confirmar.
+- D3: fuera; sin otro cambio de giro demostrado.
+- D4: fuera; proteger todo el fondo distal y conservar como evidencia la mejora local de 1035.
+- D5 (corrección): devolver la convexidad suave de la piel en y255–263; en y259 +1,20 frente a +32,58. Preservar el grano original y la sombra desde x1264; no suavizar la imagen.
+
+Validación prevista: zonas protegidas en modo estricto, secciones comparadas, recortes y pie entero superpuesto. Todavía no ejecutado: 992 retenida, máster intacto, archivado 28/100.
