@@ -2,6 +2,10 @@
 
 [Archivo histórico de las pruebas del cuenco](ARCHIVO_PRUEBAS.md#archivo-inicial--hasta-la-prueba-907) · La comparación actual permanece aquí.
 
+**[20 dic., 12:30 Madrid · Diez caras reconstruidas 1037 · 35 cotejos desde la 1002 mostrada a las 19:45 (84 desde la lámina 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1037.md)** A5 conecta mejor y D1 recupera sombra local. A4 deja halo y C4 no mueve el giro. No se adopta: 992 retenida, máster intacto.
+
+[![1037](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CARAS_1037_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CARAS_1037_PIE.jpg) · [Recortes / Crops](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CARAS_1037_RECORTES.jpg)
+
 **[20 dic., 09:00 Madrid · Diez planos de volumen 1036 · 34 cotejos desde la 1002 mostrada a las 19:45 (83 desde la lámina 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1036.md)** B2 y C2 recuperan volumen local sin mover sus bordes. A1 y D5 dejan manchas claras que no pertenecen a la forma. No se adopta: 992 retenida, máster intacto.
 
 [![1036](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/VOLUMEN_1036_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/VOLUMEN_1036_PIE.jpg) · [Recortes / Crops](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/VOLUMEN_1036_RECORTES.jpg)

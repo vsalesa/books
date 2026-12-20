@@ -1,5 +1,9 @@
 # Strap A · Latest study version
 
+**[Dec 20, 12:30 Madrid · Ten rebuilt faces 1037 · 35 comparisons since 1002 was shown at 19:45 (84 since plate 953).](../conjunto/continuidad-curvas/revision/REVISION_1037.md)** A5 connects better and D1 regains local shadow. A4 leaves a halo and C4 does not move the turn. Not adopted: 992 retained, master untouched.
+
+[![1037](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CARAS_1037_RECORTES.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CARAS_1037_RECORTES.jpg) · [Recortes / Crops](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CARAS_1037_RECORTES.jpg)
+
 **[Dec 19, 15:00 Madrid · Ten curve edits 1029 · 27 comparisons since 1002 was shown at 19:45 (76 since plate 953).](../conjunto/continuidad-curvas/revision/REVISION_1029.md)** D4 loses part of the double edge and A3 reads more continuously. A1 leaves a second curve above the old edge and A4 still reads as cut off. Not adopted: 992 retained, master untouched.
 
 [![1029](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CURVAS_1029_RECORTES.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CURVAS_1029_RECORTES.jpg) · [Recortes / Crops](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CURVAS_1029_RECORTES.jpg)

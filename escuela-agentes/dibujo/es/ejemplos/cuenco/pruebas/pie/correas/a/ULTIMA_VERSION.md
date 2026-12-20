@@ -1,5 +1,9 @@
 # Correa A · Última versión de estudio
 
+**[20 dic., 12:30 Madrid · Diez caras reconstruidas 1037 · 35 cotejos desde la 1002 mostrada a las 19:45 (84 desde la lámina 953).](../conjunto/continuidad-curvas/revision/REVISION_1037.md)** A5 conecta mejor y D1 recupera sombra local. A4 deja halo y C4 no mueve el giro. No se adopta: 992 retenida, máster intacto.
+
+[![1037](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CARAS_1037_RECORTES.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CARAS_1037_RECORTES.jpg) · [Recortes / Crops](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CARAS_1037_RECORTES.jpg)
+
 **[19 dic., 15:00 Madrid · Diez curvas 1029 · 27 cotejos desde la 1002 mostrada a las 19:45 (76 desde la lámina 953).](../conjunto/continuidad-curvas/revision/REVISION_1029.md)** D4 pierde parte del doble borde y A3 gana continuidad; A1 deja una segunda curva encima del borde anterior y A4 conserva el corte. No se adopta: 992 retenida, máster intacto.
 
 [![1029](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CURVAS_1029_RECORTES.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CURVAS_1029_RECORTES.jpg) · [Recortes / Crops](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CURVAS_1029_RECORTES.jpg)

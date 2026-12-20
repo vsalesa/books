@@ -1,5 +1,7 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**[20 dic., 12:30 Madrid · Diez caras reconstruidas 1037 · 35 cotejos desde la 1002 mostrada a las 19:45 (84 desde la lámina 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1037.md)** A5 conecta mejor y D1 recupera sombra local. A4 deja halo y C4 no mueve el giro. No se adopta: 992 retenida, máster intacto.
+
 **[20 dic., 09:30 Madrid: A1 invierte la pendiente y D5 adelanta el descenso. No repetir realces centrados; conservar la sombra.](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1036.md)**
 
 **[20 dic., 09:00 Madrid · Diez planos de volumen 1036 · 34 cotejos desde la 1002 mostrada a las 19:45 (83 desde la lámina 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1036.md)** B2 y C2 recuperan volumen local sin mover sus bordes. A1 y D5 dejan manchas claras que no pertenecen a la forma. No se adopta: 992 retenida, máster intacto.

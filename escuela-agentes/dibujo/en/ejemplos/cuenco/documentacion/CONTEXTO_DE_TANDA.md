@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**[Dec 20, 12:30 Madrid · Ten rebuilt faces 1037 · 35 comparisons since 1002 was shown at 19:45 (84 since plate 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1037.md)** A5 connects better and D1 regains local shadow. A4 leaves a halo and C4 does not move the turn. Not adopted: 992 retained, master untouched.
+
 **[20 Dec, 09:30 Madrid: A1 reverses slope and D5 falls too early. Do not repeat centered highlights; keep the shadow.](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1036.md)**
 
 **[Dec 20, 09:00 Madrid · Ten volume sections 1036 · 34 comparisons since 1002 was shown at 19:45 (83 since plate 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1036.md)** B2 and C2 regain local volume without shifting their edges. A1 and D5 leave light patches that do not follow the form. Not adopted: retained 992, master unchanged.
