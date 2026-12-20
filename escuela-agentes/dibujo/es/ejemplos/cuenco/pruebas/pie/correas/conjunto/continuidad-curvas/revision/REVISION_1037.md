@@ -20,3 +20,14 @@ Siguiente: abandonar la superposición de rampas sobre el borde viejo, que aún 
 - (corrección) C4: fondo fijo, el giro interior sigue fuera de posición.
 - (corrección) D1: vuelve parte de la caída interna sin mover el contorno.
 - (corrección) D3: se debilita el borde viejo sin alcanzar el giro.
+
+## 20 dic., 13:00 Madrid · Cuánto salto conserva el borde viejo
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/masa_transicion_pos1037.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/masa_transicion_pos1037.py). Medianas de tres líneas a dos escalas. Medimos la diferencia neta entre caras y la suma de pendiente del signo esperado en dos ventanas fijas: borde viejo y diana. La pendiente contraria entre las anclas detecta rebotes; el original también puede tenerlos, así que no se exige cero. No es una medida de anchura.
+
+A σ 1,4, en secciones centrales:
+- **A4/y342:** el contraste neto ya es comparable (992 +70,51, original +66,56). La 1037 traslada parte de la subida (diana +2,90→+42,04), pero deja +37,79 en el sitio viejo (original +1,38) y eleva el rebote de 20,49 a 28,75 (original 13,63). Aquí tiene sentido sustituir la transición completa entre caras, sin subir el contraste ni sumar otra rampa.
+- **A1/x1022:** salto entre caras +61,15 en 992 frente a +91,26 en original. La diana queda +17,70 frente a +66,07. No copiar el salto del original con los extremos fijos: primero identificar el cuero más oscuro contiguo, sin dar luz al lomo.
+- **C4/y187 y D3/y289:** el borde viejo pierde fuerza, pero casi no se recupera en la nueva posición (diana 1,46 y 2,83 frente a 43,30 y 43,95). Sus contrastes netos son también bajos (51,79 y 32,57 frente a 68,99 y 89,06). Antes de redibujar el giro, separar el cambio de posición de la falta de contraste de la cara oscura, sin reabrir el contorno.
+
+Reproducir desde scripts/: `python masa_transicion_pos1037.py ORIGINAL RETENIDA PNG_1037 SALIDA.csv`. No se pintó una nueva versión. 992 retenida, 30/100.

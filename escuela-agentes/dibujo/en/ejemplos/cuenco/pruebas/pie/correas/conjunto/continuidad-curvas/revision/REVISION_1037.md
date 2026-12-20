@@ -20,3 +20,14 @@ Next: stop layering ramps over the old edge, which still dominates. Keep local e
 - (corrección) C4: background fixed, inner turn remains misplaced.
 - (corrección) D1: restores part of the inner fall without shifting the silhouette.
 - (corrección) D3: weakens the old edge without reaching the turn.
+
+## 20 Dec, 13:00 Madrid · How much of the transition stays at the old edge
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/masa_transicion_pos1037.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/masa_transicion_pos1037.py). Three-line medians at two scales. Measure net contrast between faces and sum of the expected-sign slope in two fixed windows: old edge and target. Opposite slope between anchors flags reversals; the reference can have them too, so zero is not required. This is not a width measurement.
+
+At σ 1.4 in central sections:
+- **A4/y342:** net contrast is already comparable (992 +70.51, reference +66.56). 1037 transfers part of the rise (target +2.90→+42.04), but leaves +37.79 at the old site (reference +1.38) and increases reverse mass from 20.49 to 28.75 (reference 13.63). Replace the entire transition between faces here without boosting contrast or layering another ramp.
+- **A1/x1022:** face-to-face contrast +61.15 in 992 versus +91.26 in the reference. The target reaches +17.70 versus +66.07. Do not copy the reference step with fixed endpoints: first identify adjacent darker leather, without brightening the ridge.
+- **C4/y187 and D3/y289:** the old edge weakens, but little returns at the new location (target 1.46 and 2.83 versus 43.30 and 43.95). Their net contrasts are also low (51.79 and 32.57 versus 68.99 and 89.06). Before redrawing the turn, separate displacement from the missing dark-face contrast without reopening the silhouette.
+
+Reproduce from scripts/: `python masa_transicion_pos1037.py ORIGINAL RETAINED PNG_1037 OUTPUT.csv`. No new drawing. 992 retained, 30/100.
