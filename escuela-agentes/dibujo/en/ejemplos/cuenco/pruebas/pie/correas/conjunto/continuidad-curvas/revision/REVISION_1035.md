@@ -29,3 +29,13 @@ Next: keep D4 as a local finding, not a reason to edit the background. For C2 an
 - **Source:** 992 is an RGB composite of trials 990/991. The sepia ORA cannot substitute for it: only 52.13% of crop pixels match exactly. Use its layers to identify materials, not to transplant pixels or impose an exact mask on 992.
 
 To move beyond patching, separate the visible surfaces in 992 (leather, skin, cord and contact), keep anchors fixed and composite once ten corrections are justified. Do not reopen D4's distal background. No new drawing, master unchanged, archive 28/100.
+
+## Where edit footprints landed, not just where they began · 20 Dec, 07:30 Madrid
+
+[Counts](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/propiedad_pos1035.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/mapa_propiedad_pos1035.py). Cross-checked against the existing 992 material tracings and, for D4 only, the approximate sepia ORA alpha. These are ownership checks; unmapped areas are not assumed to be background.
+
+- **D4:** in x1235–1264/y329–362, 1033 changed 121 pixels outside the foot layer; 1034 changed 72 out of 72 there. The 1035 changed 0 out of 57. Do not retry the distal patch.
+- **A3:** in 1034, 212/356 edited pixels lie in the strip where skin and leather are not reliably separated; only 132 are in leather. Do not move an edge from a single probe. Delimit the band first and protect skin and leather independently.
+- **C3/C4:** although 1035 had no dedicated C4 edit, another footprint reached 10 pixels attributed to C4 leather (x1254–1255, y211–217). Disjoint editing masks did not protect neighboring materials. Block that strip before compositing C3 in the next test.
+
+No new drawing. 992 retained, master unchanged, archive 28/100.

@@ -29,3 +29,13 @@ Siguiente: conservar D4 como hallazgo local, no retocar el fondo. En C2 y D5, ve
 - **Fuente:** 992 es una composición RGB de las pruebas 990/991. El ORA sepia no la sustituye: solo coincide exactamente en el 52,13 % del recorte RGB. Usar sus capas como guía para atribuir material, sin trasplantar píxeles ni tomar su contorno como máscara exacta de 992.
 
 Para salir del retoque por parches: separar planos visibles en el estudio 992 (cuero, piel, cordón y apoyo), conservar anclas y recomponer una sola vez cuando estén justificadas las diez correcciones. No reabrir el fondo distal de D4. Sin dibujo nuevo, máster intacto y archivado 28/100.
+
+## Dónde llegaron las huellas, no solo dónde empezaron · 20 dic., 07:30 Madrid
+
+[Recuento](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/propiedad_pos1035.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/mapa_propiedad_pos1035.py). Cruce contra las masas ya trazadas en 992 y, solo para D4, contra el alfa aproximado del ORA sepia. Son controles de pertenencia; las zonas sin trazar no se consideran fondo.
+
+- **D4:** en el recorte de contraste x1235–1264/y329–362, 1033 cambió 121 píxeles fuera de la capa del pie; 1034, 72 de sus 72. En 1035, 0 de 57. No repetir el parche distal.
+- **A3:** en 1034, 212/356 cambios caen en la franja donde cuero y piel no se distinguen con seguridad; solo 132 quedan en cuero. No mover el borde desde una sonda aislada: primero delimitar esa franja y conservar piel y cuero por separado.
+- **C3/C4:** aunque no hubo una edición C4 propia en 1035, otra huella llegó a 10 píxeles del cuero atribuido a C4 (x1254–1255, y211–217). Las huellas de edición no se solapaban entre sí, pero eso no protegía materiales vecinos. En la siguiente prueba, bloquear esa franja antes de componer C3.
+
+Sin dibujo nuevo. 992 retenida, máster intacto, archivado 28/100.
