@@ -47,3 +47,28 @@ No new drawing: 992 retained, master untouched, archive 27/100.
 - **D2:** with a wider search, at y320 the tracker follows x1297.5, not x1283.5 from the narrow window. These are competing features, not a valid silhouette offset. Do not retry the move: identify the two boundaries visually and fix the outer one first.
 
 No new drawing: 992 retained, master untouched, archive 27/100.
+
+## Plan 1035 · 20 Dec, 06:00 Madrid
+
+[Numbered map A1–D5](https://github.com/vsalesa/books/blob/7bb8b427c3da1fc7e4274afc64cc6980e0d8e868/escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/conjunto/imagenes/MAPA_CORRECCIONES_CURVATURA_986.jpg) · [Measurements](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/vecinos_pos1034.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_vecinos_pos1034.py). Eleven changes, one pass from 992. Use relative strip contrast to shape volume; do not copy absolute values or move edges based on ambiguous peaks.
+
+- A1: out; keep the outline without retrying the ridge.
+- A2 (corrección): recover the narrow lower turn, y305–319; at y309 −42.29 vs +3.12. Leave the upper entry alone.
+- A3: out; maintain the baseline control.
+- A4: out; the correct edge at the exit is unresolved.
+- A5: out; no new face measurement.
+- B1 (corrección): join ramp with a continuous tangent, no tooth at x1145–1153.
+- B2 (corrección): remove the earlier dark jump, x1181–1198. At x1191 −35.72 vs −0.28. No edge move.
+- B3 (corrección): restore the upper wedge, not the lower face. At x1156 −35.00 vs +20.38; it falls again at x1164.
+- B4 (corrección): shape the upper valley, y323–338; at x1222 −2.72 vs −32.01, preserving the light at x1214.
+- C1 (corrección): carry the tangent to x1217 before tapering, preserve entry.
+- C2 (corrección): move both legs smoothly together; preserve y258–265 and do not impose the uncertain y251 target.
+- C3 (corrección): soften the knot's lateral ridge, x1243–1253/y214–228. At y222 −56.79 vs −8.31; preserve the later fall.
+- C4: out; keep outer edge fixed.
+- D1 (corrección): soften the heel edge below the previous threshold; at y262 +67.29 vs +4.89. Keep position.
+- D2: out; competing edges, no shift.
+- D3: out; no additional turn established.
+- D4 (corrección): soften the step next to the retained contact (x1240 −50.94 vs −43.71). Do not darken the distal background.
+- D5 (corrección): restore the entry gradient above the blur (y242–253, x1253–1262); at y248 −12.29 vs −50.09. Protect true shadow from x1264.
+
+Pending validation: two scales and overlay, checking tangents, axes and silhouette. Not yet rendered: 992 retained, master untouched, archive 27/100.
