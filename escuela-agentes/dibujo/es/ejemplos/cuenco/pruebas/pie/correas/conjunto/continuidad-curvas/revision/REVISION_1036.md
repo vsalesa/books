@@ -38,3 +38,28 @@ Cotejo a igual escala, 20 alturas, dos escalas de suavizado (σ 0,8 y 1,4). Se m
 - **y207–217:** la referencia toca el límite interior en y207 y cambia de pico entre escalas en y217. No prolongar la misma corrección hacia abajo ni retirar el control de C3; ahí la línea de contacto aún no está resuelta.
 
 Siguiente: trazar el giro alto con dos anclas y limitarlo antes de la unión. Mantener el contorno exterior fijo también en la zona alta durante esta prueba, no solo en y207–224. [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/bordes_c4_pos1036.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_bordes_c4_pos1036.py). Desde scripts/, ejecutar `python diagnostico_bordes_c4_pos1036.py ORIGINAL RETENIDA CANDI../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/bordes_c4_pos1036.csv SALIDA.csv`. Sin nuevo dibujo; 992 retenida, 29/100.
+
+## 20 dic., 10:30 Madrid · Criba de aportes aislables
+
+[Lámina](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/aportes_pos1036.jpg) · [Huellas](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/aportes_pos1036.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/cotejo_aportes_pos1036.py). Son recortes de las pruebas existentes, nunca un dibujo nuevo. 11 huellas completas comprobadas contra 992: sin solape ni contacto con otros retoques del mismo estudio a un radio de 2 px (distancia Manhattan). Separación técnica no implica mejora visual.
+
+- A1: fuera; excluir la mancha de luz.
+- A2: fuera; el cruce debe leerse, no solo aclararse.
+- A3: fuera; el relieve no recupera el borde.
+- A4: fuera; queda un escalón.
+- A5: fuera; sigue la banda separada del apoyo.
+- B1: fuera; el grupo de píxeles de 1035 toca otro retoque, aislar primero.
+- B2: conservar como candidato local; valle de 1036 sin nuevas inversiones medidas.
+- B3: fuera; misma necesidad de separar su huella.
+- B4: fuera; el hombro no recupera la unión.
+- C1: conservar como candidato local; transición 1032, sin subir el brillo de toda la cara.
+- C2: conservar como candidato local; 1036 actúa antes del cordón sin desplazarlo.
+- C3: fuera; no alcanza el relieve del original y deja una marca oscura.
+- C4: fuera de la recombinación; preparar el giro alto con las anclas ya medidas.
+- D1: fuera; falta candidato aislado en esta selección.
+- D2: protegido; señales de borde ambiguas.
+- D3: fuera; transición más suave en 1032, pero el giro se aplana.
+- D4: conservar como candidato local; 1035 reduce contraste sin añadir una segunda suela.
+- D5: fuera; no incorporar aclarados centrados.
+
+Cuatro aportes reutilizables para cotejo, **no aprobados en conjunto**. No basta para ejecutar. Combinar solo cuando haya al menos diez cambios distintos defendibles, incluidos tratamientos nuevos de los fallos sin aporte, y comprobar en pie entero. Reproducir junto a los PNG limpios de 1031, 1032, 1035 y 1036: `python cotejo_aportes_pos1036.py ORIGINAL RETENIDA BASE_DE_SALIDA`. 992 retenida, 29/100.

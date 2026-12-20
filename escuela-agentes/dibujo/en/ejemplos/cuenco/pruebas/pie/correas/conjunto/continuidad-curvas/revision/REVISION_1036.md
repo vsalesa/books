@@ -38,3 +38,28 @@ Matched-scale comparison across 20 heights at two smoothing scales (σ 0.8 and 1
 - **y207–217:** the reference hits the inner search limit at y207 and switches peaks between scales at y217. Do not extend the same correction downwards or remove the C3 guard; the contact line there is still unresolved.
 
 Next: trace the upper turn between two anchors and taper it before the junction. Keep the outer silhouette fixed in this upper region during the test too, not just at y207–224. [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/bordes_c4_pos1036.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_bordes_c4_pos1036.py). From scripts/, run `python diagnostico_bordes_c4_pos1036.py ORIGINAL RETAINED CANDIDATE OUTPUT.csv`. No new drawing; 992 retained, 29/100.
+
+## 20 Dec, 10:30 Madrid · Screening isolated contributions
+
+[Sheet](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/aportes_pos1036.jpg) · [Footprints](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/aportes_pos1036.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/cotejo_aportes_pos1036.py). These are crops from existing trials, not a new drawing. 11 complete footprints checked against 992: no overlap or proximity to other edits from the same study within 2 px (Manhattan distance). Technical separation does not imply visual improvement.
+
+- A1: exclude the light patch.
+- A2: exclude; the crossing must read clearly, not merely lighten.
+- A3: exclude; the relief does not restore the edge.
+- A4: exclude; leaves a step.
+- A5: exclude; the band remains separate from the contact.
+- B1: exclude; the 1035 pixel group touches another edit, isolate first.
+- B2: retain as local candidate; the 1036 valley adds no measured reversals.
+- B3: exclude; likewise needs its footprint separated.
+- B4: exclude; the shoulder does not restore the join.
+- C1: retain as local candidate; 1032 transition without brightening the whole face.
+- C2: retain as local candidate; 1036 works before the cord without shifting it.
+- C3: exclude; falls short of reference relief and leaves a dark mark.
+- C4: exclude from recombination; prepare the upper turn with the measured anchors.
+- D1: exclude; no isolated candidate in this selection.
+- D2: protected; ambiguous edge signals.
+- D3: exclude; transition smoother in 1032, but the turn flattens.
+- D4: retain as local candidate; 1035 reduces contrast without adding a second sole.
+- D5: exclude; no centered brightening.
+
+Four reusable contributions for comparison, **not approved as a group**. Not enough to execute. Combine only when there are at least ten distinct defensible changes, including new treatments for failures without a contribution, and check the whole foot. Reproduce alongside the clean PNGs for 1031, 1032, 1035 and 1036: `python cotejo_aportes_pos1036.py ORIGINAL RETAINED OUTPUT_PREFIX`. 992 retained, 29/100.
