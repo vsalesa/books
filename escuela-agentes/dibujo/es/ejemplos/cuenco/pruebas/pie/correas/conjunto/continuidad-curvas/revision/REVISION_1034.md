@@ -27,3 +27,12 @@ Siguiente: limitar los cambios de geometría a bordes que puedan moverse sin def
 - **D4 (corrección):** en el tramo x1228–1256/y355–357, con umbral 180, el original tiene 87/87 píxeles oscuros conectados a la franja alta, 992 y 1034 tienen 0/87. Incluso a 195 la nueva mancha apenas conecta: el entorno distal de la 992 es más claro, no una suela equivalente desplazada unos píxeles. Limitar la corrección a la línea de contacto verificable; no intentar igualar el fondo claro al tejido oscuro de referencia ni cambiar la silueta para compensarlo.
 
 No se dibuja otra variante. 992 retenida, máster intacto, archivado 27/100.
+
+## Anclas que deben quedar quietas · 20 dic., 05:00 Madrid
+
+[Mediciones](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/anclaje_pos1034.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_anclaje_pos1034.py). Contrastes relativos a su eje o contacto, con tres escalas de suavizado.
+
+- **C2 (corrección):** los dos ejes de 992 se separan 8 px en y251 y y258 (σ=1). La 1034 conserva esa separación, pero desplaza el punto medio +5 px en y251 y 0 px en y258: el fallo es longitudinal, no solo de anchura. En y258 el original separa 7–8 px y su punto medio está 1,5–2 px a la izquierda; en y251 el primer eje toca el borde de búsqueda y no se toma como objetivo. No trasladar el cordón por filas: proteger el tramo inferior y resolver la continuidad de las dos ramas a la vez.
+- **D4 (corrección):** en x1240 la arista de apoyo de 992 queda en y348,5 a las tres escalas y no cambió en 1034; el parche sí invierte el contraste distal, de −4,79 a +12,29. En los primeros 3–4 px junto al contacto, el salto relativo es −50,94 en 992 y −43,71 en el original, aunque sus posiciones absolutas no coinciden. El siguiente ajuste, si se hace, ha de suavizar la unión junto a la línea de 992; dejar fuera el fondo distal y la silueta, no desplazarla para perseguir la coordenada del original.
+
+Sin dibujo nuevo: 992 retenida, máster intacto, archivado 27/100.

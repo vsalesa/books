@@ -27,3 +27,12 @@ Next: only move edges that can move without deforming an adjacent part. Measure 
 - **D4 (corrección):** over x1228–1256/y355–357 at threshold 180, the reference has 87/87 dark pixels connected to the upper strip; 992 and 1034 have 0/87. Even at 195 the new patch barely connects: the distal surround of 992 is lighter, not an equivalent sole shifted by a few pixels. Restrict changes to the verified contact line; do not make the pale background match dark fabric in the reference or compensate by changing the silhouette.
 
 No new drawing. 992 retained, master unchanged, archive 27/100.
+
+## Anchors that must stay fixed · 20 Dec, 05:00 Madrid
+
+[Measurements](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/anclaje_pos1034.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_anclaje_pos1034.py). Contrasts relative to the axis or contact line, at three smoothing scales.
+
+- **C2 (corrección):** the two 992 axes are 8 px apart at both y251 and y258 (σ=1). The 1034 keeps that spacing but shifts their midpoint +5 px at y251 and 0 px at y258. The failure is longitudinal, not just width. At y258 the reference axes are 7–8 px apart and the midpoint is 1.5–2 px left; at y251 the first axis touches the search boundary, so it is not a target. Do not shift the cord row by row: protect the lower span and solve both legs together.
+- **D4 (corrección):** at x1240 the 992 contact edge stays at y348.5 at all three scales and is unchanged in 1034, but the patch reverses distal contrast from −4.79 to +12.29. In the first 3–4 px beside contact, the relative step is −50.94 for 992 vs −43.71 in the reference, although their absolute positions differ. Any next correction should soften the join next to the retained contact line. Leave the distal background and silhouette alone, rather than chasing the reference coordinate.
+
+No new drawing: 992 retained, master untouched, archive 27/100.
