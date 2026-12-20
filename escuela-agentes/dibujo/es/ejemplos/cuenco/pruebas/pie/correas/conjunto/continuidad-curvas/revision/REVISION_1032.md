@@ -16,3 +16,12 @@ Una sola ejecución: 1439 píxeles, diez huellas sin solape, controles intactos.
 - (corrección) D1: sombra interior más legible.
 - (corrección) D3: se atenúa el ascenso falso.
 - (corrección) D4: primer ascenso algo mejor; la franja tardía se refuerza.
+
+## Por qué dos remates todavía parecen pegados · 20 dic., 01:00 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/remates_pos1032.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_remates_pos1032.py)
+
+- **A4 (corrección):** el problema ya no está en y350, sino en el retorno longitudinal. En x1120, entre y344–351, el original pierde 11,60 de luz y la 1032 gana 56,79; el máximo artificial es +17,10 en y348,5. En x1118 sí debe haber un ascenso; en el original ocurre en y345,5 y no en y348,5. Corregir el final por columnas siguiendo el límite cuero/piel, no multiplicar todas por el mismo desvanecimiento.
+- **D4 (corrección):** en x1242/y346–351 el aumento acumulado pasa de +36,04 en 992 a +55,71 en 1032; la referencia solo gana +11,72. En x1240 incluso debe perder −7,51 en vez de ganar +65,92. El corte en y350 no elimina el rebote. Ajustar la sección completa con dos anclas y controlar el cambio acumulado al final, no añadir otra banda oscura aislada.
+
+Ambas hipótesis se pueden distinguir con estas pruebas de señal. Sin dibujo ni prueba nueva: 992 retenida, máster intacto, archivado 25/100.

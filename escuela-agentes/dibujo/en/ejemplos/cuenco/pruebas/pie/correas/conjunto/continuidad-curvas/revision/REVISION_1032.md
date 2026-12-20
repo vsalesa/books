@@ -16,3 +16,12 @@ One execution: 1,439 pixels, ten non-overlapping footprints, controls unchanged.
 - (corrección) D1: inner shadow more legible.
 - (corrección) D3: false rise attenuated.
 - (corrección) D4: early rise improves locally but the late strip gets stronger.
+
+## Why two terminations still look pasted · Dec 20, 01:00 Madrid
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/remates_pos1032.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_remates_pos1032.py)
+
+- **A4 (corrección):** the longitudinal rebound is now the issue, not y350 alone. At x1120 through y344–351 the reference loses 11.60 luminance but 1032 gains 56.79; its false peak is +17.10 at y348.5. At x1118 there should be a rise, but at y345.5 rather than y348.5. Taper along the leather/skin boundary instead of applying the same fade to every column.
+- **D4 (corrección):** at x1242/y346–351 net light gain grows from +36.04 in retained 992 to +55.71 in 1032; the reference gains only +11.72. At x1240 the reference falls −7.51 instead of rising +65.92. Clipping at y350 does not remove the rebound. Fit the full section with both anchors and check the accumulated change, not another isolated dark strip.
+
+These signal checks distinguish the two hypotheses. No new drawing or trial: retained 992, master unchanged, archive 25/100.
