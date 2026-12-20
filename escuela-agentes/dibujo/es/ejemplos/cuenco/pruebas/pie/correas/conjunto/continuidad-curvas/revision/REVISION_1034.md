@@ -18,3 +18,12 @@ Una ejecución, 1748 píxeles, diez huellas disjuntas, 0/42 cierres; archivado 2
 - (corrección) D4: cae en la posición prevista, pero el parche se separa.
 
 Siguiente: limitar los cambios de geometría a bordes que puedan moverse sin deformar la pieza adyacente; medir ambos lados de C2 como par unido y evaluar si la base ya permite representar D4 sin otro parche.
+
+## Dos pruebas contra el parche local · 20 dic., 04:30 Madrid
+
+[Mediciones](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/pares_pos1034.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_pares_pos1034.py). C2: cuatro crestas de contraste por sección; no equivalen a cuatro límites físicos. D4: continuidad de la zona oscura hacia la suela a cuatro umbrales, no una segmentación de materiales.
+
+- **C2 (corrección):** en y249 la segunda franja mide 5 px entre crestas en el original, 8 px en 992 y 4 px en 1034. A la vez la primera pierde una cresta detectable en 1034. Mover una arista mejoró su coordenada a costa de deformar las dos ramas. Si se retoca, medir el eje de cada rama entre el nudo y y257–265; conservar simultáneamente la continuidad de ambas y la distancia entre ellas. Una cresta ausente no se rellena con una falsa.
+- **D4 (corrección):** en el tramo x1228–1256/y355–357, con umbral 180, el original tiene 87/87 píxeles oscuros conectados a la franja alta, 992 y 1034 tienen 0/87. Incluso a 195 la nueva mancha apenas conecta: el entorno distal de la 992 es más claro, no una suela equivalente desplazada unos píxeles. Limitar la corrección a la línea de contacto verificable; no intentar igualar el fondo claro al tejido oscuro de referencia ni cambiar la silueta para compensarlo.
+
+No se dibuja otra variante. 992 retenida, máster intacto, archivado 27/100.

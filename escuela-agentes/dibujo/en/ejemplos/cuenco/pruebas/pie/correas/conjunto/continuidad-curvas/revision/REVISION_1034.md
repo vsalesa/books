@@ -18,3 +18,12 @@ One rendering, 1748 pixels, ten disjoint masks, 0/42 closed checks; archive 27/1
 - (corrección) D4: fall moves into place but looks detached.
 
 Next: only move edges that can move without deforming an adjacent part. Measure both sides of C2 as a coupled pair, and check whether the base supports D4 without another patch.
+
+## Two checks against local patching · 20 Dec, 04:30 Madrid
+
+[Measurements](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/pares_pos1034.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_pares_pos1034.py). C2: four contrast ridges per cross-section, not four physical boundaries. D4: connectivity of dark pixels to the upper sole strip at four thresholds, not a material segmentation.
+
+- **C2 (corrección):** at y249 the second strip spans 5 px between ridges in the reference, 8 px in 992 and 4 px in 1034. The first strip simultaneously loses a detectable ridge in 1034. Moving one edge improved its coordinate at the expense of the two cord legs. For the next change, measure each leg's axis between the knot and y257–265; retain both continuity and spacing. Do not invent a ridge where none was detected.
+- **D4 (corrección):** over x1228–1256/y355–357 at threshold 180, the reference has 87/87 dark pixels connected to the upper strip; 992 and 1034 have 0/87. Even at 195 the new patch barely connects: the distal surround of 992 is lighter, not an equivalent sole shifted by a few pixels. Restrict changes to the verified contact line; do not make the pale background match dark fabric in the reference or compensate by changing the silhouette.
+
+No new drawing. 992 retained, master unchanged, archive 27/100.
