@@ -62,3 +62,13 @@ Results depend on chosen anchors and windows, not independent visual tests. Long
 - **D3:** 1 and 3 px are available, versus indicated minima of 5 and 7; do not paint the lower part in isolated pieces. Keep D5 and the rest of D protected.
 
 Only one of eight ends meets the cosine criterion. Do not use these four profiles as patches. Next: trace a continuous material boundary from anchor to anchor (starting with A4) and rebuild the two faces together. If the real corridor offers no extra room, reduce the local intervention instead of forcing the join. Reproduce: `python margen_empalme_pos1037.py ORIGINAL RETAINED PNG_1037 OUTPUT.csv`. 992 retained, 30/100.
+
+## 20 Dec, 15:00 Madrid · A4: locate the boundary before joining it
+
+[Tracks on all three sheets](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/frontera_a4_pos1037.jpg) · [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/frontera_a4_pos1037.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/seguir_frontera_a4_pos1037.py). Positive-slope tracking over 34 rows, at two scales with a jump penalty. Cyan means supported at both scales within the window; orange means unconfirmed. This is a tonal guide, not a mask or width measurement.
+
+- **y339–346:** confirmed central span, x1118.5–1120.5 in the reference versus x1111.5–1114.5 in 992. The 1037 track barely moves; the halo did not replace the edge.
+- **y350–353:** the two tracks are already 1 px apart at x1116.5 and x1115.5. Preserve this segment; do not extend the central shift into the sole.
+- **y334–338 and y347–348:** the path is not supported at both scales. A regularized track alone cannot anchor the join. Above y334, the reference relief and 992 edge have not been shown to correspond. Before painting, establish which face owns each signal at these joins.
+
+There is not enough evidence for a mask joining both ends; do not fill it from the orange line. Reproduce: `python seguir_frontera_a4_pos1037.py ORIGINAL RETAINED PNG_1037 OUTPUT_PREFIX`. No new drawing; 992 retained, 30/100.

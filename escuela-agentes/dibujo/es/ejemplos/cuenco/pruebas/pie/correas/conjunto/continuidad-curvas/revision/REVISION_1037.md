@@ -62,3 +62,13 @@ Resultados dependientes de anclas y ventanas, no de ensayos visuales independien
 - **D3:** hay 1 y 3 px y el mínimo indicado es 5 y 7; la parte baja no debe pintar por tramos sueltos. D5 y el resto de D se mantienen protegidos.
 
 Solo uno de los ocho extremos pasa el criterio cosenoidal. No usar estos cuatro perfiles como parches. Siguiente: trazar una frontera material continua de ancla a ancla (para A4 primero) y reconstruir las dos caras juntas; si el corredor real no da más espacio, reducir la intervención local en vez de forzar una unión. Reproducir: `python margen_empalme_pos1037.py ORIGINAL RETENIDA PNG_1037 SALIDA.csv`. 992 retenida, 30/100.
+
+## 20 dic., 15:00 Madrid · A4: localizar la frontera antes del empalme
+
+[Perfiles sobre las tres láminas](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/frontera_a4_pos1037.jpg) · [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/frontera_a4_pos1037.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/seguir_frontera_a4_pos1037.py). Seguimiento de pendiente positiva a lo largo de 34 filas, con dos escalas y coste por saltos. Turquesa significa respaldado en ambas escalas dentro de la ventana; naranja, no confirmado. Es una guía tonal, no la máscara ni una medición de anchura.
+
+- **y339–346:** tramo central confirmado, x1118,5–1120,5 en original frente a x1111,5–1114,5 en la 992. La 1037 apenas mueve la trayectoria; confirma que el halo no sustituyó el borde.
+- **y350–353:** los dos trazados ya quedan a 1 px en x1116,5 y x1115,5. Es un tramo que se debe preservar; no extender el desplazamiento del centro hasta la suela.
+- **y334–338 y y347–348:** no continúan con respaldo de las dos escalas. El trayecto solo regularizado no es ancla; por encima de y334 no se ha demostrado homología entre el relieve del original y el borde de la 992. Antes de pintar, resolver a qué cara pertenecen las señales en esas uniones.
+
+No hay apoyo aún para una máscara que empalme ambos extremos; no usar la línea naranja para rellenarla. Reproducir: `python seguir_frontera_a4_pos1037.py ORIGINAL RETENIDA PNG_1037 BASE_DE_SALIDA`. Sin nuevo dibujo; 992 retenida, 30/100.
