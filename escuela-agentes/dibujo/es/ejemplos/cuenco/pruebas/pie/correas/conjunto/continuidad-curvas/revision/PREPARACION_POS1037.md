@@ -20,7 +20,7 @@ No hay diez correcciones nuevas con empalmes verificados. Las zonas con señal c
 | C3 | Candidato condicionado: recuperar el par claro-oscuro y211–217 sin tocar x≥1254; no reaplicar el parche de 1036. |
 | C4 | Candidato condicionado: devolver el giro interior a su curva y185–199; preservar el contorno exterior y el tramo de homología dudosa y207–217. |
 | D1 | Fuera de cambios nuevos: la caída local de 1037 ya está medida. No extenderla por analogía a otras filas. |
-| D2 | Fuera: no hay nueva separación comprobada entre marca y sombra propia. |
+| D2 | Candidato condicionado: recuperar giro interior y272–284, sin mover silueta ni tocar D3. |
 | D3 | Candidato condicionado: rehacer el giro cerca de y287–291; falta recorrido a las dos caras, no proyectarlo hacia y285. |
 | D4 | Fuera de cambios nuevos: evidencia de contacto en 1035 en x1240/y348,5. Preservar el tramo distal; no dibujar una segunda suela. |
 | D5 | Candidato condicionado: devolver continuidad a la piel en y266–270. Proteger x≥1264, el cordón y la sombra real, incluida la invasión original de y254–262. |
@@ -43,3 +43,13 @@ Las 47 secciones se midieron a dos escalas y se miraron con superposición al 50
 Nueve candidatos condicionados, no nueve cambios autorizados. No se rasterizó ningún cambio.
 
 [Overlay](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/recorridos_a2_a3_b3_pos1037.jpg) · [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/recorridos_a2_a3_b3_pos1037.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/recorridos_a2_a3_b3_pos1037.py).
+
+## 18:00 Madrid · D2: un plano interior independiente del perfil
+
+D2 pasa a candidato condicionado, no para desplazar la silueta como en ensayos antiguos. Con el original registrado encima se ve que la cara interior casi plana está perdiendo un giro. Se midieron 27 filas a dos escalas con ventanas separadas para subida interior, retorno y contorno. En y276 a σ1,4, la subida interior original es +11,89 en x1280,5 frente a −0,62 en la mejor posición de la 992, aunque la silueta sigue teniendo un salto fuerte (+22,99). En y284 ocurre lo mismo (+11,25 frente a +0,11). La 1037 no lo corrige.
+
+Preparar un cambio de plano solo en el interior (y272–284, sin alcanzar x≥1290), con entrada y salida guiadas por el cuero vecino. En y280 el retorno fino se pierde a σ1,4 también en el original; no dibujar una raya negativa para rellenarlo. Dejar fuera del ajuste la silueta y y≥287, donde empieza el corredor de D3. Confirmar empalmes antes de pintar.
+
+Diez candidatos identificados, aún no diez intervenciones comprobadas. La siguiente preparación debe comprobar las uniones y el solape de los diez corredores antes de una ejecución conjunta. Sin nuevo dibujo; 992 retenida, 30/100.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/planos_d2_pos1037.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/planos_d2_pos1037.py).

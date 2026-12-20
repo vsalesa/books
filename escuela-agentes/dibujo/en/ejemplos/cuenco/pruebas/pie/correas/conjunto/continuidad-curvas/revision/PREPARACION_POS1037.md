@@ -20,7 +20,7 @@ Ten new corrections with verified joins are not ready. Do not execute the well-s
 | C3 | Conditional: restore the continuous light-dark pair over y211–217 without touching x≥1254; do not reuse the 1036 patch. |
 | C4 | Conditional: restore the inner turn over y185–199; preserve the outer contour and ambiguous y207–217. |
 | D1 | Not new: the 1037 local fall was measured. Do not extend it to other rows by analogy. |
-| D2 | Excluded: no new verified separation between mark and body shadow. |
+| D2 | Conditional: restore the inner turn over y272–284, leaving silhouette and D3 untouched. |
 | D3 | Conditional: rebuild the turn near y287–291; verify joins on both faces without projecting it toward y285. |
 | D4 | Not new: 1035 local contact evidence at x1240/y348.5. Preserve the distal section; do not add a second sole. |
 | D5 | Conditional: restore skin continuity over y266–270. Protect x≥1264, the cord and real shadow, including the original shadow's reach at y254–262. |
@@ -43,3 +43,13 @@ When ten distinct compatible corrections are supported, apply them together once
 Nine conditional candidates, not nine cleared changes. No drawing edits were rasterized.
 
 [Overlay](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/recorridos_a2_a3_b3_pos1037.jpg) · [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/recorridos_a2_a3_b3_pos1037.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/recorridos_a2_a3_b3_pos1037.py).
+
+## 18:00 Madrid · D2: an inner plane independent of the silhouette
+
+D2 becomes conditional, not as a silhouette shift like the earlier trials. The registered overlay shows that the almost flat inner face loses a turn. We measured 27 rows at two scales with separate windows for the inner rise, the return and the contour. At y276 and σ1.4, the original inner rise is +11.89 at x1280.5 versus −0.62 at the best position in 992, while its silhouette still has a strong jump (+22.99). The same holds at y284 (+11.25 versus +0.11). 1037 does not fix it.
+
+Prepare an interior plane change only (y272–284, without reaching x≥1290), with both ends guided by adjacent leather. At y280 the narrow return also disappears in the original at σ1.4; do not draw a dark line to fill the gap. Keep the silhouette and y≥287, where the D3 corridor starts, outside the edit. Confirm joins before drawing.
+
+Ten candidates identified, not ten cleared changes. Next, check joins and overlap for all ten corridors before one combined execution. No new drawing; 992 retained, archive 30/100.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/planos_d2_pos1037.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/planos_d2_pos1037.py).
