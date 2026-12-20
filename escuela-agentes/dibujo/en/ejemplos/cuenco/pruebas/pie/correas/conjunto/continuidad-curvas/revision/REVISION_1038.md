@@ -42,3 +42,14 @@ No new drawing. 1038 not adopted, 992 retained, archive 31/100.
 Do not repeat a luminance-only correction at higher strength. No new drawing; 992 retained, archive 31/100.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/contrastes_rgb_pos1038.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/contrastes_rgb_pos1038.py).
+
+## 21:00 Madrid · Which face owns the intermediate strip
+
+Five-row medians from three nonoverlapping windows, compared within each image rather than copying absolute reference values. The recorded signals are luminance and R−B/R−G. The windows are for diagnosis, not painting masks.
+
+- **A4, y342:** in the reference, x1113–1116 belongs to the dark luminance side (−9.97 relative to x1105–1109, −68.75 relative to x1123–1127). In 992 it behaves like skin (+76.72 relative to the dark side); 1038 reduces the discrepancy but still gives +64.51. R−B in that strip matches the light side of 992, not the side it should rejoin. The next change must replace the face rather than weaken the current edge.
+- **C4, y194:** x1263–1264 is +50.46 lighter than x1266–1267 in the reference, versus −18.53 in 992 and −4.75 in 1038. 1038 moves the contrast in the right direction without reversing the relationship. Uniformly darkening x1263–1264 would not fix the turn: preserve the strip's relative light and first understand the join to the dark side, which already reaches the x≥1267 guard. Do not shift that guard.
+
+This is not enough evidence to paint the ends or repeat the 1038 method. No new drawing; 992 retained, archive 31/100.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/anclas_caras_pos1038.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/anclas_caras_pos1038.py).

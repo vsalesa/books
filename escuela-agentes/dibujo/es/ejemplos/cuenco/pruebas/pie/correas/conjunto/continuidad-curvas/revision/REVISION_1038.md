@@ -42,3 +42,14 @@ El ajuste 1038 conserva exactamente R−B y R−G de la 992 en todo el recorte; 
 No repetir una corrección solo de luminancia con más fuerza. Sin nuevo dibujo; 992 retenida, archivado 31/100.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/contrastes_rgb_pos1038.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/contrastes_rgb_pos1038.py).
+
+## 21:00 Madrid · Qué cara debe ocupar la franja intermedia
+
+Medianas de cinco filas y tres ventanas disjuntas, comparadas dentro de cada imagen para no copiar valores absolutos del original. Se recoge luminancia y diferencias R−B/R−G. Las ventanas son zonas de diagnóstico, no máscaras para pintar.
+
+- **A4, y342:** en el original la franja x1113–1116 pertenece al lado oscuro en luminancia (−9,97 respecto a x1105–1109, −68,75 respecto a x1123–1127). En 992 se comporta como la piel (+76,72 respecto al lado oscuro); 1038 reduce la discrepancia pero sigue en +64,51. R−B en esa franja coincide con el lado claro de la 992, no con el lado al que debe volver. El cambio siguiente debe sustituir la cara, no bajar el contraste del borde actual.
+- **C4, y194:** x1263–1264 es +50,46 más clara que x1266–1267 en el original, pero −18,53 en 992 y −4,75 en 1038. La 1038 mueve el contraste en la dirección correcta sin invertir la relación. El giro no se arregla oscureciendo uniformemente x1263–1264: hay que conservar la luz relativa de esa franja y entender primero el empalme con el lado oscuro, que ya roza la protección x≥1267. No mover esa protección.
+
+No es evidencia suficiente para pintar los extremos ni para reaplicar el método de 1038. Sin nuevo dibujo; 992 retenida, archivado 31/100.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/anclas_caras_pos1038.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/anclas_caras_pos1038.py).
