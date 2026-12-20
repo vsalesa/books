@@ -39,3 +39,11 @@ Para salir del retoque por parches: separar planos visibles en el estudio 992 (c
 - **C3/C4:** aunque no hubo una edición C4 propia en 1035, otra huella llegó a 10 píxeles del cuero atribuido a C4 (x1254–1255, y211–217). Las huellas de edición no se solapaban entre sí, pero eso no protegía materiales vecinos. En la siguiente prueba, bloquear esa franja antes de componer C3.
 
 Sin dibujo nuevo. 992 retenida, máster intacto, archivado 28/100.
+
+## Controles antes de conservar un candidato · 20 dic., 08:00 Madrid
+
+[Verificador](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/verificar_controles_pos1035.py) · [Resultados](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/controles_pos1035.csv). Comprobación automática en el recorte de 992: franja vecina y exterior de C4, anclas inferiores de C2, fondo distal D4 y núcleo de sombra D5. En modo estricto devuelve 2 si se cambia una zona fija; la curvatura del cordón se marca aparte para revisión a tres escalas.
+
+Probado con 992 intacta (salida 0) y con las imágenes 1033–1035 ya publicadas, sin redibujarlas. Rechaza los cambios distales de 1033 y 1034, detecta la curvatura artificial de C2 en 1034 y encuentra 14 píxeles en la protección rectangular de C4 en 1035. Esto no contradice el recuento anterior de diez píxeles: aquel exigía que quedaran dentro del polígono de cuero, mientras este control añade margen.
+
+El control no sustituye al cotejo visual: no detecta por sí solo la franja borrosa de D5 en 1035. Sin dibujo nuevo, 992 retenida, máster intacto, archivado 28/100.

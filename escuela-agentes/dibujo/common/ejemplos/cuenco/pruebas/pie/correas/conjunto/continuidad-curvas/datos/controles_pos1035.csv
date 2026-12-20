@@ -1,0 +1,33 @@
+trial,control,result,value,measure
+keep,C4_neighbor_hold,clear,0,changed pixels
+keep,C4_outer_hold,clear,0,changed pixels
+keep,C2_lower_hold,clear,0,changed pixels
+keep,D4_distal_hold,clear,0,changed pixels
+keep,D5_shadow_hold,clear,0,changed pixels
+keep,C2_turn_sigma_0.6,clear,0.0,"bend increase, px per row"
+keep,C2_turn_sigma_1,clear,0.0,"bend increase, px per row"
+keep,C2_turn_sigma_1.4,clear,0.0,"bend increase, px per row"
+CARAS_1033,C4_neighbor_hold,clear,0,changed pixels
+CARAS_1033,C4_outer_hold,clear,0,changed pixels
+CARAS_1033,C2_lower_hold,clear,0,changed pixels
+CARAS_1033,D4_distal_hold,blocked,110,changed pixels
+CARAS_1033,D5_shadow_hold,clear,0,changed pixels
+CARAS_1033,C2_turn_sigma_0.6,clear,0.0,"bend increase, px per row"
+CARAS_1033,C2_turn_sigma_1,clear,0.0,"bend increase, px per row"
+CARAS_1033,C2_turn_sigma_1.4,clear,0.0,"bend increase, px per row"
+CORREDORES_1034,C4_neighbor_hold,blocked,10,changed pixels
+CORREDORES_1034,C4_outer_hold,clear,0,changed pixels
+CORREDORES_1034,C2_lower_hold,clear,0,changed pixels
+CORREDORES_1034,D4_distal_hold,blocked,78,changed pixels
+CORREDORES_1034,D5_shadow_hold,clear,0,changed pixels
+CORREDORES_1034,C2_turn_sigma_0.6,review,1.0,"bend increase, px per row"
+CORREDORES_1034,C2_turn_sigma_1,review,1.0,"bend increase, px per row"
+CORREDORES_1034,C2_turn_sigma_1.4,review,0.833,"bend increase, px per row"
+ANCLAS_1035,C4_neighbor_hold,blocked,14,changed pixels
+ANCLAS_1035,C4_outer_hold,clear,0,changed pixels
+ANCLAS_1035,C2_lower_hold,clear,0,changed pixels
+ANCLAS_1035,D4_distal_hold,clear,0,changed pixels
+ANCLAS_1035,D5_shadow_hold,clear,0,changed pixels
+ANCLAS_1035,C2_turn_sigma_0.6,clear,0.167,"bend increase, px per row"
+ANCLAS_1035,C2_turn_sigma_1,clear,0.167,"bend increase, px per row"
+ANCLAS_1035,C2_turn_sigma_1.4,clear,0.0,"bend increase, px per row"

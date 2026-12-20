@@ -39,3 +39,11 @@ To move beyond patching, separate the visible surfaces in 992 (leather, skin, co
 - **C3/C4:** although 1035 had no dedicated C4 edit, another footprint reached 10 pixels attributed to C4 leather (x1254–1255, y211–217). Disjoint editing masks did not protect neighboring materials. Block that strip before compositing C3 in the next test.
 
 No new drawing. 992 retained, master unchanged, archive 28/100.
+
+## Controls before retaining a candidate · 20 Dec, 08:00 Madrid
+
+[Checker](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/verificar_controles_pos1035.py) · [Results](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/controles_pos1035.csv). Automatic checks on the 992 framing: C4 neighbor strip and outer edge, C2 lower anchors, D4 distal surround and D5 shadow core. Strict mode exits 2 if a fixed control changes. Cord curvature is separately flagged for review at three scales.
+
+Tested against unchanged 992 (exit 0) and the existing 1033–1035 images, without drawing them again. It rejects the distal edits in 1033 and 1034, flags artificial C2 curvature in 1034 and finds 14 pixels in the rectangular C4 protection in 1035. The previous count of ten required those pixels to fall within the leather polygon; this control adds a margin.
+
+It does not replace visual comparison: it does not by itself detect the blurred D5 strip in 1035. No new drawing, 992 retained, master unchanged, archive 28/100.
