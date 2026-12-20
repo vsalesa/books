@@ -85,3 +85,28 @@ B1 joins B2, C1, C2 and D4 as the fifth isolatable contribution. The minimum of 
 - **D1/D5**: not ready. D1 jumps between incompatible offsets/directions; D5 has no matching fall in 992 at both scales. Protect the Achilles shadow and separate the planes before editing.
 
 These five targets prepare new corrections; the five isolated contributions from older trials do not count as new changes toward the minimum. No trial 1037 was generated. From scripts/, run `python anclas_reconstruccion_pos1036.py ORIGINAL RETAINED OUTPUT.csv`. 992 retained, 29/100.
+
+## 20 Dec, 12:00 Madrid · Plan 1037: rebuild material planes
+
+[Reference and 992, five crops](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/pares_material_pos1036.jpg) · [Tonal pairs](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/pares_material_pos1036.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/pares_material_pos1036.py). These are value signals, not widths. Two scales and three-line medians. See the preceding section for the first five findings. Ten scoped new interventions for **one output**; not executed yet.
+
+- A1 (corrección): replace the harsh lower transition with one anchored ramp; protect the ridge.
+- A2 (corrección): rebuild the visible strip's rise and fall without moving the occlusion.
+- A3 (corrección): rebuild the leather-to-skin turn as a pair, without dragging skin. At y346 the reference falls at x1064.5 and rises at x1068.5; 992 lacks the rise at both scales.
+- A4 (corrección): rebuild the profile and taper per column, not horizontally.
+- A5 (corrección): follow the diagonally rising shoulder in y365–375 (x1141.5→1125.5 at σ 1.4). Gradually taper the fall toward y373, where it weakens. Do not draw a fixed line.
+- B1: do not redo the tangent; retain the 1035 contribution separately.
+- B2: do not move the ramp; retain the 1036 valley separately.
+- B3 (corrección): soften the false inner contact edge from within the leather face. At x1158, 992 falls −12.69 at y338.5 with no matching fall shown there; the next reference minimum hits the search limit at y352.5. Do not move the sole or fill the gap.
+- B4 (corrección): model the shoulder and nearby fall together (x1209, y347.5→353.5 at σ 1.4); do not drag the sole's distal rise.
+- C1: do not brighten the whole face; 1032 contribution stays separate.
+- C2: protect the cord; 1036 tonal contribution stays separate.
+- C3: exclude; relief remains ambiguous next to the neighboring strip.
+- C4 (corrección): recover the upper inner turn and taper before the join; hold the outer silhouette fixed.
+- D1 (corrección): rebuild only the inner fall x1268.5→1271.5 in y243–253, with lower confidence at y249; the rise jumps 7 px between rows, so do not use it to move the profile.
+- D2: protected; competing edge signals.
+- D3 (corrección): recover the lower curve only at y287–291, excluding competing peaks at y285.
+- D4: contact and background protected; 1035 contribution stays separate.
+- D5: protected where no matching fall is found, with no lightening or shadow shift.
+
+Before drawing: measured anchors, disjoint masks, cord and shadows protected. If one of the ten edits loses support after outlining it, revise the plan; do not pad. Older contributions do not count toward the minimum. Reproduce with `python pares_material_pos1036.py ORIGINAL RETAINED OUTPUT_PREFIX`. 992 retained, 29/100.

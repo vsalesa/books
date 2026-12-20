@@ -85,3 +85,28 @@ B1 se suma a B2, C1, C2 y D4 como quinto aporte aislable. No se alcanza el míni
 - **D1/D5**: no listos. D1 salta entre señales de signo/dirección incompatibles; D5 no tiene caída homologable en 992 a ambas escalas. Proteger sombra del Aquiles y volver a separar planos.
 
 Estos cinco objetivos preparan correcciones nuevas; los cinco aportes aislados de pruebas previas no se cuentan como cambios nuevos para alcanzar el mínimo. No se generó prueba 1037. Reproducir desde scripts/: `python anclas_reconstruccion_pos1036.py ORIGINAL RETENIDA SALIDA.csv`. 992 retenida, 29/100.
+
+## 20 dic., 12:00 Madrid · Plan 1037: reconstrucción por caras
+
+[Original y 992, cinco recortes](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/pares_material_pos1036.jpg) · [Pares tonales](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/pares_material_pos1036.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/pares_material_pos1036.py). Son señales de valor, no anchuras. Dos escalas y medianas de tres líneas. Para los cinco primeros diagnósticos, véase la sección anterior. Diez intervenciones nuevas acotadas para **una sola salida**; aún no ejecutadas.
+
+- A1 (corrección): sustituir transición inferior dura por una sola rampa anclada; proteger el lomo.
+- A2 (corrección): reconstruir subida y bajada de la tira visible, sin trasladar la oclusión.
+- A3 (corrección): reconstruir el giro cuero–piel como par, no arrastrar piel. En y346 el original cae en x1064,5 y sube en x1068,5; 992 no conserva la subida a las dos escalas.
+- A4 (corrección): reconstruir el perfil y cerrar por columna, sin apagado horizontal.
+- A5 (corrección): seguir el hombro claro oblicuo de y365–375 (x1141,5→1125,5 a σ 1,4). Atenuar gradualmente la caída hacia y373, donde pierde fuerza. No trazar una línea fija.
+- B1: no rehacer la tangente; guardar el aporte de 1035 por separado.
+- B2: no mover la rampa; guardar el valle de 1036 por separado.
+- B3 (corrección): amortiguar el falso borde de apoyo interior, desde la cara de cuero. En x1158 la 992 cae −12,69 en y338,5, con caída homóloga no demostrada allí; el próximo mínimo del original toca el límite y352,5. No desplazar la suela ni rellenar el hueco.
+- B4 (corrección): modelar el hombro y su caída cercana juntos (x1209, y347,5→353,5 a σ 1,4); no arrastrar la subida distal de la suela.
+- C1: no aclarar toda la cara; aporte 1032 por separado.
+- C2: cordón protegido; aporte tonal 1036 por separado.
+- C3: fuera; el relieve sigue siendo ambiguo junto al tramo vecino.
+- C4 (corrección): recuperar giro interior alto y empalmar antes de la unión; contorno exterior fijo.
+- D1 (corrección): reconstruir solo la caída interna x1268,5→1271,5 en y243–253, con menor confianza en y249; la subida salta 7 px entre filas, no usarla para mover perfil.
+- D2: protegido; señales de borde contradictorias.
+- D3 (corrección): recuperar curva inferior solo y287–291, sin los picos competidores de y285.
+- D4: contacto y fondo protegidos; aporte 1035 por separado.
+- D5: protegido donde falta caída homóloga, sin aclarado ni traslado de sombra.
+
+Antes de dibujar: anclas medidas, máscaras disjuntas, cordón y sombras protegidos; si una de las diez intervenciones no tiene soporte tras delimitarla, volver a planificar, no completar con relleno. No se cuenta ningún aporte antiguo para el mínimo. Reproducir: `python pares_material_pos1036.py ORIGINAL RETENIDA BASE_DE_SALIDA`. 992 retenida, 29/100.
