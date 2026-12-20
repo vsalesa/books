@@ -64,3 +64,14 @@ I reused the anchored profile per channel with a shared centre, using colours fr
 Do not use these profiles as masks. For A4, check a wider colour transition without carrying the old stripe. For C4, distinguish the turn from the change of face to avoid using protected space. 992 retained, archive 31/100.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/secciones_rgb_pos1038.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/secciones_rgb_pos1038.py).
+
+## 22:00 Madrid · How much colour contrast fits without changing the anchors
+
+A necessary bound, not a painted profile. Inside the target, use the reference's total R−B or R−G variation; outside it, limit each step to the p90 reference slope of that section. The 992 endpoints are fixed. If the endpoint difference exceeds the available sum, it cannot fit under this rule; a smaller difference still does not prove a smooth join.
+
+- **A4, y342, σ1.4, R−B:** the 992 anchors differ by 5.03; the selected limit permits 3.96. This is the only one of 20 A4 measurements that fails but lies in the central span. Slightly broadening the colour transition does not solve it under the same anchors and cap. Find a stable sample from the dark face rather than moving endpoints for convenience.
+- **C4, y194, σ1.4, R−B:** the signed anchor difference is −0.08 and the reference target drop is −2.36. To reproduce it with both ends fixed, another portion has to rise by +2.28. That the total budget allows it does not locate a face that can support the return. Identify where the rise belongs or adjust the target without moving the protected contour.
+
+No new drawing. 992 retained, archive 31/100.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/margen_color_pos1038.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/margen_color_pos1038.py).

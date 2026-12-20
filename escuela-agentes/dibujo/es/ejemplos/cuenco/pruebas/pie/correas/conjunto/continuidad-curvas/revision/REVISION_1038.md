@@ -64,3 +64,14 @@ Reutilicé el perfil anclado, esta vez por los tres canales con un centro común
 No usar estos perfiles como máscaras. Para A4, comprobar un color de transición más ancho sin arrastrar la raya antigua. Para C4, separar el giro del cambio de cara para no comerse el margen protegido. 992 retenida, archivado 31/100.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/secciones_rgb_pos1038.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/secciones_rgb_pos1038.py).
+
+## 22:00 Madrid · Cuánto contraste de color cabe sin cambiar las anclas
+
+Cota necesaria, no un perfil pintado. En la diana se usa la variación total R−B o R−G del original; fuera de ella se limita cada paso al p90 de la pendiente original de esa sección. Los extremos de la 992 se mantienen. Si la diferencia entre extremos excede la suma disponible, no cabe bajo ese criterio; si queda por debajo, aún hay que demostrar un empalme suave.
+
+- **A4, y342, σ1,4, R−B:** las anclas de la 992 difieren 5,03; la sección admite 3,96 con el límite elegido. Es la única de 20 medidas de A4 que no cabe, pero está en pleno tramo central. Ensanchar un poco el paso de color no basta bajo las mismas anclas y el mismo límite. Hay que buscar una muestra estable de la cara oscura, no modificar los extremos por conveniencia.
+- **C4, y194, σ1,4, R−B:** la diferencia firmada entre anclas es −0,08 y el descenso original en la diana −2,36. Para obtenerlo manteniendo los extremos, otra parte del recorrido tendría que subir +2,28. Que el presupuesto total alcance no identifica una cara que admita ese retorno. Localizar la subida real o ajustar la diana, sin mover el contorno protegido.
+
+Sin nuevo dibujo. 992 retenida, archivado 31/100.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/margen_color_pos1038.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/margen_color_pos1038.py).
