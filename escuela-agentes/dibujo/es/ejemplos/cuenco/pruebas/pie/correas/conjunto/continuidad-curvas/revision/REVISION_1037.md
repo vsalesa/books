@@ -41,3 +41,13 @@ Reproducir desde scripts/: `python masa_transicion_pos1037.py ORIGINAL RETENIDA 
 - **y333–335 y y348–350:** sin anclas de sustitución. Antes de rasterizar, verificar el empalme longitudinal ahí y evitar que el perfil vuelva de golpe al borde anterior. No suavizar fuera de la franja.
 
 Control sintético: desplaza el máximo 6 px sin cambiar los exteriores y rechaza una diana que invade el empalme. Reproducir: `python seccion_completa_a4_pos1037.py ORIGINAL RETENIDA PNG_1037 SALIDA.csv`. No es una nueva ejecución de dibujo ni una mejora visual confirmada; 992 retenida, 30/100.
+
+## 20 dic., 14:00 Madrid · Extensión de perfiles anclados: A1, C4 y D3
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/extender_perfil_pos1037.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/extender_perfil_pos1037.py). Mismo núcleo y empalmes que A4, parametrizados por eje, signo y límites. Comprobadas 15 secciones a dos escalas; no se ha creado una imagen. La repetición de A4 con el núcleo compartido reproduce íntegramente su CSV anterior.
+
+- **A1**: mejora la posición numérica en 10/12 medidas frente a 1037. En x1022 la 1037 dejaba el pico en y302,5; el perfil lo sitúa en y298,5 a ambas escalas. La masa de la diana a σ 1,4 sube de 17,70 a 45,04, todavía por debajo de 66,07. Proteger lomo y densidad del cuero; no subir luz para igualar esa masa.
+- **C4**: mejora la posición en 12/12 medidas y no se cambia x≥1267. En y187, σ 1,4, vieja 43,37→13,27 y diana 1,46→24,46 (original 43,30). Hay margen para corregir el giro interior sin mover el contorno, no para prometer contraste igual.
+- **D3**: mejora la posición en 4/6 medidas. En y289 el pico pasa de x1272,5 a x1276,5 a σ 1,4; la masa diana queda 14,27 frente a 43,95. No compensar con una raya oscura; no extender hacia y285 ni invadir D5.
+
+Resultados dependientes de anclas y ventanas, no de ensayos visuales independientes. Pendiente comprobar empalmes entre secciones y superficies receptoras. Ejecutar desde scripts/: `python extender_perfil_pos1037.py ORIGINAL RETENIDA PNG_1037 SALIDA.csv`. 992 retenida, 30/100.

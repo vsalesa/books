@@ -41,3 +41,13 @@ Reproduce from scripts/: `python masa_transicion_pos1037.py ORIGINAL RETAINED PN
 - **y333–335 and y348–350:** no replacement anchors. Before rasterizing, check the longitudinal join there and keep the profile from snapping back to its old edge. Do not smooth beyond the strip.
 
 Synthetic control: displaces the peak by 6 px without changing the exterior and rejects a target intruding on the join. Reproduce: `python seccion_completa_a4_pos1037.py ORIGINAL RETAINED PNG_1037 OUTPUT.csv`. No new drawing or confirmed visual improvement; 992 retained, 30/100.
+
+## 20 Dec, 14:00 Madrid · Extending anchored profiles: A1, C4 and D3
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/extender_perfil_pos1037.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/extender_perfil_pos1037.py). Same core and collars as A4, parameterized by axis, sign and bounds. 15 sections checked at two scales; no image created. The shared core reproduces the previous A4 CSV exactly.
+
+- **A1**: numerical position improves in 10/12 measurements versus 1037. At x1022, 1037 left the peak at y302.5; the profile places it at y298.5 at both scales. Target mass at σ 1.4 rises from 17.70 to 45.04, still below 66.07. Protect the ridge and leather density; do not brighten to match that mass.
+- **C4**: position improves in 12/12 measurements and x≥1267 remains fixed. At y187 and σ 1.4, old mass 43.37→13.27 and target 1.46→24.46 (reference 43.30). There is room to correct the inner turn without moving the silhouette, not to promise equal contrast.
+- **D3**: position improves in 4/6 measurements. At y289 the peak moves from x1272.5 to x1276.5 at σ 1.4; target mass is 14.27 versus 43.95. Do not compensate with a dark line, extend toward y285 or enter D5.
+
+Results depend on chosen anchors and windows, not independent visual tests. Longitudinal joins and receiving surfaces remain to be checked. From scripts/: `python extender_perfil_pos1037.py ORIGINAL RETAINED PNG_1037 OUTPUT.csv`. 992 retained, 30/100.

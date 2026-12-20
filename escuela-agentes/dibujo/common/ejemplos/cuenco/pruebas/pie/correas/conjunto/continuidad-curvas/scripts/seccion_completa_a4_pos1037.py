@@ -6,6 +6,7 @@ from PIL import Image
 from scipy.interpolate import CubicHermiteSpline
 from scipy.ndimage import gaussian_filter1d
 from lote_planos_1015 import lum,registered
+from perfil_anclado import collared_profile
 
 # Measured reference rise, plus untreated rows above/below to test the limits.
 STATIONS={333:None,335:None,337:1115.5,339:1119.5,341:1119.5,342:1119.5,
@@ -40,33 +41,7 @@ def model(v,center):
     return p
 
 def collared(v,center):
-    """Preserve boundary slope in receiver collars, enforce order only in the core."""
-    a,b=v[L-X[0]],v[R-X[0]]
-    left=a-v[L-1-X[0]]
-    right=v[R+1-X[0]]-b
-    u,w=L+3,R-3
-    if not u+1<center<w-1:
-        raise ValueError('collars_touch_core')
-    a1,b1=a+left*1.1,b-right*1.1
-    if a1>=b1: raise ValueError('reversed_core')
-    # Outer collars retain the true material tangent but cannot introduce a new peak in the core.
-    from scipy.special import expit
-    q=np.linspace(u,w,201)
-    g=expit((q-center)/1.15)
-    g=(g-g[0])/(g[-1]-g[0])
-    g=g*g*(3-2*g)
-    core=np.interp(X,q,a1+(b1-a1)*g)
-    left_f=CubicHermiteSpline([L,u],[a,a1],[left,0])
-    right_f=CubicHermiteSpline([w,R],[b1,b],[0,right])
-    result=np.where((X>=u)&(X<=w),core,v)
-    for lower,upper,fn in [(L,u,left_f),(w,R,right_f)]:
-        m=(X>lower)&(X<upper)
-        result[m]=fn(X[m])
-    outside=(X<=L)|(X>=R)
-    assert np.array_equal(result[outside],v[outside])
-    mids=(X>=u)&(X<=w)
-    assert np.diff(result[mids]).min()>=-1e-8
-    return result
+    return collared_profile(X,v,L,R,center)
 
 def examine(v,sigma):
     g=np.diff(gaussian_filter1d(v,sigma)); p=X[:-1]+.5
