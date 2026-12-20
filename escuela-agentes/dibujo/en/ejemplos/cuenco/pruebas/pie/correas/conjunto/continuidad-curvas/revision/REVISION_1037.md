@@ -51,3 +51,14 @@ Synthetic control: displaces the peak by 6 px without changing the exterior and 
 - **D3**: position improves in 4/6 measurements. At y289 the peak moves from x1272.5 to x1276.5 at σ 1.4; target mass is 14.27 versus 43.95. Do not compensate with a dark line, extend toward y285 or enter D5.
 
 Results depend on chosen anchors and windows, not independent visual tests. Longitudinal joins and receiving surfaces remain to be checked. From scripts/: `python extender_perfil_pos1037.py ORIGINAL RETAINED PNG_1037 OUTPUT.csv`. 992 retained, 30/100.
+
+## 20 Dec, 14:30 Madrid · These profiles do not fit a short fade
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/margen_empalme_pos1037.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/margen_empalme_pos1037.py). Numerical check of longitudinal ends: p95 of the section edit and p90 of the reference's longitudinal slope in the adjacent strip. Using that p90 as a design limit (not a perceptual threshold), compute a change/slope bound and a guide length for a fixed-amplitude cosine fade. Nothing was rasterized.
+
+- **A4:** just 4 px at either end; at least 10 are needed at the start and 7 at the end under that limit (15 and 11 with cosine). Do not extend the earlier ramp or clip at y350: that creates steps.
+- **A1:** 10 px available at entry, versus about 8 with cosine. The exit needs 16 and only 12 have been checked. Protect the region beyond.
+- **C4:** 4 and 2 px with current anchors; cosine requires an estimated 6 at both ends. Preserve the outer silhouette; do not pull the whole turn toward the background.
+- **D3:** 1 and 3 px are available, versus indicated minima of 5 and 7; do not paint the lower part in isolated pieces. Keep D5 and the rest of D protected.
+
+Only one of eight ends meets the cosine criterion. Do not use these four profiles as patches. Next: trace a continuous material boundary from anchor to anchor (starting with A4) and rebuild the two faces together. If the real corridor offers no extra room, reduce the local intervention instead of forcing the join. Reproduce: `python margen_empalme_pos1037.py ORIGINAL RETAINED PNG_1037 OUTPUT.csv`. 992 retained, 30/100.

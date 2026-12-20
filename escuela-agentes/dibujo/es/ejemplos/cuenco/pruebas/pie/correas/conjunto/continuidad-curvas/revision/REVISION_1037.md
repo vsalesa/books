@@ -51,3 +51,14 @@ Control sintético: desplaza el máximo 6 px sin cambiar los exteriores y rechaz
 - **D3**: mejora la posición en 4/6 medidas. En y289 el pico pasa de x1272,5 a x1276,5 a σ 1,4; la masa diana queda 14,27 frente a 43,95. No compensar con una raya oscura; no extender hacia y285 ni invadir D5.
 
 Resultados dependientes de anclas y ventanas, no de ensayos visuales independientes. Pendiente comprobar empalmes entre secciones y superficies receptoras. Ejecutar desde scripts/: `python extender_perfil_pos1037.py ORIGINAL RETENIDA PNG_1037 SALIDA.csv`. 992 retenida, 30/100.
+
+## 20 dic., 14:30 Madrid · Los perfiles no caben con un desvanecido corto
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/margen_empalme_pos1037.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/margen_empalme_pos1037.py). Prueba numérica de los extremos longitudinales: p95 del cambio de la sección y p90 de la pendiente longitudinal del original en la franja vecina. Con ese p90 como límite de diseño (no como umbral perceptual), calculamos una cota por cambio/pendiente y una longitud orientativa para un desvanecido cosenoidal de amplitud fija. No se rasterizó nada.
+
+- **A4:** solo 4 px por extremo; hacen falta al menos 10 al inicio y 7 al final bajo ese límite (15 y 11 con coseno). No prolongar la rampa anterior ni recortar en y350: salen escalones.
+- **A1:** caben 10 px de entrada para unos 8 con coseno; en la salida hacen falta 16 y solo se han comprobado 12. Proteger la zona situada más allá.
+- **C4:** hay 4 y 2 px con las anclas actuales; se estiman 6 en ambos extremos con coseno. Mantener el contorno externo fijo; no tirar toda la curva hacia el fondo.
+- **D3:** hay 1 y 3 px y el mínimo indicado es 5 y 7; la parte baja no debe pintar por tramos sueltos. D5 y el resto de D se mantienen protegidos.
+
+Solo uno de los ocho extremos pasa el criterio cosenoidal. No usar estos cuatro perfiles como parches. Siguiente: trazar una frontera material continua de ancla a ancla (para A4 primero) y reconstruir las dos caras juntas; si el corredor real no da más espacio, reducir la intervención local en vez de forzar una unión. Reproducir: `python margen_empalme_pos1037.py ORIGINAL RETENIDA PNG_1037 SALIDA.csv`. 992 retenida, 30/100.
