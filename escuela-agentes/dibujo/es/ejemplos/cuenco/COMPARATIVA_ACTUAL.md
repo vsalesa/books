@@ -2,6 +2,10 @@
 
 [Archivo histórico de las pruebas del cuenco](ARCHIVO_PRUEBAS.md#archivo-inicial--hasta-la-prueba-907) · La comparación actual permanece aquí.
 
+**[20 dic., 19:30 Madrid · Diez empalmes interiores 1038 · 36 cotejos desde la 1002 mostrada a las 19:45 (85 desde la lámina 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1038.md)** A2 y A3 mejoran localmente. A4 y C4 conservan los giros antiguos. No se adopta: 992 retenida, máster intacto.
+
+[![1038](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/EMPALMES_1038_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/EMPALMES_1038_PIE.jpg) · [Recortes / Crops](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/EMPALMES_1038_RECORTES.jpg)
+
 **[20 dic., 12:30 Madrid · Diez caras reconstruidas 1037 · 35 cotejos desde la 1002 mostrada a las 19:45 (84 desde la lámina 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1037.md)** A5 conecta mejor y D1 recupera sombra local. A4 deja halo y C4 no mueve el giro. No se adopta: 992 retenida, máster intacto.
 
 [![1037](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CARAS_1037_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CARAS_1037_PIE.jpg) · [Recortes / Crops](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CARAS_1037_RECORTES.jpg)
