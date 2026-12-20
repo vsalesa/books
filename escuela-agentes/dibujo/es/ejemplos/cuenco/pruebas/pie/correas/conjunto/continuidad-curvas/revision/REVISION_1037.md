@@ -82,3 +82,11 @@ No hay apoyo aún para una máscara que empalme ambos extremos; no usar la líne
 - **y272–276:** el déficit interior se reduce y la sombra continúa desplazada hacia el cuero. No convertir la diferencia anterior en una raya vertical uniforme.
 
 Siguiente D5: reducir solo la depresión amplia de piel de y266–270 usando el plano vecino; empalmar en diagonal y dejar sin tocar x≥1264, el cordón y el núcleo de contacto. Queda por verificar el empalme; no es una corrección aplicada. Reproducir: `python separar_piel_sombra_d5_pos1037.py ORIGINAL RETENIDA PNG_1036 PNG_1037 BASE_DE_SALIDA`. Sin nuevo dibujo; 992 retenida, 30/100.
+
+### B4: el relieve no gira como un par continuo
+
+21 secciones, medianas de tres columnas y dos escalas. En x1207, 1037 coloca la caída en y354,5 a ambas escalas, como el original, pero con menor contraste. En x1211 la subida sigue 3–4 px alta y la caída 6 px alta en ambas escalas. En x1215 el original conserva una caída en y351,5; 1037 no muestra caída (el mejor candidato incluso tiene pendiente positiva). No se resuelve realzando una cresta ni acercando el descenso a la suela.
+
+Siguiente B4: reconstruir subida y caída como perfil emparejado entre x1207–1215 y verificar su continuidad hacia x1217; medir por separado la caída profunda. La distancia entre picos es tonal, no el ancho de la correa. Sin nuevo dibujo; 992 retenida, 30/100.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/hombro_b4_pos1037.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/hombro_b4_pos1037.py).

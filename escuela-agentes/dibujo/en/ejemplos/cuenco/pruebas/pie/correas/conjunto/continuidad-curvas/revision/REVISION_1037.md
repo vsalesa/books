@@ -82,3 +82,11 @@ There is not enough evidence for a mask joining both ends; do not fill it from t
 - **y272–276:** the inner deficit decreases and the shadow remains shifted toward leather. Do not turn the previous difference into a uniform vertical streak.
 
 Next for D5: reduce only the broad skin dip at y266–270 using the adjacent plane, join diagonally, and leave x≥1264, the cord and contact core untouched. The join remains to be verified; no edit applied. Reproduce: `python separar_piel_sombra_d5_pos1037.py ORIGINAL RETAINED PNG_1036 PNG_1037 OUTPUT_PREFIX`. No new drawing; 992 retained, 30/100.
+
+### B4: the raised shoulder does not turn as a continuous pair
+
+21 sections, three-column medians and two scales. At x1207, 1037 puts the fall at y354.5 at both scales, matching the reference location but not its contrast. At x1211 the rise remains 3–4 px too high and the fall 6 px too high at both scales. At x1215 the reference still falls at y351.5; 1037 shows no fall (the best candidate even has a positive slope). Brightening the ridge or moving the fall toward the sole would not solve this.
+
+Next B4: reconstruct the rise and fall as a paired profile over x1207–1215 and check continuity toward x1217; measure the deep fall separately. Peak spacing is tonal, not strap width. No new drawing; 992 retained, archive 30/100.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/hombro_b4_pos1037.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/hombro_b4_pos1037.py).
