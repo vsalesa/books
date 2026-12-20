@@ -53,3 +53,14 @@ Medianas de cinco filas y tres ventanas disjuntas, comparadas dentro de cada ima
 No es evidencia suficiente para pintar los extremos ni para reaplicar el método de 1038. Sin nuevo dibujo; 992 retenida, archivado 31/100.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/anclas_caras_pos1038.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/anclas_caras_pos1038.py).
+
+## 21:30 Madrid · Comprobación RGB: mover el salto entero no basta
+
+Reutilicé el perfil anclado, esta vez por los tres canales con un centro común, usando solo colores de las caras de la 992. Diez secciones factibles sin recortar valores, con los extremos y sus exteriores intactos. Es cálculo de perfiles, sin imagen nueva.
+
+- **A4:** y342 a σ1,4, el salto principal sí se mueve a x1119,5 y la masa de luz de la diana se acerca al original (60,30 frente a 64,92). Pero se comprime en esa diana un contraste R−B de 4,12, frente a 0,54 en el original. Trasladar los tres canales juntos sustituiría un borde viejo por un borde de color demasiado fuerte. El color debe enlazarse a otra escala que la luz, respetando ambos extremos.
+- **C4:** y194, la caída queda en x1263,5 a σ0,8, pero en x1262,5 a σ1,4. A esa segunda escala la masa de caída mejora a 31,93 frente a 28,91 de 1038, lejos de 49,58; R−B queda a 0,38 frente a 2,29. Forzar más contraste en un centro único no prueba que exista espacio antes de x1267.
+
+No usar estos perfiles como máscaras. Para A4, comprobar un color de transición más ancho sin arrastrar la raya antigua. Para C4, separar el giro del cambio de cara para no comerse el margen protegido. 992 retenida, archivado 31/100.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/secciones_rgb_pos1038.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/secciones_rgb_pos1038.py).

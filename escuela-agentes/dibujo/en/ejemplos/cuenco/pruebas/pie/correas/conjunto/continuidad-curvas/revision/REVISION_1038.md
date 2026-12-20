@@ -53,3 +53,14 @@ Five-row medians from three nonoverlapping windows, compared within each image r
 This is not enough evidence to paint the ends or repeat the 1038 method. No new drawing; 992 retained, archive 31/100.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/anclas_caras_pos1038.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/anclas_caras_pos1038.py).
+
+## 21:30 Madrid · RGB check: moving the whole transition is not enough
+
+I reused the anchored profile per channel with a shared centre, using colours from the two retained 992 faces only. Ten sections were feasible without clipping, with the endpoints and exterior untouched. This is a profile calculation, not a new drawing.
+
+- **A4:** at y342 and σ1.4, the main rise moves to x1119.5 and target luminance mass approaches the reference (60.30 versus 64.92). But it compresses 4.12 of R−B contrast into the target window, versus 0.54 in the reference. Moving all three channels together would replace the old edge with an excessively strong colour edge. Colour needs to join at a different scale from luminance, with both ends held.
+- **C4:** at y194, the fall is at x1263.5 at σ0.8 but x1262.5 at σ1.4. At the second scale, fall mass reaches 31.93 versus 28.91 in 1038 and 49.58 in the reference; R−B is 0.38 versus 2.29. Stronger contrast at a single centre does not prove there is room before x1267.
+
+Do not use these profiles as masks. For A4, check a wider colour transition without carrying the old stripe. For C4, distinguish the turn from the change of face to avoid using protected space. 992 retained, archive 31/100.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/secciones_rgb_pos1038.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/secciones_rgb_pos1038.py).
