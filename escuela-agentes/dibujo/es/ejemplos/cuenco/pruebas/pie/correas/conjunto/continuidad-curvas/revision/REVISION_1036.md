@@ -72,3 +72,16 @@ Las huellas se tocan al dilatarlas (B1: 9 píxeles vecinos; B3: 7), pero los cam
 - **B3 queda fuera:** 210 píxeles. Los cuatro contrastes ajustados se acercan, pero la franja clara sobre el material vecino sigue visible. Antes de rehacerla, separar el apoyo de la luz de cara, no recortar la misma franja.
 
 B1 se suma a B2, C1, C2 y D4 como quinto aporte aislable. No se alcanza el mínimo de diez. [Lámina](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/anclas_aisladas_pos1036.jpg) · [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/anclas_aisladas_pos1036.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/aislar_anclas_pos1036.py). Ejecutar desde scripts/: `python aislar_anclas_pos1036.py ORIGINAL RETENIDA PNG_1035 BASE_DE_SALIDA`. 992 retenida, máster y contador 29/100 intactos.
+
+## 20 dic., 11:30 Madrid · Anclas para reconstruir perfiles
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/anclas_reconstruccion_pos1036.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/anclas_reconstruccion_pos1036.py). Medianas de tres líneas, dos escalas; se anotan máximos con signo, sin confundirlos con anchura. Se rechazan picos de ventana extrema, débiles o que cambian de estructura. El indicador de CSV solo filtra borde de ventana y amplitud; no sustituye el cotejo.
+
+- **A1**: x1018–1028, la transición inferior cae 2–6 px más arriba en el original. En x1022 la 992 tiene un salto +49,09 frente a +21,64. Construir un solo borde menos duro; reemplazar el antiguo, sin volver a añadir luz sobre el lomo.
+- **A2**: en y302 el original sube en x1103,5 (+21,90) y cae en x1106,5 (−17,88). En 992 no hay par fiable. No trasladar un borde que no se detecta: reconstruir la estrecha franja visible entre cuero y hueco, sin extrapolar la oclusión.
+- **A4**: y337–346, la subida está 4–8 px a la derecha. Levantar una curva continua y rematarla por columna; no repetir la terminación horizontal que dejaba escalón.
+- **C4**: y185–199, el giro interior pide 2–4 px hacia el cuero. Empalmar antes de la unión y mantener fijo el contorno externo alto y bajo.
+- **D3**: y287–291, caída 3–5 px a la derecha a las dos escalas. En y285 compiten dos señales: no interpolar a través de esa fila. Considerar solo el tramo inferior continuo sin invadir D5.
+- **D1/D5**: no listos. D1 salta entre señales de signo/dirección incompatibles; D5 no tiene caída homologable en 992 a ambas escalas. Proteger sombra del Aquiles y volver a separar planos.
+
+Estos cinco objetivos preparan correcciones nuevas; los cinco aportes aislados de pruebas previas no se cuentan como cambios nuevos para alcanzar el mínimo. No se generó prueba 1037. Reproducir desde scripts/: `python anclas_reconstruccion_pos1036.py ORIGINAL RETENIDA SALIDA.csv`. 992 retenida, 29/100.

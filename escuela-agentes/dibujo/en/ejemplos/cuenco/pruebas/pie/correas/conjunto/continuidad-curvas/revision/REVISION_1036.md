@@ -72,3 +72,16 @@ The footprints touch when dilated (B1: 9 neighboring pixels; B3: 7), but their o
 - **B3 stays out:** 210 pixels. All four fitted contrasts get closer, but the light strip over the neighboring material remains visible. Before rebuilding, separate contact from face lighting instead of trimming the same strip.
 
 B1 joins B2, C1, C2 and D4 as the fifth isolatable contribution. The minimum of ten is not met. [Sheet](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/anclas_aisladas_pos1036.jpg) · [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/anclas_aisladas_pos1036.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/aislar_anclas_pos1036.py). From scripts/, run `python aislar_anclas_pos1036.py ORIGINAL RETAINED PNG_1035 OUTPUT_PREFIX`. 992 retained; master and 29/100 counter unchanged.
+
+## 20 Dec, 11:30 Madrid · Anchors for rebuilding profiles
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/anclas_reconstruccion_pos1036.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/anclas_reconstruccion_pos1036.py). Three-line medians at two scales; record signed peaks without calling them widths. Reject peaks at window edges, weak peaks and peaks that switch structures. The CSV flag only filters window edges and amplitude; it does not replace comparison.
+
+- **A1**: x1018–1028, the reference's lower transition lies 2–6 px higher. At x1022, 992 rises by +49.09 against +21.64. Build one softer edge, replacing the old one instead of highlighting the ridge again.
+- **A2**: at y302 the reference rises at x1103.5 (+21.90) and falls at x1106.5 (−17.88). 992 has no reliable pair. Do not move an undetected edge: reconstruct the narrow visible strip between leather and gap without extrapolating into the occlusion.
+- **A4**: y337–346, the rise is 4–8 px to the right. Build a continuous curve and terminate column by column; do not repeat the horizontal end that left a step.
+- **C4**: y185–199, the inner fold needs to move 2–4 px toward the leather. Taper before the join and keep the upper and lower outer silhouette fixed.
+- **D3**: y287–291, the fall is 3–5 px to the right at both scales. At y285 two signals compete: do not interpolate through that row. Consider only the continuous lower span without entering D5.
+- **D1/D5**: not ready. D1 jumps between incompatible offsets/directions; D5 has no matching fall in 992 at both scales. Protect the Achilles shadow and separate the planes before editing.
+
+These five targets prepare new corrections; the five isolated contributions from older trials do not count as new changes toward the minimum. No trial 1037 was generated. From scripts/, run `python anclas_reconstruccion_pos1036.py ORIGINAL RETAINED OUTPUT.csv`. 992 retained, 29/100.
