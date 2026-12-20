@@ -31,3 +31,13 @@ At σ 1.4 in central sections:
 - **C4/y187 and D3/y289:** the old edge weakens, but little returns at the new location (target 1.46 and 2.83 versus 43.30 and 43.95). Their net contrasts are also low (51.79 and 32.57 versus 68.99 and 89.06). Before redrawing the turn, separate displacement from the missing dark-face contrast without reopening the silhouette.
 
 Reproduce from scripts/: `python masa_transicion_pos1037.py ORIGINAL RETAINED PNG_1037 OUTPUT.csv`. No new drawing. 992 retained, 30/100.
+
+## 20 Dec, 13:30 Madrid · A4: replace a complete profile instead of adding a ramp
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/seccion_completa_a4_pos1037.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/seccion_completa_a4_pos1037.py). Numeric test of six luminance sections, with no image rendered. Keep x1106 and x1126 in 992 fixed, along with incoming/outgoing slopes. Forcing monotonicity end to end fails in all six rows: the neighboring faces do not have those slopes. The alternative keeps 3 px joining collars and enforces monotonicity only in the core; it does not copy values from the reference.
+
+- **y342, σ 1.4:** old-edge mass 37.79 (1037) → 0.79 (test profile); at the target, 42.04 → 60.30 (reference 64.92). The peak is at x1119.5; endpoints untouched.
+- **y339–346:** in all five measured rows the peak matches at both scales and reverse mass falls. At **y337** the windows approach each other and the target shifts: use it as a transition zone, not as proof the old edge is gone.
+- **y333–335 and y348–350:** no replacement anchors. Before rasterizing, check the longitudinal join there and keep the profile from snapping back to its old edge. Do not smooth beyond the strip.
+
+Synthetic control: displaces the peak by 6 px without changing the exterior and rejects a target intruding on the join. Reproduce: `python seccion_completa_a4_pos1037.py ORIGINAL RETAINED PNG_1037 OUTPUT.csv`. No new drawing or confirmed visual improvement; 992 retained, 30/100.

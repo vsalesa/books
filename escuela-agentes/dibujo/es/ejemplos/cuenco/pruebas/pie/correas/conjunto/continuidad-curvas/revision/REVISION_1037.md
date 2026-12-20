@@ -31,3 +31,13 @@ A σ 1,4, en secciones centrales:
 - **C4/y187 y D3/y289:** el borde viejo pierde fuerza, pero casi no se recupera en la nueva posición (diana 1,46 y 2,83 frente a 43,30 y 43,95). Sus contrastes netos son también bajos (51,79 y 32,57 frente a 68,99 y 89,06). Antes de redibujar el giro, separar el cambio de posición de la falta de contraste de la cara oscura, sin reabrir el contorno.
 
 Reproducir desde scripts/: `python masa_transicion_pos1037.py ORIGINAL RETENIDA PNG_1037 SALIDA.csv`. No se pintó una nueva versión. 992 retenida, 30/100.
+
+## 20 dic., 13:30 Madrid · A4: sustituir un perfil completo, no sumar una rampa
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/seccion_completa_a4_pos1037.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/seccion_completa_a4_pos1037.py). Ensayo matemático de seis secciones de luminancia, sin generar una imagen. Se fijan x1106 y x1126 en la 992, con sus pendientes entrantes/salientes. Forzar monotonía de extremo a extremo falla en las seis filas: las caras inmediatas no tienen esas pendientes. La alternativa deja franjas de empalme de 3 px y exige monotonía solo en el núcleo; no copia valores del original.
+
+- **y342, σ 1,4:** masa en el borde viejo 37,79 (1037) → 0,79 (perfil de prueba); en la diana 42,04 → 60,30 (original 64,92). El pico queda en x1119,5, con extremos intocados.
+- **y339–346:** en las cinco filas medidas el pico coincide a ambas escalas y cae el rebote. En **y337** las ventanas se acercan y la diana cambia de posición: sirve como zona de transición, no como prueba de limpieza del borde.
+- **y333–335 y y348–350:** sin anclas de sustitución. Antes de rasterizar, verificar el empalme longitudinal ahí y evitar que el perfil vuelva de golpe al borde anterior. No suavizar fuera de la franja.
+
+Control sintético: desplaza el máximo 6 px sin cambiar los exteriores y rechaza una diana que invade el empalme. Reproducir: `python seccion_completa_a4_pos1037.py ORIGINAL RETENIDA PNG_1037 SALIDA.csv`. No es una nueva ejecución de dibujo ni una mejora visual confirmada; 992 retenida, 30/100.
