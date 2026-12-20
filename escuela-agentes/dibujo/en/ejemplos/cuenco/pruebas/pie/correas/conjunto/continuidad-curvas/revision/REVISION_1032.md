@@ -34,3 +34,28 @@ These signal checks distinguish the two hypotheses. No new drawing or trial: ret
 - **D4 (corrección):** there is no shared distal anchor. Over y351–355, the original is nearly flat at x1242 (+2.45) and falls at x1246 (−30.27); the fall at x1242 arrives over y355–360 (−49.01). In 1032 that last span still rises +14.47. Before extending the edit, locate the fabric boundary per column and separate the true descent from the support shadow.
 
 Readings at σ=0.6 px; the CSV also records σ=1 and 1.4. No new drawing: 992 retained, master untouched, archive 25/100.
+
+## Plan 1033 · 20 Dec, 02:00 Madrid
+
+Ten compatible corrections to run together from 992. [Numbered map](https://github.com/vsalesa/books/blob/7bb8b427c3da1fc7e4274afc64cc6980e0d8e868/escuela-agentes/dibujo/common/ejemplos/cuenco/pruebas/pie/correas/conjunto/imagenes/MAPA_CORRECCIONES_CURVATURA_986.jpg) · [Measurements](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/caras_pos1032.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_caras_pos1032.py). Paired strip medians assess tonal form, not physical width.
+
+- A1 (corrección): recover the turn above the edge; x1030 +30.64 reference vs −27.00.
+- A2 (corrección): reverse the upper entry at y286 and restore the turn at y292 (−14.74→+24.95 vs +6.22→+3.36); leave y302 alone.
+- A3: out; no new evidence for lower occlusion.
+- A4 (corrección): terminate by column, following the contour, not a horizontal fade.
+- A5 (corrección): extend the face beyond x1145; +20.49 there to −51.36 at x1157, vs starting at −30.21. Do not retry x1127–1144.
+- B1: out; no new measurement of the end.
+- B2: out; keep the latest ramp boundary.
+- B3 (corrección): shade upper face x1158–1172/y342–351, not the lower end; x1166 −15.08 vs +15.39.
+- B4 (corrección): extend light to x1219–1227 and taper at the turn; x1222 +44.78 vs −6.39.
+- C1: out; keep the local gain.
+- C2 (corrección): resolve shoulder and knot face together, including x1232–1236; protect the opposite edge.
+- C3 (corrección): turn the face before y235; y232 −36.26 vs +34.75. Keep clear of C2 from y235.
+- C4: out; protect outer edge until the inner step can be separated from real shadow.
+- D1 (corrección): restore the opposite transition x1275–1287/y243–251; y246 +83.89 vs +6.29. Do not repeat x1268–1272.
+- D2: out; aligned anchors, no shift.
+- D3: out; keep improvement separate from D4.
+- D4 (corrección): address the rebound without a horizontal cutoff; find the distal boundary by column first and separate it from support shadow.
+- D5 (corrección): remove the lateral blur remnant at x1253–1262/y270–283; y270 +14.14 vs −6.07. Protect x1264–1272 and true shadow.
+
+Pending validation: profiles, 50% overlay by ID, disjoint edit masks, full crop and comparable foot scale. Not yet rendered: 992 retained, master untouched, archive 25/100.
