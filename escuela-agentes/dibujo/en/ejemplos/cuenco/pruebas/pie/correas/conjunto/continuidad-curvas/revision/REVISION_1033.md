@@ -19,3 +19,12 @@ One rendering, 2466 pixels, eleven disjoint masks, 0/42 checks closed; archive 2
 - (corrección) D5: lateral smear fades; true shadow protected.
 
 Next: separate the true distal fall in D4 from the rectangular mark; check A1 light in a curved corridor rather than matching isolated strips.
+
+## Continuous A1 and D4 paths · 20 Dec, 03:00 Madrid
+
+[Measurements](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/corredores_pos1033.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_corredores_pos1033.py). One path per sign, never more than 2 px between columns. Figures below use σ=1 px; the CSV also contains 0.6 and 1.4. These are light changes, not physical widths.
+
+- **A1 (corrección):** at x1024 the true rise is y288.5 (+16.74); in 1033 it moves to y294.5 (+4.10). At x1028 the reference rises at y286.5 (+21.44), while 1033 has no connected rise there. Median strength improves from +3.07 to +7.24 but follows the wrong path. Next correction: guide a single ridge along the measured path rather than imposing two horizontal strips.
+- **D4 (corrección):** from x1236 to x1244, the reference fall moves from y356.5 to y354.5; median −14.64. The 1033 fails to recover it (−0.50) and adds a +12.48 rise at y354.5–356.5. The reference rises farther down, at y361.5–362.5. Preserve the order of the two opposite changes; do not extend a rectangular patch.
+
+No new drawing. 992 retained, master untouched, archive 26/100.

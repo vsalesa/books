@@ -19,3 +19,12 @@ Una ejecución, 2466 píxeles, once huellas disjuntas, 0/42 cierres; archivado 2
 - (corrección) D5: disminuye el resto lateral; sombra real protegida.
 
 Siguiente: en D4 distinguir el oscurecimiento auténtico distal de la marca rectangular; comprobar también la luz de A1 en un corredor curvo, sin igualar franjas por separado.
+
+## Trayectorias continuas de A1 y D4 · 20 dic., 03:00 Madrid
+
+[Mediciones](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/corredores_pos1033.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_corredores_pos1033.py). Una trayectoria por signo, sin saltar más de 2 px entre columnas. Las cifras de abajo usan σ=1 px; el CSV también incluye 0,6 y 1,4. Son cambios de luz, no medidas de anchura.
+
+- **A1 (corrección):** en x1024 el ascenso real está en y288,5 (+16,74); en 1033 salta a y294,5 (+4,10). En x1028 la referencia asciende en y286,5 (+21,44), mientras la 1033 no encuentra allí una subida conectada. La mediana sube de +3,07 a +7,24, pero sigue una curva equivocada. Próxima corrección: guiar una sola cresta por la trayectoria medida, sin imponer dos tiras horizontales.
+- **D4 (corrección):** de x1236 a x1244, la caída de referencia pasa de y356,5 a y354,5; mediana −14,64. La 1033 no recupera esa caída (−0,50) y añade una subida de +12,48 en y354,5–356,5. El rebote del original llega más abajo, en y361,5–362,5. Separar ambos cambios de signo y conservar el orden; no prolongar un parche rectangular.
+
+Sin dibujo nuevo. 992 retenida, máster intacto, archivado 26/100.
