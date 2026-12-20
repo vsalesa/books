@@ -110,3 +110,14 @@ Connected extrema tracked at σ0.7 and σ1.6 with three-line medians. Support re
 No new drawing. 1038 is not adopted, 992 retained, archive 31/100.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/trayectos_pos1038.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/trayectos_pos1038.py).
+
+## Dec 21, 00:00 Madrid · Which parts of the earlier A5 and D1 gains to keep
+
+Tracked three edges at two scales using the same criterion as the previous check. 1038 did not edit these areas. Reusing an earlier gain does not count as a new correction.
+
+- **A5:** over y365–367, 1037 brings back the shoulder within 1 px of the reference at σ1.6 with dual-scale support, but at roughly 40–43% of its slope. The reference does not support the same track at y373–374; do not extend without checking. Keep the upper-section evidence, not the whole patch.
+- **D1:** over y244–247, 1037 regains the inner fall at x1269.5 at both scales. It also strengthens the neighbouring positive edge that is already displaced. At y246, σ1.6, the neighbouring rise stays 7 px left and increases from +20.63 in 992 to +23.19, versus +17.46 in the reference. For the next batch, separate the inner trough from that rise and do not reapply the earlier field wholesale.
+
+No new drawing. 1038 not adopted, 992 retained, archive 31/100.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/aportes_a5_d1_pos1038.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/aportes_a5_d1_pos1038.py).

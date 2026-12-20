@@ -110,3 +110,14 @@ Seguimiento de extremos conectados a σ0,7 y σ1,6, con medianas de tres líneas
 Sin nuevo dibujo. 1038 sigue descartada, 992 retenida, archivado 31/100.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/trayectos_pos1038.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/trayectos_pos1038.py).
+
+## 21 dic., 00:00 Madrid · Qué conservar del avance anterior en A5 y D1
+
+Seguimiento de tres bordes a dos escalas con el mismo criterio que el cotejo anterior. La 1038 no intervino en estas zonas. No se cuenta como cambio nuevo recuperar evidencia de una prueba anterior.
+
+- **A5:** en y365–367, 1037 recupera el hombro a 1 px del original a σ1,6 y con respaldo a ambas escalas, pero con aproximadamente el 40–43 % de su pendiente. En y373–374 el original no da respaldo al mismo recorrido; no extender sin comprobarlo. Conservar la evidencia superior, no trasladar todo el parche.
+- **D1:** en y244–247, 1037 recupera la caída interior en x1269,5 a ambas escalas. A la vez refuerza el borde positivo vecino que ya está desplazado. En y246, σ1,6, la subida vecina queda 7 px a la izquierda; aumenta de +20,63 en 992 a +23,19, cuando el original tiene +17,46. Para la próxima tanda, separar el valle interior de esa subida y no reaplicar el campo anterior entero.
+
+Sin nuevo dibujo. 1038 no adoptada, 992 retenida, archivado 31/100.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/aportes_a5_d1_pos1038.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/aportes_a5_d1_pos1038.py).
