@@ -7,6 +7,9 @@ from lote_planos_1015 import lum,registered
 
 def track(a, xs, lo,hi,sign,sigma):
     p=a[lo-175:hi+1-175, xs-876].T
+    return track_profiles(p,lo,hi,sign,sigma)
+
+def track_profiles(p,lo,hi,sign,sigma):
     signed=sign*np.diff(gaussian_filter1d(p,sigma,axis=1),axis=1)
     y=np.arange(lo,hi)+.5
     dist=abs(y[:,None]-y[None,:])
@@ -21,7 +24,7 @@ def track(a, xs, lo,hi,sign,sigma):
     path=[int(score.argmax())]
     for v in reversed(prev):path.append(int(v[path[-1]]))
     path=np.array(path[::-1])
-    return y[path],signed[np.arange(len(xs)),path]
+    return y[path],signed[np.arange(len(p)),path]
 
 def run(original,retained,trial,out):
     inputs={'reference':registered(original),'992':np.array(Image.open(retained).convert('RGB'),float),

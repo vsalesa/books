@@ -97,3 +97,16 @@ Comprobación numérica de una transición oblicua dentro de la piel, con amplit
 No aplicar ese perfil. Siguiente: limitar también la pendiente transversal en la vecindad x1263/1264 y verificar que no empeora y270–272 al recuperar y266–269. Sin nuevo dibujo; 992 retenida, archivado 31/100.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/margen_diagonal_d5_pos1038.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/margen_diagonal_d5_pos1038.py).
+
+## 23:30 Madrid · Cuatro recorridos: distinguir continuidad de posición
+
+Seguimiento de extremos conectados a σ0,7 y σ1,6, con medianas de tres líneas. Solo hay respaldo cuando ambas escalas coinciden a 1 px, el pico supera 3 y queda dentro de la ventana. Un recorrido respaldado no significa que esté en el sitio correcto. El seguimiento compartido conserva exactamente la salida anterior en el control de regresión.
+
+- **A1:** la referencia respalda 9/11 estaciones; 1038 conserva el borde viejo en x1020–1028. Donde ambos recorridos están respaldados, la diferencia aún es de 4–6 px. Rehacer el cambio de cara en vez de eliminar una irregularidad puntual; no completar por interpolación las posiciones no respaldadas x1024–1025.
+- **B4:** el descenso original sigue una curva en 10/11 estaciones (de y354,5 a y352,5). Ni 992 ni 1038 conservan esa caída con el doble criterio. Usar ese recorrido como diana y mantener el contacto profundo separado.
+- **C3:** con la regla estricta, la subida clara se confirma solo en 3/7 estaciones del original, pero la caída está en 7/7 y en ninguna de 1038. Priorizar el empalme de la caída en y211–217 en vez de imponer un brillo continuo donde no hay ancla.
+- **D3:** ambos recorridos son continuos en 5/5, pero el de 1038 queda 4–5 px a la izquierda; no es un problema de suavidad. Antes de moverlo, respetar el límite y≥287 y dejar intacta la sombra de D5.
+
+Sin nuevo dibujo. 1038 sigue descartada, 992 retenida, archivado 31/100.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/trayectos_pos1038.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/trayectos_pos1038.py).

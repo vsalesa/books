@@ -97,3 +97,16 @@ Numerical check of a diagonal transition inside the skin, with bounded strength 
 Do not apply this profile. Next: also bound the transverse slope at x1263/1264 and verify that improving y266–269 does not harm y270–272. No new drawing; 992 retained, archive 31/100.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/margen_diagonal_d5_pos1038.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/margen_diagonal_d5_pos1038.py).
+
+## 23:30 Madrid · Four paths: separate continuity from position
+
+Connected extrema tracked at σ0.7 and σ1.6 with three-line medians. Support requires agreement within 1 px, magnitude above the 3 threshold and an interior peak. A supported track is not necessarily in the right place. The shared tracker reproduces its earlier output exactly on the regression control.
+
+- **A1:** the reference supports 9/11 stations; 1038 retains the old edge from x1020 to x1028. Where both traces are supported, there is still a 4–6 px gap. Rebuild the change of face rather than removing an isolated bump; do not interpolate unsupported x1024–1025 as if measured.
+- **B4:** the reference fall curves through 10/11 stations (from y354.5 to y352.5). Neither 992 nor 1038 retains that fall under the dual-scale criterion. Use the supported track as the target and keep deeper contact separate.
+- **C3:** with the stricter rule, the bright rise is supported at only 3/7 reference stations, but the fall is supported at 7/7 and in none of 1038. Prioritize joining the fall over y211–217 instead of forcing a continuous highlight without anchors.
+- **D3:** both traces are continuous at 5/5 stations, but 1038 is 4–5 px left of the reference. This is not a smoothing problem. Keep y≥287 and leave the D5 shadow untouched before testing any relocation.
+
+No new drawing. 1038 is not adopted, 992 retained, archive 31/100.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/trayectos_pos1038.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/trayectos_pos1038.py).
