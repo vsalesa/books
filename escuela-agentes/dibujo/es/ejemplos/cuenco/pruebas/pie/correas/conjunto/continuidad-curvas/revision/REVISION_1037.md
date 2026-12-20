@@ -90,3 +90,11 @@ Siguiente D5: reducir solo la depresión amplia de piel de y266–270 usando el 
 Siguiente B4: reconstruir subida y caída como perfil emparejado entre x1207–1215 y verificar su continuidad hacia x1217; medir por separado la caída profunda. La distancia entre picos es tonal, no el ancho de la correa. Sin nuevo dibujo; 992 retenida, 30/100.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/hombro_b4_pos1037.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/hombro_b4_pos1037.py).
+
+### C3: el retorno claro se pierde después de y213
+
+Nueve secciones medidas a dos escalas y cotejadas con el recorte registrado. En y213, 1036 recupera un par claro-oscuro, pero 2 px a la izquierda del original a ambas escalas. En y215 ninguna prueba conserva una subida positiva dentro de la ventana x1244,5–1248,5; el original sí, en x1248,5 y con una caída en x1252,5. En y217 vuelve un par en las pruebas, pero también desplazado a la izquierda. La mejora puntual de 1036 no justifica reutilizar su parche completo.
+
+Siguiente C3: formar el retorno y su caída como un relieve continuo de y211 a y217, manteniéndolo en x<1254. Comprobar el empalme y no tocar el canto exterior contiguo. Sin nuevo dibujo; 992 retenida, 30/100.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/relieve_c3_pos1037.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/relieve_c3_pos1037.py).

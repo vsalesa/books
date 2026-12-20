@@ -90,3 +90,11 @@ Next for D5: reduce only the broad skin dip at y266–270 using the adjacent pla
 Next B4: reconstruct the rise and fall as a paired profile over x1207–1215 and check continuity toward x1217; measure the deep fall separately. Peak spacing is tonal, not strap width. No new drawing; 992 retained, archive 30/100.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/hombro_b4_pos1037.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/hombro_b4_pos1037.py).
+
+### C3: the light return disappears after y213
+
+Nine sections measured at two scales and checked against the registered crop. At y213, 1036 recovers a light-dark pair but puts both transitions 2 px left of the reference at both scales. At y215 none of the studies retains a positive rise in the x1244.5–1248.5 window; the reference rises at x1248.5 and falls at x1252.5. At y217 a pair returns in the studies but is also shifted left. The local gain in 1036 does not justify reusing the whole patch.
+
+Next C3: form the rise and its fall as one continuous relief from y211 to y217, staying at x<1254. Check the join without changing the adjacent outer edge. No new drawing; 992 retained, archive 30/100.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/relieve_c3_pos1037.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/relieve_c3_pos1037.py).
