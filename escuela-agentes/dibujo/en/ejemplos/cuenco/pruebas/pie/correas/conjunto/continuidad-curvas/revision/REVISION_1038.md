@@ -31,3 +31,14 @@ Both extrema must be interior, have the correct sign and a slope magnitude of at
 No new drawing. 1038 not adopted, 992 retained, archive 31/100.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/pares_pos1038.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/validar_pares_pos1038.py).
+
+## 20:30 Madrid · Colour and luminance edges are not interchangeable
+
+1038 preserves the R−B and R−G differences of 992 exactly across the crop; it does not transport chromatic landmarks. Maxima were measured independently in 34 rows at two scales. These channel differences are diagnostic support, not standalone material segmentation.
+
+- **A4:** in 992 the R−B maximum lies within 1 px of the luminance rise in 32/32 measurements; this happens in 3/32 in the reference. At y342 and σ1.4, 1038 retains the colour maximum at x1112.5 and luminance rise at x1113.5; the reference has its rise at x1119.5 and a weaker colour contrast. Do not drag the colour stripe along with the edge: rebuild both faces and verify whether that stripe belongs to 992 rather than the reference.
+- **C4:** at y194 the reference's luminance and R−B drops coincide at x1263.5 at both scales. In 1038 the luminance drop remains at x1261.5 and strongest R−B contrast at x1266.5 has the opposite sign. This supports testing both colour and light on the inner face of the central span without touching the outer edge. Do not extrapolate to the ends, where the pattern changes.
+
+Do not repeat a luminance-only correction at higher strength. No new drawing; 992 retained, archive 31/100.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/contrastes_rgb_pos1038.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/contrastes_rgb_pos1038.py).

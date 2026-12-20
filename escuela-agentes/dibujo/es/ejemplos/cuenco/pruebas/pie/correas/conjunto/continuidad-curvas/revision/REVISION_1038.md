@@ -31,3 +31,14 @@ Se exige que los dos extremos sean interiores y de signo correcto, con pendiente
 Sin nuevo dibujo. 1038 no adoptada, 992 retenida, archivado 31/100.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/pares_pos1038.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/validar_pares_pos1038.py).
+
+## 20:30 Madrid · Los bordes de color y luz no son lo mismo
+
+El ajuste 1038 conserva exactamente R−B y R−G de la 992 en todo el recorte; no traslada las señales cromáticas. Se midieron máximos locales por separado en 34 filas, a dos escalas. Estas diferencias de canales son apoyo diagnóstico, no separación de materiales por sí solas.
+
+- **A4:** en la 992 el máximo de R−B cae a ≤1 px del salto de luz en 32/32 mediciones; en el original ocurre en 3/32. En y342 y σ1,4, la 1038 conserva el máximo de color en x1112,5 y el salto de luz en x1113,5; el original tiene el salto de luz en x1119,5 y un contraste de color menor. No arrastrar la raya de color con el borde: reconstruir las dos caras y comprobar si esa raya pertenece a la 992 y no al original.
+- **C4:** en y194 el original concentra caída de luz y de R−B en x1263,5 a ambas escalas. En 1038 quedan separadas: caída de luz en x1261,5 y máximo de contraste R−B en x1266,5, con signo contrario. Esa evidencia apoya probar una reconstrucción de color y luz de la cara interior en el tramo central, sin tocar el borde exterior. No extrapolar a los extremos, donde no sigue el mismo patrón.
+
+No repetir una corrección solo de luminancia con más fuerza. Sin nuevo dibujo; 992 retenida, archivado 31/100.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/contrastes_rgb_pos1038.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/contrastes_rgb_pos1038.py).
