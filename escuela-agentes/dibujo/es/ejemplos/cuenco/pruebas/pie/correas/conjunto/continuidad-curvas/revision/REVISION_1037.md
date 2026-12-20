@@ -72,3 +72,13 @@ Solo uno de los ocho extremos pasa el criterio cosenoidal. No usar estos cuatro 
 - **y334–338 y y347–348:** no continúan con respaldo de las dos escalas. El trayecto solo regularizado no es ancla; por encima de y334 no se ha demostrado homología entre el relieve del original y el borde de la 992. Antes de pintar, resolver a qué cara pertenecen las señales en esas uniones.
 
 No hay apoyo aún para una máscara que empalme ambos extremos; no usar la línea naranja para rellenarla. Reproducir: `python seguir_frontera_a4_pos1037.py ORIGINAL RETENIDA PNG_1037 BASE_DE_SALIDA`. Sin nuevo dibujo; 992 retenida, 30/100.
+
+## 20 dic., 15:30 Madrid · D5: la piel oscura y la sombra real no son lo mismo
+
+[Lámina con franjas](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/separar_piel_sombra_d5_pos1037.jpg) · [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/separar_piel_sombra_d5_pos1037.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/separar_piel_sombra_d5_pos1037.py). Medianas relativas a la piel vecina x1249–1254, no igualación directa de valores absolutos. Separación de piel interior x1255–1259, piel próxima x1260–1263 y franja protegida x1264–1272. Los píxeles protegidos de y255–286 son idénticos en 992, 1036 y 1037.
+
+- **y254–262:** la caída original invade la franja x1260–1263 (p. ej., −35,11 respecto a piel vecina en y258). No aclarar ese tramo como si fuera el borrón completo. El retoque 1036 en y258 sube la piel interior de −8,00 a +8,86, pero deja la franja próxima en −21,58: queda un brillo aislado.
+- **y266–270:** aparece un corredor útil de piel por el lado interior. En y268, x1260–1263 está −26,47 respecto a su piel vecina en 992, frente a +5,88 en el original; la caída original nítida ya se sitúa en x1269,5, dentro de la franja protegida. En y270 esa piel próxima sigue −17,97 en 992 frente a −0,76 en el original.
+- **y272–276:** el déficit interior se reduce y la sombra continúa desplazada hacia el cuero. No convertir la diferencia anterior en una raya vertical uniforme.
+
+Siguiente D5: reducir solo la depresión amplia de piel de y266–270 usando el plano vecino; empalmar en diagonal y dejar sin tocar x≥1264, el cordón y el núcleo de contacto. Queda por verificar el empalme; no es una corrección aplicada. Reproducir: `python separar_piel_sombra_d5_pos1037.py ORIGINAL RETENIDA PNG_1036 PNG_1037 BASE_DE_SALIDA`. Sin nuevo dibujo; 992 retenida, 30/100.

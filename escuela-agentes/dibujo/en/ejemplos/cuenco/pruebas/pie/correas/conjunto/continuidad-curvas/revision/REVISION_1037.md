@@ -72,3 +72,13 @@ Only one of eight ends meets the cosine criterion. Do not use these four profile
 - **y334–338 and y347–348:** the path is not supported at both scales. A regularized track alone cannot anchor the join. Above y334, the reference relief and 992 edge have not been shown to correspond. Before painting, establish which face owns each signal at these joins.
 
 There is not enough evidence for a mask joining both ends; do not fill it from the orange line. Reproduce: `python seguir_frontera_a4_pos1037.py ORIGINAL RETAINED PNG_1037 OUTPUT_PREFIX`. No new drawing; 992 retained, 30/100.
+
+## 20 Dec, 15:30 Madrid · D5: darkened skin is not the true shadow
+
+[Strip overlay](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/separar_piel_sombra_d5_pos1037.jpg) · [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/separar_piel_sombra_d5_pos1037.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/separar_piel_sombra_d5_pos1037.py). Medians relative to nearby skin x1249–1254, not direct matching of absolute levels. Inner skin x1255–1259, near-contact skin x1260–1263 and protected strip x1264–1272 are kept separate. The protected pixels in y255–286 are identical in 992, 1036 and 1037.
+
+- **y254–262:** the reference fall extends into x1260–1263 (e.g. −35.11 relative to adjacent skin at y258). Do not brighten that entire span as if it were the smear. At y258, 1036 lifts the inner skin from −8.00 to +8.86 while leaving the near-contact strip at −21.58: an isolated highlight.
+- **y266–270:** a useful inner skin corridor emerges. At y268, x1260–1263 sits −26.47 below neighboring skin in 992 versus +5.88 in the reference; the sharp reference fall has moved to x1269.5, inside the protected strip. At y270, near-contact skin still reads −17.97 in 992 versus −0.76 in the reference.
+- **y272–276:** the inner deficit decreases and the shadow remains shifted toward leather. Do not turn the previous difference into a uniform vertical streak.
+
+Next for D5: reduce only the broad skin dip at y266–270 using the adjacent plane, join diagonally, and leave x≥1264, the cord and contact core untouched. The join remains to be verified; no edit applied. Reproduce: `python separar_piel_sombra_d5_pos1037.py ORIGINAL RETAINED PNG_1036 PNG_1037 OUTPUT_PREFIX`. No new drawing; 992 retained, 30/100.
