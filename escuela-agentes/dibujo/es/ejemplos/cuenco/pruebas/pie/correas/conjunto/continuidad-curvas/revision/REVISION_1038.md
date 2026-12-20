@@ -75,3 +75,14 @@ Cota necesaria, no un perfil pintado. En la diana se usa la variación total R�
 Sin nuevo dibujo. 992 retenida, archivado 31/100.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/margen_color_pos1038.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/margen_color_pos1038.py).
+
+## 22:30 Madrid · D5: el salto restante va a lo largo del talón
+
+Medí la pendiente de arriba abajo en tres franjas. La señal se compara con la piel vecina x1249–1254 de cada imagen; el CSV también conserva la pendiente sin normalizar. La franja protegida x1264–1272 es idéntica en la 992 y la 1038.
+
+- En la piel próxima (x1260–1263), y270,5 a σ1,4, la pendiente relativa es +5,36 en 992, +5,09 en 1038 y −0,83 en el original. A σ0,8 se repite la discrepancia: +6,02, +5,91 y −2,37. La 1038 acerca un pico transversal local, pero no resuelve este cambio de signo longitudinal.
+- Debe rehacerse la unión de la piel hacia y270–272 sin extender el aclarado al núcleo x≥1264 ni a las filas y254–262. Probar un retorno oblicuo de piel a piel, no otro brillo centrado. La comprobación previa debe exigir mejora en ambas direcciones y conservar la sombra exactamente.
+
+La 1038 no confirma una mejora de D5 en conjunto. Sin nuevo dibujo; 992 retenida, archivado 31/100.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/continuidad_longitudinal_d5_pos1038.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/continuidad_longitudinal_d5_pos1038.py).

@@ -75,3 +75,14 @@ A necessary bound, not a painted profile. Inside the target, use the reference's
 No new drawing. 992 retained, archive 31/100.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/margen_color_pos1038.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/margen_color_pos1038.py).
+
+## 22:30 Madrid · D5: the remaining step runs along the heel
+
+Measured top-to-bottom slopes in three strips. Signals are normalized to neighbouring skin at x1249–1254 in each frame; the CSV also retains unnormalized slopes. The protected x1264–1272 strip is identical in 992 and 1038.
+
+- In the approach skin strip (x1260–1263), at y270.5 and σ1.4, the relative slope is +5.36 in 992, +5.09 in 1038 and −0.83 in the reference. At σ0.8 the mismatch persists: +6.02, +5.91 and −2.37. The local transverse peak moves closer in 1038, but the longitudinal sign is still wrong.
+- Rebuild the skin join toward y270–272 without brightening into the x≥1264 core or rows y254–262. Test a diagonal skin-to-skin join, not another centred highlight. Require improvement in both directions while preserving the shadow exactly.
+
+1038 does not establish an overall D5 improvement. No new drawing; 992 retained, archive 31/100.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/continuidad_longitudinal_d5_pos1038.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/continuidad_longitudinal_d5_pos1038.py).
