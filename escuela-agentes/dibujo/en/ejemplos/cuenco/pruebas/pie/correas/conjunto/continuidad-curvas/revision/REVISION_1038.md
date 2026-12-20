@@ -86,3 +86,14 @@ Measured top-to-bottom slopes in three strips. Signals are normalized to neighbo
 1038 does not establish an overall D5 improvement. No new drawing; 992 retained, archive 31/100.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/continuidad_longitudinal_d5_pos1038.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/continuidad_longitudinal_d5_pos1038.py).
+
+## 23:00 Madrid · D5: holding the shadow does not prevent a step beside it
+
+Numerical check of a diagonal transition inside the skin, with bounded strength and zero change for x≥1264. A single strength was fitted across two scales using relative skin values and longitudinal slopes. No new image was generated.
+
+- At y268 and σ1.4, the strip approaches reference luminance: −24.41 in 992, −2.17 in the profile and +5.57 in the reference. At y270.5 it reduces the longitudinal step from +5.36 to +0.38 without altering the shadow, but the reference is −0.83.
+- At y270 the drop into the shadow worsens: −4.05 in 992, −9.50 in the profile and −6.54 in the reference. Relative tone improves upstream but the model overcompensates downstream. Holding the core does not suffice if the adjacent skin ends in a steep ramp.
+
+Do not apply this profile. Next: also bound the transverse slope at x1263/1264 and verify that improving y266–269 does not harm y270–272. No new drawing; 992 retained, archive 31/100.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/margen_diagonal_d5_pos1038.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/margen_diagonal_d5_pos1038.py).

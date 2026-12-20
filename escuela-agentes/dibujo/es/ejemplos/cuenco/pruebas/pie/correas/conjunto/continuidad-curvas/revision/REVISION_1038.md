@@ -86,3 +86,14 @@ Medí la pendiente de arriba abajo en tres franjas. La señal se compara con la 
 La 1038 no confirma una mejora de D5 en conjunto. Sin nuevo dibujo; 992 retenida, archivado 31/100.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/continuidad_longitudinal_d5_pos1038.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/continuidad_longitudinal_d5_pos1038.py).
+
+## 23:00 Madrid · D5: anclar la sombra no evita un salto al lado
+
+Comprobación numérica de una transición oblicua dentro de la piel, con amplitud acotada y cero cambio en x≥1264. Se ajustó una sola amplitud a dos escalas con filas de piel relativa y pendientes longitudinales; no se generó una imagen.
+
+- En y268, σ1,4, la franja se acerca al nivel del original: −24,41 en 992, −2,17 en el perfil y +5,57 en el original. En y270,5 baja el salto longitudinal de +5,36 a +0,38 sin alterar la sombra, pero el original es −0,83.
+- En y270, la caída a la entrada de la sombra empeora: −4,05 en 992, −9,50 en el perfil y −6,54 en el original. El valor relativo mejora arriba, pero el modelo sobrecompensa abajo. Mantener el núcleo intacto no es suficiente si el plano de piel acaba con una rampa brusca justo al lado.
+
+No aplicar ese perfil. Siguiente: limitar también la pendiente transversal en la vecindad x1263/1264 y verificar que no empeora y270–272 al recuperar y266–269. Sin nuevo dibujo; 992 retenida, archivado 31/100.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/margen_diagonal_d5_pos1038.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/margen_diagonal_d5_pos1038.py).
