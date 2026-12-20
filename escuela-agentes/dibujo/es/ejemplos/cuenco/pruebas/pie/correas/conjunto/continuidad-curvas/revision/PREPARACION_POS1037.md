@@ -53,3 +53,15 @@ Preparar un cambio de plano solo en el interior (y272–284, sin alcanzar x≥12
 Diez candidatos identificados, aún no diez intervenciones comprobadas. La siguiente preparación debe comprobar las uniones y el solape de los diez corredores antes de una ejecución conjunta. Sin nuevo dibujo; 992 retenida, 30/100.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/planos_d2_pos1037.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/planos_d2_pos1037.py).
+
+## 18:30 Madrid · Los diez corredores caben, pero no con margen uniforme
+
+Se cruzaron 45 pares de envolventes y 80 combinaciones con zonas protegidas, sin alterar el dibujo. Las diez envolventes base no se solapan si D3 empieza en **y287**. Arrancar D3 en y286 toca dos píxeles de la sombra protegida de D5.
+
+- **D2/D3:** quedan a 3 px entre píxeles más cercanos. Con una expansión de 1 px por lado dejan de tener fila libre intermedia; con 2 px comparten 22 píxeles. Limitar D2 a y≤284 y D3 a y≥287. No expandir uno hacia el otro para forzar el empalme.
+- **A4/C3/C4/D2/D5:** solo 1 px hasta sus controles próximos. Un borde de 1 px toca los cinco controles. El decaimiento debe ser interior a cada envolvente; recortar una rampa tras calcularla puede dejar borde duro.
+- **A1/A2/A3/B4:** su margen lateral no toca estos controles ni los otros corredores a 2 px. Eso no demuestra que sus giros empalmen longitudinalmente.
+
+La geometría permite preparar una sola tanda. Para los finales cortos, medir la amplitud realmente admisible o desplazar las anclas dentro de la misma cara; no ensanchar las envolventes ni ejecutar por partes. Confirmar los extremos en las diez máscaras reales antes de contar la prueba. 992 retenida, 30/100.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/corredores_pos1037.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/verificar_corredores_pos1037.py).

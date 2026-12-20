@@ -53,3 +53,15 @@ Prepare an interior plane change only (y272–284, without reaching x≥1290), w
 Ten candidates identified, not ten cleared changes. Next, check joins and overlap for all ten corridors before one combined execution. No new drawing; 992 retained, archive 30/100.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/planos_d2_pos1037.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/planos_d2_pos1037.py).
+
+## 18:30 Madrid · All ten corridors fit, but not with a uniform margin
+
+45 corridor pairs and 80 corridor/protection combinations were checked without changing the drawing. The ten base envelopes are disjoint if D3 starts on **y287**. Starting D3 on y286 touches two pixels of D5's protected shadow.
+
+- **D2/D3:** the nearest pixels are 3 px apart. A 1 px expansion on each side leaves no empty intervening row; expanding both by 2 px produces 22 shared pixels. Keep D2 at y≤284 and D3 at y≥287. Do not expand one toward the other to force a join.
+- **A4/C3/C4/D2/D5:** only 1 px to their nearby controls. A 1 px margin touches all five controls. Taper inside each envelope; clipping a completed ramp can cause a hard seam.
+- **A1/A2/A3/B4:** a 2 px lateral margin avoids these controls and the other corridors. That does not prove a continuous longitudinal join.
+
+The geometry supports preparing one batch. At short ends, measure the permissible amplitude or place the anchors within the same face; do not extend envelopes or run partial variants. Check actual ends in all ten masks before counting a drawing study. 992 retained, archive 30/100.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/corredores_pos1037.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/verificar_corredores_pos1037.py).
