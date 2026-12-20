@@ -28,3 +28,13 @@ Siguiente: conservar B2/C2 como evidencia local. No repetir el realce centrado e
 - **B2/C2**: B2 no añade inversiones a ninguna escala. C2 añade una a σ 0,8 en y237, ninguna a 1,4; conservar ambas como pistas locales, no como aceptación.
 
 Método reproducible: desde scripts/, ejecutar `python diagnostico_continuidad_pos1036.py ORIGINAL RETENIDA CANDI../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/continuidad_pos1036.csv SALIDA.csv`. Control 992 contra sí misma: cero inversiones nuevas. [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/continuidad_pos1036.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_continuidad_pos1036.py). No sumar esta medición como prueba; 29/100, 992 retenida, máster intacto.
+
+## 20 dic., 10:00 Madrid · C4: separar el giro del contorno
+
+Cotejo a igual escala, 20 alturas, dos escalas de suavizado (σ 0,8 y 1,4). Se mide la caída piel→pliegue por separado de la subida cuero→fondo. Los máximos de pendiente no definen por sí solos la anchura: se descartan si tocan el límite de búsqueda o saltan a otra estructura.
+
+- **y187:** giro interior x1262,5 en original, x1259,5 en 992 y 1036 a ambas escalas. El exterior está en x1267,5 frente a x1273,5; 1036 no lo mueve. La separación de las dos señales es 5 frente a 14 px: oscurecer el centro no cierra el desfase del giro.
+- **y191:** giro interior aún 2–3 px hacia la piel en 1036. En y199 queda 2–3 px desfasado sin retoque. En la parte alta, la dirección coherente para el pliegue interior es hacia la derecha (hacia el cuero), sin perseguir el contorno externo.
+- **y207–217:** la referencia toca el límite interior en y207 y cambia de pico entre escalas en y217. No prolongar la misma corrección hacia abajo ni retirar el control de C3; ahí la línea de contacto aún no está resuelta.
+
+Siguiente: trazar el giro alto con dos anclas y limitarlo antes de la unión. Mantener el contorno exterior fijo también en la zona alta durante esta prueba, no solo en y207–224. [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/bordes_c4_pos1036.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_bordes_c4_pos1036.py). Desde scripts/, ejecutar `python diagnostico_bordes_c4_pos1036.py ORIGINAL RETENIDA CANDI../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/bordes_c4_pos1036.csv SALIDA.csv`. Sin nuevo dibujo; 992 retenida, 29/100.

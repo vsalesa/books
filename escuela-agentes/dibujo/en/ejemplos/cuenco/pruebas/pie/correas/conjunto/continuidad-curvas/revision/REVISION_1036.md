@@ -28,3 +28,13 @@ Next: keep B2/C2 as local evidence. Do not retry a centered D5 highlight; the sk
 - **B2/C2**: B2 adds no reversals at either scale. C2 adds one at σ 0.8 in y237, none at 1.4; both remain local clues, not acceptance.
 
 Reproduce from scripts/ with `python diagnostico_continuidad_pos1036.py ORIGINAL RETAINED CANDIDATE OUTPUT.csv`. 992 against itself: zero new reversals. [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/continuidad_pos1036.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_continuidad_pos1036.py). Not a new trial; 29/100, 992 retained, master untouched.
+
+## 20 Dec, 10:00 Madrid · C4: separate the turn from the silhouette
+
+Matched-scale comparison across 20 heights at two smoothing scales (σ 0.8 and 1.4). The skin-to-fold fall is measured separately from the leather-to-background rise. Slope peaks do not define width on their own: reject them if they hit the search limit or jump to another structure.
+
+- **y187:** inner turn at x1262.5 in the reference, x1259.5 in 992 and 1036 at both scales. The outer edge is at x1267.5 versus x1273.5; 1036 leaves it unchanged. The two signals are 5 versus 14 px apart: darkening the middle does not correct the turn's offset.
+- **y191:** inner turn still 2–3 px toward the skin in 1036. At y199 it remains 2–3 px off, without any edit. In the upper part, the consistent direction for the inner fold is rightward (towards the leather), without chasing the outer silhouette.
+- **y207–217:** the reference hits the inner search limit at y207 and switches peaks between scales at y217. Do not extend the same correction downwards or remove the C3 guard; the contact line there is still unresolved.
+
+Next: trace the upper turn between two anchors and taper it before the junction. Keep the outer silhouette fixed in this upper region during the test too, not just at y207–224. [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/bordes_c4_pos1036.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_bordes_c4_pos1036.py). From scripts/, run `python diagnostico_bordes_c4_pos1036.py ORIGINAL RETAINED CANDIDATE OUTPUT.csv`. No new drawing; 992 retained, 29/100.
