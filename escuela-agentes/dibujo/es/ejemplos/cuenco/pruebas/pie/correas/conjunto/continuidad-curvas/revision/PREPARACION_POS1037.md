@@ -7,8 +7,8 @@ No hay diez correcciones nuevas con empalmes verificados. Las zonas con señal c
 | ID | Próxima tanda: candidato o fuera, y por qué |
 |---|---|
 | A1 | Candidato condicionado: sustituir borde, no sumar luz. Falta salida longitudinal; medir hasta la cara oscura del cuero. |
-| A2 | Fuera: se vio un par a y302, no su recorrido. Medir filas vecinas antes de tocar la inserción. |
-| A3 | Fuera: el pliegue probado queda tenue bajo el borde anterior. Falta separar ambos sin modificar el cuero vecino. |
+| A2 | Candidato condicionado: plano de inserción y301–306; comprobar bifurcación. |
+| A3 | Candidato condicionado: sustituir el borde del pliegue y343–353 sin fundir el descenso vecino. |
 | A4 | Candidato condicionado: reconstruir la frontera completa. y339–346 es fiable, y350–353 se conserva; los dos puentes aún no están respaldados. |
 | A5 | Fuera de cambios nuevos: ya hay mejora local en 1037; conservarla como evidencia, no repetir la receta ni integrarla a ciegas. |
 | B1 | Fuera de cambios nuevos: el campo previo de 1035 ya se aisló. Mantener el avance como evidencia, no contarlo otra vez. |
@@ -31,3 +31,15 @@ Cuando haya diez cambios distintos y compatibles, aplicar todos juntos una sola 
 
 [mapa]: ../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/imagenes/MAPA_CORRECCIONES_CURVATURA_986.jpg
 [revision]: REVISION_1037.md
+
+## 17:30 Madrid · Comprobación de A2, A3 y B3
+
+Las 47 secciones se midieron a dos escalas y se miraron con superposición al 50 %. Los extremos se registran por separado: no se unen picos solo porque sean vecinos.
+
+- **A2 pasa a candidato condicionado.** El retorno claro y su caída son trazables en y301–306. En y304 el máximo claro original y el de 1037 ya coinciden en x1104,5 a ambas escalas, pero a σ1,4 pasa de +18,37 en el original a +3,98 en 1037. Reconstruir la inserción como un plano continuo; no desplazar ni realzar el punto por sí solo. Revisar la bifurcación fuera de ese tramo.
+- **A3 pasa a candidato condicionado.** El valle x1063,5–1064,5 y el retorno x1068,5–1069,5 persisten en y343–353. En y345 la caída original queda en x1064,5 a ambas escalas, pero 1037 deja el borde fuerte en x1060,5. Sustituir ese borde entre caras, distinguiéndolo del descenso vecino que también existe en el original.
+- **B3 sigue fuera.** La caída próxima a y352,5 es trazable pero más profunda que el salto de y338,5 que se venía corrigiendo. En x1158 la 1037 solo reduce ese salto (−12,69 → −9,30 a σ1,4) y no recupera la caída inferior. No hay homología demostrada para trasladar el salto antiguo a la zona de la suela.
+
+Nueve candidatos condicionados, no nueve cambios autorizados. No se rasterizó ningún cambio.
+
+[Overlay](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/recorridos_a2_a3_b3_pos1037.jpg) · [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/recorridos_a2_a3_b3_pos1037.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/recorridos_a2_a3_b3_pos1037.py).

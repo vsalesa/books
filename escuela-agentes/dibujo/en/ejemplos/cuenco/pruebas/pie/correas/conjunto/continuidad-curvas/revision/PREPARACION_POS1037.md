@@ -7,8 +7,8 @@ Ten new corrections with verified joins are not ready. Do not execute the well-s
 | ID | Next batch: candidate or excluded, with reason |
 |---|---|
 | A1 | Conditional: replace the old edge without adding light. Verify the longitudinal exit to the dark leather face. |
-| A2 | Excluded: the pair was seen at y302, not tracked. Measure adjacent rows before altering the insertion. |
-| A3 | Excluded: the tested fold stays weak under the old edge. Separate the two without altering adjoining leather. |
+| A2 | Conditional: insertion face over y301–306; check the split. |
+| A3 | Conditional: replace the fold edge over y343–353, keeping the neighbouring descent separate. |
 | A4 | Conditional: rebuild the complete boundary. y339–346 is supported, y350–353 is preserved; both joins remain unsupported. |
 | A5 | Not new: 1037 has a local gain. Keep the evidence, not the recipe; do not integrate blindly. |
 | B1 | Not new: the earlier 1035 field was already isolated. Keep as evidence; do not count twice. |
@@ -31,3 +31,15 @@ When ten distinct compatible corrections are supported, apply them together once
 
 [mapa]: ../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/imagenes/MAPA_CORRECCIONES_CURVATURA_986.jpg
 [revision]: REVISION_1037.md
+
+## 17:30 Madrid · A2, A3 and B3 comparison
+
+47 sections measured at two scales and inspected with a 50% overlay. Extrema were listed separately: neighbouring peaks were not assumed to be connected.
+
+- **A2 becomes conditional.** The rise and fall can be traced over y301–306. At y304 the reference and 1037 rise already agree at x1104.5 at both scales, but at σ1.4 it is +18.37 in the reference and +3.98 in 1037. Rebuild the insertion as one continuous face instead of moving or brightening a point. Inspect the split outside that span.
+- **A3 becomes conditional.** The trough at x1063.5–1064.5 and return at x1068.5–1069.5 persist over y343–353. At y345 the reference fall stays at x1064.5 at both scales, but 1037 leaves the main edge at x1060.5. Replace the edge between faces, distinguishing it from the nearby descent that is also present in the reference.
+- **B3 stays excluded.** The drop near y352.5 is traceable, but it is deeper than the step at y338.5 that was being corrected. At x1158, 1037 only weakens that step (−12.69 → −9.30 at σ1.4); it does not recover the deeper fall. There is no demonstrated correspondence allowing the old step to be shifted toward the sole.
+
+Nine conditional candidates, not nine cleared changes. No drawing edits were rasterized.
+
+[Overlay](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/recorridos_a2_a3_b3_pos1037.jpg) · [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/recorridos_a2_a3_b3_pos1037.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/recorridos_a2_a3_b3_pos1037.py).
