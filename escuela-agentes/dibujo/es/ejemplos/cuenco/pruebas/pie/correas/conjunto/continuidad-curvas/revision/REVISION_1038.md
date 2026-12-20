@@ -20,3 +20,14 @@ A σ1,4, A2 alcanza x1104,5 y +6,74 frente a +18,37 de referencia; A3 pasa de x1
 - (corrección) D5: acerca la caída a la sombra, pero el cambio de piel es leve.
 
 Siguiente: conservar solo la evidencia local A2/A3. La condición de borde fija reduce el salto, pero no sustituye los bordes dominantes de A4/C4. Diagnosticar por dónde continúa cada cara antes de ampliar nada; no repetir el ajuste de curvatura cambiando solo amplitud.
+
+## 20:00 Madrid · Segunda comprobación: la ganancia de A3 es más robusta que la de A2
+
+Se exige que los dos extremos sean interiores y de signo correcto, con pendiente de al menos 3 y a no más de 1 px de sus homólogos en el original. Escalas σ0,7 y σ1,6, distintas del registro anterior. Es una comprobación de continuidad en recortes registrados, no una evaluación independiente del dibujo ni una medida de anchura.
+
+- **A3:** 1038 mantiene ambos extremos en 15/22 medidas con par válido en el original; 992 y 1037, 0/22. Entre y345 e y350 coincide a ambas escalas. Conservar evidencia de ese recorrido, no el parche entero.
+- **A2:** 1038 coincide en 3/10, todas a σ0,7, frente a 0/10 de 992 y 5/10 de 1037. Mejora el punto antes citado respecto a 992, pero no es el mejor candidato para el par completo. No trasladar el ajuste de 1038 a A2 como si hubiera resuelto la inserción.
+
+Sin nuevo dibujo. 1038 no adoptada, 992 retenida, archivado 31/100.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/pares_pos1038.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/validar_pares_pos1038.py).

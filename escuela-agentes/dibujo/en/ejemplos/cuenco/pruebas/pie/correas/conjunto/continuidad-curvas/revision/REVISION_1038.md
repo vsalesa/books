@@ -20,3 +20,14 @@ At σ1.4, A2 reaches x1104.5 and +6.74 against +18.37 in the reference; A3 moves
 - (corrección) D5: the drop moves toward the shadow but the skin change is subtle.
 
 Next: keep only the local A2/A3 evidence. The fixed rim weakens steps but does not replace the dominant A4/C4 edges. Identify where each face continues before extending anything; do not repeat curvature fitting with only a strength change.
+
+## 20:00 Madrid · Second check: the A3 gain is more robust than A2's
+
+Both extrema must be interior, have the correct sign and a slope magnitude of at least 3, and be within 1 px of their reference counterparts. Scales σ0.7 and σ1.6 differ from the earlier log. This checks continuity in registered crops, not independent overall visual quality or physical width.
+
+- **A3:** 1038 retains both extrema in 15/22 measurements with a valid reference pair; 992 and 1037 score 0/22. Both scales agree from y345 through y350. Keep the evidence of that trace, not the entire patch.
+- **A2:** 1038 agrees in 3/10 measurements, all at σ0.7, versus 0/10 for 992 and 5/10 for 1037. It improves the earlier point relative to 992 but is not the best candidate for the entire pair. Do not carry the 1038 adjustment over as if it solved the insertion.
+
+No new drawing. 1038 not adopted, 992 retained, archive 31/100.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/pares_pos1038.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/validar_pares_pos1038.py).
