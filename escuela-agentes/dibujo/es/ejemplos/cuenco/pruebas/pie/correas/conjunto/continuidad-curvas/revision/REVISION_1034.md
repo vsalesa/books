@@ -36,3 +36,14 @@ No se dibuja otra variante. 992 retenida, máster intacto, archivado 27/100.
 - **D4 (corrección):** en x1240 la arista de apoyo de 992 queda en y348,5 a las tres escalas y no cambió en 1034; el parche sí invierte el contraste distal, de −4,79 a +12,29. En los primeros 3–4 px junto al contacto, el salto relativo es −50,94 en 992 y −43,71 en el original, aunque sus posiciones absolutas no coinciden. El siguiente ajuste, si se hace, ha de suavizar la unión junto a la línea de 992; dejar fuera el fondo distal y la silueta, no desplazarla para perseguir la coordenada del original.
 
 Sin dibujo nuevo: 992 retenida, máster intacto, archivado 27/100.
+
+## Empalmes antes y después de cada tramo · 20 dic., 05:30 Madrid
+
+[Mediciones](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/empalmes_pos1034.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_empalmes_pos1034.py). Pendiente media del borde durante tres posiciones antes y después de cada punto. Valores con σ=1 px.
+
+- **B1 (corrección):** en x1147, 1034 cambia de −0,33 a +0,33 tras un retroceso; el original se aplana de +1,00 a 0. Un diente, no la forma del original. Empalmar con tangente final continua, usando el tramo x1147–1153 como control.
+- **C1 (corrección):** la salida real avanza +0,33 px por columna a ambos lados de x1209. La 1034 queda plana allí y vuelve hacia arriba en x1210–1211 (−0,67). El ancla debe estar más allá del recorte; no forzar un retorno al borde antiguo en x1209.
+- **A4:** en y351 la referencia ya invierte la pendiente (−1,00→+0,67); la prueba cambia 0→+1. Antes de moverlo, cotejar cuál es el filo real en y349–353 y mantener la pendiente que entra.
+- **D2:** con una búsqueda más amplia, en y320 el rastreador sigue x1297,5, no x1283,5 como en la ventana estrecha. Son pistas rivales, no una cota válida para desplazar la silueta. No repetir el movimiento: identificar visualmente los dos límites y fijar primero el borde exterior.
+
+Sin dibujo nuevo: 992 retenida, máster intacto, archivado 27/100.

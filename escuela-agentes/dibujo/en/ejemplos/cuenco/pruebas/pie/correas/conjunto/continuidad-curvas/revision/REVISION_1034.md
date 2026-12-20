@@ -36,3 +36,14 @@ No new drawing. 992 retained, master unchanged, archive 27/100.
 - **D4 (corrección):** at x1240 the 992 contact edge stays at y348.5 at all three scales and is unchanged in 1034, but the patch reverses distal contrast from −4.79 to +12.29. In the first 3–4 px beside contact, the relative step is −50.94 for 992 vs −43.71 in the reference, although their absolute positions differ. Any next correction should soften the join next to the retained contact line. Leave the distal background and silhouette alone, rather than chasing the reference coordinate.
 
 No new drawing: 992 retained, master untouched, archive 27/100.
+
+## Joins before and after each span · 20 Dec, 05:30 Madrid
+
+[Measurements](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/empalmes_pos1034.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_empalmes_pos1034.py). Mean edge slope over three stations before and after each point. Results use σ=1 px.
+
+- **B1 (corrección):** at x1147 the 1034 turns from −0.33 to +0.33 after a reversal; the reference flattens from +1.00 to 0. The trial adds a tooth, not the reference shape. Join at a continuous exit tangent and use x1147–1153 as a control.
+- **C1 (corrección):** the true exit advances +0.33 px per column on both sides of x1209. The 1034 is flat there and turns upward at x1210–1211 (−0.67). Anchor outside the crop; do not force a return to the old edge at x1209.
+- **A4:** at y351 the reference already reverses (−1.00→+0.67); the trial changes 0→+1. Before moving it, verify the true edge at y349–353 and preserve the incoming tangent.
+- **D2:** with a wider search, at y320 the tracker follows x1297.5, not x1283.5 from the narrow window. These are competing features, not a valid silhouette offset. Do not retry the move: identify the two boundaries visually and fix the outer one first.
+
+No new drawing: 992 retained, master untouched, archive 27/100.
