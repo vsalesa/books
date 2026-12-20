@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**[Dec 20, 09:00 Madrid · Ten volume sections 1036 · 34 comparisons since 1002 was shown at 19:45 (83 since plate 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1036.md)** B2 and C2 regain local volume without shifting their edges. A1 and D5 leave light patches that do not follow the form. Not adopted: retained 992, master unchanged.
+
 **[Dec 20, 06:30 Madrid · Eleven anchors 1035 · 33 comparisons since 1002 was shown at 19:45 (82 since plate 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1035.md)** C1 joins more smoothly and D4 softens the contact without a distal patch. C2 still bends and D5 leaves a strip. Not adopted: retained 992, master unchanged.
 
 **[Dec 20, 04:00 Madrid · Ten corridors 1034 · 32 comparisons since 1002 was shown at 19:45 (81 since plate 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1034.md)** A3 and C4 move their edges toward the reference, but C2 bends the cord and D4 looks like a detached patch. Not adopted: retained 992, master unchanged.

@@ -2,6 +2,10 @@
 
 [Historical archive of bowl trials](ARCHIVO_PRUEBAS.md#initial-archive--through-trial-907) · The current comparison stays here.
 
+**[Dec 20, 09:00 Madrid · Ten volume sections 1036 · 34 comparisons since 1002 was shown at 19:45 (83 since plate 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1036.md)** B2 and C2 regain local volume without shifting their edges. A1 and D5 leave light patches that do not follow the form. Not adopted: retained 992, master unchanged.
+
+[![1036](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/VOLUMEN_1036_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/VOLUMEN_1036_PIE.jpg) · [Recortes / Crops](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/VOLUMEN_1036_RECORTES.jpg)
+
 **[Dec 20, 06:30 Madrid · Eleven anchors 1035 · 33 comparisons since 1002 was shown at 19:45 (82 since plate 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1035.md)** C1 joins more smoothly and D4 softens the contact without a distal patch. C2 still bends and D5 leaves a strip. Not adopted: retained 992, master unchanged.
 
 [![1035](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/ANCLAS_1035_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/ANCLAS_1035_PIE.jpg) · [Recortes / Crops](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/ANCLAS_1035_RECORTES.jpg)

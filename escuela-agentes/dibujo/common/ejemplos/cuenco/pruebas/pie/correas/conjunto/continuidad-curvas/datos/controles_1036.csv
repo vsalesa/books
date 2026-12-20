@@ -1,0 +1,9 @@
+trial,control,result,value,measure
+VOLUMEN_1036_ESTUDIO,C4_neighbor_hold,clear,0,changed pixels
+VOLUMEN_1036_ESTUDIO,C4_outer_hold,clear,0,changed pixels
+VOLUMEN_1036_ESTUDIO,C2_lower_hold,clear,0,changed pixels
+VOLUMEN_1036_ESTUDIO,D4_distal_hold,clear,0,changed pixels
+VOLUMEN_1036_ESTUDIO,D5_shadow_hold,clear,0,changed pixels
+VOLUMEN_1036_ESTUDIO,C2_turn_sigma_0.6,clear,0.0,"bend increase, px per row"
+VOLUMEN_1036_ESTUDIO,C2_turn_sigma_1,clear,0.0,"bend increase, px per row"
+VOLUMEN_1036_ESTUDIO,C2_turn_sigma_1.4,clear,0.0,"bend increase, px per row"

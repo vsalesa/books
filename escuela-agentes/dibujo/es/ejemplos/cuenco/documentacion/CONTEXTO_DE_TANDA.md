@@ -1,5 +1,7 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**[20 dic., 09:00 Madrid · Diez planos de volumen 1036 · 34 cotejos desde la 1002 mostrada a las 19:45 (83 desde la lámina 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1036.md)** B2 y C2 recuperan volumen local sin mover sus bordes. A1 y D5 dejan manchas claras que no pertenecen a la forma. No se adopta: 992 retenida, máster intacto.
+
 **[20 dic., 06:30 Madrid · Once anclas 1035 · 33 cotejos desde la 1002 mostrada a las 19:45 (82 desde la lámina 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1035.md)** C1 enlaza mejor y D4 suaviza el apoyo sin mancha distal. C2 aún se arquea y D5 deja una franja. No se adopta: 992 retenida, máster intacto.
 
 **[20 dic., 04:00 Madrid · Diez corredores 1034 · 32 cotejos desde la 1002 mostrada a las 19:45 (81 desde la lámina 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1034.md)** A3 y C4 acercan sus bordes al original, pero C2 dobla el cordón y D4 parece una mancha aislada. No se adopta: 992 retenida, máster intacto.
