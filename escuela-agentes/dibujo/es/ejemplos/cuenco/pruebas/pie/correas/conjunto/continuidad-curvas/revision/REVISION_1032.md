@@ -25,3 +25,12 @@ Una sola ejecución: 1439 píxeles, diez huellas sin solape, controles intactos.
 - **D4 (corrección):** en x1242/y346–351 el aumento acumulado pasa de +36,04 en 992 a +55,71 en 1032; la referencia solo gana +11,72. En x1240 incluso debe perder −7,51 en vez de ganar +65,92. El corte en y350 no elimina el rebote. Ajustar la sección completa con dos anclas y controlar el cambio acumulado al final, no añadir otra banda oscura aislada.
 
 Ambas hipótesis se pueden distinguir con estas pruebas de señal. Sin dibujo ni prueba nueva: 992 retenida, máster intacto, archivado 25/100.
+
+## Anclas a ambos lados de la unión · 20 dic., 01:30 Madrid
+
+[Mediciones](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/anclas_pos1032.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_anclas_pos1032.py)
+
+- **C2 (corrección):** en y237 la subida neta x1229–1231 es +65,61 en la referencia y +2,86 en 1032. Más allá, x1232–1236 baja −28,43 en el original y sube +43,10 en el estudio. No basta con mover el borde un píxel. Medir y ajustar hombro y cara del nudo juntos; no usar x1232–1236 como ancla fija. En y243 cambia el signo antes de la unión (+14,40 de referencia frente a −39,52): la rampa necesita girar.
+- **D4 (corrección):** no hay un ancla distal común. Entre y351–355, el original se mantiene casi plano en x1242 (+2,45) y cae en x1246 (−30,27); la caída de x1242 llega entre y355–360 (−49,01). En 1032 el último tramo aún sube +14,47. Antes de extender la edición, localizar la frontera del tejido por columna y separar ese descenso real de la sombra del apoyo.
+
+Lecturas con σ=0,6 px; el CSV también conserva σ=1 y 1,4. Diagnóstico sin dibujo: 992 retenida, máster intacto, archivado 25/100.

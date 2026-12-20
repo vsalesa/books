@@ -25,3 +25,12 @@ One execution: 1,439 pixels, ten non-overlapping footprints, controls unchanged.
 - **D4 (corrección):** at x1242/y346–351 net light gain grows from +36.04 in retained 992 to +55.71 in 1032; the reference gains only +11.72. At x1240 the reference falls −7.51 instead of rising +65.92. Clipping at y350 does not remove the rebound. Fit the full section with both anchors and check the accumulated change, not another isolated dark strip.
 
 These signal checks distinguish the two hypotheses. No new drawing or trial: retained 992, master unchanged, archive 25/100.
+
+## Anchors on both sides of the join · 20 Dec, 01:30 Madrid
+
+[Measurements](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/anclas_pos1032.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/diagnostico_anclas_pos1032.py)
+
+- **C2 (corrección):** at y237 the net rise over x1229–1231 is +65.61 in the reference and +2.86 in 1032. Beyond it, x1232–1236 falls −28.43 in the reference and rises +43.10 in the study. A one-pixel edge move is insufficient. Measure and adjust the shoulder and knot face together; do not fix x1232–1236 as the anchor. At y243 the sign before the joint reverses (+14.40 reference vs −39.52): the ramp needs to turn.
+- **D4 (corrección):** there is no shared distal anchor. Over y351–355, the original is nearly flat at x1242 (+2.45) and falls at x1246 (−30.27); the fall at x1242 arrives over y355–360 (−49.01). In 1032 that last span still rises +14.47. Before extending the edit, locate the fabric boundary per column and separate the true descent from the support shadow.
+
+Readings at σ=0.6 px; the CSV also records σ=1 and 1.4. No new drawing: 992 retained, master untouched, archive 25/100.
