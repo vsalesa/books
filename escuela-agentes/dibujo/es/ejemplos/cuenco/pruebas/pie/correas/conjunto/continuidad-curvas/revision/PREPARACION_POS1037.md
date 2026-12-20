@@ -65,3 +65,13 @@ Se cruzaron 45 pares de envolventes y 80 combinaciones con zonas protegidas, sin
 La geometría permite preparar una sola tanda. Para los finales cortos, medir la amplitud realmente admisible o desplazar las anclas dentro de la misma cara; no ensanchar las envolventes ni ejecutar por partes. Confirmar los extremos en las diez máscaras reales antes de contar la prueba. 992 retenida, 30/100.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/corredores_pos1037.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/verificar_corredores_pos1037.py).
+
+## 19:00 Madrid · Preparados diez campos de empalme, sin generar dibujo
+
+Los campos se ajustan a la curvatura de las transiciones del original registrado, no a sus valores de píxel. Un borde de dos píxeles de la 992 permanece fijo. El límite de pendiente longitudinal se comprueba dentro de cada envolvente; no se recorta una rampa después. La comprobación de plano sintético no introduce relieve y los diez campos respetan los controles y no se solapan.
+
+El ajuste deja señal en las diez zonas. Nueve necesitaron reducir amplitud para no forzar sus extremos. Por ejemplo, A4 baja el pico de corrección de 36,78 a 15,06 y D3 de 17,66 a 7,69; D5 no necesita reducción. El error cuadrático de pendiente transversal del núcleo baja en las diez zonas (A4: 19,56 → 15,53), pero usa la misma referencia del ajuste: **no es evidencia independiente de mejora visual** ni medición de anchura.
+
+Siguiente: aplicar los diez campos a la 992 juntos una sola vez, sin copiar canales de RGB del original, y verificar que no haya recorte de color, saltos visibles ni retoque sobre controles. Superponer el original, cotejar por ID y a escala de pie, y descartar si el conjunto empeora. 992 retenida, 30/100.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/empalmes_pos1037.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/preparar_empalmes_pos1037.py).

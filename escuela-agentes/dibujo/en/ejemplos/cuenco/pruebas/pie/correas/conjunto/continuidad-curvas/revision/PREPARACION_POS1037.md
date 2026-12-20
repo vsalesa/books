@@ -65,3 +65,13 @@ Ten candidates identified, not ten cleared changes. Next, check joins and overla
 The geometry supports preparing one batch. At short ends, measure the permissible amplitude or place the anchors within the same face; do not extend envelopes or run partial variants. Check actual ends in all ten masks before counting a drawing study. 992 retained, archive 30/100.
 
 [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/corredores_pos1037.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/verificar_corredores_pos1037.py).
+
+## 19:00 Madrid · Ten join fields prepared, no drawing generated
+
+The fields fit transition curvature from the registered reference, not its pixel values. A two-pixel rim of 992 remains fixed. A longitudinal slope limit is checked inside each envelope; the fitted ramp is not clipped afterward. A synthetic plane remains flat, and the ten fields respect the controls without overlapping.
+
+All ten zones retain a nonzero signal. Nine required smaller amplitude to avoid forcing their ends. For example, A4's peak correction drops from 36.78 to 15.06 and D3's from 17.66 to 7.69; D5 needs no reduction. Core transverse slope RMS drops in all ten zones (A4: 19.56 → 15.53), but it uses the same reference as the fit: **this is not independent evidence of visual improvement** or a width measurement.
+
+Next: apply all ten fields to 992 once without copying the reference RGB channels, then check for channel clipping, visible seams and altered controls. Overlay the original, compare by ID and at foot scale, and discard if the overall result worsens. 992 retained, archive 30/100.
+
+[CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/empalmes_pos1037.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/preparar_empalmes_pos1037.py).
