@@ -19,3 +19,13 @@ One rendering, 2067 pixels, eleven disjoint masks, 0/42 closed checks; archive 2
 - (corrección) D5: stronger entry gradient leaves a blurred strip.
 
 Next: keep D4 as a local finding, not a reason to edit the background. For C2 and D5, check both legs and distinguish a true gradient from a blurred band.
+
+## What the layered montage can actually edit · 20 Dec, 07:00 Madrid
+
+[ORA audit](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/capas_pos1035.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/auditar_capas_ora.py). Read the three layered study montages without re-exporting them or changing the master.
+
+- **D4:** in the sepia montage, x1240/y348 is still on the foot layer (alpha 219/255). At y356 the foot has alpha 0, with only weak contact (21) and diffuse shadow (15) over the surroundings. This explains why shading y356 paints the background. The 1035 adjustment next to the edge is worth retaining as a local finding.
+- **C2 and D5:** foot and sandal are a single opaque layer at both samples. No independent cord or strap can be moved without isolating it first.
+- **Source:** 992 is an RGB composite of trials 990/991. The sepia ORA cannot substitute for it: only 52.13% of crop pixels match exactly. Use its layers to identify materials, not to transplant pixels or impose an exact mask on 992.
+
+To move beyond patching, separate the visible surfaces in 992 (leather, skin, cord and contact), keep anchors fixed and composite once ten corrections are justified. Do not reopen D4's distal background. No new drawing, master unchanged, archive 28/100.

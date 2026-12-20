@@ -19,3 +19,13 @@ Una ejecución, 2067 píxeles, once huellas disjuntas, 0/42 cierres; archivado 2
 - (corrección) D5: gradiente más fuerte, pero deja un tramo borroso.
 
 Siguiente: conservar D4 como hallazgo local, no retocar el fondo. En C2 y D5, verificar primero la continuidad de las dos ramas y diferenciar un gradiente real de una franja borrosa.
+
+## Qué permite editar el montaje por capas · 20 dic., 07:00 Madrid
+
+[Auditoría ORA](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/capas_pos1035.csv) · [Python](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/auditar_capas_ora.py). Revisados los tres montajes ORA del estudio, sin reexportarlos ni tocar el máster.
+
+- **D4:** en el montaje sepia, x1240/y348 aún pertenece al pie (alfa 219/255); en y356 el pie tiene alfa 0 y solo quedan las capas de contacto débil (21) y sombra difusa (15) sobre el entorno. Esto explica por qué sombrear y356 pinta el fondo. El ajuste de 1035 junto al borde sí es un hallazgo aprovechable.
+- **C2 y D5:** el montaje guarda el pie y la sandalia como una sola capa opaca en las dos muestras; no contiene un cordón o una correa que se puedan mover por separado sin aislarlos antes.
+- **Fuente:** 992 es una composición RGB de las pruebas 990/991. El ORA sepia no la sustituye: solo coincide exactamente en el 52,13 % del recorte RGB. Usar sus capas como guía para atribuir material, sin trasplantar píxeles ni tomar su contorno como máscara exacta de 992.
+
+Para salir del retoque por parches: separar planos visibles en el estudio 992 (cuero, piel, cordón y apoyo), conservar anclas y recomponer una sola vez cuando estén justificadas las diez correcciones. No reabrir el fondo distal de D4. Sin dibujo nuevo, máster intacto y archivado 28/100.
