@@ -68,3 +68,14 @@ B3 and C2 map to nominal F1b (1.10) and L5c (0.59); do not stack deductions. Nei
 | D2/D3 | y=286–292: median inner peak matches at σ1.15 (−10.5); the outer peak is +7.25 versus +8.75. Median separation drops from 19.5 to 17.75. Look for continuity on the outside alone without moving the inside or D5. At y=276–284 the dominant inner edge changes: do not extrapolate upward. |
 
 F1b (1.10) for profile continuity and L5c (0.59) as a check for tonal confusion; nominal weights, do not stack deductions. D2 is a candidate for confirmation, not a drawn trial or an approved correction. No change to version, rubric or archive.
+
+### Which edges survive a small registration error
+
+[Measured contours marked on both crops](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/TRAZAS_PARES_POS1042.jpg) · [Sensitivity script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/estabilidad_pares_pos1042.py). Nine translations of the original (−0.75, 0, +0.75 px on each axis), three scales. Yellow: falling luma. Red: rising luma. The plate shows nominal registration at σ1.15; the script's CSV also records the runner-up peak to detect when an internal streak overtakes an edge. This test neither changes the registration nor proves physical width by itself.
+
+- **Outer A4 (corrección):** at y=336, 338, 340, the original's red edge is farther out under every perturbation, by 8–12 px on the common grid. The yellow trace over skin has competing peaks. Prepare only the outer corridor above y=343; do not infer how much to widen all of A or repeat the A4b join at y=349–353.
+- **B3:** the red marker jumps between face and shadow by up to 20 px at x=1158. Reject it as a width measure; the inner fold remains a separate problem.
+- **C1:** at x=1172, the red marker jumps by up to 9 px and its runner-up peak reaches 95.5%. Do not move the lower edge based on that reading; locate the leather edge separately from the shadow first.
+- **Outer D2 (corrección):** at y=276, 278, 280, 282, 284, 286 and 288, the red edge is 0.5–4 px farther out in the original; at y=290–292 it is no longer robustly separated. Use those last rows as exit anchors. Do not move the inner edge, its light, or the D5 area.
+
+Outer A4 and outer D2 are bounded geometry candidates, distinct from previous surface adjustments. They map to F1b (nominal 1.10), with L5c (nominal 0.59) as the check against mistaking light for geometry. No new drawing.

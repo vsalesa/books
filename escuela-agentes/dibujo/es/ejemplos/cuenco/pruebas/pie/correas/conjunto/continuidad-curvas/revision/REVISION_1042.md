@@ -68,3 +68,14 @@ B3 y C2 corresponden a F1b (1,10) y L5c (0,59) nominales; no se suman penalizaci
 | D2/D3 | y=286–292: a σ1,15 el pico interior mediano coincide (−10,5); el exterior queda en +7,25 frente a +8,75. La separación mediana baja de 19,5 a 17,75. Buscar continuidad solo en el exterior, sin mover el interior ni D5. En y=276–284 cambia el borde interior dominante: no extrapolar la medida hacia arriba. |
 
 F1b (1,10) para continuidad del perfil y L5c (0,59) como control de confusión tonal, pesos nominales sin sumar penalizaciones. El dato de D2 es candidato a confirmación, no una prueba dibujada ni una corrección ya aprobada. Sin cambio de versión, rúbrica ni archivo.
+
+### Qué bordes resisten un pequeño error de registro
+
+[Contornos medidos, señalados en ambos recortes](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/TRAZAS_PARES_POS1042.jpg) · [Script de sensibilidad](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/estabilidad_pares_pos1042.py). Nueve traslaciones del original (−0,75, 0, +0,75 px por eje), tres escalas. Amarillo: caída de luma. Rojo: subida. La lámina muestra el registro nominal a σ1,15; el CSV del script da también el segundo pico, para detectar cuándo una raya gana al borde. La prueba no cambia el registro ni demuestra por sí sola el ancho físico.
+
+- **A4 exterior (corrección):** en y=336, 338, 340, el borde rojo del original queda más hacia fuera en todas las perturbaciones, por 8–12 px en la rejilla común. El amarillo sobre piel tiene picos que compiten. Preparar solo el corredor externo por encima de y=343; no inferir cuánto ensanchar toda A, ni repetir la junta A4b en y=349–353.
+- **B3:** el marcador rojo salta entre cara y sombra hasta 20 px en x=1158. Se descarta usarlo como ancho; el pliegue interior sigue siendo un problema separado.
+- **C1:** en x=1172 el rojo salta hasta 9 px y su pico rival alcanza el 95,5 %. No mover el borde inferior sobre la base de esa lectura; localizar primero el canto de cuero separado de la sombra.
+- **D2 exterior (corrección):** en y=276, 278, 280, 282, 284, 286 y 288 el rojo queda entre 0,5 y 4 px más hacia fuera en el original; en y=290–292 ya no se separa de forma robusta. Usar esas últimas filas como anclas de salida. No mover el interior, su luz ni el área D5.
+
+A4 exterior y D2 exterior son candidatos geométricos acotados, distintos de los retoques de cara ya ensayados. Aplican F1b (1,10 nominal), con L5c (0,59 nominal) como control para no confundir bordes y luces. No hubo dibujo nuevo.
