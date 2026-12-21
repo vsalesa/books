@@ -48,3 +48,13 @@ F1b (nominal 1.10) and L5c (nominal 0.59), without double counting. The diagnost
 - **Next correction:** reconstruct a descending track from 992, with the fall inside the leather and the copy's edge as the intervention limit. The cyan in the original jumps between transition signals at the exit: it is neither a homologous silhouette nor a width target. Require continuity at σ1.65 as well and check the overlaid profile without moving the edge.
 
 F1b (1.10 nominal) and L5c (0.59 nominal), with no double penalty. No new drawing or score; 1043 remains unadopted and 992 is retained. Archive: 36/100.
+
+### A4: separate the outer edge from the leather relief
+
+[Plate](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/DOBLE_BORDE_A4_POS1043.jpg) · [Data](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/doble_borde_a4_pos1043.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/doble_borde_a4_pos1043.py). From scripts: `python doble_borde_a4_pos1043.py ORIGINAL.png 992.png 1043.png OUTPUT.csv PLATE.jpg`. Cyan: comparable peaks 3–7 px apart. Gold: strongest peak if unpaired. The filter locates light transitions but does not establish material ownership on its own. Both outputs were reproduced byte for byte.
+
+- **y336–338, σ1.15:** the reference outer edge continues at x1119.5 while its inner relief runs through x1114.5–1115.5. In 1043 the detectable pair at these rows is x1109.5–1110.5 and x1114.5–1115.5: it looks like a double edge, but the outer continuation is missing. At y339 the 1043 pair does reach x1119.5. Do not select the strongest peak as the contour: at y337 that would place the outer edge on the inner relief.
+- **y346–348:** a second split appears close to the lower join, also visible in the original; keep it outside this intervention. Do not remove all secondary peaks.
+- **Next correction:** rebuild a continuous exit towards x1119–1120 before y339, starting from 992's clean edge, without dragging skin or connecting the two splits. Check the outer track on the overlay and the leather at final scale. F1b (1.10 nominal) and P3c (0.50 nominal), with no double penalty.
+
+Diagnosis, not another trial: 1043 unadopted, 992 retained, archive 36/100.

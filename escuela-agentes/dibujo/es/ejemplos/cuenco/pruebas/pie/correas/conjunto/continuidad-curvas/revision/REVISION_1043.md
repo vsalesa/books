@@ -48,3 +48,13 @@ F1b (1,10 nominal) y L5c (0,59 nominal), sin doble penalización. El diagnóstic
 - **Siguiente corrección:** reconstruir una trayectoria descendente a partir de 992, con la caída dentro del cuero y el borde de la copia como límite de intervención. El cian del original salta entre señales de transición en la salida: no es una silueta homologada ni un objetivo de anchura. Exigir continuidad también a σ1,65 y verificar el perfil superpuesto sin mover el borde.
 
 F1b (1,10 nominal) y L5c (0,59 nominal), sin doble penalización. Sin dibujo ni puntuación nueva; 1043 sigue sin adoptarse y 992 queda retenida. Archivado: 36/100.
+
+### A4: separar el borde exterior y el relieve del cuero
+
+[Lámina](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/DOBLE_BORDE_A4_POS1043.jpg) · [Datos](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/doble_borde_a4_pos1043.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/doble_borde_a4_pos1043.py). Desde scripts: `python doble_borde_a4_pos1043.py ORIGINAL.png 992.png 1043.png SALIDA.csv LAMINA.jpg`. Cian: picos comparables separados 3–7 px. Dorado: máximo si no forma una pareja. La criba localiza transiciones de luz, no demuestra por sí sola a qué material pertenecen. Ambas salidas se reprodujeron byte a byte.
+
+- **y336–338, σ1,15:** el exterior del original continúa en x1119,5 mientras su relieve interior pasa por x1114,5–1115,5. En 1043 el par detectable en estas filas es x1109,5–1110,5 y x1114,5–1115,5: parece un borde doble, pero le falta la continuación exterior. En y339 la pareja de 1043 sí alcanza x1119,5. No tomar el pico más fuerte como contorno: en y337 eso situaría el exterior en el relieve interior.
+- **y346–348:** aparece una segunda bifurcación cerca de la unión inferior, también visible en el original; se mantiene fuera de esta intervención. No borrar todos los picos secundarios.
+- **Siguiente corrección:** reconstruir una salida continua hacia x1119–1120 antes de y339, partiendo del borde limpio de 992, sin arrastrar piel y sin unir los dos desdoblamientos. Comprobar la trayectoria exterior en la superposición y la lectura del cuero a escala final. F1b (1,10 nominal) y P3c (0,50 nominal), sin doble penalización.
+
+Diagnóstico, no otra prueba: 1043 no adoptada, 992 retenida, archivado 36/100.
