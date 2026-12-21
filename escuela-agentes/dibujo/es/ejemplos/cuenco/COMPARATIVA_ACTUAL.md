@@ -2,6 +2,10 @@
 
 [Archivo histórico de las pruebas del cuenco](ARCHIVO_PRUEBAS.md#archivo-inicial--hasta-la-prueba-907) · La comparación actual permanece aquí.
 
+**[21 dic., 20:00 Madrid · Diez bandas de luz 1043 · 41 cotejos desde la lámina 1002 (90 desde la 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1043.md)** No adoptada. A5 y D4 recuperan parte del relieve local; A3 deja una raya clara y B3 sigue leyendo como una marca aislada. 992 retenida, máster intacto, archivado 36/100.
+
+[![1043](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1043_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1043_PIE.jpg) · [Diez recortes numerados](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1043_RECORTES.jpg) · [Mapa previo](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/MAPA_BANDAS_1043.jpg)
+
 **[21 dic., 15:30 Madrid · Diez correcciones al perfil y la luz 1042 · 40 cotejos desde la lámina 1002 (89 desde la 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1042.md)** No adoptada. Baja el brillo en A1 y A4a, pero A4b conserva la unión transversal y D1 introduce una marca aislada. 992 retenida, maestra intacta; archivo 35/100.
 
 [![1042](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1042_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1042_PIE.jpg) · [Diez recortes numerados](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1042_RECORTES.jpg)

@@ -1,5 +1,9 @@
 # Correa A · Última versión de estudio
 
+**[21 dic., 20:00 Madrid · Diez bandas de luz 1043 · 41 cotejos desde la lámina 1002 (90 desde la 953).](../conjunto/continuidad-curvas/revision/REVISION_1043.md)** No adoptada: conservar 992. El contorno de A no se movió; la cara A3 conserva una raya clara. Los controles de A siguen abiertos.
+
+[![1043](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1043_RECORTES.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1043_RECORTES.jpg) · [Mapa previo](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/MAPA_BANDAS_1043.jpg)
+
 **[20 dic., 19:30 Madrid · Diez empalmes interiores 1038 · 36 cotejos desde la 1002 mostrada a las 19:45 (85 desde la lámina 953).](../conjunto/continuidad-curvas/revision/REVISION_1038.md)** A2 y A3 mejoran localmente. A4 y C4 conservan los giros antiguos. No se adopta: 992 retenida, máster intacto.
 
 [![1038](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/EMPALMES_1038_RECORTES.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/EMPALMES_1038_RECORTES.jpg)

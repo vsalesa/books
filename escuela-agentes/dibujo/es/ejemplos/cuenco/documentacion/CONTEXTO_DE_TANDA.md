@@ -1,5 +1,7 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**[21 dic., 20:00 Madrid · Diez bandas de luz 1043 · 41 cotejos desde la lámina 1002 (90 desde la 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1043.md)** No adoptada. A5 y D4 recuperan parte del relieve local; A3 deja una raya clara y B3 sigue leyendo como una marca aislada. 992 retenida, máster intacto, archivado 36/100.
+
 **[21 dic., 15:30 Madrid · Diez correcciones al perfil y la luz 1042 · 40 cotejos desde la lámina 1002 (89 desde la 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1042.md)** No adoptada. Baja el brillo en A1 y A4a, pero A4b conserva la unión transversal y D1 introduce una marca aislada. 992 retenida, maestra intacta; archivo 35/100. Siguiente: conservar evidencia local, no la 1042 entera. Aislar la causa del parche D1 y prolongar la transición A4b; no repetir campos ni empezar hilos.
 
 **[21 dic., 14:00 Madrid · Diez uniones y relieves 1041 · 39 cotejos desde la lámina 1002 (88 desde la 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1041.md)** No adoptada. C4 y D3 enlazan mejor; A1 deja una muesca clara y A4 aún marca la unión transversal. 992 retenida, maestra intacta; archivo 34/100. Siguiente: separar el brillo artificial de A1 del borde de cuero y reconstruir la caída transversal de A4 sin otra marca; mantener la fase de perfil, sin hilos.
