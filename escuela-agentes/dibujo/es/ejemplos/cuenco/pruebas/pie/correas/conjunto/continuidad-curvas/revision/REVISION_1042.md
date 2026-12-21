@@ -79,3 +79,12 @@ F1b (1,10) para continuidad del perfil y L5c (0,59) como control de confusión t
 - **D2 exterior (corrección):** en y=276, 278, 280, 282, 284, 286 y 288 el rojo queda entre 0,5 y 4 px más hacia fuera en el original; en y=290–292 ya no se separa de forma robusta. Usar esas últimas filas como anclas de salida. No mover el interior, su luz ni el área D5.
 
 A4 exterior y D2 exterior son candidatos geométricos acotados, distintos de los retoques de cara ya ensayados. Aplican F1b (1,10 nominal), con L5c (0,59 nominal) como control para no confundir bordes y luces. No hubo dibujo nuevo.
+
+### Dónde empieza y termina cada corrección exterior
+
+[Inventario de picos por fila](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/anclajes_exteriores_pos1042.py). Desde scripts: `python anclajes_exteriores_pos1042.py ORIGINAL.png 1042.png SALIDA.csv`. 83 filas a tres escalas; dos CSV iguales (1.171 picos registrados). Este corte horizontal comprueba el enlace longitudinal, no vuelve a estimar el ancho.
+
+- **A4 exterior (corrección):** los mayores desfases claros preceden al abultamiento final: y=324, 330, 334 dan 13, 11 y 10 px a σ1,15. En y=338 la cresta ganadora x=1115,5 coincide, pero en el original hay otra más exterior en x=1119,5 que enlaza con y=343–344, donde ambos contornos coinciden. Conservar ese final y no arrastrar la junta A4b. No fijar el inicio en y=324: ahí la diferencia ya es grande. Antes de preparar el campo, enlazar hacia arriba con el cruce A/B y mantener la oclusión.
+- **D2 exterior (corrección):** en y=255 la coincidencia x=1280,5 es falsa como ancla del exterior: en el original el pico x=1286,5, más débil (9,73 frente a 15,81), continúa hasta x=1287,5 en y=259 y x=1291,5 en y=268. En y=284 el exterior sigue 3 px desplazado y en y=290 coincide a x=1294,5. Conservar esa salida; no arrancar en y=276 ni empalmar en el pico interior de y=255. Buscar el inicio en la unión de D con el nudo antes de mover el contorno. El campo geométrico deberá quedar separado de la luz interior D1 y la sombra D5.
+
+Ambos cambios se mantienen pendientes de ancla superior. F1b (1,10 nominal), L5c (0,59 nominal) para distinguir la cresta interior; no hay una puntuación nueva, pintura ni incremento de archivado.

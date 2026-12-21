@@ -79,3 +79,12 @@ F1b (1.10) for profile continuity and L5c (0.59) as a check for tonal confusion;
 - **Outer D2 (corrección):** at y=276, 278, 280, 282, 284, 286 and 288, the red edge is 0.5–4 px farther out in the original; at y=290–292 it is no longer robustly separated. Use those last rows as exit anchors. Do not move the inner edge, its light, or the D5 area.
 
 Outer A4 and outer D2 are bounded geometry candidates, distinct from previous surface adjustments. They map to F1b (nominal 1.10), with L5c (nominal 0.59) as the check against mistaking light for geometry. No new drawing.
+
+### Where each outer correction starts and ends
+
+[Inventory of row-wise peaks](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/anclajes_exteriores_pos1042.py). From scripts: `python anclajes_exteriores_pos1042.py ORIGINAL.png 1042.png OUTPUT.csv`. 83 rows at three scales; two identical CSVs (1,171 peaks recorded). This horizontal section checks longitudinal joins rather than estimating width again.
+
+- **Outer A4 (corrección):** the largest clear offsets precede the final bulge: y=324, 330, 334 give 13, 11 and 10 px at σ1.15. At y=338, the dominant crest at x=1115.5 matches, but the original has another farther out at x=1119.5, which connects to y=343–344 where both contours match. Preserve that exit and do not drag the A4b join. Do not anchor the start at y=324: that already has a large difference. Trace upward to the A/B crossing and preserve occlusion before preparing the field.
+- **Outer D2 (corrección):** at y=255, the match at x=1280.5 is a false outer anchor: in the original the weaker peak x=1286.5 (9.73 versus 15.81) continues to x=1287.5 at y=259 and x=1291.5 at y=268. At y=284, the exterior still differs by 3 px, and at y=290 it matches at x=1294.5. Preserve that exit; do not start at y=276 or join to the inner peak at y=255. Locate the start at the D-to-knot join before moving the contour. Keep the geometry field separate from interior light D1 and shadow D5.
+
+Both edits remain pending an upper anchor. F1b (nominal 1.10), L5c (nominal 0.59) to distinguish the inner crest; no new score, painting, or archive increment.
