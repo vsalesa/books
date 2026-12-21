@@ -124,3 +124,30 @@ A5 and D4 join preparation under L5c (nominal 0.59), with P5a (nominal 0.40) as 
 | D3l | Recover the light return at y=301–320, below the earlier join. Protect the inner fall without shifting the contour. | 10.57→8.31 |
 
 9/9 holdouts reduce predicted error without channel clipping. Do not count B1 x=1132–1136 as another edit: its fall at y=313–314 is the same B3 fold. Do not include D1 yet: at y=255–259 the crest falls on the D5 shadow guard and has not been separated. L5c (nominal 0.59); do not stack contour deductions. Seven fields prepared in all; at least three compatible edits still needed. No render, acceptance or archive increment.
+
+## 1043 plan · ten edits for a single render
+
+[Numbered plate before painting](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/MAPA_BANDAS_1043.jpg) · [Ten-band check](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/preparacion_remates_pos1042.csv) · [Fields](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/preparacion_remates_pos1042.py) · [Plate code](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/mapa_bandas_1043.py). The plate shows the original and unchanged 1042 with the exact bounds of each edit support. Start the candidate from 1042 and compare with retained 992 as well. Leave the master, silhouettes and stitching untouched.
+
+| ID | Decision |
+|---|---|
+| A1 | 05 (corrección): recover the inner trough separate from the bright edge. |
+| A2 | Out: crossing anchor not isolated. |
+| A3 | 08 (corrección): recover the light of the first inner plane above y=346, distinct from the end worked in 1042. |
+| A4 | Out: keep crossing guards and transverse join untouched. |
+| A5 | 01 (corrección): connect the fall and return of the diagonal transition. |
+| B1 | Out: the feature measured at x=1132–1136 belongs to B3, do not double count. |
+| B2 | 09 (corrección): soften the overly sharp slope before x=1175; do not shift the diagonal. |
+| B3 | 02 (corrección): recover the inner fall while preserving width. |
+| B4 | Out: the edge and shadow are not yet separated. |
+| C1 | 06 (corrección): continue the bright lip without reworking the dark entry. |
+| C2 | 03 (corrección): recover the turn before the knot, do not move the cord. |
+| C3 | Out: the candidate highlight may belong to the knot. |
+| C4 | Out: need anchors to change the end of the turn. |
+| D1 | Out: the lower crest partly matches the D5 guard. |
+| D2 | Out: do not move the edge from a false anchor. |
+| D3 | 07 (corrección): recover the light return below the join, not the edge. |
+| D4 | 04 (corrección): recover the upper edge and preserve distal contact. |
+| D5 | 10 (corrección): balance slopes in the skin at y=263–272 before the tested end; do not lighten the entire blur or touch x≥1264 or the cord. |
+
+The three new fields reduce predicted RMSE at σ1.15: A3 16.75→11.98; B2 4.48→3.76; D5 4.03→3.25. All 30 holdouts improve numerically without overlap or channel clipping. This does not imply visual improvement. L5c (nominal 0.59); for A5/D4 use P5a (0.40) as a contact check, not a duplicate penalty. Render all ten together and check supports, 100% view, crops, red against 1042 and the 50% overlay. Do not retain a candidate with a new mark.

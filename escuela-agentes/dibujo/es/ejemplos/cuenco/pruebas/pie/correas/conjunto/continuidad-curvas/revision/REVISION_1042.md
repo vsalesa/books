@@ -124,3 +124,30 @@ A5 y D4 se añaden a la preparación por L5c (0,59 nominal), con P5a (0,40 nomin
 | D3l | Recuperar el retorno claro y=301–320, debajo del empalme anterior. Proteger la caída interior y no trasladar el contorno. | 10,57→8,31 |
 
 9/9 controles reservados reducen el error previsto, sin recorte de canales. No contar B1 x=1132–1136 como otro cambio: su caída y=313–314 es el mismo pliegue B3. No incluir D1 aún: en y=255–259 la cresta cae sobre la reserva de sombra D5 y no se ha separado. L5c (0,59 nominal), sin sumar penalizaciones por contorno. Siete campos preparados en total; faltan al menos tres compatibles. Sin render, adopción ni incremento de archivado.
+
+## Plan 1043 · diez correcciones para una sola ejecución
+
+[Lámina numerada antes de pintar](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/MAPA_BANDAS_1043.jpg) · [Control de las diez bandas](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/preparacion_remates_pos1042.csv) · [Campos](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/preparacion_remates_pos1042.py) · [Código de la lámina](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/mapa_bandas_1043.py). La lámina muestra original y 1042 sin modificar, con el rectángulo exacto de cada soporte. Trabajar a partir de 1042 para la candidata, comparar también con la 992 retenida, no tocar el máster. No variar siluetas ni trama.
+
+| ID | Decisión |
+|---|---|
+| A1 | 05 (corrección): recuperar el valle interior separado del borde claro. |
+| A2 | Fuera: anclaje en el cruce no aislado. |
+| A3 | 08 (corrección): recuperar la luz del primer plano interior, por encima de y=346, distinto del extremo trabajado en 1042. |
+| A4 | Fuera: no mover las reservas del cruce ni la junta transversal. |
+| A5 | 01 (corrección): unir caída y retorno de la transición diagonal. |
+| B1 | Fuera: el rasgo medido en x=1132–1136 pertenece al ajuste B3, no se duplica. |
+| B2 | 09 (corrección): atenuar la pendiente demasiado dura antes de x=1175; no trasladar la diagonal. |
+| B3 | 02 (corrección): recuperar la caída interior, manteniendo el ancho. |
+| B4 | Fuera: falta separar el canto de la sombra. |
+| C1 | 06 (corrección): prolongar el labio claro, sin rehacer la entrada oscura. |
+| C2 | 03 (corrección): recuperar el giro anterior al nudo, sin mover cordón. |
+| C3 | Fuera: el brillo candidato puede pertenecer al nudo. |
+| C4 | Fuera: faltan anclas para cambiar el final del giro. |
+| D1 | Fuera: la cresta inferior coincide en parte con la reserva D5. |
+| D2 | Fuera: no mover el borde desde un falso anclaje. |
+| D3 | 07 (corrección): recuperar el retorno claro bajo el empalme, no el borde. |
+| D4 | 04 (corrección): recuperar el canto alto, respetar el apoyo distal. |
+| D5 | 10 (corrección): equilibrar las pendientes en la piel y=263–272 antes del remate ensayado; no aclarar todo el borrón y no tocar x≥1264 ni el cordón. |
+
+Los tres campos nuevos reducen el RMS previsto a σ1,15: A3 16,75→11,98; B2 4,48→3,76; D5 4,03→3,25. Los 30 controles reservados mejoran numéricamente, sin solapes ni recortes de canales. No significa mejora visual. L5c (0,59 nominal); para A5/D4 usar también P5a (0,40) como control de apoyo, no como penalización duplicada. Ejecutar los diez juntos y verificar soportes, vista al 100%, recortes, rojo frente a 1042 y superposición al 50%. Si aparece una mancha, no adoptar la candidata.
