@@ -73,7 +73,7 @@ Sin dibujo ni nota nueva; 1043 no adoptada, 992 retenida, archivado 36/100.
 
 [Mapa previo: original y 992, pie y recortes a igual escala](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/MAPA_PREVIO_POS1043.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/mapa_previo_pos1043.py). Desde scripts: `python mapa_previo_pos1043.py ORIGINAL.png 992.png LAMINA.jpg`. Rojo delimita la observación, no es una máscara de edición ni un cambio aplicado.
 
-**4 propuestas con soporte localizado; no ejecutar hasta reunir al menos 10 distintas y compatibles.** Cotejo del pie entero y repaso del mapa A1–D5:
+**6 propuestas con soporte localizado; no ejecutar hasta reunir al menos 10 distintas y compatibles.** Cotejo del pie entero y repaso del mapa A1–D5:
 
 | ID | Decisión previa |
 |---|---|
@@ -89,11 +89,20 @@ Sin dibujo ni nota nueva; 1043 no adoptada, 992 retenida, archivado 36/100.
 | C1 | En espera: el pico vecino podría ser otro material; no medir anchura. |
 | C2 | En espera: no repetir el acento antes del nudo; proteger ambas ramas del cordón. |
 | C3 | En espera: distinguir pliegue y cordón sin inventar continuidad tapada. |
-| C4 | En espera: resolver el giro interior sin correr el exterior ni perder la luz del pliegue. |
+| C4 | (corrección) Reconectar el retorno claro y208–212 hacia dentro; inmovilizar silueta y cordón. |
 | D1 | En espera: el realce se solapa con la sombra protegida de D5. |
-| D2 | En espera: el tramo exterior medio tiene anclas, pero falta entrada segura antes de desplazarlo. |
+| D2 | (corrección) Curvar solo el exterior y259–288; entrada amortiguada y empalme fijo y289–292. |
 | D3 | En espera: no repetir el retorno claro de 1043; separar hombro y canto. |
 | D4 | En espera: no confundir contacto de suela con un segundo canto. |
 | D5 | (corrección) Reconstruir la transición de piel x1260–1263/y268–274; sombra y cordón quedan fuera. |
 
-Siguiente diagnóstico prioritario: **C4 y D2** (anclas de giro y enlace exterior), después C1/C3 y D4. Preservar diagonal, trama e hilos sin cambios. Con diez soportes compatibles, actualizar el mapa antes de una sola ejecución conjunta. Comparar por ID, pie entero y superposición al 50 %; las mejoras numéricas no autorizan la adopción. 992 retenida, máster intacto, archivado 36/100.
+Siguiente diagnóstico prioritario: **C1, C3 y D4** (separar materiales antes de alistar más cambios). Preservar diagonal, trama e hilos sin cambios. Con diez soportes compatibles, actualizar el mapa antes de una sola ejecución conjunta. Comparar por ID, pie entero y superposición al 50 %; las mejoras numéricas no autorizan la adopción. 992 retenida, máster intacto, archivado 36/100.
+
+### C4 y D2: corregir movimientos distintos, no la anchura
+
+[Lámina](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONTINUIDAD_C4_D2_POS1043.jpg) · [Mediciones](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/continuidad_c4_d2_pos1043.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/continuidad_c4_d2_pos1043.py). Desde scripts: `python continuidad_c4_d2_pos1043.py ORIGINAL.png 992.png 1043.png SALIDA.csv LAMINA.jpg`. Ambas salidas se reprodujeron byte a byte; los picos se cotejaron con el recorte, no se midió anchura.
+
+- **C4** (F1b 1,10 y L5c 0,59 nominales): y200–205 ya coincide a ±1 px; conservar esa entrada. En y208–212 el retorno claro de ambas copias queda 3–4 px hacia el exterior a σ1,15; el desplazamiento mediano sigue en 3–4 px en las otras dos escalas que dan evidencia. Enlazar la luz interior, no repetir la banda en y200–207. Mantener el contorno externo y proteger x1254–1255 desde y211 y el cordón; comprobar que no aparece otra cresta.
+- **D2** (F1b 1,10 nominal): exterior de 992 queda 3 px adentro de mediana en y259–275 a las tres escalas, y 2–3 px en y276–288. En y289–292 coinciden de mediana. En y251–258 aparecen señales competidoras y cambia la magnitud a otra escala: no mover esa entrada. Preparar una sola transición con entrada progresiva, salida fija y soporte solo exterior; comprobar tangentes en la superposición.
+
+Se suman dos propuestas al mapa; no se ejecutó otra prueba ni se cambió la puntuación.

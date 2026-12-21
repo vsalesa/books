@@ -1,6 +1,5 @@
-"""Show four proposed supports on the unchanged reference and retained study."""
+"""Show six proposed supports on the unchanged reference and retained study."""
 import argparse
-import numpy as np
 from PIL import Image,ImageDraw
 from lote_planos_1015 import registered,asim
 
@@ -9,6 +8,8 @@ ZONES={
     'A3': ((1055,328,1076,347),(1052,328,1072,347),(1046,322,1083,353)),
     'A4': ((1112,324,1122,340),(1101,324,1122,340),(1096,318,1128,346)),
     'B3': ((1130,310,1153,324),(1130,307,1153,323),(1126,301,1157,335)),
+    'C4': ((1255,207,1263,213),(1256,207,1265,213),(1249,203,1273,224)),
+    'D2': ((1283,259,1298,289),(1280,259,1296,289),(1274,253,1302,297)),
     'D5': ((1260,268,1264,275),(1260,268,1264,275),(1248,261,1273,282)),
 }
 def main():
@@ -18,7 +19,7 @@ def main():
     a=p.parse_args()
     ims=(asim(registered(a.original)),Image.open(a.retained).convert('RGB'))
     assert all(im.size==(434,259) for im in ims)
-    plate=Image.new('RGB',(890,2*226+280),'#f4ede3')
+    plate=Image.new('RGB',(890,3*226+300),'#f4ede3')
     d=ImageDraw.Draw(plate)
     for i,im in enumerate(ims):
         lx=6+i*440

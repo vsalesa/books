@@ -73,7 +73,7 @@ No new drawing or score; 1043 unadopted, 992 retained, archive 36/100.
 
 [Pre-render map: reference and 992, whole foot and crops at matched scale](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/MAPA_PREVIO_POS1043.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/mapa_previo_pos1043.py). From scripts: `python mapa_previo_pos1043.py ORIGINAL.png 992.png PLATE.jpg`. Red locates the observation; it is not an edit mask or an applied change.
 
-**4 proposals with localized support; do not render until there are at least 10 distinct, compatible changes.** Whole-foot comparison and A1–D5 map review:
+**6 proposals with localized support; do not render until there are at least 10 distinct, compatible changes.** Whole-foot comparison and A1–D5 map review:
 
 | ID | Preliminary decision |
 |---|---|
@@ -89,11 +89,20 @@ No new drawing or score; 1043 unadopted, 992 retained, archive 36/100.
 | C1 | Hold: the neighboring peak could be a different material; do not measure width. |
 | C2 | Hold: do not repeat the accent before the knot; protect both cord branches. |
 | C3 | Hold: distinguish fold and cord without inventing hidden continuity. |
-| C4 | Hold: resolve the inner turn without shifting the outer edge or losing the fold's light. |
+| C4 | (corrección) Reconnect the light return at y208–212 inward; keep the silhouette and cord fixed. |
 | D1 | Hold: the highlight overlaps D5's protected shadow. |
-| D2 | Hold: middle outer span has anchors, but its entry is not secure enough to shift it. |
+| D2 | (corrección) Curve only the exterior at y259–288, with a tapered entry and fixed join at y289–292. |
 | D3 | Hold: do not repeat the light return in 1043; separate shoulder and edge. |
 | D4 | Hold: do not confuse sole contact with a second edge. |
 | D5 | (corrección) Rebuild the skin transition at x1260–1263/y268–274; exclude shadow and cord. |
 
-Next diagnostic priority: **C4 and D2** (turn anchors and outer connection), then C1/C3 and D4. Preserve the diagonal, weave and threads. With ten compatible supports, update the map before a single combined render. Compare by ID, whole foot and 50% overlay; numerical improvement does not authorize adoption. 992 retained, master untouched, archive 36/100.
+Next diagnostic priority: **C1, C3 and D4** (separate materials before adding more changes). Preserve the diagonal, weave and threads. With ten compatible supports, update the map before a single combined render. Compare by ID, whole foot and 50% overlay; numerical improvement does not authorize adoption. 992 retained, master untouched, archive 36/100.
+
+### C4 and D2: correct distinct movements, not width
+
+[Plate](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONTINUIDAD_C4_D2_POS1043.jpg) · [Measurements](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/continuidad_c4_d2_pos1043.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/continuidad_c4_d2_pos1043.py). From scripts: `python continuidad_c4_d2_pos1043.py ORIGINAL.png 992.png 1043.png OUTPUT.csv PLATE.jpg`. Both outputs reproduced byte for byte; the peaks were checked against the crop, not used to measure width.
+
+- **C4** (F1b 1.10 and L5c 0.59 nominal): y200–205 already matches within ±1 px; retain that entry. At y208–212 the light return on both copies sits 3–4 px farther out at σ1.15; the median shift remains 3–4 px at the two other scales where evidence is available. Reconnect the inner light, not another band at y200–207. Keep the outer contour, protect x1254–1255 from y211 and protect the cord; check that no new ridge appears.
+- **D2** (F1b 1.10 nominal): the 992 edge sits 3 px farther in at y259–275 by median at all three scales, and 2–3 px at y276–288. Median edges coincide at y289–292. At y251–258 signals compete and the magnitude changes with scale: do not move that entry. Prepare a single transition with a tapered entry, fixed exit and support only on the outside; check tangents in the overlay.
+
+The map adds two proposals; no new trial or score change.

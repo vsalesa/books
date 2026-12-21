@@ -6,7 +6,7 @@
 
 [![1043](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1043_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1043_PIE.jpg) · [Ten numbered crops](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1043_RECORTES.jpg) · [Pre-render map](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/MAPA_BANDAS_1043.jpg)
 
-[Map and list for the next batch](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1043.md#preparing-the-next-batch) · 4 localized proposals from A1–D5; not ready to render.
+[Map and list for the next batch](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1043.md#preparing-the-next-batch) · 6 localized proposals from A1–D5; not ready to render.
 
 **[Dec 21, 15:30 Madrid · Ten outline and light corrections 1042 · 40 comparisons since plate 1002 (89 since 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1042.md)** Not adopted. A1 and A4a highlights recede, but A4b retains the transverse seam and D1 creates an isolated mark. Retained 992 and master unchanged; archive 35/100.
 
