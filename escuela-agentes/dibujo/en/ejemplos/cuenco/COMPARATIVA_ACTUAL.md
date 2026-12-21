@@ -2,6 +2,10 @@
 
 [Historical archive of bowl trials](ARCHIVO_PRUEBAS.md#initial-archive--through-trial-907) · The current comparison stays here.
 
+**[Dec 21, 15:30 Madrid · Ten outline and light corrections 1042 · 40 comparisons since plate 1002 (89 since 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1042.md)** Not adopted. A1 and A4a highlights recede, but A4b retains the transverse seam and D1 creates an isolated mark. Retained 992 and master unchanged; archive 35/100.
+
+[![1042](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1042_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1042_PIE.jpg) · [Ten numbered crops](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1042_RECORTES.jpg)
+
 **[Dec 21, 14:00 Madrid · Ten joins and reliefs 1041 · 39 comparisons since plate 1002 (88 since 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1041.md)** Not adopted. C4 and D3 join better; A1 has a bright notch and A4 still shows a transverse seam. Retained 992 and master unchanged; archive 34/100.
 
 [![1041](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1041_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1041_PIE.jpg) · [Ten numbered crops](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1041_RECORTES.jpg)

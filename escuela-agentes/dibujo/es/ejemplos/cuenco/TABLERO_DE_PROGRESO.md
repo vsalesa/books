@@ -33,7 +33,9 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/es/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md`). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 21 dic., 14:00 Madrid · Diez uniones y relieves 1041 · 39 cotejos desde la lámina 1002 (88 desde la 953).
+**Último cotejo para el SVG:** 21 dic., 15:30 Madrid · Diez correcciones al perfil y la luz 1042 · 40 cotejos desde la lámina 1002 (89 desde la 953).
+
+- **[21 dic., 15:30 Madrid · Diez correcciones al perfil y la luz 1042 · 40 cotejos desde la lámina 1002 (89 desde la 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1042.md)** No adoptada. Baja el brillo en A1 y A4a, pero A4b conserva la unión transversal y D1 introduce una marca aislada. 992 retenida, maestra intacta; archivo 35/100.
 
 - **[21 dic., 14:00 Madrid · Diez uniones y relieves 1041 · 39 cotejos desde la lámina 1002 (88 desde la 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1041.md)** No adoptada. C4 y D3 enlazan mejor; A1 deja una muesca clara y A4 aún marca la unión transversal. 992 retenida, maestra intacta; archivo 34/100.
 
