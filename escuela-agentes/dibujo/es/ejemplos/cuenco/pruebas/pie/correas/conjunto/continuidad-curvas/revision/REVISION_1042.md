@@ -55,3 +55,16 @@ Los pesos son nominales, no descuentos acumulables. Reproducir desde el director
 | D5 | Sombra real protegida; falta continuidad de piel sin repetir el aclarado. |
 
 B3 y C2 corresponden a F1b (1,10) y L5c (0,59) nominales; no se suman penalizaciones. Ninguna de las dos está aprobada para dibujar aún: primero confirmar el recorrido longitudinal y los controles vecinos. No hay diez cambios listos; 1042 sigue como candidata, 992 retenida, archivado 35/100.
+
+## Comprobación: pares de bordes antes de cambiar anchos
+
+[Medición reproducible](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/pares_anchura_pos1042.py): desde scripts, `python pares_anchura_pos1042.py ORIGINAL.png 992.png 1042.png SALIDA.csv`. 36 normales oblicuas, tres escalas, dos CSV idénticos. Cifras en píxeles de la rejilla común; son separaciones entre pendientes opuestas, no anchos confirmados. Cotejo visual ampliado: el límite de cuero, su relieve y la sombra en la piel no son intercambiables.
+
+| Zona | Evidencia y decisión antes de dibujar |
+|---|---|
+| A3/A4 | y=328–342, excluyendo y=334 (la cresta de referencia salta a una raya interior a σ1,15). Mediana 48,5 en 1042 frente a 55,0–56,0 en el original; a σ1,15 el borde negativo cae 4,5 px más hacia fuera, el positivo 11 px más hacia dentro. No ensanchar simétricamente: delimitar primero cuero y piel en el lado A4, sin tocar la reserva inferior. |
+| B2/B3 | x=1152–1168, excluyendo x=1158 (salto de cresta). A σ1,15: 43,25 frente a 44,75; a σ0,65 cambia incluso el signo de la diferencia. No hay evidencia estable para ensanchar B. La caída interior ya medida en B3 es otro rasgo, no el borde inferior. |
+| C1 | x=1168–1180, tramo anterior al parche de C1. A σ1,15: 22,5 frente a 25,5, con ambos picos de 1042 unos 1,5 px hacia dentro; el déficit se mantiene en las otras dos escalas. Comprobar si la transición de abajo pertenece al cuero o a la sombra antes de mover ningún borde. En x=1180 no hay déficit a esta escala. |
+| D2/D3 | y=286–292: a σ1,15 el pico interior mediano coincide (−10,5); el exterior queda en +7,25 frente a +8,75. La separación mediana baja de 19,5 a 17,75. Buscar continuidad solo en el exterior, sin mover el interior ni D5. En y=276–284 cambia el borde interior dominante: no extrapolar la medida hacia arriba. |
+
+F1b (1,10) para continuidad del perfil y L5c (0,59) como control de confusión tonal, pesos nominales sin sumar penalizaciones. El dato de D2 es candidato a confirmación, no una prueba dibujada ni una corrección ya aprobada. Sin cambio de versión, rúbrica ni archivo.

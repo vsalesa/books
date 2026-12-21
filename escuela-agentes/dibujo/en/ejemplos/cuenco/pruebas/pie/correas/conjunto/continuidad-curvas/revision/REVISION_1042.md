@@ -55,3 +55,16 @@ Weights are nominal, not cumulative deductions. Reproduce from the scripts direc
 | D5 | Real shadow guarded; skin continuity still needed without repeating the lightening. |
 
 B3 and C2 map to nominal F1b (1.10) and L5c (0.59); do not stack deductions. Neither is ready to paint: confirm the longitudinal path and neighboring controls first. Fewer than ten changes ready; 1042 remains a candidate, 992 retained, archive 35/100.
+
+## Check: paired edges before changing widths
+
+[Reproducible measurement](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/pares_anchura_pos1042.py): from scripts, run `python pares_anchura_pos1042.py ORIGINAL.png 992.png 1042.png OUTPUT.csv`. 36 oblique normals, three scales, two identical CSVs. Figures use common-grid pixels and are separations between opposing slopes, not confirmed widths. Enlarged visual check: the leather edge, its relief and the shadow on skin are not interchangeable.
+
+| Area | Evidence and decision before drawing |
+|---|---|
+| A3/A4 | y=328–342, excluding y=334 (the reference peak jumps to an internal streak at σ1.15). Median 48.5 in 1042 versus 55.0–56.0 in the original; at σ1.15 the negative edge falls 4.5 px farther out and the positive edge 11 px farther in. Do not widen symmetrically: first distinguish leather from skin on the A4 side, leaving the lower guard untouched. |
+| B2/B3 | x=1152–1168, excluding x=1158 (peak jump). At σ1.15: 43.25 versus 44.75; even the sign of the difference reverses at σ0.65. No stable evidence for widening B. The inner fall already measured in B3 is a different feature, not the lower edge. |
+| C1 | x=1168–1180, before the C1 patch. At σ1.15: 22.5 versus 25.5, both 1042 peaks about 1.5 px farther in; the shortfall holds at the other two scales. Check whether the lower transition belongs to leather or shadow before moving either edge. No shortfall at x=1180 at this scale. |
+| D2/D3 | y=286–292: median inner peak matches at σ1.15 (−10.5); the outer peak is +7.25 versus +8.75. Median separation drops from 19.5 to 17.75. Look for continuity on the outside alone without moving the inside or D5. At y=276–284 the dominant inner edge changes: do not extrapolate upward. |
+
+F1b (1.10) for profile continuity and L5c (0.59) as a check for tonal confusion; nominal weights, do not stack deductions. D2 is a candidate for confirmation, not a drawn trial or an approved correction. No change to version, rubric or archive.
