@@ -2,6 +2,10 @@
 
 [Historical archive of bowl trials](ARCHIVO_PRUEBAS.md#initial-archive--through-trial-907) · The current comparison stays here.
 
+**[Dec 21, 07:30 Madrid · Ten corrections together 1039 · 37 comparisons since plate 1002 (86 since 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1039.md)** **Not adopted.** A2 and B4 improve locally; A4 leaves a halo and D5 still reads gray next to the heel. 992 retained, master unchanged, archive 32/100 (1039).
+
+[![1039](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1039_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1039_PIE.jpg)
+
 **[Dec 20, 19:30 Madrid · Ten interior joins 1038 · 36 comparisons since 1002 was shown at 19:45 (85 since plate 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1038.md)** A2 and A3 improve locally. A4 and C4 retain their old turns. Not adopted: 992 retained, master unchanged.
 
 [![1038](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/EMPALMES_1038_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/EMPALMES_1038_PIE.jpg) · [Recortes / Crops](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/EMPALMES_1038_RECORTES.jpg)

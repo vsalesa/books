@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**[Dec 21, 07:30 Madrid · Ten corrections together 1039 · 37 comparisons since plate 1002 (86 since 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1039.md)** **Not adopted.** A2 and B4 improve locally; A4 leaves a halo and D5 still reads gray next to the heel. 992 retained, master unchanged, archive 32/100 (1039).
+
 **[Dec 20, 19:30 Madrid · Ten interior joins 1038 · 36 comparisons since 1002 was shown at 19:45 (85 since plate 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1038.md)** A2 and A3 improve locally. A4 and C4 retain their old turns. Not adopted: 992 retained, master unchanged.
 
 **[Dec 20, 12:30 Madrid · Ten rebuilt faces 1037 · 35 comparisons since 1002 was shown at 19:45 (84 since plate 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1037.md)** A5 connects better and D1 regains local shadow. A4 leaves a halo and C4 does not move the turn. Not adopted: 992 retained, master untouched.
