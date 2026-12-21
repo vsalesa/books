@@ -20,3 +20,12 @@ One run from 1042: 955 pixels across ten supports and twelve protected controls 
 Next: keep local evidence only. Do not repeat the same bands: distinguish A3’s continuous surface from an isolated stripe, and find the longitudinal join of the B3 trough. Do not start stitching or touch the master.
 
 [Script and inputs](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/../scripts/lote_conjunto_1043.py) · [CSV](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/../datos/controles_1043.csv). From scripts: `OPENBLAS_NUM_THREADS=1 python lote_conjunto_1043.py ORIGINAL.png 992.png 1042.png SALIDA`.
+
+## Why these two marks improved the metric but not the drawing
+
+[Reproducible longitudinal diagnostic](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/continuidad_longitudinal_pos1043.py). From scripts, run `python continuidad_longitudinal_pos1043.py ORIGINAL.png 1042.png 1043.png OUTPUT.csv`. 57 normals on the common grid, three scales and two identical CSVs. Compare both flanks and the core beyond each correction crop.
+
+- **A3:** at σ1.15, the flank-to-flank contrast improves from 4.63 to 10.08 (original: 27.60), but the core changes from −0.22 to **+3.87** relative to the flanks, whereas the original is **−11.00**. The wrong sign recurs at all three scales. The light needed to open onto the leather face beyond the trough, not on top of it. The entry also fails to join: −3.56 between flanks versus +31.60 in the original. Do not repeat another ridge or just alter its endpoint; first distinguish the face and trough and verify those anchors.
+- **B3:** the local core approaches the reference trough (−17.23→−21.99 versus −22.77), but the flank-to-flank slope remains reversed (+22.28 versus −48.85), and the exit is too dark relative to its flanks (−26.03 versus −10.20). All three scales agree on direction. The numbers do not establish the cause: the lower flank may cross into skin in the candidate. Trace both fold boundaries within leather before adding depth again; do not widen B or darken the entire exit.
+
+Keep L5c (nominal 0.59) and F1b (1.10) as distinct light and continuity checks without double counting. A slope improvement is not enough if it flips relief. No new version, score or archive change.
