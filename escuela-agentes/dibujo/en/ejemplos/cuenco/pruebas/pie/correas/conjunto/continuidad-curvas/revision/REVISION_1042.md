@@ -99,3 +99,16 @@ Both edits remain pending an upper anchor. F1b (nominal 1.10), L5c (nominal 0.59
 - **D4 (corrección):** at x=1236–1248 the original has a continuous positive edge at y=333.5–335.5, median 17.18 at σ1.15; 1042 registers 0.15. This is above and before the protected contact, not a second sole. Prepare that edge without extrapolating to the distal contact or the already tested x≥1250 field.
 
 A5 and D4 join preparation under L5c (nominal 0.59), with P5a (nominal 0.40) as the contact check. Do not stack deductions or count B4 as ready. No new version.
+
+### Four lighting edits prepared for a combined batch
+
+[Reproducible fields](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/preparacion_bandas_pos1042.py) · [Numerical check](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/preparacion_bandas_pos1042.csv). From scripts, run `OPENBLAS_NUM_THREADS=1 python preparacion_bandas_pos1042.py ORIGINAL.png 1042.png OUTPUT.csv`. The fit uses even stations and two scales; the check holds out odd stations and three different scales. Fit lighting slopes without importing reference pixels or moving a silhouette. No image was generated.
+
+| ID | Edit (corrección) | Predicted RMSE at σ1.15 | Protected by construction |
+|---|---|---:|---|
+| A5 | Recover the fall and return of the diagonal transition. | 10.88→7.41 | x≥1142 and rows y≥377; earlier shoulder untouched. |
+| B3 | Recover the inner fall of the fold without widening B. | 13.32→11.10 | Rows y≥322; the visible lower edge will be checked separately. |
+| C2 | Recover the leather turn before the knot. | 12.36→9.35 | Rows y≥240 and x≥1231; cord stays in place. |
+| D4 | Recover the upper edge before contact. | 13.19→9.32 | Rows y≥340 and x≥1250; distal contact untouched. |
+
+12/12 holdouts reduce predicted error without overlap or channel clipping. Longitudinal variation is limited at the ends, but check the full foot for new marks. The response on neighboring bands reaches 2.01 slope units, not zero. L5c (nominal 0.59) and, for A5/D4, P5a (0.40) as a contact check. Four prepared fields, not four trials or four accepted edits. At least six additional compatible edits are needed before drawing.

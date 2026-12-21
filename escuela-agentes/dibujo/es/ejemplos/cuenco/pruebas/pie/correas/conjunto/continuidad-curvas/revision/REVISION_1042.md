@@ -99,3 +99,16 @@ Ambos cambios se mantienen pendientes de ancla superior. F1b (1,10 nominal), L5c
 - **D4 (corrección):** en x=1236–1248, aparece en el original un canto positivo y continuo, y=333,5–335,5, con mediana 17,18 a σ1,15; en 1042 queda en 0,15. Es anterior y más alto que el apoyo protegido, no la «segunda suela». Preparar ese canto, sin extrapolarlo al contacto distal ni al campo x≥1250 ya probado.
 
 A5 y D4 se añaden a la preparación por L5c (0,59 nominal), con P5a (0,40 nominal) como control de apoyo. No duplicar penalizaciones ni contar B4 como listo. Sin versión nueva.
+
+### Cuatro correcciones de luz preparadas para una tanda conjunta
+
+[Campos reproducibles](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/preparacion_bandas_pos1042.py) · [Control numérico](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/preparacion_bandas_pos1042.csv). Ejecutar desde scripts: `OPENBLAS_NUM_THREADS=1 python preparacion_bandas_pos1042.py ORIGINAL.png 1042.png SALIDA.csv`. El ajuste usa estaciones pares y dos escalas; el control reserva estaciones impares y tres escalas distintas. Se ajustan pendientes de luz, no se incorporan píxeles de la referencia ni se mueve una silueta. No se generó una imagen.
+
+| ID | Cambio (corrección) | Error RMS previsto a σ1,15 | Reserva intacta por construcción |
+|---|---|---:|---|
+| A5 | Recuperar caída y retorno de la transición diagonal. | 10,88→7,41 | x≥1142 y filas y≥377; no invade el hombro anterior. |
+| B3 | Recuperar la caída interior del pliegue sin ensanchar B. | 13,32→11,10 | Filas y≥322; se cotejará el canto inferior visible aparte. |
+| C2 | Recuperar giro del cuero antes del nudo. | 12,36→9,35 | Filas y≥240 y x≥1231; no se mueve el cordón. |
+| D4 | Recuperar el canto alto anterior al apoyo. | 13,19→9,32 | Filas y≥340 y x≥1250; contacto distal sin tocar. |
+
+12/12 controles reservados reducen el error previsto, sin solapes ni recortes de canales. Se limita la variación longitudinal en los extremos; aun así debe cotejarse a pie entero si aparece una marca. La respuesta en bandas vecinas llega a 2,01 unidades de pendiente, no equivale a cero. L5c (0,59 nominal) y, para A5/D4, P5a (0,40) como control de apoyo. Son cuatro campos preparados, no cuatro pruebas ni cuatro correcciones adoptadas. Faltan al menos seis cambios compatibles para dibujar.
