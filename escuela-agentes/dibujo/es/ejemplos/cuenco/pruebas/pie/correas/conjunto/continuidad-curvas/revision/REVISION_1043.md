@@ -73,7 +73,7 @@ Sin dibujo ni nota nueva; 1043 no adoptada, 992 retenida, archivado 36/100.
 
 [Mapa previo: original y 992, pie y recortes a igual escala](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/MAPA_PREVIO_POS1043.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/mapa_previo_pos1043.py). Desde scripts: `python mapa_previo_pos1043.py ORIGINAL.png 992.png LAMINA.jpg`. Rojo delimita la observación, no es una máscara de edición ni un cambio aplicado.
 
-**6 propuestas con soporte localizado; no ejecutar hasta reunir al menos 10 distintas y compatibles.** Cotejo del pie entero y repaso del mapa A1–D5:
+**9 propuestas con soporte localizado; no ejecutar hasta reunir al menos 10 distintas y compatibles.** Cotejo del pie entero y repaso del mapa A1–D5:
 
 | ID | Decisión previa |
 |---|---|
@@ -86,17 +86,17 @@ Sin dibujo ni nota nueva; 1043 no adoptada, 992 retenida, archivado 36/100.
 | B2 | En espera: dos bordes homólogos aún no probados; no ensanchar. |
 | B3 | (corrección) Reconstruir la caída continua dentro del cuero con la silueta inferior fija. |
 | B4 | En espera: separar reflejo bajo B de borde duplicado antes de ajustar. |
-| C1 | En espera: el pico vecino podría ser otro material; no medir anchura. |
+| C1 | (corrección) Reconstruir la luz interior x1196–1206 sin mover el borde inferior. |
 | C2 | En espera: no repetir el acento antes del nudo; proteger ambas ramas del cordón. |
-| C3 | En espera: distinguir pliegue y cordón sin inventar continuidad tapada. |
+| C3 | (corrección) Encajar la caída del pliegue en y218–220, no la marca prematura de 1043. |
 | C4 | (corrección) Reconectar el retorno claro y208–212 hacia dentro; inmovilizar silueta y cordón. |
 | D1 | En espera: el realce se solapa con la sombra protegida de D5. |
 | D2 | (corrección) Curvar solo el exterior y259–288; entrada amortiguada y empalme fijo y289–292. |
 | D3 | En espera: no repetir el retorno claro de 1043; separar hombro y canto. |
-| D4 | En espera: no confundir contacto de suela con un segundo canto. |
+| D4 | (corrección) Recuperar relieve interior y342–346 sin mover el apoyo ni añadir otro canto. |
 | D5 | (corrección) Reconstruir la transición de piel x1260–1263/y268–274; sombra y cordón quedan fuera. |
 
-Siguiente diagnóstico prioritario: **C1, C3 y D4** (separar materiales antes de alistar más cambios). Preservar diagonal, trama e hilos sin cambios. Con diez soportes compatibles, actualizar el mapa antes de una sola ejecución conjunta. Comparar por ID, pie entero y superposición al 50 %; las mejoras numéricas no autorizan la adopción. 992 retenida, máster intacto, archivado 36/100.
+Siguiente diagnóstico prioritario: **A2 o B4**, buscando una transición material independiente. No se cuenta el mismo cruce dos veces. Preservar diagonal, trama e hilos sin cambios. Con diez soportes compatibles, actualizar el mapa antes de una sola ejecución conjunta. Comparar por ID, pie entero y superposición al 50 %; las mejoras numéricas no autorizan la adopción. 992 retenida, máster intacto, archivado 36/100.
 
 ### C4 y D2: corregir movimientos distintos, no la anchura
 
@@ -106,3 +106,13 @@ Siguiente diagnóstico prioritario: **C1, C3 y D4** (separar materiales antes de
 - **D2** (F1b 1,10 nominal): exterior de 992 queda 3 px adentro de mediana en y259–275 a las tres escalas, y 2–3 px en y276–288. En y289–292 coinciden de mediana. En y251–258 aparecen señales competidoras y cambia la magnitud a otra escala: no mover esa entrada. Preparar una sola transición con entrada progresiva, salida fija y soporte solo exterior; comprobar tangentes en la superposición.
 
 Se suman dos propuestas al mapa; no se ejecutó otra prueba ni se cambió la puntuación.
+
+### C1, C3 y D4: tres relieves que no deben desplazar bordes
+
+[Lámina](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/SEPARAR_RELIEVE_POS1043.jpg) · [Mediciones](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/separar_relieve_pos1043.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/separar_relieve_pos1043.py). Desde scripts: `python separar_relieve_pos1043.py ORIGINAL.png 992.png 1043.png SALIDA.csv LAMINA.jpg`. Ambas salidas se reprodujeron byte a byte; los picos se cotejaron con recortes del mismo tamaño.
+
+- **C1** (L5c 0,59 y F1b 1,10 nominales): en x1196–1206 el retorno interior aparece en 11/11 columnas del original a σ1,15, ninguna en las dos copias. La candidata conserva los once bordes exteriores y añade solo dos picos interiores a la escala fina. Reconstruir un retorno continuo a 6–10 px por encima del propio borde retenido, no volver a acentuar la banda aislada. El borde de piel queda fijo.
+- **C3** (F1b 1,10 y P3c 0,50 nominales): en estas cuatro columnas, 1043 deja cuatro caídas prematuras cerca de y215 incluso a σ1,65, ninguna en el original a esa escala. En el original el pliegue útil cae cerca de y219 en 4/4 columnas. Usar 992 y limitar el cambio al flanco del cuero en x1248–1251/y218–220, no al cruce del cordón ni al retorno C4 de arriba.
+- **D4** (L5c 0,59 y P5a 0,40 nominales): en x1239–1248, la caída interior está en y343,5 de mediana en el original y y345,5 en las dos copias a σ1,15. A σ1,65 sigue en 10/10 columnas del original, ninguna en las copias. Recuperar un hombro continuo alrededor de y343; conservar el apoyo ya visible de y347 en adelante. Esta zona es distinta del canto alto corregido en 1043.
+
+Sin dibujo ni nota nueva. Nueve propuestas localizadas; faltan más antes de una sola ejecución.

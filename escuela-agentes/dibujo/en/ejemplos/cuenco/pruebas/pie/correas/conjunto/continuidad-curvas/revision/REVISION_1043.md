@@ -73,7 +73,7 @@ No new drawing or score; 1043 unadopted, 992 retained, archive 36/100.
 
 [Pre-render map: reference and 992, whole foot and crops at matched scale](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/MAPA_PREVIO_POS1043.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/mapa_previo_pos1043.py). From scripts: `python mapa_previo_pos1043.py ORIGINAL.png 992.png PLATE.jpg`. Red locates the observation; it is not an edit mask or an applied change.
 
-**6 proposals with localized support; do not render until there are at least 10 distinct, compatible changes.** Whole-foot comparison and A1–D5 map review:
+**9 proposals with localized support; do not render until there are at least 10 distinct, compatible changes.** Whole-foot comparison and A1–D5 map review:
 
 | ID | Preliminary decision |
 |---|---|
@@ -86,17 +86,17 @@ No new drawing or score; 1043 unadopted, 992 retained, archive 36/100.
 | B2 | Hold: two homologous edges not yet established; do not widen. |
 | B3 | (corrección) Rebuild the continuous fall inside the leather with the lower silhouette fixed. |
 | B4 | Hold: separate the reflection beneath B from the duplicate edge before editing. |
-| C1 | Hold: the neighboring peak could be a different material; do not measure width. |
+| C1 | (corrección) Rebuild the inner light at x1196–1206 without moving the lower edge. |
 | C2 | Hold: do not repeat the accent before the knot; protect both cord branches. |
-| C3 | Hold: distinguish fold and cord without inventing hidden continuity. |
+| C3 | (corrección) Fit the fold fall at y218–220, not 1043’s premature mark. |
 | C4 | (corrección) Reconnect the light return at y208–212 inward; keep the silhouette and cord fixed. |
 | D1 | Hold: the highlight overlaps D5's protected shadow. |
 | D2 | (corrección) Curve only the exterior at y259–288, with a tapered entry and fixed join at y289–292. |
 | D3 | Hold: do not repeat the light return in 1043; separate shoulder and edge. |
-| D4 | Hold: do not confuse sole contact with a second edge. |
+| D4 | (corrección) Recover inner relief at y342–346 without moving contact or adding a second edge. |
 | D5 | (corrección) Rebuild the skin transition at x1260–1263/y268–274; exclude shadow and cord. |
 
-Next diagnostic priority: **C1, C3 and D4** (separate materials before adding more changes). Preserve the diagonal, weave and threads. With ten compatible supports, update the map before a single combined render. Compare by ID, whole foot and 50% overlay; numerical improvement does not authorize adoption. 992 retained, master untouched, archive 36/100.
+Next diagnostic priority: **A2 or B4**, looking for an independent material transition. Do not count the same crossing twice. Preserve the diagonal, weave and threads. With ten compatible supports, update the map before a single combined render. Compare by ID, whole foot and 50% overlay; numerical improvement does not authorize adoption. 992 retained, master untouched, archive 36/100.
 
 ### C4 and D2: correct distinct movements, not width
 
@@ -106,3 +106,13 @@ Next diagnostic priority: **C1, C3 and D4** (separate materials before adding mo
 - **D2** (F1b 1.10 nominal): the 992 edge sits 3 px farther in at y259–275 by median at all three scales, and 2–3 px at y276–288. Median edges coincide at y289–292. At y251–258 signals compete and the magnitude changes with scale: do not move that entry. Prepare a single transition with a tapered entry, fixed exit and support only on the outside; check tangents in the overlay.
 
 The map adds two proposals; no new trial or score change.
+
+### C1, C3 and D4: three relief features that must not move edges
+
+[Plate](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/SEPARAR_RELIEVE_POS1043.jpg) · [Measurements](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/separar_relieve_pos1043.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/separar_relieve_pos1043.py). From scripts: `python separar_relieve_pos1043.py ORIGINAL.png 992.png 1043.png OUTPUT.csv PLATE.jpg`. Both outputs reproduced byte for byte; the peaks were checked against same-scale crops.
+
+- **C1** (L5c 0.59 and F1b 1.10 nominal): at x1196–1206 the inner return appears in 11/11 reference columns at σ1.15, none on either copy. The candidate retains all eleven exterior edges and adds only two inner peaks at the finest scale. Rebuild a continuous return 6–10 px above the retained edge, not another isolated accent. Keep the skin edge fixed.
+- **C3** (F1b 1.10 and P3c 0.50 nominal): across these four columns, 1043 leaves four premature falls near y215 even at σ1.65; the reference has none there at that scale. The reference fold falls near y219 in 4/4 columns. Use 992 and confine the change to the leather flank at x1248–1251/y218–220, not the cord crossing or the C4 return above it.
+- **D4** (L5c 0.59 and P5a 0.40 nominal): at x1239–1248, the median inner fall is at y343.5 in the reference and y345.5 in both copies at σ1.15. At σ1.65 it remains in 10/10 reference columns and none in the copies. Recover a continuous shoulder around y343 but preserve the visible contact from y347 downwards. This area differs from the upper edge treated in 1043.
+
+No new drawing or score. Nine localized proposals; more are needed before a single render.
