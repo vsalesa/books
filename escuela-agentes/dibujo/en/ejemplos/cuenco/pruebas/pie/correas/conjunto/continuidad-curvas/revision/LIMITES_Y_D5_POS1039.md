@@ -1,0 +1,5 @@
+# Batch 1040 · Edge transfer and heel smudge
+
+- **D5 (corrección), ready for combined comparison.** The skin field reduces fine-slope RMSE from 3.61 to 2.38 at σ0.65 and shadow entry RMSE from 8.85 to 7.88. Pixels at x≥1264 remain identical. Improvements hold at σ1.15 and 1.65. The y270 tone remains off: −16.97→−5.93 vs +2.93 in the reference at σ1.15. The smudge is not considered resolved.
+- **A1, A4, C4 and D3 did not pass.** An explicit condition requires the correct peak to dominate. The minimum relaxation under curvature, longitudinal slope and RGB range constraints is nonzero for all four: A1 31.36, A4 5.89, C4 15.80 and D3 12.85 slope units. This limits the chosen model and support, not all edge reconstruction. A4 moves the peak at y344 and y346 at σ1.15 but not at y342. The other fields do not recover the turn across their stations.
+- **Next:** reconstruct both material faces and their boundary with continuous anchors rather than softening the old peak again in the same window. Verify outside fitted stations. Six of ten fields ready; no render or change to retained 992. Archive 32/100.
