@@ -88,3 +88,14 @@ A4 exterior y D2 exterior son candidatos geométricos acotados, distintos de los
 - **D2 exterior (corrección):** en y=255 la coincidencia x=1280,5 es falsa como ancla del exterior: en el original el pico x=1286,5, más débil (9,73 frente a 15,81), continúa hasta x=1287,5 en y=259 y x=1291,5 en y=268. En y=284 el exterior sigue 3 px desplazado y en y=290 coincide a x=1294,5. Conservar esa salida; no arrancar en y=276 ni empalmar en el pico interior de y=255. Buscar el inicio en la unión de D con el nudo antes de mover el contorno. El campo geométrico deberá quedar separado de la luz interior D1 y la sombra D5.
 
 Ambos cambios se mantienen pendientes de ancla superior. F1b (1,10 nominal), L5c (0,59 nominal) para distinguir la cresta interior; no hay una puntuación nueva, pintura ni incremento de archivado.
+
+### Entradas y tres apoyos medidos por separado
+
+[Comprobación de apoyos](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/continuidad_apoyos_pos1042.py): desde scripts, `python continuidad_apoyos_pos1042.py ORIGINAL.png 1042.png SALIDA.csv`. 22 estaciones de referencia, tres escalas, CSV reproducido idéntico. Son pendientes firmadas en la posición del original, no desplazamientos de contorno.
+
+- **A4 exterior / D2 exterior:** la ampliación no confirma un anclaje libre en la entrada. A4 entra bajo el cruce: en y=312 la marca x=1097,5 del original compite con x=1128,5 (9,1 frente a 9,3 a σ1,15); el borde inclinado del cuero bajo el cruce no se identifica por el máximo. En D2, y=232 muestra dos señales iguales (16,1) separadas 7 px, y en y=238 el máximo interior x=1270,5 supera al exterior x=1278,5 (26,2 frente a 19,2). No fijar el inicio en el cordón ni prolongar ninguno de los dos bajo la oclusión.
+- **A5 (corrección):** en x=1124–1139, antes del hombro 1042, falta una pareja diagonal de caída y retorno. A σ1,15, medianas 9,88/12,17 en el original frente a 1,07/−3,38 en 1042. El retorno invierte el signo en 6/6 estaciones en las tres escalas. Preparar una sola corrección de la transición, no contar sus dos lados por separado; proteger el contacto inferior.
+- **B4 (corrección pendiente de anclas):** al final de B, entre x=1218 y 1230, la subida esperada queda en −2,60 frente a +16,42 a σ1,15. La señal cambia mucho de altura: confirmar si es canto o sombra en el giro antes de unirla. No repetir el claro ensayado en la 1042.
+- **D4 (corrección):** en x=1236–1248, aparece en el original un canto positivo y continuo, y=333,5–335,5, con mediana 17,18 a σ1,15; en 1042 queda en 0,15. Es anterior y más alto que el apoyo protegido, no la «segunda suela». Preparar ese canto, sin extrapolarlo al contacto distal ni al campo x≥1250 ya probado.
+
+A5 y D4 se añaden a la preparación por L5c (0,59 nominal), con P5a (0,40 nominal) como control de apoyo. No duplicar penalizaciones ni contar B4 como listo. Sin versión nueva.

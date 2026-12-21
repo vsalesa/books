@@ -88,3 +88,14 @@ Outer A4 and outer D2 are bounded geometry candidates, distinct from previous su
 - **Outer D2 (corrección):** at y=255, the match at x=1280.5 is a false outer anchor: in the original the weaker peak x=1286.5 (9.73 versus 15.81) continues to x=1287.5 at y=259 and x=1291.5 at y=268. At y=284, the exterior still differs by 3 px, and at y=290 it matches at x=1294.5. Preserve that exit; do not start at y=276 or join to the inner peak at y=255. Locate the start at the D-to-knot join before moving the contour. Keep the geometry field separate from interior light D1 and shadow D5.
 
 Both edits remain pending an upper anchor. F1b (nominal 1.10), L5c (nominal 0.59) to distinguish the inner crest; no new score, painting, or archive increment.
+
+### Entries and three separately measured contacts
+
+[Contact check](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/continuidad_apoyos_pos1042.py): from scripts, run `python continuidad_apoyos_pos1042.py ORIGINAL.png 1042.png OUTPUT.csv`. 22 reference stations, three scales, byte-identical reproduced CSV. These are signed slopes at the original's location, not contour displacements.
+
+- **Outer A4 / outer D2:** the enlarged view does not confirm a free entry anchor. A4 starts under the crossing: at y=312 the original's x=1097.5 marker competes with x=1128.5 (9.1 versus 9.3 at σ1.15); the strongest peak does not identify the sloping leather edge under the crossing. In D2, y=232 has two equal signals (16.1) separated by 7 px, and at y=238 the inner peak x=1270.5 outweighs the outer peak x=1278.5 (26.2 versus 19.2). Do not anchor at the cord or extend either line underneath the occlusion.
+- **A5 (corrección):** at x=1124–1139, before the 1042 shoulder, a diagonal fall/return pair is missing. At σ1.15, medians are 9.88/12.17 in the original versus 1.07/−3.38 in 1042. The return reverses sign at 6/6 stations across all three scales. Prepare one transition edit rather than counting its sides separately; protect the lower contact.
+- **B4 (corrección pending anchors):** at the end of B, x=1218–1230, the expected rise is −2.60 versus +16.42 at σ1.15. Its height varies sharply: check whether it belongs to the leather edge or the shadow at the turn before linking it. Do not repeat the 1042 highlight.
+- **D4 (corrección):** at x=1236–1248 the original has a continuous positive edge at y=333.5–335.5, median 17.18 at σ1.15; 1042 registers 0.15. This is above and before the protected contact, not a second sole. Prepare that edge without extrapolating to the distal contact or the already tested x≥1250 field.
+
+A5 and D4 join preparation under L5c (nominal 0.59), with P5a (nominal 0.40) as the contact check. Do not stack deductions or count B4 as ready. No new version.
