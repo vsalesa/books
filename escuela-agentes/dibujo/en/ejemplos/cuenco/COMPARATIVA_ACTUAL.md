@@ -2,6 +2,10 @@
 
 [Historical archive of bowl trials](ARCHIVO_PRUEBAS.md#initial-archive--through-trial-907) · The current comparison stays here.
 
+**[Dec 21, 12:00 Madrid · Ten corrections 1040 · 38 comparisons since plate 1002 (87 since 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1040.md)** Not adopted. A2, C4 and D3 improve locally; A1 has a step at the exit and A4 an abrupt shoulder. Retained 992 and master unchanged; archive 33/100.
+
+[![1040](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1040_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1040_PIE.jpg) · [Ten numbered crops](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1040_RECORTES.jpg)
+
 **[Dec 21, 07:30 Madrid · Ten corrections together 1039 · 37 comparisons since plate 1002 (86 since 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1039.md)** **Not adopted.** A2 and B4 improve locally; A4 leaves a halo and D5 still reads gray next to the heel. 992 retained, master unchanged, archive 32/100 (1039).
 
 [![1039](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1039_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1039_PIE.jpg)

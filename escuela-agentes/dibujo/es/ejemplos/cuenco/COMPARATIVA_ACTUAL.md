@@ -2,6 +2,10 @@
 
 [Archivo histórico de las pruebas del cuenco](ARCHIVO_PRUEBAS.md#archivo-inicial--hasta-la-prueba-907) · La comparación actual permanece aquí.
 
+**[21 dic., 12:00 Madrid · Diez correcciones 1040 · 38 cotejos desde la lámina 1002 (87 desde la 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1040.md)** No adoptada. A2, C4 y D3 mejoran localmente; A1 deja un escalón de salida y A4 un hombro brusco. 992 retenida, maestra intacta; archivo 33/100.
+
+[![1040](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1040_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1040_PIE.jpg) · [Diez recortes numerados](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1040_RECORTES.jpg)
+
 **[21 dic., 07:30 Madrid · Diez cambios juntos 1039 · 37 cotejos desde la lámina 1002 (86 desde la 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1039.md)** **No adoptada.** A2 y B4 mejoran de forma local; A4 deja un halo y D5 aún lee gris junto al talón. Se mantiene la 992, máster intacto, archivado 32/100 (1039).
 
 [![1039](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1039_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1039_PIE.jpg)
