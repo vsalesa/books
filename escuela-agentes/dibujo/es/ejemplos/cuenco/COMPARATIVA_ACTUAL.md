@@ -2,6 +2,10 @@
 
 [Archivo histórico de las pruebas del cuenco](ARCHIVO_PRUEBAS.md#archivo-inicial--hasta-la-prueba-907) · La comparación actual permanece aquí.
 
+**[21 dic., 14:00 Madrid · Diez uniones y relieves 1041 · 39 cotejos desde la lámina 1002 (88 desde la 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1041.md)** No adoptada. C4 y D3 enlazan mejor; A1 deja una muesca clara y A4 aún marca la unión transversal. 992 retenida, maestra intacta; archivo 34/100.
+
+[![1041](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1041_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1041_PIE.jpg) · [Diez recortes numerados](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1041_RECORTES.jpg)
+
 **[21 dic., 12:00 Madrid · Diez correcciones 1040 · 38 cotejos desde la lámina 1002 (87 desde la 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1040.md)** No adoptada. A2, C4 y D3 mejoran localmente; A1 deja un escalón de salida y A4 un hombro brusco. 992 retenida, maestra intacta; archivo 33/100.
 
 [![1040](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1040_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1040_PIE.jpg) · [Diez recortes numerados](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1040_RECORTES.jpg)

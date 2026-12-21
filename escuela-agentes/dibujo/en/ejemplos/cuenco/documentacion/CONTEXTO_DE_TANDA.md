@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**[Dec 21, 14:00 Madrid · Ten joins and reliefs 1041 · 39 comparisons since plate 1002 (88 since 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1041.md)** Not adopted. C4 and D3 join better; A1 has a bright notch and A4 still shows a transverse seam. Retained 992 and master unchanged; archive 34/100. Next: separate A1's artificial highlight from the leather edge and reconnect A4's cross-seam without another mark; keep working on profiles, not threads.
+
 **[Dec 21, 12:00 Madrid · Ten corrections 1040 · 38 comparisons since plate 1002 (87 since 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1040.md)** Not adopted. A2, C4 and D3 improve locally; A1 has a step at the exit and A4 an abrupt shoulder. Retained 992 and master unchanged; archive 33/100. Next: reconnect A1 and A4 to both material faces without repeating the block reconstruction. Defer thread texture until strap outlines are accurate.
 
 **[Dec 21, 07:30 Madrid · Ten corrections together 1039 · 37 comparisons since plate 1002 (86 since 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1039.md)** **Not adopted.** A2 and B4 improve locally; A4 leaves a halo and D5 still reads gray next to the heel. 992 retained, master unchanged, archive 32/100 (1039).

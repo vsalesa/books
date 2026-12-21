@@ -1,5 +1,7 @@
 # Cuenco · Qué entra en el contexto de la tanda
 
+**[21 dic., 14:00 Madrid · Diez uniones y relieves 1041 · 39 cotejos desde la lámina 1002 (88 desde la 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1041.md)** No adoptada. C4 y D3 enlazan mejor; A1 deja una muesca clara y A4 aún marca la unión transversal. 992 retenida, maestra intacta; archivo 34/100. Siguiente: separar el brillo artificial de A1 del borde de cuero y reconstruir la caída transversal de A4 sin otra marca; mantener la fase de perfil, sin hilos.
+
 **[21 dic., 12:00 Madrid · Diez correcciones 1040 · 38 cotejos desde la lámina 1002 (87 desde la 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1040.md)** No adoptada. A2, C4 y D3 mejoran localmente; A1 deja un escalón de salida y A4 un hombro brusco. 992 retenida, maestra intacta; archivo 33/100. Siguiente: trabajar la continuidad del empalme A1 y la salida de A4 a partir de las dos caras, no repetir la reconstrucción en bloque. No iniciar los hilos hasta perfilar las correas.
 
 **[21 dic., 07:30 Madrid · Diez cambios juntos 1039 · 37 cotejos desde la lámina 1002 (86 desde la 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1039.md)** **No adoptada.** A2 y B4 mejoran de forma local; A4 deja un halo y D5 aún lee gris junto al talón. Se mantiene la 992, máster intacto, archivado 32/100 (1039).
