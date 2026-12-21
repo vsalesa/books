@@ -73,19 +73,19 @@ Sin dibujo ni nota nueva; 1043 no adoptada, 992 retenida, archivado 36/100.
 
 [Mapa previo: original y 992, pie y recortes a igual escala](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/MAPA_PREVIO_POS1043.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/mapa_previo_pos1043.py). Desde scripts: `python mapa_previo_pos1043.py ORIGINAL.png 992.png LAMINA.jpg`. Rojo delimita la observación, no es una máscara de edición ni un cambio aplicado.
 
-**9 propuestas con soporte localizado; no ejecutar hasta reunir al menos 10 distintas y compatibles.** Cotejo del pie entero y repaso del mapa A1–D5:
+**11 propuestas con soporte localizado.** Antes de ejecutar, comprobar que las máscaras no se solapan y que respetan las zonas protegidas. Cotejo del pie entero y repaso del mapa A1–D5:
 
 | ID | Decisión previa |
 |---|---|
 | A1 | En espera: no hay salida homóloga para sustituir el borde doble sin otra muesca. |
-| A2 | En espera: separar el anclaje de A de la entrada de B sin mover el cruce. |
+| A2 | (corrección) Reconstruir la caída interior x1122–1128 sin mover el cruce. |
 | A3 | (corrección) Reconstruir el retorno a 3–5 px de la caída homóloga; conservar la caída y la piel. |
 | A4 | (corrección) Recuperar continuidad del exterior antes de y339; la bifurcación inferior queda fuera. |
 | A5 | En espera: no repetir el acento de 1043 ni mover la diagonal de apoyo. |
 | B1 | En espera: localizar una salida independiente; no contar el pliegue B3 otra vez. |
 | B2 | En espera: dos bordes homólogos aún no probados; no ensanchar. |
 | B3 | (corrección) Reconstruir la caída continua dentro del cuero con la silueta inferior fija. |
-| B4 | En espera: separar reflejo bajo B de borde duplicado antes de ajustar. |
+| B4 | (corrección) Reconstruir subida y caída bajo B, sin repetir un oscurecimiento aislado. |
 | C1 | (corrección) Reconstruir la luz interior x1196–1206 sin mover el borde inferior. |
 | C2 | En espera: no repetir el acento antes del nudo; proteger ambas ramas del cordón. |
 | C3 | (corrección) Encajar la caída del pliegue en y218–220, no la marca prematura de 1043. |
@@ -96,7 +96,7 @@ Sin dibujo ni nota nueva; 1043 no adoptada, 992 retenida, archivado 36/100.
 | D4 | (corrección) Recuperar relieve interior y342–346 sin mover el apoyo ni añadir otro canto. |
 | D5 | (corrección) Reconstruir la transición de piel x1260–1263/y268–274; sombra y cordón quedan fuera. |
 
-Siguiente diagnóstico prioritario: **A2 o B4**, buscando una transición material independiente. No se cuenta el mismo cruce dos veces. Preservar diagonal, trama e hilos sin cambios. Con diez soportes compatibles, actualizar el mapa antes de una sola ejecución conjunta. Comparar por ID, pie entero y superposición al 50 %; las mejoras numéricas no autorizan la adopción. 992 retenida, máster intacto, archivado 36/100.
+Siguiente: preparar el lote 1044 desde 992. Ajustar A4 y D2 solo como geometría exterior; los otros nueve soportes solo como relieve interior. Comprobar la geometría y los valores por separado, sin ajustar ambos sobre una misma zona. Preservar diagonal, trama e hilos sin cambios. Con diez soportes compatibles, actualizar el mapa antes de una sola ejecución conjunta. Comparar por ID, pie entero y superposición al 50 %; las mejoras numéricas no autorizan la adopción. 992 retenida, máster intacto, archivado 36/100.
 
 ### C4 y D2: corregir movimientos distintos, no la anchura
 
@@ -116,3 +116,12 @@ Se suman dos propuestas al mapa; no se ejecutó otra prueba ni se cambió la pun
 - **D4** (L5c 0,59 y P5a 0,40 nominales): en x1239–1248, la caída interior está en y343,5 de mediana en el original y y345,5 en las dos copias a σ1,15. A σ1,65 sigue en 10/10 columnas del original, ninguna en las copias. Recuperar un hombro continuo alrededor de y343; conservar el apoyo ya visible de y347 en adelante. Esta zona es distinta del canto alto corregido en 1043.
 
 Sin dibujo ni nota nueva. Nueve propuestas localizadas; faltan más antes de una sola ejecución.
+
+### A2 y B4: completar el mapa antes de ejecutar
+
+[Lámina](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/SEPARAR_ANCLAJE_B4_POS1043.jpg) · [Mediciones](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/separar_anclaje_b4_pos1043.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/separar_anclaje_b4_pos1043.py). Desde scripts: `python separar_anclaje_b4_pos1043.py ORIGINAL.png 992.png 1043.png SALIDA.csv LAMINA.jpg`. Ambas salidas reproducidas byte a byte; los picos se cotejaron con el recorte a la misma escala.
+
+- **A2** (F1b 1,10 y P3c 0,50 nominales): en x1122–1128 el original sostiene la caída interior en 7/7 columnas a tres escalas. A σ1,15 queda en 1/7 en ambas copias. Recuperar la caída cerca de y308–309 en el cuero sin mover el borde inferior de 992. El corredor termina en x1128 y no cuenta el pliegue B3, que empieza en x1130.
+- **B4** (L5c 0,59 y P5a 0,40 nominales): en x1207–1215 el original sostiene la subida y la caída (9/9 cada una a σ1,15 y σ1,65). Ambas copias conservan solo 2/9 subidas en la ventana y ninguna caída. Reconstruir ambas pendientes en una sola intervención, centrada entre y346 y y354, sin mover el apoyo desde y356. No repetir el ajuste de un solo flanco.
+
+Son once propuestas, no once cambios aplicados. Falta validar cada máscara contra los controles y luego cotejar una sola salida. Sin dibujo ni nota nueva; archivado 36/100.

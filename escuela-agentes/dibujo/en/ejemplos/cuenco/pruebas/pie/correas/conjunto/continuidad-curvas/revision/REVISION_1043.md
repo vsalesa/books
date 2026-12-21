@@ -73,19 +73,19 @@ No new drawing or score; 1043 unadopted, 992 retained, archive 36/100.
 
 [Pre-render map: reference and 992, whole foot and crops at matched scale](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/MAPA_PREVIO_POS1043.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/mapa_previo_pos1043.py). From scripts: `python mapa_previo_pos1043.py ORIGINAL.png 992.png PLATE.jpg`. Red locates the observation; it is not an edit mask or an applied change.
 
-**9 proposals with localized support; do not render until there are at least 10 distinct, compatible changes.** Whole-foot comparison and A1–D5 map review:
+**11 proposals with localized support.** Before rendering, confirm that masks do not overlap and that protected areas stay untouched. Whole-foot comparison and A1–D5 map review:
 
 | ID | Preliminary decision |
 |---|---|
 | A1 | Hold: no homologous exit to replace the double edge without another notch. |
-| A2 | Hold: separate A's anchor from B's entry without moving the crossing. |
+| A2 | (corrección) Rebuild the inner fall at x1122–1128 without moving the crossing. |
 | A3 | (corrección) Rebuild the return 3–5 px from the homologous fall; retain the fall and skin. |
 | A4 | (corrección) Restore outer continuity before y339; exclude the lower split. |
 | A5 | Hold: do not repeat 1043's accent or move the support diagonal. |
 | B1 | Hold: locate an independent exit; do not count B3's fold again. |
 | B2 | Hold: two homologous edges not yet established; do not widen. |
 | B3 | (corrección) Rebuild the continuous fall inside the leather with the lower silhouette fixed. |
-| B4 | Hold: separate the reflection beneath B from the duplicate edge before editing. |
+| B4 | (corrección) Rebuild the rise and fall beneath B without repeating isolated darkening. |
 | C1 | (corrección) Rebuild the inner light at x1196–1206 without moving the lower edge. |
 | C2 | Hold: do not repeat the accent before the knot; protect both cord branches. |
 | C3 | (corrección) Fit the fold fall at y218–220, not 1043’s premature mark. |
@@ -96,7 +96,7 @@ No new drawing or score; 1043 unadopted, 992 retained, archive 36/100.
 | D4 | (corrección) Recover inner relief at y342–346 without moving contact or adding a second edge. |
 | D5 | (corrección) Rebuild the skin transition at x1260–1263/y268–274; exclude shadow and cord. |
 
-Next diagnostic priority: **A2 or B4**, looking for an independent material transition. Do not count the same crossing twice. Preserve the diagonal, weave and threads. With ten compatible supports, update the map before a single combined render. Compare by ID, whole foot and 50% overlay; numerical improvement does not authorize adoption. 992 retained, master untouched, archive 36/100.
+Next: prepare batch 1044 from 992. Adjust A4 and D2 as outer geometry only; use the other nine supports for inner relief only. Check geometry and values separately, without changing both in the same area. Preserve the diagonal, weave and threads. With ten compatible supports, update the map before a single combined render. Compare by ID, whole foot and 50% overlay; numerical improvement does not authorize adoption. 992 retained, master untouched, archive 36/100.
 
 ### C4 and D2: correct distinct movements, not width
 
@@ -116,3 +116,12 @@ The map adds two proposals; no new trial or score change.
 - **D4** (L5c 0.59 and P5a 0.40 nominal): at x1239–1248, the median inner fall is at y343.5 in the reference and y345.5 in both copies at σ1.15. At σ1.65 it remains in 10/10 reference columns and none in the copies. Recover a continuous shoulder around y343 but preserve the visible contact from y347 downwards. This area differs from the upper edge treated in 1043.
 
 No new drawing or score. Nine localized proposals; more are needed before a single render.
+
+### A2 and B4: complete the map before rendering
+
+[Plate](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/SEPARAR_ANCLAJE_B4_POS1043.jpg) · [Measurements](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/separar_anclaje_b4_pos1043.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/separar_anclaje_b4_pos1043.py). From scripts: `python separar_anclaje_b4_pos1043.py ORIGINAL.png 992.png 1043.png OUTPUT.csv PLATE.jpg`. Both outputs reproduced byte for byte; the peaks were checked against same-scale crops.
+
+- **A2** (F1b 1.10 and P3c 0.50 nominal): at x1122–1128 the reference holds the inner fall in 7/7 columns at three scales. At σ1.15 it remains in 1/7 on both copies. Restore the fall near y308–309 inside the leather without moving the lower edge of 992. This corridor ends at x1128 and does not count the B3 fold, which begins at x1130.
+- **B4** (L5c 0.59 and P5a 0.40 nominal): at x1207–1215 the reference holds the rise and fall (9/9 each at σ1.15 and σ1.65). Both copies retain only 2/9 rises in the window and no falls. Rebuild both slopes in one intervention centered between y346 and y354 without moving contact at or below y356. Do not repeat a single-flank adjustment.
+
+Eleven proposals, not eleven applied changes. The masks still need to be checked against the controls before evaluating one combined render. No new drawing or score; archive 36/100.

@@ -1,13 +1,15 @@
-"""Show nine proposed supports on the unchanged reference and retained study."""
+"""Show eleven proposed supports on the unchanged reference and retained study."""
 import argparse
 from PIL import Image,ImageDraw
 from lote_planos_1015 import registered,asim
 
 # Boxes locate observations; they are not editable pixel masks.
 ZONES={
+    'A2': ((1122,306,1129,311),(1122,306,1129,311),(1118,299,1130,321)),
     'A3': ((1055,328,1076,347),(1052,328,1072,347),(1046,322,1083,353)),
     'A4': ((1112,324,1122,340),(1101,324,1122,340),(1096,318,1128,346)),
     'B3': ((1130,310,1153,324),(1130,307,1153,323),(1126,301,1157,335)),
+    'B4': ((1207,345,1216,355),(1207,345,1216,355),(1204,339,1219,360)),
     'C1': ((1196,220,1207,226),(1196,220,1207,226),(1190,216,1210,235)),
     'C3': ((1248,217,1252,222),(1248,217,1252,222),(1240,210,1257,229)),
     'C4': ((1255,207,1263,213),(1256,207,1265,213),(1249,203,1273,224)),
@@ -22,7 +24,7 @@ def main():
     a=p.parse_args()
     ims=(asim(registered(a.original)),Image.open(a.retained).convert('RGB'))
     assert all(im.size==(434,259) for im in ims)
-    plate=Image.new('RGB',(890,5*250+280),'#f4ede3')
+    plate=Image.new('RGB',(890,6*250+280),'#f4ede3')
     d=ImageDraw.Draw(plate)
     for i,im in enumerate(ims):
         lx=6+i*440
