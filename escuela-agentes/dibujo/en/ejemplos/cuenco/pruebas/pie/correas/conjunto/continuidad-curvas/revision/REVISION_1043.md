@@ -68,3 +68,32 @@ Diagnosis, not another trial: 1043 unadopted, 992 retained, archive 36/100.
 - **Next correction:** rebuild the skin transition inside x1260–1263 (1043 only reached x1261), centered on y268–274 and anchored above and below; protect x≤1251, x≥1264 and the cord. Do not add a stripe, copy the reference color or flatten the whole plane. Verify both contrasts and inspect the blur at final scale. L5c (0.59 nominal), with no double penalty.
 
 No new drawing or score; 1043 unadopted, 992 retained, archive 36/100.
+
+## Preparing the next batch
+
+[Pre-render map: reference and 992, whole foot and crops at matched scale](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/MAPA_PREVIO_POS1043.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/mapa_previo_pos1043.py). From scripts: `python mapa_previo_pos1043.py ORIGINAL.png 992.png PLATE.jpg`. Red locates the observation; it is not an edit mask or an applied change.
+
+**4 proposals with localized support; do not render until there are at least 10 distinct, compatible changes.** Whole-foot comparison and A1–D5 map review:
+
+| ID | Preliminary decision |
+|---|---|
+| A1 | Hold: no homologous exit to replace the double edge without another notch. |
+| A2 | Hold: separate A's anchor from B's entry without moving the crossing. |
+| A3 | (corrección) Rebuild the return 3–5 px from the homologous fall; retain the fall and skin. |
+| A4 | (corrección) Restore outer continuity before y339; exclude the lower split. |
+| A5 | Hold: do not repeat 1043's accent or move the support diagonal. |
+| B1 | Hold: locate an independent exit; do not count B3's fold again. |
+| B2 | Hold: two homologous edges not yet established; do not widen. |
+| B3 | (corrección) Rebuild the continuous fall inside the leather with the lower silhouette fixed. |
+| B4 | Hold: separate the reflection beneath B from the duplicate edge before editing. |
+| C1 | Hold: the neighboring peak could be a different material; do not measure width. |
+| C2 | Hold: do not repeat the accent before the knot; protect both cord branches. |
+| C3 | Hold: distinguish fold and cord without inventing hidden continuity. |
+| C4 | Hold: resolve the inner turn without shifting the outer edge or losing the fold's light. |
+| D1 | Hold: the highlight overlaps D5's protected shadow. |
+| D2 | Hold: middle outer span has anchors, but its entry is not secure enough to shift it. |
+| D3 | Hold: do not repeat the light return in 1043; separate shoulder and edge. |
+| D4 | Hold: do not confuse sole contact with a second edge. |
+| D5 | (corrección) Rebuild the skin transition at x1260–1263/y268–274; exclude shadow and cord. |
+
+Next diagnostic priority: **C4 and D2** (turn anchors and outer connection), then C1/C3 and D4. Preserve the diagonal, weave and threads. With ten compatible supports, update the map before a single combined render. Compare by ID, whole foot and 50% overlay; numerical improvement does not authorize adoption. 992 retained, master untouched, archive 36/100.

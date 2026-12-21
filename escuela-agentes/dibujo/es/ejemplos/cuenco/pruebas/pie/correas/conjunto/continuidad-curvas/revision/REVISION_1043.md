@@ -68,3 +68,32 @@ Diagnóstico, no otra prueba: 1043 no adoptada, 992 retenida, archivado 36/100.
 - **Siguiente corrección:** reconstruir la transición de piel dentro de x1260–1263 (1043 solo llegaba a x1261), centrada en y268–274 y anclada arriba y abajo; preservar x≤1251, x≥1264 y el cordón. No añadir una raya, no copiar el color de la referencia ni uniformar todo el plano. Verificar los dos contrastes y la lectura del borrón al tamaño final. L5c (0,59 nominal), sin doble penalización.
 
 Sin dibujo ni nota nueva; 1043 no adoptada, 992 retenida, archivado 36/100.
+
+## Preparación de la próxima tanda
+
+[Mapa previo: original y 992, pie y recortes a igual escala](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/MAPA_PREVIO_POS1043.jpg) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/mapa_previo_pos1043.py). Desde scripts: `python mapa_previo_pos1043.py ORIGINAL.png 992.png LAMINA.jpg`. Rojo delimita la observación, no es una máscara de edición ni un cambio aplicado.
+
+**4 propuestas con soporte localizado; no ejecutar hasta reunir al menos 10 distintas y compatibles.** Cotejo del pie entero y repaso del mapa A1–D5:
+
+| ID | Decisión previa |
+|---|---|
+| A1 | En espera: no hay salida homóloga para sustituir el borde doble sin otra muesca. |
+| A2 | En espera: separar el anclaje de A de la entrada de B sin mover el cruce. |
+| A3 | (corrección) Reconstruir el retorno a 3–5 px de la caída homóloga; conservar la caída y la piel. |
+| A4 | (corrección) Recuperar continuidad del exterior antes de y339; la bifurcación inferior queda fuera. |
+| A5 | En espera: no repetir el acento de 1043 ni mover la diagonal de apoyo. |
+| B1 | En espera: localizar una salida independiente; no contar el pliegue B3 otra vez. |
+| B2 | En espera: dos bordes homólogos aún no probados; no ensanchar. |
+| B3 | (corrección) Reconstruir la caída continua dentro del cuero con la silueta inferior fija. |
+| B4 | En espera: separar reflejo bajo B de borde duplicado antes de ajustar. |
+| C1 | En espera: el pico vecino podría ser otro material; no medir anchura. |
+| C2 | En espera: no repetir el acento antes del nudo; proteger ambas ramas del cordón. |
+| C3 | En espera: distinguir pliegue y cordón sin inventar continuidad tapada. |
+| C4 | En espera: resolver el giro interior sin correr el exterior ni perder la luz del pliegue. |
+| D1 | En espera: el realce se solapa con la sombra protegida de D5. |
+| D2 | En espera: el tramo exterior medio tiene anclas, pero falta entrada segura antes de desplazarlo. |
+| D3 | En espera: no repetir el retorno claro de 1043; separar hombro y canto. |
+| D4 | En espera: no confundir contacto de suela con un segundo canto. |
+| D5 | (corrección) Reconstruir la transición de piel x1260–1263/y268–274; sombra y cordón quedan fuera. |
+
+Siguiente diagnóstico prioritario: **C4 y D2** (anclas de giro y enlace exterior), después C1/C3 y D4. Preservar diagonal, trama e hilos sin cambios. Con diez soportes compatibles, actualizar el mapa antes de una sola ejecución conjunta. Comparar por ID, pie entero y superposición al 50 %; las mejoras numéricas no autorizan la adopción. 992 retenida, máster intacto, archivado 36/100.
