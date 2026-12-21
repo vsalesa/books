@@ -112,3 +112,15 @@ A5 y D4 se añaden a la preparación por L5c (0,59 nominal), con P5a (0,40 nomin
 | D4 | Recuperar el canto alto anterior al apoyo. | 13,19→9,32 | Filas y≥340 y x≥1250; contacto distal sin tocar. |
 
 12/12 controles reservados reducen el error previsto, sin solapes ni recortes de canales. Se limita la variación longitudinal en los extremos; aun así debe cotejarse a pie entero si aparece una marca. La respuesta en bandas vecinas llega a 2,01 unidades de pendiente, no equivale a cero. L5c (0,59 nominal) y, para A5/D4, P5a (0,40) como control de apoyo. Son cuatro campos preparados, no cuatro pruebas ni cuatro correcciones adoptadas. Faltan al menos seis cambios compatibles para dibujar.
+
+### Tres enlaces más, sin tocar las zonas reservadas
+
+[Campos reproducibles](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/preparacion_enlaces_pos1042.py) · [Control numérico](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/preparacion_enlaces_pos1042.csv). Desde scripts: `OPENBLAS_NUM_THREADS=1 python preparacion_enlaces_pos1042.py ORIGINAL.png 1042.png SALIDA.csv`. Mismo ajuste por estaciones pares y control por impares, ahora también orientado por filas para D3. Los cuatro campos anteriores reproducen su CSV byte a byte; los tres nuevos no se solapan con ellos ni entre sí.
+
+| ID | Cambio (corrección) | Error previsto a σ1,15 |
+|---|---|---:|
+| A1i | Recuperar el valle interior x=1005–1023, y≈289–291. No tocar el borde claro y≥295 ni la muesca x≈1037 ya ensayada. | 18,04→11,89 |
+| C1l | Continuar el labio claro después de x=1195, no oscurecer otra vez la entrada. Se protege el borde inferior y≥227. | 9,04→8,03 |
+| D3l | Recuperar el retorno claro y=301–320, debajo del empalme anterior. Proteger la caída interior y no trasladar el contorno. | 10,57→8,31 |
+
+9/9 controles reservados reducen el error previsto, sin recorte de canales. No contar B1 x=1132–1136 como otro cambio: su caída y=313–314 es el mismo pliegue B3. No incluir D1 aún: en y=255–259 la cresta cae sobre la reserva de sombra D5 y no se ha separado. L5c (0,59 nominal), sin sumar penalizaciones por contorno. Siete campos preparados en total; faltan al menos tres compatibles. Sin render, adopción ni incremento de archivado.

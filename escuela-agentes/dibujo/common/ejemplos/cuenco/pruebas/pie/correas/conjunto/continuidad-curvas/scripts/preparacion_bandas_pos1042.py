@@ -17,8 +17,8 @@ PLANS={
 
 def bump(t):
  return np.maximum(1-t*t,0)**3
-def model(k, ref, bas):
- (l,r),(xs,ys),(q0,q1),(u,v),cap=PLANS[k]
+def model(k, ref, bas, *, plans=PLANS, origin=(876,175)):
+ (l,r),(xs,ys),(q0,q1),(u,v),cap=plans[k]
  ym=int(min(ys)+u)-7; yp=int(max(ys)+v)+8
  xm=l-6; xp=r+6
  x=np.arange(xm,xp); y=np.arange(ym,yp)
@@ -38,7 +38,8 @@ def model(k, ref, bas):
  basis/=np.maximum(basis.sum(axis=-1,keepdims=True),1.)
  mask=basis.any(axis=-1)
  assert not mask[y>=cap].any() and not mask[:,(x<=l)|(x>=r)].any()
- sl=np.s_[ym-175:yp-175,xm-876:xp-876]
+ ox,oy=origin
+ sl=np.s_[ym-oy:yp-oy,xm-ox:xp-ox]
  b=bas[sl]; rr=ref[sl]
  face=(dy[:-1]+.5>=q0)&(dy[:-1]+.5<=q1)
  core=(x>=l+2)&(x<=r-2)

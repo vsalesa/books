@@ -112,3 +112,15 @@ A5 and D4 join preparation under L5c (nominal 0.59), with P5a (nominal 0.40) as 
 | D4 | Recover the upper edge before contact. | 13.19→9.32 | Rows y≥340 and x≥1250; distal contact untouched. |
 
 12/12 holdouts reduce predicted error without overlap or channel clipping. Longitudinal variation is limited at the ends, but check the full foot for new marks. The response on neighboring bands reaches 2.01 slope units, not zero. L5c (nominal 0.59) and, for A5/D4, P5a (0.40) as a contact check. Four prepared fields, not four trials or four accepted edits. At least six additional compatible edits are needed before drawing.
+
+### Three more transitions, leaving protected areas untouched
+
+[Reproducible fields](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/preparacion_enlaces_pos1042.py) · [Numerical check](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/preparacion_enlaces_pos1042.csv). From scripts, run `OPENBLAS_NUM_THREADS=1 python preparacion_enlaces_pos1042.py ORIGINAL.png 1042.png OUTPUT.csv`. Same even-station fit and odd-station holdout, now also row-oriented for D3. The four previous fields reproduce their byte-identical CSV; the three new ones overlap neither those fields nor each other.
+
+| ID | Edit (corrección) | Predicted error at σ1.15 |
+|---|---|---:|
+| A1i | Recover the inner trough at x=1005–1023, y≈289–291. Leave the bright edge y≥295 and the previously tested notch x≈1037 untouched. | 18.04→11.89 |
+| C1l | Continue the bright lip after x=1195, do not darken the entry again. Keep the lower edge y≥227 protected. | 9.04→8.03 |
+| D3l | Recover the light return at y=301–320, below the earlier join. Protect the inner fall without shifting the contour. | 10.57→8.31 |
+
+9/9 holdouts reduce predicted error without channel clipping. Do not count B1 x=1132–1136 as another edit: its fall at y=313–314 is the same B3 fold. Do not include D1 yet: at y=255–259 the crest falls on the D5 shadow guard and has not been separated. L5c (nominal 0.59); do not stack contour deductions. Seven fields prepared in all; at least three compatible edits still needed. No render, acceptance or archive increment.
