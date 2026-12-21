@@ -38,3 +38,13 @@ Keep L5c (nominal 0.59) and F1b (1.10) as distinct light and continuity checks w
 - **B3:** the original shows a fall before the rise at 8/10 stations, along separate trajectories. Retained 992 has a sharp rise, median 19.93 versus 10.64 in the original, but no reliable fall at those ten stations. The 1043 study adds only three falls and does not reduce the rise. Next, trace the fall within leather and check the neighboring flank without counting the skin boundary as part of the trough. Do not infer width or darken the end from those three stations.
 
 F1b (nominal 1.10) and L5c (nominal 0.59), without double counting. The diagnostic is not an applied correction. 1043 not retained, 992 retained, archive 36/100.
+
+### B3: the valley loses continuity before the lower edge
+
+[Plate](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/TRAYECTORIA_B3_POS1043.jpg) · [Data](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/trayectoria_b3_pos1043.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/trayectoria_b3_pos1043.py). From scripts: `python trayectoria_b3_pos1043.py ORIGINAL.png 992.png 1043.png OUTPUT.csv PLATE.jpg`. There are 23 columns per image at three scales. Cyan: lower light transition; yellow: fall at least 4 and at most 10 px above it. Both outputs were reproduced byte for byte.
+
+- **Entry (x1130–1140):** at σ1.15 the original has 11/11 falls, 992 has 0/11 and 1043 has 6/11. All six 1043 falls disappear at σ1.65; 11/11 remain in the original. The new mark does not restore the relief at both scales.
+- **Exit (x1141–1152):** at σ1.15 the reference fall continues downwards, but in both copies the existing signal appears in just 6/12 columns and is nearly horizontal. Do not join the 1043 mark to that signal by simply extending it.
+- **Next correction:** reconstruct a descending track from 992, with the fall inside the leather and the copy's edge as the intervention limit. The cyan in the original jumps between transition signals at the exit: it is neither a homologous silhouette nor a width target. Require continuity at σ1.65 as well and check the overlaid profile without moving the edge.
+
+F1b (1.10 nominal) and L5c (0.59 nominal), with no double penalty. No new drawing or score; 1043 remains unadopted and 992 is retained. Archive: 36/100.

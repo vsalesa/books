@@ -38,3 +38,13 @@ Mantener L5c (0,59 nominal) y F1b (1,10) como controles distintos de luz y conti
 - **B3:** el original ofrece una caída antes de la subida en 8/10 estaciones y ambas se mantienen como trayectorias separadas. La 992 conserva la subida nítida, con mediana 19,93 frente a 10,64 en el original, pero sin caída fiable en esas diez estaciones. La 1043 solo añade tres caídas y no reduce la subida. El paso siguiente es seguir la caída dentro del cuero y comprobar el flanco contiguo sin medir el borde de la piel como parte del valle. No calcular anchura ni oscurecer el extremo a partir de esas tres estaciones.
 
 F1b (1,10 nominal) y L5c (0,59 nominal), sin doble penalización. El diagnóstico no es una corrección aplicada. 1043 no adoptada, 992 retenida, archivado 36/100.
+
+### B3: el valle pierde continuidad antes de llegar al canto
+
+[Lámina](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/TRAYECTORIA_B3_POS1043.jpg) · [Datos](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/trayectoria_b3_pos1043.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/trayectoria_b3_pos1043.py). Desde scripts: `python trayectoria_b3_pos1043.py ORIGINAL.png 992.png 1043.png SALIDA.csv LAMINA.jpg`. Son 23 columnas por imagen a tres escalas. Cian: transición inferior de luz; amarillo: caída al menos 4 y como máximo 10 px por encima. Ambas salidas se reprodujeron byte a byte.
+
+- **Entrada (x1130–1140):** a σ1,15 hay 11/11 caídas en el original, 0/11 en 992 y 6/11 en 1043. Las seis de 1043 desaparecen a σ1,65; en el original permanecen 11/11. La marca nueva no recupera el relieve a ambas escalas.
+- **Salida (x1141–1152):** a σ1,15 la caída de referencia sigue bajando, pero en ambas copias la señal ya existente aparece en solo 6/12 columnas, prácticamente horizontal. No unir la marca de 1043 a esa señal por simple prolongación.
+- **Siguiente corrección:** reconstruir una trayectoria descendente a partir de 992, con la caída dentro del cuero y el borde de la copia como límite de intervención. El cian del original salta entre señales de transición en la salida: no es una silueta homologada ni un objetivo de anchura. Exigir continuidad también a σ1,65 y verificar el perfil superpuesto sin mover el borde.
+
+F1b (1,10 nominal) y L5c (0,59 nominal), sin doble penalización. Sin dibujo ni puntuación nueva; 1043 sigue sin adoptarse y 992 queda retenida. Archivado: 36/100.
