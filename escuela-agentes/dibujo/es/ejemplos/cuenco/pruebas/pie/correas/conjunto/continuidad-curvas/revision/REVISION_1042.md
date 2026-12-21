@@ -28,3 +28,30 @@ Siguiente: conservar evidencia local, no la 1042 entera. Aislar la causa del par
 - **D1 (F1b 1,10; L5c 0,59):** el RMS baja de 23,24 a 14,15 en y=250–254, pero en y=255–259 el máximo de luma relativa se queda en 0–6 (original: 38–48, x=1266–1276). Falta continuidad longitudinal de la luz que acompaña al pliegue. Confirmar esa cara en ambos extremos antes de cambiar el campo; no ampliar la mancha ni tocar la sombra D5.
 
 Los pesos son nominales, no descuentos acumulables. Reproducir desde el directorio de scripts con `python continuidad_caras_pos1042.py ORIGINAL.png 992.png 1041.png 1042.png SALIDA`, usando el registro de `lote_planos_1015.py`. Lámina y CSV idénticos en dos ejecuciones diagnósticas. La siguiente tanda solo se dibuja si hay al menos diez correcciones independientes medidas y compatibles tras revisar A1–D5.
+
+## Barrido A1–D5 antes de la próxima tanda
+
+**Dos zonas con evidencia nueva, ninguna pintada.** [Normales separadas de B3 y C2](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/normales_enlace_pos1042.py). Ejecutar desde scripts: `python normales_enlace_pos1042.py ORIGINAL.png 992.png 1042.png SALIDA.csv`. 21 estaciones intercaladas entre los nudos de 1017, tres escalas, dos CSV idénticos. Las pendientes se miden en luma por píxel; no miden anchura.
+
+| ID | Decisión previa |
+|---|---|
+| A1 | No repetir el ajuste de brillo; muesca residual sin una separación nueva entre piel y cuero. |
+| A2 | Mantener el cruce; falta separar cara y borde antes de mover el anclaje. |
+| A3 | Conservar la caída local como evidencia; no se ha medido otro tramo homólogo. |
+| A4 | Pendiente restaurar la continuidad de A4b; no alterar A4a ni levantar la reserva y≥350 sin dos anclas. |
+| A5 | Preservar el apoyo inferior; no cambiar el hombro de nuevo sin otra evidencia. |
+| B1 | No reabrir el valle ya tratado sin verificar el enlace de salida. |
+| B2 | No tocar la diagonal; no hay dos contornos homólogos nuevos. |
+| B3 | **(corrección) Preparar el lado interior del pliegue**, separado de la subida inferior. En x=1132, 1133, 1135, 1136 la mediana de la caída es 22,18 en el original y 2,20 en 1042 a σ1,15; el déficit se confirma en las otras dos escalas. Mantener el borde inferior medido. |
+| B4 | Retener solo la evidencia de luz local; no cambiar el contacto inferior. |
+| C1 | Identificado el labio claro faltante; preparar anclas de salida, no repetir la entrada oscura. |
+| C2 | **(corrección) Preparar el giro antes del nudo**, no mover el cordón. En x=1214, 1215, 1217, 1219, la caída a σ1,15 está a −4,00 px en 1042 frente a 0,00 en el original (medianas); el desfase conserva signo en las otras escalas. La subida posterior no es el giro. |
+| C3 | No mover nudo ni cordón: falta un nuevo tramo distinguible en cuero. |
+| C4 | Mantener el contorno externo protegido; falta medir una salida nueva del giro interior. |
+| D1 | Preparar continuidad de luz con dos anclas; no repetir el parche ni extenderlo a D5. |
+| D2 | Mantener el retorno conseguido; falta identificar nueva estación fuera de la banda ensayada. |
+| D3 | Conservar el empalme local; no confundirlo con D5. |
+| D4 | Preservar el apoyo distal; no reintroducir una segunda suela. |
+| D5 | Sombra real protegida; falta continuidad de piel sin repetir el aclarado. |
+
+B3 y C2 corresponden a F1b (1,10) y L5c (0,59) nominales; no se suman penalizaciones. Ninguna de las dos está aprobada para dibujar aún: primero confirmar el recorrido longitudinal y los controles vecinos. No hay diez cambios listos; 1042 sigue como candidata, 992 retenida, archivado 35/100.

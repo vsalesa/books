@@ -28,3 +28,30 @@ Next: keep local evidence, not the entire 1042 study. Isolate D1's patch and ext
 - **D1 (F1b 1.10; L5c 0.59):** RMSE falls from 23.24 to 14.15 at y=250–254, but peak relative luma at y=255–259 is only 0–6 (original: 38–48, x=1266–1276). The light alongside the fold lacks longitudinal continuity. Confirm the surface at both ends before changing the field; do not broaden the mark or touch the D5 shadow.
 
 Weights are nominal, not cumulative deductions. Reproduce from the scripts directory with `python continuidad_caras_pos1042.py ORIGINAL.png 992.png 1041.png 1042.png OUTPUT`, using the registration from `lote_planos_1015.py`. The two diagnostic runs produced byte-identical plates and CSVs. Only draw the next batch if an A1–D5 review yields at least ten independent, measured, compatible corrections.
+
+## A1–D5 sweep before the next batch
+
+**New evidence in two areas; neither painted.** [Separate B3 and C2 normals](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/normales_enlace_pos1042.py). Run from scripts: `python normales_enlace_pos1042.py ORIGINAL.png 992.png 1042.png OUTPUT.csv`. 21 stations between the 1017 knots, three scales, two identical CSVs. Slopes are luma per pixel, not width.
+
+| ID | Prior decision |
+|---|---|
+| A1 | Do not repeat the brightness adjustment; the residual notch still lacks a newly measured skin/leather separation. |
+| A2 | Keep the crossing; distinguish face from edge before moving the anchor. |
+| A3 | Keep the local fall as evidence; no other corresponding stretch measured. |
+| A4 | A4b continuity remains open; do not alter A4a or remove the y≥350 guard without two anchors. |
+| A5 | Preserve lower contact; do not change the shoulder again without different evidence. |
+| B1 | Do not reopen the treated trough without checking its exit join. |
+| B2 | Do not alter the diagonal; no two new corresponding contours. |
+| B3 | **(corrección) Prepare the inside of the fold**, separate from the lower rise. At x=1132, 1133, 1135, 1136 the median fall is 22.18 in the original and 2.20 in 1042 at σ1.15; the shortfall holds at the other two scales. Preserve the measured lower edge. |
+| B4 | Keep the local light evidence only; leave lower contact unchanged. |
+| C1 | Missing bright lip identified; prepare exit anchors instead of repeating the dark entry. |
+| C2 | **(corrección) Prepare the turn before the knot** without moving the cord. At x=1214, 1215, 1217, 1219 the fall at σ1.15 is at −4.00 px in 1042 versus 0.00 in the original (medians); the sign of the offset holds at the other scales. The later rise is not the turn. |
+| C3 | Do not move knot or cord: a new distinguishable leather stretch is missing. |
+| C4 | Keep the outer contour guarded; a new exit of the inner turn remains to be measured. |
+| D1 | Prepare a continuous light path with two anchors; do not repeat the patch or extend it into D5. |
+| D2 | Keep the inner return; identify a fresh station beyond the tested band. |
+| D3 | Retain the local join; do not confuse it with D5. |
+| D4 | Preserve distal contact; do not reintroduce a second sole. |
+| D5 | Real shadow guarded; skin continuity still needed without repeating the lightening. |
+
+B3 and C2 map to nominal F1b (1.10) and L5c (0.59); do not stack deductions. Neither is ready to paint: confirm the longitudinal path and neighboring controls first. Fewer than ten changes ready; 1042 remains a candidate, 992 retained, archive 35/100.
