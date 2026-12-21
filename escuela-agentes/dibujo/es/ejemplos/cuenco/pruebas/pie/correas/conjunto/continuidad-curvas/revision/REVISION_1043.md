@@ -58,3 +58,13 @@ F1b (1,10 nominal) y L5c (0,59 nominal), sin doble penalización. Sin dibujo ni 
 - **Siguiente corrección:** reconstruir una salida continua hacia x1119–1120 antes de y339, partiendo del borde limpio de 992, sin arrastrar piel y sin unir los dos desdoblamientos. Comprobar la trayectoria exterior en la superposición y la lectura del cuero a escala final. F1b (1,10 nominal) y P3c (0,50 nominal), sin doble penalización.
 
 Diagnóstico, no otra prueba: 1043 no adoptada, 992 retenida, archivado 36/100.
+
+### D5: acotar el borrón al tramo donde coinciden los dos apoyos
+
+[Mediciones](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/presupuesto_piel_d5_pos1043.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/presupuesto_piel_d5_pos1043.py). Desde scripts: `python presupuesto_piel_d5_pos1043.py ORIGINAL.png 992.png 1043.png SALIDA.csv`. Compara la piel x1260–1263 respecto a la piel vecina x1252–1255 y, por separado, respecto al inicio de sombra x1264–1267. La región protegida x1264–1272/y255–286 es idéntica en ambas copias. CSV reproducido byte a byte.
+
+- En y268, a σ1,4, faltan **12,7** unidades de luminancia respecto a la piel y **13,2** respecto al comienzo de sombra. En y272–274 ambas referencias sitúan la diferencia en **5,6–6,9**. Coinciden también a σ0,8 con diferencias menores de 1 unidad entre apoyos en esas filas. Son objetivos de contraste, no amplitudes de pincel.
+- En y263–266 las referencias discrepan por **11,5–32,5** unidades a σ1,4. No extender el retoque hacia arriba para alcanzar la sombra del original: la geometría no es equivalente allí. R−B no separa el fallo con la misma claridad; en y268 la diferencia relativa es +0,57 en el original y +1,78 en 1043.
+- **Siguiente corrección:** reconstruir la transición de piel dentro de x1260–1263 (1043 solo llegaba a x1261), centrada en y268–274 y anclada arriba y abajo; preservar x≤1251, x≥1264 y el cordón. No añadir una raya, no copiar el color de la referencia ni uniformar todo el plano. Verificar los dos contrastes y la lectura del borrón al tamaño final. L5c (0,59 nominal), sin doble penalización.
+
+Sin dibujo ni nota nueva; 1043 no adoptada, 992 retenida, archivado 36/100.

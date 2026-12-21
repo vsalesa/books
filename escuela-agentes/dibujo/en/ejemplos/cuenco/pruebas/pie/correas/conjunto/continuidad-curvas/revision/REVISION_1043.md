@@ -58,3 +58,13 @@ F1b (1.10 nominal) and L5c (0.59 nominal), with no double penalty. No new drawin
 - **Next correction:** rebuild a continuous exit towards x1119–1120 before y339, starting from 992's clean edge, without dragging skin or connecting the two splits. Check the outer track on the overlay and the leather at final scale. F1b (1.10 nominal) and P3c (0.50 nominal), with no double penalty.
 
 Diagnosis, not another trial: 1043 unadopted, 992 retained, archive 36/100.
+
+### D5: confine the blur to the span supported by both anchors
+
+[Measurements](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/presupuesto_piel_d5_pos1043.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/presupuesto_piel_d5_pos1043.py). From scripts: `python presupuesto_piel_d5_pos1043.py ORIGINAL.png 992.png 1043.png OUTPUT.csv`. Compares skin x1260–1263 with neighboring skin x1252–1255 and, separately, with the onset of shadow x1264–1267. The protected region x1264–1272/y255–286 is identical in both copies. The CSV reproduced byte for byte.
+
+- At y268 and σ1.4, luminance is short by **12.7** units relative to skin and **13.2** relative to the onset of shadow. At y272–274, both references put the difference at **5.6–6.9**. They also agree within 1 unit across anchors at σ0.8 on these rows. These are contrast targets, not brush amplitudes.
+- At y263–266 the references disagree by **11.5–32.5** units at σ1.4. Do not extend the edit upwards to match the reference shadow: the geometry is not equivalent there. R−B does not isolate the defect as clearly; at y268 the relative difference is +0.57 in the original and +1.78 in 1043.
+- **Next correction:** rebuild the skin transition inside x1260–1263 (1043 only reached x1261), centered on y268–274 and anchored above and below; protect x≤1251, x≥1264 and the cord. Do not add a stripe, copy the reference color or flatten the whole plane. Verify both contrasts and inspect the blur at final scale. L5c (0.59 nominal), with no double penalty.
+
+No new drawing or score; 1043 unadopted, 992 retained, archive 36/100.
