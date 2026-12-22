@@ -33,8 +33,9 @@
 
 **Prioridad tras la revisión de Víctor (13 dic., 09:55 Madrid):** conservar la zona de A que ya cruza el pie. Trabajar cara de cuero, asiento y suela sin reabrir el contorno. [Diagnóstico por zonas, errores del método y criterios de aceptación · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/es/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md`). El diagnóstico no sube notas ni añade un nuevo cotejo de variante.
 
-**Último cotejo para el SVG:** 21 dic., 20:00 Madrid · Diez bandas de luz 1043 · 41 cotejos desde la lámina 1002 (90 desde la 953).
+**Último cotejo para el SVG:** 22 dic., 01:00 Madrid · Once correcciones de perfil y relieve 1044 · 42 cotejos desde la lámina 1002 (91 desde la 953).
 
+- **[22 dic., 01:00 Madrid · Once correcciones de perfil y relieve 1044 · 42 cotejos desde la lámina 1002 (91 desde la 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1044.md)** No adoptada. B3 enlaza mejor al salir y D2 suaviza el exterior, pero A4 deja un abultamiento y D5 sigue difuso. 992 retenida, máster intacto, archivado 37/100.
 - **[21 dic., 20:00 Madrid · Diez bandas de luz 1043 · 41 cotejos desde la lámina 1002 (90 desde la 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1043.md)** No adoptada. A5 y D4 recuperan parte del relieve local; A3 deja una raya clara y B3 sigue leyendo como una marca aislada. 992 retenida, máster intacto, archivado 36/100.
 
 - **[21 dic., 15:30 Madrid · Diez correcciones al perfil y la luz 1042 · 40 cotejos desde la lámina 1002 (89 desde la 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1042.md)** No adoptada. Baja el brillo en A1 y A4a, pero A4b conserva la unión transversal y D1 introduce una marca aislada. 992 retenida, maestra intacta; archivo 35/100.

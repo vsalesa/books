@@ -1,5 +1,9 @@
 # Correa A · Última versión de estudio
 
+**[22 dic., 01:00 Madrid · Once correcciones de perfil y relieve 1044 · 42 cotejos desde la lámina 1002 (91 desde la 953).](../conjunto/continuidad-curvas/revision/REVISION_1044.md)** A2 recupera parte de la caída; A4 deja un abultamiento en la salida y no se adopta. 992 sigue retenida; controles de A abiertos.
+
+[![1044](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1044_RECORTES.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1044_RECORTES.jpg) · [Mapa previo](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/MAPA_PREVIO_POS1043.jpg)
+
 **[21 dic., 20:00 Madrid · Diez bandas de luz 1043 · 41 cotejos desde la lámina 1002 (90 desde la 953).](../conjunto/continuidad-curvas/revision/REVISION_1043.md)** No adoptada: conservar 992. El contorno de A no se movió; la cara A3 conserva una raya clara. Los controles de A siguen abiertos.
 
 [![1043](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1043_RECORTES.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1043_RECORTES.jpg) · [Mapa previo](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/MAPA_BANDAS_1043.jpg)

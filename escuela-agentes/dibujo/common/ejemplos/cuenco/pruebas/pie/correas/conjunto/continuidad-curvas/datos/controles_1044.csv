@@ -1,0 +1,15 @@
+trial,control,result,value,measure
+1044,C4_neighbor_hold,clear,0,changed pixels
+1044,C4_outer_hold,clear,0,changed pixels
+1044,C2_lower_hold,clear,0,changed pixels
+1044,D4_distal_hold,clear,0,changed pixels
+1044,D5_shadow_hold,clear,0,changed pixels
+1044,C2_turn_sigma_0.6,clear,0.0,"bend increase, px per row"
+1044,C2_turn_sigma_1,clear,0.0,"bend increase, px per row"
+1044,C2_turn_sigma_1.4,clear,0.0,"bend increase, px per row"
+1044,A4_lower_join,clear,0,changed pixels
+1044,C4_outer_top,clear,0,changed pixels
+1044,A5_support,clear,0,changed pixels
+1044,D4_actual_contact,clear,0,changed pixels
+1044,D5_cord,clear,0,changed pixels
+1044,B4_contact,clear,0,changed pixels

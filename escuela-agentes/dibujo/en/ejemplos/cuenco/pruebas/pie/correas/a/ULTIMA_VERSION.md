@@ -1,5 +1,9 @@
 # Strap A · Latest study version
 
+**[Dec 22, 01:00 Madrid · Eleven outline and relief corrections 1044 · 42 comparisons since plate 1002 (91 since 953).](../conjunto/continuidad-curvas/revision/REVISION_1044.md)** A2 recovers part of the fall; A4 bulges at the exit and is not adopted. 992 remains retained; A controls are open.
+
+[![1044](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1044_RECORTES.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1044_RECORTES.jpg) · [Pre-render map](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/MAPA_PREVIO_POS1043.jpg)
+
 **[Dec 21, 20:00 Madrid · Ten lighting bands 1043 · 41 comparisons since plate 1002 (90 since 953).](../conjunto/continuidad-curvas/revision/REVISION_1043.md)** Not retained: keep 992. A’s outline did not move; the A3 surface still shows a bright stripe. A checks remain open.
 
 [![1043](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1043_RECORTES.jpg)](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1043_RECORTES.jpg) · [Pre-render map](../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/MAPA_BANDAS_1043.jpg)

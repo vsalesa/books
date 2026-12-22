@@ -1,5 +1,7 @@
 # Bowl · What goes into the session context
 
+**[Dec 22, 01:00 Madrid · Eleven outline and relief corrections 1044 · 42 comparisons since plate 1002 (91 since 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1044.md)** Not adopted. B3 connects better at the exit and D2 softens the exterior, but A4 bulges and D5 remains blurred. 992 retained, master untouched, archive 37/100.
+
 **[Dec 21, 20:00 Madrid · Ten lighting bands 1043 · 41 comparisons since plate 1002 (90 since 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1043.md)** Not retained. A5 and D4 recover some local relief; A3 leaves a bright stripe and B3 still reads as an isolated mark. 992 retained, master untouched, archive 36/100.
 
 **[Dec 21, 15:30 Madrid · Ten outline and light corrections 1042 · 40 comparisons since plate 1002 (89 since 953).](../pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1042.md)** Not adopted. A1 and A4a highlights recede, but A4b retains the transverse seam and D1 creates an isolated mark. Retained 992 and master unchanged; archive 35/100. Next: keep local evidence, not the entire 1042 study. Isolate D1's patch and extend the A4b transition; do not replay fields or start thread texture.

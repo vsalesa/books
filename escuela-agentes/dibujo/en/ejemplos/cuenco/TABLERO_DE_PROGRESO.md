@@ -33,8 +33,9 @@
 
 **Priority after Víctor's review (13 Dec., 09:55 Madrid):** preserve the part of A that already crosses the foot. Work on the leather face, how it rests and the sole without reopening the outline. [Diagnosis by area, errors in the method and acceptance criteria · ZIP](https://github.com/vsalesa/books/archive/aaefdca3783e81946e144be977d55ebefbd66432.zip) (`escuela-agentes/dibujo/en/ejemplos/cuenco/pruebas/pie/correas/a/material-y-luz/revision/DIAGNOSTICO_MATERIAL_CORREA_A_Y_SUELA.md`). The diagnosis does not raise scores or add a new variant comparison.
 
-**Latest comparison for the SVG:** Dec 21, 20:00 Madrid · Ten lighting bands 1043 · 41 comparisons since plate 1002 (90 since 953).
+**Latest comparison for the SVG:** Dec 22, 01:00 Madrid · Eleven outline and relief corrections 1044 · 42 comparisons since plate 1002 (91 since 953).
 
+- **[Dec 22, 01:00 Madrid · Eleven outline and relief corrections 1044 · 42 comparisons since plate 1002 (91 since 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1044.md)** Not adopted. B3 connects better at the exit and D2 softens the exterior, but A4 bulges and D5 remains blurred. 992 retained, master untouched, archive 37/100.
 - **[Dec 21, 20:00 Madrid · Ten lighting bands 1043 · 41 comparisons since plate 1002 (90 since 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1043.md)** Not retained. A5 and D4 recover some local relief; A3 leaves a bright stripe and B3 still reads as an isolated mark. 992 retained, master untouched, archive 36/100.
 
 - **[Dec 21, 15:30 Madrid · Ten outline and light corrections 1042 · 40 comparisons since plate 1002 (89 since 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1042.md)** Not adopted. A1 and A4a highlights recede, but A4b retains the transverse seam and D1 creates an isolated mark. Retained 992 and master unchanged; archive 35/100.

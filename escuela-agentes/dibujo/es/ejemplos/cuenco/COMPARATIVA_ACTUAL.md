@@ -2,11 +2,13 @@
 
 [Archivo histórico de las pruebas del cuenco](ARCHIVO_PRUEBAS.md#archivo-inicial--hasta-la-prueba-907) · La comparación actual permanece aquí.
 
+**[22 dic., 01:00 Madrid · Once correcciones de perfil y relieve 1044 · 42 cotejos desde la lámina 1002 (91 desde la 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1044.md)** No adoptada. B3 enlaza mejor al salir y D2 suaviza el exterior, pero A4 deja un abultamiento y D5 sigue difuso. 992 retenida, máster intacto, archivado 37/100.
+
+[![1044](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1044_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1044_PIE.jpg) · [Once recortes numerados](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1044_RECORTES.jpg) · [Mapa y plan previos](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1043.md#preparación-de-la-próxima-tanda)
+
 **[21 dic., 20:00 Madrid · Diez bandas de luz 1043 · 41 cotejos desde la lámina 1002 (90 desde la 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1043.md)** No adoptada. A5 y D4 recuperan parte del relieve local; A3 deja una raya clara y B3 sigue leyendo como una marca aislada. 992 retenida, máster intacto, archivado 36/100.
 
 [![1043](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1043_PIE.jpg)](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1043_PIE.jpg) · [Diez recortes numerados](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/CONJUNTO_1043_RECORTES.jpg) · [Mapa previo](../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/MAPA_BANDAS_1043.jpg)
-
-[Mapa y lista para la próxima tanda](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1043.md#preparación-de-la-próxima-tanda) · 11 propuestas localizadas de A1–D5; pendiente de verificar máscaras antes de dibujar.
 
 **[21 dic., 15:30 Madrid · Diez correcciones al perfil y la luz 1042 · 40 cotejos desde la lámina 1002 (89 desde la 953).](pruebas/pie/correas/conjunto/continuidad-curvas/revision/REVISION_1042.md)** No adoptada. Baja el brillo en A1 y A4a, pero A4b conserva la unión transversal y D1 introduce una marca aislada. 992 retenida, maestra intacta; archivo 35/100.
 
