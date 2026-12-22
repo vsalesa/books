@@ -40,3 +40,12 @@ F1b (1,10 nominal), sin doble penalización. Sin otra ejecución ni cambio de pu
 - **Siguiente corrección:** no repetir el aclarado de x1260–1263. Modelar un hombro continuo de piel en y270–274, con subida alrededor de x1257–1258 y caída más leve cerca de x1261–1262. Anclar la piel de entrada para que no aparezca la raya oscura de 1043 y exigir que la subida permanezca a dos escalas. Mantener el cordón y el núcleo x1264+ fuera de la intervención. Es una corrección de L5c (0,59 nominal), no una modificación de la silueta ni una segunda penalización por la misma señal.
 
 Diagnóstico, no una prueba nueva: 1044 no adoptada, 992 retenida, archivado 37/100.
+
+### B3 y C1: la pareja de acentos no pasa el control
+
+[Mediciones](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/perfiles_acoplados_pos1044.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/perfiles_acoplados_pos1044.py). Desde scripts: `OPENBLAS_NUM_THREADS=1 python perfiles_acoplados_pos1044.py ORIGINAL.png 992.png 1044.png SALIDA.csv`. Ajuste numérico de dos acentos alrededor del borde fijo, con columnas pares en dos escalas de ajuste, impares en tres escalas separadas, y un control nulo. Sin píxeles de la referencia en la copia ni imagen generada. CSV reproducido byte a byte.
+
+- **B3, entrada x1130–1141:** a σ1,15 baja el error en columnas impares de 10,15 a 8,80 frente a 1044 y aparecen 6/6 caídas frente a 3/6. Sin embargo, también aparecen cuatro subidas antes del valle donde el perfil de referencia no tiene ninguna por encima del umbral. El ajuste pide la amplitud positiva máxima permitida. **Descartar** esta pareja: mejor error y más caídas, pero crearía otro borde luminoso. Mantener como evidencia la mejora de salida de 1044 y estudiar el empalme de entrada con una caída sola y límites de signo, sin reabrir el borde fijo.
+- **C1, x1196–1206:** con el borde fijo solo se recupera 1/5 parejas a σ1,15 (original 5/5); a σ1,65 ninguna. El error en alturas relativas es peor que en 1044 en las tres escalas no usadas para ajustar. **Descartar** la pareja de acentos. Siguiente hipótesis: reconstruir el plano del cuero y su retorno contra el borde en una banda longitudinal continua, no sumar otra raya o aumentar la amplitud.
+
+F1b (1,10) y L5c (0,59) nominales, sin doble penalización. Ninguno de estos ensayos numéricos cuenta como corrección lista ni como dibujo. 992 retenida, archivado 37/100.

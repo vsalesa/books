@@ -40,3 +40,12 @@ F1b (1.10 nominal), with no double penalty. No new render or score change. 992 r
 - **Next correction:** do not repeat the lightening at x1260–1263. Model a continuous skin shoulder at y270–274, with a rise around x1257–1258 and a gentler fall around x1261–1262. Anchor the incoming skin so that 1043's dark stripe does not reappear, and require the rise to remain at two scales. Keep the cord and x1264+ shadow core outside the intervention. This is an L5c correction (0.59 nominal), not a silhouette edit or a second penalty on the same signal.
 
 Diagnosis, not a new trial: 1044 unadopted, 992 retained, archive 37/100.
+
+### B3 and C1: paired accents fail the control
+
+[Measurements](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/perfiles_acoplados_pos1044.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/perfiles_acoplados_pos1044.py). From scripts: `OPENBLAS_NUM_THREADS=1 python perfiles_acoplados_pos1044.py ORIGINAL.png 992.png 1044.png OUTPUT.csv`. Numerical fit for two accents around a fixed edge, with even columns at two fitting scales, odd columns at three separate scales, and a null control. No reference pixels were copied and no image was generated. The CSV reproduced byte for byte.
+
+- **B3, entry x1130–1141:** at σ1.15 the odd-column error drops from 10.15 to 8.80 versus 1044 and falls rise from 3/6 to 6/6. But four rises also appear before the valley where the reference profile has none above threshold. The fit reaches the allowed positive amplitude cap. **Reject** this pair: lower error and more falls, but it would create another light edge. Retain the improved 1044 exit as evidence and study an entry join using only a fall and sign limits, without reopening the fixed edge.
+- **C1, x1196–1206:** with the edge fixed, only 1/5 pairs return at σ1.15 (reference 5/5); none at σ1.65. Relative-height error is worse than 1044 at all three scales not used for fitting. **Reject** the paired accents. Next hypothesis: rebuild the leather plane and its return against the edge as a continuous longitudinal band, rather than adding another stripe or increasing amplitude.
+
+F1b (1.10) and L5c (0.59) nominal, with no double penalty. Neither numerical trial counts as a ready correction or a drawing. 992 retained, archive 37/100.
