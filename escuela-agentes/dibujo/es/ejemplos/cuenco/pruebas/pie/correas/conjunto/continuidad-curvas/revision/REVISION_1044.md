@@ -31,3 +31,12 @@ Siguiente: conservar solo la evidencia. Para A4, reconstruir la tangente de sali
 - **D2, evidencia local para conservar:** al repetir el [rastreo de exterior](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/continuidad_c4_d2_pos1043.py) con 1044, la desviación mediana en y259–275 baja de 3 a 1 px a las tres escalas; en y289–292 sigue en 0. No volver a deformar ese tramo para ganar relleno en la próxima tanda. Esto no implica adoptar 1044.
 
 F1b (1,10 nominal), sin doble penalización. Sin otra ejecución ni cambio de puntuación. 992 retenida, archivado 37/100.
+
+### D5: separar la luz de la piel de la sombra del cuero
+
+[Lámina](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/HOMBRO_PIEL_POS1044.jpg) · [Mediciones](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/hombro_piel_pos1044.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/hombro_piel_pos1044.py). Desde scripts: `python hombro_piel_pos1044.py ORIGINAL.png 992.png 1043.png 1044.png SALIDA.csv LAMINA.jpg`. Rojo: caída de entrada; dorado: retorno de luz; naranja: caída en piel; cian: sombra. Ambas salidas se reprodujeron byte a byte. El núcleo protegido de sombra es idéntico en 992, 1043 y 1044.
+
+- **y270–274:** a σ1,15 el retorno del original está en x1257,5 de mediana, 5/5 filas, intensidad 5,4. 1043 sí lo encuentra en x1257,5 y con 5,7, pero introduce una caída previa en 5/5 filas de intensidad 4,7 frente a 2,8 en 4/5 del original. 1044 evita esa caída prematura, pero el retorno queda 3 px hacia la sombra (x1260,5), con intensidad 2,9 y en 4/5 filas; a σ1,65 desaparece. La sombra principal sigue en x1268,5 de mediana: no es el retorno a corregir.
+- **Siguiente corrección:** no repetir el aclarado de x1260–1263. Modelar un hombro continuo de piel en y270–274, con subida alrededor de x1257–1258 y caída más leve cerca de x1261–1262. Anclar la piel de entrada para que no aparezca la raya oscura de 1043 y exigir que la subida permanezca a dos escalas. Mantener el cordón y el núcleo x1264+ fuera de la intervención. Es una corrección de L5c (0,59 nominal), no una modificación de la silueta ni una segunda penalización por la misma señal.
+
+Diagnóstico, no una prueba nueva: 1044 no adoptada, 992 retenida, archivado 37/100.

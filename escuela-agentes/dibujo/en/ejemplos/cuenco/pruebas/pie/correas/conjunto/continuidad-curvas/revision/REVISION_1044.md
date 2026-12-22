@@ -31,3 +31,12 @@ Next: keep the evidence only. For A4, reconstruct the exit tangent with continuo
 - **D2, retain as local evidence:** when the [outer-edge tracker](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/continuidad_c4_d2_pos1043.py) is rerun with 1044, median deviation at y259–275 drops from 3 to 1 px at all three scales; at y289–292 it stays at 0. Do not warp this span again to pad the next batch. This does not imply adopting 1044.
 
 F1b (1.10 nominal), with no double penalty. No new render or score change. 992 retained, archive 37/100.
+
+### D5: separate skin light from the leather shadow
+
+[Plate](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/imagenes/HOMBRO_PIEL_POS1044.jpg) · [Measurements](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/datos/hombro_piel_pos1044.csv) · [Script](../../../../../../../../../common/ejemplos/cuenco/pruebas/pie/correas/conjunto/continuidad-curvas/scripts/hombro_piel_pos1044.py). From scripts: `python hombro_piel_pos1044.py ORIGINAL.png 992.png 1043.png 1044.png OUTPUT.csv PLATE.jpg`. Red: entry fall; gold: light return; orange: skin fall; cyan: shadow. Both outputs reproduced byte for byte. The protected shadow core is identical in 992, 1043 and 1044.
+
+- **y270–274:** at σ1.15 the reference return has median x1257.5, 5/5 rows and strength 5.4. 1043 finds it at x1257.5 and strength 5.7, but introduces a preceding drop in 5/5 rows, strength 4.7 versus 2.8 across 4/5 in the reference. 1044 avoids that premature drop, but puts the return 3 px closer to the shadow (x1260.5), at strength 2.9 in 4/5 rows; it disappears at σ1.65. The main shadow is still at median x1268.5: that is not the return to correct.
+- **Next correction:** do not repeat the lightening at x1260–1263. Model a continuous skin shoulder at y270–274, with a rise around x1257–1258 and a gentler fall around x1261–1262. Anchor the incoming skin so that 1043's dark stripe does not reappear, and require the rise to remain at two scales. Keep the cord and x1264+ shadow core outside the intervention. This is an L5c correction (0.59 nominal), not a silhouette edit or a second penalty on the same signal.
+
+Diagnosis, not a new trial: 1044 unadopted, 992 retained, archive 37/100.
